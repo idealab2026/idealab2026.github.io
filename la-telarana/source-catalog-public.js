@@ -1384,13 +1384,13 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 40,
       "targetStatements": 68,
       "targetReferences": 23,
-      "textCoverage": 18.3,
+      "textCoverage": 23.1,
       "textBasis": "characters",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 51,
-      "recordedChecks": 37,
+      "recordedStatements": 65,
+      "recordedChecks": 44,
       "originalUnavailable": false
     }
   },

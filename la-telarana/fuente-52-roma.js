@@ -8,7 +8,7 @@ window.IDEA_TELARANA_F52_REVIEW = {
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces."
+    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales."
   },
   "nodes": [
     {
@@ -647,6 +647,18 @@ window.IDEA_TELARANA_F52_REVIEW = {
           "transcriptCharOffset": 20750,
           "minuteVerified": false,
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "El TXT atribuye a Plinio una entrega de siete montes; el pasaje NH 34.139 localizado menciona restricciones sobre el hierro en un tratado. La atribución concreta de los montes queda sin comprobar.",
+          "transcriptSearch": "los siete montes",
+          "transcriptCharOffset": 52646,
+          "minuteVerified": false,
+          "audioVerified": false
         }
       ]
     },
@@ -902,6 +914,18 @@ window.IDEA_TELARANA_F52_REVIEW = {
           "text": "El diálogo vacila entre muerte en Regilo y exilio posterior; Livio II.21 sitúa su muerte en Cumas y reconoce divergencia cronológica sobre la batalla.",
           "transcriptSearch": "él muere en esa batalla",
           "transcriptCharOffset": 42868,
+          "minuteVerified": false,
+          "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "El diálogo relaciona al rey depuesto con Porsena; distinguir tradición de reconstrucción histórica.",
+          "transcriptSearch": "pide ayuda a Lars por Sena",
+          "transcriptCharOffset": 51973,
           "minuteVerified": false,
           "audioVerified": false
         }
@@ -1335,6 +1359,312 @@ window.IDEA_TELARANA_F52_REVIEW = {
           "text": "Se añade el contexto histórico de la apertura del consulado sin afirmar que el episodio cite por nombre estas leyes.",
           "transcriptSearch": "con el tiempo sí",
           "transcriptCharOffset": 46117,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-veyes",
+      "name": "Veyes (Veii)",
+      "kind": "Lugar",
+      "subtitle": "Ciudad etrusca",
+      "note": "Oxford y Turismo Roma sitúan su conquista por Roma en 396 a. C.; el relato de un asedio de diez años y la galería subterránea procede de la tradición literaria, no de una identificación arqueológica concluyente.",
+      "source": "https://academic.oup.com/reference/62365/reference-article-abstract/571526802",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La transcripción parece referirse a Veyes, no a una ciudad denominada Belles; normalización pendiente de audio.",
+          "transcriptSearch": "empezará en Belles",
+          "transcriptCharOffset": 51654,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-conquista-veyes",
+      "name": "Conquista romana de Veyes",
+      "kind": "Evento",
+      "subtitle": "396 a. C. (cronología convencional)",
+      "note": "La incorporación de Veyes representa una expansión territorial romana. La ficha arqueológica municipal y Oxford respaldan la fecha convencional; no prueban cada detalle del asedio.",
+      "source": "https://www.turismoroma.it/en/places/veii-archaeological-park",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se contrasta la fecha de conquista; no se valida la duración exacta ni el túnel descrito.",
+          "transcriptSearch": "en el 396",
+          "transcriptCharOffset": 59949,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-camilo",
+      "name": "Marco Furio Camilo",
+      "kind": "Persona",
+      "subtitle": "Magistrado y figura de la tradición republicana",
+      "note": "Livio lo vincula a la conquista de Veyes y al rescate de Roma tras la invasión gala; Cambridge señala que el relato de victorias compensatorias se discute y no coincide con Polibio y Diodoro.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/recovery-of-rome/CD690959E80C08B3F1DF162DCDD10CFB",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La conversación lo presenta como salvador de Roma; no se equipara la narración patriótica con un hecho probado.",
+          "transcriptSearch": "Marco Furio Camilo",
+          "transcriptCharOffset": 57079,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-clusium",
+      "name": "Clusium (Chiusi)",
+      "kind": "Lugar",
+      "subtitle": "Ciudad etrusca",
+      "note": "Livio V sitúa allí el conflicto diplomático con los galos senones. El resumen de Livio refiere intervención armada de los enviados romanos en el conflicto; no confirma todos los detalles narrados.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Identificación de Clusium; se distingue el relato sobre los enviados de su verificación histórica.",
+          "transcriptSearch": "creo que es Clusium",
+          "transcriptCharOffset": 53228,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-senones",
+      "name": "Senones",
+      "kind": "Grupo",
+      "subtitle": "Pueblo galo",
+      "note": "La tradición de Livio identifica a los senones como protagonistas de la campaña contra Roma. No se convierte la caracterización física del diálogo en un rasgo universal ni se equiparan galos y vikingos.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Normalización de xenones a senones según el contexto y la fuente antigua.",
+          "transcriptSearch": "la tribu de los xenones",
+          "transcriptCharOffset": 53409,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-breno",
+      "name": "Breno (Brennus)",
+      "kind": "Persona",
+      "subtitle": "Jefe galo de la tradición romana",
+      "note": "El relato de Livio V asocia a Breno con el rescate exigido a Roma. El discurso de la espada sobre la balanza pertenece a la narración literaria; no es una cita histórica comprobada.",
+      "source": "https://www.research.ed.ac.uk/en/publications/the-gallic-ransom-and-the-sack-of-rome-livy-5487-8/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se registra la tradición del rescate y se distingue de una cita verificable del personaje.",
+          "transcriptSearch": "Va victis",
+          "transcriptCharOffset": 58712,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-alia",
+      "name": "Batalla del Alia",
+      "kind": "Evento",
+      "subtitle": "Derrota romana, siglo IV a. C.",
+      "note": "La tradición vincula la derrota con el saqueo de Roma. El año 390 a. C. es convencional y existen cronologías alternativas de 387/386; no se garantiza la fecha diaria del relato.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "El texto precisa día y año; se conserva únicamente la cronología convencional y su incertidumbre.",
+          "transcriptSearch": "18 de julio del 390",
+          "transcriptCharOffset": 54234,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-saqueo-galo",
+      "name": "Saqueo galo de Roma",
+      "kind": "Evento",
+      "subtitle": "390 a. C. tradicional; 387/386 alternativa",
+      "note": "La derrota y ocupación de Roma están atestiguadas por tradiciones antiguas; la extensión del saqueo y la posterior recuperación son objeto de discusión historiográfica.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/recovery-of-rome/CD690959E80C08B3F1DF162DCDD10CFB",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "El relato oral contiene detalles legendarios que no se convierten en hechos acreditados.",
+          "transcriptSearch": "el asedio de los galos de Breno",
+          "transcriptCharOffset": 55328,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-manlio",
+      "name": "Marco Manlio Capitolino",
+      "kind": "Persona",
+      "subtitle": "Figura del relato de defensa del Capitolio",
+      "note": "La tradición de Livio V lo vincula a la defensa del Capitolio y al episodio de los gansos. No hay demostración independiente de la escena ni de los detalles sobre animales.",
+      "source": "https://livy.hermitsh.ai/en/works/ab-urbe-condita-05/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se registra la atribución literaria, no la escena como hecho comprobado.",
+          "transcriptSearch": "Marco Manlio",
+          "transcriptCharOffset": 57927,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-polibio-saqueo",
+      "name": "Polibio: Historias II.18",
+      "kind": "Fuente",
+      "subtitle": "Versión antigua del saqueo galo",
+      "note": "Polibio describe una retirada tras acuerdo con los romanos y presión de los vénetos en territorio galo; no narra el rescate heroico de Camilo presentado por Livio.",
+      "source": "https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/2%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-livio-veyes-galos",
+      "name": "Tito Livio: Ab urbe condita V",
+      "kind": "Fuente",
+      "subtitle": "Tradición literaria de Veyes y el saqueo",
+      "note": "El libro V relaciona la conquista de Veyes, la transferencia del culto de Juno y la recuperación romana. Los detalles narrativos deben compararse con otros autores.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-juno-regina",
+      "name": "Juno Regina",
+      "kind": "Entidad religiosa",
+      "subtitle": "Culto trasladado de Veyes según la tradición",
+      "note": "La bibliografía relaciona el traslado de su culto con la conquista de Veyes; la respuesta de la estatua es un motivo narrativo religioso y no un acontecimiento sobrenatural demostrado.",
+      "source": "https://www.mdpi.com/2077-1444/16/6/755",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se diferencia el culto específico de Veyes de todas las tradiciones y formas de culto a Juno.",
+          "transcriptSearch": "juno era etrusca",
+          "transcriptCharOffset": 60279,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-plinio-porsena",
+      "name": "Plinio: Historia natural XXXIV.139",
+      "kind": "Fuente",
+      "subtitle": "Testimonio literario de un tratado",
+      "note": "Plinio menciona un tratado que restringía el empleo del hierro a la agricultura. No confirma en este pasaje la entrega de siete colinas.",
+      "source": "https://attalus.org/translate/pliny_hn34b.html",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-nombre-secreto-roma",
+      "name": "Nombre secreto de Roma",
+      "kind": "Tradición religiosa",
+      "subtitle": "Testimonio literario de Plinio",
+      "note": "Historia natural III.65 refiere un nombre ritual reservado y el castigo de Valerio Sorano; no revela el nombre ni acredita una organización comparable a la masonería.",
+      "source": "https://www.attalus.org/pliny/hn3a.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Las identificaciones del nombre y de una supuesta sociedad secreta son especulativas.",
+          "transcriptSearch": "Anguerona",
+          "transcriptCharOffset": 61091,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-valerio-sorano",
+      "name": "Quinto Valerio Sorano",
+      "kind": "Persona",
+      "subtitle": "Figura de la tradición del nombre secreto",
+      "note": "Plinio lo vincula al castigo por divulgar el nombre ritual de Roma. No se ha establecido de forma independiente que esa fuera la causa de su muerte.",
+      "source": "https://www.attalus.org/pliny/hn3a.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 50643–61972, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se identifica la probable referencia por contraste externo, sin atribuir el nombre al hablante.",
+          "transcriptSearch": "alguien que conoce el nombre de Roma",
+          "transcriptCharOffset": 61619,
           "minuteVerified": false,
           "audioVerified": false
         }
@@ -2230,6 +2560,193 @@ window.IDEA_TELARANA_F52_REVIEW = {
       "note": "No se atribuye esta competencia a la institución monárquica; se trata del Senado en su desarrollo republicano.",
       "source": "https://www.cambridge.org/core/books/rome-and-the-making-of-a-world-state-150-bce20-ce/city-of-rome-scene-of-politics-and-growing-metropolis/6248904FDF5D1A1D83AB182CF5A3101B",
       "claimStatus": "interpretacion_academica",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-0",
+      "a": "f52-veyes",
+      "b": "f52-conquista-veyes",
+      "type": "Conquista",
+      "note": "Fecha convencional de incorporación de Veyes a Roma.",
+      "source": "https://www.turismoroma.it/en/places/veii-archaeological-park",
+      "claimStatus": "hecho_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-1",
+      "a": "f52-camilo",
+      "b": "f52-conquista-veyes",
+      "type": "Atribución histórica",
+      "note": "Camilo asociado a la conquista por la historiografía.",
+      "source": "https://academic.oup.com/reference/62365/reference-article-abstract/571526802",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-2",
+      "a": "f52-conquista-veyes",
+      "b": "f44-republica-romana",
+      "type": "Expansión territorial",
+      "note": "Integración de territorio etrusco en la República.",
+      "source": "https://academic.oup.com/reference/62365/reference-article-abstract/571526802",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-3",
+      "a": "f52-livio-veyes-galos",
+      "b": "f52-clusium",
+      "type": "Relato diplomático",
+      "note": "Intervención de enviados romanos según Livio.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-4",
+      "a": "f52-clusium",
+      "b": "f52-senones",
+      "type": "Conflicto en la tradición",
+      "note": "El enfrentamiento figura en el relato de Livio.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-5",
+      "a": "f52-senones",
+      "b": "f52-alia",
+      "type": "Derrota romana",
+      "note": "Atribución tradicional a los senones.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-1-5/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-6",
+      "a": "f52-alia",
+      "b": "f52-saqueo-galo",
+      "type": "Secuencia histórica",
+      "note": "El saqueo sucede a la derrota; discrepancias cronológicas.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/recovery-of-rome/CD690959E80C08B3F1DF162DCDD10CFB",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-7",
+      "a": "f52-breno",
+      "b": "f52-saqueo-galo",
+      "type": "Atribución literaria",
+      "note": "Breno en el relato del rescate.",
+      "source": "https://www.research.ed.ac.uk/en/publications/the-gallic-ransom-and-the-sack-of-rome-livy-5487-8/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-8",
+      "a": "f52-manlio",
+      "b": "f52-saqueo-galo",
+      "type": "Defensa en el relato",
+      "note": "Episodio de defensa capitolina transmitido por Livio.",
+      "source": "https://livy.hermitsh.ai/en/works/ab-urbe-condita-05/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-9",
+      "a": "f52-livio-veyes-galos",
+      "b": "f52-camilo",
+      "type": "Versión heroica",
+      "note": "La victoria compensatoria forma parte del relato romano.",
+      "source": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/was-camillus-right-roman-history-and-narratological-strategy-in-livy-5492/FE551ACB66FA772F8A7D778BBF29B6B2",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-10",
+      "a": "f52-polibio-saqueo",
+      "b": "f52-saqueo-galo",
+      "type": "Versión alternativa",
+      "note": "Acuerdo y retirada; no corrobora el rescate de Camilo.",
+      "source": "https://penelope.uchicago.edu/Thayer/e/roman/texts/polybius/2%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-11",
+      "a": "f52-camilo",
+      "b": "f52-saqueo-galo",
+      "type": "Historicidad discutida",
+      "note": "El retorno triunfal de Camilo no coincide con Polibio.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/recovery-of-rome/CD690959E80C08B3F1DF162DCDD10CFB",
+      "claimStatus": "interpretacion_academica",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-12",
+      "a": "f52-juno-regina",
+      "b": "f52-veyes",
+      "type": "Culto local",
+      "note": "El traslado del culto pertenece a la tradición de conquista.",
+      "source": "https://academic.oup.com/reference/62365/reference-article-abstract/571526802",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-13",
+      "a": "f52-livio-veyes-galos",
+      "b": "f52-juno-regina",
+      "type": "Relato de traslado",
+      "note": "Tradición literaria y religiosa; no prueba un fenómeno sobrenatural.",
+      "source": "https://www.mdpi.com/2077-1444/16/6/755",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-14",
+      "a": "f52-plinio-porsena",
+      "b": "f52-porsena",
+      "type": "Tratado atribuido",
+      "note": "Plinio NH 34.139 refiere restricción sobre el hierro.",
+      "source": "https://attalus.org/translate/pliny_hn34b.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-15",
+      "a": "f52-nombre-secreto-roma",
+      "b": "f52-valerio-sorano",
+      "type": "Tradición religiosa",
+      "note": "Plinio NH III.65 transmite el castigo por divulgación; no confirma la causa de muerte.",
+      "source": "https://www.attalus.org/pliny/hn3a.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo6-16",
+      "a": "f52-nombre-secreto-roma",
+      "b": "f44-republica-romana",
+      "type": "Contexto religioso",
+      "note": "No se deduce una sociedad secreta organizada de un nombre ritual.",
+      "source": "https://www.attalus.org/pliny/hn3a.html",
+      "claimStatus": "testimonio_textual_atribuido",
       "confidence": "documentado",
       "podcastNotes": []
     }

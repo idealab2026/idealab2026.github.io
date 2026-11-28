@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -5928,6 +5928,71 @@
           "f52-pretura"
         ],
         "methodologicalLimits": "Fecha convencional de una reforma aceptada por la historiografía; los pormenores de las leyes no se conservan de forma contemporánea. Contexto documental externo de F52, no cita literal ni audio cotejado."
+      }
+    },
+    {
+      "id": "study-f52-conquista-veyes-396ac",
+      "y": -396,
+      "t": "Conquista romana de Veyes",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste historiográfico",
+      "d": "La República romana incorporó la ciudad etrusca de Veyes, cuya conquista se sitúa convencionalmente en 396 a. C. La historiografía vincula el episodio a Marco Furio Camilo y a una expansión territorial romana significativa.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "396 a. C.",
+        "confirmedBy": {
+          "label": "Oxford Reference · Veii",
+          "url": "https://academic.oup.com/reference/62365/reference-article-abstract/571526802"
+        },
+        "relatedTelarana": [
+          "f52-veyes",
+          "f52-conquista-veyes",
+          "f52-camilo"
+        ],
+        "methodologicalLimits": "Año convencional respaldado también por Turismo Roma; ni la duración exacta del asedio ni el túnel literario se consideran probados. Audio F52 sin cotejar."
+      }
+    },
+    {
+      "id": "study-f52-saqueo-galo-roma-390ac",
+      "y": -390,
+      "t": "Saqueo galo de Roma (fecha tradicional)",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste historiográfico",
+      "d": "Tras la derrota romana del Alia, una fuerza gala ocupó Roma. El episodio se sitúa tradicionalmente en 390 a. C., aunque otras cronologías lo datan en 387–386 a. C. Las fuentes antiguas difieren sobre la recuperación de la ciudad y la historiografía discute la magnitud de la destrucción.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "390 a. C.",
+        "confirmedBy": {
+          "label": "Cambridge Ancient History · The recovery of Rome",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/recovery-of-rome/CD690959E80C08B3F1DF162DCDD10CFB"
+        },
+        "relatedTelarana": [
+          "f52-saqueo-galo",
+          "f52-alia",
+          "f52-polibio-saqueo",
+          "f52-camilo"
+        ],
+        "methodologicalLimits": "Fecha convencional, no certeza anual ni diaria; alternativa 387–386 a. C. indicada por Livius. No se dan por probados los episodios legendarios del rescate ni los gansos del Capitolio."
       }
     }
   ]

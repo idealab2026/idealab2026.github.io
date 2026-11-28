@@ -31,3 +31,9 @@ assert(f.nodes.find(n=>n.id==='f52-dictadura').note.includes('rituales'));
 assert(f.nodes.find(n=>n.id==='f52-proletarii').note.includes('privados de voto'));
 assert(h.items.some(e=>e.id==='study-f52-leyes-licinio-sextias-367ac'&&e.y===-367&&e.investigation.datePrecision==='año_ac'&&e.investigation.methodologicalLimits.includes('no cita literal')));
 assert.equal(tracker.analysisCoverage.signals.statements,f.nodes.flatMap(n=>n.podcastNotes).length);
+
+assert(audit.reviewedRanges.some(([a,b])=>a===50643&&b===61972));
+for(const id of ['f52-veyes','f52-conquista-veyes','f52-saqueo-galo','f52-polibio-saqueo','f52-plinio-porsena','f52-nombre-secreto-roma'])assert(ids.has(id));
+assert(f.nodes.find(n=>n.id==='f52-polibio-saqueo').note.includes('no narra'));
+assert(f.nodes.find(n=>n.id==='f52-nombre-secreto-roma').note.includes('no revela'));
+for(const [id,y] of [['study-f52-conquista-veyes-396ac',-396],['study-f52-saqueo-galo-roma-390ac',-390]]){const ev=h.items.find(x=>x.id===id);assert(ev&&ev.y===y&&ev.investigation.datePrecision==='año_ac'&&ev.investigation.relatedTelarana.every(id=>ids.has(id)));}
