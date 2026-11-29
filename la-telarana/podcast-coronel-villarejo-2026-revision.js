@@ -1210,3 +1210,518 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676]],"reviewedSegments":676,"textCoverage":16.3,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":676,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":44,"documentaryChecks":19,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados."};})();
+
+/* F01: tramo 4, segmentos [676,950), sin atribución audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==676)return;var additions=[
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1411,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1411s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Fecha de ingreso y relato autobiográfico: no se acredita el expediente profesional individual en este tramo.",
+      "transcriptSearch": "desde que ingresé en 1972",
+      "captionSegment": 677,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1426,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1426s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma una excedencia de diez años tras la llegada del PSOE. El retorno transcrito como 1983 en el segmento 760 exige aclaración cronológica y comprobación del audio.",
+      "transcriptSearch": "pedí la excedencia",
+      "captionSegment": 683,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_cronologica_pendiente"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1433,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1433s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma colaboración con Interior e inteligencia mientras estaba excedente. No aporta nombramientos, órdenes o documentación que permitan confirmarla.",
+      "transcriptSearch": "colaborando con el Ministerio del",
+      "captionSegment": 686,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-eta",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1445,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1445s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribuye a su actividad resultados antiterroristas en varios países sudamericanos; no se ha verificado esa atribución causal ni el alcance de su intervención.",
+      "transcriptSearch": "estructura que tenían en Brasil",
+      "captionSegment": 692,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1460,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1460s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato personal de una lesión durante su servicio; sin documentación clínica o profesional aportada. La expresión automática es incierta.",
+      "transcriptSearch": "tengo un tiro en el sedal",
+      "captionSegment": 700,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1526,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1526s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Explica sus actividades empresariales y regreso a la policía como defensa de su actuación; no es prueba de autorización oficial.",
+      "transcriptSearch": "independencia económica",
+      "captionSegment": 731,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1550,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1550s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La Sala de Apelación de la Audiencia Nacional redujo en septiembre de 2025 la condena por Iron, Land y Pintor de 19 a 13 años, absolviendo de falsedad documental y manteniendo delitos de descubrimiento y revelación de secretos. No se extrapola a todas las piezas ni se verifica firmeza posterior.",
+      "transcriptSearch": "condenas, que no son firmes",
+      "captionSegment": 743,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_procesal_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1556,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1556s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Manifestación defensiva del entrevistado. La absolución de determinados delitos no permite inferir una exoneración general de toda actividad privada.",
+      "transcriptSearch": "nunca, jamás utilicé mi condición",
+      "captionSegment": 746,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-corcuera",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1590,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1590s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El retorno se transcribe como 1983, pero Corcuera fue ministro entre 1988 y 1993. No se acredita el pacto referido; puede tratarse de lapsus, error ASR o acuerdo posterior.",
+      "transcriptSearch": "señor Corcuera, ministro del",
+      "captionSegment": 764,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_cronologica_pendiente"
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1622,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1622s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Caracteriza el sistema español como monopolístico; es una valoración institucional, no una descripción exhaustiva de todas las competencias de inteligencia.",
+      "transcriptSearch": "el CESID o el CNI",
+      "captionSegment": 779,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1634,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1634s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación sobre posibles reorganizaciones de inteligencia militar sin documento normativo concreto. No se registra como hecho consumado.",
+      "transcriptSearch": "quieren absorber",
+      "captionSegment": 785,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-rajoy",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1657,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1657s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El Real Decreto 1823/2011 adscribió el CNI al Ministerio de la Presidencia. Se confirma el cambio institucional, no la motivación personal que le atribuye el entrevistado.",
+      "transcriptSearch": "pasó además el CNI a",
+      "captionSegment": 795,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-robles",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1684,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1684s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El Real Decreto 355/2018 adscribió de nuevo el CNI al Ministerio de Defensa. No acredita por sí solo motivos particulares ni actuaciones individuales.",
+      "transcriptSearch": "A defensa.",
+      "captionSegment": 808,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1695,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1695s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma que Juan Carlos I decidía nombramientos de Defensa y del CNI. No aporta documentación que acredite una intervención informal decisiva; no confundir con las atribuciones legales.",
+      "transcriptSearch": "abdicó, hm el rey emérito",
+      "captionSegment": 813,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cataluna",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1779,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1779s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alega pagos a ministros extranjeros para declaraciones sobre Cataluña. El pasaje no aporta transferencias, contratos ni informes verificables. No se crea relación de soborno.",
+      "transcriptSearch": "Lituania y tal",
+      "captionSegment": 852,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cataluna",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1804,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1804s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado duda entre ambos países. En septiembre de 2013 el primer ministro letón Valdis Dombrovskis expresó apertura condicionada al reconocimiento de una Cataluña independiente, lo que provocó protesta diplomática española. No demuestra pagos ni que fuera el único país.",
+      "transcriptSearch": "Letonia o Lituania",
+      "captionSegment": 866,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-ciu",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1847,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1847s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribuye intermediación a una persona no identificada inequívocamente. No se infiere identidad, relación privada ni conducta ilícita de los detalles indirectos.",
+      "transcriptSearch": "de CiU, Convergencia y Unión",
+      "captionSegment": 883,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1862,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1862s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relata investigaciones patrimoniales y viajes. La causa judicial pública es contexto separado; no confirma la participación individual que relata ni los resultados de sus investigaciones.",
+      "transcriptSearch": "tema de los Pujol",
+      "captionSegment": 890,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1886,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1886s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La cifra y el préstamo alegados no se acreditan con contratos, registros bancarios o resolución judicial. Se distingue del juicio patrimonial de la familia, visto para sentencia el 14 de mayo de 2026.",
+      "transcriptSearch": "los Pujol habían blanqueado 2000",
+      "captionSegment": 901,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-santander",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1895,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1895s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha verificado el supuesto préstamo de 2.000 millones ni su uso. No se transforma la acusación sobre la entidad en relación probada.",
+      "transcriptSearch": "del Banco Santander",
+      "captionSegment": 905,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-prisa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1937,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1937s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han acreditado las supuestas adquisiciones de locales ni su financiación con el préstamo alegado.",
+      "transcriptSearch": "del grupo Prisa",
+      "captionSegment": 921,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-emilio-botin",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1960,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1960s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La causa fiscal de la familia Botín fue archivada el 22 de mayo de 2012 tras regularización. Las crónicas recogen unos 200 millones abonados, incluidos recargos según fuentes familiares; no acreditan el patrimonio exacto ni una multa del 10%.",
+      "transcriptSearch": "2.000 millones que encontraron",
+      "captionSegment": 934,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-emilio-botin",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 4",
+      "timeSec": 1969,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1969s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Distinguir regularización tributaria y multa: el pago citado por las fuentes se atribuye a impuestos y recargos, no a una sanción del 10% acreditada.",
+      "transcriptSearch": "multa del 10%",
+      "captionSegment": 938,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "discrepancia_documental"
+    }
+  },
+  {
+    "id": "cv26-corcuera",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · STC 126/2011, antecedente biográfico",
+      "timeSec": null,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13947",
+      "status": "fuente-externa",
+      "text": "Sitúa el mandato ministerial de Corcuera entre julio de 1988 y noviembre de 1993; no respalda un pacto ministerial en 1983.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · RD 1823/2011, 21 de diciembre",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19939",
+      "status": "fuente-externa",
+      "text": "Adscripción del CNI al Ministerio de la Presidencia.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · RD 355/2018, 6 de junio",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7575",
+      "status": "fuente-externa",
+      "text": "Adscripción del CNI al Ministerio de Defensa.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · apelación, 17-09-2025",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2025-09-17/villarejo-excomisario-rebaja-pena-carcel/",
+      "status": "fuente-externa",
+      "text": "Reducción de 19 a 13 años en tres piezas, absolución de falsedad y mantenimiento de los delitos de revelación de secretos; fecha de comunicación de la resolución.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cataluna",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · protesta diplomática, 13-09-2013",
+      "timeSec": null,
+      "source": "https://amp.rtve.es/noticias/20130913/margallo-cita-embajador-letonia-por-unas-declaraciones-a-favor-independencia-cataluna/746429.shtml",
+      "status": "fuente-externa",
+      "text": "Convocatoria del embajador letón tras declaraciones de su primer ministro; no acredita financiación ilícita.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cataluna",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "La Vanguardia · entrevista a Dombrovskis, 13-09-2013",
+      "timeSec": null,
+      "source": "https://www.lavanguardia.com/politica/20130913/54382402803/letonia-abre-puerta-reconocer-catalunya-independiente.html",
+      "status": "fuente-externa",
+      "text": "Declaraciones condicionadas sobre una hipotética independencia y reconocimiento. No constituyen reconocimiento efectivo.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-emilio-botin",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · archivo de causa fiscal, 22-05-2012",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20120522/audiencia-nacional-archiva-causa-contra-familia-botin-por-fraude-fiscal/530679.shtml",
+      "status": "fuente-externa",
+      "text": "Archivo de la causa tras regularización fiscal de la familia, no imposición judicial de una multa del 10%.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-emilio-botin",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Press · regularización fiscal, 22-05-2012",
+      "timeSec": null,
+      "source": "https://www.europapress.es/nacional/noticia-economia-legal-audiencia-nacional-archiva-causa-abierta-contra-familia-botin-cuentas-hsbc-20120522130631.html",
+      "status": "fuente-externa",
+      "text": "Refiere aproximadamente 200 millones abonados y declaraciones complementarias. Distinguir datos del auto y cifras de fuentes de la entidad.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · juicio visto para sentencia, 14-05-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260514/juicio-pujol-visto-sentencia/17069650.shtml",
+      "status": "fuente-externa",
+      "text": "Estado procesal comunicado en esa fecha. No acredita la acusación de préstamo y blanqueo de 2.000 millones.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-jordi-pujol",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Press · archivo individual, 11-05-2026",
+      "timeSec": null,
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-confirma-archivo-pujol-fiscalia-mantiene-peticion-penas-hijos-20260511150147.html",
+      "status": "fuente-externa",
+      "text": "Archivo para Jordi Pujol i Soley por falta de capacidad para defenderse; las peticiones fiscales contra sus hijos se mantuvieron en aquella sesión. No es pronunciamiento de fondo sobre las alegaciones del tramo.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950]],"reviewedSegments":950,"textCoverage":22.9,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":950,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":67,"documentaryChecks":29,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados."};})();

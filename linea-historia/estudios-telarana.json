@@ -6376,6 +6376,190 @@
         ],
         "methodologicalLimits": "Se fecha la comunicación pública del fallo, no una declaración de firmeza. Contexto externo; no acredita la veracidad de las acusaciones del entrevistado."
       }
+    },
+    {
+      "id": "study-f01-cni-presidencia-2011",
+      "y": 2011.9698630136986,
+      "t": "Adscripción del CNI al Ministerio de la Presidencia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Real Decreto 1823/2011 reorganizó los departamentos ministeriales y adscribió el CNI a Presidencia. El cambio está documentado normativamente.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2011-12-21",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 1823/2011",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19939"
+        },
+        "relatedTelarana": [
+          "cv26-cni",
+          "cv26-rajoy"
+        ],
+        "methodologicalLimits": "Fecha del real decreto. No acredita motivaciones personales ni supuesta interferencia."
+      }
+    },
+    {
+      "id": "study-f01-botin-archivo-2012",
+      "y": 2012.3879781420765,
+      "t": "Archivo de la causa fiscal de la familia Botín",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Audiencia Nacional acordó el archivo de la causa abierta por cuentas en Suiza tras la regularización fiscal de los familiares investigados. Se distingue de las acusaciones patrimoniales formuladas en F01.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2012-05-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · crónica judicial de 22-05-2012",
+          "url": "https://www.rtve.es/noticias/20120522/audiencia-nacional-archiva-causa-contra-familia-botin-por-fraude-fiscal/530679.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-emilio-botin"
+        ],
+        "methodologicalLimits": "No acredita el supuesto préstamo a los Pujol, la cifra patrimonial ni una multa del 10%."
+      }
+    },
+    {
+      "id": "study-f01-letonia-cataluna-2013",
+      "y": 2013.6986301369864,
+      "t": "Protesta española por declaraciones del primer ministro letón sobre Cataluña",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "España anunció la convocatoria del embajador letón después de que Valdis Dombrovskis expresara apertura condicionada al reconocimiento de una hipotética Cataluña independiente.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2013-09-13",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · 13-09-2013",
+          "url": "https://amp.rtve.es/noticias/20130913/margallo-cita-embajador-letonia-por-unas-declaraciones-a-favor-independencia-cataluna/746429.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-cataluna"
+        ],
+        "methodologicalLimits": "Fecha del anuncio; no es reconocimiento efectivo ni prueba de sobornos."
+      }
+    },
+    {
+      "id": "study-f01-cni-defensa-2018",
+      "y": 2018.427397260274,
+      "t": "Retorno del CNI a la adscripción al Ministerio de Defensa",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Real Decreto 355/2018 reorganizó los departamentos ministeriales y estableció que el CNI quedaba adscrito al Ministerio de Defensa.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2018-06-06",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 355/2018",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7575"
+        },
+        "relatedTelarana": [
+          "cv26-cni",
+          "cv26-robles"
+        ],
+        "methodologicalLimits": "Fecha del real decreto; no acredita motivaciones personales atribuidas en la entrevista."
+      }
+    },
+    {
+      "id": "study-f01-tandem-apelacion-2025",
+      "y": 2025.7095890410958,
+      "t": "Comunicación de la reducción de condena de Villarejo en tres piezas de Tándem",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Se comunicó que la Sala de Apelación de la Audiencia Nacional redujo de 19 a 13 años la condena en las piezas Iron, Land y Pintor tras absolverle de falsedad documental, manteniendo condenas por revelación de secretos.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2025-09-17",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · 17-09-2025",
+          "url": "https://efe.com/espana/2025-09-17/villarejo-excomisario-rebaja-pena-carcel/"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de comunicación, no necesariamente de la resolución. No acredita firmeza posterior ni afecta automáticamente a todas las piezas."
+      }
+    },
+    {
+      "id": "study-f01-pujol-visto-sentencia-2026",
+      "y": 2026.3643835616438,
+      "t": "Juicio de la familia Pujol visto para sentencia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "RTVE informó del cierre de la vista oral de la causa patrimonial de la familia Pujol el 14 de mayo de 2026. Se registra el estado procesal en esa fecha, no una condena ni un fallo posterior.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-05-14",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · 14-05-2026",
+          "url": "https://www.rtve.es/noticias/20260514/juicio-pujol-visto-sentencia/17069650.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-pujol",
+          "cv26-jordi-pujol"
+        ],
+        "methodologicalLimits": "No acredita el supuesto préstamo o blanqueo de 2.000 millones ni un pronunciamiento posterior."
+      }
     }
   ]
 }

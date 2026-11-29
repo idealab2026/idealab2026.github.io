@@ -29,8 +29,8 @@
       "primaryData": "podcast-coronel-villarejo-2026.js",
       "reviewOverlay": "podcast-coronel-villarejo-2026-revision.js",
       "sourceState": "fuente revisada y publicada, con alegaciones no acreditadas explicitadas",
-      "furtherWork": "Prioridad exclusiva F01: continuar en segmento 677 (base 1). 676/4146 revisados; sin cotejo audiovisual. Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados.",
-      "timelineVerifiedEventsCommitted": 10,
+      "furtherWork": "Prioridad exclusiva F01: continuar en segmento 951 (base 1). 950/4146 revisados; sin cotejo audiovisual. Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados.",
+      "timelineVerifiedEventsCommitted": 16,
       "timelineEventIds": [
         "study-v1-carrero-1973",
         "study-v1-23f-1981",
@@ -41,7 +41,13 @@
         "study-f01-kitchen-testifical-dolset-2026",
         "study-f01-ley-cni-2002",
         "study-f01-sanz-roldan-nombramiento-2009",
-        "study-f01-villarejo-absolucion-2021"
+        "study-f01-villarejo-absolucion-2021",
+        "study-f01-cni-presidencia-2011",
+        "study-f01-botin-archivo-2012",
+        "study-f01-letonia-cataluna-2013",
+        "study-f01-cni-defensa-2018",
+        "study-f01-tandem-apelacion-2025",
+        "study-f01-pujol-visto-sentencia-2026"
       ],
       "title": "Entrevista a José Manuel Villarejo",
       "reviewComplete": true,
@@ -64,21 +70,25 @@
           [
             426,
             676
+          ],
+          [
+            676,
+            950
           ]
         ],
-        "reviewedSegments": 676,
-        "textCoverage": 16.3,
+        "reviewedSegments": 950,
+        "textCoverage": 22.9,
         "lastReviewed": "2026-11-29",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 676,
+        "nextSegment": 950,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": true,
         "legacyEditorialPercent": 85,
-        "reviewedClaims": 44,
-        "documentaryChecks": 19,
-        "unresolved": "Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados."
+        "reviewedClaims": 67,
+        "documentaryChecks": 29,
+        "unresolved": "Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados."
       }
     },
     {
@@ -2087,8 +2097,8 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 204,
-    "fromReviewedSource": 42,
+    "committedVerifiedEvents": 210,
+    "fromReviewedSource": 48,
     "fromSourceInReview": 155,
     "publishedInPages": true,
     "eventsBySource": {
@@ -2102,7 +2112,13 @@
         "study-f01-kitchen-testifical-dolset-2026",
         "study-f01-ley-cni-2002",
         "study-f01-sanz-roldan-nombramiento-2009",
-        "study-f01-villarejo-absolucion-2021"
+        "study-f01-villarejo-absolucion-2021",
+        "study-f01-cni-presidencia-2011",
+        "study-f01-botin-archivo-2012",
+        "study-f01-letonia-cataluna-2013",
+        "study-f01-cni-defensa-2018",
+        "study-f01-tandem-apelacion-2025",
+        "study-f01-pujol-visto-sentencia-2026"
       ],
       "2": [
         "study-v2-ceuta-aviso-2026",
@@ -2587,9 +2603,9 @@
             "entities": 116,
             "relations": 136,
             "biographies": 0,
-            "statements": 44,
-            "independentChecks": 26,
-            "verifiedTimelineEvents": 10,
+            "statements": 67,
+            "independentChecks": 36,
+            "verifiedTimelineEvents": 16,
             "captionSegments": 4146,
             "expectedEntities": 12,
             "expectedStatements": 25
@@ -2604,7 +2620,7 @@
             "cronologia": 5,
             "qa": 5
           },
-          "nextAction": "Prioridad exclusiva F01: continuar en segmento 677 (base 1). 676/4146 revisados; sin cotejo audiovisual. Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados.",
+          "nextAction": "Prioridad exclusiva F01: continuar en segmento 951 (base 1). 950/4146 revisados; sin cotejo audiovisual. Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados.",
           "recoveryNote": {
             "date": "2026-11-27",
             "legacyTimeReferences": 116,
@@ -2630,21 +2646,25 @@
               [
                 426,
                 676
+              ],
+              [
+                676,
+                950
               ]
             ],
-            "reviewedSegments": 676,
-            "textCoverage": 16.3,
+            "reviewedSegments": 950,
+            "textCoverage": 22.9,
             "lastReviewed": "2026-11-29",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 676,
+            "nextSegment": 950,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
             "legacyEditorialClosure": true,
             "legacyEditorialPercent": 85,
-            "reviewedClaims": 44,
-            "documentaryChecks": 19,
-            "unresolved": "Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados."
+            "reviewedClaims": 67,
+            "documentaryChecks": 29,
+            "unresolved": "Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados."
           },
           "textAudit": {
             "sha256": "1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014",
@@ -2661,6 +2681,10 @@
               [
                 426,
                 676
+              ],
+              [
+                676,
+                950
               ]
             ],
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
