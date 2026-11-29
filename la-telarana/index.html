@@ -340,7 +340,7 @@ body.graph-expanded{overflow:hidden}
 .local-mini,.local-pager button{border:1px solid #526b81;background:#253748;color:#f0f5f9;font-size:.72rem;border-radius:8px;padding:7px 9px}
 .local-mini:hover,.local-pager button:not(:disabled):hover{border-color:#e3aa69}
 .local-pager button:disabled{opacity:.33;cursor:default}
-.local-scroll{border:1px solid #33495c;border-radius:11px;background:radial-gradient(circle at 50% 30%,#22354a,#14212f 85%);overflow:auto;max-height:440px;overscroll-behavior:contain;margin:10px 0}
+.local-scroll{border:1px solid #33495c;border-radius:11px;background:radial-gradient(circle at 50% 30%,#22354a,#14212f 85%);overflow-x:auto;overflow-y:hidden;height:auto;max-height:none;overscroll-behavior-x:contain;margin:10px 0}
 .local-svg{display:block;width:100%;height:auto;min-width:760px;user-select:none}
 .local-link{fill:none;stroke:#95bad2;stroke-width:2;opacity:.67}
 .local-link.verified{stroke:#79c9c0;stroke-width:3}
@@ -385,7 +385,7 @@ body.graph-expanded{overflow:hidden}
  max-width:calc(100vw - 30px);max-height:56vh;overflow:hidden;
  box-shadow:0 14px 38px #050b13b8;border-radius:12px
 }
-.graph-panel:fullscreen>.local-panel .local-scroll,.graph-panel.is-fullscreen>.local-panel .local-scroll{max-height:29vh}
+.graph-panel:fullscreen>.local-panel .local-scroll,.graph-panel:-webkit-full-screen>.local-panel .local-scroll,.graph-panel.is-fullscreen>.local-panel .local-scroll{max-height:29vh;overflow-y:auto;overscroll-behavior-y:contain}
 @media(max-width:1070px){.graph-stack>.graph-panel{height:530px;min-height:530px}}
 @media(max-width:600px){
  .graph-stack>.graph-panel{height:450px;min-height:450px}
