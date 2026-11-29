@@ -6685,6 +6685,186 @@
         ],
         "methodologicalLimits": "Fecha de resolución citada en prensa; auto íntegro no consultado directamente. No generalizar a otros procedimientos."
       }
+    },
+    {
+      "id": "study-f01-castor-concesion-2008",
+      "y": 2008.3715846994535,
+      "t": "Concesión de explotación del almacén Castor",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Real Decreto 855/2008 otorga la concesión a Escal UGS.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2008-05-16",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 855/2008",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-9760"
+        },
+        "relatedTelarana": [
+          "cv26-castor"
+        ],
+        "methodologicalLimits": "No acredita omisión dolosa de informes."
+      }
+    },
+    {
+      "id": "study-f01-castor-extincion-2014",
+      "y": 2014.7534246575342,
+      "t": "Extinción de la concesión de Castor",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Real Decreto-ley 13/2014 dispone la extinción y reconoce 1.350,729 millones de inversión neta a Escal UGS.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2014-10-03",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RDL 13/2014",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10059"
+        },
+        "relatedTelarana": [
+          "cv26-castor"
+        ],
+        "methodologicalLimits": "No es pago personal ni cuantificación de todos los costes."
+      }
+    },
+    {
+      "id": "study-f01-bancal-criterio-2017",
+      "y": 2017.2356164383561,
+      "t": "Controversia sobre la financiación de las primarias del PSOE",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Se comunica el criterio de aplicación de la ley de financiación de partidos a la precampaña de primarias.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2017-03-28",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · 28-03-2017",
+          "url": "https://elpais.com/politica/2017/03/28/actualidad/1490686282_840601.html"
+        },
+        "relatedTelarana": [
+          "cv26-psoe"
+        ],
+        "methodologicalLimits": "Crónica contemporánea; no acredita fraude."
+      }
+    },
+    {
+      "id": "study-f01-castor-stc-2017",
+      "y": 2017.9698630136986,
+      "t": "Sentencia constitucional sobre el decreto de Castor",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "STC 152/2017 anula varios preceptos económicos del Real Decreto-ley 13/2014.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2017-12-21",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · STC 152/2017",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-2018-614"
+        },
+        "relatedTelarana": [
+          "cv26-castor"
+        ],
+        "methodologicalLimits": "No equivale a condena penal."
+      }
+    },
+    {
+      "id": "study-f01-bancal-senado-2018",
+      "y": 2018.1835616438357,
+      "t": "Comparecencias de Bancal de Rosas en el Senado",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El presidente y el tesorero comparecen ante la comisión sobre financiación de partidos.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2018-03-09",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Senado · sesión 18",
+          "url": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/intervencionessenador/index.html?id1=10089&lang=va_ES&legis=12&tipo=715"
+        },
+        "relatedTelarana": [
+          "cv26-psoe"
+        ],
+        "methodologicalLimits": "Constancia de comparecencia, no declaración de culpabilidad."
+      }
+    },
+    {
+      "id": "study-f01-castor-rdl-2020",
+      "y": 2020.9918032786886,
+      "t": "Medidas para ejecutar la sentencia sobre la financiación de Castor",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RDL 39/2020 recoge la obligación de indemnizar a las entidades financiadoras por 1.350,729 millones reconocida por el Supremo.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2020-12-29",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RDL 39/2020",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-17267"
+        },
+        "relatedTelarana": [
+          "cv26-castor"
+        ],
+        "methodologicalLimits": "No sumar como segundo pago a Escal UGS."
+      }
     }
   ]
 }
