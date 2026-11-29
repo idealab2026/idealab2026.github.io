@@ -6865,6 +6865,196 @@
         ],
         "methodologicalLimits": "No sumar como segundo pago a Escal UGS."
       }
+    },
+    {
+      "id": "study-f01-de-egea-prision-2018",
+      "y": 2018.613698630137,
+      "t": "Comunicación del mantenimiento de prisión provisional de Villarejo",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Diego de Egea acordó mantener la medida cautelar de prisión provisional en Tándem.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2018-08-13",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · mantenimiento de prisión 13-08-2018",
+          "url": "https://www.rtve.es/noticias/20180813/juez-mantiene-prision-comisario-villarejo-pone-fianza-1-millon-a-su-socio-rafael-redondo/1778400.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-de-egea",
+          "cv26-villarejo",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de comunicación en prensa; no supone condena."
+      }
+    },
+    {
+      "id": "study-f01-de-egea-renovacion-2018",
+      "y": 2018.9424657534246,
+      "t": "Recomendación de renovación de Diego de Egea y anuncio de su renuncia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Sala de Gobierno de la Audiencia Nacional recomendó renovar su comisión de servicio; el mismo día se comunicó su decisión de no continuar.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2018-12-11",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Europa Press · recomendación de renovación 11-12-2018",
+          "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-recomienda-renovar-juez-caso-villarejo-cgpj-decidira-antes-dia-20-20181211121734.html"
+        },
+        "relatedTelarana": [
+          "cv26-de-egea",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Contrastado con Cadena SER; no acredita amenazas ni intervención del CNI."
+      }
+    },
+    {
+      "id": "study-f01-florentino-declaracion-2019",
+      "y": 2019.868493150685,
+      "t": "Declaración judicial de Florentino Pérez en Tándem",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La prensa que cita las actuaciones sitúa en esa fecha su declaración sobre sospechas de extorsión vinculadas a la publicación de grabaciones.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2019-11-14",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Público · crónica declaración 14-11-2019",
+          "url": "https://www.publico.es/politica/cloacas-interior-florentino-perez-director-cni-me-dijo-hiciera-caso-dosieres-villarejo-inventaba.html"
+        },
+        "relatedTelarana": [
+          "cv26-florentino",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Crónica posterior; sospechas no demostradas."
+      }
+    },
+    {
+      "id": "study-f01-medios-archivo-2020",
+      "y": 2020.0792349726776,
+      "t": "Archivo inicial de la pieza 19 de Tándem",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El instructor acordó el sobreseimiento de actuaciones relativas a responsables de Moncloa.com y El Confidencial y levantó la prohibición de publicar.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2020-01-30",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Europa Press · archivo pieza 19 30-01-2020",
+          "url": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html"
+        },
+        "relatedTelarana": [
+          "cv26-moncloa",
+          "cv26-confidencial",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Archivo inicial posteriormente recurrido; no se ha consultado el auto íntegro."
+      }
+    },
+    {
+      "id": "study-f01-medios-recurso-2020",
+      "y": 2020.1010928961748,
+      "t": "Comunicación del recurso de Anticorrupción contra el archivo de la pieza 19",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Fiscalía recurrió el archivo de la investigación sobre Moncloa.com.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2020-02-07",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Europa Press · recurso de Anticorrupción 07-02-2020",
+          "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-recurre-archivo-investigacion-moncloacom-extorsion-caso-villarejo-20200207130939.html"
+        },
+        "relatedTelarana": [
+          "cv26-fiscalia",
+          "cv26-moncloa",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de publicación; resolución final del recurso no localizada."
+      }
+    },
+    {
+      "id": "study-f01-villarejo-libertad-2021",
+      "y": 2021.1671232876713,
+      "t": "Puesta en libertad provisional de Villarejo",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El instructor acordó su salida de prisión provisional con medidas cautelares después de la solicitud de la Fiscalía.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-03-03",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · libertad provisional 03-03-2021",
+          "url": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-fiscalia",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "No equivale a absolución."
+      }
     }
   ]
 }
