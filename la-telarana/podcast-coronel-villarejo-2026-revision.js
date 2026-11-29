@@ -838,3 +838,375 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426]],"reviewedSegments":426,"textCoverage":10.3,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":426,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":28,"documentaryChecks":11,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación."};})();
+
+/* F01: tramo 3, segmentos [426,676), sin atribución audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==426)return;var additions=[
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 917,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=917s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración favorable de los profesionales del CNI; distingue institución y personas. No acredita actuaciones particulares.",
+      "transcriptSearch": "hablamos del CNI",
+      "captionSegment": 430,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 928,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=928s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alegación de interferencia judicial no acreditada. La ley establece sujeción al ordenamiento y control judicial previo para determinadas medidas; no prueba qué ocurrió en el caso concreto.",
+      "transcriptSearch": "decidía por encima de los magistrados",
+      "captionSegment": 437,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 968,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=968s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma colaboración con CESID desde los ochenta. La sucesión CESID-CNI consta en la historia institucional; no se ha verificado su colaboración individual.",
+      "transcriptSearch": "el CESID entonces",
+      "captionSegment": 459,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 991,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=991s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma haber recibido correos para su defensa de antiguos contactos. No se han inspeccionado los correos, metadatos ni prueba aportada al juicio.",
+      "transcriptSearch": "los correos que yo mantuve",
+      "captionSegment": 470,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 999,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=999s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Autodescripción del papel defensivo y relato de un receso judicial. Pendiente cotejar acta y contexto; no se deduce irregularidad.",
+      "transcriptSearch": "soy abogado, soy codefensor",
+      "captionSegment": 475,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1023,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1023s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Posible error ASR del apellido Villarejo. Se relata una supuesta aceptación por el fiscal de actividades de inteligencia; sin acta no se atribuye la cita al fiscal ni se confirma su contenido.",
+      "transcriptSearch": "Aceptamos que Viaje Hoy",
+      "captionSegment": 486,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "asr_y_relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1041,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1041s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El diálogo atribuye motivaciones personales al exdirector. Se diferencia su mandato documentado de motivaciones no demostradas. La absolución de Villarejo en enero de 2021 en otro procedimiento no prueba las alegaciones actuales.",
+      "transcriptSearch": "señor San Roldán",
+      "captionSegment": 494,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1085,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1085s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La detención del 3 de noviembre de 2017 coincide con el hito ya registrado; los viajes e interpretación no se han contrastado.",
+      "transcriptSearch": "noviembre de del 2017",
+      "captionSegment": 518,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1111,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1111s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación general sobre actividades ilícitas de servicios secretos sin identificación inequívoca ni evidencia. No se crea entidad operativa ni se presenta la alegación como hecho.",
+      "transcriptSearch": "hay una sección que",
+      "captionSegment": 531,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1158,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1158s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Menciones incompletas de posibles contactos; no se reconstruyen identidades privadas ni se corroboran supuestas filtraciones.",
+      "transcriptSearch": "la propia Esperanza",
+      "captionSegment": 555,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "identidad_y_relato_no_verificados"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1187,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1187s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación sobre personación de un partido: fecha concreta y modalidad procesal pendientes de documentación judicial.",
+      "transcriptSearch": "se personó Podemos",
+      "captionSegment": 568,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1242,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1242s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Opinión sobre protección de la institución y crítica a supuestos encubrimientos. No equivale a evidencia de conductas personales.",
+      "transcriptSearch": "monarquía, porque",
+      "captionSegment": 594,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1270,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1270s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alegación de coincidencia de cuentas, intermediarios y entidades bancarias del entorno Pujol y Juan Carlos I. No se han localizado documentos que acrediten dicha conexión; archivo de diligencias del rey emérito es contexto procesal separado.",
+      "transcriptSearch": "los mismos testaferros",
+      "captionSegment": 606,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cataluna",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1304,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1304s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato acerca de una intervención televisiva y posterior cierre de un programa no identificado inequívocamente; no se demuestra relación causal.",
+      "transcriptSearch": "cerraron ese programa",
+      "captionSegment": 622,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1341,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1341s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Discute una denominación política y expresa su concepción del patriotismo policial. No acredita posición orgánica en unidad concreta.",
+      "transcriptSearch": "brigada patriota",
+      "captionSegment": 644,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 3",
+      "timeSec": 1359,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=1359s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Comparación retórica con una frase atribuida a Séneca; formulación exacta pendiente de fuente clásica. No se genera vínculo histórico literal.",
+      "transcriptSearch": "Séneca a Nerón",
+      "captionSegment": 653,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "atribucion_textual_pendiente"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley 11/2002 reguladora del CNI",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20200318&tn=0",
+      "status": "fuente-externa",
+      "text": "La ley regula funciones, organización y controles del CNI; no acredita cumplimiento o incumplimiento concreto alegado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley Orgánica 2/2002 de control judicial previo",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8627",
+      "status": "fuente-externa",
+      "text": "Exige autorización del magistrado competente del Supremo para medidas que afecten a inviolabilidad del domicilio y secreto de las comunicaciones.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "CNI · historia institucional",
+      "timeSec": null,
+      "source": "https://www.cni.es/sobre-el-cni/nuestra-historia",
+      "status": "fuente-externa",
+      "text": "La historia oficial fecha en mayo de 2002 la sucesión del CESID por el CNI. No documenta colaboración individual alegada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Real Decreto 1091/2009",
+      "timeSec": null,
+      "source": "https://boe.es/buscar/doc.php?id=BOE-A-2009-11129",
+      "status": "fuente-externa",
+      "text": "Nombramiento de Félix Sanz Roldán como director del CNI por real decreto de 3 de julio de 2009.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Real Decreto 422/2019",
+      "timeSec": null,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-10030",
+      "status": "fuente-externa",
+      "text": "Cese de Félix Sanz Roldán como director del CNI por real decreto de 5 de julio de 2019.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · absolución comunicada el 25-01-2021",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20210125/villarejo-absuelto-su-primer-juicio-por-injurias-exjefe-del-cni/2069252.shtml",
+      "status": "fuente-externa",
+      "text": "Absolución en primera instancia en procedimiento de injurias y denuncia falsa vinculado al exdirector del CNI. No prueba las acusaciones de la entrevista.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Fiscalía General del Estado · memoria 2023, delitos económicos",
+      "timeSec": null,
+      "source": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html",
+      "status": "fuente-externa",
+      "text": "Contexto de diligencias y motivos de archivo sobre Juan Carlos I. No acredita la conexión con cuentas del entorno Pujol alegada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · archivo de diligencias, 02-03-2022",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20220302/fiscalia-archiva-investigacion-rey-juan-carlos/2300821.shtml",
+      "status": "fuente-externa",
+      "text": "Confirma fecha de comunicación de decretos de archivo; distinguir archivo procesal de verificación de todas las afirmaciones patrimoniales.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676]],"reviewedSegments":676,"textCoverage":16.3,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":676,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":44,"documentaryChecks":19,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados."};})();

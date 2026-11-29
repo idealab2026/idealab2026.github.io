@@ -6282,6 +6282,100 @@
         ],
         "methodologicalLimits": "Se documenta la comparecencia y su objeto mediante crónicas públicas, no la autenticidad de las grabaciones ni la veracidad de todos los testimonios. No consta acceso al acta completa."
       }
+    },
+    {
+      "id": "study-f01-ley-cni-2002",
+      "y": 2002.3424657534247,
+      "t": "Ley reguladora del Centro Nacional de Inteligencia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El 6 de mayo de 2002 se fechó la Ley 11/2002 reguladora del CNI, que sucedió al CESID. Su norma complementaria de control judicial previo estableció autorización judicial para determinadas medidas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2002-05-06",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 11/2002",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20200318&tn=0"
+        },
+        "relatedTelarana": [
+          "cv26-cesid",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "Fecha de la ley, no de su publicación. Contexto externo para entender la sucesión institucional; no acredita colaboraciones individuales."
+      }
+    },
+    {
+      "id": "study-f01-sanz-roldan-nombramiento-2009",
+      "y": 2009.5013698630137,
+      "t": "Nombramiento de Félix Sanz Roldán como director del CNI",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Real Decreto 1091/2009, de 3 de julio, nombró a Félix Sanz Roldán secretario de Estado director del Centro Nacional de Inteligencia. Su cese se formalizó por real decreto de 5 de julio de 2019.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2009-07-03",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 1091/2009",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-2009-11129"
+        },
+        "relatedTelarana": [
+          "cv26-sanz-roldan",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "Fecha del real decreto; contexto institucional externo. No confirma las acusaciones sobre actuaciones durante su mandato."
+      }
+    },
+    {
+      "id": "study-f01-villarejo-absolucion-2021",
+      "y": 2021.0657534246575,
+      "t": "Comunicación de la absolución de Villarejo en el procedimiento vinculado al CNI",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El 25 de enero de 2021 se difundió la absolución en primera instancia de José Manuel Villarejo en el procedimiento por injurias y denuncia falsa vinculado al exdirector del CNI. La resolución era recurrible en ese momento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-01-25",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · crónica judicial de 25 de enero de 2021",
+          "url": "https://www.rtve.es/noticias/20210125/villarejo-absuelto-su-primer-juicio-por-injurias-exjefe-del-cni/2069252.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-sanz-roldan",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "Se fecha la comunicación pública del fallo, no una declaración de firmeza. Contexto externo; no acredita la veracidad de las acusaciones del entrevistado."
+      }
     }
   ]
 }
