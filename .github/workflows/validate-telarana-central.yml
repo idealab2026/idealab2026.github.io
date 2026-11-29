@@ -1,0 +1,43 @@
+name: Validar catálogo central de La Telaraña
+on:
+  pull_request:
+    paths:
+      - 'la-telarana/source-catalog-public.js'
+      - 'la-telarana/progreso-fuentes.json'
+      - 'scripts/sync_telarana_public_percent.mjs'
+      - 'scripts/export-public-sources.mjs'
+      - 'scripts/select-central-catalog.mjs'
+      - 'scripts/test-export.mjs'
+      - 'scripts/test-select.mjs'
+      - '.github/workflows/validate-telarana-central.yml'
+      - '.github/workflows/pages.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconciliar productor y probar exportación y consumo
+        run: |
+          node scripts/sync_telarana_public_percent.mjs
+          node scripts/sync_telarana_public_percent.mjs --check
+          node scripts/test-export.mjs la-telarana/source-catalog-public.js
+          node scripts/test-select.mjs la-telarana/source-catalog-public.js
+      - name: Comprobar la distribución central real frente al productor publicado
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {choose} from './scripts/select-central-catalog.mjs';
+          const get = async url => {
+            const response = await fetch(url, {redirect:'error',signal:AbortSignal.timeout(10000)});
+            if (!response.ok) throw Error(`HTTP ${response.status}`);
+            return response.text();
+          };
+          const source = await get('https://idealab2026.github.io/la-telarana/source-catalog-public.js');
+          const result = await choose(source, get);
+          assert.equal(result.origin, 'central_verified');
+          console.log('Distribución real verificada:', result.sha256);
+          NODE
