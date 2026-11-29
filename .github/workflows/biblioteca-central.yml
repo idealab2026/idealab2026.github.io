@@ -1,0 +1,18 @@
+name: Validar índice central de Biblioteca
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validar selección, caída y origen HTTP real
+        env:
+          BIBLIOTECA_PUBLIC_PROBE: '1'
+        run: node --test scripts/test_central_infographics.cjs
