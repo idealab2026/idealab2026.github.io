@@ -37,3 +37,9 @@ for(const id of ['f52-veyes','f52-conquista-veyes','f52-saqueo-galo','f52-polibi
 assert(f.nodes.find(n=>n.id==='f52-polibio-saqueo').note.includes('no narra'));
 assert(f.nodes.find(n=>n.id==='f52-nombre-secreto-roma').note.includes('no revela'));
 for(const [id,y] of [['study-f52-conquista-veyes-396ac',-396],['study-f52-saqueo-galo-roma-390ac',-390]]){const ev=h.items.find(x=>x.id===id);assert(ev&&ev.y===y&&ev.investigation.datePrecision==='año_ac'&&ev.investigation.relatedTelarana.every(id=>ids.has(id)));}
+
+assert(audit.reviewedRanges.some(([a,b])=>a===61972&&b===72988));
+for(const id of ['f52-lectisternio','f52-nexum','f52-motin-sucro','f52-vestales','f52-fenstanton','f52-crucifixion-medicina'])assert(ids.has(id));
+assert(f.nodes.find(n=>n.id==='f52-crucifixion-romana').note.includes('no fue absoluta'));
+assert(f.nodes.find(n=>n.id==='f52-crucifixion-medicina').note.includes('No queda demostrada'));
+for(const [id,y] of [["study-f52-lectisternio-399ac",-399],["study-f52-motin-sucro-206ac",-206],["study-f52-fenstanton-divulgacion-2021",2021]]){const ev=h.items.find(x=>x.id===id);assert(ev&&ev.y===y&&ev.investigation.relatedTelarana.every(id=>ids.has(id)));}

@@ -8,7 +8,7 @@ window.IDEA_TELARANA_F52_REVIEW = {
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales."
+    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo."
   },
   "nodes": [
     {
@@ -1568,6 +1568,30 @@ window.IDEA_TELARANA_F52_REVIEW = {
           "transcriptCharOffset": 57927,
           "minuteVerified": false,
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Analogía anacrónica: Livio narra defensa de los deudores y acusación de aspirar a la monarquía, no una organización sindical moderna.",
+          "transcriptSearch": "inventor del sindicalismo",
+          "transcriptCharOffset": 66070,
+          "minuteVerified": false,
+          "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "El TXT afirma que la acusación fue fabricada. La tradición antigua registra la acusación y condena, pero no permite probar que fuera inventada.",
+          "transcriptSearch": "inventarse una trama",
+          "transcriptCharOffset": 66734,
+          "minuteVerified": false,
+          "audioVerified": false
         }
       ]
     },
@@ -1665,6 +1689,299 @@ window.IDEA_TELARANA_F52_REVIEW = {
           "text": "Se identifica la probable referencia por contraste externo, sin atribuir el nombre al hablante.",
           "transcriptSearch": "alguien que conoce el nombre de Roma",
           "transcriptCharOffset": 61619,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-lectisternio",
+      "name": "Lectisternio",
+      "kind": "Rito religioso",
+      "subtitle": "Banquete ritual de las divinidades",
+      "note": "Oxford Classical Dictionary remite a Livio V.13 para la primera celebración romana en 399 a. C. No implica identidad literal entre la imagen material y la deidad para todos los romanos.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549656532",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se confirma el carácter de banquete ritual y se matiza la interpretación de las imágenes.",
+          "transcriptSearch": "el lectisternio",
+          "transcriptCharOffset": 62148,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-pax-deorum",
+      "name": "Pax deorum",
+      "kind": "Concepto religioso",
+      "subtitle": "Relación favorable entre Roma y sus dioses",
+      "note": "El lectisternio se entiende en el contexto de la religión pública romana y los ritos de apaciguamiento; no se demuestra una explicación sobrenatural de fenómenos naturales.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549656532",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se registra el concepto religioso expresado en el texto, no una causalidad sobrenatural.",
+          "transcriptSearch": "mantener la paz con los dioses",
+          "transcriptCharOffset": 62328,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-nexum",
+      "name": "Nexum",
+      "kind": "Institución jurídica",
+      "subtitle": "Vinculación personal por deudas",
+      "note": "Arena distingue pérdida de autonomía personal y esclavitud convencional; la naturaleza del nexum y su funcionamiento son discutidos. La obligación no convertía sin más a todo deudor en esclavo propietario de otro.",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10068190/3/Arena%20Liberty%2C%20Nexus%2C%20and%20Economic%20Independence_submitted.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La servidumbre por deudas exige distinguir categorías jurídicas y procedimientos.",
+          "transcriptSearch": "figura que es el Nexum",
+          "transcriptCharOffset": 64563,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-lex-poetelia",
+      "name": "Lex Poetelia Papiria",
+      "kind": "Documento",
+      "subtitle": "Reforma de la vinculación por deudas",
+      "note": "Se sitúa convencionalmente en 326 a. C., con alternativa de 313. La abolición institucional del nexum no eliminó toda coerción por deudas ni toda dependencia económica.",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/01916599.2025.2584863",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-livio-manlio",
+      "name": "Tito Livio: Ab urbe condita VI",
+      "kind": "Fuente",
+      "subtitle": "Tradición sobre Marco Manlio",
+      "note": "El resumen 6.3 registra la asistencia a deudores y la condena por supuesta aspiración a la monarquía en 384 a. C. No constituye evidencia contemporánea de las motivaciones personales ni de fabricación de cargos.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-6-10/",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-escipion-africano",
+      "name": "Publio Cornelio Escipión Africano",
+      "kind": "Persona",
+      "subtitle": "Magistrado y comandante romano",
+      "note": "Polibio XI.25–30 transmite su intervención frente al motín de Sucro en 206 a. C. Los discursos literarios no se tratan como transcripciones exactas de lo pronunciado.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/11%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La transcripción identifica un motín relacionado con pagos en Hispania; se contrasta con Polibio.",
+          "transcriptSearch": "río Sucro",
+          "transcriptCharOffset": 68463,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-motin-sucro",
+      "name": "Motín de Sucro",
+      "kind": "Evento",
+      "subtitle": "206 a. C., Segunda Guerra Púnica",
+      "note": "La bibliografía académica fecha el motín contra Escipión en 206 a. C.; Polibio narra la crisis y la restauración de la disciplina. Evitar convertir los discursos y detalles literarios en prueba independiente.",
+      "source": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/caesar-and-the-mutiny-of-47-bc/6B99FEA31BA590DAAD97226F18974202",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La falta de pago aparece en la conversación; no se afirma que fuera la única causa de la protesta.",
+          "transcriptSearch": "no les pagan a la soldada",
+          "transcriptCharOffset": 68515,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-polibio-sucro",
+      "name": "Polibio: Historias XI.25–30",
+      "kind": "Fuente",
+      "subtitle": "Relato antiguo del motín",
+      "note": "Pasajes sobre la crisis de disciplina, las quejas y la respuesta de Escipión; la construcción literaria del discurso limita su empleo como cita literal histórica.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/11%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-poena-cullei",
+      "name": "Poena cullei",
+      "kind": "Institución jurídica",
+      "subtitle": "Pena romana vinculada al parricidio",
+      "note": "La literatura jurídica distingue la evolución de la pena y la regulación conservada en las Instituciones de Justiniano IV.18.6. No se presupone que una formulación tardía se aplicara sin cambios en toda la República.",
+      "source": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/lex-pompeia-and-the-poena-cullei/4FB368E1AB9743F2153743EAF15460BA",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Normalización de la expresión a poena cullei, pendiente de audio; distinguir la norma tardía de la práctica republicana.",
+          "transcriptSearch": "pena celei",
+          "transcriptCharOffset": 69735,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-instituciones-justiniano",
+      "name": "Instituciones de Justiniano IV.18.6",
+      "kind": "Documento",
+      "subtitle": "Testimonio jurídico de época justinianea",
+      "note": "El texto jurídico recoge la regulación del parricidio y la pena asociada; es evidencia normativa tardía, no registro de todas las condenas ejecutadas en épocas anteriores.",
+      "source": "https://www.ancienttexts.org/library/latinlibrary/justinian/institutes4.html",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-vestales",
+      "name": "Vírgenes vestales",
+      "kind": "Institución religiosa",
+      "subtitle": "Colegio sacerdotal de Vesta",
+      "note": "La síntesis de Cambridge indica ingreso entre seis y diez años y servicio mínimo de treinta. Plutarco diferencia formación, ejercicio y enseñanza. No todas ingresaban a los seis años ni terminaban exactamente a los treinta y seis.",
+      "source": "https://www.cambridge.org/core/books/cambridge-companion-to-the-roman-republic/women-in-the-roman-republic/ED42DDD4C5B9428A7019760DB6324658",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se confirma la duración y se corrige la generalización de la edad de ingreso y salida.",
+          "transcriptSearch": "servían durante 30 años",
+          "transcriptCharOffset": 70716,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-mola-salsa",
+      "name": "Mola salsa",
+      "kind": "Concepto religioso",
+      "subtitle": "Preparación ritual romana",
+      "note": "La bibliografía sobre mujeres en Roma identifica una preparación ritual de cereal y sal elaborada por las vestales, no simplemente ceniza.",
+      "source": "https://www.cambridge.org/core/books/cambridge-companion-to-the-roman-republic/women-in-the-roman-republic/ED42DDD4C5B9428A7019760DB6324658",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La transcripción la describe como ceniza; el contraste académico la identifica como preparación de espelta y sal.",
+          "transcriptSearch": "mola salsa",
+          "transcriptCharOffset": 70939,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-crucifixion-romana",
+      "name": "Crucifixión romana",
+      "kind": "Institución jurídica",
+      "subtitle": "Pena capital en el mundo romano",
+      "note": "Oxford Classical Dictionary señala su aplicación normal a personas esclavizadas y no ciudadanas, pero también a ciudadanos de condición inferior en época imperial. La inmunidad ciudadana no fue absoluta.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548754477",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La restricción categórica a no ciudadanos es excesiva.",
+          "transcriptSearch": "reservada a no ciudadanos romanos",
+          "transcriptCharOffset": 71381,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-fenstanton",
+      "name": "Fenstanton: evidencia osteoarqueológica de crucifixión",
+      "kind": "Hallazgo arqueológico",
+      "subtitle": "Excavación en 2017, divulgación en 2021",
+      "note": "Albion Archaeology y Cambridge anunciaron el hallazgo de evidencia de crucifixión en una necrópolis romana. No acredita la identidad del individuo ni permite establecer un recuento mundial definitivo de hallazgos.",
+      "source": "https://www.cam.ac.uk/stories/romancrucifixion",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se añade Fenstanton como contraste arqueológico externo; no se valida la cifra global del texto.",
+          "transcriptSearch": "tres restos de crucifixión",
+          "transcriptCharOffset": 71974,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-crucifixion-medicina",
+      "name": "Causas de muerte en la crucifixión",
+      "kind": "Estudio",
+      "subtitle": "Revisión médica de Maslen y Mitchell (2006)",
+      "note": "La revisión de literatura médica documenta hipótesis diferentes y limitaciones de las fuentes históricas y experimentales. No queda demostrada una causa universal de muerte por asfixia.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1420788/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 61972–72988, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se corrige la afirmación categórica de que toda muerte por crucifixión se debía a asfixia.",
+          "transcriptSearch": "morías asfixiado",
+          "transcriptCharOffset": 71863,
           "minuteVerified": false,
           "audioVerified": false
         }
@@ -2746,6 +3063,171 @@ window.IDEA_TELARANA_F52_REVIEW = {
       "type": "Contexto religioso",
       "note": "No se deduce una sociedad secreta organizada de un nombre ritual.",
       "source": "https://www.attalus.org/pliny/hn3a.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-0",
+      "a": "f52-lectisternio",
+      "b": "f52-pax-deorum",
+      "type": "Contexto religioso",
+      "note": "Rito colectivo de la religión romana.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549656532",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-1",
+      "a": "f52-lectisternio",
+      "b": "f52-livio-veyes-galos",
+      "type": "Testimonio literario",
+      "note": "Livio V.13 según Oxford; primera celebración tradicional.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549656532",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-2",
+      "a": "f52-nexum",
+      "b": "f44-esclavitud",
+      "type": "Distinción jurídica",
+      "note": "Dependencia por deuda no equivale automáticamente a esclavitud convencional.",
+      "source": "https://discovery.ucl.ac.uk/id/eprint/10068190/3/Arena%20Liberty%2C%20Nexus%2C%20and%20Economic%20Independence_submitted.pdf",
+      "claimStatus": "interpretacion_academica",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-3",
+      "a": "f52-nexum",
+      "b": "f52-manlio",
+      "type": "Contexto de la defensa de deudores",
+      "note": "Relato de Livio sobre la intervención de Manlio.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-6-10/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-4",
+      "a": "f52-lex-poetelia",
+      "b": "f52-nexum",
+      "type": "Reforma jurídica",
+      "note": "Abolición de la vinculación institucional, no toda coerción por deudas.",
+      "source": "https://www.tandfonline.com/doi/full/10.1080/01916599.2025.2584863",
+      "claimStatus": "interpretacion_academica",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-5",
+      "a": "f52-livio-manlio",
+      "b": "f52-manlio",
+      "type": "Testimonio literario",
+      "note": "La condena no prueba la veracidad ni la falsedad de los cargos.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-6-10/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-6",
+      "a": "f52-motin-sucro",
+      "b": "f52-escipion-africano",
+      "type": "Mando militar",
+      "note": "El episodio es atribuido a Escipión en 206 a. C.",
+      "source": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/caesar-and-the-mutiny-of-47-bc/6B99FEA31BA590DAAD97226F18974202",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-7",
+      "a": "f52-polibio-sucro",
+      "b": "f52-motin-sucro",
+      "type": "Relato histórico",
+      "note": "Fuente antigua, no transcripción contemporánea de discursos.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/11%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-8",
+      "a": "f52-poena-cullei",
+      "b": "f52-instituciones-justiniano",
+      "type": "Regulación tardía",
+      "note": "Texto legal conservado; no extrapolar a todas las épocas.",
+      "source": "https://www.ancienttexts.org/library/latinlibrary/justinian/institutes4.html",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-9",
+      "a": "f52-vestales",
+      "b": "f52-mola-salsa",
+      "type": "Función ritual",
+      "note": "Elaboración de preparación ritual de cereal y sal.",
+      "source": "https://www.cambridge.org/core/books/cambridge-companion-to-the-roman-republic/women-in-the-roman-republic/ED42DDD4C5B9428A7019760DB6324658",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-10",
+      "a": "f52-vestales",
+      "b": "f52-numa",
+      "type": "Tradición de fundación",
+      "note": "Plutarco vincula la institución a Numa, sin prueba contemporánea de su fundación.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Numa%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-11",
+      "a": "f52-crucifixion-romana",
+      "b": "f52-fenstanton",
+      "type": "Evidencia arqueológica",
+      "note": "Hallazgo divulgado por el equipo de excavación y Cambridge.",
+      "source": "https://www.cam.ac.uk/stories/romancrucifixion",
+      "claimStatus": "hecho_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-12",
+      "a": "f52-crucifixion-romana",
+      "b": "f52-crucifixion-medicina",
+      "type": "Contraste médico",
+      "note": "Múltiples hipótesis; no una causa universal demostrada.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1420788/",
+      "claimStatus": "interpretacion_academica",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-13",
+      "a": "f52-crucifixion-romana",
+      "b": "f44-esclavitud",
+      "type": "Contexto jurídico",
+      "note": "Aplicación habitual a esclavos y no ciudadanos, con excepciones.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/548754477",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo7-14",
+      "a": "f52-manlio",
+      "b": "f52-roca-tarpeya",
+      "type": "Condena según la tradición",
+      "note": "Relato de Livio sobre la condena de Manlio; no prueba su culpabilidad.",
+      "source": "https://www.livius.org/sources/content/livy/livy-periochae-6-10/",
       "claimStatus": "testimonio_textual_atribuido",
       "confidence": "documentado",
       "podcastNotes": []

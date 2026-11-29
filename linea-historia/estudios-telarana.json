@@ -5994,6 +5994,101 @@
         ],
         "methodologicalLimits": "Fecha convencional, no certeza anual ni diaria; alternativa 387–386 a. C. indicada por Livius. No se dan por probados los episodios legendarios del rescate ni los gansos del Capitolio."
       }
+    },
+    {
+      "id": "study-f52-lectisternio-399ac",
+      "y": -399,
+      "t": "Primer lectisternio romano según la tradición",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste historiográfico",
+      "d": "La tradición recogida por Tito Livio sitúa en 399 a. C. la primera celebración romana del lectisternio, un banquete ritual dedicado a varias divinidades en el marco de la religión pública.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "399 a. C.",
+        "confirmedBy": {
+          "label": "Oxford Classical Dictionary · lectisternium",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549656532"
+        },
+        "relatedTelarana": [
+          "f52-lectisternio",
+          "f52-pax-deorum",
+          "f52-livio-veyes-galos"
+        ],
+        "methodologicalLimits": "Fecha transmitida por Livio y recogida por la historiografía, no demostrada por un registro contemporáneo; no se verifica un fenómeno sobrenatural ni el audio."
+      }
+    },
+    {
+      "id": "study-f52-motin-sucro-206ac",
+      "y": -206,
+      "t": "Motín de Sucro contra Escipión",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste historiográfico",
+      "d": "En 206 a. C., durante la Segunda Guerra Púnica, parte de las tropas romanas destinadas en Hispania se amotinó contra el mando de Escipión. Polibio y Livio transmiten el episodio y el restablecimiento de la disciplina.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "206 a. C.",
+        "confirmedBy": {
+          "label": "Journal of Roman Studies · Caesar and the Mutiny of 47 B.C. (comparación con Sucro)",
+          "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/abs/caesar-and-the-mutiny-of-47-bc/6B99FEA31BA590DAAD97226F18974202"
+        },
+        "relatedTelarana": [
+          "f52-motin-sucro",
+          "f52-escipion-africano",
+          "f52-polibio-sucro"
+        ],
+        "methodologicalLimits": "Fecha historiográfica respaldada por fuentes antiguas; no se toman sus discursos ni detalles narrativos como registro contemporáneo. Audio sin cotejar."
+      }
+    },
+    {
+      "id": "study-f52-fenstanton-divulgacion-2021",
+      "y": 2021,
+      "t": "Divulgación de evidencia de crucifixión romana en Fenstanton",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · evidencia arqueológica",
+      "d": "En diciembre de 2021, Albion Archaeology y la Universidad de Cambridge divulgaron evidencia osteoarqueológica de crucifixión romana localizada en Fenstanton, a partir de una excavación realizada en 2017.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "GBR"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año",
+        "date": "2021",
+        "confirmedBy": {
+          "label": "University of Cambridge · Evidence of a Roman crucifixion found in Cambridgeshire",
+          "url": "https://www.cam.ac.uk/stories/romancrucifixion"
+        },
+        "relatedTelarana": [
+          "f52-fenstanton",
+          "f52-crucifixion-romana"
+        ],
+        "methodologicalLimits": "Se fecha la divulgación moderna, no la muerte del individuo. Es contexto externo para F52; no consta que el entrevistado mencionara este yacimiento por nombre."
+      }
     }
   ]
 }
