@@ -43,3 +43,9 @@ for(const id of ['f52-lectisternio','f52-nexum','f52-motin-sucro','f52-vestales'
 assert(f.nodes.find(n=>n.id==='f52-crucifixion-romana').note.includes('no fue absoluta'));
 assert(f.nodes.find(n=>n.id==='f52-crucifixion-medicina').note.includes('No queda demostrada'));
 for(const [id,y] of [["study-f52-lectisternio-399ac",-399],["study-f52-motin-sucro-206ac",-206],["study-f52-fenstanton-divulgacion-2021",2021]]){const ev=h.items.find(x=>x.id===id);assert(ev&&ev.y===y&&ev.investigation.relatedTelarana.every(id=>ids.has(id)));}
+
+assert(audit.reviewedRanges.some(([a,b])=>a===72988&&b===83870));
+for(const id of ['f52-cartago','f52-amilcar','f52-asdrubal-bello','f52-anibal','f52-sagunto','f52-empuries','f52-cannas'])assert(ids.has(id));
+assert(f.nodes.find(n=>n.id==='f52-sagunto').note.includes('219 a. C.'));
+assert(f.nodes.find(n=>n.id==='f52-cartago').note.includes('Túnez'));
+for(const [id,y] of [["study-f52-paz-lutacio-241ac",-241],["study-f52-asedio-sagunto-219ac",-219],["study-f52-desembarco-empuries-218ac",-218],["study-f52-cannas-216ac",-216]]){const ev=h.items.find(x=>x.id===id);assert(ev&&ev.y===y&&ev.investigation.relatedTelarana.every(id=>ids.has(id)));}

@@ -6089,6 +6089,136 @@
         ],
         "methodologicalLimits": "Se fecha la divulgación moderna, no la muerte del individuo. Es contexto externo para F52; no consta que el entrevistado mencionara este yacimiento por nombre."
       }
+    },
+    {
+      "id": "study-f52-paz-lutacio-241ac",
+      "y": -241,
+      "t": "Tratado de Lutacio: fin de la Primera Guerra Púnica",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste documental",
+      "d": "En 241 a. C., Roma y Cartago acordaron la paz que puso fin a la Primera Guerra Púnica. El acuerdo incluyó la evacuación cartaginesa de Sicilia y una indemnización económica.",
+      "g": [
+        "Europa",
+        "África"
+      ],
+      "p": [
+        "ITA",
+        "TUN"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "241 a. C.",
+        "confirmedBy": {
+          "label": "Wiley · First Punic War (264–241 BCE)",
+          "url": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507"
+        },
+        "relatedTelarana": [
+          "f52-paz-lutacio",
+          "f52-primera-punica",
+          "f52-cartago"
+        ],
+        "methodologicalLimits": "Se registra el tratado específico, no una copia del período general de la guerra. No se atribuye a la entrevista una cita exacta; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f52-asedio-sagunto-219ac",
+      "y": -219,
+      "t": "Asedio cartaginés de Sagunto",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste documental",
+      "d": "En 219 a. C., Aníbal sitió Sagunto, ciudad ibérica aliada de Roma. El episodio se considera uno de los desencadenantes de la Segunda Guerra Púnica, iniciada al año siguiente.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "219 a. C.",
+        "confirmedBy": {
+          "label": "Oxford Classical Dictionary · Saguntum",
+          "url": "https://academic.oup.com/edited-volume/61673/chapter-abstract/550497962"
+        },
+        "relatedTelarana": [
+          "f52-sagunto",
+          "f52-anibal",
+          "f52-segunda-punica"
+        ],
+        "methodologicalLimits": "Se distingue la cronología del asedio de la del inicio de la guerra. No se afirman detalles literarios ni cifras de bajas no comprobadas; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f52-desembarco-empuries-218ac",
+      "y": -218,
+      "t": "Llegada de tropas romanas a Empúries",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste documental",
+      "d": "En 218 a. C., el puerto de Emporion sirvió de entrada a las tropas romanas en la península ibérica durante la Segunda Guerra Púnica. La presencia militar precedió a la ciudad romana posterior.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "218 a. C.",
+        "confirmedBy": {
+          "label": "Museu d’Arqueologia de Catalunya · Empúries",
+          "url": "https://visitmuseum.gencat.cat/es/museo/museu-d-arqueologia-de-catalunya-empuries/recorrido/emporiae-de-campament-militar-a-ciutat-imperial"
+        },
+        "relatedTelarana": [
+          "f52-empuries",
+          "f52-escipion-cneo",
+          "f52-segunda-punica"
+        ],
+        "methodologicalLimits": "Fecha respaldada por el museo; no equivale a conquista inmediata de toda Hispania ni a fundación de la ciudad imperial. Audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f52-cannas-216ac",
+      "y": -216,
+      "t": "Batalla de Cannas",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F52 · contraste documental",
+      "d": "En 216 a. C., Aníbal obtuvo una victoria sobre las fuerzas romanas en Cannas, durante la Segunda Guerra Púnica. La derrota provocó una grave crisis militar y política para la República romana.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ITA"
+      ],
+      "investigation": {
+        "sourceOrder": 52,
+        "sourceTitle": "The Wild Project #342 - Iban Martín (Historiador) | Los Secretos más morbosos del Imperio Romano",
+        "sourceUrl": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+        "status": "hecho_documentado",
+        "datePrecision": "año_ac",
+        "date": "216 a. C.",
+        "confirmedBy": {
+          "label": "Dickinson College Commentaries · Hannibal chronology",
+          "url": "https://dcc.dickinson.edu/nepos-hannibal/chronology"
+        },
+        "relatedTelarana": [
+          "f52-cannas",
+          "f52-anibal",
+          "f52-segunda-punica"
+        ],
+        "methodologicalLimits": "Se conserva el año documentado y no se publican estimaciones de bajas como recuentos exactos. No se reconstruye el audio."
+      }
     }
   ]
 }

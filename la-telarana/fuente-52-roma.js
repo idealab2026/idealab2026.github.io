@@ -8,7 +8,7 @@ window.IDEA_TELARANA_F52_REVIEW = {
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo."
+    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo. Tramo 8 [72988,83870) leído con SHA-256 coincidente; 12 anclas textuales. Ocho contrastes temáticos con fuentes externas (Cambridge, Oxford, UNESCO, Wiley, Polibio, museo y cronología académica): Pirro, Cartago, primera guerra y paz, financiación naval, Amílcar/Asdrúbal, Sagunto, Empúries y cronología de Aníbal. Consulta de fichas/extractos, sin cotejo audiovisual ni prueba de cifras militares. Cuatro nuevos hitos específicos; no duplicar períodos generales ya existentes."
   },
   "nodes": [
     {
@@ -1986,6 +1986,352 @@ window.IDEA_TELARANA_F52_REVIEW = {
           "audioVerified": false
         }
       ]
+    },
+    {
+      "id": "f52-pirro",
+      "name": "Pirro de Epiro",
+      "kind": "Persona",
+      "subtitle": "Rey helenístico",
+      "note": "La intervención en Italia respondió al conflicto entre Tarento y Roma; la campaña siciliana contra Cartago fue posterior. No se presenta la guerra contra Cartago como causa inicial de su llegada a Italia.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/pyrrhus/65B53CFFF06DECD5AAFF25B3A082E8F0",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se corrige el topónimo y la secuencia política, sin atribuir un error inequívoco al hablante.",
+          "transcriptSearch": "Pirro rey de Piro",
+          "transcriptCharOffset": 73640,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-tarento",
+      "name": "Tarento",
+      "kind": "Lugar",
+      "subtitle": "Ciudad griega del sur de Italia",
+      "note": "La historiografía sitúa el conflicto con Roma y la petición de ayuda a Pirro en el contexto de la competencia regional entre las ciudades griegas.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/pyrrhus/65B53CFFF06DECD5AAFF25B3A082E8F0",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-cartago",
+      "name": "Cartago",
+      "kind": "Lugar",
+      "subtitle": "Ciudad púnica en el actual Túnez",
+      "note": "La UNESCO sitúa el yacimiento en el golfo de Túnez, no Argelia. Su historia incluye redes comerciales y dominio territorial; no se reduce a colonias puramente comerciales.",
+      "source": "https://whc.unesco.org/en/list/37/",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La localización geográfica queda corregida mediante UNESCO.",
+          "transcriptSearch": "Algeria no sé si es",
+          "transcriptCharOffset": 75002,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-primera-punica",
+      "name": "Primera Guerra Púnica",
+      "kind": "Evento",
+      "subtitle": "264–241 a. C.",
+      "note": "La crisis de Mesana en Sicilia desencadenó el conflicto entre Roma y Cartago. La paz obligó a Cartago a evacuar Sicilia y pagar una indemnización.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Contraste de la cronología y el contexto diplomático; no se infiere que existiera un plan expansivo único.",
+          "transcriptSearch": "un pequeño enfrentamiento en Sicilia",
+          "transcriptCharOffset": 75284,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-mesana",
+      "name": "Mesana",
+      "kind": "Lugar",
+      "subtitle": "Ciudad siciliana",
+      "note": "La disputa por la ayuda a Mesana fue el desencadenante inmediato según la bibliografía académica.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-flota-romana-punica",
+      "name": "Flota romana de la Primera Guerra Púnica",
+      "kind": "Institución",
+      "subtitle": "Expansión naval republicana",
+      "note": "Polibio I describe la expansión de la capacidad naval romana y la financiación privada de la última flota. No implica ausencia absoluta de actividad naval romana previa.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La financiación de la flota está documentada en el relato de Polibio; el alcance de la marina previa requiere cautela.",
+          "transcriptSearch": "que pongan dinero",
+          "transcriptCharOffset": 75970,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-paz-lutacio",
+      "name": "Tratado de Lutacio",
+      "kind": "Documento",
+      "subtitle": "Paz de 241 a. C.",
+      "note": "El tratado puso fin a la Primera Guerra Púnica, con retirada cartaginesa de Sicilia e indemnización; distinguir los términos iniciales de la ratificación posterior.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-guerra-mercenarios",
+      "name": "Guerra de los Mercenarios",
+      "kind": "Evento",
+      "subtitle": "Conflicto posterior a la Primera Guerra Púnica",
+      "note": "Polibio I relata las reclamaciones de paga y el conflicto en África; no se presenta la expansión posterior en Iberia como una consecuencia monocausal inevitable.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La disputa salarial está recogida en la tradición antigua; se distingue de una causalidad económica única.",
+          "transcriptSearch": "los mercenarios cuando acaba la guerra",
+          "transcriptCharOffset": 77635,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-amilcar",
+      "name": "Amílcar Barca",
+      "kind": "Persona",
+      "subtitle": "Padre de Aníbal",
+      "note": "La monografía de Cambridge distingue a Amílcar, padre de Aníbal, de Asdrúbal el Bello, su cuñado y sucesor en el mando ibérico.",
+      "source": "https://www.cambridge.org/core/books/abs/hannibal-and-scipio/hannibal-victorious-221216/15D117631BCC5315171B2DF5CCED1ABC",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La transcripción confunde o encadena nombres; el parentesco se corrige sin atribuir error al hablante.",
+          "transcriptSearch": "Astdrúval el padre",
+          "transcriptCharOffset": 77845,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-asdrubal-bello",
+      "name": "Asdrúbal el Bello",
+      "kind": "Persona",
+      "subtitle": "Cuñado y predecesor de Aníbal",
+      "note": "Sucede a Amílcar en el mando ibérico; no confundirlo con Asdrúbal Barca, hermano de Aníbal.",
+      "source": "https://www.cambridge.org/core/books/abs/hannibal-and-scipio/hannibal-victorious-221216/15D117631BCC5315171B2DF5CCED1ABC",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-anibal",
+      "name": "Aníbal Barca",
+      "kind": "Persona",
+      "subtitle": "Comandante cartaginés",
+      "note": "La cronología distingue Sagunto en 219 a. C., el inicio de la segunda guerra en 218 y las campañas posteriores. Polibio recoge el relato del juramento infantil, no un registro contemporáneo de ese juramento.",
+      "source": "https://dcc.dickinson.edu/nepos-hannibal/chronology",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se registra el testimonio tradicional del juramento, sin elevarlo a hecho directamente verificable.",
+          "transcriptSearch": "su padre le había hecho jurar odio eterno a Roma",
+          "transcriptCharOffset": 78271,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-sagunto",
+      "name": "Sagunto (Arse)",
+      "kind": "Lugar",
+      "subtitle": "Ciudad ibérica aliada de Roma",
+      "note": "Oxford fecha el asedio de Aníbal en 219 a. C. y lo identifica como catalizador de la guerra siguiente.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/550497962",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "La fecha del asedio es 219 a. C., no 218; el inicio de la Segunda Guerra Púnica se sitúa en 218.",
+          "transcriptSearch": "218 Tomas Sagunto",
+          "transcriptCharOffset": 78506,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-segunda-punica",
+      "name": "Segunda Guerra Púnica",
+      "kind": "Evento",
+      "subtitle": "218–201 a. C.",
+      "note": "La guerra siguió a la crisis de Sagunto; no se equiparan los años del asedio y de la declaración de guerra.",
+      "source": "https://dcc.dickinson.edu/nepos-hannibal/chronology",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-empuries",
+      "name": "Empúries (Emporion)",
+      "kind": "Lugar",
+      "subtitle": "Puerto aliado y entrada de Roma en Hispania",
+      "note": "El Museu d’Arqueologia de Catalunya documenta la llegada de tropas romanas en 218 a. C. y una segunda llegada en 210; no se confunden con la fundación posterior de la ciudad romana.",
+      "source": "https://visitmuseum.gencat.cat/es/museo/museu-d-arqueologia-de-catalunya-empuries/recorrido/emporiae-de-campament-militar-a-ciutat-imperial",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se confirma el año y el lugar; no se atribuye a los dos Escipiones idéntica fecha de desembarco sin matices.",
+          "transcriptSearch": "actual Ampurias",
+          "transcriptCharOffset": 81225,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-escipion-padre",
+      "name": "Publio Cornelio Escipión (padre del Africano)",
+      "kind": "Persona",
+      "subtitle": "Cónsul de 218 a. C.",
+      "note": "Polibio III distingue a Publio de su hermano Cneo y del posterior Africano; Publio envió a Cneo a Iberia y regresó hacia Italia.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se aclara la identidad y no se fusiona con el Africano.",
+          "transcriptSearch": "el padre Publio",
+          "transcriptCharOffset": 81037,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-escipion-cneo",
+      "name": "Cneo Cornelio Escipión Calvo",
+      "kind": "Persona",
+      "subtitle": "Comandante romano en Iberia",
+      "note": "Polibio III documenta su envío con fuerzas hacia Iberia en 218 a. C.; el museo de Empúries confirma la llegada romana.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-anibal-ojo",
+      "name": "Pérdida de visión de Aníbal",
+      "kind": "Evento",
+      "subtitle": "Primavera de 217 a. C. según Polibio",
+      "note": "Polibio III sitúa la pérdida de un ojo durante la travesía de marismas en Italia, después de los Alpes. La causa clínica exacta no es verificable.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se corrige la secuencia del relato: no sucedió necesariamente durante el paso alpino.",
+          "transcriptSearch": "pierde la visión de un ojo",
+          "transcriptCharOffset": 80707,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-cannas",
+      "name": "Batalla de Cannas",
+      "kind": "Evento",
+      "subtitle": "216 a. C.",
+      "note": "La cronología académica sitúa la derrota romana en 216. Las estimaciones de efectivos y bajas de fuentes antiguas no se tratan como medición exacta.",
+      "source": "https://dcc.dickinson.edu/nepos-hannibal/chronology",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · tramo TXT 72988–83870, sin cotejo audiovisual",
+          "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
+          "timeSec": null,
+          "status": "transcripcion_sin_cotejo_de_audio",
+          "text": "Se confirma la cronología y se evita validar las cifras redondas del diálogo.",
+          "transcriptSearch": "en Cannas",
+          "transcriptCharOffset": 81739,
+          "minuteVerified": false,
+          "audioVerified": false
+        }
+      ]
+    },
+    {
+      "id": "f52-polibio-punicas",
+      "name": "Polibio: Historias I y III",
+      "kind": "Fuente",
+      "subtitle": "Relato antiguo de las guerras púnicas",
+      "note": "Los libros I y III son fundamentales para la primera guerra y el inicio de la segunda. Son narraciones retrospectivas; no se presume independencia de todas sus fuentes.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "topic3d": "historia",
+      "podcastNotes": []
     }
   ],
   "edges": [
@@ -3228,6 +3574,237 @@ window.IDEA_TELARANA_F52_REVIEW = {
       "type": "Condena según la tradición",
       "note": "Relato de Livio sobre la condena de Manlio; no prueba su culpabilidad.",
       "source": "https://www.livius.org/sources/content/livy/livy-periochae-6-10/",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-0",
+      "a": "f52-pirro",
+      "b": "f52-tarento",
+      "type": "Intervención",
+      "note": "Conflicto de Tarento con Roma, anterior a la campaña siciliana.",
+      "source": "https://www.cambridge.org/core/books/abs/cambridge-ancient-history/pyrrhus/65B53CFFF06DECD5AAFF25B3A082E8F0",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-1",
+      "a": "f52-primera-punica",
+      "b": "f52-cartago",
+      "type": "Parte beligerante",
+      "note": "Cartago y Roma disputaron Sicilia.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-2",
+      "a": "f52-primera-punica",
+      "b": "f44-republica-romana",
+      "type": "Parte beligerante",
+      "note": "Conflicto entre las dos potencias.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-3",
+      "a": "f52-primera-punica",
+      "b": "f52-mesana",
+      "type": "Desencadenante",
+      "note": "Crisis diplomática de Mesana.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-4",
+      "a": "f52-primera-punica",
+      "b": "f52-flota-romana-punica",
+      "type": "Contexto naval",
+      "note": "Polibio I narra el esfuerzo de construcción y financiación.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-5",
+      "a": "f52-primera-punica",
+      "b": "f52-paz-lutacio",
+      "type": "Finalización",
+      "note": "Tratado de paz de 241.",
+      "source": "https://novel-coronavirus.onlinelibrary.wiley.com/doi/full/10.1002/9781118885154.dipl0507",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-6",
+      "a": "f52-guerra-mercenarios",
+      "b": "f52-cartago",
+      "type": "Conflicto posterior",
+      "note": "Relato de las reclamaciones de paga.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-7",
+      "a": "f52-amilcar",
+      "b": "f52-anibal",
+      "type": "Parentesco",
+      "note": "Padre e hijo según bibliografía histórica.",
+      "source": "https://www.cambridge.org/core/books/abs/hannibal-and-scipio/hannibal-victorious-221216/15D117631BCC5315171B2DF5CCED1ABC",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-8",
+      "a": "f52-amilcar",
+      "b": "f52-asdrubal-bello",
+      "type": "Sucesión de mando",
+      "note": "Asdrúbal sucedió a Amílcar en Iberia.",
+      "source": "https://www.cambridge.org/core/books/abs/hannibal-and-scipio/hannibal-victorious-221216/15D117631BCC5315171B2DF5CCED1ABC",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-9",
+      "a": "f52-asdrubal-bello",
+      "b": "f52-anibal",
+      "type": "Sucesión de mando",
+      "note": "Aníbal sucedió a su cuñado.",
+      "source": "https://www.cambridge.org/core/books/abs/hannibal-and-scipio/hannibal-victorious-221216/15D117631BCC5315171B2DF5CCED1ABC",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-10",
+      "a": "f52-anibal",
+      "b": "f52-sagunto",
+      "type": "Asedio",
+      "note": "Asedio fechado en 219.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/550497962",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-11",
+      "a": "f52-sagunto",
+      "b": "f52-segunda-punica",
+      "type": "Catalizador",
+      "note": "Distinguir asedio de inicio de la guerra.",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/550497962",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-12",
+      "a": "f52-anibal",
+      "b": "f52-segunda-punica",
+      "type": "Mando cartaginés",
+      "note": "Campañas de Aníbal.",
+      "source": "https://dcc.dickinson.edu/nepos-hannibal/chronology",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-13",
+      "a": "f52-segunda-punica",
+      "b": "f52-empuries",
+      "type": "Llegada romana",
+      "note": "218 a. C., documentado por el museo.",
+      "source": "https://visitmuseum.gencat.cat/es/museo/museu-d-arqueologia-de-catalunya-empuries/recorrido/emporiae-de-campament-militar-a-ciutat-imperial",
+      "claimStatus": "hecho_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-14",
+      "a": "f52-escipion-cneo",
+      "b": "f52-empuries",
+      "type": "Campaña ibérica",
+      "note": "Polibio y documentación patrimonial.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-15",
+      "a": "f52-escipion-padre",
+      "b": "f52-escipion-cneo",
+      "type": "Parentesco y mando",
+      "note": "Hermanos, con funciones distintas en 218.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-16",
+      "a": "f52-escipion-padre",
+      "b": "f52-escipion-africano",
+      "type": "Parentesco",
+      "note": "Padre del Africano, no la misma persona.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-17",
+      "a": "f52-anibal",
+      "b": "f52-anibal-ojo",
+      "type": "Relato biográfico",
+      "note": "Polibio sitúa la pérdida de visión en las marismas italianas.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-18",
+      "a": "f52-anibal",
+      "b": "f52-cannas",
+      "type": "Mando en batalla",
+      "note": "Victoria de 216 a. C.; no se validan bajas precisas.",
+      "source": "https://dcc.dickinson.edu/nepos-hannibal/chronology",
+      "claimStatus": "contexto_documentado",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-19",
+      "a": "f52-polibio-punicas",
+      "b": "f52-primera-punica",
+      "type": "Fuente antigua",
+      "note": "Libro I.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1%2A.html",
+      "claimStatus": "testimonio_textual_atribuido",
+      "confidence": "documentado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f52-tramo8-20",
+      "a": "f52-polibio-punicas",
+      "b": "f52-segunda-punica",
+      "type": "Fuente antigua",
+      "note": "Libro III.",
+      "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
       "claimStatus": "testimonio_textual_atribuido",
       "confidence": "documentado",
       "podcastNotes": []
