@@ -30,7 +30,6 @@ jobs:
           node scripts/sync_telarana_public_percent.mjs --check
           node scripts/test-export.mjs la-telarana/source-catalog-public.js
           node scripts/test-select.mjs la-telarana/source-catalog-public.js
-          node scripts/export-public-sources.mjs la-telarana/source-catalog-public.js la-telarana/source-catalog-public.json
       - name: Validar iconos de todos los proyectos y adaptación responsive
         run: node scripts/test_project_icons.mjs
       - name: Validar agregados y separación de cuentas
@@ -415,7 +414,6 @@ jobs:
           cp la-telarana/graph-3d.js dist/la-telarana/graph-3d.js
           cp la-telarana/local-relations-2d.js dist/la-telarana/local-relations-2d.js
           cp la-telarana/source-catalog-public.js dist/la-telarana/source-catalog-public.js
-          cp la-telarana/source-catalog-public.json dist/la-telarana/source-catalog-public.json
           node scripts/select-central-catalog.mjs dist/la-telarana/source-catalog-public.js dist/la-telarana/source-origin.json
           cp la-telarana/source-filter.js dist/la-telarana/source-filter.js
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
