@@ -6257,7 +6257,7 @@
       "t": "Declaración testifical de Pérez Dolset en el juicio Kitchen",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contraste de cronología judicial",
-      "d": "El 4 de mayo de 2026 Javier Pérez Dolset compareció como testigo en el juicio de Kitchen ante la Audiencia Nacional, después de que el tribunal admitiera la petición de la defensa de Villarejo el 7 de abril. Su declaración abordó, entre otras cuestiones, el origen de grabaciones aportadas al procedimiento.",
+      "d": "El 4 de mayo de 2026 Javier Pérez Dolset compareció como testigo en el juicio de Kitchen ante la Audiencia Nacional. Según la crónica de RTVE de esa jornada, relató cómo había accedido a archivos que incluían grabaciones y cómo los había aportado a organismos públicos.",
       "g": [
         "Europa"
       ],
@@ -6305,7 +6305,7 @@
         "datePrecision": "día",
         "confirmedBy": {
           "label": "BOE · Ley 11/2002",
-          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20200318&tn=0"
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-8628"
         },
         "relatedTelarana": [
           "cv26-cesid",
@@ -6320,7 +6320,7 @@
       "t": "Nombramiento de Félix Sanz Roldán como director del CNI",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "El Real Decreto 1091/2009, de 3 de julio, nombró a Félix Sanz Roldán secretario de Estado director del Centro Nacional de Inteligencia. Su cese se formalizó por real decreto de 5 de julio de 2019.",
+      "d": "El Real Decreto 1091/2009, de 3 de julio, nombró a Félix Sanz Roldán secretario de Estado director del Centro Nacional de Inteligencia. Su cese se formalizó por el Real Decreto 422/2019, de 5 de julio.",
       "g": [
         "Europa"
       ],
@@ -6336,13 +6336,13 @@
         "datePrecision": "día",
         "confirmedBy": {
           "label": "BOE · Real Decreto 1091/2009",
-          "url": "https://boe.es/buscar/doc.php?id=BOE-A-2009-11129"
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-11129"
         },
         "relatedTelarana": [
           "cv26-sanz-roldan",
           "cv26-cni"
         ],
-        "methodologicalLimits": "Fecha del real decreto; contexto institucional externo. No confirma las acusaciones sobre actuaciones durante su mandato."
+        "methodologicalLimits": "Fecha del real decreto de nombramiento; el cese consta en BOE-A-2019-10030. Contexto institucional externo; no confirma acusaciones sobre actuaciones durante su mandato."
       }
     },
     {
@@ -6351,7 +6351,7 @@
       "t": "Comunicación de la absolución de Villarejo en el procedimiento vinculado al CNI",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "El 25 de enero de 2021 se difundió la absolución en primera instancia de José Manuel Villarejo en el procedimiento por injurias y denuncia falsa vinculado al exdirector del CNI. La resolución era recurrible en ese momento.",
+      "d": "El 25 de enero de 2021 se difundió la absolución en primera instancia de José Manuel Villarejo en el procedimiento por calumnias y denuncia falsa vinculado al exdirector del CNI. La resolución se registra en su contexto procesal de esa fecha.",
       "g": [
         "Europa"
       ],
@@ -6444,7 +6444,7 @@
       "t": "Protesta española por declaraciones del primer ministro letón sobre Cataluña",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "España anunció la convocatoria del embajador letón después de que Valdis Dombrovskis expresara apertura condicionada al reconocimiento de una hipotética Cataluña independiente.",
+      "d": "El 13 de septiembre de 2013 se comunicó la convocatoria del embajador letón en España después de que el primer ministro de Letonia expresara apertura condicionada al reconocimiento de una hipotética Cataluña independiente.",
       "g": [
         "Europa"
       ],
@@ -6459,13 +6459,13 @@
         "date": "2013-09-13",
         "datePrecision": "día",
         "confirmedBy": {
-          "label": "RTVE · 13-09-2013",
-          "url": "https://amp.rtve.es/noticias/20130913/margallo-cita-embajador-letonia-por-unas-declaraciones-a-favor-independencia-cataluna/746429.shtml"
+          "label": "La Vanguardia / EFE · 13-09-2013",
+          "url": "https://www.lavanguardia.com/politica/20130913/54383451827/margallo-cita-embajador-letonia-palabras-dombrovskis-reconocer-catalunya.html"
         },
         "relatedTelarana": [
           "cv26-cataluna"
         ],
-        "methodologicalLimits": "Fecha del anuncio; no es reconocimiento efectivo ni prueba de sobornos."
+        "methodologicalLimits": "Fecha del anuncio de la convocatoria, no de su celebración. No es reconocimiento efectivo ni prueba de sobornos."
       }
     },
     {
@@ -6583,7 +6583,7 @@
         "datePrecision": "día",
         "confirmedBy": {
           "label": "BOE · Ley 77/1978; contexto del Ministerio de Igualdad",
-          "url": "https://boe.es/buscar/doc.php?id=BOE-A-1979-700&lang=es"
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-700"
         },
         "relatedTelarana": [
           "cv26-franco",
@@ -6692,7 +6692,7 @@
       "t": "Concesión de explotación del almacén Castor",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "Real Decreto 855/2008 otorga la concesión a Escal UGS.",
+      "d": "El Real Decreto 855/2008, fechado el 16 de mayo, concedió a Escal UGS la explotación del almacenamiento subterráneo de gas Castor por treinta años, con posibilidad de dos prórrogas de diez años.",
       "g": [
         "Europa"
       ],
@@ -6713,7 +6713,7 @@
         "relatedTelarana": [
           "cv26-castor"
         ],
-        "methodologicalLimits": "No acredita omisión dolosa de informes."
+        "methodologicalLimits": "La norma acredita la concesión y su plazo, no la omisión de informes, las motivaciones personales ni la legalidad de actos posteriores."
       }
     },
     {
@@ -6722,7 +6722,7 @@
       "t": "Extinción de la concesión de Castor",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "Real Decreto-ley 13/2014 dispone la extinción y reconoce 1.350,729 millones de inversión neta a Escal UGS.",
+      "d": "El Real Decreto-ley 13/2014, de 3 de octubre, dispuso la extinción de la concesión del almacén Castor y su administración por Enagás. Estableció para Escal UGS una compensación de 1.350,729 millones de euros por el valor neto de la inversión.",
       "g": [
         "Europa"
       ],
@@ -6743,7 +6743,7 @@
         "relatedTelarana": [
           "cv26-castor"
         ],
-        "methodologicalLimits": "No es pago personal ni cuantificación de todos los costes."
+        "methodologicalLimits": "Se registra la decisión normativa y su cuantía; no es una remuneración personal ni una estimación del coste total. La regulación económica fue objeto de revisión judicial posterior."
       }
     },
     {
@@ -6752,7 +6752,7 @@
       "t": "Controversia sobre la financiación de las primarias del PSOE",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "Se comunica el criterio de aplicación de la ley de financiación de partidos a la precampaña de primarias.",
+      "d": "El 28 de marzo de 2017, El País informó de la respuesta del Tribunal de Cuentas a una consulta del PSOE: la financiación de las campañas internas quedaba sujeta a la legislación de financiación de partidos desde el comienzo de las actividades de los aspirantes.",
       "g": [
         "Europa"
       ],
@@ -6773,7 +6773,7 @@
         "relatedTelarana": [
           "cv26-psoe"
         ],
-        "methodologicalLimits": "Crónica contemporánea; no acredita fraude."
+        "methodologicalLimits": "La fuente es una crónica que reproduce el criterio del órgano fiscalizador, no una resolución sancionadora ni una auditoría de las donaciones. No permite afirmar fraude."
       }
     },
     {
@@ -6782,7 +6782,7 @@
       "t": "Sentencia constitucional sobre el decreto de Castor",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "STC 152/2017 anula varios preceptos económicos del Real Decreto-ley 13/2014.",
+      "d": "La sentencia 152/2017 del Tribunal Constitucional, fechada el 21 de diciembre, declaró nulos varios preceptos del Real Decreto-ley 13/2014 relacionados con las consecuencias económicas de la extinción de la concesión de Castor.",
       "g": [
         "Europa"
       ],
@@ -6798,12 +6798,12 @@
         "datePrecision": "día",
         "confirmedBy": {
           "label": "BOE · STC 152/2017",
-          "url": "https://boe.es/buscar/doc.php?id=BOE-A-2018-614"
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-614"
         },
         "relatedTelarana": [
           "cv26-castor"
         ],
-        "methodologicalLimits": "No equivale a condena penal."
+        "methodologicalLimits": "La sentencia enjuicia la constitucionalidad de disposiciones legales concretas. No constituye una condena penal ni establece responsabilidad individual por la concesión."
       }
     },
     {
@@ -6812,7 +6812,7 @@
       "t": "Comparecencias de Bancal de Rosas en el Senado",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "El presidente y el tesorero comparecen ante la comisión sobre financiación de partidos.",
+      "d": "El registro de la sesión 18 de la comisión de investigación del Senado sobre financiación de partidos, celebrada el 9 de marzo de 2018, recoge las comparecencias del presidente y del tesorero de la asociación Bancal de Rosas, con referencia al Diario de Sesiones 240.",
       "g": [
         "Europa"
       ],
@@ -6833,7 +6833,7 @@
         "relatedTelarana": [
           "cv26-psoe"
         ],
-        "methodologicalLimits": "Constancia de comparecencia, no declaración de culpabilidad."
+        "methodologicalLimits": "La agenda y el registro parlamentario acreditan la celebración de las comparecencias. No prueban por sí solos las afirmaciones de los comparecientes ni la comisión de una infracción."
       }
     },
     {
@@ -6842,7 +6842,7 @@
       "t": "Medidas para ejecutar la sentencia sobre la financiación de Castor",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "El RDL 39/2020 recoge la obligación de indemnizar a las entidades financiadoras por 1.350,729 millones reconocida por el Supremo.",
+      "d": "El Real Decreto-ley 39/2020, de 29 de diciembre, dispuso medidas financieras para ejecutar la sentencia del Tribunal Supremo que reconoció a Santander, CaixaBank y Bankia el derecho a una indemnización estatal de 1.350,729 millones de euros por los fondos adelantados a Enagás.",
       "g": [
         "Europa"
       ],
@@ -6863,7 +6863,7 @@
         "relatedTelarana": [
           "cv26-castor"
         ],
-        "methodologicalLimits": "No sumar como segundo pago a Escal UGS."
+        "methodologicalLimits": "Se distingue la indemnización a las entidades financiadoras de la compensación anterior a Escal UGS. No deben sumarse como dos pagos a la concesionaria; la norma no prueba que una persona recibiera esa cuantía."
       }
     },
     {
@@ -6872,7 +6872,7 @@
       "t": "Comunicación del mantenimiento de prisión provisional de Villarejo",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "Diego de Egea acordó mantener la medida cautelar de prisión provisional en Tándem.",
+      "d": "RTVE informó el 13 de agosto de 2018 de que el magistrado instructor había acordado mantener en prisión provisional a José Manuel Villarejo dentro de Tándem, al resolver solicitudes relativas a las medidas cautelares de los investigados.",
       "g": [
         "Europa"
       ],
@@ -6895,7 +6895,7 @@
           "cv26-villarejo",
           "cv26-tandem"
         ],
-        "methodologicalLimits": "Fecha de comunicación en prensa; no supone condena."
+        "methodologicalLimits": "Fecha de comunicación de una decisión cautelar según prensa; no se ha cotejado aquí el auto íntegro. La prisión provisional no equivale a condena ni prueba las acusaciones."
       }
     },
     {
@@ -6904,7 +6904,7 @@
       "t": "Recomendación de renovación de Diego de Egea y anuncio de su renuncia",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "La Sala de Gobierno de la Audiencia Nacional recomendó renovar su comisión de servicio; el mismo día se comunicó su decisión de no continuar.",
+      "d": "El 11 de diciembre de 2018 se informó de la recomendación de la Sala de Gobierno de la Audiencia Nacional de renovar su comisión de servicio; posteriormente ese mismo día se publicó que no continuaría como magistrado de refuerzo.",
       "g": [
         "Europa"
       ],
@@ -6919,14 +6919,14 @@
         "date": "2018-12-11",
         "datePrecision": "día",
         "confirmedBy": {
-          "label": "Europa Press · recomendación de renovación 11-12-2018",
-          "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-recomienda-renovar-juez-caso-villarejo-cgpj-decidira-antes-dia-20-20181211121734.html"
+          "label": "Europa Press · anuncio de renuncia 11-12-2018",
+          "url": "https://www.europapress.es/nacional/noticia-juez-caso-villarejo-renunciara-plaza-magistrado-refuerzo-audiencia-nacional-20181211204733.html"
         },
         "relatedTelarana": [
           "cv26-de-egea",
           "cv26-tandem"
         ],
-        "methodologicalLimits": "Contrastado con Cadena SER; no acredita amenazas ni intervención del CNI."
+        "methodologicalLimits": "Dos noticias contemporáneas (Europa Press y Cadena SER) documentan la recomendación y el anuncio, no las motivaciones privadas ni una intervención del CNI."
       }
     },
     {
@@ -6935,7 +6935,7 @@
       "t": "Declaración judicial de Florentino Pérez en Tándem",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "La prensa que cita las actuaciones sitúa en esa fecha su declaración sobre sospechas de extorsión vinculadas a la publicación de grabaciones.",
+      "d": "Según una crónica posterior de Público que describe actuaciones de Tándem, Florentino Pérez declaró judicialmente el 14 de noviembre de 2019 en relación con grabaciones y sus sospechas sobre los hechos que se investigaban.",
       "g": [
         "Europa"
       ],
@@ -6957,7 +6957,7 @@
           "cv26-florentino",
           "cv26-tandem"
         ],
-        "methodologicalLimits": "Crónica posterior; sospechas no demostradas."
+        "methodologicalLimits": "Se documenta la fecha de la declaración según prensa, no el contenido como verdad probada. Sin acta judicial íntegra, no se puede acreditar una extorsión, la autenticidad de las grabaciones ni las motivaciones de terceros."
       }
     },
     {
@@ -6998,7 +6998,7 @@
       "t": "Comunicación del recurso de Anticorrupción contra el archivo de la pieza 19",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "La Fiscalía recurrió el archivo de la investigación sobre Moncloa.com.",
+      "d": "Europa Press comunicó el 7 de febrero de 2020 que la Fiscalía Anticorrupción había recurrido el sobreseimiento provisional de la investigación relativa a Moncloa.com en la pieza 19 de Tándem, cuestionando el cierre de la instrucción.",
       "g": [
         "Europa"
       ],
@@ -7021,7 +7021,7 @@
           "cv26-moncloa",
           "cv26-tandem"
         ],
-        "methodologicalLimits": "Fecha de publicación; resolución final del recurso no localizada."
+        "methodologicalLimits": "Se fecha la noticia sobre el recurso, no su resolución final. Las alegaciones de la Fiscalía son posiciones procesales; no constituyen una declaración judicial de culpabilidad."
       }
     },
     {
@@ -7030,7 +7030,7 @@
       "t": "Puesta en libertad provisional de Villarejo",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F01 · contexto documental",
-      "d": "El instructor acordó su salida de prisión provisional con medidas cautelares después de la solicitud de la Fiscalía.",
+      "d": "El 3 de marzo de 2021, RTVE informó de que el instructor de Tándem había acordado la puesta en libertad provisional de José Manuel Villarejo, a petición también de la Fiscalía, sujeta a medidas cautelares.",
       "g": [
         "Europa"
       ],
@@ -7053,7 +7053,7 @@
           "cv26-fiscalia",
           "cv26-tandem"
         ],
-        "methodologicalLimits": "No equivale a absolución."
+        "methodologicalLimits": "Se documenta el cambio de situación cautelar en esa fecha. La libertad provisional no supone absolución, archivo del procedimiento ni pronunciamiento definitivo sobre los hechos investigados."
       }
     }
   ]
