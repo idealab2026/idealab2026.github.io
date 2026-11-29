@@ -18,14 +18,20 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 12,
       "targetStatements": 25,
       "targetReferences": 9,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 5.3,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
-      "closed": true,
+      "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 7,
-      "originalUnavailable": false
+      "recordedStatements": 15,
+      "recordedChecks": 13,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 221,
+        "totalSegments": 4146,
+        "complete": false
+      }
     }
   },
   {

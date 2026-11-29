@@ -27,7 +27,7 @@ function scoreProgress(config,counts){
   qa:(config.closed?5:0)+(config.audioVerified?5:0)};
  if(config.originalUnavailable){for(const k of Object.keys(parts))if(parts[k]!==null)parts[k]=0;}
  const score=Math.round(Object.values(parts).reduce((a,b)=>a+(b||0),0));
- return {score,parts,textCoverage:text,textBasis:config.textBasis||null,anchorRecovery:config.anchorRecovery||null,nodes:n,edges:e,claims,references:refs,recordedChecks:checks,closed:config.closed,audioVerified:config.audioVerified,originalUnavailable:config.originalUnavailable};
+ return {score,parts,strictAudit:config.strictAudit||null,textCoverage:text,textBasis:config.textBasis||null,anchorRecovery:config.anchorRecovery||null,nodes:n,edges:e,claims,references:refs,recordedChecks:checks,closed:config.closed,audioVerified:config.audioVerified,originalUnavailable:config.originalUnavailable};
 }
 function sourceLink(value){
  var s=String(value||"").trim(),m=s.match(/^https?:\/\/([^/?#]+)([^#]*)/i);
@@ -183,8 +183,8 @@ function mount(opts){
    var titleLine=document.createElement("div");titleLine.className="source-filter-title-line";
    var title=document.createElement("strong");title.textContent=(source.order?"F"+String(source.order).padStart(2,"0")+" · ":"")+source.title;
    var percent=document.createElement("span");percent.className="source-filter-percent";
-   percent.textContent=source.progress?source.progress.score+" pts":source.percent===null?"Sin %":source.percent+" %";
-   percent.title=source.percentInherited?"Avance editorial heredado de F"+source.duplicateOf:"Puntos editoriales sobre 100; no mide cobertura real del audio";
+   percent.textContent=source.progress&&source.progress.strictAudit?source.progress.textCoverage+" % analizado":source.progress?source.progress.score+" pts":source.percent===null?"Sin %":source.percent+" %";
+   percent.title=source.progress&&source.progress.strictAudit?"Cobertura medida de segmentos revisados; cierre integral y audio separados":source.percentInherited?"Avance editorial heredado de F"+source.duplicateOf:"Puntos editoriales sobre 100; no mide cobertura real del audio";
    titleLine.appendChild(title);titleLine.appendChild(percent);
    var detail=document.createElement("small");
    detail.textContent=source.available?

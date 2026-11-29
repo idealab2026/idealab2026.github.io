@@ -6219,6 +6219,37 @@
         ],
         "methodologicalLimits": "Se conserva el año documentado y no se publican estimaciones de bajas como recuentos exactos. No se reconstruye el audio."
       }
+    },
+    {
+      "id": "study-f01-kitchen-vista-cerrada-2026",
+      "y": 2026.5698630136985,
+      "t": "Juicio de Kitchen queda visto para sentencia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contraste de cronología judicial",
+      "d": "El 28 de julio de 2026 concluyó la vista oral de Kitchen después de las últimas intervenciones de los acusados, entre ellos José Manuel Villarejo. El procedimiento quedó pendiente de sentencia en esa fecha.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-07-28",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · cierre del juicio Kitchen",
+          "url": "https://www.rtve.es/noticias/20260728/juicio-kitchen-visto-para-sentencia-tras-informe-defensor-exchofer-barcenas/17171234.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-kitchen",
+          "cv26-villarejo"
+        ],
+        "methodologicalLimits": "Se documenta el estado procesal a esa fecha, no una resolución de culpabilidad ni la fecha de grabación de la entrevista. No se infiere el estado procesal posterior."
+      }
     }
   ]
 }

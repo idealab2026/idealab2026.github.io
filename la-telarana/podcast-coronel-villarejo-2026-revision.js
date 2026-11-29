@@ -211,3 +211,333 @@ d.metadata.reviewedAt="2026-11-09";
 d.metadata.method="Revisión por bloques de la transcripción previamente extraída y de los registros de minuto existentes. Contrastes externos diferenciados de testimonio. Sin acceso a reproducción audiovisual en esta sesión.";
 d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescriptions:direct,contextualDescriptions:contextual,externalChecks:checks.length,allEntitiesHaveSource:d.nodes.every(function(n){return !!n.podcastNotes&&n.podcastNotes.some(function(x){return x.source})}),allEdgesHaveSource:d.edges.every(function(e){return !!e.podcastNotes&&e.podcastNotes.some(function(x){return x.source})})};
 })();
+/* F01: auditoría secuencial verificable, posterior al overlay histórico. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||d.metadata.strictAudit)return;var additions=[
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 2,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Montaje introductorio: contiene valoración política y alegaciones personales sin documentación aportada en el tramo. No se convierte en hecho ni se amplifica como vínculo probado.",
+      "transcriptSearch": "Pedro Sánchez.",
+      "captionSegment": 2,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 24,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=24s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Montaje inicial: alusión a supuestas grabaciones. No se aporta evidencia independiente en el pasaje; no se atribuyen actividades ilícitas a terceros como hechos.",
+      "transcriptSearch": "micrófonos dentro de",
+      "captionSegment": 13,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-carrero-trama",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 42,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=42s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Montaje introductorio: atribución categórica sin aportar evidencia en el fragmento; remitir al desarrollo posterior del episodio, sin establecer una responsabilidad.",
+      "transcriptSearch": "La CIA.",
+      "captionSegment": 26,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hipotesis_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-once-m",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 50,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=50s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Pregunta en el montaje, no declaración de responsabilidad; el fragmento no documenta intervención alguna.",
+      "transcriptSearch": "¿Francia y Marruecos estaban detrás?",
+      "captionSegment": 32,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "pregunta_no_prueba"
+    }
+  },
+  {
+    "id": "cv26-veintitres",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 57,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=57s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración retrospectiva sobre la monarquía; no acredita inferencias causales.",
+      "transcriptSearch": "del 23F y tal",
+      "captionSegment": 35,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-pedro-banos",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 80,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=80s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Presentación del espacio y del entrevistado. La atribución de voz se infiere del diálogo y no se ha cotejado con el audio.",
+      "transcriptSearch": "al canal del Coronel.",
+      "captionSegment": 45,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_de_entrevista"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 138,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=138s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Autodescripción del entrevistado y metáfora sobre su papel; no constituye prueba de una estructura de mando.",
+      "transcriptSearch": "sherpa que un alpinista",
+      "captionSegment": 73,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_autobiografico"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 174,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=174s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado indica que viene de ejercer la última palabra en Kitchen. RTVE confirma la intervención y el cierre de la vista el 28-07-2026; no se prueba la fecha exacta de grabación.",
+      "transcriptSearch": "la última palabra en en Kichen",
+      "captionSegment": 89,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_con_contexto_externo"
+    }
+  },
+  {
+    "id": "cv26-ferraz",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 238,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=238s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato sobre una presunta compraventa de archivos y una reunión. No se aporta contrato ni resolución acreditativa en el tramo.",
+      "transcriptSearch": "mis archivos,",
+      "captionSegment": 118,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 269,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=269s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado cifra en 14 TB el material incautado y denuncia falta de acceso. La detención de noviembre de 2017 está documentada; volumen, alcance y acceso concreto no acreditados por el pasaje.",
+      "transcriptSearch": "14 teras que se",
+      "captionSegment": 132,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 295,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=295s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alusión al derecho de defensa. El art. 118 LECrim reconoce el examen de actuaciones con antelación; ello no acredita por sí solo vulneración procesal en el caso concreto.",
+      "transcriptSearch": "ley de enjuiciamiento",
+      "captionSegment": 145,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-risto-mejide",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 341,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=341s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato del invitado sobre condiciones de una entrevista televisiva; no corroborado en esta revisión.",
+      "transcriptSearch": "para una entrevista y",
+      "captionSegment": 163,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-dolset",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 394,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=394s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Se alude a una cantidad económica supuestamente destinada a adquirir archivos. No se aporta evidencia de la transacción ni se da por probada responsabilidad de persona alguna.",
+      "transcriptSearch": "millones de euros en comprar",
+      "captionSegment": 190,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-ccn",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 421,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=421s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Identificación institucional en la conversación; las funciones oficiales del CCN son comprobables, sin inferir por ello la veracidad de las acusaciones sobre actuaciones concretas.",
+      "transcriptSearch": "Centro Criptológico Nacional.",
+      "captionSegment": 201,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_institucional"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos",
+      "timeSec": 431,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=431s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Discrepancia: el texto habla del 40% descifrado y de una orden de parar. RTVE recogió el 12-05-2026 un testimonio pericial de algo más del 60% descifrado; SER informó de cerca del 40% sin descifrar. Denominadores posiblemente distintos; no acredita una orden irregular.",
+      "transcriptSearch": "40% de esos teras desencriptados",
+      "captionSegment": 207,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "discrepancia_documental"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · cierre de la vista de Kitchen, 28-07-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260728/juicio-kitchen-visto-para-sentencia-tras-informe-defensor-exchofer-barcenas/17171234.shtml",
+      "status": "fuente-externa",
+      "text": "Consta el ejercicio de la última palabra y que la vista quedó pendiente de sentencia en esa fecha. No acredita la culpabilidad de los encausados.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · artículo 118 LECrim",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036&lang=es&p=20260410&tn=1",
+      "status": "fuente-externa",
+      "text": "Reconoce el derecho a examinar las actuaciones con antelación suficiente; no determina si se vulneró en Tándem.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · cronología Tándem",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2023-07-25/la-audiencia-encaja-la-primera-pieza-del-puzle-sobre-el-presunto-grupo-criminal-de-villarejo.html",
+      "status": "fuente-externa",
+      "text": "Fecha de inicio público de la operación: 3 de noviembre de 2017; no corrobora los 14 TB ni el acceso alegado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-ccn",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Centro Criptológico Nacional · funciones",
+      "timeSec": null,
+      "source": "https://www.ccn.cni.es/es/menu-ccn-es/funciones-del-ccn",
+      "status": "fuente-externa",
+      "text": "Fuente institucional para las funciones del CCN; no prueba decisiones individuales en el procedimiento.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · declaración pericial de 12-05-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260512/investigadores-del-caso-kitchen-solo-lograron-desencriptar-60-archivos-incautados-a-villarejo/17065453.shtml",
+      "status": "fuente-externa",
+      "text": "La noticia recoge un testimonio que cifra el descifrado por encima del 60% del material cifrado. No es acceso al acta completa ni prueba de ocultación.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Cadena SER · periciales de Kitchen",
+      "timeSec": null,
+      "source": "https://cadenaser.com/nacional/2026/05/12/los-peritos-revelan-en-el-juicio-de-la-kitchen-que-el-40-de-los-archivos-de-villarejo-quedaron-sin-descifrar-cadena-ser/",
+      "status": "fuente-externa",
+      "text": "La crónica señala cerca del 40% sin descifrar y menciona un volumen distinto de datos; no permite identificar sin más el mismo denominador.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221]],"reviewedSegments":221,"textCoverage":5.3,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":221,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":15,"documentaryChecks":6,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados."};})();
