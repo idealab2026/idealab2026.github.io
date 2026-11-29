@@ -6250,6 +6250,38 @@
         ],
         "methodologicalLimits": "Se documenta el estado procesal a esa fecha, no una resolución de culpabilidad ni la fecha de grabación de la entrevista. No se infiere el estado procesal posterior."
       }
+    },
+    {
+      "id": "study-f01-kitchen-testifical-dolset-2026",
+      "y": 2026.33698630137,
+      "t": "Declaración testifical de Pérez Dolset en el juicio Kitchen",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contraste de cronología judicial",
+      "d": "El 4 de mayo de 2026 Javier Pérez Dolset compareció como testigo en el juicio de Kitchen ante la Audiencia Nacional, después de que el tribunal admitiera la petición de la defensa de Villarejo el 7 de abril. Su declaración abordó, entre otras cuestiones, el origen de grabaciones aportadas al procedimiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-05-04",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · crónica de la declaración testifical",
+          "url": "https://www.rtve.es/noticias/20260504/directo-exdirector-del-cni-sanz-roldan-exdao-perez-dolset-protagonizan-quinta-semana-del-juicio-del-caso-kitchen/17051967.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-dolset",
+          "cv26-kitchen",
+          "cv26-audios-medios"
+        ],
+        "methodologicalLimits": "Se documenta la comparecencia y su objeto mediante crónicas públicas, no la autenticidad de las grabaciones ni la veracidad de todos los testimonios. No consta acceso al acta completa."
+      }
     }
   ]
 }

@@ -541,3 +541,300 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221]],"reviewedSegments":221,"textCoverage":5.3,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":221,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":15,"documentaryChecks":6,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados."};})();
+
+/* F01: tramo 2, segmentos [221,426), sin atribución audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==221)return;var additions=[
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 465,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=465s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Se atribuye a una persona nombrada de forma no inequívoca en los subtítulos capacidad de seleccionar información para el instructor. No se resuelve su identidad ni se confirma la actuación alegada.",
+      "transcriptSearch": "señor San Román",
+      "captionSegment": 222,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 485,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=485s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El texto alude a material no descifrado potencialmente útil para la defensa. No se ha inspeccionado el archivo ni acreditado su contenido; el denominador del porcentaje tampoco está verificado.",
+      "transcriptSearch": "ese 60%",
+      "captionSegment": 230,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-dolset",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 512,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=512s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El contexto posterior y las crónicas apuntan a Pérez Dolset, pero la transcripción automática ofrece variantes. Se documenta su condición de testigo y aportación de audios, no una instrucción paralela ni eliminación de piezas.",
+      "transcriptSearch": "este señor, Torcel",
+      "captionSegment": 242,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 540,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=540s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado afirma haber presentado una denuncia en 2025. No se ha localizado el escrito ni resolución concreta; se deja pendiente su comprobación.",
+      "transcriptSearch": "en el 2025",
+      "captionSegment": 254,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 555,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=555s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Las cantidades de piezas y juicios son declaraciones del invitado sin inventario procesal comprobado. No se equiparan piezas, procedimientos y vistas pendientes.",
+      "transcriptSearch": "35 juicios",
+      "captionSegment": 260,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 578,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=578s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El diálogo distingue críticas individuales de la institución. Las acusaciones personales posteriores no se presentan como condenas ni hechos probados.",
+      "transcriptSearch": "no se habla de instituciones",
+      "captionSegment": 271,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 605,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=605s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Anécdota atribuida a una conversación con un fiscal no identificado con seguridad en el tramo. No consta prueba independiente.",
+      "transcriptSearch": "hasta el 2050",
+      "captionSegment": 286,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-dolset",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 671,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=671s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La petición de la defensa de Villarejo y su admisión el 7 de abril se confirman mediante Europa Press y RTVE; su declaración tuvo lugar el 4 de mayo. Esto no confirma las alegaciones sobre la compra u origen ilícito de archivos.",
+      "transcriptSearch": "declare como testigo",
+      "captionSegment": 315,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_procesal_contrastado"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 684,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=684s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Referencia al cierre de la vista, ya registrado en el primer tramo; no duplicar el hito ni inferir el fallo posterior.",
+      "transcriptSearch": "visto para sentencia",
+      "captionSegment": 322,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_procesal_contrastado"
+    }
+  },
+  {
+    "id": "cv26-plus-ultra",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 717,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=717s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alegación sobre mediación de un juez, formulada de modo indirecto. No se aporta documento ni se corrobora; no se crea vínculo de actuación ilícita.",
+      "transcriptSearch": "ha mediado con Plus Ultra",
+      "captionSegment": 335,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-audiencia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 751,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=751s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado describe sus objeciones sobre custodia y presentación de denuncia. La atribución de responsabilidades concretas y el itinerario procesal referido requieren resolución o escrito.",
+      "transcriptSearch": "juzgado central número 6",
+      "captionSegment": 351,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-audios-medios",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 838,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=838s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El discurso cuestiona autenticidad y procedencia de las grabaciones. El art. 11.1 LOPJ excluye pruebas obtenidas vulnerando derechos fundamentales; no basta el cuestionamiento de una parte para demostrar que concurre esa causa.",
+      "transcriptSearch": "la cadena de custodia",
+      "captionSegment": 393,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 2",
+      "timeSec": 871,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=871s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Se alegan posiciones fiscales incompatibles en procedimientos distintos. La admisión de una testifical y la aportación de grabaciones no prueban una actuación ilícita de la Fiscalía ni determinan por sí solas su valor probatorio.",
+      "transcriptSearch": "ha admitido este fiscal",
+      "captionSegment": 409,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-dolset",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Press · admisión de testifical, 07-04-2026",
+      "timeSec": null,
+      "source": "https://www.europapress.es/nacional/noticia-tribunal-juicio-kitchen-acepta-declaracion-testigo-perez-dolset-imputado-caso-leire-diez-20260407162624.html",
+      "status": "fuente-externa",
+      "text": "El tribunal aceptó la testifical solicitada por la defensa; la noticia identifica tres audios aportados al procedimiento.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-dolset",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · declaración en Kitchen, 04-05-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260504/directo-exdirector-del-cni-sanz-roldan-exdao-perez-dolset-protagonizan-quinta-semana-del-juicio-del-caso-kitchen/17051967.shtml",
+      "status": "fuente-externa",
+      "text": "La crónica confirma su declaración y recoge su versión sobre recepción de archivos. Es testimonio atribuido, no verificación técnica del origen ni de una compra.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · cuestiones previas, 07-04-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260407/juicio-kitchen-a-cupula-interior-rajoy-prosigue-con-mas-cuestiones-previas/17011857.shtml",
+      "status": "fuente-externa",
+      "text": "El tribunal aceptó la declaración de Pérez Dolset y adoptó decisiones sobre otros audios. Son decisiones procesales concretas, no una validación general de toda grabación.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-audios-medios",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley Orgánica del Poder Judicial, art. 11.1",
+      "timeSec": null,
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1985-12666",
+      "status": "fuente-externa",
+      "text": "La norma dispone la ineficacia de pruebas obtenidas vulnerando derechos fundamentales. No permite concluir, sin examen judicial, que las grabaciones del caso estén afectadas.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Cadena SER · periciales de Kitchen, 12-05-2026",
+      "timeSec": null,
+      "source": "https://cadenaser.com/nacional/2026/05/12/los-peritos-revelan-en-el-juicio-de-la-kitchen-que-el-40-de-los-archivos-de-villarejo-quedaron-sin-descifrar-cadena-ser/",
+      "status": "fuente-externa",
+      "text": "La crónica de las periciales señala cerca del 40% sin descifrar; se conserva el contraste previo sin incrementar otra vez el contador por esta URL ya registrada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · declaración de Villarejo, 09-06-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260609/villarejo-vuelve-a-declarar-juicio-del-caso-kitchen-tras-conocerse-encuentros-con-leire-diez/17106807.shtml",
+      "status": "fuente-externa",
+      "text": "La crónica documenta que el acusado formuló alegaciones sobre la procedencia de audios. No confirma el contenido de esas acusaciones.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426]],"reviewedSegments":426,"textCoverage":10.3,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":426,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":28,"documentaryChecks":11,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación."};})();
