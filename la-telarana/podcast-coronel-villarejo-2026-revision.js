@@ -2165,3 +2165,576 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224]],"reviewedSegments":1224,"textCoverage":29.5,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":1224,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":87,"documentaryChecks":37,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas."};})();
+
+/* F01: tramo 6, segmentos [1224,1498), sin cotejo audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==1224)return;var additions=[
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2599,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2599s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Reitera la denuncia por la conversación de 2014; contexto judicial ya registrado en tramo 5. No extender el archivo a otras actuaciones.",
+      "transcriptSearch": "a mí ya me había denunciado Pedro",
+      "captionSegment": 1224,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2613,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2613s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La actuación policial preliminar no exige siempre autorización judicial, pero queda sujeta a competencia y garantías; la afectación de derechos exige las autorizaciones legales.",
+      "transcriptSearch": "una investigación que en este caso",
+      "captionSegment": 1230,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2622,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2622s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Porcentaje sin estadística ni denominador identificados.",
+      "transcriptSearch": "El 90% de las actuaciones policiales",
+      "captionSegment": 1235,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2639,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2639s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Presenta la operación como inteligencia legítima. La Fiscalía sostiene una finalidad distinta; la vista finalizó en julio de 2026. No equivale a fallo judicial ni se resuelve por la etiqueta inteligencia.",
+      "transcriptSearch": "Kitchen, que es una operación",
+      "captionSegment": 1243,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_contestado"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2661,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2661s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La acusación particular familiar solicitó 1,2 millones según la crónica de abril de 2026, no una indemnización concedida.",
+      "transcriptSearch": "medio de indemnización",
+      "captionSegment": 1254,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_parcialmente_contrastada"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2666,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2666s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "RTVE documentó un máximo de 48 millones en cuentas suizas; no verifica la resta de 30 millones ni su destino.",
+      "transcriptSearch": "se llevó 50 y tantos millones",
+      "captionSegment": 1256,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_parcialmente_contrastada"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2681,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2681s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato sobre nivel de vida y efectivo; no se ha cotejado declaración íntegra ni movimientos financieros.",
+      "transcriptSearch": "el tren",
+      "captionSegment": 1263,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-udef",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2714,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2714s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El año de este pasaje resulta ambiguo respecto de 2024; no se corrige automáticamente ni se autentica el informe mencionado.",
+      "transcriptSearch": "Entonces en el 2015 vienen la UDEF",
+      "captionSegment": 1276,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "transcripcion_ambigua"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2735,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2735s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha identificado con certeza el periodista ni el informe original; no se crea vínculo personal especulativo.",
+      "transcriptSearch": "lo aportan y se lo enseñan",
+      "captionSegment": 1285,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2782,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2782s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Juicios de valor y acusaciones personales no acreditadas; se excluyen detalles íntimos y no se convierten en hechos ni relaciones ilícitas.",
+      "transcriptSearch": "hablo de que es un sujeto",
+      "captionSegment": 1306,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2825,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2825s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Bancal de Rosas recaudó fondos para la candidatura en 2017; hubo controversia y comparecencias. No acredita donaciones simuladas ni el origen ilícito alegado.",
+      "transcriptSearch": "las primarias estas que hace",
+      "captionSegment": 1326,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2853,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2853s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han inspeccionado extractos, listas de donantes ni documentación que demuestre destrucción de cuentas.",
+      "transcriptSearch": "cuando termina",
+      "captionSegment": 1335,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-rajoy",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2880,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2880s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha verificado la entrega específica del informe ni la reacción atribuida a Rajoy.",
+      "transcriptSearch": "llegó al Partido Popular",
+      "captionSegment": 1346,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-rubalcaba",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2895,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2895s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relata contactos y valoración personal; no se acreditan encargos específicos.",
+      "transcriptSearch": "Que me dijo",
+      "captionSegment": 1353,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-rubalcaba",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2916,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2916s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita una orden de frenar Gürtel; hubo resoluciones judiciales posteriores, sin que ello descarte por sí solo interferencias concretas.",
+      "transcriptSearch": "demostró cuando el tema Gürtel",
+      "captionSegment": 1364,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 2980,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2980s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Distingue análisis de inteligencia e investigación judicial; esa distinción funcional no determina por sí sola la legalidad de actos concretos.",
+      "transcriptSearch": "yo no he investigado",
+      "captionSegment": 1390,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3009,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3009s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La fecha difiere de 1983 citada en tramo anterior; expediente profesional y audio pendientes.",
+      "transcriptSearch": "desde que volví en el 1993",
+      "captionSegment": 1403,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_cronologica_pendiente"
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3041,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3041s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribución de motivos personales sin documentación independiente.",
+      "transcriptSearch": "la decisión del señor Sanroldán",
+      "captionSegment": 1416,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-castor",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3083,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3083s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El proyecto y la compensación están documentados; no consta en esta revisión que todos los informes previos advirtieran del riesgo en los términos alegados.",
+      "transcriptSearch": "Castor, este famoso",
+      "captionSegment": 1437,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-jose-blanco",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3099,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3099s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha acreditado la omisión deliberada de informes ni su autoría; la concesión consta en decreto de 2008 y su extinción en 2014.",
+      "transcriptSearch": "el señor Pepillo Blanco",
+      "captionSegment": 1443,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-florentino",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3114,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3114s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La compensación legal fue 1.350,729 millones a Escal UGS, no un pago personal de 2.000 millones; costes financieros posteriores se distinguen.",
+      "transcriptSearch": "Florentino con 2.000 millones",
+      "captionSegment": 1449,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_corregida"
+    }
+  },
+  {
+    "id": "cv26-plus-caso",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3124,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3124s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Analogía con otro expediente sin aportación de hechos concretos en este pasaje.",
+      "transcriptSearch": "Pasaba con lo de Plus",
+      "captionSegment": 1454,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "mencion_sin_contraste_especifico"
+    }
+  },
+  {
+    "id": "cv26-carmen-calvo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3134,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3134s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Comentario político y relato personal no comprobado; no se establece relación causal sobre méritos o carrera.",
+      "transcriptSearch": "paisana Carmen Calvo",
+      "captionSegment": 1458,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3156,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3156s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Pregunta especulativa y caracterizaciones personales; no identifican una estructura de control demostrada ni constituyen diagnóstico.",
+      "transcriptSearch": "quién está detrás de",
+      "captionSegment": 1468,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 6",
+      "timeSec": 3203,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3203s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha encontrado fuente primaria que acredite la atribución de la máxima al KGB/FSB; se registra como recurso retórico.",
+      "transcriptSearch": "la máxima del KGB",
+      "captionSegment": 1491,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "atribucion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley de Enjuiciamiento Criminal, arts. 282 y 282 bis",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036",
+      "status": "fuente-externa",
+      "text": "Funciones y límites de la policía judicial; no acredita legitimidad de Kitchen.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · cuentas de Bárcenas, 28-10-2013",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20131028/ruz-encuentra-nueva-cuenta-barcenas-eeuu-con-pagaba-estudios-su-hijo/779087.shtml",
+      "status": "fuente-externa",
+      "text": "Recoge máximo de 48 millones en Suiza.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · reclamaciones Kitchen, 07-04-2026",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2026-04-07/el-estado-maniobra-para-no-pagar-posibles-indemnizaciones-por-el-caso-kitchen.html",
+      "status": "fuente-externa",
+      "text": "Solicitud familiar de 1,2 millones; no adjudicación.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · juicio Kitchen visto para sentencia",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260727/claves-juicio-caso-kitchen-visto-para-sentencia-trece-anos-despues/17139186.shtml",
+      "status": "fuente-externa",
+      "text": "Expone tesis de acusación y defensa; no resuelve culpabilidad.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Servimedia · cierre del crowdfunding, 31-03-2017",
+      "timeSec": null,
+      "source": "https://www.servimedia.es/noticias/689342",
+      "status": "fuente-externa",
+      "text": "Recaudación cercana a 100.000 euros y cierre del canal previo.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · criterio de financiación de primarias, 28-03-2017",
+      "timeSec": null,
+      "source": "https://elpais.com/politica/2017/03/28/actualidad/1490686282_840601.html",
+      "status": "fuente-externa",
+      "text": "Controversia sobre aplicación de ley de financiación; no prueba de donaciones simuladas.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Senado · Comisión de Investigación, sesión 18, 09-03-2018",
+      "timeSec": null,
+      "source": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/intervencionessenador/index.html?id1=10089&lang=va_ES&legis=12&tipo=715",
+      "status": "fuente-externa",
+      "text": "Registro de comparecencias del presidente y tesorero de Bancal de Rosas; no conclusión penal.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-rubalcaba",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · sentencia del Supremo Gürtel, 14-10-2020",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
+      "status": "fuente-externa",
+      "text": "Continuidad judicial; no permite verificar motivaciones atribuidas a Rubalcaba.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-castor",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Real Decreto 855/2008",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-9760",
+      "status": "fuente-externa",
+      "text": "Concesión a Escal UGS.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-castor",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Real Decreto-ley 13/2014",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10059",
+      "status": "fuente-externa",
+      "text": "Extinción de concesión, compensación empresarial de 1.350,729 millones.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-castor",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · STC 152/2017",
+      "timeSec": null,
+      "source": "https://boe.es/buscar/doc.php?id=BOE-A-2018-614",
+      "status": "fuente-externa",
+      "text": "Nulidad de varios preceptos económicos por límites del decreto-ley.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-castor",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Real Decreto-ley 39/2020",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-17267",
+      "status": "fuente-externa",
+      "text": "Reconoce que el Supremo ordenó indemnizar a las entidades financiadoras por 1.350,729 millones; no sumar como segundo pago al concesionario.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498]],"reviewedSegments":1498,"textCoverage":36.1,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":1498,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":112,"documentaryChecks":49,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos."};})();
