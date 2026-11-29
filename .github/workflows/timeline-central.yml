@@ -1,0 +1,26 @@
+name: Validar consumo central cronológico
+on:
+  pull_request:
+    paths:
+      - 'linea-historia/central-dates.js'
+      - 'linea-historia/timeline-v4.js'
+      - 'linea-historia/index.html'
+      - 'scripts/test_central_dates.cjs'
+      - '.github/workflows/timeline-central.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar alternativa, integridad y datos públicos reales
+        env:
+          TIMELINE_PUBLIC_PROBE: '1'
+        run: node --test scripts/test_central_dates.cjs

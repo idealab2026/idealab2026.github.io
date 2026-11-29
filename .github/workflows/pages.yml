@@ -287,12 +287,15 @@ jobs:
           done
           cp linea-historia/data.json dist/linea-historia/data.json
           TIMELINE_DATA=linea-historia/data.json node --test scripts/test_extract_timeline_index.cjs
+          node --test scripts/test_central_dates.cjs
           node scripts/extract_timeline_index.cjs linea-historia/data.json dist/linea-historia/date-index.json
           test -s dist/linea-historia/date-index.json
           cp linea-historia/country-links.json dist/linea-historia/country-links.json
           cp linea-historia/world-110m.json dist/linea-historia/world-110m.json
           cp linea-historia/estudios-telarana.json dist/linea-historia/estudios-telarana.json
           cp linea-historia/timeline-v4.js dist/linea-historia/timeline-v4.js
+          cp linea-historia/central-dates.js dist/linea-historia/central-dates.js
+          test -s dist/linea-historia/central-dates.js
           # Atlas visual: los recursos referenciados deben existir en la distribución pública.
           cp linea-historia/atlas.js dist/linea-historia/atlas.js
           cp linea-historia/atlas.css dist/linea-historia/atlas.css
