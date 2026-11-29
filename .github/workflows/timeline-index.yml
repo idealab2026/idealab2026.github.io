@@ -1,0 +1,28 @@
+name: Validar índice cronológico
+on:
+  pull_request:
+    paths:
+      - 'linea-historia/data.json'
+      - 'scripts/extract_timeline_index.cjs'
+      - 'scripts/test_extract_timeline_index.cjs'
+      - '.github/workflows/timeline-index.yml'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar preservación de fechas, claves y calidad
+        env:
+          TIMELINE_DATA: linea-historia/data.json
+        run: node --test scripts/test_extract_timeline_index.cjs
+      - name: Construir índice sin textos
+        run: node scripts/extract_timeline_index.cjs linea-historia/data.json "$RUNNER_TEMP/date-index.json"

@@ -286,6 +286,9 @@ jobs:
             cp "$site/index.html" "dist/$site/index.html"
           done
           cp linea-historia/data.json dist/linea-historia/data.json
+          TIMELINE_DATA=linea-historia/data.json node --test scripts/test_extract_timeline_index.cjs
+          node scripts/extract_timeline_index.cjs linea-historia/data.json dist/linea-historia/date-index.json
+          test -s dist/linea-historia/date-index.json
           cp linea-historia/country-links.json dist/linea-historia/country-links.json
           cp linea-historia/world-110m.json dist/linea-historia/world-110m.json
           cp linea-historia/estudios-telarana.json dist/linea-historia/estudios-telarana.json
