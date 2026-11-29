@@ -6560,6 +6560,131 @@
         ],
         "methodologicalLimits": "No acredita el supuesto préstamo o blanqueo de 2.000 millones ni un pronunciamiento posterior."
       }
+    },
+    {
+      "id": "study-f01-reforma-peligrosidad-1978",
+      "y": 1978.9835616438356,
+      "t": "Reforma de la Ley de Peligrosidad y Rehabilitación Social",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Ley 77/1978, de 26 de diciembre, modificó la legislación de peligrosidad social. La reforma permitió eliminar la consideración de los actos homosexuales como supuesto de peligrosidad, con aplicación efectiva en enero de 1979.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1978-12-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 77/1978; contexto del Ministerio de Igualdad",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-1979-700&lang=es"
+        },
+        "relatedTelarana": [
+          "cv26-franco",
+          "cv26-villarejo"
+        ],
+        "methodologicalLimits": "Fecha de la ley, publicada el 11 de enero de 1979. Contexto externo; no acredita el expediente disciplinario relatado."
+      }
+    },
+    {
+      "id": "study-f01-conversacion-villarejo-martinez-2014",
+      "y": 2014.6383561643836,
+      "t": "Conversación entre Villarejo y Francisco Martínez",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Una conversación grabada del 22 de agosto de 2014 entre el entonces comisario y el secretario de Estado de Seguridad se incorporó al contexto de las diligencias judiciales y fue examinada posteriormente por la Audiencia Nacional.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2014-08-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · crónica de la resolución de junio de 2024",
+          "url": "https://elpais.com/espana/2024-07-17/la-audiencia-nacional-reprocha-la-deplorable-utilizacion-partidista-de-informacion-que-hizo-la-policia-de-rajoy.html"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-francisco-martinez",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha recogida por crónicas que citan actuaciones judiciales; no autentica todas las afirmaciones de la conversación."
+      }
+    },
+    {
+      "id": "study-f01-carta-sanchez-2024",
+      "y": 2024.311475409836,
+      "t": "Carta de Pedro Sánchez a la ciudadanía",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El presidente del Gobierno difundió una carta en la que anunciaba la suspensión temporal de su agenda pública para reflexionar sobre su continuidad al frente del Ejecutivo y comunicar su decisión el 29 de abril.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2024-04-24",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · texto de la carta",
+          "url": "https://www.rtve.es/noticias/20240424/carta-completa-pedro-sanchez-continuidad-como-presidente/16075288.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-pedro-sanchez"
+        ],
+        "methodologicalLimits": "Se documenta la comunicación pública, no las causas privadas ni la supuesta reunión alegada por F01."
+      }
+    },
+    {
+      "id": "study-f01-auto-audiencia-conversacion-2024",
+      "y": 2024.4890710382513,
+      "t": "Resolución de la Audiencia Nacional sobre la conversación de 2014",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Sala de lo Penal rechazó el recurso del PSOE relativo a la conversación entre Villarejo y Francisco Martínez. Según las crónicas del auto, criticó la utilización partidista de datos privados, pero no apreció indicios de delito por los hechos examinados.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2024-06-28",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · crónica del auto de 28 de junio",
+          "url": "https://elpais.com/espana/2024-07-17/la-audiencia-nacional-reprocha-la-deplorable-utilizacion-partidista-de-informacion-que-hizo-la-policia-de-rajoy.html"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-francisco-martinez",
+          "cv26-psoe"
+        ],
+        "methodologicalLimits": "Fecha de resolución citada en prensa; auto íntegro no consultado directamente. No generalizar a otros procedimientos."
+      }
     }
   ]
 }

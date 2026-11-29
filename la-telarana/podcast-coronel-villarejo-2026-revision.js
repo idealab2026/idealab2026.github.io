@@ -1725,3 +1725,443 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950]],"reviewedSegments":950,"textCoverage":22.9,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":950,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":67,"documentaryChecks":29,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados."};})();
+
+/* F01: tramo 5, segmentos [950,1224), sin atribución audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==950)return;var additions=[
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2011,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2011s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alusión a la carta a la ciudadanía del 24-04-2024. El texto público documenta la reflexión anunciada sobre su continuidad, no una reunión privada ni sus supuestas causas ocultas.",
+      "transcriptSearch": "carta de de amor",
+      "captionSegment": 954,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-ferraz",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2016,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2016s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato de una reunión y entrega de grabaciones. No se han localizado actas ni evidencia independiente suficiente sobre la reunión concreta y su contenido.",
+      "transcriptSearch": "en en en Ferraz",
+      "captionSegment": 956,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2026,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2026s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma haber redactado una nota de inteligencia en 2014. La conversación de agosto de 2014 que aparece en crónicas judiciales no demuestra la autenticidad o integridad de una nota distinta.",
+      "transcriptSearch": "había hecho en el 2014",
+      "captionSegment": 961,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2047,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2047s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alegación sobre grabaciones y captación de información. No se han inspeccionado dispositivos, archivos originales ni autorizaciones; no se atribuyen actividades ilícitas a particulares como hechos.",
+      "transcriptSearch": "micrófonos dentro de",
+      "captionSegment": 971,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-joaquin-abad",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2068,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2068s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La autoría compartida del libro mencionado está respaldada por dos catálogos bibliográficos comerciales, ISBN 9798275864502, edición 2026. No se ha leído el libro íntegro ni autenticado sus documentos.",
+      "transcriptSearch": "Joaquín Abad",
+      "captionSegment": 982,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_bibliografico_contrastado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2075,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2075s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma que la nota se reproduce completa en el libro. No se ha obtenido la obra ni el documento original, de modo que no se confirma su contenido o procedencia.",
+      "transcriptSearch": "recuperar esa nota de inteligencia",
+      "captionSegment": 985,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-franco",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2096,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2096s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Referencia general a la transición política y cultural. Se distingue de una fecha única de finalización de la represión jurídica.",
+      "transcriptSearch": "se muere Franco",
+      "captionSegment": 996,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_historico"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2136,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2136s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El Ministerio de Igualdad fecha la reforma a finales de 1978 y su aplicación en enero de 1979. No debe identificarse el final del franquismo con el fin inmediato de la persecución legal.",
+      "transcriptSearch": "se perseguía la homosexualidad",
+      "captionSegment": 1014,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2146,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2146s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato autobiográfico acerca de un expediente disciplinario. No consta expediente ni registro de servicio contrastado.",
+      "transcriptSearch": "me negué a hacer redadas",
+      "captionSegment": 1019,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2238,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2238s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Interpretación del entrevistado sobre un contexto comercial y social; no demuestra intención de terceros ni vinculación ilícita. Se evita registrar datos íntimos identificativos.",
+      "transcriptSearch": "sigue manteniendo artificialmente",
+      "captionSegment": 1057,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2265,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2265s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma una finalidad policial de captación de información; no aporta órdenes ni expedientes que la acrediten.",
+      "transcriptSearch": "nosotros me refiero a interior",
+      "captionSegment": 1067,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2305,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2305s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El pasaje contiene acusaciones graves no respaldadas por documentación en el tramo. No se infieren identidades ni se generan relaciones individuales de conducta delictiva.",
+      "transcriptSearch": "¿Con menores de edad?",
+      "captionSegment": 1085,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_grave_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2329,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2329s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alegación sobre una actuación de inteligencia no corroborada. No se presenta como operación documentada.",
+      "transcriptSearch": "intentó montar una sauna",
+      "captionSegment": 1095,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2355,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2355s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato sobre participación institucional en supuestas grabaciones. No se han localizado expedientes, autorizaciones o inventarios que confirmen la afirmación.",
+      "transcriptSearch": "el Ministerio del Interior ya",
+      "captionSegment": 1109,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2372,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2372s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación sobre grabaciones generalizadas sin acceso a registros originales ni corroboración independiente. No se generan perfiles de supuestos asistentes.",
+      "transcriptSearch": "estaban grabando 24 horas",
+      "captionSegment": 1115,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2422,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2422s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado fecha una supuesta organización de actividades entre 2004 y 2005. No se confirma esa cronología; el encuentro documentado en prensa es de 2014 y no acredita una red anterior.",
+      "transcriptSearch": "es en el 2004, 2005",
+      "captionSegment": 1138,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2463,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2463s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Menciona una brigada antigolpe sin identificar norma de creación, estructura o expediente de actuación. Pendiente corroborar; no se añade institución hipotética.",
+      "transcriptSearch": "se creó una brigada",
+      "captionSegment": 1154,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2519,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2519s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación personal sobre gestión empresarial no contrastada con documentación mercantil pertinente. No se deduce participación delictiva ni se amplían vínculos familiares no verificados.",
+      "transcriptSearch": "le llevaba las cuentas al padre",
+      "captionSegment": 1184,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2556,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2556s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Reconoce incertidumbre sobre existencia de copias; no permite afirmar que existiera un archivo en poder de terceros.",
+      "transcriptSearch": "no hicieran copias ellos",
+      "captionSegment": 1206,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hipotesis_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-francisco-martinez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 5",
+      "timeSec": 2588,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=2588s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La conversación de Villarejo con Francisco Martínez el 22-08-2014 está descrita en crónicas que citan resoluciones judiciales. La Sala rechazó el recurso del PSOE en junio de 2024 por falta de indicios penales respecto de ese encuentro, pese a criticar el uso partidista de la información.",
+      "transcriptSearch": "de Estado de Interior",
+      "captionSegment": 1220,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_procesal_contrastado"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · carta de 24-04-2024",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20240424/carta-completa-pedro-sanchez-continuidad-como-presidente/16075288.shtml",
+      "status": "fuente-externa",
+      "text": "Reproduce la carta pública y el anuncio de reflexión sobre la continuidad en el cargo; no documenta una reunión en Ferraz.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-joaquin-abad",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Casa del Libro · ficha bibliográfica",
+      "timeSec": null,
+      "source": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+      "status": "fuente-externa",
+      "text": "Edición de 2026, ISBN 9798275864502, autoría conjunta de Villarejo y Joaquín Abad. La ficha no verifica las alegaciones de la obra.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-joaquin-abad",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Elkar · ficha bibliográfica",
+      "timeSec": null,
+      "source": "https://www.elkar.eus/es/liburu_fitxa/las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/villarejo-jose-manuel/abad-joaquin/9798275864502",
+      "status": "fuente-externa",
+      "text": "Confirma el ISBN y autoría; es otra ficha comercial, no una investigación independiente de los contenidos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-franco",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley 77/1978",
+      "timeSec": null,
+      "source": "https://boe.es/buscar/doc.php?id=BOE-A-1979-700&lang=es",
+      "status": "fuente-externa",
+      "text": "Registro oficial de la reforma de 26 de diciembre de 1978, publicada el 11 de enero de 1979. No se ha recuperado el texto completo del BOE en esta consulta.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Ministerio de Igualdad · historia de la despenalización",
+      "timeSec": null,
+      "source": "https://www.igualdad.gob.es/ministerio/dglgtbi/matrimonio-igualitario/liberacion-homosexual/",
+      "status": "fuente-externa",
+      "text": "Distingue aprobación a finales de 1978 y aplicación en enero de 1979. No acredita actuaciones policiales individuales.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Newtral · contraste de autos y contexto, 15-07-2025",
+      "timeSec": null,
+      "source": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+      "status": "fuente-externa",
+      "text": "Informa de los autos del 16 de mayo y 28 de junio de 2024: no apreciaron indicios de delito por la conversación examinada y describieron los negocios como actividades lícitas. No se han leído directamente los autos originales.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-francisco-martinez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · resolución de la Sala de lo Penal de 28-06-2024",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2024-07-17/la-audiencia-nacional-reprocha-la-deplorable-utilizacion-partidista-de-informacion-que-hizo-la-policia-de-rajoy.html",
+      "status": "fuente-externa",
+      "text": "La crónica recoge la crítica del tribunal a la utilización partidista de información privada y la ausencia de indicios de una investigación oficial irregular en ese encuentro. No equivale a una sentencia general sobre otras diligencias.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · escrito del PSOE, 30-04-2024",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2024-04-30/policia-patriotica-familia-sanchez/",
+      "status": "fuente-externa",
+      "text": "Documenta la solicitud de investigación de la conversación de 2014. Distingue las alegaciones del partido de las posteriores decisiones judiciales.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224]],"reviewedSegments":1224,"textCoverage":29.5,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":1224,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":87,"documentaryChecks":37,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas."};})();
