@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import fs from 'node:fs';
+import { exportCatalog } from './export-public-sources.mjs';
+import { choose } from './select-central-catalog.mjs';
+
+const source = fs.readFileSync(process.argv[2], 'utf8');
+const bytes = exportCatalog(source);
+const sha256 = createHash('sha256').update(bytes).digest('hex');
+const manifest = JSON.stringify({ schema: 'idealab.dataset.snapshot.v1', dataset_id: 'telarana.sources.public', sha256, snapshot: `snapshots/${sha256}.json` });
+const fetch = async url => url.endsWith('manifest.json') ? manifest : bytes;
+const selected = await choose(source, fetch);
+assert.equal(selected.origin, 'central_verified');
+assert.deepEqual(JSON.parse(exportCatalog(selected.source)), JSON.parse(bytes));
+assert.equal((await choose(source, async () => { throw new Error('offline'); })).origin, 'producer_fallback');
+assert.equal((await choose(source, async url => url.endsWith('manifest.json') ? manifest : bytes + ' ')).origin, 'producer_fallback');
+const changed = bytes.replace('"order": 1,', '"order": 75,');
+const changedHash = createHash('sha256').update(changed).digest('hex');
+const changedManifest = JSON.stringify({ schema: 'idealab.dataset.snapshot.v1', dataset_id: 'telarana.sources.public', sha256: changedHash, snapshot: `snapshots/${changedHash}.json` });
+assert.equal((await choose(source, async url => url.endsWith('manifest.json') ? changedManifest : changed)).origin, 'producer_fallback');
+console.log('Selección: igualdad, ausencia, alteración y divergencia verificadas.');
