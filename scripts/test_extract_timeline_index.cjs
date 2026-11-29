@@ -8,7 +8,7 @@ test('preserva fracciones y solo exporta identificador y fechas',()=>{
   assert.equal(result.quality,'imported_not_generally_verified');
 });
 test('rechaza duplicados y entradas inválidas',()=>{
-  for (const items of [[{id:'x',y:2},{id:'x',y:3}],[{id:'../x',y:1}],[{id:'x',y:2,e:1}],[{id:'x',y:NaN}]]) {
+  for (const items of [[{id:'p-1',y:2},{id:'p-1',y:3}],[{id:'../x',y:1}],[{id:'p-1',y:2,e:1}],[{id:'p-1',y:NaN}]]) {
     assert.throws(()=>extract({version:2,items}));
   }
 });
