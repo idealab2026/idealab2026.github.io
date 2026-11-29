@@ -1607,7 +1607,15 @@ function init(){
    return response.json();
   });
  }
- Promise.all([readJSON("./data.json"),
+ function readIndexedHistory(){
+  return readJSON("./data.json").then(async function(doc){
+   if(!window.IdeaLabTimelineDates){document.documentElement.dataset.historyOrigin="producer_fallback";return doc}
+   var selected=await window.IdeaLabTimelineDates.select(doc,fetch.bind(window),window.crypto&&window.crypto.subtle);
+   document.documentElement.dataset.historyOrigin=selected.origin;
+   return selected.data;
+  });
+ }
+ Promise.all([readIndexedHistory(),
   readJSON("./estudios-telarana.json").catch(function(){return{items:[]}}),
   readJSON("./country-links.json").catch(function(){return{links:{}}}),
   readJSON("./world-110m.json").catch(function(){return{features:[]}})
