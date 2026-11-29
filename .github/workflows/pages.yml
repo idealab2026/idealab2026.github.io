@@ -37,6 +37,8 @@ jobs:
       - name: Validar catálogo y scripts de la biblioteca
         run: |
           node --check biblioteca-montecristo/app.js
+          node --check biblioteca-montecristo/central-infographics.js
+          node --test scripts/test_central_infographics.cjs
           python3 -m py_compile scripts/sync_biblioteca.py scripts/notebooklm_infografias.py scripts/notebooklm_bridge.py scripts/notebooklm_bridge_launchd.py scripts/notebooklm_audit_failed.py scripts/notebooklm_source_mapper.py scripts/notebooklm_map_catalog.py scripts/notebooklm_export_desktop.py scripts/notebooklm_export_all.py scripts/export_telarana_sources.py
           python3 -m unittest discover -s scripts -p 'test_notebooklm_bridge.py' -v
           python3 -m unittest discover -s scripts -p 'test_notebooklm_poll_safe.py' -v
@@ -414,13 +416,16 @@ jobs:
           cp la-telarana/graph-3d.js dist/la-telarana/graph-3d.js
           cp la-telarana/local-relations-2d.js dist/la-telarana/local-relations-2d.js
           cp la-telarana/source-catalog-public.js dist/la-telarana/source-catalog-public.js
+          cp la-telarana/source-catalog-public.js dist/la-telarana/source-catalog-producer.js
+          cmp la-telarana/source-catalog-public.js dist/la-telarana/source-catalog-producer.js
           node scripts/select-central-catalog.mjs dist/la-telarana/source-catalog-public.js dist/la-telarana/source-origin.json
           cp la-telarana/source-filter.js dist/la-telarana/source-filter.js
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
           cp la-telarana/rankings.js dist/la-telarana/rankings.js
-          cp biblioteca-montecristo/app.js biblioteca-montecristo/styles.css biblioteca-montecristo/catalogo.json dist/biblioteca-montecristo/
+          cp biblioteca-montecristo/app.js biblioteca-montecristo/central-infographics.js biblioteca-montecristo/styles.css biblioteca-montecristo/catalogo.json dist/biblioteca-montecristo/
           cp -R biblioteca-montecristo/infografias dist/biblioteca-montecristo/
           test -f dist/biblioteca-montecristo/app.js
+          test -f dist/biblioteca-montecristo/central-infographics.js
           test -f dist/biblioteca-montecristo/styles.css
           test -f dist/biblioteca-montecristo/catalogo.json
           test -f dist/biblioteca-montecristo/infografias/index.json
