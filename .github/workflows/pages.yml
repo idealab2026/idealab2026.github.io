@@ -30,6 +30,8 @@ jobs:
           node scripts/sync_telarana_public_percent.mjs --check
           node scripts/test-export.mjs la-telarana/source-catalog-public.js
           node scripts/test-select.mjs la-telarana/source-catalog-public.js
+      - name: Verificar explorador de datos
+        run: node --test scripts/test_data_explorer.cjs
       - name: Validar iconos de todos los proyectos y adaptación responsive
         run: node scripts/test_project_icons.mjs
       - name: Validar agregados y separación de cuentas
@@ -274,7 +276,9 @@ jobs:
           cp index.html stats.js favicon.svg logo-idea-lab.svg icon-180.svg social-preview.svg dist/
           mkdir -p dist/arquitectura
           cp arquitectura/index.html dist/arquitectura/index.html
+          cp arquitectura/data-explorer.js dist/arquitectura/data-explorer.js
           test -s dist/arquitectura/index.html
+          test -s dist/arquitectura/data-explorer.js
           mkdir -p dist/project-icons
           cp project-icons/*.svg dist/project-icons/
           for icon in espana-en-datos larealidad psicohistoria midas biblioteca-montecristo; do
