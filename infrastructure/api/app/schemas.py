@@ -1,5 +1,5 @@
 from datetime import datetime
-from typing import Literal
+from typing import Any, Literal
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl
 
 class PublicModel(BaseModel):
@@ -57,3 +57,17 @@ class Forecasts(PublicModel):
 class Health(PublicModel):
     status: Literal["ok"] = "ok"
     version: str
+
+class DatasetRecords(PublicModel):
+    dataset_id: str
+    total: int = Field(ge=0)
+    offset: int = Field(ge=0)
+    limit: int = Field(ge=1, le=100)
+    items: list[dict[str, Any]]
+    sha256: str = Field(pattern=r'^[a-f0-9]{64}$')
+    canonical_source: str | None = None
+    scope: str | None = None
+    quality: str | None = None
+    source_retrieved_at: str | None = None
+    verified_at: datetime
+    stale: bool

@@ -21,6 +21,21 @@ class PublicSourceClient:
     def __init__(self, client: httpx.AsyncClient):
         self.client = client
 
+    async def read_hub(self, path: str) -> bytes:
+        # Paths come exclusively from the fixed dataset map and a validated SHA.
+        url = ROOT + 'idealab-data/v1/' + path
+        try:
+            async with self.client.stream('GET', url, headers={'Accept': 'application/json'}) as response:
+                response.raise_for_status()
+                buf = bytearray()
+                async for chunk in response.aiter_bytes():
+                    buf.extend(chunk)
+                    if len(buf) > 3_000_000:
+                        raise ValueError('response too large')
+                return bytes(buf)
+        except (httpx.HTTPError, ValueError) as exc:
+            raise SourceUnavailable('Central snapshot unavailable') from exc
+
     async def read(self, key: str) -> tuple[dict[str, Any], Evidence]:
         url = SOURCES[key]
         try:
