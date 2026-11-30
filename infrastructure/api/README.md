@@ -23,7 +23,7 @@ docker run --rm --read-only --tmpfs /tmp -p 127.0.0.1:8080:8080 idea-lab-api:0.1
 - GET /v1/midas/results/{slot}: catalog result, retaining null values. The actual live paper ranking uses other sources and is deliberately not yet exposed.
 - GET /v1/psicohistoria/predictions: frozen NEWCONF2027 probabilities, validated against the public manifest SHA-256; optional country_id, offset, limit. Not realized outcomes or proof of predictive skill.
 - GET /health: process-only health, not dependency readiness.
-- GET /v1/datasets: fixed list of eight published partial datasets.
+- GET /v1/datasets: fixed list of nine published partial datasets.
 - GET /v1/datasets/{dataset_id}/records: verified records with offset, limit and optional q search. Each response identifies the snapshot hash, source, validation time and whether an older verified in-process copy was used because refresh failed. Cache is temporary and is lost on restart; this is not a backup or a scientific validation.
 
 The dataset endpoints are an experimental implementation, not a public deployment. They do not provide authenticated writes, a live SQL server, durable caching, distributed rate limits or an operating SLA.

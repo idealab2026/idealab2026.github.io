@@ -5,9 +5,16 @@ from contextlib import asynccontextmanager
 import httpx
 from fastapi.testclient import TestClient
 
-from app.hub_catalog import DATASETS, HubCatalog, HubInvalid
+from app.hub_catalog import DATASETS, HubCatalog, HubInvalid, _rows
 from app.main import create_app
 from app.sources import PublicSourceClient, SourceUnavailable
+
+def test_finance_preserves_three_record_types():
+    rows = _rows('finance', {'hechos':[{'codigo':'A','estado_dato':'ajuste_tecnico'}],
+                             'fuentes':[{'source_id':'F'}],
+                             'figuras':[{'figura':'IVA','es_sumable_en_sankey':'no'}]})
+    assert [row['record_type'] for row in rows] == ['hechos','fuentes','figuras']
+    assert rows[-1]['data']['es_sumable_en_sankey'] == 'no'
 
 
 def test_hub_asgi_contract_and_failure():
@@ -45,7 +52,7 @@ def test_hub_asgi_contract_and_failure():
 
     app.router.lifespan_context = lifespan
     with TestClient(app) as client:
-        assert len(client.get('/v1/datasets').json()) == 8
+        assert len(client.get('/v1/datasets').json()) == 9
         assert '/v1/datasets/{dataset_id}/records' in client.get('/openapi.json').json()['paths']
         url = f'/v1/datasets/{dataset}/records'
         response = client.get(url, params={'q': 'fixture', 'limit': 1})
@@ -56,6 +63,7 @@ def test_hub_asgi_contract_and_failure():
         assert client.get(url, params={'limit': 101}).status_code == 422
         assert client.get(url, params={'q': 'x' * 121}).status_code == 422
         assert client.get('/v1/datasets/unknown/records').status_code == 404
+        assert client.get('/v1/datasets/spain.public-finance.2024/records').status_code == 503
         failed = True
         fallback = client.get(url).json()
         assert fallback['stale'] is True and fallback['verified_at'] == body['verified_at']

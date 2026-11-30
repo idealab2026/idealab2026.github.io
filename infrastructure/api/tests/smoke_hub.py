@@ -1,4 +1,4 @@
-"""Exercise the eight public sources through the isolated running container."""
+"""Exercise the nine public sources through the isolated running container."""
 import json
 import urllib.request
 
@@ -7,7 +7,7 @@ def get(path):
         return json.load(response)
 
 datasets = get('/v1/datasets')
-assert len(datasets) == 8 and len(set(datasets)) == 8
+assert len(datasets) == 9 and len(set(datasets)) == 9
 counts = {}
 for dataset in datasets:
     page = get('/v1/datasets/' + dataset + '/records?limit=1')

@@ -12,6 +12,7 @@ DATASETS = {
     'telarana.sources.public': ('telarana/sources/', 'array'),
     'spain.population.public': ('spain/population/', 'records'),
     'spain.prices.base2021.public': ('spain/prices-base2021/', 'records'),
+    'spain.public-finance.2024': ('spain/public-finance-2024/', 'finance'),
     'biblioteca.infographics.index': ('biblioteca/infographics/', 'images'),
     'biblioteca.catalog.metadata': ('biblioteca/catalog-metadata/', 'books'),
     'history.timeline.dates': ('history/timeline-dates/', 'items'),
@@ -45,6 +46,8 @@ def _rows(kind, doc):
         for book in doc['books']:
             rows.append({'kind': 'book', **{k: v for k, v in book.items() if k != 'chapters'}})
             rows.extend({'kind': 'chapter', 'book': book['slug'], **chapter} for chapter in book['chapters'])
+    elif kind == 'finance':
+        rows = [{'record_type': kind, 'data': row} for kind in ('hechos', 'fuentes', 'figuras') for row in doc[kind]]
     else:
         rows = doc[kind]
     if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):

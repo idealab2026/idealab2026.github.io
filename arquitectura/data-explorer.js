@@ -8,6 +8,7 @@
   {id:"telarana.sources.public",name:"La Telaraña · fuentes públicas",path:"telarana/sources/",kind:"telarana"},
   {id:"spain.population.public",name:"España en Datos · población",path:"spain/population/",kind:"spain"},
   {id:"spain.prices.base2021.public",name:"España en Datos · IPC histórico",path:"spain/prices-base2021/",kind:"spain"},
+  {id:"spain.public-finance.2024",name:"España en Datos · finanzas públicas",path:"spain/public-finance-2024/",kind:"finance"},
   {id:"biblioteca.infographics.index",name:"Biblioteca · índice de infografías",path:"biblioteca/infographics/",kind:"images"},
   {id:"biblioteca.catalog.metadata",name:"Biblioteca · libros y vídeos",path:"biblioteca/catalog-metadata/",kind:"books"},
   {id:"history.timeline.dates",name:"Línea de la Historia · fechas",path:"history/timeline-dates/",kind:"timeline"}
@@ -21,6 +22,11 @@
    case "candidates":return doc.candidates.map(x=>row(x.id,x.name,"Investigación · "+x.status));
    case "telarana":return doc.map(x=>row("F"+String(x.order).padStart(2,"0"),x.title,x.type));
    case "spain":return doc.records.map(x=>row(x.year,x.indicator_name,x.value+" "+x.unit+" · "+x.status));
+   case "finance":return [
+    ...doc.hechos.map(x=>row(x.indicador_id,x.indicador,x.valor+" "+x.unidad+" · "+x.estado_dato+" · "+x.vintage)),
+    ...doc.fuentes.map(x=>row(x.source_id,x.titulo,"Fuente · "+x.organismo)),
+    ...doc.figuras.map(x=>row(x.grupo_sec,x.figura,x.valor_mill_eur+" millones de euros · no sumable · "+x.vintage))
+   ];
    case "timeline":return doc.items.map(x=>row(x.id,"Fecha",x.y));
    case "images":{
     const a=[];
