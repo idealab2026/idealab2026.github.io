@@ -41,6 +41,8 @@ jobs:
           curl -fsS http://127.0.0.1:8080/health
       - name: Real public-data integration
         run: python tests/smoke_public.py
+      - name: Verify central datasets through the API
+        run: python tests/smoke_hub.py
       - name: Stop isolated container
         if: always()
         run: docker rm -f idea-lab-api || true

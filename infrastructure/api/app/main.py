@@ -6,9 +6,10 @@ from typing import Annotated
 import httpx
 from fastapi import FastAPI, Depends, Path, Query, Request
 from fastapi.responses import JSONResponse
-from .schemas import Algorithms, Results, Forecasts, Project, Health
+from .schemas import Algorithms, Results, Forecasts, Project, Health, DatasetRecords
 from .service import ResearchService, PROJECTS, NotFound
 from .sources import PublicSourceClient, SourceUnavailable
+from .hub_catalog import DATASETS, HubCatalog, HubInvalid, HubNotFound
 
 VERSION = "0.1.0"
 log = logging.getLogger("uvicorn.error")
@@ -18,7 +19,14 @@ async def lifespan(app: FastAPI):
     async with httpx.AsyncClient(timeout=httpx.Timeout(12.0, connect=5.0),
                                  follow_redirects=False, trust_env=False,
                                  limits=httpx.Limits(max_connections=8)) as client:
-        app.state.service = ResearchService(PublicSourceClient(client))
+        source = PublicSourceClient(client)
+        app.state.service = ResearchService(source)
+        async def fetch_hub(path):
+            try:
+                return await source.read_hub(path)
+            except SourceUnavailable as exc:
+                raise HubInvalid('Central snapshot unavailable') from exc
+        app.state.hub = HubCatalog(fetch_hub)
         yield
 
 def service(request: Request) -> ResearchService:
@@ -46,6 +54,14 @@ def create_app() -> FastAPI:
     async def unavailable(_request: Request, _exc: SourceUnavailable):
         return JSONResponse(status_code=503,content={"detail":"Public dataset unavailable or unverified"})
 
+    @app.exception_handler(HubInvalid)
+    async def hub_unavailable(_request: Request, _exc: HubInvalid):
+        return JSONResponse(status_code=503, content={"detail":"Central snapshot unavailable or unverified"})
+
+    @app.exception_handler(HubNotFound)
+    async def hub_not_found(_request: Request, _exc: HubNotFound):
+        return JSONResponse(status_code=404, content={"detail":"Dataset not found"})
+
     @app.exception_handler(NotFound)
     async def not_found(_request: Request, exc: NotFound):
         return JSONResponse(status_code=404,content={"detail":str(exc)})
@@ -57,6 +73,17 @@ def create_app() -> FastAPI:
     @app.get("/v1/projects", response_model=list[Project])
     async def projects():
         return list(PROJECTS)
+
+    @app.get('/v1/datasets', response_model=list[str])
+    async def datasets():
+        return list(DATASETS)
+
+    @app.get('/v1/datasets/{dataset_id}/records', response_model=DatasetRecords)
+    async def dataset_records(request: Request,
+            dataset_id: Annotated[str, Path(pattern=r'^[a-z0-9.]{1,80}$')],
+            offset: Offset=0, limit: Limit=25,
+            q: Annotated[str | None, Query(max_length=120)]=None):
+        return await request.app.state.hub.get(dataset_id, offset, limit, q)
 
     @app.get("/v1/projects/{project_id}",response_model=Project)
     async def project(project_id: Annotated[str,Path(pattern=r"^[a-z0-9-]{1,40}$")]):

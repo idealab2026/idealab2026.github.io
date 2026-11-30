@@ -1,0 +1,115 @@
+"""Read-only access to verified public snapshots. No research models are run."""
+import asyncio
+import hashlib
+import json
+import re
+import time
+from datetime import datetime, timezone
+
+DATASETS = {
+    'midas.algorithms.coverage': ('midas/coverage/', 'entries'),
+    'midas.research.candidates': ('midas/candidates/', 'candidates'),
+    'telarana.sources.public': ('telarana/sources/', 'array'),
+    'spain.population.public': ('spain/population/', 'records'),
+    'spain.prices.base2021.public': ('spain/prices-base2021/', 'records'),
+    'biblioteca.infographics.index': ('biblioteca/infographics/', 'images'),
+    'biblioteca.catalog.metadata': ('biblioteca/catalog-metadata/', 'books'),
+    'history.timeline.dates': ('history/timeline-dates/', 'items'),
+}
+
+class HubInvalid(Exception):
+    pass
+
+class HubNotFound(Exception):
+    pass
+
+def _json(raw):
+    def reject(value):
+        raise ValueError('non-finite number')
+    return json.loads(raw, parse_constant=reject)
+
+def _rows(kind, doc):
+    if kind == 'array':
+        rows = doc
+    elif kind == 'images':
+        rows = []
+        for slug, book in doc['books'].items():
+            if 'book' in book:
+                rows.append({'book': slug, 'kind': 'book', 'id': None, 'image': book['book']})
+            rows.extend({'book': slug, 'kind': 'chapter', 'id': key, 'image': value}
+                        for key, value in book.get('chapters', {}).items())
+            rows.extend({'book': slug, 'kind': 'volume', 'id': v['id'], 'image': v['image']}
+                        for v in book.get('volumes', []))
+    elif kind == 'books':
+        rows = []
+        for book in doc['books']:
+            rows.append({'kind': 'book', **{k: v for k, v in book.items() if k != 'chapters'}})
+            rows.extend({'kind': 'chapter', 'book': book['slug'], **chapter} for chapter in book['chapters'])
+    else:
+        rows = doc[kind]
+    if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
+        raise ValueError('invalid records')
+    return rows
+
+def verify(dataset_id, manifest_raw, snapshot_raw):
+    """Validate identity, path, count, bytes and record shape before use."""
+    try:
+        _, kind = DATASETS[dataset_id]
+        manifest = _json(manifest_raw)
+        sha = manifest['sha256']
+        if (manifest['schema'] != 'idealab.dataset.snapshot.v1' or
+            manifest['dataset_id'] != dataset_id or not isinstance(sha, str) or
+            not re.fullmatch(r'[0-9a-f]{64}', sha) or
+            manifest['snapshot'] != f'snapshots/{sha}.json' or
+            type(manifest['records']) is not int or manifest['records'] < 0 or
+            hashlib.sha256(snapshot_raw).hexdigest() != sha):
+            raise ValueError('manifest or hash mismatch')
+        rows = _rows(kind, _json(snapshot_raw))
+        if len(rows) != manifest['records']:
+            raise ValueError('record count mismatch')
+        return manifest, rows
+    except (KeyError, TypeError, ValueError, UnicodeError, AttributeError) as exc:
+        raise HubInvalid('Public snapshot failed verification') from exc
+
+class HubCatalog:
+    """Short in-process cache; verified fallback is explicitly marked stale."""
+    def __init__(self, fetch, ttl=300):
+        self.fetch, self.ttl = fetch, ttl
+        self.cache = {}
+        self.locks = {key: asyncio.Lock() for key in DATASETS}
+
+    async def get(self, dataset_id, offset=0, limit=25, query=None):
+        if dataset_id not in DATASETS:
+            raise HubNotFound('Dataset not found')
+        async with self.locks[dataset_id]:
+            entry = self.cache.get(dataset_id)
+            stale = False
+            if entry is None or time.monotonic() - entry['clock'] >= self.ttl:
+                try:
+                    path, _ = DATASETS[dataset_id]
+                    manifest_raw = await self.fetch(path + 'manifest.json')
+                    manifest = _json(manifest_raw)
+                    sha = manifest.get('sha256')
+                    if (not isinstance(sha, str) or not re.fullmatch(r'[0-9a-f]{64}', sha) or
+                        manifest.get('snapshot') != f'snapshots/{sha}.json'):
+                        raise HubInvalid('Invalid snapshot path')
+                    snapshot_raw = await self.fetch(path + manifest['snapshot'])
+                    manifest, rows = verify(dataset_id, manifest_raw, snapshot_raw)
+                    entry = {'manifest': manifest, 'rows': rows, 'clock': time.monotonic(),
+                             'verified_at': datetime.now(timezone.utc).isoformat()}
+                    self.cache[dataset_id] = entry
+                except (HubInvalid, ValueError, TypeError, UnicodeError, AttributeError) as exc:
+                    if entry is None:
+                        raise HubInvalid('Public snapshot unavailable or invalid') from exc
+                    stale = True
+            rows = entry['rows']
+            if query:
+                needle = query.casefold()
+                rows = [row for row in rows if needle in json.dumps(row, ensure_ascii=False).casefold()]
+            manifest = entry['manifest']
+            return {'dataset_id': dataset_id, 'total': len(rows), 'offset': offset, 'limit': limit,
+                    'items': rows[offset:offset+limit], 'sha256': manifest['sha256'],
+                    'canonical_source': manifest.get('canonical_source'),
+                    'scope': manifest.get('scope'), 'quality': manifest.get('quality'),
+                    'source_retrieved_at': manifest.get('retrieved_at'),
+                    'verified_at': entry['verified_at'], 'stale': stale}
