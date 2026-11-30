@@ -1,0 +1,26 @@
+name: Validar explorador de datos
+on:
+  pull_request:
+    paths:
+      - 'arquitectura/**'
+      - 'scripts/test_data_explorer.cjs'
+      - '.github/workflows/data-explorer-ci.yml'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar filtros y las ocho fuentes HTTP públicas
+        env:
+          IDEALAB_EXPLORER_PUBLIC_PROBE: '1'
+        run: node --test scripts/test_data_explorer.cjs
