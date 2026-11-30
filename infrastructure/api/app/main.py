@@ -80,7 +80,7 @@ def create_app() -> FastAPI:
 
     @app.get('/v1/datasets/{dataset_id}/records', response_model=DatasetRecords)
     async def dataset_records(request: Request,
-            dataset_id: Annotated[str, Path(pattern=r'^[a-z0-9.]{1,80}$')],
+            dataset_id: Annotated[str, Path(pattern=r'^[a-z0-9.-]{1,80}$')],
             offset: Offset=0, limit: Limit=25,
             q: Annotated[str | None, Query(max_length=120)]=None):
         return await request.app.state.hub.get(dataset_id, offset, limit, q)

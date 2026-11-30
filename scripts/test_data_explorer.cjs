@@ -20,7 +20,12 @@ test("rechaza datos alterados, rutas inesperadas y recuentos falsos",async()=>{
  await assert.rejects(()=>explorer.load(set,fetcher({meta:{...manifest,records:2}}),webcrypto.subtle));
  await assert.rejects(()=>explorer.load({...set},fetcher(),webcrypto.subtle));
 });
-test("consulta los ocho snapshots públicos reales",{skip:process.env.IDEALAB_EXPLORER_PUBLIC_PROBE!=="1"},async()=>{
+test("finanzas distingue hechos, fuentes y figuras no sumables",()=>{
+ const records=explorer.rows("finance",{hechos:[{indicador_id:"x",indicador:"Ajuste",valor:"1",unidad:"euros",estado_dato:"ajuste_tecnico",vintage:"v1"}],fuentes:[{source_id:"s",titulo:"IGAE",organismo:"IGAE"}],figuras:[{grupo_sec:"D.2",figura:"IVA",valor_mill_eur:"2",vintage:"v1"}]});
+ assert.equal(records.length,3); assert.match(records[0].detail,/ajuste_tecnico/);
+ assert.match(records[2].detail,/no sumable/);
+});
+test("consulta los nueve snapshots públicos reales",{skip:process.env.IDEALAB_EXPLORER_PUBLIC_PROBE!=="1"},async()=>{
  for(const entry of explorer.SETS){
   const result=await explorer.load(entry,(url,opts)=>fetch(new URL(url,"https://idealab2026.github.io"),opts),webcrypto.subtle);
   assert.ok(result.rows.length>0,entry.id);
