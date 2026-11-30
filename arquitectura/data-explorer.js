@@ -95,7 +95,7 @@
     tbody.append(tr);
    }
    prev.disabled=!loaded||index===0;next.disabled=!loaded||index>=pages-1;
-   page.textContent=loaded?`Página ${index+1} de ${pages} · ${matches.length} registros`:"";
+   page.textContent=loaded?`Página ${index+1} de ${pages} · ${matches.length} ${matches.length===1?"registro":"registros"}`:"";
    if(loaded)message.textContent=matches.length?"Instantánea contrastada con su huella.":"No hay resultados; prueba otro término.";
   }
   async function change(){
