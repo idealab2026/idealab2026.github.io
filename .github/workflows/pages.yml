@@ -38,7 +38,9 @@ jobs:
         run: |
           node --check biblioteca-montecristo/app.js
           node --check biblioteca-montecristo/central-infographics.js
+          node --check biblioteca-montecristo/central-metadata.js
           node --test scripts/test_central_infographics.cjs
+          node --test scripts/test_central_metadata.cjs
           python3 -m py_compile scripts/sync_biblioteca.py scripts/notebooklm_infografias.py scripts/notebooklm_bridge.py scripts/notebooklm_bridge_launchd.py scripts/notebooklm_audit_failed.py scripts/notebooklm_source_mapper.py scripts/notebooklm_map_catalog.py scripts/notebooklm_export_desktop.py scripts/notebooklm_export_all.py scripts/export_telarana_sources.py
           python3 -m unittest discover -s scripts -p 'test_notebooklm_bridge.py' -v
           python3 -m unittest discover -s scripts -p 'test_notebooklm_poll_safe.py' -v
@@ -428,10 +430,11 @@ jobs:
           cp la-telarana/source-filter.js dist/la-telarana/source-filter.js
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
           cp la-telarana/rankings.js dist/la-telarana/rankings.js
-          cp biblioteca-montecristo/app.js biblioteca-montecristo/central-infographics.js biblioteca-montecristo/styles.css biblioteca-montecristo/catalogo.json dist/biblioteca-montecristo/
+          cp biblioteca-montecristo/app.js biblioteca-montecristo/central-infographics.js biblioteca-montecristo/central-metadata.js biblioteca-montecristo/styles.css biblioteca-montecristo/catalogo.json dist/biblioteca-montecristo/
           cp -R biblioteca-montecristo/infografias dist/biblioteca-montecristo/
           test -f dist/biblioteca-montecristo/app.js
           test -f dist/biblioteca-montecristo/central-infographics.js
+          test -f dist/biblioteca-montecristo/central-metadata.js
           test -f dist/biblioteca-montecristo/styles.css
           test -f dist/biblioteca-montecristo/catalogo.json
           test -f dist/biblioteca-montecristo/infografias/index.json

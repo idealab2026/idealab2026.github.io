@@ -15,4 +15,4 @@ jobs:
       - name: Validar selección, caída y origen HTTP real
         env:
           BIBLIOTECA_PUBLIC_PROBE: '1'
-        run: node --test scripts/test_central_infographics.cjs
+        run: node --test scripts/test_central_infographics.cjs scripts/test_central_metadata.cjs
