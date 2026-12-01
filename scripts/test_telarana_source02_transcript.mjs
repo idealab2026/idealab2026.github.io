@@ -21,7 +21,12 @@ assert.equal(new Set(study.edges.map(e=>e.id)).size,study.edges.length);
 const ids=new Set(study.nodes.map(n=>n.id));
 for(const n of study.nodes){
  assert(n.note&&n.note.length>=120,"Ficha insuficiente: "+n.id);
- assert(n.podcastNotes.every(x=>x.timeSec===null),"Se ha inventado tiempo para "+n.id);
+ for(const x of n.podcastNotes){
+  if(x.timeSec===null)continue;
+  const c=study.claims.find(c=>c.id===x.legacyClaimId),a=c?.captionAnchor;
+  assert(a&&Number.isInteger(x.captionSegment)&&x.captionSegment>=0&&x.captionSegment<study.metadata.captionSegments&&x.captionTimeVerified===true&&x.minuteVerified===false&&x.audioVerified===false,"Minutaje sin respaldo ASR "+n.id);
+  assert.equal(x.timeSec,a.captionStartSec);assert.equal(x.captionSegment,a.captionStartSegment);assert.equal(x.captionEndSec,a.captionEndSec);assert.equal(x.source,a.source);
+ }
 }
 for(const e of study.edges){
  assert(ids.has(e.a)&&ids.has(e.b),"Arista sin identidad: "+e.id);
@@ -38,6 +43,11 @@ assert.equal(ep.transcriptAudioMatched,false);
 assert.equal(ep.reviewComplete,false);
 assert.equal(ep.verifiedMinuteReferences,0);
 assert.equal(ep.structuredClaims,18);
+const anchors=study.claims.filter(c=>c.captionAnchor);
+assert.equal(anchors.length,14);
+assert.equal(new Set(anchors.map(c=>c.captionAnchor.captionStartSegment+":"+c.captionAnchor.captionEndSegmentExclusive)).size,13);
+assert(anchors.every(c=>c.captionAnchor.audioVerified===false&&c.captionAnchor.captionEndSegmentExclusive<=2487&&c.captionAnchor.captionStartSegment<c.captionAnchor.captionEndSegmentExclusive));
+assert.equal(ep.anchorRecovery.anchoredRecords,14);
 assert.equal(ep.timelineVerifiedEventsCommitted,8);
 assert.equal(hist.items.filter(x=>x.investigation.sourceOrder===2).length,8);
 assert(!hist.items.some(e=>e.id.includes("reunion-marzo")),"La presunta reunión secreta NO debe figurar como hecho");

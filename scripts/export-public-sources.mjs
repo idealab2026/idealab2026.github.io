@@ -18,7 +18,19 @@ export function exportCatalog(source) {
   assert(Array.isArray(rows) && rows.length > 0, 'Catálogo vacío');
   const ids = new Set();
   for (const row of rows) {
-    assert(exactKeys(row, FIELDS) && exactKeys(row.progressV2, PROGRESS), 'Cambio de contrato requiere revisión');
+    const p=row.progressV2;
+    assert(exactKeys(row, FIELDS) && (exactKeys(p, PROGRESS)||exactKeys(p,[...PROGRESS,'strictAudit'])), 'Cambio de contrato requiere revisión');
+    if(Object.hasOwn(p,'strictAudit')){
+      const a=p.strictAudit;
+      assert(exactKeys(a,['active','reviewedSegments','totalSegments','complete'])&&a.active===true&&typeof a.complete==='boolean'&&Number.isSafeInteger(a.reviewedSegments)&&Number.isSafeInteger(a.totalSegments)&&a.totalSegments>0&&a.reviewedSegments>=0&&a.reviewedSegments<=a.totalSegments,'Auditoría pública inválida');
+      assert(p.textBasis==='caption_segments'&&p.textCoverage===Math.round(1000*a.reviewedSegments/a.totalSegments)/10&&(!a.complete||(p.closed&&p.audioVerified&&p.textCoverage===100)),'Cobertura pública incoherente');
+    }
+    if(p.anchorRecovery!==null){
+      const a=p.anchorRecovery,base=['total','unique','ambiguous','missing'],extra=['sharedAnchorRecords','anchoredRecords'];
+      assert(exactKeys(a,base)||exactKeys(a,[...base,...extra]),'Anclas públicas: cambio de contrato');
+      assert(Object.values(a).every(v=>Number.isSafeInteger(v)&&v>=0)&&a.unique+(a.sharedAnchorRecords||0)+a.ambiguous+a.missing===a.total,'Anclas públicas incoherentes');
+      if(Object.hasOwn(a,'anchoredRecords'))assert(a.anchoredRecords===a.unique+a.sharedAnchorRecords,'Recuento de anclas incoherente');
+    }
     assert(Number.isSafeInteger(row.order) && row.order > 0 && !ids.has(row.order), 'Identificador de fuente inválido');
     ids.add(row.order);
     assert(typeof row.title === 'string' && typeof row.type === 'string' && (row.creator === null || typeof row.creator === 'string'), 'Texto inválido');

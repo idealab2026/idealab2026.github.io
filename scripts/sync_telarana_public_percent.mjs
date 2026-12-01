@@ -43,11 +43,31 @@ function progressV2(parent,registry){
   for(const [a,b] of timed.reviewedRanges.slice().sort((x,y)=>x[0]-y[0])){covered+=Math.max(0,b-Math.max(a,end));end=Math.max(end,b)}
   textCoverage=Math.round(1000*covered/segments)/10;textBasis="caption_segments";
  }
+ // Strict sequential review uses the audited caption ledger, not the legacy editorial closure.
+ const strict=parent.analysisCoverage?.strictAudit;
+ let strictAudit=null;
+ if(strict){
+  assert(/^[a-f0-9]{64}$/.test(strict.sha256||"")&&strict.totalSegments===segments&&segments>0&&Array.isArray(strict.reviewedRanges),"Auditoría estricta inválida F"+parent.order);
+  let covered=0;
+  for(const r of strict.reviewedRanges){assert(Array.isArray(r)&&r.length===2&&Number.isInteger(r[0])&&Number.isInteger(r[1])&&r[0]===covered&&r[1]>r[0]&&r[1]<=segments,"Tramos no contiguos F"+parent.order);covered=r[1];}
+  assert.equal(covered,strict.reviewedSegments,"Recuento de tramos incoherente F"+parent.order);
+  textCoverage=Math.round(1000*covered/segments)/10;textBasis="caption_segments";
+  assert.equal(textCoverage,strict.textCoverage,"Cobertura estricta incoherente F"+parent.order);
+  const complete=strict.strictComplete===true;
+  if(complete)assert(covered===segments&&strict.audioVerified===true&&strict.fullEditorialQA===true,"Cierre integral sin auditoría F"+parent.order);
+  strictAudit={active:true,reviewedSegments:covered,totalSegments:segments,complete};
+ }
  const aa=parent.analysisCoverage?.anchorAudit;
- const anchorRecovery=aa&&aa.sha256===t.timecodedTranscriptSha256&&[aa.total,aa.unique,aa.ambiguous,aa.missing].every(n=>Number.isInteger(n)&&n>=0)&&aa.unique+aa.ambiguous+aa.missing===aa.total?{total:aa.total,unique:aa.unique,ambiguous:aa.ambiguous,missing:aa.missing}:null;
+ let anchorRecovery=aa&&aa.sha256===t.timecodedTranscriptSha256&&[aa.total,aa.unique,aa.ambiguous,aa.missing].every(n=>Number.isInteger(n)&&n>=0)&&aa.unique+aa.ambiguous+aa.missing===aa.total?{total:aa.total,unique:aa.unique,ambiguous:aa.ambiguous,missing:aa.missing}:null;
+ const recovered=parent.analysisCoverage?.anchorRecovery;
+ if(recovered){
+  const keys=["total","unique","ambiguous","missing","sharedAnchorRecords","anchoredRecords"];
+  assert(keys.every(k=>Number.isSafeInteger(recovered[k])&&recovered[k]>=0)&&recovered.unique+recovered.sharedAnchorRecords===recovered.anchoredRecords&&recovered.anchoredRecords+recovered.ambiguous+recovered.missing===recovered.total,"Inventario de anclas incoherente F"+parent.order);
+  anchorRecovery=Object.fromEntries(keys.map(k=>[k,recovered[k]]));
+ }
  const closed=parent.reviewComplete===true&&t.complete===true&&registry.reviewed.some(r=>r.order===parent.order);
  const audio=t.audioVerified===true||t.audioMatched===true||t.timecodedTranscriptAudioVerified===true||t.untimedTranscriptAudioVerified===true;
- return {version:2,targetEntities,targetStatements,targetReferences:Math.max(5,Math.ceil(targetStatements/3)),textCoverage,textBasis,anchorRecovery,closed,audioVerified:audio,recordedStatements:Math.max(0,Number(s.statements)||0),recordedChecks:Math.max(0,Number(s.independentChecks)||0),originalUnavailable:parent.order===48||parent.order===49};
+ return {version:2,targetEntities,targetStatements,targetReferences:Math.max(5,Math.ceil(targetStatements/3)),textCoverage,textBasis,anchorRecovery,closed:strictAudit?strictAudit.complete:closed,audioVerified:strictAudit?strict.audioVerified===true:audio,recordedStatements:Math.max(0,Number(s.statements)||0),recordedChecks:Math.max(0,Number(s.independentChecks)||0),originalUnavailable:parent.order===48||parent.order===49,...(strictAudit?{strictAudit}:{})};
 }
 const mismatches=[];
 for(const row of rows){
