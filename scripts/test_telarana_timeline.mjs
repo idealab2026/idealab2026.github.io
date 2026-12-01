@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 89 subsequent
+// F01: the five original events remain mandatory. The 94 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -315,6 +315,11 @@ const reviewedF01=[
     "https://www.rtve.es/noticias/20210222/audiencia-nacional-ordena-repatriar-unos-50-millones-euros-barcenas-correa-suiza/2078126.shtml"
   ],
   [
+    "study-f01-huelga-policia-villarejo-1980",
+    "1980-10-26",
+    "https://elpais.com/diario/1980/10/26/espana/341362802_850215.html"
+  ],
+  [
     "study-f01-irak-retirada-fin-2004",
     "2004-05-21",
     "https://www.defensa.gob.es/gabinete/notasPrensa/2004/05/notaPrensa_10064.html"
@@ -410,6 +415,11 @@ const reviewedF01=[
     "https://www.europapress.es/nacional/noticia-anticorrupcion-recurre-archivo-investigacion-moncloacom-extorsion-caso-villarejo-20200207130939.html"
   ],
   [
+    "study-f01-pastor-presidencia-ap-1978",
+    "1978-01-29",
+    "https://www.rtve.es/noticias/20080612/tres-decadas-de-congresos-nacionales-de-alianza-popular-al-partido-popular-de-fraga-a-rajoy/86130.shtml"
+  ],
+  [
     "study-f01-pegasus-segundo-archivo-2026",
     "2026-01-22",
     "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml"
@@ -453,6 +463,11 @@ const reviewedF01=[
     "study-f01-reforma-politica-referendum-1976",
     "1976-12-15",
     "https://www.congreso.es/en/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52234"
+  ],
+  [
+    "study-f01-roson-interior-1980",
+    "1980-05-02",
+    "https://www.congreso.es/es/historico-diputados?_historicodiputados_mvcRenderCommandName=mostrarDetalle&_historicodiputados_nume=66635&p_p_id=historicodiputados&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
   ],
   [
     "study-f01-sacyr-bbva-desistimiento-2005",
@@ -535,6 +550,16 @@ const reviewedF01=[
     "https://www.rtve.es/noticias/20260519/zapatero-imputado-caso-plus-ultra-audiencia-nacional/17075012.shtml"
   ],
   [
+    "study-f01-zapatero-investigacion-bolivia-2026",
+    "2026-11-10",
+    "https://efe.com/espana/2026-11-10/audiencia-nacional-investigar-zapatero-trafico-influencias-bolivia/"
+  ],
+  [
+    "study-f01-zapatero-prorroga-investigacion-2026",
+    "2026-11-11",
+    "https://efe.com/espana/2026-11-11/juez-prorroga-investigacion-zapatero/"
+  ],
+  [
     "study-v1-11m-2004",
     "2004-03-11",
     "https://boe.es/diario_boe/txt.php?id=BOE-A-2004-4525"
@@ -563,7 +588,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],94,"F01: cinco hitos iniciales y 89 incorporaciones revisadas");
+assert.equal(bySource[1],99,"F01: cinco hitos iniciales y 94 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
