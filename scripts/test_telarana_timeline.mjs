@@ -83,12 +83,22 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 41 subsequent
+// F01: the five original events remain mandatory. The 51 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
 // Keep exact IDs, dates and evidence URLs; additions require explicit review.
 const reviewedF01=[
+  [
+    "study-f01-11m-supremo-2008",
+    "2008-07-17",
+    "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml"
+  ],
+  [
+    "study-f01-23f-desclasificacion-2026",
+    "2026-02-24",
+    "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/240226-rueda-prensa-ministros.aspx"
+  ],
   [
     "study-f01-agendas-auto-kitchen-2021",
     "2021-06-01",
@@ -120,9 +130,24 @@ const reviewedF01=[
     "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/intervencionessenador/index.html?id1=10089&lang=va_ES&legis=12&tipo=715"
   ],
   [
+    "study-f01-bono-yak-senado-2005",
+    "2005-12-21",
+    "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=SEC200512210260.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+  ],
+  [
     "study-f01-botin-archivo-2012",
     "2012-05-22",
     "https://www.rtve.es/noticias/20120522/audiencia-nacional-archiva-causa-contra-familia-botin-por-fraude-fiscal/530679.shtml"
+  ],
+  [
+    "study-f01-calderon-cese-2001",
+    "2001-06-29",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2001-12636"
+  ],
+  [
+    "study-f01-calderon-cesid-1996",
+    "1996-05-24",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-11892"
   ],
   [
     "study-f01-carta-sanchez-2024",
@@ -250,6 +275,11 @@ const reviewedF01=[
     "https://www.europapress.es/nacional/noticia-anticorrupcion-recurre-archivo-investigacion-moncloacom-extorsion-caso-villarejo-20200207130939.html"
   ],
   [
+    "study-f01-perejil-acuerdo-2002",
+    "2002-07-20",
+    "https://elpais.com/elpais/2002/07/20/actualidad/1027153017_850215.html"
+  ],
+  [
     "study-f01-pujol-visto-sentencia-2026",
     "2026-05-14",
     "https://www.rtve.es/noticias/20260514/juicio-pujol-visto-sentencia/17069650.shtml"
@@ -263,6 +293,16 @@ const reviewedF01=[
     "study-f01-reforma-peligrosidad-1978",
     "1978-12-26",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-700"
+  ],
+  [
+    "study-f01-saiz-cni-2004",
+    "2004-04-19",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-7004"
+  ],
+  [
+    "study-f01-sanz-roldan-jemad-2004",
+    "2004-06-25",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-12021"
   ],
   [
     "study-f01-sanz-roldan-nombramiento-2009",
@@ -295,6 +335,16 @@ const reviewedF01=[
     "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml"
   ],
   [
+    "study-f01-yak-accidente-2003",
+    "2003-05-26",
+    "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481"
+  ],
+  [
+    "study-f01-yak-dictamen-2016",
+    "2016-10-20",
+    "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481"
+  ],
+  [
     "study-v1-11m-2004",
     "2004-03-11",
     "https://boe.es/diario_boe/txt.php?id=BOE-A-2004-4525"
@@ -323,7 +373,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],46,"F01: cinco hitos iniciales y 41 incorporaciones revisadas");
+assert.equal(bySource[1],56,"F01: cinco hitos iniciales y 51 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
