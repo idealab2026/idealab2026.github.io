@@ -8299,6 +8299,374 @@
         ],
         "methodologicalLimits": "Fecha de apertura comunicada por RTVE y EFE; no se ha consultado el auto íntegro ni se prejuzga culpabilidad."
       }
+    },
+    {
+      "id": "study-f01-reforma-politica-cortes-1976",
+      "y": 1976.879781420765,
+      "t": "Las Cortes aprueban el proyecto de Ley para la Reforma Política",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La aprobación parlamentaria abrió la vía a un referéndum y a la elección de nuevas Cortes.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1976-11-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso · 50 aniversario de la reforma política",
+          "url": "https://www.congreso.es/en/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52234"
+        },
+        "relatedTelarana": [
+          "cv26-franco"
+        ],
+        "methodologicalLimits": "Fecha confirmada por el Congreso; no acredita una dimisión colectiva ni la excepcionalidad universal del proceso."
+      }
+    },
+    {
+      "id": "study-f01-reforma-politica-referendum-1976",
+      "y": 1976.9535519125684,
+      "t": "Referéndum sobre el proyecto de Ley para la Reforma Política",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La consulta ratificó el proyecto aprobado por las Cortes.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1976-12-15",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso · 50 aniversario de la reforma política",
+          "url": "https://www.congreso.es/en/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52234"
+        },
+        "relatedTelarana": [
+          "cv26-franco"
+        ],
+        "methodologicalLimits": "Cronología institucional y convocatoria BOE; no implica que todos los actores compartieran las mismas motivaciones."
+      }
+    },
+    {
+      "id": "study-f01-reforma-politica-ley-1977",
+      "y": 1977.0082191780823,
+      "t": "Ley para la Reforma Política",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Ley 1/1977 articuló la reforma del sistema político.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1977-01-04",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 1/1977",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-165"
+        },
+        "relatedTelarana": [
+          "cv26-franco"
+        ],
+        "methodologicalLimits": "Fecha de firma de la ley; publicación en BOE el 5 de enero de 1977."
+      }
+    },
+    {
+      "id": "study-f01-zapatero-bandera-2003",
+      "y": 2003.7780821917809,
+      "t": "Controversia por el gesto de Zapatero ante la bandera estadounidense",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El dirigente del PSOE permaneció sentado y explicó posteriormente su desacuerdo con el homenaje a fuerzas ocupantes en Irak.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2003-10-12",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · declaración sobre desfile 13-10-2003",
+          "url": "https://elpais.com/elpais/2003/10/13/actualidad/1066033020_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero"
+        ],
+        "methodologicalLimits": "La explicación procede de hemeroteca del día siguiente; no prueba consecuencias de inteligencia posteriores."
+      }
+    },
+    {
+      "id": "study-f01-irak-retirada-orden-2004",
+      "y": 2004.295081967213,
+      "t": "Anuncio de la retirada de las tropas españolas de Irak",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Zapatero anunció la orden de retirada en el menor plazo posible.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2004-04-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · anuncio de retirada 19-04-2004",
+          "url": "https://elpais.com/diario/2004/04/19/espana/1082325601_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero",
+          "cv26-defensa"
+        ],
+        "methodologicalLimits": "Fecha del anuncio recogida en prensa del día siguiente; no equivale a ejecución completa."
+      }
+    },
+    {
+      "id": "study-f01-irak-retirada-fin-2004",
+      "y": 2004.3852459016393,
+      "t": "Finaliza el repliegue de las tropas españolas de Irak",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Defensa comunicó que se había cumplido la orden de retirada de Irak.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2004-05-21",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Ministerio de Defensa · final de retirada 21-05-2004",
+          "url": "https://www.defensa.gob.es/gabinete/notasPrensa/2004/05/notaPrensa_10064.html"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero",
+          "cv26-defensa"
+        ],
+        "methodologicalLimits": "Fecha oficial del final de la retirada de Irak; el regreso a España no es el mismo hito."
+      }
+    },
+    {
+      "id": "study-f01-carvajal-prision-2019",
+      "y": 2019.2794520547945,
+      "t": "Prisión provisional de Hugo Carvajal en España",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El juez acordó prisión provisional tras su detención el día anterior.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2019-04-13",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · primera prisión provisional 13-04-2019",
+          "url": "https://www.rtve.es/noticias/20190413/prision-provisional-para-exjefe-contrainteligencia-chavista-detenido-madrid/1923161.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-carvajal"
+        ],
+        "methodologicalLimits": "Decisión cautelar según crónica contemporánea; no equivale a condena ni acredita encargo del CNI."
+      }
+    },
+    {
+      "id": "study-f01-carvajal-libertad-2019",
+      "y": 2019.7068493150684,
+      "t": "Denegación inicial de extradición y libertad provisional de Hugo Carvajal",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Audiencia Nacional acordó su puesta en libertad al rechazar inicialmente la extradición.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2019-09-16",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · libertad provisional 16-09-2019",
+          "url": "https://elpais.com/politica/2019/09/16/actualidad/1568627118_956172.html"
+        },
+        "relatedTelarana": [
+          "cv26-carvajal",
+          "cv26-audiencia"
+        ],
+        "methodologicalLimits": "Resolución inicial posteriormente revocada; no acredita pagos ni presiones ilegales."
+      }
+    },
+    {
+      "id": "study-f01-carvajal-extradicion-autorizada-2019",
+      "y": 2019.8520547945207,
+      "t": "La Audiencia Nacional autoriza la extradición de Hugo Carvajal",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El pleno de la Sala de lo Penal revocó la decisión inicial.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2019-11-08",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · autorización de extradición 08-11-2019",
+          "url": "https://elpais.com/politica/2019/11/08/actualidad/1573241719_965246.html"
+        },
+        "relatedTelarana": [
+          "cv26-carvajal",
+          "cv26-audiencia"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; la ejecución de la entrega se demoró hasta 2023."
+      }
+    },
+    {
+      "id": "study-f01-carvajal-segunda-detencion-2021",
+      "y": 2021.6876712328767,
+      "t": "Segunda detención de Hugo Carvajal en España",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Policía Nacional comunicó su segunda detención.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-09-09",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · segunda detención 09-09-2021",
+          "url": "https://www.rtve.es/noticias/20210909/detienen-madrid-a-hugo-carvajal-exgeneral-venezolano-fugado-reclamado-por-eeuu/2170023.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-carvajal",
+          "cv26-policia"
+        ],
+        "methodologicalLimits": "Fecha de detención documentada; posterior a la libertad provisional de Villarejo."
+      }
+    },
+    {
+      "id": "study-f01-carvajal-extradicion-2023",
+      "y": 2023.545205479452,
+      "t": "Extradición de Hugo Carvajal a Estados Unidos",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Departamento de Justicia estadounidense confirmó la entrega desde España.",
+      "g": [
+        "Europa",
+        "América"
+      ],
+      "p": [
+        "ESP",
+        "USA"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2023-07-19",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Departamento de Justicia EEUU · extradición 19-07-2023",
+          "url": "https://www.justice.gov/es/usao-sdny/pr/ex-funcionario-venezolano-hugo-armando-carvajal-barrios-extraditado-estados-unidos"
+        },
+        "relatedTelarana": [
+          "cv26-carvajal"
+        ],
+        "methodologicalLimits": "La extradición no acredita las acusaciones de Carvajal sobre terceros ni presiones ilícitas."
+      }
+    },
+    {
+      "id": "study-f01-martin-blas-kitchen-2026",
+      "y": 2026.4356164383562,
+      "t": "Declaración de Marcelino Martín Blas en el juicio Kitchen",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El exjefe de Asuntos Internos negó conocer la operación antes de ser imputado.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-06-09",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · declaración 09-06-2026",
+          "url": "https://www.rtve.es/noticias/20260609/villarejo-vuelve-a-declarar-juicio-del-caso-kitchen-tras-conocerse-encuentros-con-leire-diez/17106807.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-martin-blas",
+          "cv26-kitchen"
+        ],
+        "methodologicalLimits": "Crónica de su declaración; se acredita la versión del acusado, no la veracidad de todos sus extremos."
+      }
     }
   ]
 }
