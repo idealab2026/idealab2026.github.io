@@ -7274,6 +7274,226 @@
         ],
         "methodologicalLimits": "Se acredita la comparecencia y su contenido declarado, no la realidad de los pagos alegados ni las cantidades."
       }
+    },
+    {
+      "id": "study-f01-seced-creacion-1972",
+      "y": 1972.1693989071039,
+      "t": "Creación del Servicio Central de Documentación (SECED)",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Decreto 511/1972 creó el SECED, según la orden de estructura publicada en el BOE.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1972-03-03",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · orden de estructura SECED de marzo de 1972",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1972-410"
+        },
+        "relatedTelarana": [
+          "cv26-cesid",
+          "cv26-carrero",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "La norma posterior identifica el decreto de creación; no acredita la existencia ni contenido de Jano."
+      }
+    },
+    {
+      "id": "study-f01-cesid-creacion-1977",
+      "y": 1977.504109589041,
+      "t": "Creación del Centro Superior de Información de la Defensa (CESID)",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Real Decreto 1558/1977 estableció el CESID bajo el Ministerio de Defensa.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1977-07-04",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 1558/1977 de 4 de julio",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-15200"
+        },
+        "relatedTelarana": [
+          "cv26-cesid",
+          "cv26-defensa",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "Fecha del decreto; su creación es posterior a Carrero Blanco y no prueba continuidad de un archivo específico."
+      }
+    },
+    {
+      "id": "study-f01-kissinger-visita-informe-1973",
+      "y": 1973.972602739726,
+      "t": "Telegrama diplomático estadounidense sobre la visita de Kissinger a España",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Un telegrama conservado en FRUS describe conversaciones oficiales sobre la seguridad mediterránea y la cooperación bilateral.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1973-12-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "FRUS · documento 195, informe diplomático 22-12-1973",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195"
+        },
+        "relatedTelarana": [
+          "cv26-kissinger",
+          "cv26-carrero"
+        ],
+        "methodologicalLimits": "Fecha del telegrama, no del encuentro. El contenido diplomático no acredita conocimiento previo ni implicación en un delito."
+      }
+    },
+    {
+      "id": "study-f01-kissinger-memorando-1973",
+      "y": 1973.9698630136986,
+      "t": "Memorando de Kissinger a Nixon sobre la situación política española",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El memorando analiza las consecuencias políticas del fallecimiento de Carrero Blanco y recoge la reivindicación de ETA.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1973-12-21",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "FRUS · documento 196, memorando a Nixon 21-12-1973",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196"
+        },
+        "relatedTelarana": [
+          "cv26-kissinger",
+          "cv26-carrero",
+          "cv26-cia"
+        ],
+        "methodologicalLimits": "Documento contemporáneo desclasificado; no permite inferir participación o conocimiento previo de servicios estadounidenses."
+      }
+    },
+    {
+      "id": "study-f01-espana-israel-relaciones-1986",
+      "y": 1986.0438356164384,
+      "t": "Establecimiento de relaciones diplomáticas plenas entre España e Israel",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La prensa contemporánea documenta el anuncio del establecimiento de relaciones diplomáticas plenas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1986-01-17",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · hemeroteca relaciones diplomáticas España-Israel 17-01-1986",
+          "url": "https://elpais.com/diario/1986/01/17/portada/506300402_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-defensa",
+          "cv26-carrero"
+        ],
+        "methodologicalLimits": "La fecha acredita el establecimiento de relaciones plenas, no la ausencia absoluta de contactos previos entre ambos países."
+      }
+    },
+    {
+      "id": "study-f01-jano-congreso-mayo-2021",
+      "y": 2021.4,
+      "t": "Declaración parlamentaria de Villarejo sobre el archivo Jano",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Diario de Sesiones recoge su afirmación sobre Jano y Control de Togas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-05-27",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso · comparecencia Villarejo 27-05-2021",
+          "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-jano"
+        ],
+        "methodologicalLimits": "Se acredita el acto y la declaración del propio entrevistado; no es corroboración de la existencia del archivo."
+      }
+    },
+    {
+      "id": "study-f01-jano-congreso-octubre-2021",
+      "y": 2021.8,
+      "t": "Nueva declaración parlamentaria de Villarejo sobre el archivo Jano",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Diario de Sesiones registra otra declaración de Villarejo sobre el supuesto archivo.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-10-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso · comparecencia Villarejo 20-10-2021",
+          "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-18.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-jano"
+        ],
+        "methodologicalLimits": "Es otra declaración del mismo testigo, no una fuente independiente sobre los hechos que afirma."
+      }
     }
   ]
 }
