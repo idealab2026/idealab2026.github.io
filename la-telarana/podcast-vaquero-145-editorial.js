@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "originalSourceId": "9c650705-9fd0-4b9e-88fc-f88112d6d898",
     "notebook": "CULTURA - GEOPOLÍTICA - ESPAÑA",
     "editorialReference": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
-    "reviewStage": "auditoria_secuencial_2450_de_3224_segmentos_audio_pendiente",
+    "reviewStage": "auditoria_secuencial_2800_de_3224_segmentos_audio_pendiente",
     "transcriptAvailable": true,
     "timecodesVerified": false,
     "sourceScope": "Subtítulos automáticos recuperados; revisión secuencial parcial. Contrastes institucionales independientes, sin cotejo audiovisual ni validación de alegaciones personales.",
@@ -19,7 +19,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "transcriptPrivateDocVerifiedDate": "2026-11-11",
     "strictAudit": {
       "totalSegments": 3224,
-      "reviewedSegments": 2450,
+      "reviewedSegments": 2800,
       "reviewedRanges": [
         [
           0,
@@ -48,6 +48,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
         [
           2100,
           2450
+        ],
+        [
+          2450,
+          2800
         ]
       ],
       "audioVerified": false
@@ -1691,6 +1695,216 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Desestimó la apelación el 27 de julio de 1992."
+        }
+      ]
+    },
+    {
+      "id": "rv145-asensio",
+      "name": "Juan Asensio Rodríguez",
+      "kind": "Persona",
+      "subtitle": "Empresario cinematográfico almeriense",
+      "note": "Denunciante en el procedimiento contra Abad recogido en STC 34/1996; la prensa de 2004 informa de su condena por el asesinato de Poulin y de su absolución por el homicidio de su esposa.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4190,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Denunciante en el procedimiento contra Abad recogido en STC 34/1996; la prensa de 2004 informa de su condena por el asesinato de Poulin y de su absolución por el homicidio de su esposa."
+        }
+      ]
+    },
+    {
+      "id": "rv145-poulin",
+      "name": "Christian Poulin",
+      "kind": "Persona",
+      "subtitle": "Empresario fallecido en 1992",
+      "note": "Su asesinato el 30 de abril de 1992 consta en prensa contemporánea.",
+      "source": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4566,
+          "source": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Su asesinato el 30 de abril de 1992 consta en prensa contemporánea."
+        }
+      ]
+    },
+    {
+      "id": "rv145-caso-poulin",
+      "name": "Caso Christian Poulin",
+      "kind": "Acontecimiento",
+      "subtitle": "Investigación judicial de 1992",
+      "note": "Garzón procesó a Asensio, según prensa de noviembre de 1992. Prensa posterior documenta condena; no se ha localizado el fallo original.",
+      "source": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4708,
+          "source": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Garzón procesó a Asensio, según prensa de noviembre de 1992. Prensa posterior documenta condena; no se ha localizado el fallo original."
+        }
+      ]
+    },
+    {
+      "id": "rv145-garzon",
+      "name": "Baltasar Garzón",
+      "kind": "Persona",
+      "subtitle": "Magistrado e inspector del CGPJ",
+      "note": "Ejerció en Almería, fue inspector delegado del CGPJ para Andalucía en 1987 y pasó a la Audiencia Nacional en 1988.",
+      "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4690,
+          "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Ejerció en Almería, fue inspector delegado del CGPJ para Andalucía en 1987 y pasó a la Audiencia Nacional en 1988."
+        }
+      ]
+    },
+    {
+      "id": "rv145-cgpj",
+      "name": "Consejo General del Poder Judicial",
+      "kind": "Institución",
+      "subtitle": "Órgano de gobierno judicial",
+      "note": "Nombró inspector delegado para Andalucía a Garzón en 1987.",
+      "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4760,
+          "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Nombró inspector delegado para Andalucía a Garzón en 1987."
+        }
+      ]
+    },
+    {
+      "id": "rv145-jci5",
+      "name": "Juzgado Central de Instrucción n.º 5",
+      "kind": "Institución",
+      "subtitle": "Audiencia Nacional",
+      "note": "Garzón fue designado titular en 1988.",
+      "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4764,
+          "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Garzón fue designado titular en 1988."
+        }
+      ]
+    },
+    {
+      "id": "rv145-incendio-cronica",
+      "name": "Incendio de la rotativa de La Crónica (1985)",
+      "kind": "Acontecimiento",
+      "subtitle": "Septiembre de 1985",
+      "note": "La prensa contemporánea informa del incendio y de la investigación policial; no identifica de forma concluyente al responsable.",
+      "source": "https://elpais.com/diario/1985/10/01/sociedad/496969208_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4270,
+          "source": "https://elpais.com/diario/1985/10/01/sociedad/496969208_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: La prensa contemporánea informa del incendio y de la investigación policial; no identifica de forma concluyente al responsable."
+        }
+      ]
+    },
+    {
+      "id": "rv145-ataque-abad-1989",
+      "name": "Ataque contra Joaquín Abad (1989)",
+      "kind": "Acontecimiento",
+      "subtitle": "Julio de 1989",
+      "note": "Ataque recogido por El País el 5 de julio de 1989; Abad resultó ileso. Autoría no establecida aquí.",
+      "source": "https://elpais.com/diario/1989/07/05/espana/615592817_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4333,
+          "source": "https://elpais.com/diario/1989/07/05/espana/615592817_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Ataque recogido por El País el 5 de julio de 1989; Abad resultó ileso. Autoría no establecida aquí."
+        }
+      ]
+    },
+    {
+      "id": "rv145-ataque-abad-1992",
+      "name": "Ataque contra Joaquín Abad (1992)",
+      "kind": "Acontecimiento",
+      "subtitle": "Marzo de 1992",
+      "note": "Servimedia informó el 7 de marzo de 1992 de un ataque contra Abad, que resultó ileso. Autoría no establecida aquí.",
+      "source": "https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4433,
+          "source": "https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Servimedia informó el 7 de marzo de 1992 de un ataque contra Abad, que resultó ileso. Autoría no establecida aquí."
+        }
+      ]
+    },
+    {
+      "id": "rv145-muerte-asensio",
+      "name": "Asesinato de Juan Asensio (2004)",
+      "kind": "Acontecimiento",
+      "subtitle": "6 de febrero de 2004",
+      "note": "La prensa contemporánea documenta la muerte violenta del empresario; no se establece autoría.",
+      "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4660,
+          "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: La prensa contemporánea documenta la muerte violenta del empresario; no se establece autoría."
         }
       ]
     }
@@ -3453,6 +3667,270 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Desestimación de apelación de 27/07/1992. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-1",
+      "a": "rv145-asensio",
+      "b": "rv145-stc-34-1996",
+      "type": "Denunciante y compareciente en amparo",
+      "confidence": "documentado",
+      "note": "Denunciante y compareciente en amparo. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4190,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Denunciante y compareciente en amparo. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-2",
+      "a": "rv145-asensio",
+      "b": "rv145-joaquin-abad",
+      "type": "Enfrentamiento judicial documentado",
+      "confidence": "documentado",
+      "note": "Enfrentamiento judicial documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4190,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Enfrentamiento judicial documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-3",
+      "a": "rv145-poulin",
+      "b": "rv145-caso-poulin",
+      "type": "Víctima del homicidio investigado",
+      "confidence": "documentado",
+      "note": "Víctima del homicidio investigado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4566,
+          "source": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Víctima del homicidio investigado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-4",
+      "a": "rv145-asensio",
+      "b": "rv145-caso-poulin",
+      "type": "Procesamiento documentado por prensa contemporánea",
+      "confidence": "documentado",
+      "note": "Procesamiento documentado por prensa contemporánea. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4708,
+          "source": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Procesamiento documentado por prensa contemporánea. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-5",
+      "a": "rv145-garzon",
+      "b": "rv145-caso-poulin",
+      "type": "Juez instructor según prensa contemporánea",
+      "confidence": "documentado",
+      "note": "Juez instructor según prensa contemporánea. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4708,
+          "source": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Juez instructor según prensa contemporánea. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-6",
+      "a": "rv145-garzon",
+      "b": "rv145-cgpj",
+      "type": "Inspector delegado en Andalucía (1987)",
+      "confidence": "documentado",
+      "note": "Inspector delegado en Andalucía (1987). Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4760,
+          "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Inspector delegado en Andalucía (1987). Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-7",
+      "a": "rv145-garzon",
+      "b": "rv145-jci5",
+      "type": "Titular desde 1988",
+      "confidence": "documentado",
+      "note": "Titular desde 1988. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4764,
+          "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Titular desde 1988. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-8",
+      "a": "rv145-jci5",
+      "b": "rv145-audiencia-nacional",
+      "type": "Órgano judicial integrado",
+      "confidence": "documentado",
+      "note": "Órgano judicial integrado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4764,
+          "source": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Órgano judicial integrado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-9",
+      "a": "rv145-cronica",
+      "b": "rv145-incendio-cronica",
+      "type": "Rotativa afectada por incendio",
+      "confidence": "documentado",
+      "note": "Rotativa afectada por incendio. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://elpais.com/diario/1985/10/01/sociedad/496969208_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4270,
+          "source": "https://elpais.com/diario/1985/10/01/sociedad/496969208_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Rotativa afectada por incendio. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-10",
+      "a": "rv145-joaquin-abad",
+      "b": "rv145-ataque-abad-1989",
+      "type": "Víctima de ataque documentado",
+      "confidence": "documentado",
+      "note": "Víctima de ataque documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://elpais.com/diario/1989/07/05/espana/615592817_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4333,
+          "source": "https://elpais.com/diario/1989/07/05/espana/615592817_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Víctima de ataque documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-11",
+      "a": "rv145-joaquin-abad",
+      "b": "rv145-ataque-abad-1992",
+      "type": "Víctima de ataque documentado",
+      "confidence": "documentado",
+      "note": "Víctima de ataque documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4433,
+          "source": "https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Víctima de ataque documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo8-edge-12",
+      "a": "rv145-asensio",
+      "b": "rv145-muerte-asensio",
+      "type": "Víctima de homicidio documentado",
+      "confidence": "documentado",
+      "note": "Víctima de homicidio documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques.",
+      "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4660,
+          "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Víctima de homicidio documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
         }
       ]
     }
