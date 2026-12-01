@@ -8314,7 +8314,7 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "audioVerified": false
     }
   }
-];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690],[3690,3964]],"reviewedSegments":3964,"textCoverage":95.6,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":3964,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":376,"documentaryChecks":198,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio. Tramo 15: informe original de 1994, portada de El Mundo, identificación y circunstancias del militar, motivos de escuchas, conversación Manglano, diarios y libro íntegros, imputaciones personales, autoría de difusión de fotos y reuniones sindicales no acreditados. Se corrige pasaporte, se distingue predicción electoral de resultado observado y se reutiliza el hito de convocatoria F02."};})();
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690],[3690,3964],[3964,4146]],"reviewedSegments":4146,"textCoverage":100,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":4146,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":396,"documentaryChecks":209,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio. Tramo 15: informe original de 1994, portada de El Mundo, identificación y circunstancias del militar, motivos de escuchas, conversación Manglano, diarios y libro íntegros, imputaciones personales, autoría de difusión de fotos y reuniones sindicales no acreditados. Se corrige pasaporte, se distingue predicción electoral de resultado observado y se reutiliza el hito de convocatoria F02. Tramo 16: faltan expediente policial y orden de busca y captura, declaraciones de Rosón y Curiel, reuniones privadas, documentación patrimonial de Pastor Ridruejo, entrevista original de 2003 y resolución de cese partidario, identificación de incidentes institucionales y prueba de predicciones penales. Texto agotado; permanecen pendientes cotejo audiovisual y QA integral."};})();
 
 (function(){"use strict";var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d)return;var additions=[
   {
@@ -8866,6 +8866,461 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185",
       "status": "fuente-externa",
       "text": "Cese por celebración de elecciones; presidente en funciones.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});})();
+
+(function(){"use strict";var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d)return;var additions=[
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8454,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8454s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La prensa de octubre de 1980 documenta la huelga de celo y su cargo de secretario de coordinación del SPCSP. No se acredita que paralizara España; la crónica del día 26 recoge su declaración de que pretendían no perjudicar al público.",
+      "captionSegment": 3964,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-roson",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8470,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8470s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Juan José Rosón fue ministro del Interior desde el 2 de mayo de 1980. Las fechas recordadas se precisan con hemeroteca y registro institucional.",
+      "captionSegment": 3971,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-roson",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8491,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8491s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha localizado declaración original en que Rosón equiparase esa protesta con una conspiración golpista. No se deduce coordinación ilícita.",
+      "captionSegment": 3980,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-carrillo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8510,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8510s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El supuesto encuentro y petición de apoyo no se acreditan con agenda, acta o testimonio independiente.",
+      "captionSegment": 3987,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-curiel",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8517,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8517s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha recuperado la declaración atribuida a Curiel ni el respaldo concreto del PCE a esta huelga.",
+      "captionSegment": 3991,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8532,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8532s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La condición de inspector expedientado está documentada, pero no se ha localizado orden de busca y captura ni prueba de seis meses de huida.",
+      "captionSegment": 3997,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-felipe-gonzalez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8538,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8538s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La conversación atribuida a Felipe González después de la protesta no está corroborada; no se registra como vínculo de intercambio de favores.",
+      "captionSegment": 4000,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-suarez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8555,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8555s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La comparación del carisma y agradecimiento de dirigentes políticos es una apreciación subjetiva.",
+      "captionSegment": 4010,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-pastor-ridruejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8572,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8572s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Promotor de Reforma Democrática y presidente de AP elegido en enero de 1978, con Fraga como secretario general. Nació en Zaragoza, no en Soria; no consta prueba de que destinara todo su patrimonio a la política.",
+      "captionSegment": 4017,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-aznar",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8594,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8594s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Pastor Ridruejo organizó el congreso de 1990 que inició la presidencia de Aznar. No acredita la conversación de recomendación ni que fuese el único responsable de su ascenso.",
+      "captionSegment": 4027,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-pastor-ridruejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8611,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8611s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Doctorado en la Sorbona y oposición pública al apoyo a la guerra de Irak en 2003, documentados. No se acredita su conversación sobre la visita francesa.",
+      "captionSegment": 4034,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-pastor-ridruejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8646,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8646s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La necrológica acredita sus declaraciones críticas a El Mundo; no prueba mediación de Villarejo, portada exacta ni cese por represalia. No se ha recuperado la entrevista original.",
+      "captionSegment": 4050,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8684,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8684s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado anticipa futuros problemas penales; sin fecha límite ni acreditación judicial específica no puede clasificarse como hecho ni como pronóstico cumplido.",
+      "captionSegment": 4070,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "prediccion"
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8698,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8698s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La investigación española y colaboración DHS están documentadas. No se ha encontrado acreditación de una acusación estadounidense por narcotráfico ni de un futuro pacto o delación. Presunción de inocencia; no se crean vínculos criminales.",
+      "captionSegment": 4076,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8722,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8722s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El Gobierno dirige la administración civil y militar; la policía judicial está funcionalmente subordinada a jueces, tribunales y Fiscalía. No implica control personal ilimitado sobre causas judiciales.",
+      "captionSegment": 4086,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-guardia-civil",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8737,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8737s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Referencia ambigua a un incidente con un mando sin identificación inequívoca en este texto. No se crea ficha acusatoria ni se generaliza a la institución.",
+      "captionSegment": 4094,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8759,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8759s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alusión imprecisa a un caso disciplinario o penal; no se infiere identidad ni responsabilidad sin resolución o expediente identificable.",
+      "captionSegment": 4106,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8769,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8769s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración general sobre impunidad y deterioro institucional; no es una medición de incidencia ni demuestra una trama.",
+      "captionSegment": 4111,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8791,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8791s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Reiteración de la predicción electoral del tramo 15. No se cuenta como predicción distinta ni se duplica el hito de convocatoria. El desenlace electoral no prueba la convicción privada.",
+      "captionSegment": 4121,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "prediccion"
+    }
+  },
+  {
+    "id": "cv26-pedro-banos",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 16",
+      "timeSec": 8802,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8802s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Despedida y llamada a suscripción hasta el segmento 4146; sin nuevas alegaciones factuales. Se ha revisado el texto hasta 02:27:21.",
+      "captionSegment": 4127,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_editorial"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · huelga de celo 26-10-1980",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1980/10/26/espana/341362802_850215.html",
+      "status": "fuente-externa",
+      "text": "Crónica contemporánea: Villarejo era secretario de coordinación del sindicato policial y defendía acciones de impacto interno.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · crisis sindical 29-10-1980",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1980/10/29/espana/341622011_850215.html",
+      "status": "fuente-externa",
+      "text": "Documenta su condición de directivo y expedientado en el conflicto; no acredita seis meses de busca y captura.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · expediente sindical 30-10-1980",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1980/10/30/espana/341708414_850215.html?outputType=amp",
+      "status": "fuente-externa",
+      "text": "Declara que eventuales asambleas permanentes podrían provocar primeras paralizaciones.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-roson",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Congreso · biografía institucional de Juan José Rosón",
+      "timeSec": null,
+      "source": "https://www.congreso.es/es/historico-diputados?_historicodiputados_mvcRenderCommandName=mostrarDetalle&_historicodiputados_nume=66635&p_p_id=historicodiputados&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "status": "fuente-externa",
+      "text": "Ministro del Interior desde 02-05-1980 hasta 02-12-1982, con nombramientos sucesivos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-roson",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Moncloa · Gobierno I Legislatura",
+      "timeSec": null,
+      "source": "https://www.lamoncloa.gob.es/gobierno/gobiernosporlegislaturas/paginas/i%20legislatura.aspx",
+      "status": "fuente-externa",
+      "text": "Remodelación de mayo de 1980, RD 792/1980.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pastor-ridruejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · congresos nacionales AP/PP",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20080612/tres-decadas-de-congresos-nacionales-de-alianza-popular-al-partido-popular-de-fraga-a-rajoy/86130.shtml",
+      "status": "fuente-externa",
+      "text": "II Congreso de enero de 1978: Pastor presidente y Fraga secretario general; transformación de AP en PP y sucesión en 1990.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pastor-ridruejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · necrológica 09-07-2010",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/2010/07/09/necrologicas/1278626401_850215.html",
+      "status": "fuente-externa",
+      "text": "Nació en Zaragoza, doctorado en la Sorbona, promotor de Reforma Democrática, organizador del congreso de 1990 y crítico con Irak en 2003. No acredita conversaciones privadas ni destitución causal.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · prórroga de investigación 11-11-2026",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2026-11-11/juez-prorroga-investigacion-zapatero/",
+      "status": "fuente-externa",
+      "text": "Prórroga de instrucción por presunto tráfico de influencias, sin condena ni prueba de acusación estadounidense por narcotráfico.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · alcance de investigación 10-11-2026",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2026-11-10/audiencia-nacional-investigar-zapatero-trafico-influencias-bolivia/",
+      "status": "fuente-externa",
+      "text": "La Audiencia Nacional avala investigar un pago relacionado con intermediación en Bolivia; no acredita delito.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · colaboración DHS 20-05-2026",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2026-05-20/el-departamento-de-seguridad-nacional-de-estados-unidos-colaboro-en-la-investigacion-sobre-zapatero.html",
+      "status": "fuente-externa",
+      "text": "Confirma colaboración estadounidense en investigación española, no una imputación penal en Estados Unidos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Constitución Española",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20260520",
+      "status": "fuente-externa",
+      "text": "Arts. 97, 104 y 126: dirección gubernamental y dependencia funcional de policía judicial respecto de autoridades judiciales y fiscales.",
       "audioVerified": false
     }
   }
