@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 51 subsequent
+// F01: the five original events remain mandatory. The 60 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -93,6 +93,16 @@ const reviewedF01=[
     "study-f01-11m-supremo-2008",
     "2008-07-17",
     "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml"
+  ],
+  [
+    "study-f01-11m-vista-fin-2007",
+    "2007-07-02",
+    "https://elpais.com/elpais/2007/07/02/actualidad/1183364218_850215.html"
+  ],
+  [
+    "study-f01-11m-vista-inicio-2007",
+    "2007-02-15",
+    "https://www.rtve.es/noticias/20240229/veinte-anos-del-11m/15991956.shtml"
   ],
   [
     "study-f01-23f-desclasificacion-2026",
@@ -220,6 +230,16 @@ const reviewedF01=[
     "https://www.publico.es/politica/cloacas-interior-florentino-perez-director-cni-me-dijo-hiciera-caso-dosieres-villarejo-inventaba.html"
   ],
   [
+    "study-f01-garcia-ortiz-nulidad-2026",
+    "2026-02-26",
+    "https://www.rtve.es/noticias/20260226/supremo-rechaza-anular-condena-exfiscal-general-estado-revelacion-secretos/16955912.shtml"
+  ],
+  [
+    "study-f01-garcia-ortiz-sentencia-2025",
+    "2025-12-09",
+    "https://efe.com/espana/2025-12-09/sentencia-fiscal-general-tribunal-supremo/"
+  ],
+  [
     "study-f01-jano-congreso-mayo-2021",
     "2021-05-27",
     "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
@@ -260,6 +280,11 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-8628"
   ],
   [
+    "study-f01-maduro-captura-2026",
+    "2026-01-03",
+    "https://transcripts.un.org/en/hrc/63/18"
+  ],
+  [
     "study-f01-martin-blas-congreso-2024",
     "2024-11-19",
     "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
@@ -275,9 +300,19 @@ const reviewedF01=[
     "https://www.europapress.es/nacional/noticia-anticorrupcion-recurre-archivo-investigacion-moncloacom-extorsion-caso-villarejo-20200207130939.html"
   ],
   [
+    "study-f01-pegasus-segundo-archivo-2026",
+    "2026-01-22",
+    "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml"
+  ],
+  [
     "study-f01-perejil-acuerdo-2002",
     "2002-07-20",
     "https://elpais.com/elpais/2002/07/20/actualidad/1027153017_850215.html"
+  ],
+  [
+    "study-f01-prediccion-villarejo-2025",
+    "2025-08-28",
+    "https://podcastrex.com/shows/genesis-224-podcast/episodes?page=3"
   ],
   [
     "study-f01-pujol-visto-sentencia-2026",
@@ -345,6 +380,16 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481"
   ],
   [
+    "study-f01-zapatero-declaracion-2026",
+    "2026-06-17",
+    "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml"
+  ],
+  [
+    "study-f01-zapatero-imputacion-2026",
+    "2026-05-19",
+    "https://www.rtve.es/noticias/20260519/zapatero-imputado-caso-plus-ultra-audiencia-nacional/17075012.shtml"
+  ],
+  [
     "study-v1-11m-2004",
     "2004-03-11",
     "https://boe.es/diario_boe/txt.php?id=BOE-A-2004-4525"
@@ -373,7 +418,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],56,"F01: cinco hitos iniciales y 51 incorporaciones revisadas");
+assert.equal(bySource[1],65,"F01: cinco hitos iniciales y 60 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
