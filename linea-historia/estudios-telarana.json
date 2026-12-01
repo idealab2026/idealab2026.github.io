@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -7054,6 +7054,225 @@
           "cv26-tandem"
         ],
         "methodologicalLimits": "Se documenta el cambio de situación cautelar en esa fecha. La libertad provisional no supone absolución, archivo del procedimiento ni pronunciamiento definitivo sobre los hechos investigados."
+      }
+    },
+    {
+      "id": "study-f01-ficheros-penitenciarios-2011",
+      "y": 2011.227397260274,
+      "t": "Reforma del Reglamento Penitenciario sobre ficheros de internos",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RD 419/2011 modificó el art. 6.2 sobre ficheros de internos por razones de seguridad, buen orden e integridad.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2011-03-25",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 419/2011, de 25 de marzo",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5463"
+        },
+        "relatedTelarana": [
+          "cv26-interior",
+          "cv26-villarejo"
+        ],
+        "methodologicalLimits": "Fecha del real decreto; no acredita inclusión de Villarejo ni ninguna medida individual en prisión."
+      }
+    },
+    {
+      "id": "study-f01-seguridad-privada-2014",
+      "y": 2014.2547945205479,
+      "t": "Ley de Seguridad Privada de 2014",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Ley 5/2014 regula los límites de la investigación privada, incluido el deber de denunciar delitos perseguibles de oficio.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2014-04-04",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 5/2014 de Seguridad Privada, arts. 10, 37 y 48",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649"
+        },
+        "relatedTelarana": [
+          "cv26-interior",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de la ley, no de entrada en vigor; no determina la legalidad del trabajo del detective en la pieza 28."
+      }
+    },
+    {
+      "id": "study-f01-reforma-lecrim-2015",
+      "y": 2015.7589041095891,
+      "t": "Reforma de la LECrim sobre medidas de investigación tecnológica",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La LO 13/2015 regula requisitos y garantías de las medidas de investigación tecnológica.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2015-10-05",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · LO 13/2015",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-10725"
+        },
+        "relatedTelarana": [
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de la ley orgánica; la aplicación a medidas concretas requiere autos originales y expediente completo."
+      }
+    },
+    {
+      "id": "study-f01-agendas-registro-2020",
+      "y": 2020.8005464480875,
+      "t": "Registro judicial e incautación de trece agendas de Villarejo",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Un auto posterior documenta el registro, el hallazgo de trece agendas y la ampliación de la autorización para intervenirlas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2020-10-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Auto JCI 6, pieza 7, 01-06-2021 · copia publicada por El País",
+          "url": "https://ep00.epimg.net/descargables/2021/06/02/6accbb1893ddcddf7c605d7f66b4bb61.pdf"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-tandem",
+          "cv26-kitchen"
+        ],
+        "methodologicalLimits": "Fecha que consta en el auto posterior de 1 de junio de 2021; no se ha consultado el auto habilitante ni se ha verificado el CSV."
+      }
+    },
+    {
+      "id": "study-f01-agendas-auto-kitchen-2021",
+      "y": 2021.4136986301369,
+      "t": "Auto de Kitchen sobre las agendas procedentes de la pieza 28",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El JCI 6 ordenó incorporar a Kitchen un oficio policial sobre las agendas y señaló la necesidad de contrastar sus anotaciones.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-06-01",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Auto JCI 6, pieza 7, 01-06-2021 · copia publicada por El País",
+          "url": "https://ep00.epimg.net/descargables/2021/06/02/6accbb1893ddcddf7c605d7f66b4bb61.pdf"
+        },
+        "relatedTelarana": [
+          "cv26-tandem",
+          "cv26-kitchen",
+          "cv26-villarejo"
+        ],
+        "methodologicalLimits": "Fecha literal del auto (firmas 2 de junio); copia publicada por prensa, CSV sin verificar y captura no recuperada. No equivale a sentencia."
+      }
+    },
+    {
+      "id": "study-f01-agendas-copia-2022",
+      "y": 2022.2082191780821,
+      "t": "Comunicación de la orden de entregar a Villarejo una copia de las agendas",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La prensa informó de que la Sección Tercera estimó el recurso frente a la negativa del instructor.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2022-03-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · orden de entregar copia de agendas, 18-03-2022",
+          "url": "https://elpais.com/espana/2022-03-18/la-audiencia-nacional-ordena-que-villarejo-reciba-una-copia-de-sus-agendas.html"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de noticia corroborada por otras crónicas; auto de apelación íntegro no consultado. No implica nulidad del registro."
+      }
+    },
+    {
+      "id": "study-f01-martin-blas-congreso-2024",
+      "y": 2024.8825136612022,
+      "t": "Comparecencia de Marcelino Martín-Blas ante la comisión de investigación de Operación Cataluña",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Diario de Sesiones recoge preguntas sobre fondos reservados y respuestas que distinguen grabaciones, documentación e investigación inconclusa.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2024-11-19",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso · Diario de Sesiones CI 16, 19-11-2024",
+          "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "cv26-martin-blas",
+          "cv26-cataluna",
+          "cv26-javier-rosa"
+        ],
+        "methodologicalLimits": "Se acredita la comparecencia y su contenido declarado, no la realidad de los pagos alegados ni las cantidades."
       }
     }
   ]
