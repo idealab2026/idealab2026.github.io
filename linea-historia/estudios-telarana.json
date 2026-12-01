@@ -8978,6 +8978,165 @@
         ],
         "methodologicalLimits": "Hecho posterior al episodio, relevante para evaluar una predicción. No demuestra las motivaciones personales del presidente ni el sentido de la futura investidura."
       }
+    },
+    {
+      "id": "study-f01-roson-interior-1980",
+      "y": 1980.3333333333333,
+      "t": "Nombramiento de Juan José Rosón como ministro del Interior",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Juan José Rosón Pérez asumió la cartera de Interior en la remodelación del Gobierno de Adolfo Suárez de mayo de 1980, según la ficha biográfica del Congreso y la cronología oficial de gobiernos.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1980-05-02",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso · biografía institucional de Juan José Rosón",
+          "url": "https://www.congreso.es/es/historico-diputados?_historicodiputados_mvcRenderCommandName=mostrarDetalle&_historicodiputados_nume=66635&p_p_id=historicodiputados&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "cv26-roson",
+          "cv26-interior"
+        ],
+        "methodologicalLimits": "Fecha del nombramiento; no acredita las conversaciones o valoraciones sobre la huelga que Villarejo le atribuye."
+      }
+    },
+    {
+      "id": "study-f01-huelga-policia-villarejo-1980",
+      "y": 1980.8169398907103,
+      "t": "Huelga de celo de la policía y declaraciones sindicales de Villarejo",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La crónica de El País del 26 de octubre de 1980 identifica a José Villarejo como secretario de coordinación del sindicato policial y describe una protesta en marcha, sin incidentes en esa fecha.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1980-10-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · huelga de celo 26-10-1980",
+          "url": "https://elpais.com/diario/1980/10/26/espana/341362802_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-policia",
+          "cv26-roson"
+        ],
+        "methodologicalLimits": "Fecha de publicación y constatación contemporánea de la protesta, no fecha de inicio. No acredita una paralización general del país ni todas las afirmaciones autobiográficas."
+      }
+    },
+    {
+      "id": "study-f01-pastor-presidencia-ap-1978",
+      "y": 1978.0767123287671,
+      "t": "Félix Pastor Ridruejo elegido presidente de Alianza Popular",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El segundo congreso de Alianza Popular, celebrado los días 28 y 29 de enero de 1978, eligió a Félix Pastor Ridruejo presidente del partido y a Manuel Fraga secretario general, según la retrospectiva de RTVE.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1978-01-29",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · congresos nacionales AP/PP",
+          "url": "https://www.rtve.es/noticias/20080612/tres-decadas-de-congresos-nacionales-de-alianza-popular-al-partido-popular-de-fraga-a-rajoy/86130.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-pastor-ridruejo",
+          "cv26-fraga",
+          "cv26-pp"
+        ],
+        "methodologicalLimits": "Fecha de clausura del congreso; acredita cargos partidarios y no supuestos acuerdos privados o financiación personal."
+      }
+    },
+    {
+      "id": "study-f01-zapatero-investigacion-bolivia-2026",
+      "y": 2026.8575342465754,
+      "t": "La Audiencia Nacional avala ampliar el alcance de la investigación sobre Zapatero",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Según EFE, la Sala avaló que la investigación abierta al expresidente incluyese un pago de un grupo empresarial peruano asociado a una intermediación presuntamente realizada en Bolivia.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-11-10",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · alcance de investigación 10-11-2026",
+          "url": "https://efe.com/espana/2026-11-10/audiencia-nacional-investigar-zapatero-trafico-influencias-bolivia/"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero",
+          "cv26-audiencia",
+          "cv26-plus-caso"
+        ],
+        "methodologicalLimits": "Noticia posterior a la entrevista. Es una decisión procesal de investigación, no condena ni acreditación de las imputaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f01-zapatero-prorroga-investigacion-2026",
+      "y": 2026.8602739726027,
+      "t": "Prórroga de la investigación judicial sobre Rodríguez Zapatero",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "EFE informó el 11 de noviembre de 2026 de que el juez de la Audiencia Nacional José Luis Calama prorrogó la instrucción del caso Plus Ultra por seis meses, al quedar diligencias pendientes.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-11-11",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · prórroga de investigación 11-11-2026",
+          "url": "https://efe.com/espana/2026-11-11/juez-prorroga-investigacion-zapatero/"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero",
+          "cv26-audiencia",
+          "cv26-plus-caso"
+        ],
+        "methodologicalLimits": "Actuación procesal posterior a la entrevista, no sentencia ni prueba de cargos penales formulados en Estados Unidos."
+      }
     }
   ]
 }
