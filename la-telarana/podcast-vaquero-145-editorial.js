@@ -8,10 +8,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "originalSourceId": "9c650705-9fd0-4b9e-88fc-f88112d6d898",
     "notebook": "CULTURA - GEOPOLÍTICA - ESPAÑA",
     "editorialReference": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
-    "reviewStage": "auditoria_secuencial_2800_de_3224_segmentos_audio_pendiente",
+    "reviewStage": "cobertura_textual_completa_3224_de_3224_audio_y_QA_pendientes",
     "transcriptAvailable": true,
     "timecodesVerified": false,
-    "sourceScope": "Subtítulos automáticos recuperados; revisión secuencial parcial. Contrastes institucionales independientes, sin cotejo audiovisual ni validación de alegaciones personales.",
+    "sourceScope": "Transcripción automática revisada secuencialmente en su totalidad. Cotejo audiovisual y QA integral pendientes. Los contrastes de contexto no acreditan automáticamente las declaraciones.",
     "legalNote": "Título original conservado como metadato. No inferir ni publicar especulaciones sobre sexualidad o vida privada de terceras personas. Toda acusación de delito se trata como alegación sin acreditar.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 92493,
@@ -19,7 +19,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "transcriptPrivateDocVerifiedDate": "2026-11-11",
     "strictAudit": {
       "totalSegments": 3224,
-      "reviewedSegments": 2800,
+      "reviewedSegments": 3224,
       "reviewedRanges": [
         [
           0,
@@ -52,6 +52,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
         [
           2450,
           2800
+        ],
+        [
+          2800,
+          3224
         ]
       ],
       "audioVerified": false
@@ -1892,7 +1896,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
       "name": "Asesinato de Juan Asensio (2004)",
       "kind": "Acontecimiento",
       "subtitle": "6 de febrero de 2004",
-      "note": "La prensa contemporánea documenta la muerte violenta del empresario; no se establece autoría.",
+      "note": "La prensa contemporánea documenta la muerte violenta del empresario; no se establece autoría. Europa Press informó el 6 de febrero de 2008 de que la investigación continuaba abierta y sin detenciones. Esto contradice la afirmación de que nunca se investigó.",
       "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
       "photo": "",
       "topic3d": "politica",
@@ -1905,6 +1909,246 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
           "status": "documentado",
           "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: La prensa contemporánea documenta la muerte violenta del empresario; no se establece autoría."
+        },
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4830,
+          "source": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Investigación abierta cuatro años después del fallecimiento; sin detenciones a esa fecha."
+        }
+      ]
+    },
+    {
+      "id": "rv145-marruecos",
+      "name": "Marruecos",
+      "kind": "Estado",
+      "subtitle": "Estado vecino de España",
+      "note": "Parte del acuerdo sobre Perejil de 2002; objeto de la resolución europea sobre Ceuta de 2021.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Parte del acuerdo sobre Perejil de 2002; objeto de la resolución europea sobre Ceuta de 2021."
+        }
+      ]
+    },
+    {
+      "id": "rv145-perejil-2002",
+      "name": "Crisis del islote de Perejil (2002)",
+      "kind": "Acontecimiento",
+      "subtitle": "Acuerdo de retorno a la situación anterior",
+      "note": "Entendimiento de 20 de julio, confirmado formalmente el 22 de julio de 2002.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Entendimiento de 20 de julio, confirmado formalmente el 22 de julio de 2002."
+        }
+      ]
+    },
+    {
+      "id": "rv145-powell",
+      "name": "Colin Powell",
+      "kind": "Persona",
+      "subtitle": "Secretario de Estado de EE. UU. en 2002",
+      "note": "Participó en la mediación diplomática del acuerdo de Perejil.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Participó en la mediación diplomática del acuerdo de Perejil."
+        }
+      ]
+    },
+    {
+      "id": "rv145-ana-palacio",
+      "name": "Ana Palacio",
+      "kind": "Persona",
+      "subtitle": "Ministra española de Asuntos Exteriores en 2002",
+      "note": "Participó en la reunión bilateral del 22 de julio de 2002.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Participó en la reunión bilateral del 22 de julio de 2002."
+        }
+      ]
+    },
+    {
+      "id": "rv145-benaissa",
+      "name": "Mohamed Benaissa",
+      "kind": "Persona",
+      "subtitle": "Ministro marroquí de Asuntos Exteriores en 2002",
+      "note": "Participó en la reunión bilateral del 22 de julio de 2002.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Participó en la reunión bilateral del 22 de julio de 2002."
+        }
+      ]
+    },
+    {
+      "id": "rv145-parlamento-europeo",
+      "name": "Parlamento Europeo",
+      "kind": "Institución",
+      "subtitle": "Institución de la Unión Europea",
+      "note": "Aprobó la resolución sobre Ceuta el 10 de junio de 2021.",
+      "source": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/human-rights-breaches-at-the-spanish-moroccan-border-in-russia-and-in-sri-lanka",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5040,
+          "source": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/human-rights-breaches-at-the-spanish-moroccan-border-in-russia-and-in-sri-lanka",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Aprobó la resolución sobre Ceuta el 10 de junio de 2021."
+        }
+      ]
+    },
+    {
+      "id": "rv145-ceuta-2021",
+      "name": "Crisis migratoria de Ceuta (2021)",
+      "kind": "Acontecimiento",
+      "subtitle": "Contexto histórico independiente",
+      "note": "El Parlamento Europeo documentó la crisis de mayo de 2021 y condenó la utilización de menores como instrumento de presión. No se identifica como el episodio de 2026 al que alude la entrevista.",
+      "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5040,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El Parlamento Europeo documentó la crisis de mayo de 2021 y condenó la utilización de menores como instrumento de presión. No se identifica como el episodio de 2026 al que alude la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-lo-4-1981",
+      "name": "Ley Orgánica 4/1981 de los estados de alarma, excepción y sitio",
+      "kind": "Documento",
+      "subtitle": "1 de junio de 1981",
+      "note": "Regula las situaciones extraordinarias y la autorización previa del Congreso para el estado de excepción.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5063,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Regula las situaciones extraordinarias y la autorización previa del Congreso para el estado de excepción."
+        }
+      ]
+    },
+    {
+      "id": "rv145-fgee",
+      "name": "Federación de Gremios de Editores de España",
+      "kind": "Organización",
+      "subtitle": "Entidad responsable del Barómetro de Lectura",
+      "note": "El barómetro de 2025 informa de que el 66,2 % lee libros por ocio.",
+      "source": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4901,
+          "source": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El barómetro de 2025 informa de que el 66,2 % lee libros por ocio."
+        }
+      ]
+    },
+    {
+      "id": "rv145-barometro-2025",
+      "name": "Barómetro de Hábitos de Lectura y Compra de Libros 2025",
+      "kind": "Documento",
+      "subtitle": "Publicado en enero de 2026",
+      "note": "El 66,2 % lee por ocio. Contraste estadístico de la afirmación general de descenso de lectura, no de las ventas particulares del entrevistado.",
+      "source": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4901,
+          "source": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El 66,2 % lee por ocio. Contraste estadístico de la afirmación general de descenso de lectura, no de las ventas particulares del entrevistado."
+        }
+      ]
+    },
+    {
+      "id": "rv145-policia-nacional",
+      "name": "Policía Nacional",
+      "kind": "Institución",
+      "subtitle": "Cuerpo policial español",
+      "note": "La investigación de la muerte de Asensio seguía abierta en febrero de 2008 según Europa Press.",
+      "source": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4830,
+          "source": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): La investigación de la muerte de Asensio seguía abierta en febrero de 2008 según Europa Press."
         }
       ]
     }
@@ -3931,6 +4175,270 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
           "status": "documentado",
           "text": "Contraste externo; minutaje ASR aproximado, sin cotejo audiovisual: Víctima de homicidio documentado. Hecho documental de contexto; no acredita el conjunto de alegaciones ni la autoría de otros ataques."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-1",
+      "a": "rv145-marruecos",
+      "b": "rv145-perejil-2002",
+      "type": "Parte del acuerdo diplomático",
+      "confidence": "documentado",
+      "note": "Parte del acuerdo diplomático. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Parte del acuerdo diplomático. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-2",
+      "a": "rv145-gobierno",
+      "b": "rv145-perejil-2002",
+      "type": "Parte española del acuerdo",
+      "confidence": "documentado",
+      "note": "Parte española del acuerdo. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Parte española del acuerdo. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-3",
+      "a": "rv145-powell",
+      "b": "rv145-perejil-2002",
+      "type": "Mediación diplomática estadounidense",
+      "confidence": "documentado",
+      "note": "Mediación diplomática estadounidense. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Mediación diplomática estadounidense. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-4",
+      "a": "rv145-ana-palacio",
+      "b": "rv145-perejil-2002",
+      "type": "Representante española en reunión bilateral",
+      "confidence": "documentado",
+      "note": "Representante española en reunión bilateral. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Representante española en reunión bilateral. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-5",
+      "a": "rv145-benaissa",
+      "b": "rv145-perejil-2002",
+      "type": "Representante marroquí en reunión bilateral",
+      "confidence": "documentado",
+      "note": "Representante marroquí en reunión bilateral. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5410,
+          "source": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Representante marroquí en reunión bilateral. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-6",
+      "a": "rv145-parlamento-europeo",
+      "b": "rv145-ceuta-2021",
+      "type": "Resolución de 10 de junio de 2021",
+      "confidence": "documentado",
+      "note": "Resolución de 10 de junio de 2021. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5040,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Resolución de 10 de junio de 2021. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-7",
+      "a": "rv145-marruecos",
+      "b": "rv145-ceuta-2021",
+      "type": "Actuación fronteriza descrita por el Parlamento Europeo",
+      "confidence": "documentado",
+      "note": "Actuación fronteriza descrita por el Parlamento Europeo. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5040,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Actuación fronteriza descrita por el Parlamento Europeo. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-8",
+      "a": "rv145-constitucion",
+      "b": "rv145-lo-4-1981",
+      "type": "Desarrollo legal del artículo 116",
+      "confidence": "documentado",
+      "note": "Desarrollo legal del artículo 116. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5063,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Desarrollo legal del artículo 116. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-9",
+      "a": "rv145-congreso",
+      "b": "rv145-lo-4-1981",
+      "type": "Autorización previa del estado de excepción",
+      "confidence": "documentado",
+      "note": "Autorización previa del estado de excepción. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5063,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Autorización previa del estado de excepción. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-10",
+      "a": "rv145-gobierno",
+      "b": "rv145-lo-4-1981",
+      "type": "Declaración con autorización previa en estado de excepción",
+      "confidence": "documentado",
+      "note": "Declaración con autorización previa en estado de excepción. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 5063,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Declaración con autorización previa en estado de excepción. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-11",
+      "a": "rv145-fgee",
+      "b": "rv145-barometro-2025",
+      "type": "Publicación de resultados del estudio",
+      "confidence": "documentado",
+      "note": "Publicación de resultados del estudio. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4901,
+          "source": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Publicación de resultados del estudio. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo9-edge-12",
+      "a": "rv145-policia-nacional",
+      "b": "rv145-muerte-asensio",
+      "type": "Investigación policial abierta en 2008",
+      "confidence": "documentado",
+      "note": "Investigación policial abierta en 2008. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas.",
+      "source": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4830,
+          "source": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Investigación policial abierta en 2008. Contexto documental independiente; no acredita hipótesis causales ni imputaciones no verificadas."
         }
       ]
     }
