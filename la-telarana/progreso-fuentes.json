@@ -330,7 +330,7 @@
   "nextSource": {
     "order": 3,
     "videoId": "vUxPc3dTw5Y",
-    "status": "auditoria_secuencial_en_curso",
+    "status": "cobertura_textual_completa_audio_y_QA_pendientes",
     "sourceType": "Podcast / entrevista"
   },
   "inReview": [
@@ -516,23 +516,23 @@
       "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
       "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
       "publishedAt": "2026-09-10",
-      "status": "cobertura_textual_secuencial_en_curso",
+      "status": "cobertura_textual_completa_audio_y_QA_pendientes",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
       "docTranscriptCreated": true,
       "transcriptDocUrl": null,
       "transcriptDocHasFullText": true,
       "verifiedMinuteReferences": 0,
-      "sourceNodesDocumented": 88,
-      "sourceRelationsDocumented": 92,
+      "sourceNodesDocumented": 99,
+      "sourceRelationsDocumented": 104,
       "sourceClaimsVerified": 0,
       "imageActorsPrepared": 3,
       "personProfilesPrepared": 3,
-      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.\nTramo 6: segmentos 1750–2100 (base cero, extremo exclusivo), 00:50:58–01:00:35; diez contrastes, dieciocho fichas, diecinueve relaciones y cinco hitos. Indultos parciales de Vera y Barrionuevo acreditados por BOE; motivaciones de chantaje no acreditadas. La atribución de Blas Piñar depende del contexto y del reconocimiento ASR; requiere cotejo de audio. No se convierte la predicción de condena de Zapatero ni otras imputaciones en hechos.\nTramo 7: segmentos 2100–2450 (base cero, extremo exclusivo), 01:00:33–01:09:44; siete contrastes externos, doce fichas, dieciséis relaciones y tres hitos nuevos; dos hitos de F01 reutilizados. La STC 34/1996 desestima el amparo de Abad. No se acredita la alegación de intento de asesinato en prisión. No se asigna una tasa de fiabilidad a Villarejo basada en porcentajes hipotéticos de los interlocutores.\nTramo 8: segmentos 2450–2800 (base cero, extremo exclusivo), 01:09:40–01:19:49; diez contrastes, diez fichas, doce relaciones y seis hitos. La hemeroteca documenta ataques e incendio pero no acredita autoría de Asensio. Asensio fue absuelto por muerte de su esposa según prensa de 2004. Caso Poulin: procesamiento y condena referidos por prensa, pendiente fallo original. Se corrige el ingreso de Abad a 16/11/1992 según crónica del día siguiente.",
+      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.\nTramo 6: segmentos 1750–2100 (base cero, extremo exclusivo), 00:50:58–01:00:35; diez contrastes, dieciocho fichas, diecinueve relaciones y cinco hitos. Indultos parciales de Vera y Barrionuevo acreditados por BOE; motivaciones de chantaje no acreditadas. La atribución de Blas Piñar depende del contexto y del reconocimiento ASR; requiere cotejo de audio. No se convierte la predicción de condena de Zapatero ni otras imputaciones en hechos.\nTramo 7: segmentos 2100–2450 (base cero, extremo exclusivo), 01:00:33–01:09:44; siete contrastes externos, doce fichas, dieciséis relaciones y tres hitos nuevos; dos hitos de F01 reutilizados. La STC 34/1996 desestima el amparo de Abad. No se acredita la alegación de intento de asesinato en prisión. No se asigna una tasa de fiabilidad a Villarejo basada en porcentajes hipotéticos de los interlocutores.\nTramo 8: segmentos 2450–2800 (base cero, extremo exclusivo), 01:09:40–01:19:49; diez contrastes, diez fichas, doce relaciones y seis hitos. La hemeroteca documenta ataques e incendio pero no acredita autoría de Asensio. Asensio fue absuelto por muerte de su esposa según prensa de 2004. Caso Poulin: procesamiento y condena referidos por prensa, pendiente fallo original. Se corrige el ingreso de Abad a 16/11/1992 según crónica del día siguiente.\nTramo 9: segmentos 2800–3224, 01:19:48–01:31:27. Cobertura textual íntegra, seis contrastes adicionales, once fichas, doce relaciones y dos hitos nuevos. Dos hitos previos reutilizados. La investigación de la muerte de Asensio seguía abierta en 2008. Ceuta 2021 es contexto histórico y no prueba las afirmaciones sobre 2026. No se registra información operativa sensible, rumores privados o acusaciones sin corroboración. Cierre de texto, no cierre integral.",
       "transcriptAudioMatched": false,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 92493,
-      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_2800_de_3224",
+      "transcriptReviewStatus": "transcripcion_ASR_revision_textual_completa_3224_de_3224_audio_y_QA_pendientes",
       "strictAudit": {
         "version": 1,
         "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
@@ -569,22 +569,27 @@
           [
             2450,
             2800
+          ],
+          [
+            2800,
+            3224
           ]
         ],
-        "reviewedSegments": 2800,
-        "textCoverage": 86.848635235732,
-        "lastReviewed": "2026-12-01",
+        "reviewedSegments": 3224,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-02",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 2800,
+        "nextSegment": 3224,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": false,
         "legacyEditorialPercent": 22,
-        "documentaryChecks": 57,
-        "sourceEntityRecordsAdded": 83,
-        "sourceRelationRecordsAdded": 87,
-        "unresolved": "Pendientes 424 segmentos, cotejo audiovisual, atribución de turnos, QA, despliegue y deduplicación global. Falta sentencia original del caso Poulin; no atribuir ataques a personas sin prueba."
+        "documentaryChecks": 63,
+        "sourceEntityRecordsAdded": 94,
+        "sourceRelationRecordsAdded": 99,
+        "unresolved": "0 segmentos pendientes de lectura textual. Pendientes cotejo audiovisual, atribución de turnos, QA de referencias y deduplicación global, verificación de despliegue. Falta sentencia original del caso Poulin. Hipótesis y acusaciones no acreditadas no se publican como hechos.",
+        "textComplete": true
       },
       "additionalOfficialContrasts": [
         {
@@ -945,9 +950,45 @@
           "url": "https://elpais.com/diario/1992/11/21/sociedad/722300406_850215.html",
           "captionRange": "01:07:58–01:08:19",
           "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Investigación policial por muerte de Juan Asensio seguía abierta en febrero de 2008, sin detenciones; contradice que nunca se investigara",
+          "url": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html",
+          "captionRange": "01:20:25–01:20:53",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2002-07-22: formalización del acuerdo de Perejil entre España y Marruecos; mediación de Colin Powell",
+          "url": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html",
+          "captionRange": "01:30:08–01:30:40",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Resolución europea de 2021: contexto histórico independiente de Ceuta; no demuestra pacto secreto ni identifica el episodio de 2026",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=uriserv%3AOJ.C_.2022.067.01.0099.01.SPA",
+          "captionRange": "01:23:48–01:28:45",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Artículo 116 de la Constitución: límites de disolución del Congreso durante estados extraordinarios",
+          "url": "https://www.lamoncloa.gob.es/espana/leyfundamental/paginas/titulo_quinto.aspx",
+          "captionRange": "01:24:18–01:24:39",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Ley Orgánica 4/1981: autorización parlamentaria para el estado de excepción",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+          "captionRange": "01:24:18–01:24:39",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Barómetro de lectura 2025: 66,2% lee libros por ocio, incremento respecto a 2017; no confirma descenso general",
+          "url": "https://federacioneditores.org/la-lectura-por-ocio-sigue-creciendo-en-espana-el-662-de-la-poblacion-lee-libros-en-su-tiempo/",
+          "captionRange": "01:21:38–01:22:05",
+          "evidenceType": "contraste externo de contexto"
         }
       ],
-      "timelineVerifiedEventsCommitted": 24,
+      "timelineVerifiedEventsCommitted": 26,
       "timelineEventIds": [
         "study-f03-nueva-izquierda-2001",
         "study-f03-memoria-2007",
@@ -972,11 +1013,15 @@
         "study-f03-ataque-abad-1992",
         "study-f03-poulin-1992",
         "study-f03-abad-prision-1992",
-        "study-f03-asensio-2004"
+        "study-f03-asensio-2004",
+        "study-f03-lo-4-1981",
+        "study-f03-perejil-formalizacion-2002"
       ],
       "timelineReusedEventIds": [
         "study-v1-tandem-2017",
-        "study-f01-villarejo-libertad-2021"
+        "study-f01-villarejo-libertad-2021",
+        "study-f01-perejil-acuerdo-2002",
+        "study-f01-ceuta-resolucion-pe-2021"
       ]
     },
     {
