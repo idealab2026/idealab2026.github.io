@@ -92,17 +92,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 19,
       "targetReferences": 7,
-      "textCoverage": 65.14,
+      "textCoverage": 75.99,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
-      "recordedChecks": 40,
+      "recordedChecks": 47,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 2100,
+        "reviewedSegments": 2450,
         "totalSegments": 3224,
         "complete": false
       }
