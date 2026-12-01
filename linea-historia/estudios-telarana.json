@@ -7804,6 +7804,282 @@
         ],
         "methodologicalLimits": "La documentación se publicó el 25 de febrero; no prueba conservación o destrucción de la totalidad del archivo."
       }
+    },
+    {
+      "id": "study-f01-11m-vista-inicio-2007",
+      "y": 2007.123287671233,
+      "t": "Inicio del juicio oral del 11-M",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Comenzó la vista oral ante la Audiencia Nacional.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2007-02-15",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · Veinte años del 11M",
+          "url": "https://www.rtve.es/noticias/20240229/veinte-anos-del-11m/15991956.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-11m-atentado"
+        ],
+        "methodologicalLimits": "Cronología de RTVE, no lectura íntegra de expediente judicial en esta iteración."
+      }
+    },
+    {
+      "id": "study-f01-11m-vista-fin-2007",
+      "y": 2007.4986301369863,
+      "t": "Juicio del 11-M visto para sentencia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La vista oral terminó tras 57 sesiones.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2007-07-02",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · juicio visto para sentencia 02-07-2007",
+          "url": "https://elpais.com/elpais/2007/07/02/actualidad/1183364218_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-11m-atentado"
+        ],
+        "methodologicalLimits": "La duración de las vistas no mide por sí sola calidad probatoria ni exhaustividad."
+      }
+    },
+    {
+      "id": "study-f01-prediccion-villarejo-2025",
+      "y": 2025.654794520548,
+      "t": "Publicación de una predicción de Villarejo sobre Maduro y Zapatero",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El catálogo de Génesis 2:24 identifica el episodio 121 y su pronóstico de detención posterior a la caída de Maduro.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2025-08-28",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Podcast Rex · listado de episodios agosto 2025",
+          "url": "https://podcastrex.com/shows/genesis-224-podcast/episodes?page=3"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-maduro",
+          "cv26-zapatero"
+        ],
+        "methodologicalLimits": "Se acredita publicación y título, no información privilegiada, cumplimiento íntegro ni causalidad; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f01-garcia-ortiz-sentencia-2025",
+      "y": 2025.9369863013699,
+      "t": "Publicación de sentencia condenatoria contra Álvaro García Ortiz",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Supremo publicó la sentencia por revelación de datos reservados; dos magistradas formularon voto particular.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2025-12-09",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · sentencia García Ortiz 09-12-2025",
+          "url": "https://efe.com/espana/2025-12-09/sentencia-fiscal-general-tribunal-supremo/"
+        },
+        "relatedTelarana": [
+          "cv26-fiscalia"
+        ],
+        "methodologicalLimits": "Fecha de publicación; el fallo fue anunciado el 20 de noviembre. No se extrapola a otros procedimientos."
+      }
+    },
+    {
+      "id": "study-f01-maduro-captura-2026",
+      "y": 2026.0054794520547,
+      "t": "Captura de Nicolás Maduro tras intervención estadounidense en Venezuela",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La ONU documenta la intervención y captura del presidente venezolano.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "VEN",
+        "USA"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-01-03",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "ONU · Consejo de Derechos Humanos, sesión 63",
+          "url": "https://transcripts.un.org/en/hrc/63/18"
+        },
+        "relatedTelarana": [
+          "cv26-maduro",
+          "cv26-trump"
+        ],
+        "methodologicalLimits": "Constancia del acontecimiento, no valoración de legalidad ni vínculo probado con procedimientos españoles."
+      }
+    },
+    {
+      "id": "study-f01-pegasus-segundo-archivo-2026",
+      "y": 2026.0575342465754,
+      "t": "Segundo archivo provisional de la investigación española sobre Pegasus",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Audiencia Nacional archivó provisionalmente por falta de cooperación judicial de Israel.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-01-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · segundo archivo 22-01-2026",
+          "url": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-pegasus"
+        ],
+        "methodologicalLimits": "No se determinó autoría; el archivo provisional no prueba inexistencia del espionaje."
+      }
+    },
+    {
+      "id": "study-f01-garcia-ortiz-nulidad-2026",
+      "y": 2026.1534246575343,
+      "t": "Rechazo del incidente de nulidad de García Ortiz",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Supremo rechazó anular la sentencia condenatoria.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-02-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · rechazo de nulidad 26-02-2026",
+          "url": "https://www.rtve.es/noticias/20260226/supremo-rechaza-anular-condena-exfiscal-general-estado-revelacion-secretos/16955912.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-fiscalia"
+        ],
+        "methodologicalLimits": "Resolución del incidente de nulidad; no se ha verificado eventual recurso constitucional."
+      }
+    },
+    {
+      "id": "study-f01-zapatero-imputacion-2026",
+      "y": 2026.3780821917808,
+      "t": "Comunicación de la imputación de Rodríguez Zapatero en Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Se comunicó citación como investigado por tres delitos en el procedimiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-05-19",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · imputación 19-05-2026",
+          "url": "https://www.rtve.es/noticias/20260519/zapatero-imputado-caso-plus-ultra-audiencia-nacional/17075012.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero",
+          "cv26-plus-caso"
+        ],
+        "methodologicalLimits": "Imputación no equivale a detención, culpabilidad ni prueba de conexión causal con la captura de Maduro."
+      }
+    },
+    {
+      "id": "study-f01-zapatero-declaracion-2026",
+      "y": 2026.4575342465753,
+      "t": "Declaración judicial de Rodríguez Zapatero en Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El investigado negó haber influido en el rescate.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-06-17",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · declaración 17-06-2026",
+          "url": "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-zapatero",
+          "cv26-plus-caso"
+        ],
+        "methodologicalLimits": "La crónica recoge la versión de la defensa; no se ha consultado acta íntegra ni se prejuzga el resultado."
+      }
     }
   ]
 }
