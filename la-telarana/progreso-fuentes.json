@@ -523,16 +523,16 @@
       "transcriptDocUrl": null,
       "transcriptDocHasFullText": true,
       "verifiedMinuteReferences": 0,
-      "sourceNodesDocumented": 48,
-      "sourceRelationsDocumented": 45,
+      "sourceNodesDocumented": 66,
+      "sourceRelationsDocumented": 64,
       "sourceClaimsVerified": 0,
       "imageActorsPrepared": 3,
       "personProfilesPrepared": 3,
-      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.",
+      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.\nTramo 6: segmentos 1750–2100 (base cero, extremo exclusivo), 00:50:58–01:00:35; diez contrastes, dieciocho fichas, diecinueve relaciones y cinco hitos. Indultos parciales de Vera y Barrionuevo acreditados por BOE; motivaciones de chantaje no acreditadas. La atribución de Blas Piñar depende del contexto y del reconocimiento ASR; requiere cotejo de audio. No se convierte la predicción de condena de Zapatero ni otras imputaciones en hechos.",
       "transcriptAudioMatched": false,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 92493,
-      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_1750_de_3224",
+      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_2100_de_3224",
       "strictAudit": {
         "version": 1,
         "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
@@ -557,22 +557,26 @@
           [
             1400,
             1750
+          ],
+          [
+            1750,
+            2100
           ]
         ],
-        "reviewedSegments": 1750,
-        "textCoverage": 54.28039702233251,
+        "reviewedSegments": 2100,
+        "textCoverage": 65.136476426799,
         "lastReviewed": "2026-12-01",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 1750,
+        "nextSegment": 2100,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": false,
         "legacyEditorialPercent": 22,
-        "documentaryChecks": 30,
-        "sourceEntityRecordsAdded": 43,
-        "sourceRelationRecordsAdded": 40,
-        "unresolved": "Pendientes 1474 segmentos, audio, atribución de turnos, QA, comprobación del despliegue y deduplicación global. No difundir rumores privados ni imputaciones no acreditadas."
+        "documentaryChecks": 40,
+        "sourceEntityRecordsAdded": 61,
+        "sourceRelationRecordsAdded": 59,
+        "unresolved": "Pendientes 1124 segmentos, audio, atribución de turnos, QA, comprobación del despliegue y deduplicación global. No difundir rumores privados ni imputaciones no acreditadas."
       },
       "additionalOfficialContrasts": [
         {
@@ -769,9 +773,69 @@
           "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
           "captionRange": "00:50:03–00:50:19",
           "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2023-03-22: rechazo de la moción de Tamames",
+          "url": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "captionRange": "00:51:36–00:52:18",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2024-06-10: Ley Orgánica 1/2024",
+          "url": "https://www.boe.es/eli/es/lo/2024/06/10/1",
+          "captionRange": "00:51:07–00:51:19",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Blas Piñar: presidente de Fuerza Nueva y diputado de Unión Nacional",
+          "url": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "captionRange": "00:53:06–00:53:43",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Julio Anguita: diputado de tres legislaturas",
+          "url": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=149&idLegislatura=V&mostrarAgenda=false&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "captionRange": "00:52:18–00:52:43",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "UCD: elecciones constituyentes de 1977",
+          "url": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
+          "captionRange": "00:52:44–00:53:06",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1991: condenas Amedo y Domínguez",
+          "url": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+          "captionRange": "00:56:28–00:57:04",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Caso Lasa y Zabala: STC 155/2002",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+          "captionRange": "00:57:20–00:57:29",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1998-12-23: indulto parcial Rafael Vera",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+          "captionRange": "00:58:17–00:59:11",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1998-12-23: indulto parcial José Barrionuevo",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+          "captionRange": "00:58:17–00:59:11",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2023-11-20: nombramiento Félix Bolaños",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
+          "captionRange": "00:51:02–00:51:19",
+          "evidenceType": "contraste externo de contexto"
         }
       ],
-      "timelineVerifiedEventsCommitted": 10,
+      "timelineVerifiedEventsCommitted": 15,
       "timelineEventIds": [
         "study-f03-nueva-izquierda-2001",
         "study-f03-memoria-2007",
@@ -782,7 +846,12 @@
         "study-f03-congreso-psoe-2000",
         "study-f03-marco-cni-2002",
         "study-f03-boda-2004",
-        "study-f03-conde-pumpido-2023"
+        "study-f03-conde-pumpido-2023",
+        "study-f03-mocion-2023",
+        "study-f03-amnistia-2024",
+        "study-f03-indultos-1998",
+        "study-f03-lasa-zabala-2000",
+        "study-f03-bolanos-2023"
       ]
     },
     {
