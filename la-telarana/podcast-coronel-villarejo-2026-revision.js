@@ -3403,3 +3403,620 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772]],"reviewedSegments":1772,"textCoverage":42.7,"lastReviewed":"2026-11-29","segmentIndex":"zero_based_half_open","nextSegment":1772,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":141,"documentaryChecks":63,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves."};})();
+
+/* F01: tramo 8, segmentos [1772,2046), sin cotejo audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==1772)return;var additions=[
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3803,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3803s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma intervención continua de comunicaciones penitenciarias; no se han obtenido resoluciones, órdenes ni registro penitenciario. No se publican detalles íntimos.",
+      "transcriptSearch": "mis intervenciones, mis comunicaciones",
+      "captionSegment": 1773,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3818,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3818s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribuye a consulta de expediente por su defensa el conocimiento de anotaciones; no se ha consultado expediente original.",
+      "transcriptSearch": "y y eso lo sé porque eh mi abogado",
+      "captionSegment": 1780,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-florentino",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3853,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3853s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Juicio de valor sobre influencia económica y política. No se deduce control de órganos judiciales.",
+      "transcriptSearch": "que uno de los hombres más poderosos,",
+      "captionSegment": 1798,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3862,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3862s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Interpreta el archivo de la pieza anterior como prueba de influencia; no se acredita causalidad.",
+      "transcriptSearch": "Nadie presenta una denuncia, imputa y",
+      "captionSegment": 1803,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3877,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3877s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La pieza 28 de Tándem se refiere a presunta comercialización de información durante prisión provisional, según crónicas judiciales de 2021 y 2022.",
+      "transcriptSearch": "número 28.",
+      "captionSegment": 1811,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3885,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3885s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita en este tramo una investigación patrimonial de 2.000 millones ni su relación causal con la pieza 28.",
+      "transcriptSearch": "investigación de los 2.000 millones",
+      "captionSegment": 1815,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-javier-rosa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3893,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3893s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Comparecencia parlamentaria de 19-11-2024 recoge preguntas sobre pagos y grabaciones; el compareciente no ratificó pagos directos y señaló investigación inconclusa. No consta justificante de pago.",
+      "transcriptSearch": "eh una de mis fuentes era Javier de la",
+      "captionSegment": 1818,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-cataluna",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3903,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3903s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La Operación Cataluña fue objeto de comisión parlamentaria; el fin alegado por Villarejo es su interpretación, no una conclusión probatoria.",
+      "transcriptSearch": "ha llamado esta Operación Cataluña, que",
+      "captionSegment": 1822,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3919,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3919s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha acreditado la cadena de contratación de abogado y detective que describe. No se añaden aristas de encargo ilícito.",
+      "transcriptSearch": "el señor Pujol contrata a un tal Martel,",
+      "captionSegment": 1829,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3925,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3925s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Europa Press documentó un escrito de defensa de septiembre de 2021 que cuestionaba la denuncia de un detective. Se acredita la presentación del escrito, no su contenido.",
+      "transcriptSearch": "y el detective presenta una denuncia",
+      "captionSegment": 1832,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3942,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3942s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Ley 5/2014 arts. 10.2, 37.4 y 48.1.c: prohíbe investigar delitos perseguibles de oficio y exige denunciarlos; permite averiguaciones sobre delitos solo perseguibles a instancia de parte por encargo legitimado. La afirmación absoluta requiere matiz.",
+      "transcriptSearch": "claro, la ley de seguridad privada del",
+      "captionSegment": 1841,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3959,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3959s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha consultado auto original de incoación de pieza 28 ni informe inicial del detective; no se califica su legalidad.",
+      "transcriptSearch": "apertura de la de la pieza 28 que en su",
+      "captionSegment": 1849,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 3970,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=3970s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se corroboran encuentros ni venta de información que relata. No se identifica a un tercero a partir de alusiones.",
+      "transcriptSearch": "Pues él dice, me he visto con un preso",
+      "captionSegment": 1854,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4002,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4002s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El RD 419/2011 modificó el artículo 6 del Reglamento Penitenciario permitiendo ficheros de internos por seguridad e integridad. No acredita clasificación concreta ni todas las restricciones descritas.",
+      "transcriptSearch": "de respeto, el módulo especial de FIES",
+      "captionSegment": 1874,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4038,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4038s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Percepción de campaña mediática; no se aporta medición de cobertura ni evidencia de coordinación.",
+      "transcriptSearch": "yo creo no creo que haya habido una",
+      "captionSegment": 1894,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4069,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4069s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato de actividad personal en prisión sin documentos independientes.",
+      "transcriptSearch": "comillas, es que como abogado de me",
+      "captionSegment": 1913,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pujol",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4093,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4093s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No consta carta original, identidad del remitente o prueba de su utilización por terceros.",
+      "transcriptSearch": "odisea, de que uno de los hijos de Pujol",
+      "captionSegment": 1925,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4114,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4114s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han obtenido contrato, comunicaciones ni documentación que permita acreditar el encargo atribuido al despacho o suplantación.",
+      "transcriptSearch": "nuestro abogado. El abogado trata al",
+      "captionSegment": 1936,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4126,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4126s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La defensa situó denuncias del detective en junio de 2020; no verifica el relato de contactos de 2018 ni la motivación atribuida a terceros.",
+      "transcriptSearch": "hablando de que eso es en el 2018. En el",
+      "captionSegment": 1941,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4137,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4137s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha obtenido audio original, cadena de custodia ni peritaje. No puede determinarse audibilidad o autenticidad.",
+      "transcriptSearch": "se presenta con una supuesta grabación",
+      "captionSegment": 1948,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4175,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4175s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han consultado autos de intervención o prórrogas concretas; se evita publicar datos de comunicaciones privadas.",
+      "transcriptSearch": "donde intervienen durante tres meses las",
+      "captionSegment": 1965,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4192,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4192s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "LECrim art. 588 bis a y h y art. 588 ter g y h: requisitos de motivación, necesidad, proporcionalidad, control y prórroga de las medidas; sin autos no se determina su cumplimiento concreto.",
+      "transcriptSearch": "renovó usted? La ley de enjuiciamiento",
+      "captionSegment": 1975,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4210,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4210s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han localizado actas de incidencias técnicas ni constancia independiente de pérdida de declaraciones.",
+      "transcriptSearch": "y y y y se estropean todas las todas las",
+      "captionSegment": 1984,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4233,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4233s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Auto de 01-06-2021 de pieza 7 documenta registro de 20-10-2020, trece agendas y ampliación del auto habilitante para intervenirlas; no acredita el resto del relato.",
+      "transcriptSearch": "hacen un registro y se llevan mis",
+      "captionSegment": 1998,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4236,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4236s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Auto de 01-06-2021 documenta incorporación de oficio sobre agendas procedentes de pieza 28 a Kitchen, y advierte que las anotaciones requieren comprobación.",
+      "transcriptSearch": "Que es lo que luego han utilizado para",
+      "captionSegment": 2000,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4258,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4258s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha consultado declaración del tercero que supuestamente rectificó, ni resolución que valore su credibilidad.",
+      "transcriptSearch": "dicho, \"Ya mire, me lo inventé todo.",
+      "captionSegment": 2009,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4281,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4281s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "En marzo de 2022 se publicó que la Sección Tercera estimó recurso de entrega de copia de agendas. No acredita una orden distinta de motivar apertura de pieza 28, ni situación procesal actual.",
+      "transcriptSearch": "bueno, la yo recurro eh porque que el",
+      "captionSegment": 2020,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4296,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4296s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita que los diarios estén en un limbo judicial ni que su uso sea ilegal; el auto de 2021 documenta su traslado entre piezas.",
+      "transcriptSearch": "mismo todo el contenido de la pieza, los",
+      "captionSegment": 2026,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 8",
+      "timeSec": 4314,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4314s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoraciones y alusiones sin identificación fiable de la magistrada ni prueba de actuaciones que se le atribuyen; no se crean conexiones.",
+      "transcriptSearch": "honorable, claro, la conozco hace 1000",
+      "captionSegment": 2035,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · RD 419/2011, de 25 de marzo",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5463",
+      "status": "fuente-externa",
+      "text": "Regula ficheros penitenciarios; no establece por sí solo medidas individuales.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-interior",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley 5/2014 de Seguridad Privada, arts. 10, 37 y 48",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649",
+      "status": "fuente-externa",
+      "text": "Distingue prohibición de investigar delitos perseguibles de oficio y supuestos de investigación a instancia de parte.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · LO 13/2015",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-10725",
+      "status": "fuente-externa",
+      "text": "Regulación de diligencias de investigación tecnológica y garantías.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · LECrim, arts. 588 bis y ter",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1882-6036",
+      "status": "fuente-externa",
+      "text": "Motivación, necesidad y prórroga; no verifica autos individuales.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Press · petición de nulidad, 15-09-2021",
+      "timeSec": null,
+      "source": "https://www.europapress.es/nacional/noticia-villarejo-pide-anular-pieza-mercadeo-informacion-advierte-podria-contaminar-todo-tandem-20210915130648.html",
+      "status": "fuente-externa",
+      "text": "Recoge escrito de defensa de 106 páginas y objeto de pieza 28; las alegaciones no son hechos probados.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Auto JCI 6, pieza 7, 01-06-2021 · copia publicada por El País",
+      "timeSec": null,
+      "source": "https://ep00.epimg.net/descargables/2021/06/02/6accbb1893ddcddf7c605d7f66b4bb61.pdf",
+      "status": "fuente-externa",
+      "text": "Texto recuperado de pp. 1 y 3: registro de 20-10-2020, trece agendas, oficio 8-04-2021 y necesidad de contrastar apuntes. No se verificó CSV; captura de página no disponible.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · orden de entregar copia de agendas, 18-03-2022",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2022-03-18/la-audiencia-nacional-ordena-que-villarejo-reciba-una-copia-de-sus-agendas.html",
+      "status": "fuente-externa",
+      "text": "Crónica de decisión de Sección Tercera; no acredita nulidad del registro.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Servimedia · estimación del recurso sobre agendas",
+      "timeSec": null,
+      "source": "https://www.servimedia.es/noticias/sala-penal-an-estima-recurso-villarejo-ordena-entregarle-una-copia-agendas/3114877",
+      "status": "fuente-externa",
+      "text": "Corrobora recurso estimado en piezas 7 y 28; no versa sobre incoación de pieza 28.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-javier-rosa",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Congreso · Diario de Sesiones CI 16, 19-11-2024",
+      "timeSec": null,
+      "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "status": "fuente-externa",
+      "text": "Pregunta parlamentaria sobre cantidades y respuesta de Martín-Blas que señala grabaciones e investigación inconclusa; no ratifica pagos a De la Rosa. No equivale a auditoría de fondos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Press · archivo provisional de pieza 27, 19-10-2022",
+      "timeSec": null,
+      "source": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-relativa-agencia-detectives-metodo-no-encontrar-encargo-alguno-villarejo-20221019111652.html",
+      "status": "fuente-externa",
+      "text": "Se refiere a pieza 27 (Método 3), no a pieza 28. No trasladar el archivo de una a otra.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046]],"reviewedSegments":2046,"textCoverage":49.3,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":2046,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":170,"documentaryChecks":73,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes."};})();
