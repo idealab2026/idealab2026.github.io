@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "originalSourceId": "9c650705-9fd0-4b9e-88fc-f88112d6d898",
     "notebook": "CULTURA - GEOPOLÍTICA - ESPAÑA",
     "editorialReference": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
-    "reviewStage": "auditoria_secuencial_1050_de_3224_segmentos_audio_pendiente",
+    "reviewStage": "auditoria_secuencial_1400_de_3224_segmentos_audio_pendiente",
     "transcriptAvailable": true,
     "timecodesVerified": false,
     "sourceScope": "Subtítulos automáticos recuperados; revisión secuencial parcial. Contrastes institucionales independientes, sin cotejo audiovisual ni validación de alegaciones personales.",
@@ -19,7 +19,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "transcriptPrivateDocVerifiedDate": "2026-11-11",
     "strictAudit": {
       "totalSegments": 3224,
-      "reviewedSegments": 1050,
+      "reviewedSegments": 1400,
       "reviewedRanges": [
         [
           0,
@@ -32,6 +32,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
         [
           700,
           1050
+        ],
+        [
+          1050,
+          1400
         ]
       ],
       "audioVerified": false
@@ -417,6 +421,237 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Obtuvo diez escaños en los comicios madrileños de 2021."
         }
       ]
+    },
+    {
+      "id": "rv145-juan-carlos-i",
+      "name": "Juan Carlos I",
+      "kind": "Persona",
+      "subtitle": "Rey de España entre 1975 y 2014",
+      "note": "Padre de Felipe VI; la abdicación se hizo efectiva en junio de 2014.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/rey/Paginas/rey_biografia.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1957,
+          "source": "https://www.casareal.es/ES/FamiliaReal/rey/Paginas/rey_biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Padre de Felipe VI; la abdicación se hizo efectiva en junio de 2014."
+        }
+      ]
+    },
+    {
+      "id": "rv145-sofia",
+      "name": "Sofía de Grecia",
+      "kind": "Persona",
+      "subtitle": "Reina de España entre 1975 y 2014",
+      "note": "Madre de Felipe VI e hija de Pablo I y Federica.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1977,
+          "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Madre de Felipe VI e hija de Pablo I y Federica."
+        }
+      ]
+    },
+    {
+      "id": "rv145-pablo-i",
+      "name": "Pablo I de Grecia",
+      "kind": "Persona",
+      "subtitle": "Rey de los helenos",
+      "note": "Padre de Sofía de Grecia y abuelo materno de Felipe VI.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1977,
+          "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Padre de Sofía de Grecia y abuelo materno de Felipe VI."
+        }
+      ]
+    },
+    {
+      "id": "rv145-federica",
+      "name": "Federica de Hannover",
+      "kind": "Persona",
+      "subtitle": "Reina de Grecia",
+      "note": "Madre de Sofía de Grecia y abuela materna de Felipe VI.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2257,
+          "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Madre de Sofía de Grecia y abuela materna de Felipe VI."
+        }
+      ]
+    },
+    {
+      "id": "rv145-alfonso-xiii",
+      "name": "Alfonso XIII",
+      "kind": "Persona",
+      "subtitle": "Rey de España",
+      "note": "Bisabuelo de Felipe VI por línea paterna.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1968,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Bisabuelo de Felipe VI por línea paterna."
+        }
+      ]
+    },
+    {
+      "id": "rv145-botsuana-2012",
+      "name": "Viaje de Juan Carlos I a Botsuana (2012)",
+      "kind": "Acontecimiento",
+      "subtitle": "Disculpas públicas del 18 de abril de 2012",
+      "note": "El monarca sufrió una fractura accidental durante un viaje privado de caza mayor; pidió disculpas al recibir el alta.",
+      "source": "https://www.rtve.es/noticias/20120418/rey-pide-perdon-por-su-viaje-siento-mucho-he-equivocado-no-volvera-a-ocurrir/516970.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2313,
+          "source": "https://www.rtve.es/noticias/20120418/rey-pide-perdon-por-su-viaje-siento-mucho-he-equivocado-no-volvera-a-ocurrir/516970.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El monarca sufrió una fractura accidental durante un viaje privado de caza mayor; pidió disculpas al recibir el alta."
+        }
+      ]
+    },
+    {
+      "id": "rv145-abdicacion-2014",
+      "name": "Abdicación de Juan Carlos I (2014)",
+      "kind": "Acontecimiento",
+      "subtitle": "Ley Orgánica 3/2014",
+      "note": "La ley de 18 de junio entró en vigor al publicarse el día 19.",
+      "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2014-6476&lang=es",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2373,
+          "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2014-6476&lang=es",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): La ley de 18 de junio entró en vigor al publicarse el día 19."
+        }
+      ]
+    },
+    {
+      "id": "rv145-proclamacion-2014",
+      "name": "Proclamación de Felipe VI (2014)",
+      "kind": "Acontecimiento",
+      "subtitle": "19 de junio de 2014",
+      "note": "Prestó juramento ante las Cortes Generales y fue proclamado rey.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2373,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Prestó juramento ante las Cortes Generales y fue proclamado rey."
+        }
+      ]
+    },
+    {
+      "id": "rv145-constitucion",
+      "name": "Constitución Española de 1978",
+      "kind": "Documento",
+      "subtitle": "Artículos 62 y 97",
+      "note": "Distingue el mando supremo de las Fuerzas Armadas del rey de la dirección de la defensa del Estado por el Gobierno.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Distingue el mando supremo de las Fuerzas Armadas del rey de la dirección de la defensa del Estado por el Gobierno."
+        }
+      ]
+    },
+    {
+      "id": "rv145-fuerzas-armadas",
+      "name": "Fuerzas Armadas",
+      "kind": "Organización",
+      "subtitle": "Institución militar española",
+      "note": "El artículo 62.h de la Constitución atribuye al rey su mando supremo.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El artículo 62.h de la Constitución atribuye al rey su mando supremo."
+        }
+      ]
+    },
+    {
+      "id": "rv145-gobierno",
+      "name": "Gobierno de España",
+      "kind": "Institución",
+      "subtitle": "Poder ejecutivo",
+      "note": "El artículo 97 de la Constitución atribuye al Gobierno la dirección de la defensa del Estado.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El artículo 97 de la Constitución atribuye al Gobierno la dirección de la defensa del Estado."
+        }
+      ]
     }
   ],
   "edges": [
@@ -725,6 +960,292 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://resultados-elecciones.rtve.es/autonomicas/mayo-2021/comunidad-de-madrid/",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Diez escaños. Hecho público documentado; no acredita motivaciones privadas ni hipótesis causales de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-1",
+      "a": "rv145-juan-carlos-i",
+      "b": "rv145-felipe-vi",
+      "type": "Padre e hijo",
+      "confidence": "documentado",
+      "note": "Padre e hijo. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1957,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Padre e hijo. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-2",
+      "a": "rv145-sofia",
+      "b": "rv145-felipe-vi",
+      "type": "Madre e hijo",
+      "confidence": "documentado",
+      "note": "Madre e hijo. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1957,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Madre e hijo. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-3",
+      "a": "rv145-pablo-i",
+      "b": "rv145-sofia",
+      "type": "Padre e hija",
+      "confidence": "documentado",
+      "note": "Padre e hija. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1977,
+          "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Padre e hija. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-4",
+      "a": "rv145-federica",
+      "b": "rv145-sofia",
+      "type": "Madre e hija",
+      "confidence": "documentado",
+      "note": "Madre e hija. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2257,
+          "source": "https://www.casareal.es/ES/FamiliaReal/Reina/Paginas/reina_biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Madre e hija. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-5",
+      "a": "rv145-alfonso-xiii",
+      "b": "rv145-felipe-vi",
+      "type": "Bisabuelo y bisnieto",
+      "confidence": "documentado",
+      "note": "Bisabuelo y bisnieto. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 1968,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Bisabuelo y bisnieto. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-6",
+      "a": "rv145-juan-carlos-i",
+      "b": "rv145-botsuana-2012",
+      "type": "Protagonista del viaje y disculpas públicas",
+      "confidence": "documentado",
+      "note": "Protagonista del viaje y disculpas públicas. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.rtve.es/noticias/20120418/rey-pide-perdon-por-su-viaje-siento-mucho-he-equivocado-no-volvera-a-ocurrir/516970.shtml",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2313,
+          "source": "https://www.rtve.es/noticias/20120418/rey-pide-perdon-por-su-viaje-siento-mucho-he-equivocado-no-volvera-a-ocurrir/516970.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Protagonista del viaje y disculpas públicas. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-7",
+      "a": "rv145-juan-carlos-i",
+      "b": "rv145-abdicacion-2014",
+      "type": "Abdicación de la Corona",
+      "confidence": "documentado",
+      "note": "Abdicación de la Corona. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2014-6476&lang=es",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2373,
+          "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2014-6476&lang=es",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Abdicación de la Corona. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-8",
+      "a": "rv145-felipe-vi",
+      "b": "rv145-proclamacion-2014",
+      "type": "Proclamado rey",
+      "confidence": "documentado",
+      "note": "Proclamado rey. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2373,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Proclamado rey. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-9",
+      "a": "rv145-abdicacion-2014",
+      "b": "rv145-proclamacion-2014",
+      "type": "Sucesión constitucional",
+      "confidence": "documentado",
+      "note": "Sucesión constitucional. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2014-6476&lang=es",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2373,
+          "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2014-6476&lang=es",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Sucesión constitucional. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-10",
+      "a": "rv145-constitucion",
+      "b": "rv145-fuerzas-armadas",
+      "type": "Regulación del mando supremo",
+      "confidence": "documentado",
+      "note": "Regulación del mando supremo. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Regulación del mando supremo. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-11",
+      "a": "rv145-constitucion",
+      "b": "rv145-gobierno",
+      "type": "Dirección constitucional de la defensa",
+      "confidence": "documentado",
+      "note": "Dirección constitucional de la defensa. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Dirección constitucional de la defensa. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-12",
+      "a": "rv145-felipe-vi",
+      "b": "rv145-fuerzas-armadas",
+      "type": "Mando supremo constitucional del rey",
+      "confidence": "documentado",
+      "note": "Mando supremo constitucional del rey. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Mando supremo constitucional del rey. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo4-edge-13",
+      "a": "rv145-gobierno",
+      "b": "rv145-fuerzas-armadas",
+      "type": "Dirección gubernamental de la defensa del Estado",
+      "confidence": "documentado",
+      "note": "Dirección gubernamental de la defensa del Estado. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2420,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Dirección gubernamental de la defensa del Estado. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
         }
       ]
     }
