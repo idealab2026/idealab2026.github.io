@@ -8793,6 +8793,191 @@
         ],
         "methodologicalLimits": "Actualización posterior al episodio. Fecha de noticia; decisión procesal, no valoración de culpabilidad de otras personas."
       }
+    },
+    {
+      "id": "study-f01-cesid-nota-villarejo-1994",
+      "y": 1994.9260273972602,
+      "t": "Nota interna de Villarejo sobre escuchas del CESID",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El País informó el 25 de junio de 1995 de que el director de la Policía había entregado a la Fiscalía una nota interna de Villarejo del 5 de diciembre de 1994 relativa a un supuesto centro de escuchas del CESID.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1994-12-05",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · nota interna 05-12-1994, crónica 25-06-1995",
+          "url": "https://elpais.com/diario/1995/06/25/espana/804031205_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo",
+          "cv26-cesid",
+          "cv26-escuchas"
+        ],
+        "methodologicalLimits": "La noticia contemporánea acredita la existencia referida de la nota, no el contenido íntegro ni todas las alegaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f01-manglano-cese-1995",
+      "y": 1995.5123287671233,
+      "t": "Cese formal de Emilio Alonso Manglano como director del CESID",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Real Decreto 1173/1995 dispuso el cese de Emilio Alonso Manglano como director general del CESID en el contexto de la crisis política provocada por la divulgación de las escuchas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1995-07-07",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · cese 07-07-1995",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535"
+        },
+        "relatedTelarana": [
+          "cv26-manglano",
+          "cv26-cesid"
+        ],
+        "methodologicalLimits": "Fecha del real decreto; no acredita el motivo privado ni una responsabilidad causal exclusiva de Villarejo."
+      }
+    },
+    {
+      "id": "study-f01-cesid-archivo-1996",
+      "y": 1996.103825136612,
+      "t": "Archivo de la causa ordinaria por las escuchas del CESID",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Según la crónica contemporánea de El País del 9 de febrero de 1996, el juzgado de instrucción número 43 archivó el día anterior la causa sobre las escuchas, a partir de las conclusiones de las pruebas periciales.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1996-02-08",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · archivo judicial 09-02-1996",
+          "url": "https://elpais.com/diario/1996/02/09/espana/823820430_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-escuchas",
+          "cv26-cesid"
+        ],
+        "methodologicalLimits": "Fecha inferida del «ayer» de la crónica fechada el 9 de febrero; no se ha recuperado el texto íntegro del auto ni se generaliza a otros procesos."
+      }
+    },
+    {
+      "id": "study-f01-begona-pasaporte-entrega-2026",
+      "y": 2026.4767123287672,
+      "t": "Entrega del pasaporte de Begoña Gómez en sede judicial",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "RTVE informó el 24 de junio de 2026 de que Begoña Gómez entregó su pasaporte en los juzgados de Plaza de Castilla en cumplimiento de una medida cautelar impuesta durante el procedimiento judicial.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-06-24",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · entrega de pasaporte 24-06-2026",
+          "url": "https://www.rtve.es/noticias/20260624/begona-gomez-entrega-juez-peinado-pasaporte/17130015.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-begona-gomez"
+        ],
+        "methodologicalLimits": "Crónica de la entrega, no declaración de culpabilidad ni comprobación de cada incidencia procesal posterior."
+      }
+    },
+    {
+      "id": "study-f01-begona-pasaporte-devolucion-2026",
+      "y": 2026.5753424657535,
+      "t": "Devolución del pasaporte de Begoña Gómez",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "EFE informó el 30 de julio de 2026 de que la procuradora de Begoña Gómez había recogido el pasaporte en el juzgado, después del levantamiento de las medidas cautelares que restringían sus viajes.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-07-30",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · devolución de pasaporte 30-07-2026",
+          "url": "https://efe.com/espana/2026-07-30/begona-gomez-pasaporte/"
+        },
+        "relatedTelarana": [
+          "cv26-begona-gomez"
+        ],
+        "methodologicalLimits": "Acredita la devolución según información periodística; no anticipa una resolución de fondo de la causa judicial."
+      }
+    },
+    {
+      "id": "study-f01-sanchez-cese-2026",
+      "y": 2026.9123287671232,
+      "t": "Cese de Pedro Sánchez como presidente tras las elecciones del 29N",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Real Decreto 1084/2026 de 30 de noviembre declara el cese de Pedro Sánchez como presidente del Gobierno como consecuencia de las elecciones generales del 29 de noviembre; continúa en funciones conforme al marco constitucional.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-11-30",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · cese 30-11-2026",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"
+        },
+        "relatedTelarana": [
+          "cv26-pedro-sanchez",
+          "cv26-psoe"
+        ],
+        "methodologicalLimits": "Hecho posterior al episodio, relevante para evaluar una predicción. No demuestra las motivaciones personales del presidente ni el sentido de la futura investidura."
+      }
     }
   ]
 }
