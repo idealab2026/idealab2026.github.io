@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "originalSourceId": "9c650705-9fd0-4b9e-88fc-f88112d6d898",
     "notebook": "CULTURA - GEOPOLÍTICA - ESPAÑA",
     "editorialReference": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
-    "reviewStage": "auditoria_secuencial_1750_de_3224_segmentos_audio_pendiente",
+    "reviewStage": "auditoria_secuencial_2100_de_3224_segmentos_audio_pendiente",
     "transcriptAvailable": true,
     "timecodesVerified": false,
     "sourceScope": "Subtítulos automáticos recuperados; revisión secuencial parcial. Contrastes institucionales independientes, sin cotejo audiovisual ni validación de alegaciones personales.",
@@ -19,7 +19,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "transcriptPrivateDocVerifiedDate": "2026-11-11",
     "strictAudit": {
       "totalSegments": 3224,
-      "reviewedSegments": 1750,
+      "reviewedSegments": 2100,
       "reviewedRanges": [
         [
           0,
@@ -40,6 +40,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
         [
           1400,
           1750
+        ],
+        [
+          1750,
+          2100
         ]
       ],
       "audioVerified": false
@@ -1055,6 +1059,384 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Su presidencia fue atribuida a Conde-Pumpido mediante Real Decreto 10/2023."
         }
       ]
+    },
+    {
+      "id": "rv145-tamames",
+      "name": "Ramón Tamames",
+      "kind": "Persona",
+      "subtitle": "Candidato a la presidencia en la moción de 2023",
+      "note": "Candidato de la moción presentada por 52 diputados del grupo Vox.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Candidato de la moción presentada por 52 diputados del grupo Vox."
+        }
+      ]
+    },
+    {
+      "id": "rv145-mocion-2023",
+      "name": "Moción de censura de 2023",
+      "kind": "Acontecimiento",
+      "subtitle": "21–22 de marzo de 2023",
+      "note": "Rechazada: 53 votos a favor, 201 en contra y 91 abstenciones.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Rechazada: 53 votos a favor, 201 en contra y 91 abstenciones."
+        }
+      ]
+    },
+    {
+      "id": "rv145-vox",
+      "name": "Vox",
+      "kind": "Organización",
+      "subtitle": "Grupo parlamentario proponente",
+      "note": "Presentó la moción con Ramón Tamames como candidato.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Presentó la moción con Ramón Tamames como candidato."
+        }
+      ]
+    },
+    {
+      "id": "rv145-congreso",
+      "name": "Congreso de los Diputados",
+      "kind": "Institución",
+      "subtitle": "Cámara legislativa",
+      "note": "Debatió y rechazó la moción de marzo de 2023.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Debatió y rechazó la moción de marzo de 2023."
+        }
+      ]
+    },
+    {
+      "id": "rv145-amnistia-2024",
+      "name": "Ley Orgánica 1/2024 de amnistía",
+      "kind": "Documento",
+      "subtitle": "10 de junio de 2024",
+      "note": "Ley de amnistía para la normalización institucional, política y social en Cataluña.",
+      "source": "https://www.boe.es/eli/es/lo/2024/06/10/1",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3072,
+          "source": "https://www.boe.es/eli/es/lo/2024/06/10/1",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Ley de amnistía para la normalización institucional, política y social en Cataluña."
+        }
+      ]
+    },
+    {
+      "id": "rv145-blas-pinar",
+      "name": "Blas Piñar",
+      "kind": "Persona",
+      "subtitle": "Diputado en la I Legislatura",
+      "note": "Presidente de Fuerza Nueva y diputado de Unión Nacional.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3189,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Presidente de Fuerza Nueva y diputado de Unión Nacional."
+        }
+      ]
+    },
+    {
+      "id": "rv145-fuerza-nueva",
+      "name": "Fuerza Nueva",
+      "kind": "Organización",
+      "subtitle": "Formación política",
+      "note": "Presidida por Blas Piñar, según su ficha parlamentaria.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3189,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Presidida por Blas Piñar, según su ficha parlamentaria."
+        }
+      ]
+    },
+    {
+      "id": "rv145-union-nacional",
+      "name": "Unión Nacional",
+      "kind": "Organización",
+      "subtitle": "Coalición electoral",
+      "note": "Por esta coalición fue diputado Blas Piñar.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3189,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Por esta coalición fue diputado Blas Piñar."
+        }
+      ]
+    },
+    {
+      "id": "rv145-anguita",
+      "name": "Julio Anguita",
+      "kind": "Persona",
+      "subtitle": "Diputado de las legislaturas IV, V y VI",
+      "note": "Su trayectoria parlamentaria está documentada por el Congreso.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=149&idLegislatura=V&mostrarAgenda=false&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3140,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=149&idLegislatura=V&mostrarAgenda=false&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Su trayectoria parlamentaria está documentada por el Congreso."
+        }
+      ]
+    },
+    {
+      "id": "rv145-ucd",
+      "name": "Unión de Centro Democrático (UCD)",
+      "kind": "Organización",
+      "subtitle": "Formación política de la Transición",
+      "note": "Obtuvo 165 escaños en las elecciones constituyentes de 1977, según la tabla del Congreso.",
+      "source": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3168,
+          "source": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Obtuvo 165 escaños en las elecciones constituyentes de 1977, según la tabla del Congreso."
+        }
+      ]
+    },
+    {
+      "id": "rv145-amedo",
+      "name": "José Amedo",
+      "kind": "Persona",
+      "subtitle": "Ex policía condenado en 1991",
+      "note": "La sentencia de 1991 documenta su condena, incluida asociación ilícita.",
+      "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3388,
+          "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): La sentencia de 1991 documenta su condena, incluida asociación ilícita."
+        }
+      ]
+    },
+    {
+      "id": "rv145-michel-dominguez",
+      "name": "Michel Domínguez",
+      "kind": "Persona",
+      "subtitle": "Ex policía condenado en 1991",
+      "note": "Condenado junto con José Amedo en 1991.",
+      "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3388,
+          "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condenado junto con José Amedo en 1991."
+        }
+      ]
+    },
+    {
+      "id": "rv145-sentencia-amedo-1991",
+      "name": "Sentencia Amedo y Domínguez (1991)",
+      "kind": "Acontecimiento",
+      "subtitle": "20 de septiembre de 1991",
+      "note": "Condenas documentadas en el fallo judicial reproducido por la prensa.",
+      "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3388,
+          "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condenas documentadas en el fallo judicial reproducido por la prensa."
+        }
+      ]
+    },
+    {
+      "id": "rv145-galindo",
+      "name": "Enrique Rodríguez Galindo",
+      "kind": "Persona",
+      "subtitle": "Exgeneral de la Guardia Civil",
+      "note": "Condenado por el caso Lasa y Zabala.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3441,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condenado por el caso Lasa y Zabala."
+        }
+      ]
+    },
+    {
+      "id": "rv145-lasa-zabala",
+      "name": "Caso Lasa y Zabala",
+      "kind": "Acontecimiento",
+      "subtitle": "Resoluciones judiciales de 2000, 2001 y 2002",
+      "note": "Las condenas constan en la STC 155/2002.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3441,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Las condenas constan en la STC 155/2002."
+        }
+      ]
+    },
+    {
+      "id": "rv145-indulto-vera",
+      "name": "Real Decreto 2846/1998",
+      "kind": "Documento",
+      "subtitle": "Indulto parcial de Rafael Vera",
+      "note": "Conmutó dos tercios de la prisión y parte de la inhabilitación, con condiciones.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3504,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Conmutó dos tercios de la prisión y parte de la inhabilitación, con condiciones."
+        }
+      ]
+    },
+    {
+      "id": "rv145-indulto-barrionuevo",
+      "name": "Real Decreto 2838/1998",
+      "kind": "Documento",
+      "subtitle": "Indulto parcial de José Barrionuevo",
+      "note": "Conmutó dos tercios de la prisión y parte de la inhabilitación, con condiciones.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3504,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Conmutó dos tercios de la prisión y parte de la inhabilitación, con condiciones."
+        }
+      ]
+    },
+    {
+      "id": "rv145-bolanos",
+      "name": "Félix Bolaños",
+      "kind": "Persona",
+      "subtitle": "Ministro nombrado en noviembre de 2023",
+      "note": "Nombrado ministro de Presidencia, Justicia y Relaciones con las Cortes mediante RD 835/2023.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3070,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombrado ministro de Presidencia, Justicia y Relaciones con las Cortes mediante RD 835/2023."
+        }
+      ]
     }
   ],
   "edges": [
@@ -2045,6 +2427,424 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombramiento presidencial de 2023. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-1",
+      "a": "rv145-tamames",
+      "b": "rv145-mocion-2023",
+      "type": "Candidato",
+      "confidence": "documentado",
+      "note": "Candidato. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Candidato. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-2",
+      "a": "rv145-vox",
+      "b": "rv145-mocion-2023",
+      "type": "Proponente parlamentario",
+      "confidence": "documentado",
+      "note": "Proponente parlamentario. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Proponente parlamentario. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-3",
+      "a": "rv145-sanchez",
+      "b": "rv145-mocion-2023",
+      "type": "Gobierno objeto de la moción",
+      "confidence": "documentado",
+      "note": "Gobierno objeto de la moción. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Gobierno objeto de la moción. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-4",
+      "a": "rv145-congreso",
+      "b": "rv145-mocion-2023",
+      "type": "Debate y rechazo",
+      "confidence": "documentado",
+      "note": "Debate y rechazo. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3096,
+          "source": "https://www.congreso.es/es/cem/mociones-de-censura",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Debate y rechazo. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-5",
+      "a": "rv145-congreso",
+      "b": "rv145-amnistia-2024",
+      "type": "Tramitación legislativa",
+      "confidence": "documentado",
+      "note": "Tramitación legislativa. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/eli/es/lo/2024/06/10/1",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3072,
+          "source": "https://www.boe.es/eli/es/lo/2024/06/10/1",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Tramitación legislativa. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-6",
+      "a": "rv145-blas-pinar",
+      "b": "rv145-fuerza-nueva",
+      "type": "Presidente nacional",
+      "confidence": "documentado",
+      "note": "Presidente nacional. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3189,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Presidente nacional. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-7",
+      "a": "rv145-blas-pinar",
+      "b": "rv145-union-nacional",
+      "type": "Diputado electo por la coalición",
+      "confidence": "documentado",
+      "note": "Diputado electo por la coalición. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3189,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Diputado electo por la coalición. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-8",
+      "a": "rv145-blas-pinar",
+      "b": "rv145-congreso",
+      "type": "Diputado en la I Legislatura",
+      "confidence": "documentado",
+      "note": "Diputado en la I Legislatura. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3189,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=298&idLegislatura=I&mostrarAgenda=false",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Diputado en la I Legislatura. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-9",
+      "a": "rv145-anguita",
+      "b": "rv145-congreso",
+      "type": "Diputado en tres legislaturas",
+      "confidence": "documentado",
+      "note": "Diputado en tres legislaturas. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=149&idLegislatura=V&mostrarAgenda=false&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3140,
+          "source": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=149&idLegislatura=V&mostrarAgenda=false&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Diputado en tres legislaturas. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-10",
+      "a": "rv145-ucd",
+      "b": "rv145-congreso",
+      "type": "Representación constituyente en 1977",
+      "confidence": "documentado",
+      "note": "Representación constituyente en 1977. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3168,
+          "source": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Representación constituyente en 1977. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-11",
+      "a": "rv145-amedo",
+      "b": "rv145-sentencia-amedo-1991",
+      "type": "Condena judicial",
+      "confidence": "documentado",
+      "note": "Condena judicial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3388,
+          "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condena judicial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-12",
+      "a": "rv145-michel-dominguez",
+      "b": "rv145-sentencia-amedo-1991",
+      "type": "Condena judicial",
+      "confidence": "documentado",
+      "note": "Condena judicial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3388,
+          "source": "https://elpais.com/diario/1991/09/21/espana/685404001_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condena judicial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-13",
+      "a": "rv145-galindo",
+      "b": "rv145-lasa-zabala",
+      "type": "Condena judicial",
+      "confidence": "documentado",
+      "note": "Condena judicial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3441,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condena judicial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-14",
+      "a": "rv145-tc",
+      "b": "rv145-lasa-zabala",
+      "type": "Sentencia de amparo 155/2002",
+      "confidence": "documentado",
+      "note": "Sentencia de amparo 155/2002. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3441,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Sentencia de amparo 155/2002. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-15",
+      "a": "rv145-vera",
+      "b": "rv145-indulto-vera",
+      "type": "Beneficiario de indulto parcial",
+      "confidence": "documentado",
+      "note": "Beneficiario de indulto parcial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3504,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Beneficiario de indulto parcial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-16",
+      "a": "rv145-barrionuevo",
+      "b": "rv145-indulto-barrionuevo",
+      "type": "Beneficiario de indulto parcial",
+      "confidence": "documentado",
+      "note": "Beneficiario de indulto parcial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3504,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Beneficiario de indulto parcial. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-17",
+      "a": "rv145-gobierno",
+      "b": "rv145-indulto-vera",
+      "type": "Deliberación del Consejo de Ministros",
+      "confidence": "documentado",
+      "note": "Deliberación del Consejo de Ministros. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3504,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Deliberación del Consejo de Ministros. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-18",
+      "a": "rv145-gobierno",
+      "b": "rv145-indulto-barrionuevo",
+      "type": "Deliberación del Consejo de Ministros",
+      "confidence": "documentado",
+      "note": "Deliberación del Consejo de Ministros. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3504,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Deliberación del Consejo de Ministros. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo6-edge-19",
+      "a": "rv145-bolanos",
+      "b": "rv145-gobierno",
+      "type": "Nombramiento ministerial de 2023",
+      "confidence": "documentado",
+      "note": "Nombramiento ministerial de 2023. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3070,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombramiento ministerial de 2023. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
         }
       ]
     }
