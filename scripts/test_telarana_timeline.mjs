@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 67 subsequent
+// F01: the five original events remain mandatory. The 79 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -175,6 +175,31 @@ const reviewedF01=[
     "https://www.rtve.es/noticias/20240424/carta-completa-pedro-sanchez-continuidad-como-presidente/16075288.shtml"
   ],
   [
+    "study-f01-carvajal-extradicion-2023",
+    "2023-07-19",
+    "https://www.justice.gov/es/usao-sdny/pr/ex-funcionario-venezolano-hugo-armando-carvajal-barrios-extraditado-estados-unidos"
+  ],
+  [
+    "study-f01-carvajal-extradicion-autorizada-2019",
+    "2019-11-08",
+    "https://elpais.com/politica/2019/11/08/actualidad/1573241719_965246.html"
+  ],
+  [
+    "study-f01-carvajal-libertad-2019",
+    "2019-09-16",
+    "https://elpais.com/politica/2019/09/16/actualidad/1568627118_956172.html"
+  ],
+  [
+    "study-f01-carvajal-prision-2019",
+    "2019-04-13",
+    "https://www.rtve.es/noticias/20190413/prision-provisional-para-exjefe-contrainteligencia-chavista-detenido-madrid/1923161.shtml"
+  ],
+  [
+    "study-f01-carvajal-segunda-detencion-2021",
+    "2021-09-09",
+    "https://www.rtve.es/noticias/20210909/detienen-madrid-a-hugo-carvajal-exgeneral-venezolano-fugado-reclamado-por-eeuu/2170023.shtml"
+  ],
+  [
     "study-f01-castor-concesion-2008",
     "2008-05-16",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-9760"
@@ -260,6 +285,16 @@ const reviewedF01=[
     "https://efe.com/espana/2025-12-09/sentencia-fiscal-general-tribunal-supremo/"
   ],
   [
+    "study-f01-irak-retirada-fin-2004",
+    "2004-05-21",
+    "https://www.defensa.gob.es/gabinete/notasPrensa/2004/05/notaPrensa_10064.html"
+  ],
+  [
+    "study-f01-irak-retirada-orden-2004",
+    "2004-04-18",
+    "https://elpais.com/diario/2004/04/19/espana/1082325601_850215.html"
+  ],
+  [
     "study-f01-jano-congreso-mayo-2021",
     "2021-05-27",
     "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
@@ -315,6 +350,11 @@ const reviewedF01=[
     "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
   ],
   [
+    "study-f01-martin-blas-kitchen-2026",
+    "2026-06-09",
+    "https://www.rtve.es/noticias/20260609/villarejo-vuelve-a-declarar-juicio-del-caso-kitchen-tras-conocerse-encuentros-con-leire-diez/17106807.shtml"
+  ],
+  [
     "study-f01-medios-archivo-2020",
     "2020-01-30",
     "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html"
@@ -353,6 +393,21 @@ const reviewedF01=[
     "study-f01-reforma-peligrosidad-1978",
     "1978-12-26",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-700"
+  ],
+  [
+    "study-f01-reforma-politica-cortes-1976",
+    "1976-11-18",
+    "https://www.congreso.es/en/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52234"
+  ],
+  [
+    "study-f01-reforma-politica-ley-1977",
+    "1977-01-04",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-165"
+  ],
+  [
+    "study-f01-reforma-politica-referendum-1976",
+    "1976-12-15",
+    "https://www.congreso.es/en/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52234"
   ],
   [
     "study-f01-sacyr-bbva-desistimiento-2005",
@@ -415,6 +470,11 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481"
   ],
   [
+    "study-f01-zapatero-bandera-2003",
+    "2003-10-12",
+    "https://elpais.com/elpais/2003/10/13/actualidad/1066033020_850215.html"
+  ],
+  [
     "study-f01-zapatero-declaracion-2026",
     "2026-06-17",
     "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml"
@@ -453,7 +513,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],72,"F01: cinco hitos iniciales y 67 incorporaciones revisadas");
+assert.equal(bySource[1],84,"F01: cinco hitos iniciales y 79 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
