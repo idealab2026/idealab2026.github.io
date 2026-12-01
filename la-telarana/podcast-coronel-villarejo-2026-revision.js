@@ -6199,3 +6199,755 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868]],"reviewedSegments":2868,"textCoverage":69.2,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":2868,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":264,"documentaryChecks":126,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos."};})();
+
+/* F01: tramo 12, segmentos [2868,3142), sin cotejo audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==2868)return;var additions=[
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6103,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6103s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "FRUS documenta gestiones diplomáticas de EEUU en octubre y noviembre de 1975, no que Washington organizara la Marcha Verde. Las declaraciones diplomáticas no excluyen por sí solas contactos desconocidos.",
+      "captionSegment": 2871,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6115,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6115s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No aporta indicadores de influencia en el Magreb ni evidencia de causalidad con el 11-M.",
+      "captionSegment": 2876,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6121,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6121s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han localizado documentos de cierre de oficinas o cambios de despliegue. No se publican detalles de infraestructura operativa.",
+      "captionSegment": 2879,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6131,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6131s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Tánger Med movió 11.106.164 TEU en 2025 y Algeciras alrededor de 4,7 millones. La comparación no acredita intención de anular a Algeciras ni causalidad política.",
+      "captionSegment": 2883,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-saunas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6143,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6143s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Acusaciones de infiltración, captación y chantaje sin evidencia independiente. Se omiten detalles íntimos y no se identifican personas por iniciales.",
+      "captionSegment": 2888,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_grave_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-joaquin-abad",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6196,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6196s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Remite al libro de Abad, ya registrado; no se ha cotejado íntegro ni constituye corroboración independiente.",
+      "captionSegment": 2911,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6210,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6210s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita que una red de chantaje determinara el apoyo político al dirigente; no se generan aristas de control.",
+      "captionSegment": 2917,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6227,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6227s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Fue miembro de la Asamblea General de Caja Madrid, no de su Consejo de Administración. No se acredita la motivación personal ni la maniobra atribuida.",
+      "captionSegment": 2924,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6234,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6234s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita la reunión concreta ni se ha consultado informe de diligencias al que remite.",
+      "captionSegment": 2927,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6244,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6244s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración sobre responsabilidad de seguridad; no establece fallo individual concreto sin auditoría técnica.",
+      "captionSegment": 2935,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6258,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6258s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La resolución del Parlamento Europeo de 10-06-2021 rechazó el uso político de la presión fronteriza por autoridades marroquíes. No se deduce identidad de los hechos de 2021 y 2026.",
+      "captionSegment": 2941,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6268,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6268s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Las sentencias 86/2024 y 87/2024 del Supremo examinan devoluciones de menores desde Ceuta en 2021 y la ausencia de procedimiento legal. No establecen prohibición universal de retorno por vía acuática.",
+      "captionSegment": 2945,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_juridico"
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6278,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6278s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita el nexo entre desplazamiento presidencial y la infección del dispositivo, ni el supuesto vector de infección.",
+      "captionSegment": 2950,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-marlaska",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6303,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6303s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Las crónicas del auto judicial documentan indicios de infección de su teléfono, no información comprometedora ni chantaje.",
+      "captionSegment": 2959,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-robles",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6314,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6314s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La infección de su dispositivo se documentó; no acredita el contenido ni las acusaciones personales que siguen. Se excluyen detalles íntimos y datos de terceros.",
+      "captionSegment": 2965,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6365,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6365s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Generalización sobre el efecto del chantaje; no se acredita un caso individual de coacción.",
+      "captionSegment": 2989,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6382,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6382s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se corrobora la atribución de la denominación de un departamento a Stasi, KGB y FSB en los términos transcritos.",
+      "captionSegment": 2995,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "atribucion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6409,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6409s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación universal de eficacia de métodos de captación sin evidencia estadística.",
+      "captionSegment": 3006,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6442,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6442s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alude a un mando militar y una relación personal; no se identifica inequívocamente ni se atribuyen declaraciones sin fuente primaria.",
+      "captionSegment": 3021,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6473,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6473s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Conversación privada no comprobada; no aporta prueba independiente de implicación de gobiernos extranjeros en los atentados.",
+      "captionSegment": 3035,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6492,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6492s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Hipótesis de conflicto militar, no predicción sustentada en análisis de capacidades ni prueba de intervención extranjera.",
+      "captionSegment": 3046,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-bbva",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6513,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6513s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La Audiencia Nacional abrió juicio oral en pieza 9 de Tándem el 09-07-2026 por presuntos encargos ilícitos. No equivale a condena.",
+      "captionSegment": 3057,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-sacyr-bbva",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6519,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6519s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La operación de adquisición de participación por Sacyr consta en CNMV; no se acredita propósito de transferir el banco a intereses franceses.",
+      "captionSegment": 3059,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-sacyr",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6531,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6531s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La comunicación de CNMV identifica proyecto de participación de aproximadamente 3,1 % y acceso al consejo; no se acredita una OPA formal en el sentido que sugiere el entrevistado.",
+      "captionSegment": 3063,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_documental"
+    }
+  },
+  {
+    "id": "cv26-sacyr-bbva",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6541,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6541s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El hecho relevante de 15-02-2005 confirma instrumentos de cobertura y acciones representativas del 0,4718 %; no acredita el supuesto plan ilícito o beneficiarios ocultos.",
+      "captionSegment": 3068,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-sebastian",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6556,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6556s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Moncloa confirma que Miguel Sebastián dirigió el Servicio de Estudios del BBV y BBVA y después ocupó cargos públicos. No acredita implicación ilícita en la operación.",
+      "captionSegment": 3075,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-sebastian",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6575,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6575s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han encontrado pruebas independientes de las motivaciones personales alegadas sobre su salida. Se omiten detalles íntimos.",
+      "captionSegment": 3082,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_personal_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6616,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6616s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "ODNI describe 18 organizaciones de inteligencia, incluida la propia ODNI; no 16 en la fecha del episodio.",
+      "captionSegment": 3101,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_corregida"
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6628,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6628s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha acreditado seguimiento individual ni colaboración con CIA en los términos alegados.",
+      "captionSegment": 3108,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-trump",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6647,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6647s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Caracterizaciones personales y especulación política, no hechos comprobados ni valoración clínica.",
+      "captionSegment": 3121,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 12",
+      "timeSec": 6675,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6675s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Interpretación sobre relaciones políticas con Trump; no demuestra la motivación de actuaciones judiciales.",
+      "captionSegment": 3134,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_alegacion"
+    }
+  },
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "FRUS · documento 102, 31-10-1975",
+      "timeSec": null,
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve09p1/d102",
+      "status": "fuente-externa",
+      "text": "Mensaje diplomático de Kissinger a Boumediene; niega conocimiento previo y afirma influencia limitada. Declaración oficial, no prueba exhaustiva de operaciones encubiertas.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "FRUS · documento 104, 02-11-1975",
+      "timeSec": null,
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve09p1/d104",
+      "status": "fuente-externa",
+      "text": "Mensaje a Hassan II que transmite preocupación española y apoyo a solución negociada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "ONU · resolución 380 (1975)",
+      "timeSec": null,
+      "source": "https://digitallibrary.un.org/record/93734",
+      "status": "fuente-externa",
+      "text": "Resolución de 06-11-1975 sobre retirada de la marcha del Sáhara Occidental; acontecimiento de la Marcha Verde ya registrado en F22.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Tanger Med Port Authority · balance 2025",
+      "timeSec": null,
+      "source": "https://www.tangermedport.com/en/tanger-med-port-complex-exceeds-the-11-million-container-mark/",
+      "status": "fuente-externa",
+      "text": "11.106.164 TEU y aumento del 8,4 % respecto de 2024.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Puertos del Estado · estadísticas anuales",
+      "timeSec": null,
+      "source": "https://www.puertos.es/datos/estadisticas/anuales",
+      "status": "fuente-externa",
+      "text": "Anuario 2025 y acceso a estadísticas de autoridades portuarias.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Sur · balance Algeciras 2025",
+      "timeSec": null,
+      "source": "https://www.europasur.es/maritimas/puerto-algeciras-millones-2025-pasajeros-ope-tti-fondeadero-ets_0_2005639984.amp.html",
+      "status": "fuente-externa",
+      "text": "Aproximadamente 4,7 millones TEU y leve crecimiento interanual.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Maldita · Asamblea General de Caja Madrid",
+      "timeSec": null,
+      "source": "https://maldita.es/malditateexplica/20230714/pedro-sanchez-consejero-caja-madrid/",
+      "status": "fuente-externa",
+      "text": "Distingue Asamblea General de Consejo de Administración y remite al acta municipal de 29-06-2004.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Parlamento Europeo · resolución Ceuta 10-06-2021",
+      "timeSec": null,
+      "source": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/ceuta-el-pe-rechaza-el-uso-de-menores-para-presionar-a-espana",
+      "status": "fuente-externa",
+      "text": "Rechazo de instrumentalización migratoria; contexto institucional de 2021.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · sentencia sobre devolución de menores 22-01-2024",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20240122/supremo-confirma-devolucion-menores-no-acompanados-ceuta-a-marruecos-2021-fue-ilegal/15927169.shtml",
+      "status": "fuente-externa",
+      "text": "Confirma ilegalidad de devoluciones por incumplimiento del procedimiento; no regla universal según modo de entrada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Europa Press · archivo 22-01-2026",
+      "timeSec": null,
+      "source": "https://www.europapress.es/nacional/noticia-an-archiva-nuevamente-causa-espionaje-sanchez-pegasus-falta-colaboracion-israel-20260122125236.html",
+      "status": "fuente-externa",
+      "text": "Auto indica imposibilidad de atribuir autoría concreta por falta de cooperación; recoge infecciones de Robles y Marlaska.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · investigación periodística 05-10-2026",
+      "timeSec": null,
+      "source": "https://elpais.com/internacional/2026-10-05/amnistia-internacional-proyecta-sobre-marruecos-la-sombra-de-las-escuchas-de-espionaje.html?comments_container=true",
+      "status": "fuente-externa",
+      "text": "Recoge investigación posterior al episodio y alegaciones de exagente; Marruecos las niega. No equivale a atribución judicial.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sacyr",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "CNMV · hechos relevantes Sacyr 2004–2005",
+      "timeSec": null,
+      "source": "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22",
+      "status": "fuente-externa",
+      "text": "Comunica escrito al Banco de España de 26-11-2004, proyecto 3,1 % y acceso al consejo.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sacyr-bbva",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "CNMV · hecho relevante de 15-02-2005",
+      "timeSec": null,
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=4cCY%2FtSBWPdhBwgcPLmnx3oVWDfesgkpo6eZDnmbdpma3phc%2FKDdGHMm7I9fO0VE",
+      "status": "fuente-externa",
+      "text": "Texto del comunicado de cancelación de cobertura y liquidación de acciones. Recuperado texto; captura visual no disponible.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sacyr-bbva",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · desistimiento Sacyr 16-02-2005",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/2005/02/16/economia/1108508403_850215.html",
+      "status": "fuente-externa",
+      "text": "Corrobora decisión del día anterior y participaciones; no prueba conspiración.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-bbva",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · procesamiento confirmado 20-02-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260220/audiencia-nacional-confirma-procesamiento-bbva-expresidente-francisco-gonzalez-caso-villarejo/16947190.shtml",
+      "status": "fuente-externa",
+      "text": "Confirmación de procesamiento; presunción de inocencia.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-bbva",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · apertura de juicio oral 09-07-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260709/audiencia-nacional-abre-juicio-oral-a-bbva-su-expresidente-francisco-gonzalez-a-otras-14-personas/17150195.shtml",
+      "status": "fuente-externa",
+      "text": "Pieza 9, encargos presuntamente ilegales entre 2004 y 2016.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-bbva",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · apertura de juicio oral 09-07-2026",
+      "timeSec": null,
+      "source": "https://efe.com/economia/2026-07-09/audiencia-nacional-abre-juicio-bbva-gonzalez-otras-14-personas-caso-villarejo/",
+      "status": "fuente-externa",
+      "text": "Corrobora apertura; no fallo condenatorio.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sebastian",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Moncloa · referencia Consejo de Ministros 19-04-2004",
+      "timeSec": null,
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2004/c1904040.aspx",
+      "status": "fuente-externa",
+      "text": "Biografía oficial y nombramientos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-sebastian",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Moncloa · nuevo Ejecutivo 12-04-2008",
+      "timeSec": null,
+      "source": "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2008/NuevoGobierno.aspx",
+      "status": "fuente-externa",
+      "text": "Confirma Servicio de Estudios BBV y BBVA.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "ODNI · Members of the IC",
+      "timeSec": null,
+      "source": "https://archive.dni.gov/index.php/what-we-do/members-of-the-ic",
+      "status": "fuente-externa",
+      "text": "Lista oficial de 18 organizaciones.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "ODNI · estrategia de datos 2023–2025",
+      "timeSec": null,
+      "source": "https://archive.dni.gov/index.php/newsroom/news-articles/news-articles-2023/3709-odni-releases-intelligence-community-data-strategy-for-2023-2025",
+      "status": "fuente-externa",
+      "text": "Corrobora 18 elementos antes de la fecha del episodio.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142]],"reviewedSegments":3142,"textCoverage":75.8,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":3142,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":295,"documentaryChecks":147,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas."};})();
