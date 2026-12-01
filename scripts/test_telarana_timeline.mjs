@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 34 subsequent
+// F01: the five original events remain mandatory. The 41 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -150,6 +150,11 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-614"
   ],
   [
+    "study-f01-cesid-creacion-1977",
+    "1977-07-04",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-15200"
+  ],
+  [
     "study-f01-cni-defensa-2018",
     "2018-06-06",
     "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7575"
@@ -175,6 +180,11 @@ const reviewedF01=[
     "https://www.europapress.es/nacional/noticia-juez-caso-villarejo-renunciara-plaza-magistrado-refuerzo-audiencia-nacional-20181211204733.html"
   ],
   [
+    "study-f01-espana-israel-relaciones-1986",
+    "1986-01-17",
+    "https://elpais.com/diario/1986/01/17/portada/506300402_850215.html"
+  ],
+  [
     "study-f01-ficheros-penitenciarios-2011",
     "2011-03-25",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5463"
@@ -183,6 +193,26 @@ const reviewedF01=[
     "study-f01-florentino-declaracion-2019",
     "2019-11-14",
     "https://www.publico.es/politica/cloacas-interior-florentino-perez-director-cni-me-dijo-hiciera-caso-dosieres-villarejo-inventaba.html"
+  ],
+  [
+    "study-f01-jano-congreso-mayo-2021",
+    "2021-05-27",
+    "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+  ],
+  [
+    "study-f01-jano-congreso-octubre-2021",
+    "2021-10-20",
+    "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-18.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+  ],
+  [
+    "study-f01-kissinger-memorando-1973",
+    "1973-12-21",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196"
+  ],
+  [
+    "study-f01-kissinger-visita-informe-1973",
+    "1973-12-22",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195"
   ],
   [
     "study-f01-kitchen-testifical-dolset-2026",
@@ -240,6 +270,11 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-11129"
   ],
   [
+    "study-f01-seced-creacion-1972",
+    "1972-03-03",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-1972-410"
+  ],
+  [
     "study-f01-seguridad-privada-2014",
     "2014-04-04",
     "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649"
@@ -288,7 +323,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],39,"F01: cinco hitos iniciales y 34 incorporaciones revisadas");
+assert.equal(bySource[1],46,"F01: cinco hitos iniciales y 41 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
