@@ -31,7 +31,8 @@ test("finanzas distingue hechos, fuentes y figuras no sumables",()=>{
  assert.equal(records.length,3); assert.match(records[0].detail,/ajuste_tecnico/);
  assert.match(records[2].detail,/no sumable/);
 });
-test("consulta los diez snapshots públicos reales",{skip:process.env.IDEALAB_EXPLORER_PUBLIC_PROBE!=="1"},async()=>{
+test("consulta los once snapshots públicos reales",{skip:process.env.IDEALAB_EXPLORER_PUBLIC_PROBE!=="1"},async()=>{
+ assert.equal(explorer.SETS.length,11);
  for(const entry of explorer.SETS){
   const result=await explorer.load(entry,(url,opts)=>fetch(new URL(url,"https://idealab2026.github.io"),opts),webcrypto.subtle);
   assert.ok(result.rows.length>0,entry.id);
