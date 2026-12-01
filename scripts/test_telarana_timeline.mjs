@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 79 subsequent
+// F01: the five original events remain mandatory. The 83 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -250,6 +250,11 @@ const reviewedF01=[
     "https://elpais.com/espana/2024-07-17/la-audiencia-nacional-reprocha-la-deplorable-utilizacion-partidista-de-informacion-que-hizo-la-policia-de-rajoy.html"
   ],
   [
+    "study-f01-cospedal-rechazo-nueva-imputacion-2026",
+    "2026-11-23",
+    "https://efe.com/espana/2026-11-23/dolores-cospedal-imputada-caso-kitchen-audios-villarejo/"
+  ],
+  [
     "study-f01-de-egea-prision-2018",
     "2018-08-13",
     "https://www.rtve.es/noticias/20180813/juez-mantiene-prision-comisario-villarejo-pone-fianza-1-millon-a-su-socio-rafael-redondo/1778400.shtml"
@@ -283,6 +288,11 @@ const reviewedF01=[
     "study-f01-garcia-ortiz-sentencia-2025",
     "2025-12-09",
     "https://efe.com/espana/2025-12-09/sentencia-fiscal-general-tribunal-supremo/"
+  ],
+  [
+    "study-f01-guertel-repatriacion-2021",
+    "2021-02-22",
+    "https://www.rtve.es/noticias/20210222/audiencia-nacional-ordena-repatriar-unos-50-millones-euros-barcenas-correa-suiza/2078126.shtml"
   ],
   [
     "study-f01-irak-retirada-fin-2004",
@@ -353,6 +363,16 @@ const reviewedF01=[
     "study-f01-martin-blas-kitchen-2026",
     "2026-06-09",
     "https://www.rtve.es/noticias/20260609/villarejo-vuelve-a-declarar-juicio-del-caso-kitchen-tras-conocerse-encuentros-con-leire-diez/17106807.shtml"
+  ],
+  [
+    "study-f01-maza-fallecimiento-2017",
+    "2017-11-18",
+    "https://www.fiscal.es/w/fge-josemanuel-maza?delta=5&p_l_back_url=%2Fes%2Fbusqueda%3Fdelta%3D20%26start%3D141&p_l_back_url_title=B%C3%BAsqueda&start=188"
+  ],
+  [
+    "study-f01-maza-nombramiento-2016",
+    "2016-11-25",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2016-11134"
   ],
   [
     "study-f01-medios-archivo-2020",
@@ -513,7 +533,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],84,"F01: cinco hitos iniciales y 79 incorporaciones revisadas");
+assert.equal(bySource[1],88,"F01: cinco hitos iniciales y 83 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
