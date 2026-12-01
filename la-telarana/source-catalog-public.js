@@ -53,11 +53,18 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetReferences": 5,
       "textCoverage": null,
       "textBasis": null,
-      "anchorRecovery": null,
+      "anchorRecovery": {
+        "total": 18,
+        "unique": 13,
+        "ambiguous": 0,
+        "missing": 4,
+        "sharedAnchorRecords": 1,
+        "anchoredRecords": 14
+      },
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 18,
+      "recordedChecks": 9,
       "originalUnavailable": false
     }
   },
