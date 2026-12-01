@@ -63,6 +63,11 @@ class CaptureContext(PublicModel):
     historical_availability: None = None
     temporal_note: str = Field(min_length=1, max_length=500)
 
+class LabourCaptureContext(PublicModel):
+    primary_snapshot_checked_on: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    historical_availability: None = None
+    temporal_note: str = Field(min_length=1, max_length=500)
+
 class DatasetRecords(PublicModel):
     dataset_id: str
     total: int = Field(ge=0)
@@ -73,7 +78,7 @@ class DatasetRecords(PublicModel):
     canonical_source: str | None = None
     scope: str | None = None
     quality: str | None = None
-    capture_context: CaptureContext | None = None
+    capture_context: CaptureContext | LabourCaptureContext | None = None
     source_retrieved_at: str | None = None
     verified_at: datetime
     stale: bool

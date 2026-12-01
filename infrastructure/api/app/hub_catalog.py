@@ -12,6 +12,7 @@ DATASETS = {
     'telarana.sources.public': ('telarana/sources/', 'array'),
     'spain.population.public': ('spain/population/', 'records'),
     'spain.prices.base2021.public': ('spain/prices-base2021/', 'records'),
+    'spain.labour.epa.annual': ('spain/labour-epa/', 'records'),
     'spain.wages.epa2024.capture': ('spain/wages-epa2024/', 'records'),
     'spain.public-finance.2024': ('spain/public-finance-2024/', 'finance'),
     'biblioteca.infographics.index': ('biblioteca/infographics/', 'images'),
@@ -109,6 +110,16 @@ class HubCatalog:
                             not isinstance(note, str) or not 1 <= len(note) <= 500):
                             raise HubInvalid('Invalid temporal context')
                         context = {'primary_snapshot_published_on': published,
+                                   'historical_availability': available, 'temporal_note': note}
+                    if dataset_id == 'spain.labour.epa.annual':
+                        document = _json(snapshot_raw)
+                        checked = document.get('primary_snapshot_checked_on')
+                        available = document.get('historical_availability')
+                        note = document.get('temporal_note')
+                        if ('historical_availability' not in document or checked != '2026-12-01' or available is not None or
+                            not isinstance(note, str) or not 1 <= len(note) <= 500):
+                            raise HubInvalid('Invalid temporal context')
+                        context = {'primary_snapshot_checked_on': checked,
                                    'historical_availability': available, 'temporal_note': note}
                     entry = {'manifest': manifest, 'rows': rows, 'clock': time.monotonic(),
                              'capture_context': context,
