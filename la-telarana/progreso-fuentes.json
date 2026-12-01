@@ -328,10 +328,10 @@
     }
   ],
   "nextSource": {
-    "order": 31,
-    "videoId": "aeQTrm-Kork",
-    "status": "pendiente_de_transcripcion_y_revision_inicial",
-    "sourceType": "youtube"
+    "order": 3,
+    "videoId": "vUxPc3dTw5Y",
+    "status": "auditoria_secuencial_en_curso",
+    "sourceType": "Podcast / entrevista"
   },
   "inReview": [
     {
@@ -516,7 +516,7 @@
       "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
       "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
       "publishedAt": "2026-09-10",
-      "status": "revision_iniciada_sinopsis_verificada_transcripcion_pendiente",
+      "status": "cobertura_textual_secuencial_en_curso",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
       "docTranscriptCreated": true,
@@ -528,11 +528,63 @@
       "sourceClaimsVerified": 0,
       "imageActorsPrepared": 3,
       "personProfilesPrepared": 3,
-      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.",
+      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.",
       "transcriptAudioMatched": false,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 92493,
-      "transcriptReviewStatus": "transcripcion_ASR_integra_disponible_revision_de_contenido_y_audio_pendientes"
+      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_iniciada",
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
+        "totalSegments": 3224,
+        "reviewedRanges": [
+          [
+            0,
+            350
+          ]
+        ],
+        "reviewedSegments": 350,
+        "textCoverage": 10.8560794044665,
+        "lastReviewed": "2026-12-01",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 350,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "legacyEditorialClosure": false,
+        "legacyEditorialPercent": 22,
+        "documentaryChecks": 4,
+        "sourceEntityRecordsAdded": 0,
+        "sourceRelationRecordsAdded": 0,
+        "unresolved": "Pendientes 2874 segmentos, cotejo audiovisual, atribución de turnos, deduplicación e integración de relaciones institucionales. No publicar rumores de vida privada ni alegaciones sin corroboración."
+      },
+      "additionalOfficialContrasts": [
+        {
+          "date": "1982-11-18",
+          "event": "Elección de Gregorio Peces-Barba como presidente del Congreso",
+          "url": "https://www.congreso.es/es/busqueda-de-diputados?_diputadomodule_mostrarFicha=true&codParlamentario=95&idLegislatura=II&p_p_id=diputadomodule&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "captionRange": "00:02:18–00:02:36"
+        },
+        {
+          "date": "2004-04-17",
+          "event": "Nombramiento de José Bono como ministro de Defensa",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-6893",
+          "captionRange": "00:03:59–00:04:15"
+        },
+        {
+          "date": "2004-04-17",
+          "event": "María Teresa Fernández de la Vega, vicepresidenta primera y ministra de la Presidencia",
+          "url": "https://www.lamoncloa.gob.es/gobierno/gobiernosporlegislaturas/paginas/viiilegislatura.aspx",
+          "captionRange": "00:03:36–00:03:51"
+        },
+        {
+          "date": "2005-11-28",
+          "event": "Firma de contratos de suministro entre empresas españolas y Venezuela; presencia de Bono y Chávez",
+          "url": "https://elpais.com/diario/2005/11/29/espana/1133218807_850215.html",
+          "captionRange": "00:03:59–00:05:06",
+          "evidenceType": "prensa contemporánea; confirma el acuerdo, no las motivaciones alegadas"
+        }
+      ]
     },
     {
       "order": 4,
