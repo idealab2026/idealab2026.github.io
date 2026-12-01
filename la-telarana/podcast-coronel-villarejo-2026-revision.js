@@ -4020,3 +4020,758 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046]],"reviewedSegments":2046,"textCoverage":49.3,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":2046,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":170,"documentaryChecks":73,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes."};})();
+
+/* F01: tramo 9, segmentos [2046,2320), sin cotejo audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==2046)return;var additions=[
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4344,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4344s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración sobre el Estado de derecho; no acredita corrupción generalizada.",
+      "transcriptSearch": "estado de derecho es algo más que",
+      "captionSegment": 2051,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-jano",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4366,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4366s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La existencia del archivo Jano se afirma también en las comparecencias de 2021 del mismo entrevistado. No se ha obtenido inventario ni documento del archivo; reiteración no es corroboración independiente.",
+      "transcriptSearch": "A los secretos. Nadie sabe, el Archivo",
+      "captionSegment": 2062,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_reiterada_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-jano",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4383,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4383s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se identifica con certeza al general ni los libros atribuidos; no se asigna autoría.",
+      "transcriptSearch": "digamos, estructuró el Archivo Jano.",
+      "captionSegment": 2067,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4401,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4401s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Historia institucional de la inteligencia española documentada por el CNI; no acredita continuidad orgánica del supuesto archivo Jano.",
+      "transcriptSearch": "que después de la guerra el Servicio de",
+      "captionSegment": 2074,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4409,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4409s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La cooperación alemana en criptografía está documentada, pero no se ha acreditado la intervención personal de Canaris en la organización posterior a la guerra en los términos alegados.",
+      "transcriptSearch": "de Canaris, eh, que Canaris prestó una",
+      "captionSegment": 2077,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4417,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4417s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Defensa y CNI documentan ejemplares Enigma utilizados en España y conservados en sus colecciones; no valida todas las afirmaciones sobre adquisición y custodia.",
+      "transcriptSearch": "compraron varias Enigmas, como sabe, el",
+      "captionSegment": 2081,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-jano",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4453,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4453s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita cifra de 100.000–150.000 fichas ni inventario de personas.",
+      "transcriptSearch": "cerrando en unas 100, 150.000 fichas,",
+      "captionSegment": 2100,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-jano",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4467,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4467s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Control de Togas se menciona en el Diario de Sesiones de mayo y octubre de 2021 por el propio Villarejo; no prueba su existencia material ni actividad ilícita.",
+      "transcriptSearch": "Control de Togas,",
+      "captionSegment": 2106,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_reiterada_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-audiencia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4483,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4483s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración personal de jueces y fiscales; no equivale a evaluación estadística.",
+      "transcriptSearch": "es que la inmensa mayoría de los jueces",
+      "captionSegment": 2115,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-audiencia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4513,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4513s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Referencia imprecisa al regreso de un juez desde Roma; no se identifica inequívocamente ni se atribuye motivación de nombramiento sin resolución.",
+      "transcriptSearch": "traen a un juez que estaba en Roma,",
+      "captionSegment": 2128,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4529,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4529s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita estrategia de filtración de reuniones con magistrados ni su finalidad.",
+      "transcriptSearch": "que cuando he tenido algún juicio han",
+      "captionSegment": 2135,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4545,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4545s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha obtenido encargo ni autorización de seguimiento que corrobore su relato a partir de 2000.",
+      "transcriptSearch": "Si a mí en el 2000 el servicio secreto",
+      "captionSegment": 2142,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4576,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4576s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El País informó el 08-08-2019 de 32 TB incautados a Villarejo y su socio conjuntamente. No verifica los 14 TB personales ni el inventario exacto que describe.",
+      "transcriptSearch": "fuerte 14 teras de",
+      "captionSegment": 2157,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_parcialmente_contrastada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4585,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4585s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alude a su libro y experiencia personal; no se ha cotejado el libro íntegro ni expediente profesional.",
+      "transcriptSearch": "en mi primer libro le estaba dando a mí,",
+      "captionSegment": 2161,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-carrero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4595,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4595s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato autobiográfico de participación policial en investigaciones históricas; no se ha localizado documento que acredite su intervención individual. Se omiten detalles operativos.",
+      "captionSegment": 2165,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-carrero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4627,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4627s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribuye a la CIA la muerte de Carrero Blanco. La documentación histórica atribuye la autoría a ETA; los documentos estadounidenses consultados no acreditan participación de la CIA. No crear arista causal.",
+      "captionSegment": 2178,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4640,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4640s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Crítica a sesgos de confirmación en análisis de inteligencia; no constituye prueba de una práctica universal.",
+      "transcriptSearch": "como cualquier servicio de inteligencia",
+      "captionSegment": 2186,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4658,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4658s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El porcentaje del 90 % de información inventada no viene acompañado de metodología ni universo estadístico.",
+      "transcriptSearch": "el 90% se inventan las cosas",
+      "captionSegment": 2195,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4678,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4678s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La editorial confirma Legacy of Ashes: The History of the CIA, de Tim Weiner. No se ha comprobado el pasaje ni el porcentaje atribuido.",
+      "transcriptSearch": "muchos años que se llama Legado de",
+      "captionSegment": 2204,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4700,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4700s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribuye prácticas de informadores ficticios a España sin aportar expedientes comprobables.",
+      "transcriptSearch": "Eso ocurre también aquí, en España, eh.",
+      "captionSegment": 2215,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-nsa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4708,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4708s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita el volumen ni origen predominante de inteligencia antiterrorista compartida entre servicios.",
+      "transcriptSearch": "tema del yihadismo casi todo lo daba el",
+      "captionSegment": 2218,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-franco",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4731,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4731s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Generalización sobre corrupción del entorno militar de Franco; no se acredita el alcance ni una estructura coordinada por servicios extranjeros.",
+      "transcriptSearch": "todo el establishment militar",
+      "captionSegment": 2228,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-mi6",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4740,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4740s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita la atribución general de sobornos a MI6 o servicios estadounidenses.",
+      "transcriptSearch": "Por los servicios secretos ingleses y",
+      "captionSegment": 2233,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4751,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4751s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Carrero Blanco impulsó SECED (1972), no CESID, creado por RD 1558/1977. José Ignacio San Martín dirigió el SECED.",
+      "transcriptSearch": "el el CESID",
+      "captionSegment": 2238,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_cronologica"
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4761,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4761s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Documento desclasificado FRUS 198 distingue oposición española en 1973 y contribución logística estadounidense desde España; no acredita sobornos.",
+      "transcriptSearch": "porque además a raíz de la de la guerra",
+      "captionSegment": 2243,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-carrero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4767,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4767s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "España e Israel establecieron relaciones diplomáticas plenas el 17-01-1986; en 1973 todavía no existían esas relaciones plenas.",
+      "transcriptSearch": "hm hm hm todavía no habíamos reconocido",
+      "captionSegment": 2246,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4786,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4786s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "UNED identifica Proyecto Islero (1963) e impulso de Muñoz Grandes y Carrero Blanco; no demuestra relación causal con su muerte. Transcripción automática escribe Hilero.",
+      "transcriptSearch": "atómica y tal, de el proyecto Hilero,",
+      "captionSegment": 2254,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4796,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4796s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Archivo histórico estadounidense registra la visita oficial y reunión diplomática en diciembre de 1973. No se acredita que el secretario dirigiera una operación criminal ni un supuesto código de autorización.",
+      "transcriptSearch": "Kissinger, que era el que manejaba en",
+      "captionSegment": 2258,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4814,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4814s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Inferencia a partir de la supuesta incapacidad de ETA; no aporta pruebas de participación extranjera. Se omiten detalles operativos y de seguridad del atentado.",
+      "captionSegment": 2266,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4845,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4845s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alegaciones sobre conocimiento previo y sistemas de vigilancia sin documentación independiente. Se omiten detalles técnicos y operativos.",
+      "captionSegment": 2281,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-golpe-23f",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 9",
+      "timeSec": 4921,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=4921s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma intervención policial personal en el 23-F; pendiente de expediente, documentación contemporánea y continuación del relato.",
+      "transcriptSearch": "me pasó eh con el 23-F, que era el",
+      "captionSegment": 2312,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "CNI · Nuestra historia",
+      "timeSec": null,
+      "source": "https://www.cni.es/sobre-el-cni/nuestra-historia",
+      "status": "fuente-externa",
+      "text": "SECED en 1972; CESID en 1977; CNI en 2002. No acredita archivo Jano.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · orden de estructura SECED de marzo de 1972",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1972-410",
+      "status": "fuente-externa",
+      "text": "Identifica el Decreto 511/1972 de 3 de marzo como creación del SECED.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · RD 1558/1977 de 4 de julio",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-15200",
+      "status": "fuente-externa",
+      "text": "Creación del CESID; posterior al fallecimiento de Carrero Blanco.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Biblioteca Virtual de Defensa · historia CESID",
+      "timeSec": null,
+      "source": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta_aut/registro.do?id=490103",
+      "status": "fuente-externa",
+      "text": "CESID sustituye al SECED y reúne funciones de inteligencia militar.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Ministerio de Defensa · Enigmas",
+      "timeSec": null,
+      "source": "https://www.defensa.gob.es/portaldecultura/-/-enigmas-",
+      "status": "fuente-externa",
+      "text": "Colecciones históricas de máquinas de cifrado en España.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "CNI · Museo de Inteligencia",
+      "timeSec": null,
+      "source": "https://www.cni.es/mundo-cni/museo-de-inteligencia",
+      "status": "fuente-externa",
+      "text": "Expone máquinas Enigma y otros instrumentos de cifrado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-jano",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Congreso · comparecencia Villarejo 27-05-2021",
+      "timeSec": null,
+      "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "status": "fuente-externa",
+      "text": "Testimonio del mismo entrevistado sobre Jano y Control de Togas; no es prueba independiente de existencia.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-jano",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Congreso · comparecencia Villarejo 20-10-2021",
+      "timeSec": null,
+      "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-18.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "status": "fuente-externa",
+      "text": "Reitera alegación de archivo y apartado judicial. Se acredita la declaración, no su contenido.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · archivos desbloqueados 08-08-2019",
+      "timeSec": null,
+      "source": "https://elpais.com/politica/2019/08/08/actualidad/1565276285_180743.html",
+      "status": "fuente-externa",
+      "text": "Crónica informa 32 TB del conjunto incautado a Villarejo y su socio; no confirma volumen individual.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-carrero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Archivo General de la Administración · magnicidios del siglo XX",
+      "timeSec": null,
+      "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/aga/actividades-y-exposiciones/destacados/magnicidios.html",
+      "status": "fuente-externa",
+      "text": "Contexto documental de la autoría de ETA y aparición de hipótesis de implicación estadounidense; no prueba estas últimas.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · revisión historiográfica 17-12-2023",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2023-12-17/el-asesinato-de-carrero-ni-lleno-de-enigmas-ni-tan-trascendental.html?outputType=amp",
+      "status": "fuente-externa",
+      "text": "Historiadores consultados no encuentran respaldo documental a hipótesis CIA; no implica certeza absoluta de inexistencia.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Departamento de Estado · viajes oficiales de Kissinger",
+      "timeSec": null,
+      "source": "https://history.state.gov/departmenthistory/travels/secretary/kissinger-henry-a",
+      "status": "fuente-externa",
+      "text": "Registra visita oficial a España en diciembre de 1973; no prueba cambio de agenda ni intención delictiva.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "FRUS · documento 195, informe diplomático 22-12-1973",
+      "timeSec": null,
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195",
+      "status": "fuente-externa",
+      "text": "Recoge conversación diplomática sobre Oriente Medio y seguridad mediterránea; no acredita participación en atentado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kissinger",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "FRUS · documento 196, memorando a Nixon 21-12-1973",
+      "timeSec": null,
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196",
+      "status": "fuente-externa",
+      "text": "Informa de la reivindicación de ETA y analiza repercusiones políticas. No demuestra conocimiento previo.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "FRUS · documento 198, estudio del NSC sobre España",
+      "timeSec": null,
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d198",
+      "status": "fuente-externa",
+      "text": "Reconoce contribución logística desde España en 1973 pese a oposición española. No aporta pruebas de sobornos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-carrero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "UNED · Proyecto Islero",
+      "timeSec": null,
+      "source": "https://canal.uned.es/video/68c91827450ebf3ef10f7596",
+      "status": "fuente-externa",
+      "text": "Proyecto iniciado en 1963, impulso de Muñoz Grandes y Carrero Blanco. No acredita relación causal con su muerte.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Penguin Random House · Legacy of Ashes",
+      "timeSec": null,
+      "source": "https://www.penguinrandomhouse.com/books/188076/legacy-of-ashes-national-book-award-winner-by-tim-weiner/9780307389008/",
+      "status": "fuente-externa",
+      "text": "Confirma obra y autor Tim Weiner; no valida porcentaje referido por entrevistado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-carrero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · hemeroteca relaciones diplomáticas España-Israel 17-01-1986",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1986/01/17/portada/506300402_850215.html",
+      "status": "fuente-externa",
+      "text": "Anuncio contemporáneo del establecimiento de relaciones diplomáticas plenas.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-defensa",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Ejército de Tierra · Enigma en la Academia de Artillería",
+      "timeSec": null,
+      "source": "https://ejercito.defensa.gob.es/unidades/Segovia/acart/Noticias/2018/076.html",
+      "status": "fuente-externa",
+      "text": "Documenta ejemplares llegados a España durante la Guerra Civil; no acredita toda la cadena de colaboración alegada.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320]],"reviewedSegments":2320,"textCoverage":56,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":2320,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":201,"documentaryChecks":92,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia."};})();
