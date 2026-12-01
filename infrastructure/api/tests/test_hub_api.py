@@ -52,7 +52,7 @@ def test_hub_asgi_contract_and_failure():
 
     app.router.lifespan_context = lifespan
     with TestClient(app) as client:
-        assert len(client.get('/v1/datasets').json()) == 10
+        assert len(client.get('/v1/datasets').json()) == 11
         assert '/v1/datasets/{dataset_id}/records' in client.get('/openapi.json').json()['paths']
         url = f'/v1/datasets/{dataset}/records'
         response = client.get(url, params={'q': 'fixture', 'limit': 1})
