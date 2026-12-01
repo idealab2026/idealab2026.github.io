@@ -8080,6 +8080,225 @@
         ],
         "methodologicalLimits": "La crónica recoge la versión de la defensa; no se ha consultado acta íntegra ni se prejuzga el resultado."
       }
+    },
+    {
+      "id": "study-f01-marcha-verde-kissinger-1975",
+      "y": 1975.8301369863013,
+      "t": "Mensaje diplomático de Kissinger sobre la Marcha Verde",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Departamento de Estado transmitió a Argelia su posición sobre la marcha anunciada.",
+      "g": [
+        "África"
+      ],
+      "p": [
+        "DZA",
+        "MAR",
+        "USA"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1975-10-31",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "FRUS · documento 102, 31-10-1975",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76ve09p1/d102"
+        },
+        "relatedTelarana": [
+          "cv26-kissinger"
+        ],
+        "methodologicalLimits": "El mensaje recoge la versión diplomática estadounidense, no acredita planificación de la marcha ni descarta contactos desconocidos."
+      }
+    },
+    {
+      "id": "study-f01-sacyr-bbva-proyecto-2004",
+      "y": 2004.9016393442623,
+      "t": "Comunicación de Sacyr al Banco de España sobre su proyecto de entrada en BBVA",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "Sacyr comunicó su proyecto de adquirir una participación próxima al 3,1 % y acceder al consejo.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2004-11-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "CNMV · hechos relevantes Sacyr 2004–2005",
+          "url": "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22"
+        },
+        "relatedTelarana": [
+          "cv26-sacyr",
+          "cv26-bbva",
+          "cv26-sacyr-bbva"
+        ],
+        "methodologicalLimits": "Fecha del escrito recogida en el registro CNMV; no acredita un propósito ilícito ni control extranjero."
+      }
+    },
+    {
+      "id": "study-f01-sacyr-bbva-desistimiento-2005",
+      "y": 2005.123287671233,
+      "t": "Desistimiento de Sacyr de adquirir una participación significativa en BBVA",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El consejo acordó cancelar instrumentos de cobertura y liquidar su inversión financiera en acciones del banco.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2005-02-15",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "CNMV · hecho relevante de 15-02-2005",
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=4cCY%2FtSBWPdhBwgcPLmnx3oVWDfesgkpo6eZDnmbdpma3phc%2FKDdGHMm7I9fO0VE"
+        },
+        "relatedTelarana": [
+          "cv26-sacyr",
+          "cv26-bbva",
+          "cv26-sacyr-bbva"
+        ],
+        "methodologicalLimits": "Comunicado primario de CNMV recuperado como texto, corroborado por prensa; captura de la página no disponible."
+      }
+    },
+    {
+      "id": "study-f01-ceuta-resolucion-pe-2021",
+      "y": 2021.4383561643835,
+      "t": "Resolución del Parlamento Europeo sobre la crisis migratoria de Ceuta",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Parlamento Europeo rechazó el empleo de la presión fronteriza y la instrumentalización de menores.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP",
+        "MAR"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-06-10",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Parlamento Europeo · resolución Ceuta 10-06-2021",
+          "url": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/ceuta-el-pe-rechaza-el-uso-de-menores-para-presionar-a-espana"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo"
+        ],
+        "methodologicalLimits": "Resolución política de 2021; no demuestra relación causal con Pegasus ni con episodios posteriores."
+      }
+    },
+    {
+      "id": "study-f01-ceuta-devoluciones-ts-2024",
+      "y": 2024.0573770491803,
+      "t": "El Tribunal Supremo confirma la ilegalidad de devoluciones de menores desde Ceuta en 2021",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El tribunal confirmó el incumplimiento de las garantías legales del procedimiento de retorno.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2024-01-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · sentencia sobre devolución de menores 22-01-2024",
+          "url": "https://www.rtve.es/noticias/20240122/supremo-confirma-devolucion-menores-no-acompanados-ceuta-a-marruecos-2021-fue-ilegal/15927169.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-villarejo"
+        ],
+        "methodologicalLimits": "Sentencias sobre menores y hechos concretos; no constituyen una prohibición universal de retorno según el medio de entrada."
+      }
+    },
+    {
+      "id": "study-f01-bbva-procesamiento-2026",
+      "y": 2026.13698630137,
+      "t": "Comunicación de la confirmación del procesamiento de BBVA y Francisco González en Tándem",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Audiencia Nacional confirmó el procesamiento en la pieza de los presuntos encargos a Villarejo.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-02-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · procesamiento confirmado 20-02-2026",
+          "url": "https://www.rtve.es/noticias/20260220/audiencia-nacional-confirma-procesamiento-bbva-expresidente-francisco-gonzalez-caso-villarejo/16947190.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-bbva",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; procesamiento no equivale a condena y se mantiene la presunción de inocencia."
+      }
+    },
+    {
+      "id": "study-f01-bbva-juicio-oral-2026",
+      "y": 2026.517808219178,
+      "t": "Apertura de juicio oral en la pieza 9 de Tándem relativa a BBVA",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El instructor acordó abrir juicio oral contra la entidad y otras personas acusadas por presuntos encargos ilícitos.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-07-09",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · apertura de juicio oral 09-07-2026",
+          "url": "https://www.rtve.es/noticias/20260709/audiencia-nacional-abre-juicio-oral-a-bbva-su-expresidente-francisco-gonzalez-a-otras-14-personas/17150195.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-bbva",
+          "cv26-tandem"
+        ],
+        "methodologicalLimits": "Fecha de apertura comunicada por RTVE y EFE; no se ha consultado el auto íntegro ni se prejuzga culpabilidad."
+      }
     }
   ]
 }
