@@ -5,7 +5,7 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
     "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
     "publishedAt": "2026-10-12",
     "url": "https://www.youtube.com/watch?v=qARZpON9_j0",
-    "reviewStage": "transcript_complete_text_analysis_no_timecodes",
+    "reviewStage": "transcript_complete_text_analysis_partial_caption_anchor_recovery",
     "rawTextSource": "Texto entregado por usuario en ChatGPT 09/11/2026; no publicar transcripción completa",
     "sourceWordCountApprox": 15484,
     "timecodesVerified": false,
@@ -15,7 +15,19 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
     "currentResearchStage": "evidence_crosschecked_morocco_29jul_ep_17sep_returns_eu_20261109",
     "evidenceReviewAt": "2026-11-09",
     "numbersInvolvedNeedLegalDistinction": true,
-    "fullAudioVerified": false
+    "fullAudioVerified": false,
+    "anchorRecovery": {
+      "total": 18,
+      "unique": 13,
+      "ambiguous": 0,
+      "missing": 4,
+      "sharedAnchorRecords": 1,
+      "anchoredRecords": 14,
+      "scope": "reconciliacion de trabajo previo, no cobertura textual",
+      "audioVerified": false
+    },
+    "captionSegments": 2487,
+    "reusedPriorAnalysis": true
   },
   "nodes": [
     {
@@ -90,10 +102,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 2931,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2931s",
           "status": "alegacion",
-          "text": "El episodio sostiene que el CNI disponía de información detallada sobre una supuesta operación marroquí desde marzo. La documentación oficial sí acredita avisos y comunicaciones antes del 30 de julio, pero no acredita la reunión clandestina ni la tesis de organización atribuida por Villarejo."
+          "text": "El episodio sostiene que el CNI disponía de información detallada sobre una supuesta operación marroquí desde marzo. La documentación oficial sí acredita avisos y comunicaciones antes del 30 de julio, pero no acredita la reunión clandestina ni la tesis de organización atribuida por Villarejo.",
+          "captionSegment": 1247,
+          "captionStartSec": 2931,
+          "captionEndSec": 2940,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-02"
         },
         {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
@@ -346,6 +366,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
           "status": "verificacion-externa",
           "text": "La afluencia masiva a Ceuta los días 30 y 31 de julio de 2026 está registrada oficialmente. La transcripción atribuye el episodio a una estrategia secreta y a supuesta permisividad del Gobierno; estas últimas son hipótesis de los interlocutores, no conclusiones probadas."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · ancla de subtítulos de ficha existente",
+          "publishedAt": "2026-10-12",
+          "status": "relato",
+          "text": "Referencia al relato de la crisis fronteriza; no acredita la tesis de operación militar.",
+          "timeSec": 3053,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3053s",
+          "captionSegment": 1305,
+          "captionStartSec": 3053,
+          "captionEndSec": 3083,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-01"
         }
       ],
       "topic3d": "geopolitics"
@@ -362,10 +399,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 5508,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5508s",
           "status": "alegacion",
-          "text": "Villarejo sostiene que la entrada masiva fue planificada por servicios de inteligencia marroquíes y tolerada por autoridades españolas. Las comunicaciones previas del CNI demuestran conocimiento de llamamientos en redes; no prueban por sí mismas una orden clandestina ni complicidad del Ejecutivo."
+          "text": "Villarejo sostiene que la entrada masiva fue planificada por servicios de inteligencia marroquíes y tolerada por autoridades españolas. Las comunicaciones previas del CNI demuestran conocimiento de llamamientos en redes; no prueban por sí mismas una orden clandestina ni complicidad del Ejecutivo.",
+          "captionSegment": 2424,
+          "captionStartSec": 5508,
+          "captionEndSec": 5534,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-04"
         },
         {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
@@ -391,10 +436,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 2940,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2940s",
           "status": "alegacion",
-          "text": "Villarejo fecha el 15 de marzo de 2026 una presunta reunión clandestina de preparación de la crisis. No facilita actas, documentos verificables o identificación contrastable de los asistentes. No puede darse por ocurrida ni incorporarse como acontecimiento histórico documentado."
+          "text": "Villarejo fecha el 15 de marzo de 2026 una presunta reunión clandestina de preparación de la crisis. No facilita actas, documentos verificables o identificación contrastable de los asistentes. No puede darse por ocurrida ni incorporarse como acontecimiento histórico documentado.",
+          "captionSegment": 1253,
+          "captionStartSec": 2940,
+          "captionEndSec": 2978,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-03"
         },
         {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
@@ -420,10 +473,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 971,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=971s",
           "status": "alegacion",
-          "text": "Villarejo describe una supuesta operación de acceso indirecto a información de un colaborador de Félix Bolaños mediante relaciones personales. No proporciona informe de contrainteligencia ni pruebas corroborables. No es legítimo inferir culpabilidad del ministro, de sus allegados ni de terceras personas."
+          "text": "Villarejo describe una supuesta operación de acceso indirecto a información de un colaborador de Félix Bolaños mediante relaciones personales. No proporciona informe de contrainteligencia ni pruebas corroborables. No es legítimo inferir culpabilidad del ministro, de sus allegados ni de terceras personas.",
+          "captionSegment": 397,
+          "captionStartSec": 971,
+          "captionEndSec": 990,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-05"
         }
       ],
       "topic3d": "geopolitics"
@@ -440,10 +501,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 812,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=812s",
           "status": "alegacion",
-          "text": "El entrevistado relaciona a José Bono, actores empresariales y autoridades de Tetuán con un presunto suministro de material militar, además de mencionar la posible detención de un alcalde. No aporta contrato, identificación verificable del edil ni sentencia que confirme irregularidades."
+          "text": "El entrevistado relaciona a José Bono, actores empresariales y autoridades de Tetuán con un presunto suministro de material militar, además de mencionar la posible detención de un alcalde. No aporta contrato, identificación verificable del edil ni sentencia que confirme irregularidades.",
+          "captionSegment": 333,
+          "captionStartSec": 812,
+          "captionEndSec": 859,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-06"
         }
       ],
       "topic3d": "geopolitics"
@@ -460,10 +529,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 1443,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1443s",
           "status": "alegacion",
-          "text": "Villarejo sugiere que grabaciones privadas obtenidas en locales de ocio podrían haber servido para obtener influencia política y también especula sobre el contenido de dispositivos intervenidos con Pegasus. No hay documentos ni pruebas de extorsión expuestos en la entrevista. No se almacenan aquí datos íntimos de familiares o terceros."
+          "text": "Villarejo sugiere que grabaciones privadas obtenidas en locales de ocio podrían haber servido para obtener influencia política y también especula sobre el contenido de dispositivos intervenidos con Pegasus. No hay documentos ni pruebas de extorsión expuestos en la entrevista. No se almacenan aquí datos íntimos de familiares o terceros.",
+          "captionSegment": 599,
+          "captionStartSec": 1443,
+          "captionEndSec": 1463,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-07"
         }
       ],
       "topic3d": "geopolitics"
@@ -484,6 +561,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.rtve.es/noticias/20220502/gobierno-anuncia-sanchez-robles-espiados-pegasus/2345960.shtml",
           "status": "verificacion-externa",
           "text": "La extracción de datos mediante Pegasus de los teléfonos del presidente del Gobierno y de la ministra de Defensa fue reconocida oficialmente en mayo de 2022. La investigación judicial no estableció mediante los informes técnicos la identidad de sus autores. El episodio insinúa vínculos de autoría que no están demostrados."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · ancla de subtítulos de ficha existente",
+          "publishedAt": "2026-10-12",
+          "status": "relato",
+          "text": "Ancla de la mención a Pegasus; el mecanismo y autoría alegados no se dan por acreditados.",
+          "timeSec": 1100,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1100s",
+          "captionSegment": 452,
+          "captionStartSec": 1100,
+          "captionEndSec": 1109,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-08"
         }
       ],
       "topic3d": "geopolitics"
@@ -500,10 +594,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 545,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=545s",
           "status": "alegacion",
-          "text": "La entrevista atribuye al tráfico de drogas hasta un 20–30 % del PIB marroquí y una estructura de control estatal sistemático. No presenta fuente estadística, metodología o pruebas para esas cifras e imputaciones. La importancia económica de un mercado ilícito no valida automáticamente esos porcentajes ni la imputación colectiva a un Estado."
+          "text": "La entrevista atribuye al tráfico de drogas hasta un 20–30 % del PIB marroquí y una estructura de control estatal sistemático. No presenta fuente estadística, metodología o pruebas para esas cifras e imputaciones. La importancia económica de un mercado ilícito no valida automáticamente esos porcentajes ni la imputación colectiva a un Estado.",
+          "captionSegment": 226,
+          "captionStartSec": 545,
+          "captionEndSec": 555,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-10"
         },
         {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
@@ -553,6 +655,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
           "status": "verificacion-externa",
           "text": "La disolución de las Cortes y la convocatoria de elecciones para el 29 de noviembre de 2026 están publicadas en el Real Decreto 806/2026, de 5 de octubre. Villarejo plantea interpretaciones de las motivaciones del Gobierno, que no pueden deducirse del decreto ni de la mera proximidad temporal con la crisis de Ceuta."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · ancla de subtítulos de ficha existente",
+          "publishedAt": "2026-10-12",
+          "status": "relato",
+          "text": "Ancla de la motivación electoral alegada; convocatoria y motivación deben distinguirse.",
+          "timeSec": 773,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=773s",
+          "captionSegment": 319,
+          "captionStartSec": 773,
+          "captionEndSec": 789,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-11"
         }
       ],
       "topic3d": "geopolitics"
@@ -569,10 +688,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 178,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=178s",
           "status": "relato",
-          "text": "Los interlocutores presentan y recomiendan un libro que atribuyen a Villarejo y Joaquín Abad sobre la crisis fronteriza. El hecho de que se anuncie en la entrevista no verifica los datos de supuestas operaciones secretas descritas en la obra. Pendiente de ISBN o edición identificada."
+          "text": "Los interlocutores presentan y recomiendan un libro que atribuyen a Villarejo y Joaquín Abad sobre la crisis fronteriza. El hecho de que se anuncie en la entrevista no verifica los datos de supuestas operaciones secretas descritas en la obra. Pendiente de ISBN o edición identificada.",
+          "captionSegment": 80,
+          "captionStartSec": 178,
+          "captionEndSec": 191,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-13"
         }
       ],
       "topic3d": "geopolitics"
@@ -609,10 +736,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Fuente 02 · transcripción aportada sin marcas de tiempo",
           "publishedAt": "2026-10-12",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 3495,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3495s",
           "status": "alegacion",
-          "text": "La entrevista utiliza comparaciones con Hitler, Chávez y Maduro y atribuye el origen de la Guerra Civil a una lectura política unilateral de la II República. Son analogías y valoraciones del invitado, no pruebas de que los políticos contemporáneos tengan la misma naturaleza ni explicación historiográfica suficiente de la guerra."
+          "text": "La entrevista utiliza comparaciones con Hitler, Chávez y Maduro y atribuye el origen de la Guerra Civil a una lectura política unilateral de la II República. Son analogías y valoraciones del invitado, no pruebas de que los políticos contemporáneos tengan la misma naturaleza ni explicación historiográfica suficiente de la guerra.",
+          "captionSegment": 1508,
+          "captionStartSec": 3495,
+          "captionEndSec": 3515,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-14"
         }
       ],
       "topic3d": "geopolitics"
@@ -669,10 +804,18 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "episodeId": "coronel-villarejo-ceuta-2026-10-12",
           "title": "Contraste con documentación independiente",
           "publishedAt": "2026-11-09",
-          "timeSec": null,
-          "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
+          "timeSec": 2985,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2985s",
           "status": "alegacion",
-          "text": "Villarejo asegura que el CNI habría ofrecido reunir a miles de migrantes en barcos españoles para negociar su devolución a Marruecos o enviarlos a otros territorios, y sostiene que sería legal por enarbolar pabellón español. La existencia de un plan oficial del CNI no se acredita. Las devoluciones requieren salvaguardias y evaluación de las situaciones individuales, incluida la protección internacional; el pabellón de una nave no elimina esas obligaciones."
+          "text": "Villarejo asegura que el CNI habría ofrecido reunir a miles de migrantes en barcos españoles para negociar su devolución a Marruecos o enviarlos a otros territorios, y sostiene que sería legal por enarbolar pabellón español. La existencia de un plan oficial del CNI no se acredita. Las devoluciones requieren salvaguardias y evaluación de las situaciones individuales, incluida la protección internacional; el pabellón de una nave no elimina esas obligaciones.",
+          "captionSegment": 1274,
+          "captionStartSec": 2985,
+          "captionEndSec": 3003,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
+          "legacyClaimId": "c-16"
         }
       ],
       "topic3d": "geopolitics"
@@ -1473,109 +1616,268 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
       "id": "c-01",
       "topic": "Crisis Ceuta",
       "finding": "hecho comprobado; motivo y autoría no probados",
-      "evidence": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx"
+      "evidence": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
+      "captionAnchor": {
+        "captionStartSegment": 1305,
+        "captionEndSegmentExclusive": 1315,
+        "captionStartSec": 3053,
+        "captionEndSec": 3083,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3053s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Referencia al relato de la crisis fronteriza; no acredita la tesis de operación militar."
+      }
     },
     {
       "id": "c-02",
       "topic": "Avisos CNI previos",
       "finding": "comunicaciones públicas; conocimiento de fecha != autoría de crisis",
-      "evidence": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx"
+      "evidence": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
+      "captionAnchor": {
+        "captionStartSegment": 1247,
+        "captionEndSegmentExclusive": 1252,
+        "captionStartSec": 2931,
+        "captionEndSec": 2940,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2931s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la afirmación de conocimiento del CNI, no de la documentación oficial de julio."
+      }
     },
     {
       "id": "c-03",
       "topic": "Plan clandestino de 15 marzo",
       "finding": "solo testimonio; sin documento independiente",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1253,
+        "captionEndSegmentExclusive": 1270,
+        "captionStartSec": 2940,
+        "captionEndSec": 2978,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2940s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la fecha de reunión alegada; no acredita que ocurriera."
+      }
     },
     {
       "id": "c-04",
       "topic": "Connivencia Gobierno-Marruecos",
       "finding": "acusación no acreditada",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2424,
+        "captionEndSegmentExclusive": 2434,
+        "captionStartSec": 5508,
+        "captionEndSec": 5534,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5508s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la hipótesis de colaboración ilícita; afirmación no acreditada."
+      }
     },
     {
       "id": "c-05",
       "topic": "Filtración desde entorno de Bolaños",
       "finding": "acusación indirecta no acreditada; no imputar conducta al ministro",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 397,
+        "captionEndSegmentExclusive": 404,
+        "captionStartSec": 971,
+        "captionEndSec": 990,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=971s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla del inicio de la alegación, no identifica terceros ni acredita filtración."
+      }
     },
     {
       "id": "c-06",
       "topic": "Contratos de Tetuán y José Bono",
       "finding": "ausencia de contratos, resoluciones o identificación verificada del alcalde",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 333,
+        "captionEndSegmentExclusive": 349,
+        "captionStartSec": 812,
+        "captionEndSec": 859,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=812s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la alegación comercial; no acredita detención, contratos ni participación."
+      }
     },
     {
       "id": "c-07",
       "topic": "Extorsiones vía grabaciones",
       "finding": "acusación no acreditada; suponer material en móvil infectado no es prueba",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 599,
+        "captionEndSegmentExclusive": 606,
+        "captionStartSec": 1443,
+        "captionEndSec": 1463,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1443s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de una alegación sin respaldo independiente; no se atribuye como hecho."
+      }
     },
     {
       "id": "c-08",
       "topic": "Pegasus",
       "finding": "intrusiones verificadas; autoría de la infección no determinada",
-      "evidence": "https://www.rtve.es/noticias/20230710/audiencia-nacional-archiva-investigacion-pegasus-falta-cooperacion-israel/2451680.shtml"
+      "evidence": "https://www.rtve.es/noticias/20230710/audiencia-nacional-archiva-investigacion-pegasus-falta-cooperacion-israel/2451680.shtml",
+      "captionAnchor": {
+        "captionStartSegment": 452,
+        "captionEndSegmentExclusive": 454,
+        "captionStartSec": 1100,
+        "captionEndSec": 1109,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1100s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la mención a Pegasus; el mecanismo y autoría alegados no se dan por acreditados."
+      }
     },
     {
       "id": "c-09",
       "topic": "Sucesión en Marruecos",
       "finding": "rumores de vida privada no verificables desde el episodio; perfil oficial heredero reconocido",
-      "evidence": "https://maroc.ma/es/noticias/comunicado-del-gabinete-real-3"
+      "evidence": "https://maroc.ma/es/noticias/comunicado-del-gabinete-real-3",
+      "anchorReviewStatus": "pendiente_delimitacion_editorial"
     },
     {
       "id": "c-10",
       "topic": "30 % PIB ligado a droga",
       "finding": "cifra sin metodología ni estudio aportado; no adoptarla como hecho",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 226,
+        "captionEndSegmentExclusive": 229,
+        "captionStartSec": 545,
+        "captionEndSec": 555,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=545s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Misma afirmación cuantitativa que c-18. No se cuenta como afirmación nueva."
+      }
     },
     {
       "id": "c-11",
       "topic": "Convocatoria electoral 29N",
       "finding": "hecho BOE, no se acredita motivación de Sánchez",
-      "evidence": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742"
+      "evidence": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
+      "captionAnchor": {
+        "captionStartSegment": 319,
+        "captionEndSegmentExclusive": 323,
+        "captionStartSec": 773,
+        "captionEndSec": 789,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=773s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la motivación electoral alegada; convocatoria y motivación deben distinguirse."
+      }
     },
     {
       "id": "c-12",
       "topic": "Acusaciones sobre muerte en conflicto vivienda",
       "finding": "no hay documentación médica, forense o judicial que las sustente",
-      "evidence": null
+      "evidence": null,
+      "anchorReviewStatus": "pendiente_delimitacion_editorial"
     },
     {
       "id": "c-13",
       "topic": "Libro Ceuta invadida",
       "finding": "publicación presentada por interlocutores; pendiente de ficha editorial e ISBN",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 80,
+        "captionEndSegmentExclusive": 84,
+        "captionStartSec": 178,
+        "captionEndSec": 191,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=178s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la declaración de coautoría, no sustituye ficha bibliográfica."
+      }
     },
     {
       "id": "c-14",
       "topic": "Comparaciones con Hitler y causas de Guerra Civil",
       "finding": "opiniones y simplificaciones históricas sin validación historiográfica",
-      "evidence": null
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1508,
+        "captionEndSegmentExclusive": 1516,
+        "captionStartSec": 3495,
+        "captionEndSec": 3515,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3495s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla representativa de una analogía histórica; no equivale a validación historiográfica."
+      }
     },
     {
       "id": "c-15",
       "topic": "Resolución del Parlamento Europeo de 17/09/2026",
       "finding": "Votación y posicionamiento institucional documentados (339 a favor, 225 en contra, 16 abstenciones). No constituye prueba judicial sobre una operación clandestina ni confirma la acusación contra el Gobierno español.",
-      "evidence": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F2870%28RSP%29"
+      "evidence": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F2870%28RSP%29",
+      "anchorReviewStatus": "contexto_externo_sin_ancla_directa_confirmada"
     },
     {
       "id": "c-16",
       "topic": "Supuesto plan de trasladar migrantes en barcos para devolverlos",
       "finding": "Propuesta verbal de Villarejo; no está documentado que fuera un plan del CNI. La mera bandera española de un buque no exime de evaluación individual, no devolución, acceso al asilo y prohibición de expulsiones colectivas.",
-      "evidence": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/irregular-migration-and-return/effective-firm-and-fair-eu-return-and-readmission-policy-0_en"
+      "evidence": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/irregular-migration-and-return/effective-firm-and-fair-eu-return-and-readmission-policy-0_en",
+      "captionAnchor": {
+        "captionStartSegment": 1274,
+        "captionEndSegmentExclusive": 1279,
+        "captionStartSec": 2985,
+        "captionEndSec": 3003,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2985s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Ancla de la atribución de una propuesta; no acredita su adopción por el CNI ni legalidad."
+      }
     },
     {
       "id": "c-17",
       "topic": "Cifras de entradas y retornos de Ceuta",
       "finding": "El Gobierno estimó retornos iniciales del 90–95 %, pero ONG cuestionaron la voluntariedad de algunos. Distinguir cifras aproximadas, versiones institucionales y denuncias sometidas a comprobación.",
-      "evidence": "https://fra.europa.eu/et/publication/2026/migration-bulletin-3-2026?page=1"
+      "evidence": "https://fra.europa.eu/et/publication/2026/migration-bulletin-3-2026?page=1",
+      "anchorReviewStatus": "contexto_externo_sin_ancla_directa_confirmada"
     },
     {
       "id": "c-18",
       "topic": "Supuesto 20–30 % del PIB marroquí procedente de droga",
       "finding": "La cifra carece de metodología en la entrevista. UNODC estimó para 2003 ingresos del cultivo de cannabis equivalentes a 0,57 % del PIB, magnitud y año distintos; no sirve para extrapolar el tráfico ni desmentir porcentajes actuales.",
-      "evidence": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/morocco-cannabis-survey-2003-executive-summary"
+      "evidence": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/morocco-cannabis-survey-2003-executive-summary",
+      "captionAnchor": {
+        "captionStartSegment": 226,
+        "captionEndSegmentExclusive": 229,
+        "captionStartSec": 545,
+        "captionEndSec": 555,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=545s",
+        "scope": "representative_excerpt",
+        "status": "ancla_subtitulo_automatico_sin_cotejo_audio",
+        "audioVerified": false,
+        "limit": "Misma ancla que c-10; conservar ambas fichas históricas sin duplicar el recuento."
+      },
+      "sameAssertionAs": "c-10"
     }
   ],
   "pendingTimelineClaims": [
