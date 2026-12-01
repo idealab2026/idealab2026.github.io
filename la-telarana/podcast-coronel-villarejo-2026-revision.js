@@ -8314,4 +8314,559 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "audioVerified": false
     }
   }
-];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690]],"reviewedSegments":3690,"textCoverage":89,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":3690,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":355,"documentaryChecks":180,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio."};})();
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690],[3690,3964]],"reviewedSegments":3964,"textCoverage":95.6,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":3964,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":376,"documentaryChecks":198,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio. Tramo 15: informe original de 1994, portada de El Mundo, identificación y circunstancias del militar, motivos de escuchas, conversación Manglano, diarios y libro íntegros, imputaciones personales, autoría de difusión de fotos y reuniones sindicales no acreditados. Se corrige pasaporte, se distingue predicción electoral de resultado observado y se reutiliza el hito de convocatoria F02."};})();
+
+(function(){"use strict";var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d)return;var additions=[
+  {
+    "id": "cv26-manglano",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 7881,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7881s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El invitado recuerda discrepancias con Manglano; el alcance de su relación personal y conversaciones privadas no queda acreditado.",
+      "captionSegment": 3690,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-escuchas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 7897,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7897s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El País de 25-06-1995 informó de una nota interna de Villarejo fechada el 05-12-1994 y entregada a Fiscalía. No se ha recuperado el informe íntegro ni la portada de El Mundo que recuerda.",
+      "captionSegment": 3698,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 7931,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7931s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La crisis de las escuchas de junio de 1995 provocó dimisiones de Serra y García Vargas; el cese formal de Manglano consta en RD 1173/1995 de 07-07-1995. No demuestra una relación causal exclusiva con el informe de Villarejo.",
+      "captionSegment": 3713,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-escuchas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 7944,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7944s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No consta identificación inequívoca ni documentación independiente del militar aludido y su fallecimiento. No se infiere relación causal con la investigación.",
+      "captionSegment": 3718,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 7964,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7964s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La prensa de 1995 documentó referencias a conversaciones del rey entre el material del CESID; no prueba finalidad de protección ni otras motivaciones atribuidas. El archivo de la investigación en febrero de 1996 debe distinguirse de las acusaciones de 1995.",
+      "captionSegment": 3727,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-manglano",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 7989,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7989s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La reunión y diálogo atribuidos a Manglano y su ayudante no tienen acta o testimonio independiente recuperado.",
+      "captionSegment": 3741,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8029,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8029s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alude a diarios de Manglano y a un libro sobre la Corona; no se ha cotejado íntegramente ninguno ni demostrado la coincidencia concreta.",
+      "captionSegment": 3761,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8050,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8050s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Las alegaciones de pagos, presiones y conducta personal no se convierten en hechos ni relaciones de chantaje. Se excluyen detalles íntimos.",
+      "captionSegment": 3772,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8069,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8069s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La interpretación retrospectiva del papel de la Corona y su evolución tras el 23-F es una valoración del entrevistado, no una prueba causal.",
+      "captionSegment": 3781,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-casa-real",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8140,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8140s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La valoración de pérdida de poder de la Corona es política. No se deduce una modificación jurídica de las atribuciones del rey.",
+      "captionSegment": 3814,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-casa-real",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8155,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8155s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Los arts. 56, 62, 64, 99 y 115 de la Constitución delimitan las funciones regias y la disolución de las Cortes. La facultad discrecional sugerida no es la regla constitucional vigente.",
+      "captionSegment": 3820,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8180,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8180s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La previsión de no convocar hasta garantizar la victoria quedó cuestionada por la convocatoria del 05-10-2026 y la derrota del PSOE el 29-11-2026; no se puede medir la convicción privada de Sánchez.",
+      "captionSegment": 3833,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "prediccion"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8203,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8203s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El art. 134.4 CE prevé expresamente la prórroga automática de los presupuestos anteriores; falta de nuevos presupuestos no equivale por sí misma a incumplimiento constitucional.",
+      "captionSegment": 3843,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-begona-gomez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8219,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8219s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "RTVE informó de la entrega del pasaporte el 24-06-2026 y EFE de su recuperación el 30-07-2026 tras levantamiento de medidas. El relato de incumplimiento no se sostiene como afirmación general.",
+      "captionSegment": 3853,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "afirmacion_contradicha"
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8232,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8232s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La dependencia funcional de la Policía Judicial respecto de jueces, tribunales y Fiscalía está establecida en el art. 126 CE, la LO 2/1986 y el RD 769/1987. No se deduce ausencia de medios de ejecución judicial.",
+      "captionSegment": 3859,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-psoe",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8267,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8267s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Reitera valoraciones y acusaciones personales sobre el ascenso de Sánchez; sin nueva prueba documental. No se duplican relaciones ni se incorporan alusiones íntimas.",
+      "captionSegment": 3876,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8305,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8305s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Ley 9/1968 sobre secretos oficiales, modificada en 1978. El proyecto de información clasificada remitido en julio de 2025 debe distinguirse de una ley aprobada. No se acredita que toda información gubernamental sea secreta.",
+      "captionSegment": 3895,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8333,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8333s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Las insinuaciones sobre manipulación electoral no aportan prueba; la disposición adicional octava de la Ley 20/2022 regula una vía de adquisición de nacionalidad, no un mecanismo probado de fraude.",
+      "captionSegment": 3910,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-pp",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8381,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8381s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La relación personal Feijóo–Marcial Dorado y la renuncia de Feijóo a la sucesión del PP en 2018 están documentadas. La atribución de la difusión de fotos y el motivo exclusivo de su renuncia no se acreditan.",
+      "captionSegment": 3931,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-pp",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8415,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8415s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Las comparaciones de carisma y perfil político de dirigentes constituyen valoraciones personales.",
+      "captionSegment": 3947,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-felipe-gonzalez",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 15",
+      "timeSec": 8431,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=8431s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El invitado relata encuentros con Felipe González durante su actividad sindical. No se ha obtenido agenda, acta o testimonio independiente para los encuentros concretos.",
+      "captionSegment": 3953,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-escuchas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · nota interna 05-12-1994, crónica 25-06-1995",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1995/06/25/espana/804031205_850215.html",
+      "status": "fuente-externa",
+      "text": "La crónica documenta entrega de la nota a Fiscalía, no su contenido íntegro.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · dimisiones 28-06-1995",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20090223/dimisiones-politicas-historia-democracia-espanola/235849.shtml",
+      "status": "fuente-externa",
+      "text": "Contexto del escándalo y dimisiones.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-manglano",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · cese 07-07-1995",
+      "timeSec": null,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535",
+      "status": "fuente-externa",
+      "text": "Cese formal mediante real decreto.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-escuchas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · archivo judicial 09-02-1996",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1996/02/09/espana/823820430_850215.html",
+      "status": "fuente-externa",
+      "text": "Crónica del archivo del día anterior y motivos del auto; no se ha leído el auto original.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-rey-emerito",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · crisis CESID 14-06-1995",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1995/06/14/espana/803080807_850215.html",
+      "status": "fuente-externa",
+      "text": "Información contemporánea sobre material de escuchas; no determina sus motivos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-casa-real",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Constitución Española",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20260520",
+      "status": "fuente-externa",
+      "text": "Arts. 56, 62, 64, 99, 115, 126 y 134: atribuciones, policía judicial y presupuestos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-begona-gomez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · entrega de pasaporte 24-06-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260624/begona-gomez-entrega-juez-peinado-pasaporte/17130015.shtml",
+      "status": "fuente-externa",
+      "text": "Entrega documentada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-begona-gomez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · devolución de pasaporte 30-07-2026",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2026-07-30/begona-gomez-pasaporte/",
+      "status": "fuente-externa",
+      "text": "Levantamiento de medidas y devolución.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · RD 769/1987",
+      "timeSec": null,
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1987-14578&p=20241223&tn=1",
+      "status": "fuente-externa",
+      "text": "Regulación de la Policía Judicial.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · LO 2/1986",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859",
+      "status": "fuente-externa",
+      "text": "Dependencia funcional de unidades de Policía Judicial.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley 9/1968 consolidada",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-444",
+      "status": "fuente-externa",
+      "text": "Ley de secretos oficiales y reforma de 1978.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cesid",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Moncloa · proyecto 22-07-2025",
+      "timeSec": null,
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2025/20250722-referencia-consejo-de-ministros.aspx",
+      "status": "fuente-externa",
+      "text": "Remisión de proyecto legislativo, no aprobación definitiva.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · Ley 20/2022",
+      "timeSec": null,
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-17099",
+      "status": "fuente-externa",
+      "text": "Disposición adicional octava, nacionalidad; no evidencia fraude electoral.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pp",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · renuncia de Feijóo 18-06-2018",
+      "timeSec": null,
+      "source": "https://elpais.com/politica/2018/06/18/actualidad/1529332784_610700.html",
+      "status": "fuente-externa",
+      "text": "Renuncia documentada y contexto; no prueba motivación exclusiva.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pp",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "elDiario.es · relación Feijóo–Dorado",
+      "timeSec": null,
+      "source": "https://www.eldiario.es/politica/feijoo-marcial-dorado-juventud-narcotrafico_1_1156592.html",
+      "status": "fuente-externa",
+      "text": "Contexto de relación personal; no prueba autoría de difusión de fotografías.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · convocatoria 05-10-2026",
+      "timeSec": null,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
+      "status": "fuente-externa",
+      "text": "Elecciones convocadas para el 29-11-2026. Hito ya registrado en F02.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · resultados 29N",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "status": "fuente-externa",
+      "text": "Resultado electoral posterior al episodio.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pedro-sanchez",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · cese 30-11-2026",
+      "timeSec": null,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185",
+      "status": "fuente-externa",
+      "text": "Cese por celebración de elecciones; presidente en funciones.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});})();
