@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -7603,9 +7603,19 @@
         },
         "relatedTelarana": [
           "cv26-aznar",
-          "cv26-bush"
+          "cv26-bush",
+          "rv145-perejil-2002",
+          "rv145-powell"
         ],
-        "methodologicalLimits": "Crónica contemporánea; no acredita ninguna conexión causal con los atentados del 11-M."
+        "methodologicalLimits": "Crónica contemporánea; no acredita ninguna conexión causal con los atentados del 11-M.",
+        "additionalSourceReferences": [
+          {
+            "sourceOrder": 3,
+            "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+            "captionRange": "01:30:08–01:30:40",
+            "status": "contexto_historico_independiente_no_atribucion_literal"
+          }
+        ]
       }
     },
     {
@@ -8223,9 +8233,19 @@
           "url": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/ceuta-el-pe-rechaza-el-uso-de-menores-para-presionar-a-espana"
         },
         "relatedTelarana": [
-          "cv26-villarejo"
+          "cv26-villarejo",
+          "rv145-ceuta-2021",
+          "rv145-parlamento-europeo"
         ],
-        "methodologicalLimits": "Resolución política de 2021; no demuestra relación causal con Pegasus ni con episodios posteriores."
+        "methodologicalLimits": "Resolución política de 2021; no demuestra relación causal con Pegasus ni con episodios posteriores.",
+        "additionalSourceReferences": [
+          {
+            "sourceOrder": 3,
+            "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+            "captionRange": "01:23:48–01:28:45",
+            "status": "contexto_historico_independiente_no_atribucion_literal"
+          }
+        ]
       }
     },
     {
@@ -10183,7 +10203,7 @@
       "t": "Asesinato de Juan Asensio Rodríguez",
       "c": "Acontecimientos",
       "s": "IDEA LAB · F03 · contraste documental",
-      "d": "La crónica contemporánea publicada el sábado 7 de febrero informa de su fallecimiento el viernes anterior. No se identifica judicialmente al autor en esta referencia.",
+      "d": "La crónica contemporánea publicada el sábado 7 de febrero informa de su fallecimiento el viernes anterior. No se identifica judicialmente al autor en esta referencia. En febrero de 2008 la investigación continuaba abierta y no se habían producido detenciones, según Europa Press.",
       "g": [
         "Europa"
       ],
@@ -10205,7 +10225,80 @@
           "rv145-asensio",
           "rv145-muerte-asensio"
         ],
-        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas.",
+        "additionalSources": [
+          {
+            "label": "Europa Press · 06/02/2008",
+            "url": "https://www.europapress.es/nacional/noticia-muerte-tiros-empresario-almeriense-juan-asensio-sigue-esclarecer-cuatro-anos-despues-20080206190616.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f03-lo-4-1981",
+      "y": 1981.4136986301369,
+      "t": "Ley Orgánica de los estados de alarma, excepción y sitio",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La Ley Orgánica 4/1981 desarrolla el artículo 116 de la Constitución. La declaración de excepción exige autorización previa del Congreso.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1981-06-01",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · LO 4/1981",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774"
+        },
+        "relatedTelarana": [
+          "rv145-lo-4-1981",
+          "rv145-constitucion",
+          "rv145-congreso",
+          "rv145-gobierno"
+        ],
+        "methodologicalLimits": "Contexto externo. No acredita hipótesis causales ni imputaciones de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-perejil-formalizacion-2002",
+      "y": 2002.5534246575342,
+      "t": "España y Marruecos formalizan el acuerdo sobre Perejil",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "Los ministros Ana Palacio y Mohamed Benaissa confirmaron formalmente el entendimiento de 20 de julio sobre la vuelta a la situación anterior a la crisis.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2002-07-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · comunicado conjunto del 22/07/2002",
+          "url": "https://elpais.com/elpais/2002/07/22/actualidad/1027325818_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-perejil-2002",
+          "rv145-ana-palacio",
+          "rv145-benaissa",
+          "rv145-powell",
+          "rv145-marruecos"
+        ],
+        "methodologicalLimits": "Contexto externo. No acredita hipótesis causales ni imputaciones de la entrevista."
       }
     }
   ]
