@@ -24,7 +24,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 396,
-      "recordedChecks": 216,
+      "recordedChecks": 220,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
