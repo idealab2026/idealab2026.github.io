@@ -5459,3 +5459,743 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594]],"reviewedSegments":2594,"textCoverage":62.6,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":2594,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":230,"documentaryChecks":110,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos."};})();
+
+/* F01: tramo 11, segmentos [2594,2868), sin cotejo audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==2594)return;var additions=[
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5526,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5526s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribución de responsabilidad policial y extranjera sin pruebas independientes aportadas. No sustituye hechos probados de las resoluciones judiciales; se omiten detalles operativos.",
+      "captionSegment": 2595,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5563,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5563s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato sobre supuestas deficiencias policiales sin expediente independiente consultado. Se omiten detalles operativos.",
+      "captionSegment": 2611,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5598,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5598s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado descarta colaboración deliberada del Gobierno español; su valoración no acredita las restantes acusaciones.",
+      "captionSegment": 2626,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5613,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5613s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Generalización sobre ocultación de errores por funcionarios; no acredita encubrimiento concreto.",
+      "captionSegment": 2632,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_alegacion"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5623,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5623s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Crítica a la investigación pericial sin peritaje original contrastado en este tramo. No se incluyen detalles de materiales ni procedimientos.",
+      "captionSegment": 2638,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5672,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5672s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación general de destrucción de pruebas no acreditada en los términos absolutos expuestos; pendiente de consulta de inventarios y resoluciones.",
+      "captionSegment": 2660,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5680,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5680s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Acusaciones sobre actuaciones de responsables policiales; no se ha comprobado orden o resolución concreta. No se atribuye delito.",
+      "captionSegment": 2664,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5700,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5700s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El tramo 3 documentó condena y modificación posterior en apelación; la firmeza actual de cada pieza exige resolución individual, no se presume.",
+      "captionSegment": 2673,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5706,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5706s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Condena de Álvaro García Ortiz por revelación de datos reservados, sentencia publicada el 09-12-2025; incidente de nulidad rechazado el 26-02-2026. Existió voto particular discrepante.",
+      "captionSegment": 2677,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5711,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5711s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La duración de su primer juicio requiere distinguir apertura, sesiones y resolución; no se ha contrastado la cifra de un año.",
+      "captionSegment": 2680,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5714,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5714s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Vista oral del 15-02-2007 al 02-07-2007, 57 sesiones. No tres meses.",
+      "captionSegment": 2682,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_cronologica"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5725,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5725s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La duración de un juicio por sí sola no prueba insuficiencia investigadora ni encubrimiento.",
+      "captionSegment": 2689,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5748,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5748s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Infecciones de dispositivos gubernamentales documentadas; segundo archivo provisional el 22-01-2026 por falta de cooperación judicial israelí. No se determinó autoría.",
+      "captionSegment": 2701,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-cembrero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5747,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5747s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se identifica el artículo concreto citado ni se cuantifica la escala alegada.",
+      "captionSegment": 2700,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5761,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5761s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Fecha de jubilación y contactos posteriores requieren expediente o fuentes independientes.",
+      "captionSegment": 2706,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-cni",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5770,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5770s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato autobiográfico de contactos con antiguos integrantes de servicios; no acredita cooperación institucional.",
+      "captionSegment": 2711,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-maduro",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5782,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5782s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Episodio 121 de Génesis 2:24 publicado el 28-08-2025; título y descripción documentan pronóstico anterior a captura de Maduro. No cotejado el episodio completo.",
+      "captionSegment": 2717,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5817,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5817s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Pronóstico de detención posterior a caída de Maduro; el 19-05-2026 se comunicó imputación, no detención. No hay prueba de nexo causal.",
+      "captionSegment": 2733,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "prediccion_parcial"
+    }
+  },
+  {
+    "id": "cv26-hsi",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5828,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5828s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La denominación SHI de subtítulos podría corresponder a HSI por contexto; no se certifica sin audio.",
+      "captionSegment": 2741,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "transcripcion_ambigua"
+    }
+  },
+  {
+    "id": "cv26-hsi",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5838,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5838s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Informe CRS R44269 identifica HSI como directorado creado en reorganización de ICE en 2010. No se confunde con Patriot Act ni se atribuye su creación inmediata a esa ley.",
+      "captionSegment": 2744,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "contexto_institucional"
+    }
+  },
+  {
+    "id": "cv26-hsi",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5851,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5851s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha verificado plantilla a fecha de entrevista ni composición étnica; no se infieren proporciones.",
+      "captionSegment": 2750,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-hsi",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5861,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5861s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita que Miami sea sede central ni centro de una supuesta coordinación de actuaciones contra Maduro y Zapatero.",
+      "captionSegment": 2756,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-udef",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5869,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5869s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No consta documento oficial que acredite la entrega específica de información por HSI a UDEF con la finalidad alegada.",
+      "captionSegment": 2760,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-trump",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5898,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5898s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribución de motivación política no corroborada por órdenes o comunicaciones auténticas.",
+      "captionSegment": 2773,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-maduro",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5922,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5922s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "ONU documenta intervención estadounidense de 03-01-2026 que condujo a captura de Maduro. No se infiere de ella un plan contra autoridades españolas.",
+      "captionSegment": 2783,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5935,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5935s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Imputación comunicada el 19-05-2026 por organización criminal, tráfico de influencias y falsedad documental; la defensa negó intervención en rescate el 17-06-2026. No consta prueba de coincidencia intencionada con viaje.",
+      "captionSegment": 2788,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-dea",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5947,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5947s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acreditan encargos personales ni afirmaciones sobre autonomía operativa en República Dominicana.",
+      "captionSegment": 2793,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5966,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5966s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alusiones a terceros y colaboración con servicios sin respaldo documental; se evita crear conexiones personales especulativas.",
+      "captionSegment": 2802,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 5994,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=5994s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Supuesto plan de detención internacional y filtraciones diplomáticas no corroborados; la imputación conocida no acredita el relato.",
+      "captionSegment": 2815,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 6027,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6027s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han obtenido comunicaciones ni documentación sobre cancelación del viaje por el motivo descrito.",
+      "captionSegment": 2832,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 6039,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6039s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Valoración hipotética de repercusiones políticas, no un acontecimiento consumado.",
+      "captionSegment": 2839,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 6057,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6057s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Caracterización de Francia y Marruecos como enemigos permanentes; juicio geopolítico, no hecho histórico universal.",
+      "captionSegment": 2851,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 6065,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6065s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirmación de victorias españolas universales antes de los Borbones sin respaldo documental; no se valida la generalización.",
+      "captionSegment": 2855,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "generalizacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 11",
+      "timeSec": 6087,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=6087s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El protectorado y la delimitación de zonas se formalizaron en acuerdos de 1912; no se acredita subordinación permanente de Marruecos. Se reserva el contraste histórico ampliado para el siguiente tramo.",
+      "captionSegment": 2864,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · Veinte años del 11M",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20240229/veinte-anos-del-11m/15991956.shtml",
+      "status": "fuente-externa",
+      "text": "Fechas de apertura y conclusión de vista oral.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-11m-atentado",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · juicio visto para sentencia 02-07-2007",
+      "timeSec": null,
+      "source": "https://elpais.com/elpais/2007/07/02/actualidad/1183364218_850215.html",
+      "status": "fuente-externa",
+      "text": "57 sesiones desde 15-02-2007.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · sentencia García Ortiz 09-12-2025",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2025-12-09/sentencia-fiscal-general-tribunal-supremo/",
+      "status": "fuente-externa",
+      "text": "Condena y voto particular; distingue filtración y nota informativa.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · rechazo de nulidad 26-02-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260226/supremo-rechaza-anular-condena-exfiscal-general-estado-revelacion-secretos/16955912.shtml",
+      "status": "fuente-externa",
+      "text": "Rechazo de incidente de nulidad; no se ha comprobado eventual vía constitucional.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · anuncio del fallo 20-11-2025",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20251120/supremo-condena-fiscal-general-revelacion-datos-inhabilitacion-dos-anos-multa/16824031.shtml",
+      "status": "fuente-externa",
+      "text": "Comunicación del fallo condenatorio firme.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · segundo archivo 22-01-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml",
+      "status": "fuente-externa",
+      "text": "Archivo por falta de cooperación; autoría no determinada.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pegasus",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · archivo 22-01-2026",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2026-01-22/pegasus-archivado-espionaje-politicos-israel/",
+      "status": "fuente-externa",
+      "text": "Corrobora decisión procesal; no atribuye responsabilidad.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-maduro",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Podcast Rex · listado de episodios agosto 2025",
+      "timeSec": null,
+      "source": "https://podcastrex.com/shows/genesis-224-podcast/episodes?page=3",
+      "status": "fuente-externa",
+      "text": "Fecha 28-08-2025 y título episodio 121.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Génesis 2:24 · episodio 121",
+      "timeSec": null,
+      "source": "https://www.youtube.com/watch?v=69KwZkDkBG4",
+      "status": "fuente-externa",
+      "text": "Título del episodio pronostica detención; audio no cotejado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-hsi",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Congressional Research Service · R44269",
+      "timeSec": null,
+      "source": "https://www.everycrsreport.com/reports/R44269.html",
+      "status": "fuente-externa",
+      "text": "Creación de HSI por reorganización de ICE en 2010.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-maduro",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "ONU · declaraciones del Secretario General 05-01-2026",
+      "timeSec": null,
+      "source": "https://venezuela.un.org/es/307995-declaraciones-del-secretario-general-ante-el-consejo-de-seguridad-sobre-venezuela",
+      "status": "fuente-externa",
+      "text": "Contexto de intervención estadounidense del 03-01-2026.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-maduro",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "ONU · Consejo de Derechos Humanos, sesión 63",
+      "timeSec": null,
+      "source": "https://transcripts.un.org/en/hrc/63/18",
+      "status": "fuente-externa",
+      "text": "Informe oral identifica captura de Maduro tras intervención del 03-01-2026.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · imputación 19-05-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260519/zapatero-imputado-caso-plus-ultra-audiencia-nacional/17075012.shtml",
+      "status": "fuente-externa",
+      "text": "Comunicación de investigación por tres delitos; no sentencia.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · imputación 19-05-2026",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2026-05-19/zapatero-imputacion-blanqueo-capitales-plus-ultra/",
+      "status": "fuente-externa",
+      "text": "Corrobora citación judicial.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · declaración 17-06-2026",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml",
+      "status": "fuente-externa",
+      "text": "Recoge negativa del investigado a haber influido en rescate.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-zapatero",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · rechazo de nulidad 04-09-2026",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2026-09-04/el-juez-rechaza-la-peticion-de-zapatero-de-declarar-la-nulidad-general-del-caso-plus-ultra.html?outputType=amp",
+      "status": "fuente-externa",
+      "text": "Decisión procesal posterior al episodio, no fallo de culpabilidad.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868]],"reviewedSegments":2868,"textCoverage":69.2,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":2868,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":264,"documentaryChecks":126,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos."};})();
