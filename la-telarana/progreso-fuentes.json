@@ -528,11 +528,11 @@
       "sourceClaimsVerified": 0,
       "imageActorsPrepared": 3,
       "personProfilesPrepared": 3,
-      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.",
+      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.",
       "transcriptAudioMatched": false,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 92493,
-      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_iniciada",
+      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_700_de_3224",
       "strictAudit": {
         "version": 1,
         "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
@@ -541,22 +541,26 @@
           [
             0,
             350
+          ],
+          [
+            350,
+            700
           ]
         ],
-        "reviewedSegments": 350,
-        "textCoverage": 10.8560794044665,
+        "reviewedSegments": 700,
+        "textCoverage": 21.712158808933,
         "lastReviewed": "2026-12-01",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 350,
+        "nextSegment": 700,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": false,
         "legacyEditorialPercent": 22,
-        "documentaryChecks": 4,
+        "documentaryChecks": 13,
         "sourceEntityRecordsAdded": 0,
         "sourceRelationRecordsAdded": 0,
-        "unresolved": "Pendientes 2874 segmentos, cotejo audiovisual, atribución de turnos, deduplicación e integración de relaciones institucionales. No publicar rumores de vida privada ni alegaciones sin corroboración."
+        "unresolved": "Pendientes 2524 segmentos, audio, atribución de turnos, QA, deduplicación e integración. No difundir rumores privados ni imputaciones no acreditadas."
       },
       "additionalOfficialContrasts": [
         {
@@ -583,6 +587,69 @@
           "url": "https://elpais.com/diario/2005/11/29/espana/1133218807_850215.html",
           "captionRange": "00:03:59–00:05:06",
           "evidenceType": "prensa contemporánea; confirma el acuerdo, no las motivaciones alegadas"
+        },
+        {
+          "date": "1997-06-16",
+          "event": "Nombramiento de Jorge Dezcallar como embajador en Marruecos",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1997-13092",
+          "captionRange": "00:14:51–00:15:16",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2001-06-29",
+          "event": "Nombramiento de Jorge Dezcallar como director del CESID",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2001-12637",
+          "captionRange": "00:14:20–00:14:35",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2002-05-10",
+          "event": "Nombramiento de Jorge Dezcallar como director del CNI",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2002-9166",
+          "captionRange": "00:14:20–00:14:35",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2004-06-07",
+          "event": "Nombramiento de Jorge Dezcallar como embajador ante la Santa Sede",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-10558",
+          "captionRange": "00:14:33–00:14:42",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2008-07-18",
+          "event": "Nombramiento de Jorge Dezcallar como embajador en Estados Unidos",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2008-12412&lang=es",
+          "captionRange": "00:14:33–00:14:42",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2006-04-10",
+          "event": "Nombramiento de Alfredo Pérez Rubalcaba como ministro del Interior",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2006-6479&lang=es",
+          "captionRange": "00:18:54–00:19:05",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2021-03-30",
+          "event": "Cese de Pablo Iglesias como vicepresidente segundo",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2021-5039&lang=es",
+          "captionRange": "00:20:10–00:20:47",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2022-05-10",
+          "event": "Comunicación del Gobierno sobre infecciones de Pegasus en tres terminales oficiales",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2022/100522-rp-cministros.aspx?qfr=1",
+          "captionRange": "00:12:00–00:12:35",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
+        },
+        {
+          "date": "2008-07-17",
+          "event": "Sentencia de casación del Tribunal Supremo sobre 11-M; no acredita imputaciones estatales de la entrevista",
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1030195",
+          "captionRange": "00:13:14–00:14:04",
+          "evidenceType": "contraste documental de contexto; no corrobora alegaciones de la entrevista"
         }
       ]
     },
