@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 60 subsequent
+// F01: the five original events remain mandatory. The 67 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -140,6 +140,16 @@ const reviewedF01=[
     "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/intervencionessenador/index.html?id1=10089&lang=va_ES&legis=12&tipo=715"
   ],
   [
+    "study-f01-bbva-juicio-oral-2026",
+    "2026-07-09",
+    "https://www.rtve.es/noticias/20260709/audiencia-nacional-abre-juicio-oral-a-bbva-su-expresidente-francisco-gonzalez-a-otras-14-personas/17150195.shtml"
+  ],
+  [
+    "study-f01-bbva-procesamiento-2026",
+    "2026-02-20",
+    "https://www.rtve.es/noticias/20260220/audiencia-nacional-confirma-procesamiento-bbva-expresidente-francisco-gonzalez-caso-villarejo/16947190.shtml"
+  ],
+  [
     "study-f01-bono-yak-senado-2005",
     "2005-12-21",
     "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=SEC200512210260.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
@@ -188,6 +198,16 @@ const reviewedF01=[
     "study-f01-cesid-creacion-1977",
     "1977-07-04",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-15200"
+  ],
+  [
+    "study-f01-ceuta-devoluciones-ts-2024",
+    "2024-01-22",
+    "https://www.rtve.es/noticias/20240122/supremo-confirma-devolucion-menores-no-acompanados-ceuta-a-marruecos-2021-fue-ilegal/15927169.shtml"
+  ],
+  [
+    "study-f01-ceuta-resolucion-pe-2021",
+    "2021-06-10",
+    "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/ceuta-el-pe-rechaza-el-uso-de-menores-para-presionar-a-espana"
   ],
   [
     "study-f01-cni-defensa-2018",
@@ -285,6 +305,11 @@ const reviewedF01=[
     "https://transcripts.un.org/en/hrc/63/18"
   ],
   [
+    "study-f01-marcha-verde-kissinger-1975",
+    "1975-10-31",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve09p1/d102"
+  ],
+  [
     "study-f01-martin-blas-congreso-2024",
     "2024-11-19",
     "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
@@ -328,6 +353,16 @@ const reviewedF01=[
     "study-f01-reforma-peligrosidad-1978",
     "1978-12-26",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-700"
+  ],
+  [
+    "study-f01-sacyr-bbva-desistimiento-2005",
+    "2005-02-15",
+    "https://www.cnmv.es/webservices/verdocumento/ver?e=4cCY%2FtSBWPdhBwgcPLmnx3oVWDfesgkpo6eZDnmbdpma3phc%2FKDdGHMm7I9fO0VE"
+  ],
+  [
+    "study-f01-sacyr-bbva-proyecto-2004",
+    "2004-11-26",
+    "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22"
   ],
   [
     "study-f01-saiz-cni-2004",
@@ -418,7 +453,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],65,"F01: cinco hitos iniciales y 60 incorporaciones revisadas");
+assert.equal(bySource[1],72,"F01: cinco hitos iniciales y 67 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
