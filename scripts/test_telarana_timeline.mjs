@@ -83,12 +83,27 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 27 subsequent
+// F01: the five original events remain mandatory. The 34 subsequent
 // contextual records were individually checked against the cited public
-// documents or contemporary reporting on 2026-11-29. A source may establish
+// documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
 // Keep exact IDs, dates and evidence URLs; additions require explicit review.
 const reviewedF01=[
+  [
+    "study-f01-agendas-auto-kitchen-2021",
+    "2021-06-01",
+    "https://ep00.epimg.net/descargables/2021/06/02/6accbb1893ddcddf7c605d7f66b4bb61.pdf"
+  ],
+  [
+    "study-f01-agendas-copia-2022",
+    "2022-03-18",
+    "https://elpais.com/espana/2022-03-18/la-audiencia-nacional-ordena-que-villarejo-reciba-una-copia-de-sus-agendas.html"
+  ],
+  [
+    "study-f01-agendas-registro-2020",
+    "2020-10-20",
+    "https://ep00.epimg.net/descargables/2021/06/02/6accbb1893ddcddf7c605d7f66b4bb61.pdf"
+  ],
   [
     "study-f01-auto-audiencia-conversacion-2024",
     "2024-06-28",
@@ -160,6 +175,11 @@ const reviewedF01=[
     "https://www.europapress.es/nacional/noticia-juez-caso-villarejo-renunciara-plaza-magistrado-refuerzo-audiencia-nacional-20181211204733.html"
   ],
   [
+    "study-f01-ficheros-penitenciarios-2011",
+    "2011-03-25",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-5463"
+  ],
+  [
     "study-f01-florentino-declaracion-2019",
     "2019-11-14",
     "https://www.publico.es/politica/cloacas-interior-florentino-perez-director-cni-me-dijo-hiciera-caso-dosieres-villarejo-inventaba.html"
@@ -185,6 +205,11 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-8628"
   ],
   [
+    "study-f01-martin-blas-congreso-2024",
+    "2024-11-19",
+    "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+  ],
+  [
     "study-f01-medios-archivo-2020",
     "2020-01-30",
     "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html"
@@ -200,6 +225,11 @@ const reviewedF01=[
     "https://www.rtve.es/noticias/20260514/juicio-pujol-visto-sentencia/17069650.shtml"
   ],
   [
+    "study-f01-reforma-lecrim-2015",
+    "2015-10-05",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2015-10725"
+  ],
+  [
     "study-f01-reforma-peligrosidad-1978",
     "1978-12-26",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-1979-700"
@@ -208,6 +238,11 @@ const reviewedF01=[
     "study-f01-sanz-roldan-nombramiento-2009",
     "2009-07-03",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-11129"
+  ],
+  [
+    "study-f01-seguridad-privada-2014",
+    "2014-04-04",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3649"
   ],
   [
     "study-f01-tandem-apelacion-2025",
@@ -253,7 +288,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],32,"F01: cinco hitos iniciales y 27 incorporaciones revisadas");
+assert.equal(bySource[1],39,"F01: cinco hitos iniciales y 34 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
