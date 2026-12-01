@@ -82,4 +82,11 @@ assert.equal(ep.strictAudit.audioVerified,false);
 assert(ep.strictAudit.reviewedRanges.every((r,i)=>r[0]===(i?ep.strictAudit.reviewedRanges[i-1][1]:0)&&r[1]>r[0]));
 assert.equal(ep.strictAudit.reviewedRanges.at(-1)[1],2487);
 assert.equal(new Set([...study.claims,...study.sequentialClaims].filter(c=>c.evidence).map(c=>c.evidence)).size,ep.strictAudit.distinctCombinedEvidenceUrls);
-assert(hist.items.filter(x=>x.investigation.sourceOrder===2).every(e=>e.investigation.relatedTelarana.every(id=>ids.has(id)||id.startsWith("ce26-"))));
+// Validate real node identities across both loaded F02 modules, not ID prefixes.
+const preliminaryRaw=fs.readFileSync("la-telarana/podcast-coronel-elecciones-2026-preliminar.js","utf8");
+const preliminary=JSON.parse(preliminaryRaw.slice(preliminaryRaw.indexOf(" = ")+3).trim().replace(/;$/,""));
+const timelineNodeIds=new Set([...study.nodes,...preliminary.nodes].map(n=>n.id));
+for(const event of hist.items.filter(x=>x.investigation.sourceOrder===2)){
+ for(const id of event.investigation.relatedTelarana)assert(timelineNodeIds.has(id),"F02: enlace cronológico sin entidad real "+event.id+" → "+id);
+}
+console.log("OK F02: cobertura textual 100 %, 17 hitos, identidades cronológicas verificadas en ambos módulos; audio y QA integral pendientes.");
