@@ -9,6 +9,7 @@
   {id:"spain.population.public",name:"España en Datos · población",path:"spain/population/",kind:"spain"},
   {id:"spain.prices.base2021.public",name:"España en Datos · IPC histórico",path:"spain/prices-base2021/",kind:"spain"},
   {id:"spain.public-finance.2024",name:"España en Datos · finanzas públicas",path:"spain/public-finance-2024/",kind:"finance"},
+  {id:"spain.labour.epa.annual",name:"España en Datos · tasas laborales EPA",path:"spain/labour-epa/",kind:"spain"},
   {id:"spain.wages.epa2024.capture",name:"España en Datos · salarios EPA",path:"spain/wages-epa2024/",kind:"spain"},
   {id:"biblioteca.infographics.index",name:"Biblioteca · índice de infografías",path:"biblioteca/infographics/",kind:"images"},
   {id:"biblioteca.catalog.metadata",name:"Biblioteca · libros y vídeos",path:"biblioteca/catalog-metadata/",kind:"books"},
