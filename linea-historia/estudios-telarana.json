@@ -10021,6 +10021,192 @@
         ],
         "methodologicalLimits": "Se documenta el procedimiento histórico concreto, no la veracidad general de las declaraciones del entrevistado."
       }
+    },
+    {
+      "id": "study-f03-incendio-cronica-1985",
+      "y": 1985.7424657534248,
+      "t": "Incendio de la rotativa de La Crónica de Almería",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "La crónica publicada el 1 de octubre de 1985 describe el incendio del domingo anterior y una investigación policial sobre su origen. No acredita la identidad del autor.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1985-09-29",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · 01/10/1985",
+          "url": "https://elpais.com/diario/1985/10/01/sociedad/496969208_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-cronica",
+          "rv145-incendio-cronica"
+        ],
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+      }
+    },
+    {
+      "id": "study-f03-ataque-abad-1989",
+      "y": 1989.5013698630137,
+      "t": "Ataque contra Joaquín Abad en Almería",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "La prensa informó el miércoles 5 de julio de que el periodista había resultado ileso en un ataque ocurrido el lunes anterior. Autoría no acreditada en la referencia.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1989-07-03",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · 05/07/1989",
+          "url": "https://elpais.com/diario/1989/07/05/espana/615592817_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-joaquin-abad",
+          "rv145-ataque-abad-1989"
+        ],
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+      }
+    },
+    {
+      "id": "study-f03-ataque-abad-1992",
+      "y": 1992.1775956284152,
+      "t": "Nuevo ataque contra Joaquín Abad",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "Servimedia informó el 7 de marzo de un ataque ocurrido la noche anterior. El periodista resultó ileso; la referencia no acredita la autoría.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1992-03-06",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Servimedia · 07/03/1992",
+          "url": "https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909"
+        },
+        "relatedTelarana": [
+          "rv145-joaquin-abad",
+          "rv145-ataque-abad-1992"
+        ],
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+      }
+    },
+    {
+      "id": "study-f03-poulin-1992",
+      "y": 1992.327868852459,
+      "t": "Asesinato de Christian Poulin",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "El fallecimiento consta en la prensa contemporánea. En noviembre se informó del procesamiento de Asensio por el juez Garzón; prensa de 2004 refiere una condena posterior sin que aquí se haya recuperado el fallo original.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1992-04-30",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · 14/11/1992",
+          "url": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-poulin",
+          "rv145-caso-poulin"
+        ],
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+      }
+    },
+    {
+      "id": "study-f03-abad-prision-1992",
+      "y": 1992.8743169398906,
+      "t": "Ingreso en prisión de Joaquín Abad",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "La prensa contemporánea informó el 17 de noviembre de su ingreso el día anterior; el 21 de noviembre informó de la excarcelación. El procedimiento judicial se documenta también en la STC 34/1996.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1992-11-16",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · 17/11/1992",
+          "url": "https://elpais.com/diario/1992/11/17/sociedad/721954808_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-joaquin-abad",
+          "rv145-stc-34-1996"
+        ],
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+      }
+    },
+    {
+      "id": "study-f03-asensio-2004",
+      "y": 2004.0983606557377,
+      "t": "Asesinato de Juan Asensio Rodríguez",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "La crónica contemporánea publicada el sábado 7 de febrero informa de su fallecimiento el viernes anterior. No se identifica judicialmente al autor en esta referencia.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2004-02-06",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · 07/02/2004",
+          "url": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-asensio",
+          "rv145-muerte-asensio"
+        ],
+        "methodologicalLimits": "Prensa contemporánea sobre el hecho; no confirma todas las imputaciones del entrevistado ni atribuye autorías no acreditadas."
+      }
     }
   ]
 }
