@@ -8667,6 +8667,132 @@
         ],
         "methodologicalLimits": "Crónica de su declaración; se acredita la versión del acusado, no la veracidad de todos sus extremos."
       }
+    },
+    {
+      "id": "study-f01-maza-nombramiento-2016",
+      "y": 2016.8989071038252,
+      "t": "Nombramiento de José Manuel Maza como fiscal general del Estado",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RD 545/2016 formalizó el nombramiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2016-11-25",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 545/2016",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2016-11134"
+        },
+        "relatedTelarana": [
+          "cv26-maza",
+          "cv26-fiscalia"
+        ],
+        "methodologicalLimits": "Fecha del real decreto; no acredita conversaciones privadas ni intervención en las alegaciones de Villarejo."
+      }
+    },
+    {
+      "id": "study-f01-maza-fallecimiento-2017",
+      "y": 2017.8794520547945,
+      "t": "Fallecimiento del fiscal general José Manuel Maza",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Fiscalía confirma su fallecimiento en Buenos Aires.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2017-11-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Fiscalía · biografía institucional de Maza",
+          "url": "https://www.fiscal.es/w/fge-josemanuel-maza?delta=5&p_l_back_url=%2Fes%2Fbusqueda%3Fdelta%3D20%26start%3D141&p_l_back_url_title=B%C3%BAsqueda&start=188"
+        },
+        "relatedTelarana": [
+          "cv26-maza",
+          "cv26-fiscalia"
+        ],
+        "methodologicalLimits": "La biografía institucional acredita el acontecimiento, no las conversaciones atribuidas por el entrevistado."
+      }
+    },
+    {
+      "id": "study-f01-guertel-repatriacion-2021",
+      "y": 2021.1424657534246,
+      "t": "Comunicación de la orden de repatriar 50,3 millones de Gürtel depositados en Suiza",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Audiencia Nacional ordenó repatriar fondos retenidos de varios condenados para ejecutar responsabilidades pecuniarias.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2021-02-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · orden de repatriación 22-02-2021",
+          "url": "https://www.rtve.es/noticias/20210222/audiencia-nacional-ordena-repatriar-unos-50-millones-euros-barcenas-correa-suiza/2078126.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-barcenas",
+          "cv26-audiencia",
+          "cv26-pp"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; la cifra es conjunta y no prueba ejecución íntegra ni procedencia exclusiva de fondos del PP."
+      }
+    },
+    {
+      "id": "study-f01-cospedal-rechazo-nueva-imputacion-2026",
+      "y": 2026.8931506849315,
+      "t": "Comunicación del rechazo a volver a imputar a Cospedal en Kitchen",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "La Sala de lo Penal rechazó la petición de la acusación popular de citarla de nuevo como investigada.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-11-23",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · rechazo de nueva imputación 23-11-2026",
+          "url": "https://efe.com/espana/2026-11-23/dolores-cospedal-imputada-caso-kitchen-audios-villarejo/"
+        },
+        "relatedTelarana": [
+          "cv26-cospedal",
+          "cv26-kitchen",
+          "cv26-audiencia"
+        ],
+        "methodologicalLimits": "Actualización posterior al episodio. Fecha de noticia; decisión procesal, no valoración de culpabilidad de otras personas."
+      }
     }
   ]
 }
