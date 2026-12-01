@@ -227,7 +227,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion_no_verificada"
+      "claimClassification": "opinion_y_alegacion_no_verificada",
+      "captionStartSec": 2,
+      "captionEndSec": 8,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -244,7 +247,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 25,
+      "captionEndSec": 28,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -261,7 +267,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hipotesis_no_verificada"
+      "claimClassification": "hipotesis_no_verificada",
+      "captionStartSec": 43,
+      "captionEndSec": 45,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -278,7 +287,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "pregunta_no_prueba"
+      "claimClassification": "pregunta_no_prueba",
+      "captionStartSec": 52,
+      "captionEndSec": 57,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -295,7 +307,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 59,
+      "captionEndSec": 64,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -312,7 +327,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_de_entrevista"
+      "claimClassification": "contexto_de_entrevista",
+      "captionStartSec": 82,
+      "captionEndSec": 86,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -329,7 +347,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_autobiografico"
+      "claimClassification": "relato_autobiografico",
+      "captionStartSec": 140,
+      "captionEndSec": 144,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -346,7 +367,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_con_contexto_externo"
+      "claimClassification": "relato_con_contexto_externo",
+      "captionStartSec": 177,
+      "captionEndSec": 179,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -363,7 +387,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 240,
+      "captionEndSec": 245,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -380,7 +407,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 272,
+      "captionEndSec": 276,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -397,7 +427,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 297,
+      "captionEndSec": 303,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -414,7 +447,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 342,
+      "captionEndSec": 347,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -431,7 +467,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 396,
+      "captionEndSec": 401,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -448,7 +487,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_institucional"
+      "claimClassification": "contexto_institucional",
+      "captionStartSec": 422,
+      "captionEndSec": 426,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -465,7 +507,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "discrepancia_documental"
+      "claimClassification": "discrepancia_documental",
+      "captionStartSec": 435,
+      "captionEndSec": 441,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -558,7 +603,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 467,
+      "captionEndSec": 472,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -575,7 +623,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 488,
+      "captionEndSec": 493,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -592,7 +643,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 514,
+      "captionEndSec": 518,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -609,7 +663,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 542,
+      "captionEndSec": 546,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -626,7 +683,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 557,
+      "captionEndSec": 560,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -643,7 +703,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 580,
+      "captionEndSec": 584,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -660,7 +723,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 607,
+      "captionEndSec": 612,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -677,7 +743,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_procesal_contrastado"
+      "claimClassification": "hecho_procesal_contrastado",
+      "captionStartSec": 674,
+      "captionEndSec": 678,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -694,7 +763,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_procesal_contrastado"
+      "claimClassification": "hecho_procesal_contrastado",
+      "captionStartSec": 685,
+      "captionEndSec": 690,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -711,7 +783,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 719,
+      "captionEndSec": 724,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -728,7 +803,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 754,
+      "captionEndSec": 758,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -745,7 +823,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 839,
+      "captionEndSec": 845,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -762,7 +843,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 875,
+      "captionEndSec": 879,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -855,7 +939,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 919,
+      "captionEndSec": 922,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -872,7 +959,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 930,
+      "captionEndSec": 933,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -889,7 +979,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 971,
+      "captionEndSec": 974,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -906,7 +999,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 993,
+      "captionEndSec": 997,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -923,7 +1019,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1001,
+      "captionEndSec": 1006,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -940,7 +1039,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "asr_y_relato_no_verificado"
+      "claimClassification": "asr_y_relato_no_verificado",
+      "captionStartSec": 1026,
+      "captionEndSec": 1030,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -957,7 +1059,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1043,
+      "captionEndSec": 1048,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -974,7 +1079,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 1089,
+      "captionEndSec": 1094,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -991,7 +1099,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1114,
+      "captionEndSec": 1117,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1008,7 +1119,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "identidad_y_relato_no_verificados"
+      "claimClassification": "identidad_y_relato_no_verificados",
+      "captionStartSec": 1160,
+      "captionEndSec": 1165,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1025,7 +1139,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1190,
+      "captionEndSec": 1195,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1042,7 +1159,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 1243,
+      "captionEndSec": 1248,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1059,7 +1179,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1271,
+      "captionEndSec": 1276,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1076,7 +1199,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1306,
+      "captionEndSec": 1308,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1093,7 +1219,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 1344,
+      "captionEndSec": 1348,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1110,7 +1239,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_textual_pendiente"
+      "claimClassification": "atribucion_textual_pendiente",
+      "captionStartSec": 1362,
+      "captionEndSec": 1365,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1227,7 +1359,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1414,
+      "captionEndSec": 1419,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1244,7 +1379,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica_pendiente"
+      "claimClassification": "inconsistencia_cronologica_pendiente",
+      "captionStartSec": 1428,
+      "captionEndSec": 1433,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1261,7 +1399,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1434,
+      "captionEndSec": 1440,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1278,7 +1419,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1447,
+      "captionEndSec": 1451,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1295,7 +1439,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1462,
+      "captionEndSec": 1466,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1312,7 +1459,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1528,
+      "captionEndSec": 1531,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1329,7 +1479,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_procesal_parcialmente_contrastado"
+      "claimClassification": "hecho_procesal_parcialmente_contrastado",
+      "captionStartSec": 1552,
+      "captionEndSec": 1556,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1346,7 +1499,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1558,
+      "captionEndSec": 1562,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1363,7 +1519,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica_pendiente"
+      "claimClassification": "inconsistencia_cronologica_pendiente",
+      "captionStartSec": 1591,
+      "captionEndSec": 1598,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1380,7 +1539,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 1624,
+      "captionEndSec": 1626,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1397,7 +1559,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1635,
+      "captionEndSec": 1638,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1414,7 +1579,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 1659,
+      "captionEndSec": 1662,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1431,7 +1599,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 1684,
+      "captionEndSec": 1689,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -1448,7 +1619,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1697,
+      "captionEndSec": 1702,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1465,7 +1639,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1780,
+      "captionEndSec": 1785,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1482,7 +1659,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 1806,
+      "captionEndSec": 1813,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1499,7 +1679,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1850,
+      "captionEndSec": 1855,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1516,7 +1699,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 1865,
+      "captionEndSec": 1869,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1533,7 +1719,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1889,
+      "captionEndSec": 1892,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1550,7 +1739,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1897,
+      "captionEndSec": 1900,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1567,7 +1759,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 1940,
+      "captionEndSec": 1944,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1584,7 +1779,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 1963,
+      "captionEndSec": 1967,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1601,7 +1799,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "discrepancia_documental"
+      "claimClassification": "discrepancia_documental",
+      "captionStartSec": 1971,
+      "captionEndSec": 1975,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1742,7 +1943,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 2014,
+      "captionEndSec": 2020,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1759,7 +1963,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2020,
+      "captionEndSec": 2023,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -1776,7 +1983,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 2030,
+      "captionEndSec": 2036,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -1793,7 +2003,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2049,
+      "captionEndSec": 2052,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1810,7 +2023,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_bibliografico_contrastado"
+      "claimClassification": "hecho_bibliografico_contrastado",
+      "captionStartSec": 2070,
+      "captionEndSec": 2075,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1827,7 +2043,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 2078,
+      "captionEndSec": 2081,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1844,7 +2063,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_historico"
+      "claimClassification": "contexto_historico",
+      "captionStartSec": 2099,
+      "captionEndSec": 2105,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1861,7 +2083,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 2138,
+      "captionEndSec": 2144,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1878,7 +2103,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 2150,
+      "captionEndSec": 2153,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -1895,7 +2123,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion_no_verificada"
+      "claimClassification": "opinion_y_alegacion_no_verificada",
+      "captionStartSec": 2241,
+      "captionEndSec": 2247,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1912,7 +2143,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2267,
+      "captionEndSec": 2271,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1929,7 +2163,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 2306,
+      "captionEndSec": 2311,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -1946,7 +2183,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2331,
+      "captionEndSec": 2333,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -1963,7 +2203,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2358,
+      "captionEndSec": 2364,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1980,7 +2223,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2375,
+      "captionEndSec": 2380,
+      "playbackLeadSec": 3
     }
   },
   {
@@ -1997,7 +2243,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2426,
+      "captionEndSec": 2432,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -2014,7 +2263,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 2464,
+      "captionEndSec": 2468,
+      "playbackLeadSec": 1
     }
   },
   {
@@ -2031,7 +2283,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2521,
+      "captionEndSec": 2522,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -2048,7 +2303,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hipotesis_no_verificada"
+      "claimClassification": "hipotesis_no_verificada",
+      "captionStartSec": 2560,
+      "captionEndSec": 2564,
+      "playbackLeadSec": 4
     }
   },
   {
@@ -2065,7 +2323,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_procesal_contrastado"
+      "claimClassification": "hecho_procesal_contrastado",
+      "captionStartSec": 2590,
+      "captionEndSec": 2594,
+      "playbackLeadSec": 2
     }
   },
   {
@@ -2182,7 +2443,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 2599,
+      "captionEndSec": 2604,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2199,7 +2463,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 2613,
+      "captionEndSec": 2617,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2216,7 +2483,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 2622,
+      "captionEndSec": 2628,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2233,7 +2503,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_contestado"
+      "claimClassification": "relato_contestado",
+      "captionStartSec": 2639,
+      "captionEndSec": 2642,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2250,7 +2523,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_parcialmente_contrastada"
+      "claimClassification": "cifra_parcialmente_contrastada",
+      "captionStartSec": 2661,
+      "captionEndSec": 2666,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2267,7 +2543,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_parcialmente_contrastada"
+      "claimClassification": "cifra_parcialmente_contrastada",
+      "captionStartSec": 2666,
+      "captionEndSec": 2670,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2284,7 +2563,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2681,
+      "captionEndSec": 2685,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2301,7 +2583,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "transcripcion_ambigua"
+      "claimClassification": "transcripcion_ambigua",
+      "captionStartSec": 2714,
+      "captionEndSec": 2719,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2318,7 +2603,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 2735,
+      "captionEndSec": 2741,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2335,7 +2623,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion_no_verificada"
+      "claimClassification": "opinion_y_alegacion_no_verificada",
+      "captionStartSec": 2782,
+      "captionEndSec": 2785,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2352,7 +2643,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 2825,
+      "captionEndSec": 2833,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2369,7 +2663,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2853,
+      "captionEndSec": 2858,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2386,7 +2683,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 2880,
+      "captionEndSec": 2885,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2403,7 +2703,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 2895,
+      "captionEndSec": 2898,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2420,7 +2723,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 2916,
+      "captionEndSec": 2921,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2437,7 +2743,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 2980,
+      "captionEndSec": 2984,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2454,7 +2763,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica_pendiente"
+      "claimClassification": "inconsistencia_cronologica_pendiente",
+      "captionStartSec": 3009,
+      "captionEndSec": 3016,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2471,7 +2783,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3041,
+      "captionEndSec": 3047,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2488,7 +2803,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3083,
+      "captionEndSec": 3089,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2505,7 +2823,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3099,
+      "captionEndSec": 3104,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2522,7 +2843,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_corregida"
+      "claimClassification": "cifra_corregida",
+      "captionStartSec": 3114,
+      "captionEndSec": 3119,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2539,7 +2863,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "mencion_sin_contraste_especifico"
+      "claimClassification": "mencion_sin_contraste_especifico",
+      "captionStartSec": 3124,
+      "captionEndSec": 3129,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2556,7 +2883,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_relato_no_verificado"
+      "claimClassification": "opinion_y_relato_no_verificado",
+      "captionStartSec": 3134,
+      "captionEndSec": 3137,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2573,7 +2903,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_no_verificada"
+      "claimClassification": "opinion_no_verificada",
+      "captionStartSec": 3156,
+      "captionEndSec": 3160,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2590,7 +2923,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_no_verificada"
+      "claimClassification": "atribucion_no_verificada",
+      "captionStartSec": 3203,
+      "captionEndSec": 3207,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2755,7 +3091,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 3218,
+      "captionEndSec": 3223,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2772,7 +3111,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "transcripcion_ambigua"
+      "claimClassification": "transcripcion_ambigua",
+      "captionStartSec": 3234,
+      "captionEndSec": 3237,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2789,7 +3131,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 3252,
+      "captionEndSec": 3257,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2806,7 +3151,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_no_verificada"
+      "claimClassification": "atribucion_no_verificada",
+      "captionStartSec": 3274,
+      "captionEndSec": 3278,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2823,7 +3171,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3297,
+      "captionEndSec": 3302,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2840,7 +3191,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_no_verificada"
+      "claimClassification": "atribucion_no_verificada",
+      "captionStartSec": 3309,
+      "captionEndSec": 3312,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2857,7 +3211,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_parcialmente_contrastado"
+      "claimClassification": "hecho_parcialmente_contrastado",
+      "captionStartSec": 3318,
+      "captionEndSec": 3325,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2874,7 +3231,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 3330,
+      "captionEndSec": 3334,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2891,7 +3251,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 3343,
+      "captionEndSec": 3349,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2908,7 +3271,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado"
+      "claimClassification": "hecho_documentado",
+      "captionStartSec": 3365,
+      "captionEndSec": 3370,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2925,7 +3291,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3370,
+      "captionEndSec": 3375,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2942,7 +3311,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3380,
+      "captionEndSec": 3384,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2959,7 +3331,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_contestada"
+      "claimClassification": "alegacion_contestada",
+      "captionStartSec": 3398,
+      "captionEndSec": 3401,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2976,7 +3351,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3411,
+      "captionEndSec": 3415,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -2993,7 +3371,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3425,
+      "captionEndSec": 3429,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3010,7 +3391,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3450,
+      "captionEndSec": 3454,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3027,7 +3411,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3460,
+      "captionEndSec": 3464,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3044,7 +3431,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3500,
+      "captionEndSec": 3504,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3061,7 +3451,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 3552,
+      "captionEndSec": 3557,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3078,7 +3471,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_no_verificada"
+      "claimClassification": "atribucion_no_verificada",
+      "captionStartSec": 3568,
+      "captionEndSec": 3571,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3095,7 +3491,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 3592,
+      "captionEndSec": 3599,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3112,7 +3511,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3607,
+      "captionEndSec": 3610,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3129,7 +3531,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_documental"
+      "claimClassification": "inconsistencia_documental",
+      "captionStartSec": 3637,
+      "captionEndSec": 3642,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3146,7 +3551,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3653,
+      "captionEndSec": 3657,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3163,7 +3571,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3684,
+      "captionEndSec": 3690,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3180,7 +3591,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3721,
+      "captionEndSec": 3728,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3197,7 +3611,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 3748,
+      "captionEndSec": 3754,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3214,7 +3631,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3773,
+      "captionEndSec": 3777,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3231,7 +3651,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3792,
+      "captionEndSec": 3796,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3420,7 +3843,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3803,
+      "captionEndSec": 3807,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3437,7 +3863,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3818,
+      "captionEndSec": 3823,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3454,7 +3883,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 3853,
+      "captionEndSec": 3855,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3471,7 +3903,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3862,
+      "captionEndSec": 3866,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3488,7 +3923,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 3877,
+      "captionEndSec": 3881,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3505,7 +3943,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 3885,
+      "captionEndSec": 3892,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3522,7 +3963,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3893,
+      "captionEndSec": 3898,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3539,7 +3983,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3903,
+      "captionEndSec": 3907,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3556,7 +4003,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3919,
+      "captionEndSec": 3923,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3573,7 +4023,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 3925,
+      "captionEndSec": 3929,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3590,7 +4043,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 3942,
+      "captionEndSec": 3948,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3607,7 +4063,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 3959,
+      "captionEndSec": 3964,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3624,7 +4083,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 3970,
+      "captionEndSec": 3975,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3641,7 +4103,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 4002,
+      "captionEndSec": 4007,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3658,7 +4123,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 4038,
+      "captionEndSec": 4042,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3675,7 +4143,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4069,
+      "captionEndSec": 4072,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3692,7 +4163,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4093,
+      "captionEndSec": 4097,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3709,7 +4183,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4114,
+      "captionEndSec": 4118,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3726,7 +4203,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4126,
+      "captionEndSec": 4128,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3743,7 +4223,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4137,
+      "captionEndSec": 4142,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3760,7 +4243,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4175,
+      "captionEndSec": 4179,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3777,7 +4263,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 4192,
+      "captionEndSec": 4196,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3794,7 +4283,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4210,
+      "captionEndSec": 4214,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3811,7 +4303,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 4233,
+      "captionEndSec": 4236,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3828,7 +4323,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 4236,
+      "captionEndSec": 4240,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3845,7 +4343,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4258,
+      "captionEndSec": 4262,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3862,7 +4363,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4281,
+      "captionEndSec": 4287,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3879,7 +4383,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4296,
+      "captionEndSec": 4300,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -3896,7 +4403,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_relato_no_verificado"
+      "claimClassification": "opinion_y_relato_no_verificado",
+      "captionStartSec": 4314,
+      "captionEndSec": 4318,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4037,7 +4547,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 4344,
+      "captionEndSec": 4350,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4054,7 +4567,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_reiterada_no_verificada"
+      "claimClassification": "alegacion_reiterada_no_verificada",
+      "captionStartSec": 4366,
+      "captionEndSec": 4372,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4071,7 +4587,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4383,
+      "captionEndSec": 4388,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4088,7 +4607,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4401,
+      "captionEndSec": 4406,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4105,7 +4627,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4409,
+      "captionEndSec": 4413,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4122,7 +4647,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 4417,
+      "captionEndSec": 4420,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4139,7 +4667,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 4453,
+      "captionEndSec": 4458,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4156,7 +4687,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_reiterada_no_verificada"
+      "claimClassification": "alegacion_reiterada_no_verificada",
+      "captionStartSec": 4467,
+      "captionEndSec": 4472,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4173,7 +4707,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 4483,
+      "captionEndSec": 4487,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4190,7 +4727,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4513,
+      "captionEndSec": 4518,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4207,7 +4747,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4529,
+      "captionEndSec": 4535,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4224,7 +4767,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4545,
+      "captionEndSec": 4550,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4241,7 +4787,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_parcialmente_contrastada"
+      "claimClassification": "cifra_parcialmente_contrastada",
+      "captionStartSec": 4576,
+      "captionEndSec": 4580,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4258,7 +4807,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4585,
+      "captionEndSec": 4591,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4274,7 +4826,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4595,
+      "captionEndSec": 4601,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4290,7 +4845,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4627,
+      "captionEndSec": 4630,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4307,7 +4865,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 4640,
+      "captionEndSec": 4647,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4324,7 +4885,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 4658,
+      "captionEndSec": 4663,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4341,7 +4905,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 4678,
+      "captionEndSec": 4680,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4358,7 +4925,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4700,
+      "captionEndSec": 4706,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4375,7 +4945,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 4708,
+      "captionEndSec": 4713,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4392,7 +4965,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4731,
+      "captionEndSec": 4736,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4409,7 +4985,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4740,
+      "captionEndSec": 4743,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4426,7 +5005,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica"
+      "claimClassification": "inconsistencia_cronologica",
+      "captionStartSec": 4751,
+      "captionEndSec": 4754,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4443,7 +5025,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4761,
+      "captionEndSec": 4766,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4460,7 +5045,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 4767,
+      "captionEndSec": 4773,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4477,7 +5065,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4786,
+      "captionEndSec": 4791,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4494,7 +5085,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4796,
+      "captionEndSec": 4799,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4510,7 +5104,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4814,
+      "captionEndSec": 4819,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4526,7 +5123,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 4845,
+      "captionEndSec": 4852,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4543,7 +5143,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4921,
+      "captionEndSec": 4926,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4791,7 +5394,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4941,
+      "captionEndSec": 4945,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4807,7 +5413,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 4952,
+      "captionEndSec": 4955,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4823,7 +5432,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4958,
+      "captionEndSec": 4963,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4839,7 +5451,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 4971,
+      "captionEndSec": 4975,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4855,7 +5470,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 4985,
+      "captionEndSec": 4991,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4871,7 +5489,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5008,
+      "captionEndSec": 5014,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4887,7 +5508,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 5039,
+      "captionEndSec": 5042,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4903,7 +5527,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_parcialmente_contrastado"
+      "claimClassification": "hecho_parcialmente_contrastado",
+      "captionStartSec": 5057,
+      "captionEndSec": 5062,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4919,7 +5546,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 5064,
+      "captionEndSec": 5069,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4935,7 +5565,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5082,
+      "captionEndSec": 5087,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4951,7 +5584,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 5110,
+      "captionEndSec": 5113,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4967,7 +5603,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5128,
+      "captionEndSec": 5134,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4983,7 +5622,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 5167,
+      "captionEndSec": 5172,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -4999,7 +5641,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5191,
+      "captionEndSec": 5194,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5015,7 +5660,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 5207,
+      "captionEndSec": 5211,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5031,7 +5679,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5250,
+      "captionEndSec": 5254,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5047,7 +5698,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5276,
+      "captionEndSec": 5280,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5063,7 +5717,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "transcripcion_ambigua"
+      "claimClassification": "transcripcion_ambigua",
+      "captionStartSec": 5299,
+      "captionEndSec": 5305,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5079,7 +5736,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_parcialmente_contrastada"
+      "claimClassification": "cifra_parcialmente_contrastada",
+      "captionStartSec": 5333,
+      "captionEndSec": 5338,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5095,7 +5755,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 5345,
+      "captionEndSec": 5351,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5111,7 +5774,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5357,
+      "captionEndSec": 5360,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5127,7 +5793,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_parcialmente_contrastado"
+      "claimClassification": "hecho_parcialmente_contrastado",
+      "captionStartSec": 5376,
+      "captionEndSec": 5380,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5143,7 +5812,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5380,
+      "captionEndSec": 5385,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5159,7 +5831,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5413,
+      "captionEndSec": 5417,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5175,7 +5850,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 5446,
+      "captionEndSec": 5451,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5191,7 +5869,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 5459,
+      "captionEndSec": 5462,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5207,7 +5888,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 5481,
+      "captionEndSec": 5485,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5223,7 +5907,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5500,
+      "captionEndSec": 5504,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5239,7 +5926,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5514,
+      "captionEndSec": 5518,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5475,7 +6165,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5526,
+      "captionEndSec": 5529,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5491,7 +6184,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5563,
+      "captionEndSec": 5570,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5507,7 +6203,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 5598,
+      "captionEndSec": 5603,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5523,7 +6222,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion"
+      "claimClassification": "opinion_y_alegacion",
+      "captionStartSec": 5613,
+      "captionEndSec": 5617,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5539,7 +6241,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5623,
+      "captionEndSec": 5628,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5555,7 +6260,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5672,
+      "captionEndSec": 5676,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5571,7 +6279,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5680,
+      "captionEndSec": 5686,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5587,7 +6298,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 5700,
+      "captionEndSec": 5703,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5603,7 +6317,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado"
+      "claimClassification": "hecho_documentado",
+      "captionStartSec": 5706,
+      "captionEndSec": 5710,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5619,7 +6336,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 5711,
+      "captionEndSec": 5714,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5635,7 +6355,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica"
+      "claimClassification": "inconsistencia_cronologica",
+      "captionStartSec": 5714,
+      "captionEndSec": 5717,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5651,7 +6374,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 5725,
+      "captionEndSec": 5729,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5667,7 +6393,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 5748,
+      "captionEndSec": 5753,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5683,7 +6412,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5747,
+      "captionEndSec": 5751,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5699,7 +6431,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5761,
+      "captionEndSec": 5764,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5715,7 +6450,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5770,
+      "captionEndSec": 5774,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5731,7 +6469,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 5782,
+      "captionEndSec": 5786,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5747,7 +6488,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "prediccion_parcial"
+      "claimClassification": "prediccion_parcial",
+      "captionStartSec": 5817,
+      "captionEndSec": 5820,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5763,7 +6507,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "transcripcion_ambigua"
+      "claimClassification": "transcripcion_ambigua",
+      "captionStartSec": 5828,
+      "captionEndSec": 5836,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5779,7 +6526,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_institucional"
+      "claimClassification": "contexto_institucional",
+      "captionStartSec": 5838,
+      "captionEndSec": 5843,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5795,7 +6545,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 5851,
+      "captionEndSec": 5854,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5811,7 +6564,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5861,
+      "captionEndSec": 5864,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5827,7 +6583,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5869,
+      "captionEndSec": 5876,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5843,7 +6602,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5898,
+      "captionEndSec": 5903,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5859,7 +6621,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 5922,
+      "captionEndSec": 5926,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5875,7 +6640,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 5935,
+      "captionEndSec": 5941,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5891,7 +6659,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 5947,
+      "captionEndSec": 5951,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5907,7 +6678,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5966,
+      "captionEndSec": 5970,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5923,7 +6697,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 5994,
+      "captionEndSec": 5998,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5939,7 +6716,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6027,
+      "captionEndSec": 6031,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5955,7 +6735,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6039,
+      "captionEndSec": 6043,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5971,7 +6754,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6057,
+      "captionEndSec": 6062,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -5987,7 +6773,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "generalizacion_no_acreditada"
+      "claimClassification": "generalizacion_no_acreditada",
+      "captionStartSec": 6065,
+      "captionEndSec": 6071,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6003,7 +6792,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6087,
+      "captionEndSec": 6091,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6215,7 +7007,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6103,
+      "captionEndSec": 6107,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6231,7 +7026,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6115,
+      "captionEndSec": 6119,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6247,7 +7045,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6121,
+      "captionEndSec": 6126,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6263,7 +7064,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6131,
+      "captionEndSec": 6135,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6279,7 +7083,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 6143,
+      "captionEndSec": 6148,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6295,7 +7102,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6196,
+      "captionEndSec": 6200,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6311,7 +7121,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 6210,
+      "captionEndSec": 6215,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6327,7 +7140,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6227,
+      "captionEndSec": 6231,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6343,7 +7159,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6234,
+      "captionEndSec": 6237,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6359,7 +7178,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6244,
+      "captionEndSec": 6249,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6375,7 +7197,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 6258,
+      "captionEndSec": 6264,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6391,7 +7216,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_juridico"
+      "claimClassification": "contexto_juridico",
+      "captionStartSec": 6268,
+      "captionEndSec": 6272,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6407,7 +7235,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6278,
+      "captionEndSec": 6284,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6423,7 +7254,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 6303,
+      "captionEndSec": 6308,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6439,7 +7273,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 6314,
+      "captionEndSec": 6316,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6455,7 +7292,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6365,
+      "captionEndSec": 6372,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6471,7 +7311,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_no_verificada"
+      "claimClassification": "atribucion_no_verificada",
+      "captionStartSec": 6382,
+      "captionEndSec": 6389,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6487,7 +7330,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6409,
+      "captionEndSec": 6413,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6503,7 +7349,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6442,
+      "captionEndSec": 6447,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6519,7 +7368,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6473,
+      "captionEndSec": 6479,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6535,7 +7387,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6492,
+      "captionEndSec": 6496,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6551,7 +7406,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 6513,
+      "captionEndSec": 6519,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6567,7 +7425,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6519,
+      "captionEndSec": 6524,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6583,7 +7444,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_documental"
+      "claimClassification": "inconsistencia_documental",
+      "captionStartSec": 6531,
+      "captionEndSec": 6535,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6599,7 +7463,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6541,
+      "captionEndSec": 6545,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6615,7 +7482,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 6556,
+      "captionEndSec": 6560,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6631,7 +7501,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_personal_no_verificada"
+      "claimClassification": "alegacion_personal_no_verificada",
+      "captionStartSec": 6575,
+      "captionEndSec": 6581,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6647,7 +7520,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_corregida"
+      "claimClassification": "cifra_corregida",
+      "captionStartSec": 6616,
+      "captionEndSec": 6619,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6663,7 +7539,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6628,
+      "captionEndSec": 6630,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6679,7 +7558,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6647,
+      "captionEndSec": 6652,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6695,7 +7577,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion"
+      "claimClassification": "opinion_y_alegacion",
+      "captionStartSec": 6675,
+      "captionEndSec": 6679,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6967,7 +7852,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6695,
+      "captionEndSec": 6699,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6983,7 +7871,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica"
+      "claimClassification": "inconsistencia_cronologica",
+      "captionStartSec": 6719,
+      "captionEndSec": 6725,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -6999,7 +7890,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 6735,
+      "captionEndSec": 6739,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7015,7 +7909,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6741,
+      "captionEndSec": 6746,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7031,7 +7928,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_cronologica"
+      "claimClassification": "inconsistencia_cronologica",
+      "captionStartSec": 6777,
+      "captionEndSec": 6782,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7047,7 +7947,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 6817,
+      "captionEndSec": 6822,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7063,7 +7966,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6829,
+      "captionEndSec": 6834,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7079,7 +7985,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6849,
+      "captionEndSec": 6853,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7095,7 +8004,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 6865,
+      "captionEndSec": 6869,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7111,7 +8023,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6886,
+      "captionEndSec": 6891,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7127,7 +8042,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 6891,
+      "captionEndSec": 6896,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7143,7 +8061,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 6924,
+      "captionEndSec": 6928,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7159,7 +8080,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 6939,
+      "captionEndSec": 6943,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7175,7 +8099,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 6949,
+      "captionEndSec": 6952,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7191,7 +8118,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 6960,
+      "captionEndSec": 6965,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7207,7 +8137,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 6971,
+      "captionEndSec": 6975,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7223,7 +8156,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 6986,
+      "captionEndSec": 6989,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7239,7 +8175,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion"
+      "claimClassification": "opinion_y_alegacion",
+      "captionStartSec": 7004,
+      "captionEndSec": 7009,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7255,7 +8194,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7030,
+      "captionEndSec": 7034,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7271,7 +8213,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "transcripcion_ambigua"
+      "claimClassification": "transcripcion_ambigua",
+      "captionStartSec": 7040,
+      "captionEndSec": 7045,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7287,7 +8232,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 7060,
+      "captionEndSec": 7068,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7303,7 +8251,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 7145,
+      "captionEndSec": 7149,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7319,7 +8270,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 7157,
+      "captionEndSec": 7162,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7335,7 +8289,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion"
+      "claimClassification": "opinion_y_alegacion",
+      "captionStartSec": 7196,
+      "captionEndSec": 7202,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7351,7 +8308,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 7226,
+      "captionEndSec": 7232,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7367,7 +8327,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 7259,
+      "captionEndSec": 7266,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7383,7 +8346,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "atribucion_no_verificada"
+      "claimClassification": "atribucion_no_verificada",
+      "captionStartSec": 7272,
+      "captionEndSec": 7276,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7631,7 +8597,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7295,
+      "captionEndSec": 7298,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7647,7 +8616,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 7298,
+      "captionEndSec": 7303,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7663,7 +8635,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 7320,
+      "captionEndSec": 7323,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7679,7 +8654,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7322,
+      "captionEndSec": 7325,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7695,7 +8673,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_contestado"
+      "claimClassification": "relato_contestado",
+      "captionStartSec": 7331,
+      "captionEndSec": 7338,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7711,7 +8692,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 7351,
+      "captionEndSec": 7354,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7727,7 +8711,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7374,
+      "captionEndSec": 7378,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7743,7 +8730,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7378,
+      "captionEndSec": 7383,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7759,7 +8749,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7393,
+      "captionEndSec": 7397,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7775,7 +8768,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "transcripcion_ambigua"
+      "claimClassification": "transcripcion_ambigua",
+      "captionStartSec": 7414,
+      "captionEndSec": 7417,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7791,7 +8787,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion_y_alegacion"
+      "claimClassification": "opinion_y_alegacion",
+      "captionStartSec": 7452,
+      "captionEndSec": 7457,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7807,7 +8806,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "tesis_de_defensa"
+      "claimClassification": "tesis_de_defensa",
+      "captionStartSec": 7465,
+      "captionEndSec": 7471,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7823,7 +8825,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 7476,
+      "captionEndSec": 7481,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7839,7 +8844,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 7489,
+      "captionEndSec": 7493,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7855,7 +8863,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7503,
+      "captionEndSec": 7507,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7871,7 +8882,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7512,
+      "captionEndSec": 7517,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7887,7 +8901,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 7539,
+      "captionEndSec": 7542,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7903,7 +8920,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_verificada"
+      "claimClassification": "alegacion_no_verificada",
+      "captionStartSec": 7546,
+      "captionEndSec": 7550,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7919,7 +8939,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 7561,
+      "captionEndSec": 7567,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7935,7 +8958,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_parcialmente_contrastado"
+      "claimClassification": "hecho_parcialmente_contrastado",
+      "captionStartSec": 7585,
+      "captionEndSec": 7590,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7951,7 +8977,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "cifra_no_verificada"
+      "claimClassification": "cifra_no_verificada",
+      "captionStartSec": 7603,
+      "captionEndSec": 7608,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7967,7 +8996,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "inconsistencia_documental"
+      "claimClassification": "inconsistencia_documental",
+      "captionStartSec": 7615,
+      "captionEndSec": 7619,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7983,7 +9015,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_parcialmente_contrastado"
+      "claimClassification": "relato_parcialmente_contrastado",
+      "captionStartSec": 7629,
+      "captionEndSec": 7634,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -7999,7 +9034,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7666,
+      "captionEndSec": 7671,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8015,7 +9053,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7691,
+      "captionEndSec": 7695,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8031,7 +9072,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 7718,
+      "captionEndSec": 7721,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8047,7 +9091,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7729,
+      "captionEndSec": 7734,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8063,7 +9110,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7748,
+      "captionEndSec": 7752,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8079,7 +9129,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7761,
+      "captionEndSec": 7766,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8095,7 +9148,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7774,
+      "captionEndSec": 7779,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8111,7 +9167,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_grave_no_verificada"
+      "claimClassification": "alegacion_grave_no_verificada",
+      "captionStartSec": 7803,
+      "captionEndSec": 7806,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8127,7 +9186,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7822,
+      "captionEndSec": 7826,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8143,7 +9205,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7857,
+      "captionEndSec": 7863,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8314,7 +9379,7 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "audioVerified": false
     }
   }
-];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690],[3690,3964],[3964,4146]],"reviewedSegments":4146,"textCoverage":100,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":4146,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":396,"documentaryChecks":209,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio. Tramo 15: informe original de 1994, portada de El Mundo, identificación y circunstancias del militar, motivos de escuchas, conversación Manglano, diarios y libro íntegros, imputaciones personales, autoría de difusión de fotos y reuniones sindicales no acreditados. Se corrige pasaporte, se distingue predicción electoral de resultado observado y se reutiliza el hito de convocatoria F02. Tramo 16: faltan expediente policial y orden de busca y captura, declaraciones de Rosón y Curiel, reuniones privadas, documentación patrimonial de Pastor Ridruejo, entrevista original de 2003 y resolución de cese partidario, identificación de incidentes institucionales y prueba de predicciones penales. Texto agotado; permanecen pendientes cotejo audiovisual y QA integral."};})();
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690],[3690,3964],[3964,4146]],"reviewedSegments":4146,"textCoverage":100,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":4146,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":396,"documentaryChecks":213,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio. Tramo 15: informe original de 1994, portada de El Mundo, identificación y circunstancias del militar, motivos de escuchas, conversación Manglano, diarios y libro íntegros, imputaciones personales, autoría de difusión de fotos y reuniones sindicales no acreditados. Se corrige pasaporte, se distingue predicción electoral de resultado observado y se reutiliza el hito de convocatoria F02. Tramo 16: faltan expediente policial y orden de busca y captura, declaraciones de Rosón y Curiel, reuniones privadas, documentación patrimonial de Pastor Ridruejo, entrevista original de 2003 y resolución de cese partidario, identificación de incidentes institucionales y prueba de predicciones penales. Texto agotado; permanecen pendientes cotejo audiovisual y QA integral. Tramo 17 (QA estructural): cotejados anclajes con subtítulos, corregidos recuentos y completadas fichas cronológicas con sus límites probatorios. No se ha cotejado audio ni verificado íntegramente cada documento.","structuralQA":{"version":1,"date":"2026-12-01","scope":"integridad estructural y anclaje en subtítulos; no cotejo del audio ni validación integral de documentos","segments":4146,"continuousCoverage":true,"nodes":116,"edges":136,"invalidEndpoints":0,"unresolvedNoteEntityIds":0,"unresolvedTimelineEntityIds":0,"claimNotes":396,"externalNotes":213,"distinctExternalUrls":206,"legacyChecks":7,"exactSubtitleStarts":311,"playbackLeadNotes":85,"maxPlaybackLeadSec":4,"shortTimelineDescriptionsRepaired":49,"documentaryUrlsIndividuallyRecheckedThisPass":8,"audioVerified":false,"fullEditorialQA":false}};})();
 
 (function(){"use strict";var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d)return;var additions=[
   {
@@ -8330,7 +9395,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7881,
+      "captionEndSec": 7886,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8346,7 +9414,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 7897,
+      "captionEndSec": 7903,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8362,7 +9433,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 7931,
+      "captionEndSec": 7936,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8378,7 +9452,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7944,
+      "captionEndSec": 7951,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8394,7 +9471,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 7964,
+      "captionEndSec": 7970,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8410,7 +9490,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 7989,
+      "captionEndSec": 7994,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8426,7 +9509,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8029,
+      "captionEndSec": 8034,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8442,7 +9528,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 8050,
+      "captionEndSec": 8054,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8458,7 +9547,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 8069,
+      "captionEndSec": 8074,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8474,7 +9566,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 8140,
+      "captionEndSec": 8144,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8490,7 +9585,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8155,
+      "captionEndSec": 8159,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8506,7 +9604,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "prediccion"
+      "claimClassification": "prediccion",
+      "captionStartSec": 8180,
+      "captionEndSec": 8184,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8522,7 +9623,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8203,
+      "captionEndSec": 8207,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8538,7 +9642,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "afirmacion_contradicha"
+      "claimClassification": "afirmacion_contradicha",
+      "captionStartSec": 8219,
+      "captionEndSec": 8226,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8554,7 +9661,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8232,
+      "captionEndSec": 8237,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8570,7 +9680,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 8267,
+      "captionEndSec": 8272,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8586,7 +9699,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8305,
+      "captionEndSec": 8309,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8602,7 +9718,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 8333,
+      "captionEndSec": 8338,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8618,7 +9737,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8381,
+      "captionEndSec": 8386,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8634,7 +9756,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 8415,
+      "captionEndSec": 8421,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8650,7 +9775,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8431,
+      "captionEndSec": 8435,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8885,7 +10013,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8454,
+      "captionEndSec": 8458,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8901,7 +10032,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8470,
+      "captionEndSec": 8477,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8917,7 +10051,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8491,
+      "captionEndSec": 8496,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8933,7 +10070,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8510,
+      "captionEndSec": 8514,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8949,7 +10089,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8517,
+      "captionEndSec": 8521,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8965,7 +10108,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8532,
+      "captionEndSec": 8536,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8981,7 +10127,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8538,
+      "captionEndSec": 8541,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -8997,7 +10146,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 8555,
+      "captionEndSec": 8561,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9013,7 +10165,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8572,
+      "captionEndSec": 8576,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9029,7 +10184,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8594,
+      "captionEndSec": 8599,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9045,7 +10203,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8611,
+      "captionEndSec": 8617,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9061,7 +10222,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8646,
+      "captionEndSec": 8652,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9077,7 +10241,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "prediccion"
+      "claimClassification": "prediccion",
+      "captionStartSec": 8684,
+      "captionEndSec": 8687,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9093,7 +10260,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "alegacion_no_acreditada"
+      "claimClassification": "alegacion_no_acreditada",
+      "captionStartSec": 8698,
+      "captionEndSec": 8703,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9109,7 +10279,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "hecho_documentado_contexto"
+      "claimClassification": "hecho_documentado_contexto",
+      "captionStartSec": 8722,
+      "captionEndSec": 8727,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9125,7 +10298,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8737,
+      "captionEndSec": 8742,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9141,7 +10317,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "relato_no_verificado"
+      "claimClassification": "relato_no_verificado",
+      "captionStartSec": 8759,
+      "captionEndSec": 8764,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9157,7 +10336,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "opinion"
+      "claimClassification": "opinion",
+      "captionStartSec": 8769,
+      "captionEndSec": 8774,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9173,7 +10355,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "prediccion"
+      "claimClassification": "prediccion",
+      "captionStartSec": 8791,
+      "captionEndSec": 8794,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9189,7 +10374,10 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "captionTimeVerified": true,
       "minuteVerified": false,
       "audioVerified": false,
-      "claimClassification": "contexto_editorial"
+      "claimClassification": "contexto_editorial",
+      "captionStartSec": 8802,
+      "captionEndSec": 8806,
+      "playbackLeadSec": 0
     }
   },
   {
@@ -9321,6 +10509,45 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
       "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20260520",
       "status": "fuente-externa",
       "text": "Arts. 97, 104 y 126: dirección gubernamental y dependencia funcional de policía judicial respecto de autoridades judiciales y fiscales.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});})();
+
+(function(){"use strict";var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d)return;var additions=[
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · primer día de huelga de celo 24-10-1980",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1980/10/24/espana/341190033_850215.html?outputType=amp",
+      "status": "fuente-externa",
+      "text": "La crónica recoge que el seguimiento inicial de la huelga fue limitado y, según fuentes próximas al Ministerio de Interior, sin alteración de los servicios. No acredita paralización general del país; se atribuye la evaluación a sus fuentes.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-roson",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · declaración parlamentaria de Rosón 24-10-1980",
+      "timeSec": null,
+      "source": "https://elpais.com/diario/1980/10/24/espana/341190025_850215.html",
+      "status": "fuente-externa",
+      "text": "El ministro defendió públicamente la libertad de sindicación policial y distinguió el derecho de huelga. La crónica no acredita la comparación con una conspiración golpista que le atribuye Villarejo.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-pastor-ridruejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Real Academia de la Historia · Félix Pastor Ridruejo",
+      "timeSec": null,
+      "source": "https://historia-hispanica.rah.es/biografias/35944-felix-pastor-ridruejo",
+      "status": "fuente-externa",
+      "text": "La biografía institucional permite contextualizar su trayectoria política y familiar; su vinculación con Soria no equivale a haber nacido allí. No acredita conversaciones privadas, sacrificio patrimonial ni represalias.",
       "audioVerified": false
     }
   }
