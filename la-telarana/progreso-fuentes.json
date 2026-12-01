@@ -523,16 +523,16 @@
       "transcriptDocUrl": null,
       "transcriptDocHasFullText": true,
       "verifiedMinuteReferences": 0,
-      "sourceNodesDocumented": 29,
-      "sourceRelationsDocumented": 27,
+      "sourceNodesDocumented": 48,
+      "sourceRelationsDocumented": 45,
       "sourceClaimsVerified": 0,
       "imageActorsPrepared": 3,
       "personProfilesPrepared": 3,
-      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.",
+      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.",
       "transcriptAudioMatched": false,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 92493,
-      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_1400_de_3224",
+      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_1750_de_3224",
       "strictAudit": {
         "version": 1,
         "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
@@ -553,22 +553,26 @@
           [
             1050,
             1400
+          ],
+          [
+            1400,
+            1750
           ]
         ],
-        "reviewedSegments": 1400,
-        "textCoverage": 43.424317617866,
+        "reviewedSegments": 1750,
+        "textCoverage": 54.28039702233251,
         "lastReviewed": "2026-12-01",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 1400,
+        "nextSegment": 1750,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": false,
         "legacyEditorialPercent": 22,
-        "documentaryChecks": 23,
-        "sourceEntityRecordsAdded": 24,
-        "sourceRelationRecordsAdded": 22,
-        "unresolved": "Pendientes 1824 segmentos, audio, atribución de turnos, QA, comprobación del despliegue y deduplicación global. No difundir rumores privados ni imputaciones no acreditadas."
+        "documentaryChecks": 30,
+        "sourceEntityRecordsAdded": 43,
+        "sourceRelationRecordsAdded": 40,
+        "unresolved": "Pendientes 1474 segmentos, audio, atribución de turnos, QA, comprobación del despliegue y deduplicación global. No difundir rumores privados ni imputaciones no acreditadas."
       },
       "additionalOfficialContrasts": [
         {
@@ -723,16 +727,62 @@
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
           "captionRange": "00:40:19–00:40:48",
           "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Trayectoria periodística de Letizia Ortiz",
+          "url": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "captionRange": "00:46:53–00:47:05",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2004-05-22: matrimonio de Felipe y Letizia",
+          "url": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+          "captionRange": "00:41:34–00:42:05",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2000-07-22: elección de Zapatero por 414 votos frente a 405 de Bono",
+          "url": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "captionRange": "00:48:13–00:49:21",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2002-05-06: Ley 11/2002 reguladora del CNI",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+          "captionRange": "00:43:35–00:43:51",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2002-05-06: Ley Orgánica 2/2002 de control judicial previo",
+          "url": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+          "captionRange": "00:43:35–00:43:51",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Caso Marey: condenas judiciales de 1998",
+          "url": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "captionRange": "00:48:37–00:49:21",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2023-01-11: nombramiento de Conde-Pumpido",
+          "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+          "captionRange": "00:50:03–00:50:19",
+          "evidenceType": "contraste externo de contexto"
         }
       ],
-      "timelineVerifiedEventsCommitted": 6,
+      "timelineVerifiedEventsCommitted": 10,
       "timelineEventIds": [
         "study-f03-nueva-izquierda-2001",
         "study-f03-memoria-2007",
         "study-f03-memoria-2022",
         "study-f03-madrid-2021",
         "study-f03-botsuana-2012",
-        "study-f03-sucesion-2014"
+        "study-f03-sucesion-2014",
+        "study-f03-congreso-psoe-2000",
+        "study-f03-marco-cni-2002",
+        "study-f03-boda-2004",
+        "study-f03-conde-pumpido-2023"
       ]
     },
     {
