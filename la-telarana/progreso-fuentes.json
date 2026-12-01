@@ -351,7 +351,7 @@
       "rawTranscriptAvailable": true,
       "verifiedMinuteReferences": 0,
       "reviewComplete": false,
-      "qualityNotes": "Transcripción completa revisada, sin minutajes ni identificación de hablante por segmento. Contrastadas 18 afirmaciones o bloques con fuentes externas, incluidos avisos oficiales del CNI, resolución de la Eurocámara, retornos y límites jurídicos. Cotejo del audio y minutajes todavía no disponible. No hay prueba pública para varias acusaciones de gravedad: relaciones ilícitas, espionaje contra Bolaños, supuesta reunión 15/03 ni detalles privados.",
+      "qualityNotes": "Transcripción completa revisada, sin minutajes ni identificación de hablante por segmento. Contrastadas 18 afirmaciones o bloques con fuentes externas, incluidos avisos oficiales del CNI, resolución de la Eurocámara, retornos y límites jurídicos. Cotejo del audio y minutajes todavía no disponible. No hay prueba pública para varias acusaciones de gravedad: relaciones ilícitas, espionaje contra Bolaños, supuesta reunión 15/03 ni detalles privados. Recuperadas 14 fichas con 13 anclas representativas en subtítulos automáticos, 4 sin ancla directa confirmada; no hay cotejo audiovisual. Se conservan las 18 fichas anteriores sin duplicar afirmaciones.",
       "primaryOfficialSource": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
       "timelineVerifiedEventsCommitted": 8,
       "timelineEventIds": [
@@ -423,7 +423,19 @@
       "transcriptDocUrl": null,
       "docTranscriptCreated": true,
       "transcriptStoredInDrive": true,
-      "trackingImageStatus": "parcial"
+      "trackingImageStatus": "parcial",
+      "anchorRecovery": {
+        "total": 18,
+        "unique": 13,
+        "ambiguous": 0,
+        "missing": 4,
+        "sharedAnchorRecords": 1,
+        "anchoredRecords": 14,
+        "scope": "reconciliacion de trabajo previo, no cobertura textual",
+        "audioVerified": false
+      },
+      "captionAnchorsRecovered": 14,
+      "distinctCaptionAnchors": 13
     },
     {
       "order": 3,
@@ -3098,8 +3110,8 @@
             "entities": 33,
             "relations": 34,
             "biographies": 13,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 18,
+            "independentChecks": 9,
             "verifiedTimelineEvents": 8,
             "captionSegments": 2487,
             "expectedEntities": 10,
@@ -3115,7 +3127,22 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Reutilizar 18 fichas previas (14 con ancla representativa; 13 anclas distintas), distinguir las 4 pendientes o de contexto externo, identificar lagunas de extracción y contrastar únicamente novedades. No convertir 62 % editorial en cobertura de segmentos.",
+          "anchorRecovery": {
+            "total": 18,
+            "unique": 13,
+            "ambiguous": 0,
+            "missing": 4,
+            "sharedAnchorRecords": 1,
+            "anchoredRecords": 14,
+            "scope": "reconciliacion de trabajo previo, no cobertura textual",
+            "audioVerified": false
+          },
+          "legacyEvidenceInventory": {
+            "recordsWithExternalReference": 9,
+            "distinctUrls": 8,
+            "independentlyRecheckedThisPass": 0
+          }
         }
       },
       {
