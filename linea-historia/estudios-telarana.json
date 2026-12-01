@@ -9610,6 +9610,136 @@
         ],
         "methodologicalLimits": "Contraste externo de contexto; no establece causalidad entre el viaje y la abdicación ni acredita alegaciones privadas de la entrevista."
       }
+    },
+    {
+      "id": "study-f03-congreso-psoe-2000",
+      "y": 2000.5546448087432,
+      "t": "Zapatero es elegido secretario general del PSOE",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "En el XXXV Congreso Federal, celebrado en Madrid, Rodríguez Zapatero obtuvo 414 votos frente a los 405 de José Bono, 109 de Matilde Fernández y 65 de Rosa Díez.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2000-07-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Servimedia · crónica contemporánea",
+          "url": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134"
+        },
+        "relatedTelarana": [
+          "rv145-congreso-psoe-2000",
+          "rv145-psoe",
+          "rv145-zapatero",
+          "rv145-bono",
+          "rv145-matilde",
+          "rv145-rosa-diez"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas, interferencias ni acusaciones de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-marco-cni-2002",
+      "y": 2002.3424657534247,
+      "t": "Aprobación de las leyes reguladoras del CNI y su control judicial",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La Ley 11/2002 regula el Centro Nacional de Inteligencia y la Ley Orgánica 2/2002 establece el control judicial previo en los supuestos legalmente previstos.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2002-05-06",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 11/2002",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+        },
+        "relatedTelarana": [
+          "rv145-cni",
+          "rv145-ley-11-2002",
+          "rv145-lo-2-2002"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas, interferencias ni acusaciones de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-boda-2004",
+      "y": 2004.3879781420765,
+      "t": "Matrimonio de Felipe de Borbón y Letizia Ortiz",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La ceremonia tuvo lugar en la catedral de la Almudena de Madrid.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2004-05-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · archivo audiovisual",
+          "url": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/"
+        },
+        "relatedTelarana": [
+          "rv145-boda-2004",
+          "rv145-felipe-vi",
+          "rv145-letizia"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas, interferencias ni acusaciones de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-conde-pumpido-2023",
+      "y": 2023.027397260274,
+      "t": "Nombramiento de Conde-Pumpido como presidente del Tribunal Constitucional",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "Real Decreto 10/2023 de 11 de enero; tomó posesión el día 12.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2023-01-11",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Tribunal Constitucional · perfil institucional",
+          "url": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86"
+        },
+        "relatedTelarana": [
+          "rv145-conde-pumpido",
+          "rv145-tc"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas, interferencias ni acusaciones de la entrevista."
+      }
     }
   ]
 }
