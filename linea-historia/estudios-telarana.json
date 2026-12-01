@@ -9740,6 +9740,170 @@
         ],
         "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas, interferencias ni acusaciones de la entrevista."
       }
+    },
+    {
+      "id": "study-f03-mocion-2023",
+      "y": 2023.2191780821918,
+      "t": "El Congreso rechaza la moción de censura con Ramón Tamames",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La iniciativa de 52 diputados del grupo Vox obtuvo 53 votos favorables, 201 contrarios y 91 abstenciones.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2023-03-22",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados · registro de mociones",
+          "url": "https://www.congreso.es/es/cem/mociones-de-censura"
+        },
+        "relatedTelarana": [
+          "rv145-mocion-2023",
+          "rv145-tamames",
+          "rv145-vox",
+          "rv145-sanchez"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas ni hipótesis causales de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-amnistia-2024",
+      "y": 2024.4398907103825,
+      "t": "Ley Orgánica 1/2024 de amnistía",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La ley de normalización institucional, política y social en Cataluña se publicó el 11 de junio de 2024.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2024-06-10",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 1/2024",
+          "url": "https://www.boe.es/eli/es/lo/2024/06/10/1"
+        },
+        "relatedTelarana": [
+          "rv145-amnistia-2024"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas ni hipótesis causales de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-indultos-1998",
+      "y": 1998.9753424657533,
+      "t": "Indultos parciales de Rafael Vera y José Barrionuevo",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "Dos decretos redujeron en dos tercios la pena privativa de libertad y modificaron parcialmente la inhabilitación. No se acredita la motivación extrajurídica alegada en el episodio.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1998-12-23",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 2846/1998",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-1553"
+        },
+        "relatedTelarana": [
+          "rv145-vera",
+          "rv145-barrionuevo",
+          "rv145-indulto-vera",
+          "rv145-indulto-barrionuevo"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas ni hipótesis causales de la entrevista.",
+        "additionalSources": [
+          {
+            "label": "BOE · RD 2838/1998",
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1999-1545"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f03-lasa-zabala-2000",
+      "y": 2000.3169398907103,
+      "t": "Sentencia de la Audiencia Nacional en el caso Lasa y Zabala",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La resolución condenatoria de la Audiencia Nacional y la posterior casación del Supremo constan en la STC 155/2002.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2000-04-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · STC 155/2002",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-T-2002-15993"
+        },
+        "relatedTelarana": [
+          "rv145-lasa-zabala",
+          "rv145-galindo"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas ni hipótesis causales de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-bolanos-2023",
+      "y": 2023.8849315068494,
+      "t": "Nombramiento de Félix Bolaños como ministro de Presidencia, Justicia y Relaciones con las Cortes",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "El Real Decreto 835/2023 documenta su nombramiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2023-11-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 835/2023",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543"
+        },
+        "relatedTelarana": [
+          "rv145-bolanos",
+          "rv145-gobierno"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas ni hipótesis causales de la entrevista."
+      }
     }
   ]
 }
