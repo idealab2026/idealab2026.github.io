@@ -12,8 +12,8 @@ const ep=progress.inReview.find(x=>x.order===2);
 assert.equal(study.metadata.transcriptCheckedAgainstAudio,false,"No afirmar cotejo con audio sin haberlo hecho");
 assert.equal(study.metadata.timecodesVerified,false,"No afirmar minutos exactos");
 assert.equal(study.metadata.sourceWordCountApprox,15484);
-assert.equal(study.nodes.length,33);
-assert.equal(study.edges.length,34);
+assert.equal(study.nodes.length,ep.transcriptReviewNodes);assert(study.nodes.length>=33);
+assert.equal(study.edges.length,ep.transcriptReviewEdges);assert(study.edges.length>=34);
 assert.equal(study.claims.length,18);
 assert(study.pendingTimelineClaims.length>=5);
 assert.equal(new Set(study.nodes.map(n=>n.id)).size,study.nodes.length);
@@ -23,7 +23,7 @@ for(const n of study.nodes){
  assert(n.note&&n.note.length>=120,"Ficha insuficiente: "+n.id);
  for(const x of n.podcastNotes){
   if(x.timeSec===null)continue;
-  const c=study.claims.find(c=>c.id===x.legacyClaimId),a=c?.captionAnchor;
+  const c=[...study.claims,...(study.sequentialClaims||[])].find(c=>c.id===(x.legacyClaimId||x.sequentialClaimId)),a=c?.captionAnchor;
   assert(a&&Number.isInteger(x.captionSegment)&&x.captionSegment>=0&&x.captionSegment<study.metadata.captionSegments&&x.captionTimeVerified===true&&x.minuteVerified===false&&x.audioVerified===false,"Minutaje sin respaldo ASR "+n.id);
   assert.equal(x.timeSec,a.captionStartSec);assert.equal(x.captionSegment,a.captionStartSegment);assert.equal(x.captionEndSec,a.captionEndSec);assert.equal(x.source,a.source);
  }
@@ -48,8 +48,8 @@ assert.equal(anchors.length,14);
 assert.equal(new Set(anchors.map(c=>c.captionAnchor.captionStartSegment+":"+c.captionAnchor.captionEndSegmentExclusive)).size,13);
 assert(anchors.every(c=>c.captionAnchor.audioVerified===false&&c.captionAnchor.captionEndSegmentExclusive<=2487&&c.captionAnchor.captionStartSegment<c.captionAnchor.captionEndSegmentExclusive));
 assert.equal(ep.anchorRecovery.anchoredRecords,14);
-assert.equal(ep.timelineVerifiedEventsCommitted,8);
-assert.equal(hist.items.filter(x=>x.investigation.sourceOrder===2).length,8);
+assert(ep.timelineVerifiedEventsCommitted>=12);
+assert.equal(hist.items.filter(x=>x.investigation.sourceOrder===2).length,ep.timelineVerifiedEventsCommitted);
 assert(!hist.items.some(e=>e.id.includes("reunion-marzo")),"La presunta reunión secreta NO debe figurar como hecho");
 assert(html.includes("podcast-coronel-elecciones-2026-transcript-review.js?v="));
 const modules=JSON.parse((/var modules=(\[[^\n]+\]);/.exec(html)||[])[1]||"[]");
@@ -68,3 +68,8 @@ assert(study.nodes.some(n=>n.id==="ce26-resolucion-pe-2026"));
 assert(study.nodes.some(n=>n.id==="ce26-retornos-garantias-ue"));
 assert(hist.items.some(e=>e.id==="study-v2-ceuta-resolucion-parlamento-europeo-2026"));
 console.log("OK: 33 entidades, 34 relaciones, 18 contrastes, 13 biografías y 8 hitos; sin minutos inventados ni acusaciones dadas por probadas");
+
+assert.equal(study.sequentialClaims.length,ep.strictAudit.reviewedClaims);
+assert(ep.strictAudit.reviewedSegments>=393);
+assert.equal(ep.strictAudit.textCoverage,Math.round(1000*ep.strictAudit.reviewedSegments/2487)/10);
+assert(study.sequentialClaims.every(c=>c.captionAnchor.captionEndSegmentExclusive<=ep.strictAudit.reviewedSegments&&c.captionAnchor.audioVerified===false));

@@ -340,6 +340,15 @@ window.IDEA_TELARANA_EPISODE_CEUTA_2026 = {
           "source": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
           "status": "fuente-externa",
           "text": "El CIFAS figura entre los organismos receptores de comunicaciones militares sobre la crisis. Una alerta del Regimiento de Transmisiones nº 32 enviada el 30 de julio a las 12:06 anticipaba una entrada masiva como muy probable, según la cronología de la documentación publicada. No debe confundirse su recepción con una alerta institucional previa del CNI."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste institucional · tramo 1",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/eli/es/o/2020/07/27/def710",
+          "status": "verificacion-externa",
+          "text": "La Orden DEF/710/2020 describe el CIFAS como responsable de proporcionar inteligencia militar al Ministerio de Defensa y autoridades militares. No acredita la información concreta sobre Ceuta atribuida en la entrevista."
         }
       ],
       "x": 450,

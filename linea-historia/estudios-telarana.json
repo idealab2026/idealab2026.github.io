@@ -9137,6 +9137,132 @@
         ],
         "methodologicalLimits": "Actuación procesal posterior a la entrevista, no sentencia ni prueba de cargos penales formulados en Estados Unidos."
       }
+    },
+    {
+      "id": "study-f02-olivares-policia-1994",
+      "y": 1994.4657534246576,
+      "t": "Nombramiento de Ángel Olivares como director general de la Policía",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El Real Decreto 1339/1994 nombró a Ángel Olivares Ramírez secretario general y director general de la Policía, puesto que ocupó durante la etapa de Margarita Robles en Interior.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "1994-06-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 1339/1994",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-14132"
+        },
+        "relatedTelarana": [
+          "ce26-angel-olivares",
+          "ce26-robles"
+        ],
+        "methodologicalLimits": "Fecha del decreto; publicación el día 21 de junio. No acredita las órdenes ilícitas alegadas en la entrevista."
+      }
+    },
+    {
+      "id": "study-f02-roldan-congreso-1995",
+      "y": 1995.1780821917807,
+      "t": "Comparecencia parlamentaria sobre la entrega de Luis Roldán",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El Diario de Sesiones del Congreso del 7 de marzo de 1995 documenta la comparecencia y el debate sobre la entrega de Luis Roldán a los agentes españoles en el aeropuerto de Bangkok.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "1995-03-07",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados · Diario de Sesiones 444",
+          "url": "https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=%28CDC199503070444.CODI.%29&_publicaciones_legislatura=V&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "ce26-luis-roldan",
+          "ce26-angel-olivares"
+        ],
+        "methodologicalLimits": "Se acredita la comparecencia y lo declarado, no se resuelve de manera independiente la estancia anterior en Laos."
+      }
+    },
+    {
+      "id": "study-f02-roldan-rechazo-querella-1995",
+      "y": 1995.5616438356165,
+      "t": "Comunicación del rechazo de la querella de Luis Roldán",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "La prensa del 25 de julio de 1995 informó de que el Tribunal Supremo había rechazado la querella de Luis Roldán contra Juan Alberto Belloch, Margarita Robles y Ángel Olivares por el caso de los papeles de Laos.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "1995-07-25",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · crónica judicial de 25 de julio de 1995",
+          "url": "https://elpais.com/diario/1995/07/25/espana/806623213_850215.html"
+        },
+        "relatedTelarana": [
+          "ce26-luis-roldan",
+          "ce26-angel-olivares",
+          "ce26-robles"
+        ],
+        "methodologicalLimits": "Fecha de publicación periodística, no necesariamente del auto. No se ha recuperado la resolución judicial íntegra."
+      }
+    },
+    {
+      "id": "study-f02-vivas-declaraciones-2026",
+      "y": 2026.6931506849314,
+      "t": "Declaraciones de Juan Jesús Vivas sobre los avisos previos a la crisis de Ceuta",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El presidente de Ceuta declaró, según EFE, que no recibió del CNI ningún aviso de entrada masiva y que había solicitado activar la emergencia nacional y el mando único en la reunión del 27 de julio.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "2026-09-11",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "EFE · declaraciones de Juan Jesús Vivas",
+          "url": "https://efe.com/espana/2026-09-11/vivas-informes-cni-delegacion-gobierno/"
+        },
+        "relatedTelarana": [
+          "ce26-juan-jesus-vivas",
+          "ce26-ceuta-crisis",
+          "ce26-cni"
+        ],
+        "methodologicalLimits": "Se acredita la declaración pública y su fecha, no se afirma que cada extremo de su relato haya sido verificado independientemente."
+      }
     }
   ]
 }

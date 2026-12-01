@@ -27,7 +27,37 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
       "audioVerified": false
     },
     "captionSegments": 2487,
-    "reusedPriorAnalysis": true
+    "reusedPriorAnalysis": true,
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
+      "sha256": "d59caf5f23f821e7fb5284a35a7cc162cf0c8387231e8dccbffa6fb061472c16",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 2487,
+      "reviewedRanges": [
+        [
+          0,
+          393
+        ]
+      ],
+      "reviewedSegments": 393,
+      "textCoverage": 15.8,
+      "lastReviewed": "2026-12-01",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 393,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "legacyEditorialClosure": false,
+      "legacyEditorialPercent": 62,
+      "reviewedClaims": 16,
+      "documentaryChecks": 7,
+      "legacyClaimRecords": 18,
+      "legacyEvidenceRecords": 9,
+      "sourceEntityRecordsAdded": 5,
+      "sourceRelationRecordsAdded": 5,
+      "unresolved": "Falta contrastar libro/ISBN, expediente de Roldán íntegro, órdenes y comparecencias concretas, incidentes de espionaje y contratación. Se reutilizan las fichas anteriores sin duplicar; ninguna acusación ilícita nueva se da por probada. Siguiente segmento 394 (base 1)."
+    }
   },
   "nodes": [
     {
@@ -46,6 +76,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "relato",
           "text": "En la transcripción, Pedro Baños presenta el libro «Ceuta invadida» y entrevista a José Manuel Villarejo. Formula preguntas y comentarios sobre la crisis fronteriza y sus supuestas consecuencias políticas. Sus inferencias en la entrevista son opiniones y preguntas, no pruebas de connivencia gubernamental."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 0,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=0s",
+          "status": "relato",
+          "text": "El avance repite fragmentos posteriores de la entrevista y no se contabiliza como un conjunto independiente de acusaciones.",
+          "captionSegment": 0,
+          "captionStartSec": 0,
+          "captionEndSec": 98,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s001",
+          "claimClassification": "contexto_editorial"
         }
       ],
       "topic3d": "intelligence"
@@ -123,6 +170,57 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
           "status": "verificacion-externa",
           "text": "Constan comunicaciones del CNI el 29/07/2026: aviso por WhatsApp a la Delegación del Gobierno a las 13:52 sobre llamamientos a cruzar la frontera, llamada y mensaje a la Guardia Civil, y nota C/10399 a las 18:26 dirigida a DGST y DGED marroquíes. El número de seguidores de grupos en redes no equivale al número de personas que iban a cruzar. No hay constancia pública aquí de que el CNI conociera desde marzo una reunión clandestina."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 198,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=198s",
+          "status": "relato",
+          "text": "Villarejo presenta su libro como homenaje a los servicios de inteligencia y atribuye parte del material a antiguos contactos; no presenta los informes ni acredita su procedencia.",
+          "captionSegment": 89,
+          "captionStartSec": 198,
+          "captionEndSec": 260,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s003",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 257,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=257s",
+          "status": "relato",
+          "text": "La información oficial ya incorporada distingue alertas y comunicaciones; no demuestra que los informes desclasificados se redactaran después ni que se ocultara información. Reutiliza c-02.",
+          "captionSegment": 112,
+          "captionStartSec": 257,
+          "captionEndSec": 312,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s004",
+          "claimClassification": "alegacion_no_acreditada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 410,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=410s",
+          "status": "relato",
+          "text": "La Orden DEF/710/2020 define las funciones del CIFAS y distingue las competencias del CNI. No permite establecer qué información concreta tenía cada organismo en julio de 2026.",
+          "captionSegment": 171,
+          "captionStartSec": 410,
+          "captionEndSec": 429,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s010",
+          "claimClassification": "hecho_documentado_contexto"
         }
       ],
       "topic3d": "geopolitics"
@@ -163,6 +261,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "alegacion",
           "text": "Jurista y magistrada española, ministra de Defensa desde 2018. Villarejo cuestiona su gestión institucional y le atribuye actuaciones históricas impropias; ninguna de esas acusaciones queda demostrada mediante expedientes o resoluciones reproducidas en la entrevista. Su función actual está documentada oficialmente."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 309,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=309s",
+          "status": "relato",
+          "text": "La comparecencia de 7 de marzo de 1995 recoge la entrega en el aeropuerto de Bangkok; los agentes dijeron no poder confirmar estancia en Laos. La localización previa no queda resuelta por este contraste.",
+          "captionSegment": 134,
+          "captionStartSec": 309,
+          "captionEndSec": 352,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s007",
+          "claimClassification": "discrepancia_documental"
         }
       ],
       "topic3d": "intelligence"
@@ -183,6 +298,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "relato",
           "text": "Responsable española de inteligencia, vinculada al CNI desde 1983 y nombrada directora en mayo de 2022. Villarejo expresa una valoración favorable de su trayectoria y sostiene que no le permitieron comparecer ante una comisión parlamentaria. Esa última afirmación no ha sido corroborada con actas de la comisión."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 352,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=352s",
+          "status": "relato",
+          "text": "El invitado recuerda contactos personales y expresa una valoración favorable; no se acredita colaboración actual ni contenido de conversaciones.",
+          "captionSegment": 150,
+          "captionStartSec": 352,
+          "captionEndSec": 372,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s008",
+          "claimClassification": "relato_no_verificado"
         }
       ],
       "topic3d": "intelligence"
@@ -420,6 +552,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F2870%28RSP%29",
           "status": "verificacion-externa",
           "text": "La Eurocámara aprobó el 17/09/2026 una resolución que considera la instrumentalización migratoria en Ceuta una amenaza híbrida. Es un posicionamiento político documentado, compatible con examinar posibles responsabilidades, pero no identifica ni confirma la supuesta reunión operativa del 15 de marzo o una connivencia específica del Gobierno español."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 453,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=453s",
+          "status": "relato",
+          "text": "El entrevistado infiere una operación organizada a partir de supuestos incidentes; sin expedientes, fechas precisas ni identificación inequívoca no se generan vínculos ilícitos ni se da por hecho el relato.",
+          "captionSegment": 189,
+          "captionStartSec": 453,
+          "captionEndSec": 506,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s011",
+          "claimClassification": "alegacion_no_acreditada"
         }
       ],
       "topic3d": "geopolitics"
@@ -513,6 +662,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-06"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 812,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=812s",
+          "status": "relato",
+          "text": "Se reutiliza c-06. La transcripción no ofrece identificadores suficientes de expediente de contratación, empresa o resolución; se mantienen pendientes las acusaciones y no se crean vínculos ilícitos.",
+          "captionSegment": 333,
+          "captionStartSec": 812,
+          "captionEndSec": 961,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s016",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -615,6 +781,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/morocco-cannabis-survey-2003-executive-summary",
           "status": "verificacion-externa",
           "text": "El estudio de cultivo de cannabis en Marruecos de UNODC (2003) estimaba ingresos directos de producción equivalentes al 0,57 % del PIB de ese año. Esta estimación antigua no es comparable con el valor completo del tráfico internacional en 2026, pero ilustra que la afirmación del 20–30 % de PIB marroquí necesita definición económica, año, fuente y metodología: no se valida como cifra actual."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 512,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=512s",
+          "status": "relato",
+          "text": "Se reutilizan c-10 y c-18, que comparten afirmación. No hay metodología para el 20–30 % del PIB; no se añade como una tercera estimación.",
+          "captionSegment": 213,
+          "captionStartSec": 512,
+          "captionEndSec": 573,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s012",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -672,6 +855,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-11"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 765,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=765s",
+          "status": "relato",
+          "text": "Se reutiliza c-11. El motivo que atribuye Villarejo a los informes secretos es una hipótesis; no se identifica documento que lo pruebe.",
+          "captionSegment": 316,
+          "captionStartSec": 765,
+          "captionEndSec": 810,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s015",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -700,6 +900,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-13"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 102,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=102s",
+          "status": "relato",
+          "text": "Se conserva la ficha c-13; el presentador identifica título y coautor. No se ha recuperado una ficha bibliográfica independiente.",
+          "captionSegment": 45,
+          "captionStartSec": 102,
+          "captionEndSec": 178,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s002",
+          "claimClassification": "relato_identificado"
         }
       ],
       "topic3d": "geopolitics"
@@ -859,6 +1076,191 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
         }
       ],
       "topic3d": "geopolitics"
+    },
+    {
+      "id": "ce26-angel-olivares",
+      "name": "Ángel Olivares",
+      "kind": "Persona",
+      "subtitle": "Director general de la Policía (1994–1996)",
+      "note": "Ángel Olivares Ramírez fue nombrado director general de la Policía en junio de 1994 y ejerció durante la etapa en la que Margarita Robles era secretaria de Estado de Interior. Después fue secretario de Estado de Defensa. El desempeño de esos cargos no acredita las acusaciones del entrevistado.",
+      "source": "https://www.defensa.gob.es/gabinete/notasPrensa/2020/06/DGC-200623-despedida-Olivares.html",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contexto documental independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.defensa.gob.es/gabinete/notasPrensa/2020/06/DGC-200623-despedida-Olivares.html",
+          "status": "verificacion-externa",
+          "text": "Ángel Olivares Ramírez fue nombrado director general de la Policía en junio de 1994 y ejerció durante la etapa en la que Margarita Robles era secretaria de Estado de Interior. Después fue secretario de Estado de Defensa. El desempeño de esos cargos no acredita las acusaciones del entrevistado."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 309,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=309s",
+          "status": "relato",
+          "text": "El BOE acredita el nombramiento de Olivares en 1994; el Ministerio de Defensa confirma el cargo en la etapa de Robles. No acredita órdenes ilícitas.",
+          "captionSegment": 134,
+          "captionStartSec": 309,
+          "captionEndSec": 352,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s005",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-luis-roldan",
+      "name": "Luis Roldán",
+      "kind": "Persona",
+      "subtitle": "Exdirector general de la Guardia Civil",
+      "note": "El exdirector general de la Guardia Civil regresó a España en febrero de 1995. Su entrega y los documentos atribuidos a Laos fueron objeto de controversia judicial y parlamentaria. La prensa de julio de 1995 documenta que el Supremo rechazó su querella contra responsables de Interior.",
+      "source": "https://elpais.com/diario/1995/07/25/espana/806623213_850215.html",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contexto documental independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://elpais.com/diario/1995/07/25/espana/806623213_850215.html",
+          "status": "verificacion-externa",
+          "text": "El exdirector general de la Guardia Civil regresó a España en febrero de 1995. Su entrega y los documentos atribuidos a Laos fueron objeto de controversia judicial y parlamentaria. La prensa de julio de 1995 documenta que el Supremo rechazó su querella contra responsables de Interior."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 309,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=309s",
+          "status": "relato",
+          "text": "La hemeroteca de julio de 1995 recoge el rechazo por el Tribunal Supremo de la querella contra Belloch, Robles y Olivares; no se ha leído el auto íntegro. No se atribuye falsificación a Robles como hecho.",
+          "captionSegment": 134,
+          "captionStartSec": 309,
+          "captionEndSec": 352,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s006",
+          "claimClassification": "alegacion_contestada"
+        }
+      ]
+    },
+    {
+      "id": "ce26-comision-gastos-reservados",
+      "name": "Comisión de control de los créditos destinados a gastos reservados",
+      "kind": "Organización",
+      "subtitle": "Control parlamentario del CNI",
+      "note": "El artículo 11 de la Ley 11/2002 establece que el CNI facilita información sobre su funcionamiento y actividades al Congreso mediante esta comisión, presidida por la Presidencia de la Cámara. Su existencia no prueba que se impidiera una comparecencia concreta.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20210615&tn=1",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contexto documental independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20210615&tn=1",
+          "status": "verificacion-externa",
+          "text": "El artículo 11 de la Ley 11/2002 establece que el CNI facilita información sobre su funcionamiento y actividades al Congreso mediante esta comisión, presidida por la Presidencia de la Cámara. Su existencia no prueba que se impidiera una comparecencia concreta."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 368,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=368s",
+          "status": "relato",
+          "text": "La Ley 11/2002 acredita la función parlamentaria de la comisión. No se han recuperado convocatorias o actas que prueben que se prohibiera comparecer a Casteleiro.",
+          "captionSegment": 156,
+          "captionStartSec": 368,
+          "captionEndSec": 398,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s009",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-tanger-med",
+      "name": "Puerto de Tánger Med",
+      "kind": "Organización",
+      "subtitle": "Complejo portuario y logístico de Marruecos",
+      "note": "El complejo portuario publicó un tráfico de 11.106.164 TEU en 2025, un crecimiento del 8,4 % frente a 2024. Se registra la importancia logística del puerto, no una vinculación ilícita ni la intención de boicotear otros puertos.",
+      "source": "https://www.tangermedport.com/en/tanger-med-port-complex-exceeds-the-11-million-container-mark/",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contexto documental independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.tangermedport.com/en/tanger-med-port-complex-exceeds-the-11-million-container-mark/",
+          "status": "verificacion-externa",
+          "text": "El complejo portuario publicó un tráfico de 11.106.164 TEU en 2025, un crecimiento del 8,4 % frente a 2024. Se registra la importancia logística del puerto, no una vinculación ilícita ni la intención de boicotear otros puertos."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 577,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=577s",
+          "status": "relato",
+          "text": "El hablante rectifica Tetuán por Tánger; la identificación del complejo Tánger Med es contextual. El puerto declara 11.106.164 TEU en 2025; no hay prueba de la intención de boicot ni del porcentaje de inspección alegado.",
+          "captionSegment": 238,
+          "captionStartSec": 577,
+          "captionEndSec": 638,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s013",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-juan-jesus-vivas",
+      "name": "Juan Jesús Vivas",
+      "kind": "Persona",
+      "subtitle": "Presidente de la Ciudad Autónoma de Ceuta",
+      "note": "EFE informó el 11 de septiembre de 2026 de que el presidente ceutí declaró no haber recibido del CNI un aviso de entrada masiva y haber solicitado activar la emergencia nacional y un mando único en la reunión del 27 de julio. Se documenta su declaración, no una conversación privada atribuida por Villarejo.",
+      "source": "https://efe.com/espana/2026-09-11/vivas-informes-cni-delegacion-gobierno/",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contexto documental independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://efe.com/espana/2026-09-11/vivas-informes-cni-delegacion-gobierno/",
+          "status": "verificacion-externa",
+          "text": "EFE informó el 11 de septiembre de 2026 de que el presidente ceutí declaró no haber recibido del CNI un aviso de entrada masiva y haber solicitado activar la emergencia nacional y un mando único en la reunión del 27 de julio. Se documenta su declaración, no una conversación privada atribuida por Villarejo."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo 1",
+          "publishedAt": "2026-10-12",
+          "timeSec": 674,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=674s",
+          "status": "relato",
+          "text": "EFE recoge las declaraciones públicas de Vivas sobre ausencia de aviso directo del CNI y su petición del 27 de julio. No confirma la respuesta privada que el entrevistado atribuye a terceros.",
+          "captionSegment": 279,
+          "captionStartSec": 674,
+          "captionEndSec": 742,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s014",
+          "claimClassification": "relato_parcialmente_contrastado"
+        }
+      ]
     }
   ],
   "edges": [
@@ -1609,6 +2011,116 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "text": "La Agencia de Derechos Fundamentales de la UE registra versiones enfrentadas sobre las devoluciones posteriores a julio de 2026. La legalidad de cada actuación requiere la evaluación de sus circunstancias."
         }
       ]
+    },
+    {
+      "id": "ce26-audit1-edge-35",
+      "a": "ce26-angel-olivares",
+      "b": "ce26-robles",
+      "type": "Coincidencia institucional en Interior",
+      "confidence": "documentado",
+      "note": "El Ministerio de Defensa documenta que Olivares dirigió la Policía entre 1994 y 1996 mientras Robles era secretaria de Estado de Interior. No se infiere conducta ilícita.",
+      "source": "https://www.defensa.gob.es/gabinete/notasPrensa/2020/06/DGC-200623-despedida-Olivares.html",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.defensa.gob.es/gabinete/notasPrensa/2020/06/DGC-200623-despedida-Olivares.html",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Defensa documenta que Olivares dirigió la Policía entre 1994 y 1996 mientras Robles era secretaria de Estado de Interior. No se infiere conducta ilícita."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit1-edge-36",
+      "a": "ce26-luis-roldan",
+      "b": "ce26-angel-olivares",
+      "type": "Querella y resolución judicial de 1995",
+      "confidence": "documentado",
+      "note": "La crónica de julio de 1995 documenta el rechazo de la querella presentada por Roldán, que incluía a Olivares. No equivale a una condena ni a una declaración de culpabilidad.",
+      "source": "https://elpais.com/diario/1995/07/25/espana/806623213_850215.html",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://elpais.com/diario/1995/07/25/espana/806623213_850215.html",
+          "status": "verificacion-externa",
+          "text": "La crónica de julio de 1995 documenta el rechazo de la querella presentada por Roldán, que incluía a Olivares. No equivale a una condena ni a una declaración de culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit1-edge-37",
+      "a": "ce26-comision-gastos-reservados",
+      "b": "ce26-cni",
+      "type": "Control parlamentario",
+      "confidence": "documentado",
+      "note": "El artículo 11 de la Ley 11/2002 establece el cauce parlamentario de información y control del CNI mediante la comisión.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20210615&tn=1",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20210615&tn=1",
+          "status": "verificacion-externa",
+          "text": "El artículo 11 de la Ley 11/2002 establece el cauce parlamentario de información y control del CNI mediante la comisión."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit1-edge-38",
+      "a": "ce26-juan-jesus-vivas",
+      "b": "ce26-ceuta-crisis",
+      "type": "Declaración institucional sobre alertas",
+      "confidence": "documentado",
+      "note": "EFE recoge el 11 de septiembre de 2026 las declaraciones del presidente ceutí sobre la crisis y la petición previa de activar la emergencia nacional.",
+      "source": "https://efe.com/espana/2026-09-11/vivas-informes-cni-delegacion-gobierno/",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://efe.com/espana/2026-09-11/vivas-informes-cni-delegacion-gobierno/",
+          "status": "verificacion-externa",
+          "text": "EFE recoge el 11 de septiembre de 2026 las declaraciones del presidente ceutí sobre la crisis y la petición previa de activar la emergencia nacional."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit1-edge-39",
+      "a": "ce26-villarejo",
+      "b": "ce26-tanger-med",
+      "type": "Mención contextual en la entrevista",
+      "confidence": "indicio",
+      "note": "El invitado rectifica Tetuán por Tánger al tratar la actividad portuaria. El vínculo registra exclusivamente una mención, sin implicación criminal ni relación personal.",
+      "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=591s",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "mencion_contextual",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=591s",
+          "status": "relato",
+          "text": "El invitado rectifica Tetuán por Tánger al tratar la actividad portuaria. El vínculo registra exclusivamente una mención, sin implicación criminal ni relación personal."
+        }
+      ]
     }
   ],
   "claims": [
@@ -1886,5 +2398,247 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
     "Supuestas irregularidades comerciales en Tetuán con funcionarios españoles (no verificadas)",
     "Alegaciones sobre sucesión familiar y muerte de escolta (sin datos forenses verificables)",
     "Insinuaciones de homicidio de mujer vinculada a conflicto de vivienda (sin prueba)"
+  ],
+  "sequentialClaims": [
+    {
+      "id": "f02-s001",
+      "topic": "Montaje de introducción",
+      "classification": "contexto_editorial",
+      "finding": "El avance repite fragmentos posteriores de la entrevista y no se contabiliza como un conjunto independiente de acusaciones.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 0,
+        "captionEndSegmentExclusive": 45,
+        "captionStartSec": 0,
+        "captionEndSec": 98,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=0s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s002",
+      "topic": "Presentación del libro",
+      "classification": "relato_identificado",
+      "finding": "Se conserva la ficha c-13; el presentador identifica título y coautor. No se ha recuperado una ficha bibliográfica independiente.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 45,
+        "captionEndSegmentExclusive": 79,
+        "captionStartSec": 102,
+        "captionEndSec": 178,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=102s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s003",
+      "topic": "Origen atribuido a información reservada",
+      "classification": "relato_no_verificado",
+      "finding": "Villarejo presenta su libro como homenaje a los servicios de inteligencia y atribuye parte del material a antiguos contactos; no presenta los informes ni acredita su procedencia.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 89,
+        "captionEndSegmentExclusive": 112,
+        "captionStartSec": 198,
+        "captionEndSec": 260,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=198s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s004",
+      "topic": "Advertencias y supuestos informes redactados a posteriori",
+      "classification": "alegacion_no_acreditada",
+      "finding": "La información oficial ya incorporada distingue alertas y comunicaciones; no demuestra que los informes desclasificados se redactaran después ni que se ocultara información. Reutiliza c-02.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 112,
+        "captionEndSegmentExclusive": 134,
+        "captionStartSec": 257,
+        "captionEndSec": 312,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=257s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s005",
+      "topic": "Caso Roldán: identidad y cargo de Olivares",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El BOE acredita el nombramiento de Olivares en 1994; el Ministerio de Defensa confirma el cargo en la etapa de Robles. No acredita órdenes ilícitas.",
+      "evidence": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-14132",
+      "captionAnchor": {
+        "captionStartSegment": 134,
+        "captionEndSegmentExclusive": 149,
+        "captionStartSec": 309,
+        "captionEndSec": 352,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=309s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s006",
+      "topic": "Caso Roldán: querella por los documentos de Laos",
+      "classification": "alegacion_contestada",
+      "finding": "La hemeroteca de julio de 1995 recoge el rechazo por el Tribunal Supremo de la querella contra Belloch, Robles y Olivares; no se ha leído el auto íntegro. No se atribuye falsificación a Robles como hecho.",
+      "evidence": "https://elpais.com/diario/1995/07/25/espana/806623213_850215.html",
+      "captionAnchor": {
+        "captionStartSegment": 134,
+        "captionEndSegmentExclusive": 149,
+        "captionStartSec": 309,
+        "captionEndSec": 352,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=309s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s007",
+      "topic": "Lugar de entrega de Roldán",
+      "classification": "discrepancia_documental",
+      "finding": "La comparecencia de 7 de marzo de 1995 recoge la entrega en el aeropuerto de Bangkok; los agentes dijeron no poder confirmar estancia en Laos. La localización previa no queda resuelta por este contraste.",
+      "evidence": "https://www.congreso.es/gl/busqueda-de-publicaciones?_publicaciones_id_texto=%28CDC199503070444.CODI.%29&_publicaciones_legislatura=V&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "captionAnchor": {
+        "captionStartSegment": 134,
+        "captionEndSegmentExclusive": 149,
+        "captionStartSec": 309,
+        "captionEndSec": 352,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=309s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s008",
+      "topic": "Contactos personales con Casteleiro",
+      "classification": "relato_no_verificado",
+      "finding": "El invitado recuerda contactos personales y expresa una valoración favorable; no se acredita colaboración actual ni contenido de conversaciones.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 150,
+        "captionEndSegmentExclusive": 156,
+        "captionStartSec": 352,
+        "captionEndSec": 372,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=352s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s009",
+      "topic": "Control parlamentario y comparecencia alegada",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La Ley 11/2002 acredita la función parlamentaria de la comisión. No se han recuperado convocatorias o actas que prueben que se prohibiera comparecer a Casteleiro.",
+      "evidence": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628&p=20210615&tn=1",
+      "captionAnchor": {
+        "captionStartSegment": 156,
+        "captionEndSegmentExclusive": 166,
+        "captionStartSec": 368,
+        "captionEndSec": 398,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=368s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s010",
+      "topic": "Inteligencia militar y coordinación de servicios",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La Orden DEF/710/2020 define las funciones del CIFAS y distingue las competencias del CNI. No permite establecer qué información concreta tenía cada organismo en julio de 2026.",
+      "evidence": "https://www.boe.es/eli/es/o/2020/07/27/def710",
+      "captionAnchor": {
+        "captionStartSegment": 171,
+        "captionEndSegmentExclusive": 178,
+        "captionStartSec": 410,
+        "captionEndSec": 429,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=410s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s011",
+      "topic": "Alegaciones de espionaje y deserción",
+      "classification": "alegacion_no_acreditada",
+      "finding": "El entrevistado infiere una operación organizada a partir de supuestos incidentes; sin expedientes, fechas precisas ni identificación inequívoca no se generan vínculos ilícitos ni se da por hecho el relato.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 189,
+        "captionEndSegmentExclusive": 210,
+        "captionStartSec": 453,
+        "captionEndSec": 506,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=453s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s012",
+      "topic": "Estimación del peso del narcotráfico",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se reutilizan c-10 y c-18, que comparten afirmación. No hay metodología para el 20–30 % del PIB; no se añade como una tercera estimación.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 213,
+        "captionEndSegmentExclusive": 236,
+        "captionStartSec": 512,
+        "captionEndSec": 573,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=512s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s013",
+      "topic": "Puerto citado y volumen de tráfico",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El hablante rectifica Tetuán por Tánger; la identificación del complejo Tánger Med es contextual. El puerto declara 11.106.164 TEU en 2025; no hay prueba de la intención de boicot ni del porcentaje de inspección alegado.",
+      "evidence": "https://www.tangermedport.com/en/tanger-med-port-complex-exceeds-the-11-million-container-mark/",
+      "captionAnchor": {
+        "captionStartSegment": 238,
+        "captionEndSegmentExclusive": 260,
+        "captionStartSec": 577,
+        "captionEndSec": 638,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=577s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s014",
+      "topic": "Alertas y posición del presidente de Ceuta",
+      "classification": "relato_parcialmente_contrastado",
+      "finding": "EFE recoge las declaraciones públicas de Vivas sobre ausencia de aviso directo del CNI y su petición del 27 de julio. No confirma la respuesta privada que el entrevistado atribuye a terceros.",
+      "evidence": "https://efe.com/espana/2026-09-11/vivas-informes-cni-delegacion-gobierno/",
+      "captionAnchor": {
+        "captionStartSegment": 279,
+        "captionEndSegmentExclusive": 306,
+        "captionStartSec": 674,
+        "captionEndSec": 742,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=674s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s015",
+      "topic": "Motivación de la convocatoria electoral",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se reutiliza c-11. El motivo que atribuye Villarejo a los informes secretos es una hipótesis; no se identifica documento que lo pruebe.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 316,
+        "captionEndSegmentExclusive": 331,
+        "captionStartSec": 765,
+        "captionEndSec": 810,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=765s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s016",
+      "topic": "Alegaciones de contratación y patrimonio",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se reutiliza c-06. La transcripción no ofrece identificadores suficientes de expediente de contratación, empresa o resolución; se mantienen pendientes las acusaciones y no se crean vínculos ilícitos.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 333,
+        "captionEndSegmentExclusive": 393,
+        "captionStartSec": 812,
+        "captionEndSec": 961,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=812s",
+        "audioVerified": false
+      }
+    }
   ]
 };
