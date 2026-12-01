@@ -616,3 +616,26 @@ assert(graphHTML.includes('mergePodcastStudy(doc)'),"El registro no ejecuta la f
 assert(graphHTML.includes('study-(?:v\\d+|vf\\d+|f\\d+)-'),"La Telaraña no admite las identidades de hitos documentales y fuentes recientes");
 assert(historyHTML.includes("timeline-v4.js?v="),"No se actualizó la caché del visor");
 console.log("OK: "+feed.items.length+" acontecimientos contrastados, sin duplicados ni alegaciones convertidas en hechos");
+
+// F01: comprobación estructural de inventario y anclajes de subtítulos (no audio).
+{
+ const rawBase=fs.readFileSync("la-telarana/podcast-coronel-villarejo-2026.js","utf8");
+ const rawOverlay=fs.readFileSync("la-telarana/podcast-coronel-villarejo-2026-revision.js","utf8");
+ const f01=JSON.parse(rawBase.split("window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO = ")[1].trim().replace(/;$/,""));
+ const nodeIds=new Set(f01.nodes.map(n=>n.id));
+ assert.equal(nodeIds.size,f01.nodes.length);
+ assert(f01.edges.every(e=>nodeIds.has(e.a)&&nodeIds.has(e.b)));
+ const notes=[...rawOverlay.matchAll(/var additions=(\[[\s\S]*?\]);additions\.forEach/g)].flatMap(m=>JSON.parse(m[1]));
+ assert(notes.every(n=>nodeIds.has(n.id)));
+ const audit=progress.reviewed.find(r=>r.order===1).strictAudit;
+ const claims=notes.filter(x=>x.note.status!=="fuente-externa");
+ const docs=notes.filter(x=>x.note.status==="fuente-externa");
+ assert.equal(claims.length,audit.reviewedClaims);
+ assert.equal(docs.length,audit.documentaryChecks);
+ assert.equal(new Set(docs.map(x=>x.note.source)).size,audit.structuralQA.distinctExternalUrls);
+ assert(claims.every(({note:n})=>Number.isInteger(n.captionSegment)&&n.captionSegment>=0&&n.captionSegment<audit.totalSegments&&n.captionStartSec-n.timeSec===n.playbackLeadSec&&n.playbackLeadSec>=0&&n.playbackLeadSec<=4&&n.captionEndSec>=n.captionStartSec&&n.audioVerified===false));
+ assert(audit.reviewedRanges.every((r,i)=>r[0]===(i?audit.reviewedRanges[i-1][1]:0)&&r[1]>r[0]));
+ assert.equal(audit.reviewedRanges.at(-1)[1],audit.totalSegments);
+ assert(feed.items.filter(e=>e.investigation.sourceOrder===1).every(e=>e.investigation.relatedTelarana.every(id=>nodeIds.has(id))));
+ assert.equal(audit.strictComplete,false,"No declarar cierre integral sin cotejo audiovisual");
+}
