@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "originalSourceId": "9c650705-9fd0-4b9e-88fc-f88112d6d898",
     "notebook": "CULTURA - GEOPOLÍTICA - ESPAÑA",
     "editorialReference": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
-    "reviewStage": "auditoria_secuencial_2100_de_3224_segmentos_audio_pendiente",
+    "reviewStage": "auditoria_secuencial_2450_de_3224_segmentos_audio_pendiente",
     "transcriptAvailable": true,
     "timecodesVerified": false,
     "sourceScope": "Subtítulos automáticos recuperados; revisión secuencial parcial. Contrastes institucionales independientes, sin cotejo audiovisual ni validación de alegaciones personales.",
@@ -19,7 +19,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "transcriptPrivateDocVerifiedDate": "2026-11-11",
     "strictAudit": {
       "totalSegments": 3224,
-      "reviewedSegments": 2100,
+      "reviewedSegments": 2450,
       "reviewedRanges": [
         [
           0,
@@ -44,6 +44,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
         [
           1750,
           2100
+        ],
+        [
+          2100,
+          2450
         ]
       ],
       "audioVerified": false
@@ -1435,6 +1439,258 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombrado ministro de Presidencia, Justicia y Relaciones con las Cortes mediante RD 835/2023."
+        }
+      ]
+    },
+    {
+      "id": "rv145-villarejo",
+      "name": "José Manuel Villarejo",
+      "kind": "Persona",
+      "subtitle": "Excomisario de Policía",
+      "note": "Detenido en noviembre de 2017 en Tándem; libertad provisional acordada el 3 de marzo de 2021, sin que equivalga a absolución.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3633,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Detenido en noviembre de 2017 en Tándem; libertad provisional acordada el 3 de marzo de 2021, sin que equivalga a absolución."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tandem",
+      "name": "Operación Tándem",
+      "kind": "Acontecimiento",
+      "subtitle": "Procedimiento judicial iniciado en 2017",
+      "note": "La detención del excomisario tuvo lugar el 3 de noviembre de 2017.",
+      "source": "https://www.newtral.es/claves-condena-villarejo-tandem/20230724/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.newtral.es/claves-condena-villarejo-tandem/20230724/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): La detención del excomisario tuvo lugar el 3 de noviembre de 2017."
+        }
+      ]
+    },
+    {
+      "id": "rv145-garcia-castellon",
+      "name": "Manuel García-Castellón",
+      "kind": "Persona",
+      "subtitle": "Instructor de Tándem en marzo de 2021",
+      "note": "Acordó la puesta en libertad provisional de Villarejo el 3 de marzo de 2021.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Acordó la puesta en libertad provisional de Villarejo el 3 de marzo de 2021."
+        }
+      ]
+    },
+    {
+      "id": "rv145-audiencia-nacional",
+      "name": "Audiencia Nacional",
+      "kind": "Institución",
+      "subtitle": "Órgano judicial",
+      "note": "Tramitación de la causa Tándem.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Tramitación de la causa Tándem."
+        }
+      ]
+    },
+    {
+      "id": "rv145-fiscalia-anticorrupcion",
+      "name": "Fiscalía Anticorrupción",
+      "kind": "Institución",
+      "subtitle": "Ministerio Fiscal",
+      "note": "Solicitó la libertad provisional de Villarejo en marzo de 2021.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Solicitó la libertad provisional de Villarejo en marzo de 2021."
+        }
+      ]
+    },
+    {
+      "id": "rv145-stampa",
+      "name": "Ignacio Stampa",
+      "kind": "Persona",
+      "subtitle": "Fiscal de la investigación inicial de Tándem",
+      "note": "Su participación inicial en el caso está documentada.",
+      "source": "https://elpais.com/espana/2023-02-21/stampa-primer-fiscal-del-caso-villarejo-no-es-una-leyenda-lo-graba-todo-desde-hace-40-anos.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://elpais.com/espana/2023-02-21/stampa-primer-fiscal-del-caso-villarejo-no-es-una-leyenda-lo-graba-todo-desde-hace-40-anos.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Su participación inicial en el caso está documentada."
+        }
+      ]
+    },
+    {
+      "id": "rv145-podcast-67",
+      "name": "Vaquero Podcast #67",
+      "kind": "Publicación",
+      "subtitle": "Entrevista a José Manuel Villarejo",
+      "note": "La ficha original acredita la entrevista, no la veracidad de todas las afirmaciones.",
+      "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3698,
+          "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): La ficha original acredita la entrevista, no la veracidad de todas las afirmaciones."
+        }
+      ]
+    },
+    {
+      "id": "rv145-podcast-111",
+      "name": "Vaquero Podcast #111",
+      "kind": "Publicación",
+      "subtitle": "Entrevista a Ignacio Stampa",
+      "note": "La ficha original acredita la entrevista.",
+      "source": "https://www.ivoox.com/fiscal-anticorrupcion-destapa-guerra-sucia-del-estado-audios-mp3_rf_172636324_1.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://www.ivoox.com/fiscal-anticorrupcion-destapa-guerra-sucia-del-estado-audios-mp3_rf_172636324_1.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): La ficha original acredita la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-cronica",
+      "name": "La Crónica del Sur",
+      "kind": "Organización",
+      "subtitle": "Periódico de Almería",
+      "note": "Dirigido por Joaquín Abad en el momento de los hechos de 1990 documentados en la STC 34/1996.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4094,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Dirigido por Joaquín Abad en el momento de los hechos de 1990 documentados en la STC 34/1996."
+        }
+      ]
+    },
+    {
+      "id": "rv145-stc-34-1996",
+      "name": "Sentencia 34/1996 del Tribunal Constitucional",
+      "kind": "Documento",
+      "subtitle": "11 de marzo de 1996",
+      "note": "Resuelve el amparo 2314/1992 de Joaquín Abad; lo desestima. Describe condena de instancia de 27 de febrero de 1992 y apelación desestimada el 27 de julio de 1992.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Resuelve el amparo 2314/1992 de Joaquín Abad; lo desestima. Describe condena de instancia de 27 de febrero de 1992 y apelación desestimada el 27 de julio de 1992."
+        }
+      ]
+    },
+    {
+      "id": "rv145-juzgado-almeria",
+      "name": "Juzgado de lo Penal n.º 1 de Almería",
+      "kind": "Institución",
+      "subtitle": "Órgano judicial",
+      "note": "Dictó sentencia condenatoria de Joaquín Abad el 27 de febrero de 1992, según la STC 34/1996.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Dictó sentencia condenatoria de Joaquín Abad el 27 de febrero de 1992, según la STC 34/1996."
+        }
+      ]
+    },
+    {
+      "id": "rv145-audiencia-almeria",
+      "name": "Audiencia Provincial de Almería",
+      "kind": "Institución",
+      "subtitle": "Órgano judicial",
+      "note": "Desestimó la apelación el 27 de julio de 1992.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Desestimó la apelación el 27 de julio de 1992."
         }
       ]
     }
@@ -2845,6 +3101,358 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-23543",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombramiento ministerial de 2023. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-1",
+      "a": "rv145-villarejo",
+      "b": "rv145-tandem",
+      "type": "Detención e investigación judicial",
+      "confidence": "documentado",
+      "note": "Detención e investigación judicial. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.newtral.es/claves-condena-villarejo-tandem/20230724/",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.newtral.es/claves-condena-villarejo-tandem/20230724/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Detención e investigación judicial. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-2",
+      "a": "rv145-garcia-castellon",
+      "b": "rv145-tandem",
+      "type": "Instructor en marzo de 2021",
+      "confidence": "documentado",
+      "note": "Instructor en marzo de 2021. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Instructor en marzo de 2021. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-3",
+      "a": "rv145-audiencia-nacional",
+      "b": "rv145-tandem",
+      "type": "Tramitación judicial",
+      "confidence": "documentado",
+      "note": "Tramitación judicial. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Tramitación judicial. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-4",
+      "a": "rv145-fiscalia-anticorrupcion",
+      "b": "rv145-tandem",
+      "type": "Intervención fiscal",
+      "confidence": "documentado",
+      "note": "Intervención fiscal. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Intervención fiscal. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-5",
+      "a": "rv145-stampa",
+      "b": "rv145-tandem",
+      "type": "Fiscal de la investigación inicial",
+      "confidence": "documentado",
+      "note": "Fiscal de la investigación inicial. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://elpais.com/espana/2023-02-21/stampa-primer-fiscal-del-caso-villarejo-no-es-una-leyenda-lo-graba-todo-desde-hace-40-anos.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://elpais.com/espana/2023-02-21/stampa-primer-fiscal-del-caso-villarejo-no-es-una-leyenda-lo-graba-todo-desde-hace-40-anos.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Fiscal de la investigación inicial. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-6",
+      "a": "rv145-garcia-castellon",
+      "b": "rv145-villarejo",
+      "type": "Libertad provisional acordada el 03/03/2021",
+      "confidence": "documentado",
+      "note": "Libertad provisional acordada el 03/03/2021. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3767,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Libertad provisional acordada el 03/03/2021. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-7",
+      "a": "rv145-fiscalia-anticorrupcion",
+      "b": "rv145-villarejo",
+      "type": "Solicitud de libertad provisional en 2021",
+      "confidence": "documentado",
+      "note": "Solicitud de libertad provisional en 2021. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Solicitud de libertad provisional en 2021. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-8",
+      "a": "rv145-roberto-vaquero",
+      "b": "rv145-podcast-67",
+      "type": "Presentador",
+      "confidence": "documentado",
+      "note": "Presentador. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3698,
+          "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Presentador. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-9",
+      "a": "rv145-villarejo",
+      "b": "rv145-podcast-67",
+      "type": "Invitado",
+      "confidence": "documentado",
+      "note": "Invitado. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3698,
+          "source": "https://www.ivoox.com/villarejo-destapa-toda-verdad-sobre-maduro-zapatero-audios-mp3_rf_161157471_1.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Invitado. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-10",
+      "a": "rv145-roberto-vaquero",
+      "b": "rv145-podcast-111",
+      "type": "Presentador",
+      "confidence": "documentado",
+      "note": "Presentador. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.ivoox.com/fiscal-anticorrupcion-destapa-guerra-sucia-del-estado-audios-mp3_rf_172636324_1.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://www.ivoox.com/fiscal-anticorrupcion-destapa-guerra-sucia-del-estado-audios-mp3_rf_172636324_1.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Presentador. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-11",
+      "a": "rv145-stampa",
+      "b": "rv145-podcast-111",
+      "type": "Invitado",
+      "confidence": "documentado",
+      "note": "Invitado. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.ivoox.com/fiscal-anticorrupcion-destapa-guerra-sucia-del-estado-audios-mp3_rf_172636324_1.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3791,
+          "source": "https://www.ivoox.com/fiscal-anticorrupcion-destapa-guerra-sucia-del-estado-audios-mp3_rf_172636324_1.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Invitado. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-12",
+      "a": "rv145-joaquin-abad",
+      "b": "rv145-cronica",
+      "type": "Dirección periodística documentada",
+      "confidence": "documentado",
+      "note": "Dirección periodística documentada. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4094,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Dirección periodística documentada. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-13",
+      "a": "rv145-joaquin-abad",
+      "b": "rv145-stc-34-1996",
+      "type": "Recurrente en amparo desestimado",
+      "confidence": "documentado",
+      "note": "Recurrente en amparo desestimado. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Recurrente en amparo desestimado. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-14",
+      "a": "rv145-tc",
+      "b": "rv145-stc-34-1996",
+      "type": "Resolución de amparo",
+      "confidence": "documentado",
+      "note": "Resolución de amparo. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Resolución de amparo. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-15",
+      "a": "rv145-juzgado-almeria",
+      "b": "rv145-joaquin-abad",
+      "type": "Sentencia condenatoria de 27/02/1992",
+      "confidence": "documentado",
+      "note": "Sentencia condenatoria de 27/02/1992. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Sentencia condenatoria de 27/02/1992. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo7-edge-16",
+      "a": "rv145-audiencia-almeria",
+      "b": "rv145-joaquin-abad",
+      "type": "Desestimación de apelación de 27/07/1992",
+      "confidence": "documentado",
+      "note": "Desestimación de apelación de 27/07/1992. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 4078,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Desestimación de apelación de 27/07/1992. Hecho histórico documentado; no acredita el conjunto de alegaciones de la entrevista."
         }
       ]
     }
