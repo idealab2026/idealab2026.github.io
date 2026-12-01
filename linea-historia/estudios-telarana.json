@@ -9546,6 +9546,70 @@
         ],
         "methodologicalLimits": "Contraste externo de contexto del tramo textual, no prueba de interpretaciones causales ni de acusaciones del entrevistado."
       }
+    },
+    {
+      "id": "study-f03-botsuana-2012",
+      "y": 2012.295081967213,
+      "t": "Juan Carlos I pide disculpas por su viaje a Botsuana",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "Tras sufrir una fractura accidental durante un viaje privado de caza mayor, Juan Carlos I recibió el alta y pidió disculpas públicas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2012-04-18",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · crónica contemporánea",
+          "url": "https://www.rtve.es/noticias/20120418/rey-pide-perdon-por-su-viaje-siento-mucho-he-equivocado-no-volvera-a-ocurrir/516970.shtml"
+        },
+        "relatedTelarana": [
+          "rv145-juan-carlos-i",
+          "rv145-botsuana-2012"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no establece causalidad entre el viaje y la abdicación ni acredita alegaciones privadas de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-sucesion-2014",
+      "y": 2014.4630136986302,
+      "t": "Abdicación efectiva de Juan Carlos I y proclamación de Felipe VI",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La Ley Orgánica 3/2014 de 18 de junio entró en vigor al publicarse el día 19; Felipe VI prestó juramento y fue proclamado rey ante las Cortes Generales.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2014-06-19",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Casa Real · biografía institucional de Felipe VI",
+          "url": "https://www.casareal.es/ES/FamiliaReal/ReyFelipe/Paginas/biografia.aspx"
+        },
+        "relatedTelarana": [
+          "rv145-juan-carlos-i",
+          "rv145-felipe-vi",
+          "rv145-abdicacion-2014",
+          "rv145-proclamacion-2014"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto; no establece causalidad entre el viaje y la abdicación ni acredita alegaciones privadas de la entrevista."
+      }
     }
   ]
 }
