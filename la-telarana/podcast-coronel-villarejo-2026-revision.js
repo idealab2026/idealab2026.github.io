@@ -7615,3 +7615,703 @@ d.metadata.quality={entities:d.nodes.length,relations:d.edges.length,directDescr
     }
   }
 ];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416]],"reviewedSegments":3416,"textCoverage":82.4,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":3416,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":322,"documentaryChecks":166,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01."};})();
+
+/* F01: tramo 14, segmentos [3416,3690), sin cotejo audiovisual. */
+(function(){var d=window.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO;if(!d||!d.metadata.strictAudit||d.metadata.strictAudit.nextSegment!==3416)return;var additions=[
+  {
+    "id": "cv26-fiscalia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7295,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7295s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han obtenido solicitudes de reunión con fiscales ni constancia de su recepción o respuesta.",
+      "captionSegment": 3417,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-tandem",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7298,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7298s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La cifra de 35 juicios pendientes exige inventario actualizado de piezas, causas y estado procesal; no se ha verificado.",
+      "captionSegment": 3419,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7320,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7320s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El Diario de Sesiones del Congreso de 24-03-2025 recoge actividad policial de 1993 a 2016; El País (05-03-2019) sitúa reingreso en 1994. Pendiente expediente administrativo. No acredita nombramiento como jefe de inteligencia.",
+      "captionSegment": 3429,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7322,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7322s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han consultado registros de asignación de despacho, vehículo, equipo o correo institucional; su ausencia no establecería por sí sola la condición jurídica del funcionario.",
+      "captionSegment": 3430,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7331,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7331s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Crónica de la declaración judicial de 2017 recoge que compatibilizó sociedades y condición policial sin autorización formal de compatibilidad. Exjefes policiales negaron amparo a sus negocios. No se resuelve responsabilidad penal mediante esta entrevista.",
+      "captionSegment": 3435,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_contestado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7351,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7351s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Percepción de campaña mediática; no se aporta análisis cuantitativo ni prueba de coordinación.",
+      "captionSegment": 3443,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion"
+    }
+  },
+  {
+    "id": "cv26-audios-medios",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7374,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7374s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Afirma contactos con editores y directores; no se acreditan todos los encuentros.",
+      "captionSegment": 3454,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-audios-medios",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7378,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7378s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No aporta expedientes de publicidad institucional ni comunicaciones que prueben intercambios indebidos; no se generan conexiones de corrupción.",
+      "captionSegment": 3456,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7393,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7393s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relato de cobertura mediática tras libertad provisional; no se cotejan emisiones ni se publican datos familiares.",
+      "captionSegment": 3463,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-audios-medios",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7414,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7414s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Alusiones coloquiales a periodistas sin identificación inequívoca ni corroboración de encuentros; no se asigna identidad por inferencia.",
+      "captionSegment": 3473,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "transcripcion_ambigua"
+    }
+  },
+  {
+    "id": "cv26-rajoy",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7452,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7452s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Atribuye utilización personal por Rajoy; la tesis de la defensa no es una conclusión judicial.",
+      "captionSegment": 3494,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "opinion_y_alegacion"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7465,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7465s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La defensa sostuvo que la búsqueda patrimonial era legítima y fue desviada; la legalidad concreta de las actuaciones es objeto del juicio, visto para sentencia el 28-07-2026. No se presenta la tesis como hecho probado.",
+      "captionSegment": 3500,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "tesis_de_defensa"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7476,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7476s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La AN ordenó repatriar 50,3 millones de euros correspondientes a varios condenados de Gürtel el 22-02-2021 según RTVE. La orden no prueba la ejecución íntegra ni devolución voluntaria de Bárcenas.",
+      "captionSegment": 3504,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7489,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7489s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita identidad común de testaferros ni las acusaciones sobre terceros; no se añaden aristas de actividad ilícita.",
+      "captionSegment": 3510,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_grave_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-rajoy",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7503,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7503s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No consta orden directa ni comunicación original que acredite la finalidad específica atribuida a Rajoy.",
+      "captionSegment": 3518,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7512,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7512s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El entrevistado niega existencia de determinadas grabaciones; no se ha verificado inventario exhaustivo, y no oírlas no demuestra inexistencia.",
+      "captionSegment": 3522,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7539,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7539s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La defensa de Villarejo sostuvo el 27-07-2026 que Kitchen fue una construcción de Bárcenas y periodistas. Es una tesis litigiosa; no prueba que la operación fuera inventada ni su denominación interna exacta.",
+      "captionSegment": 3532,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-audios-medios",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7546,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7546s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita coordinación de periodistas con Bárcenas en los términos alegados. Nombre transcrito no se identifica inequívocamente.",
+      "captionSegment": 3535,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7561,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7561s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "MI5 documenta a Juan Pujol, GARBO, como agente doble y su papel en el engaño estratégico previo y posterior al desembarco de Normandía. La analogía no acredita la tesis sobre Bárcenas.",
+      "captionSegment": 3541,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7585,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7585s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "El Supremo consideró acreditada la caja B y la capacidad de control de Bárcenas, así como apropiación de fondos. No acredita cada supuesto pago o relato anecdótico de la entrevista.",
+      "captionSegment": 3551,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7603,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7603s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La anécdota sobre cantidades anotadas no se ha contrastado con apuntes originales y peritajes.",
+      "captionSegment": 3560,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "cifra_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7615,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7615s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La fortuna en Suiza alcanzó 48,2 millones; la sentencia acredita diversas vías de enriquecimiento ilícito. No se puede equiparar el total con apropiación de 50 millones del PP.",
+      "captionSegment": 3565,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "inconsistencia_documental"
+    }
+  },
+  {
+    "id": "cv26-pp",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7629,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7629s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La existencia de caja B está acreditada judicialmente. No se confirma la generalización de sobresueldos a todos ni cada entrega concreta.",
+      "captionSegment": 3572,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_parcialmente_contrastado"
+    }
+  },
+  {
+    "id": "cv26-cospedal",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7666,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7666s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "La conversación atribuida a Cospedal y una orden personal de Rajoy no están verificadas. EFE comunicó el 23-11-2026 el rechazo a volver a citarla como investigada en Kitchen.",
+      "captionSegment": 3588,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-rajoy",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7691,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7691s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acreditan los motivos personales, reuniones ni ausencia absoluta de audios que alega; se excluyen alusiones privadas.",
+      "captionSegment": 3598,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-maza",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7718,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7718s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Real Decreto 545/2016 de 25 de noviembre nombró a José Manuel Maza fiscal general; tomó posesión el 29 y falleció el 18-11-2017. Esto no acredita una conversación privada.",
+      "captionSegment": 3611,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "hecho_documentado_contexto"
+    }
+  },
+  {
+    "id": "cv26-maza",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7729,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7729s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se han obtenido actas de Justicia y Opinión ni acreditación de pertenencia común y periodicidad de reuniones.",
+      "captionSegment": 3617,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7748,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7748s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha consultado expediente académico sobre la tesis mencionada; la distinción conceptual no acredita legalidad de actos individuales.",
+      "captionSegment": 3626,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7761,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7761s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Relata conversación atribuida a Maza sobre el director del CNI; no consta grabación, acta o corroboración independiente.",
+      "captionSegment": 3633,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-maza",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7774,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7774s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita titularidad de Escuela Jurídica ni pagos o conversación alegados. No se infiere conflicto de intereses.",
+      "captionSegment": 3640,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-rajoy",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7803,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7803s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "Supuesta reunión de autoridades para actuar contra Villarejo atribuida indirectamente a Maza, sin acta, agenda o testimonio independiente. No se crea arista de coordinación ilícita.",
+      "captionSegment": 3655,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_grave_no_verificada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7822,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7822s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se ha cotejado íntegramente el apunte concreto sobre entrega de información a autoridad judicial. No prueba naturaleza oficial ni legalidad de todas las actividades.",
+      "captionSegment": 3664,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "relato_no_verificado"
+    }
+  },
+  {
+    "id": "cv26-sanz-roldan",
+    "note": {
+      "episodeId": "coronel-villarejo-2026-08-03",
+      "title": "F01 · auditoría secuencial de subtítulos · tramo 14",
+      "timeSec": 7857,
+      "source": "https://www.youtube.com/watch?v=cmQVMU80ggk&t=7857s",
+      "status": "transcripcion_automatica_sin_cotejo_audio",
+      "text": "No se acredita plan de destrucción personal o apropiación de archivos por autoridades. Las actuaciones judiciales conocidas no prueban motivación de represalia.",
+      "captionSegment": 3680,
+      "captionTimeVerified": true,
+      "minuteVerified": false,
+      "audioVerified": false,
+      "claimClassification": "alegacion_no_acreditada"
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Congreso · Diario de Sesiones CI 32, 24-03-2025",
+      "timeSec": null,
+      "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "status": "fuente-externa",
+      "text": "El testimonio parlamentario sitúa actividad de 1993 a 2016.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · trayectoria policial, 05-03-2019",
+      "timeSec": null,
+      "source": "https://elpais.com/politica/2019/03/05/actualidad/1551800770_639204.html",
+      "status": "fuente-externa",
+      "text": "Sitúa el reingreso en 1994, discrepancia respecto de otras fuentes.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · declaración judicial, 05-12-2018",
+      "timeSec": null,
+      "source": "https://elpais.com/politica/2018/12/05/actualidad/1544031119_134832.html",
+      "status": "fuente-externa",
+      "text": "Crónica de declaración de 2017: sociedades y actividad policial sin compatibilidad formal; versión del propio interesado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-policia",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Público · testimonios de exdirectores adjuntos operativos",
+      "timeSec": null,
+      "source": "https://www.publico.es/politica/exjefes-policia-niegan-hubiera-amparo-policial-negocios-villarejo-linares-diaz-pintado-pino-desmarcan.html",
+      "status": "fuente-externa",
+      "text": "Declaraciones de exDAO niegan amparo a los negocios.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · cierre de juicio 28-07-2026",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2026-07-28/acaba-el-juicio-de-kitchen-tras-mas-de-tres-meses-de-sesiones.html",
+      "status": "fuente-externa",
+      "text": "Cierre de vista oral y tesis de defensa sobre origen de Kitchen.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · resolución Gürtel, 14-10-2020",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
+      "status": "fuente-externa",
+      "text": "Caja B acreditada, apropiación de fondos y otras vías de enriquecimiento ilícito. Hito ya registrado.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · datos bancarios suizos, 24-10-2016",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20161024/suiza-rechaza-recurso-barcenas-permite-tribunal-guertel-utilizar-datos-bancarios/1430960.shtml",
+      "status": "fuente-externa",
+      "text": "Fortuna de 48,2 millones, sin identificar todo el saldo con apropiación de fondos del PP.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-barcenas",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "RTVE · orden de repatriación 22-02-2021",
+      "timeSec": null,
+      "source": "https://www.rtve.es/noticias/20210222/audiencia-nacional-ordena-repatriar-unos-50-millones-euros-barcenas-correa-suiza/2078126.shtml",
+      "status": "fuente-externa",
+      "text": "Orden de repatriar 50,3 millones de varios condenados; no prueba ejecución íntegra.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-villarejo",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "MI5 · Agent GARBO",
+      "timeSec": null,
+      "source": "https://www.mi5.gov.uk/history/world-war-ii/agent-garbo",
+      "status": "fuente-externa",
+      "text": "Documenta identidad y papel histórico de Juan Pujol, no analogía con Bárcenas.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-maza",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "BOE · RD 545/2016",
+      "timeSec": null,
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2016-11134",
+      "status": "fuente-externa",
+      "text": "Nombramiento de Maza el 25-11-2016.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-maza",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Fiscalía · biografía institucional de Maza",
+      "timeSec": null,
+      "source": "https://www.fiscal.es/w/fge-josemanuel-maza?delta=5&p_l_back_url=%2Fes%2Fbusqueda%3Fdelta%3D20%26start%3D141&p_l_back_url_title=B%C3%BAsqueda&start=188",
+      "status": "fuente-externa",
+      "text": "Toma de posesión el 29-11-2016 y fallecimiento el 18-11-2017.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cospedal",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "EFE · rechazo de nueva imputación 23-11-2026",
+      "timeSec": null,
+      "source": "https://efe.com/espana/2026-11-23/dolores-cospedal-imputada-caso-kitchen-audios-villarejo/",
+      "status": "fuente-externa",
+      "text": "Rechazo a citar como investigada, causa enjuiciada y pendiente de sentencia; noticia posterior al episodio.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-cospedal",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "El País · decisión de la Audiencia Nacional 23-11-2026",
+      "timeSec": null,
+      "source": "https://elpais.com/espana/2026-11-23/la-audiencia-nacional-rechaza-volver-a-imputar-a-cospedal-por-el-caso-kitchen.html",
+      "status": "fuente-externa",
+      "text": "Corrobora decisión procesal; no prejuzga otros procedimientos.",
+      "audioVerified": false
+    }
+  },
+  {
+    "id": "cv26-kitchen",
+    "note": {
+      "episodeId": "f01-audit-external",
+      "title": "Cadena SER · estado procesal 23-11-2026",
+      "timeSec": null,
+      "source": "https://cadenaser.com/nacional/2026/11/23/el-ritmo-desigual-de-la-justicia-en-campana-electoral-cadena-ser/",
+      "status": "fuente-externa",
+      "text": "Kitchen pendiente de sentencia según información publicada en esa fecha.",
+      "audioVerified": false
+    }
+  }
+];additions.forEach(function(a){var n=d.nodes.find(function(n){return n.id===a.id});if(n){n.podcastNotes=n.podcastNotes||[];n.podcastNotes.push(a.note)}});d.metadata.strictAudit={"version":1,"method":"auditoria_secuencial_segmentos_extraccion_y_contraste","sha256":"1f0de3606d110194f55d17d86ed4bdc06d0078272f76969f3c2c63b4d3543014","hashBasis":"texto_UTF8_devuelto_por_Drive","totalSegments":4146,"reviewedRanges":[[0,221],[221,426],[426,676],[676,950],[950,1224],[1224,1498],[1498,1772],[1772,2046],[2046,2320],[2320,2594],[2594,2868],[2868,3142],[3142,3416],[3416,3690]],"reviewedSegments":3690,"textCoverage":89,"lastReviewed":"2026-12-01","segmentIndex":"zero_based_half_open","nextSegment":3690,"audioVerified":false,"fullEditorialQA":false,"strictComplete":false,"legacyEditorialClosure":true,"legacyEditorialPercent":85,"reviewedClaims":355,"documentaryChecks":180,"unresolved":"Pendientes audio, actas periciales, documentación procesal individual y comprobación de alegaciones; no se dan por hechos probados. Tramo 2: identidad de San Román, denuncia de 2025, inventario de piezas/juicios, origen técnico de audios y alegaciones de mediación o irregularidad sin acreditación. Tramo 3: colaboración individual con CESID, correos y actas, motivaciones atribuidas a Sanz Roldán, personación de Podemos, supuesta coincidencia patrimonial Pujol/monarquía, identidad de contactos y programa televisivo, cita de Séneca. No corroborados. Tramo 4: expediente profesional y excedencia, cronología del retorno y pacto con Corcuera, colaboraciones de inteligencia, motivaciones de adscripción, presuntos pagos en Letonia/Lituania y supuesto préstamo Pujol-Santander/PRISA. No corroborados. Tramo 5: nota original de 2014, libro íntegro, supuesta reunión de Ferraz, expedientes y autorizaciones de las grabaciones, acusaciones graves no corroboradas, autos completos de mayo y junio de 2024. Se omiten detalles íntimos e identificaciones especulativas. Tramo 6: estadística policial, expediente profesional (1983/1993), informe UDEF y su fecha, financiación y donantes de primarias, supuesta intervención de Rajoy/Rubalcaba, informes técnicos Castor, atribución KGB y alegaciones personales no corroboradas. No se infieren vínculos ilícitos. Tramo 7: citas atribuidas a Proudhon, Bakunin y Guerra; carta de noviembre de 2017; autoría y motivación de denuncia inicial; expedientes de custodia, hospitalización y comunicaciones; supuesto chantaje a De Egea, libro no identificado, origen de filtraciones y resolución final del recurso pieza 19. Sin cotejo audiovisual ni prueba de acusaciones graves. Tramo 8: medidas penitenciarias y autos de intervención, expediente original de pieza 28, contrato del detective, carta y supuesta rectificación del tercero, justificantes de fondos reservados, grabaciones y su cadena de custodia; resolución sobre motivación de incoación no localizada. Texto del auto de Kitchen recuperado, CSV y captura pendientes. Tramo 9: inventario y origen de Jano/Control de Togas, autoría y libros atribuidos, expediente profesional, medidas de seguimiento desde 2000, volumen individual de archivos, porcentajes atribuidos a Weiner, supuestos sobornos, hipótesis CIA y relato personal sobre 23-F. No se convierten en hechos ni relaciones de control; se excluyen detalles operativos de violencia. Tramo 10: encuentro con Carrillo, inventario de documentos destruidos del 23-F, informe mencionado y expediente profesional, supuestas represalias, clasificación de notas, informes Yak-42 y facturas, libro citado y acusaciones de implicación extranjera en 11-M. No se dan por hechos probados ni se incluyen detalles operativos. Tramo 11: acusaciones 11-M sin respaldo documental, inventarios y peritajes, duración y firmeza de procesos individuales, artículo Cembrero no identificado, audio del episodio 121, datos de HSI y supuestas entregas de información y plan de detención; comparación histórica Francia/Marruecos pendiente. Sin inferencias causales ni detalles operativos. Tramo 12: supuesto papel organizador de EEUU en Marcha Verde, evolución de influencia y oficinas CNI, acusaciones de chantaje, informe de diligencias, vector y autoría judicial Pegasus, identificación del mando militar, supuestos fines ocultos de Sacyr y motivaciones personales. CNMV: texto del PDF leído, captura fallida. No se infieren conexiones ilícitas. Tramo 13: motivaciones de EEUU, información perdida en Irak, conversaciones Carvajal, origen de documentación y presiones alegadas, informes y pagos a terceros no verificados, referencia ambigua a Roldán, cita Borges y discrepancia de crónicas sobre última palabra de otros acusados. No duplicar archivo Podemos F08, declaración de culpabilidad Carvajal F08 ni cierre Kitchen F01. Tramo 14: cifra de juicios pendientes, expediente de reingreso y adscripción, presuntas irregularidades publicitarias, origen de fondos de Bárcenas, inventario de audios, presuntas órdenes y conversaciones privadas atribuidas a Maza y autoridades. Se distingue actualización procesal posterior al episodio."};})();
