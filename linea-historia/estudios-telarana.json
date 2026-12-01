@@ -1812,9 +1812,19 @@
           "url": "https://elpais.com/espana/2023-07-25/la-audiencia-encaja-la-primera-pieza-del-puzle-sobre-el-presunto-grupo-criminal-de-villarejo.html"
         },
         "relatedTelarana": [
-          "cv26-villarejo"
+          "cv26-villarejo",
+          "rv145-villarejo",
+          "rv145-tandem"
         ],
-        "methodologicalLimits": "Referencia periodística independiente sobre la fecha de detención, no prueba indiscriminada de alegaciones relacionadas."
+        "methodologicalLimits": "Referencia periodística independiente sobre la fecha de detención, no prueba indiscriminada de alegaciones relacionadas.",
+        "additionalSourceReferences": [
+          {
+            "sourceOrder": 3,
+            "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+            "captionRange": "01:00:33–01:04:13",
+            "status": "contexto_documentado_sin_cotejo_de_audio"
+          }
+        ]
       }
     },
     {
@@ -7051,9 +7061,19 @@
         "relatedTelarana": [
           "cv26-villarejo",
           "cv26-fiscalia",
-          "cv26-tandem"
+          "cv26-tandem",
+          "rv145-villarejo",
+          "rv145-tandem"
         ],
-        "methodologicalLimits": "Se documenta el cambio de situación cautelar en esa fecha. La libertad provisional no supone absolución, archivo del procedimiento ni pronunciamiento definitivo sobre los hechos investigados."
+        "methodologicalLimits": "Se documenta el cambio de situación cautelar en esa fecha. La libertad provisional no supone absolución, archivo del procedimiento ni pronunciamiento definitivo sobre los hechos investigados.",
+        "additionalSourceReferences": [
+          {
+            "sourceOrder": 3,
+            "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+            "captionRange": "01:00:33–01:04:13",
+            "status": "contexto_documentado_sin_cotejo_de_audio"
+          }
+        ]
       }
     },
     {
@@ -9903,6 +9923,103 @@
           "rv145-gobierno"
         ],
         "methodologicalLimits": "Contraste externo de contexto; no acredita motivaciones privadas ni hipótesis causales de la entrevista."
+      }
+    },
+    {
+      "id": "study-f03-abad-condena-1992",
+      "y": 1992.155737704918,
+      "t": "Sentencia condenatoria de Joaquín Abad por revelación de secretos",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "El Juzgado de lo Penal n.º 1 de Almería dictó la sentencia condenatoria por descubrimiento y revelación de secretos en relación con conversaciones privadas publicadas en La Crónica del Sur. La resolución se recoge en la posterior STC 34/1996.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1992-02-27",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · STC 34/1996",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575"
+        },
+        "relatedTelarana": [
+          "rv145-joaquin-abad",
+          "rv145-juzgado-almeria",
+          "rv145-cronica",
+          "rv145-stc-34-1996"
+        ],
+        "methodologicalLimits": "Se documenta el procedimiento histórico concreto, no la veracidad general de las declaraciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f03-abad-apelacion-1992",
+      "y": 1992.568306010929,
+      "t": "Desestimación de la apelación de Joaquín Abad",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "La Audiencia Provincial de Almería desestimó el recurso contra la condena, según los antecedentes de la STC 34/1996.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1992-07-27",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · STC 34/1996",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575"
+        },
+        "relatedTelarana": [
+          "rv145-joaquin-abad",
+          "rv145-audiencia-almeria",
+          "rv145-stc-34-1996"
+        ],
+        "methodologicalLimits": "Se documenta el procedimiento histórico concreto, no la veracidad general de las declaraciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f03-abad-amparo-1996",
+      "y": 1996.191256830601,
+      "t": "El Tribunal Constitucional desestima el amparo de Joaquín Abad",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contraste documental",
+      "d": "La STC 34/1996 resolvió el recurso 2314/1992 relativo a la condena por descubrimiento y revelación de secretos, sin apreciar las vulneraciones constitucionales alegadas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "1996-03-11",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · STC 34/1996",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575"
+        },
+        "relatedTelarana": [
+          "rv145-joaquin-abad",
+          "rv145-tc",
+          "rv145-stc-34-1996"
+        ],
+        "methodologicalLimits": "Se documenta el procedimiento histórico concreto, no la veracidad general de las declaraciones del entrevistado."
       }
     }
   ]
