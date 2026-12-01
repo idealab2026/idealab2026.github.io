@@ -7494,6 +7494,316 @@
         ],
         "methodologicalLimits": "Es otra declaración del mismo testigo, no una fuente independiente sobre los hechos que afirma."
       }
+    },
+    {
+      "id": "study-f01-calderon-cesid-1996",
+      "y": 1996.3934426229507,
+      "t": "Nombramiento de Javier Calderón como director del CESID",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RD 1202/1996 formalizó el nombramiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "1996-05-24",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 1202/1996",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-11892"
+        },
+        "relatedTelarana": [
+          "cv26-calderon",
+          "cv26-cesid"
+        ],
+        "methodologicalLimits": "Fecha del decreto; no acredita finalidad de encubrimiento ni responsabilidad en hechos anteriores."
+      }
+    },
+    {
+      "id": "study-f01-calderon-cese-2001",
+      "y": 2001.490410958904,
+      "t": "Cese de Javier Calderón como director del CESID",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RD 754/2001 formalizó el cese.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2001-06-29",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 754/2001",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2001-12636"
+        },
+        "relatedTelarana": [
+          "cv26-calderon",
+          "cv26-cesid"
+        ],
+        "methodologicalLimits": "Fecha del decreto; no permite inferir las motivaciones no expresadas en la disposición."
+      }
+    },
+    {
+      "id": "study-f01-perejil-acuerdo-2002",
+      "y": 2002.5479452054794,
+      "t": "Acuerdo hispano-marroquí sobre Perejil con mediación estadounidense",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "España y Marruecos alcanzaron un entendimiento para recuperar la situación anterior a la crisis.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2002-07-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · acuerdo Perejil 20-07-2002",
+          "url": "https://elpais.com/elpais/2002/07/20/actualidad/1027153017_850215.html"
+        },
+        "relatedTelarana": [
+          "cv26-aznar",
+          "cv26-bush"
+        ],
+        "methodologicalLimits": "Crónica contemporánea; no acredita ninguna conexión causal con los atentados del 11-M."
+      }
+    },
+    {
+      "id": "study-f01-yak-accidente-2003",
+      "y": 2003.3972602739725,
+      "t": "Accidente del Yak-42 en Turquía",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El siniestro dio lugar a procedimientos judiciales y reclamaciones de responsabilidad patrimonial.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2003-05-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Consejo de Estado · dictamen 481/2016",
+          "url": "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481"
+        },
+        "relatedTelarana": [
+          "cv26-yak",
+          "cv26-defensa"
+        ],
+        "methodologicalLimits": "Fecha del accidente recogida en dictamen oficial posterior; no demuestra desvíos ilícitos de fondos."
+      }
+    },
+    {
+      "id": "study-f01-saiz-cni-2004",
+      "y": 2004.2978142076502,
+      "t": "Nombramiento de Alberto Saiz como director del CNI",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RD 607/2004 formalizó el nombramiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2004-04-19",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 607/2004",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-7004"
+        },
+        "relatedTelarana": [
+          "cv26-saiz",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "Fecha del decreto; el nombramiento no prueba vínculos de dependencia personal ilícita."
+      }
+    },
+    {
+      "id": "study-f01-sanz-roldan-jemad-2004",
+      "y": 2004.48087431694,
+      "t": "Nombramiento de Félix Sanz Roldán como JEMAD",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El RD 1559/2004 formalizó el nombramiento.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2004-06-25",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · RD 1559/2004",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-12021"
+        },
+        "relatedTelarana": [
+          "cv26-sanz-roldan",
+          "cv26-defensa"
+        ],
+        "methodologicalLimits": "Fecha del decreto; no prueba las alegaciones sobre custodia de documentación o patrimonio."
+      }
+    },
+    {
+      "id": "study-f01-bono-yak-senado-2005",
+      "y": 2005.9698630136986,
+      "t": "Comparecencia de José Bono sobre el Yak-42 en el Senado",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El ministro expuso datos sobre la contratación y los sucesivos intermediarios.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2005-12-21",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Senado · Comisión de Defensa 21-12-2005",
+          "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=SEC200512210260.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "cv26-bono",
+          "cv26-yak"
+        ],
+        "methodologicalLimits": "El acta documenta las declaraciones; las cifras deben distinguir contratación, abonos y responsabilidad."
+      }
+    },
+    {
+      "id": "study-f01-11m-supremo-2008",
+      "y": 2008.5409836065573,
+      "t": "Resolución del Tribunal Supremo sobre los atentados del 11-M",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Tribunal Supremo resolvió los recursos contra la sentencia de la Audiencia Nacional.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2008-07-17",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · resolución del Supremo 17-07-2008",
+          "url": "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml"
+        },
+        "relatedTelarana": [
+          "cv26-11m-atentado"
+        ],
+        "methodologicalLimits": "Crónica contemporánea y revisión de RTVE; no se ha consultado la sentencia íntegra en este tramo."
+      }
+    },
+    {
+      "id": "study-f01-yak-dictamen-2016",
+      "y": 2016.8005464480875,
+      "t": "Dictamen del Consejo de Estado sobre responsabilidad patrimonial por el Yak-42",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El dictamen 481/2016 aprecia responsabilidad patrimonial y deficiencias de supervisión.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2016-10-20",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Consejo de Estado · dictamen 481/2016",
+          "url": "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481"
+        },
+        "relatedTelarana": [
+          "cv26-yak",
+          "cv26-defensa"
+        ],
+        "methodologicalLimits": "Responsabilidad patrimonial distinta de responsabilidad penal; no acredita apropiación personal de fondos."
+      }
+    },
+    {
+      "id": "study-f01-23f-desclasificacion-2026",
+      "y": 2026.1479452054793,
+      "t": "Acuerdo de desclasificación de documentación del 23-F",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F01 · contexto documental",
+      "d": "El Consejo de Ministros aprobó desclasificar documentación relativa al intento de golpe de Estado.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 1,
+        "sourceTitle": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "sourceUrl": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+        "status": "hecho_documentado",
+        "date": "2026-02-24",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Moncloa · Consejo de Ministros 24-02-2026",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/240226-rueda-prensa-ministros.aspx"
+        },
+        "relatedTelarana": [
+          "cv26-golpe-23f",
+          "cv26-cesid",
+          "cv26-cni"
+        ],
+        "methodologicalLimits": "La documentación se publicó el 25 de febrero; no prueba conservación o destrucción de la totalidad del archivo."
+      }
     }
   ]
 }
