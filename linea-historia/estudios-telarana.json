@@ -9420,6 +9420,132 @@
         ],
         "methodologicalLimits": "Fecha de la ley, publicada el 25 de noviembre; su aplicación a un contrato concreto requiere documentación propia del caso."
       }
+    },
+    {
+      "id": "study-f03-nueva-izquierda-2001",
+      "y": 2001.2438356164384,
+      "t": "Nueva Izquierda aprueba su integración en el PSOE",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "El II Congreso Federal de Nueva Izquierda aprobó su integración orgánica en el PSOE por 272 votos a favor, 122 en contra y 11 abstenciones.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2001-03-31",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Servimedia · crónica contemporánea",
+          "url": "https://www.servimedia.es/noticias/ni-nueva-izquierda-aprueba-integracion-soe-una-importante-contestacion/1411106399"
+        },
+        "relatedTelarana": [
+          "rv145-nueva-izquierda",
+          "rv145-almeida",
+          "rv145-lopez-garrido",
+          "rv145-psoe"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto del tramo textual, no prueba de interpretaciones causales ni de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f03-memoria-2007",
+      "y": 2007.9835616438356,
+      "t": "Ley 52/2007 de Memoria Histórica",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "Ley de reconocimiento y ampliación de derechos y medidas a favor de quienes padecieron persecución o violencia durante la Guerra Civil y la dictadura.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2007-12-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 52/2007",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2007-22296&lang=es"
+        },
+        "relatedTelarana": [
+          "rv145-ley-52-2007"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto del tramo textual, no prueba de interpretaciones causales ni de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f03-memoria-2022",
+      "y": 2022.7972602739726,
+      "t": "Ley 20/2022 de Memoria Democrática",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "La Ley 20/2022 establece un nuevo marco de memoria democrática y deroga la Ley 52/2007.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2022-10-19",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 20/2022",
+          "url": "https://www.boe.es/eli/es/l/2022/10/19/20/con"
+        },
+        "relatedTelarana": [
+          "rv145-ley-20-2022",
+          "rv145-ley-52-2007"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto del tramo textual, no prueba de interpretaciones causales ni de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-f03-madrid-2021",
+      "y": 2021.33698630137,
+      "t": "Elecciones autonómicas de Madrid de 2021",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F03 · contexto documental",
+      "d": "Unidas Podemos, con Pablo Iglesias como candidato, obtuvo diez escaños en la Asamblea de Madrid.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 3,
+        "sourceTitle": "Vaquero Podcast #145 · Joaquín Abad",
+        "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
+        "status": "hecho_documentado",
+        "date": "2021-05-04",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · resultados electorales",
+          "url": "https://resultados-elecciones.rtve.es/autonomicas/mayo-2021/comunidad-de-madrid/"
+        },
+        "relatedTelarana": [
+          "rv145-elecciones-madrid-2021",
+          "rv145-iglesias",
+          "rv145-unidas-podemos"
+        ],
+        "methodologicalLimits": "Contraste externo de contexto del tramo textual, no prueba de interpretaciones causales ni de acusaciones del entrevistado."
+      }
     }
   ]
 }
