@@ -12,6 +12,7 @@ DATASETS = {
     'telarana.sources.public': ('telarana/sources/', 'array'),
     'spain.population.public': ('spain/population/', 'records'),
     'spain.prices.base2021.public': ('spain/prices-base2021/', 'records'),
+    'spain.wages.epa2024.capture': ('spain/wages-epa2024/', 'records'),
     'spain.public-finance.2024': ('spain/public-finance-2024/', 'finance'),
     'biblioteca.infographics.index': ('biblioteca/infographics/', 'images'),
     'biblioteca.catalog.metadata': ('biblioteca/catalog-metadata/', 'books'),
@@ -98,7 +99,19 @@ class HubCatalog:
                         raise HubInvalid('Invalid snapshot path')
                     snapshot_raw = await self.fetch(path + manifest['snapshot'])
                     manifest, rows = verify(dataset_id, manifest_raw, snapshot_raw)
+                    context = None
+                    if dataset_id == 'spain.wages.epa2024.capture':
+                        document = _json(snapshot_raw)
+                        published = document.get('primary_snapshot_published_on')
+                        available = document.get('historical_availability')
+                        note = document.get('temporal_note')
+                        if ('historical_availability' not in document or published != '2025-11-14' or available is not None or
+                            not isinstance(note, str) or not 1 <= len(note) <= 500):
+                            raise HubInvalid('Invalid temporal context')
+                        context = {'primary_snapshot_published_on': published,
+                                   'historical_availability': available, 'temporal_note': note}
                     entry = {'manifest': manifest, 'rows': rows, 'clock': time.monotonic(),
+                             'capture_context': context,
                              'verified_at': datetime.now(timezone.utc).isoformat()}
                     self.cache[dataset_id] = entry
                 except (HubInvalid, ValueError, TypeError, UnicodeError, AttributeError) as exc:
@@ -114,5 +127,6 @@ class HubCatalog:
                     'items': rows[offset:offset+limit], 'sha256': manifest['sha256'],
                     'canonical_source': manifest.get('canonical_source'),
                     'scope': manifest.get('scope'), 'quality': manifest.get('quality'),
+                    'capture_context': entry.get('capture_context'),
                     'source_retrieved_at': manifest.get('retrieved_at'),
                     'verified_at': entry['verified_at'], 'stale': stale}
