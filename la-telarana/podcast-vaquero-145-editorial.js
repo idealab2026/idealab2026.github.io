@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "originalSourceId": "9c650705-9fd0-4b9e-88fc-f88112d6d898",
     "notebook": "CULTURA - GEOPOLÍTICA - ESPAÑA",
     "editorialReference": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
-    "reviewStage": "auditoria_secuencial_1400_de_3224_segmentos_audio_pendiente",
+    "reviewStage": "auditoria_secuencial_1750_de_3224_segmentos_audio_pendiente",
     "transcriptAvailable": true,
     "timecodesVerified": false,
     "sourceScope": "Subtítulos automáticos recuperados; revisión secuencial parcial. Contrastes institucionales independientes, sin cotejo audiovisual ni validación de alegaciones personales.",
@@ -19,7 +19,7 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
     "transcriptPrivateDocVerifiedDate": "2026-11-11",
     "strictAudit": {
       "totalSegments": 3224,
-      "reviewedSegments": 1400,
+      "reviewedSegments": 1750,
       "reviewedRanges": [
         [
           0,
@@ -36,6 +36,10 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
         [
           1050,
           1400
+        ],
+        [
+          1400,
+          1750
         ]
       ],
       "audioVerified": false
@@ -652,6 +656,405 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El artículo 97 de la Constitución atribuye al Gobierno la dirección de la defensa del Estado."
         }
       ]
+    },
+    {
+      "id": "rv145-letizia",
+      "name": "Letizia Ortiz Rocasolano",
+      "kind": "Persona",
+      "subtitle": "Periodista y reina de España",
+      "note": "Su biografía oficial documenta su trayectoria periodística y matrimonio con Felipe de Borbón.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Su biografía oficial documenta su trayectoria periodística y matrimonio con Felipe de Borbón."
+        }
+      ]
+    },
+    {
+      "id": "rv145-efe",
+      "name": "Agencia EFE",
+      "kind": "Organización",
+      "subtitle": "Agencia de noticias",
+      "note": "Letizia trabajó en edición internacional durante su último año de carrera.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Letizia trabajó en edición internacional durante su último año de carrera."
+        }
+      ]
+    },
+    {
+      "id": "rv145-cnn-plus",
+      "name": "CNN+",
+      "kind": "Organización",
+      "subtitle": "Canal informativo",
+      "note": "Contrató a Letizia como reportera, redactora y presentadora.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Contrató a Letizia como reportera, redactora y presentadora."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tve",
+      "name": "Televisión Española",
+      "kind": "Organización",
+      "subtitle": "Televisión pública",
+      "note": "Letizia presentó informativos y trabajó como enviada especial.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Letizia presentó informativos y trabajó como enviada especial."
+        }
+      ]
+    },
+    {
+      "id": "rv145-boda-2004",
+      "name": "Boda de Felipe y Letizia (2004)",
+      "kind": "Acontecimiento",
+      "subtitle": "22 de mayo de 2004",
+      "note": "Ceremonia religiosa en la catedral de la Almudena de Madrid.",
+      "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2494,
+          "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Ceremonia religiosa en la catedral de la Almudena de Madrid."
+        }
+      ]
+    },
+    {
+      "id": "rv145-congreso-psoe-2000",
+      "name": "XXXV Congreso Federal del PSOE (2000)",
+      "kind": "Acontecimiento",
+      "subtitle": "Madrid, julio de 2000",
+      "note": "El 22 de julio Zapatero obtuvo 414 votos, Bono 405, Matilde Fernández 109 y Rosa Díez 65.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El 22 de julio Zapatero obtuvo 414 votos, Bono 405, Matilde Fernández 109 y Rosa Díez 65."
+        }
+      ]
+    },
+    {
+      "id": "rv145-zapatero",
+      "name": "José Luis Rodríguez Zapatero",
+      "kind": "Persona",
+      "subtitle": "Elegido secretario general del PSOE en 2000",
+      "note": "Obtuvo 414 votos en el XXXV Congreso Federal.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2928,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Obtuvo 414 votos en el XXXV Congreso Federal."
+        }
+      ]
+    },
+    {
+      "id": "rv145-bono",
+      "name": "José Bono",
+      "kind": "Persona",
+      "subtitle": "Candidato a secretario general del PSOE en 2000",
+      "note": "Obtuvo 405 votos; no se acredita la explicación causal del entrevistado.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Obtuvo 405 votos; no se acredita la explicación causal del entrevistado."
+        }
+      ]
+    },
+    {
+      "id": "rv145-matilde",
+      "name": "Matilde Fernández",
+      "kind": "Persona",
+      "subtitle": "Candidata a secretaria general del PSOE en 2000",
+      "note": "Obtuvo 109 votos.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Obtuvo 109 votos."
+        }
+      ]
+    },
+    {
+      "id": "rv145-rosa-diez",
+      "name": "Rosa Díez",
+      "kind": "Persona",
+      "subtitle": "Candidata a secretaria general del PSOE en 2000",
+      "note": "Obtuvo 65 votos.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Obtuvo 65 votos."
+        }
+      ]
+    },
+    {
+      "id": "rv145-cni",
+      "name": "Centro Nacional de Inteligencia (CNI)",
+      "kind": "Institución",
+      "subtitle": "Servicio de inteligencia español",
+      "note": "Sometido a los controles previstos en la Ley 11/2002 y la LO 2/2002.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2620,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Sometido a los controles previstos en la Ley 11/2002 y la LO 2/2002."
+        }
+      ]
+    },
+    {
+      "id": "rv145-ley-11-2002",
+      "name": "Ley 11/2002 reguladora del CNI",
+      "kind": "Documento",
+      "subtitle": "6 de mayo de 2002",
+      "note": "Regula el centro y contempla control parlamentario y judicial.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2620,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Regula el centro y contempla control parlamentario y judicial."
+        }
+      ]
+    },
+    {
+      "id": "rv145-lo-2-2002",
+      "name": "Ley Orgánica 2/2002 de control judicial previo del CNI",
+      "kind": "Documento",
+      "subtitle": "6 de mayo de 2002",
+      "note": "Regula el control judicial previo en actividades que afectan a determinados derechos fundamentales.",
+      "source": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2620,
+          "source": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Regula el control judicial previo en actividades que afectan a determinados derechos fundamentales."
+        }
+      ]
+    },
+    {
+      "id": "rv145-gal",
+      "name": "GAL",
+      "kind": "Organización",
+      "subtitle": "Grupos Antiterroristas de Liberación",
+      "note": "El caso Marey fue objeto de condenas judiciales; no demuestra la motivación del voto de delegados en 2000.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El caso Marey fue objeto de condenas judiciales; no demuestra la motivación del voto de delegados en 2000."
+        }
+      ]
+    },
+    {
+      "id": "rv145-caso-marey",
+      "name": "Caso Marey",
+      "kind": "Acontecimiento",
+      "subtitle": "Proceso judicial resuelto en 1998",
+      "note": "El Tribunal Supremo condenó a Barrionuevo y Vera por detención ilegal y malversación en el caso.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): El Tribunal Supremo condenó a Barrionuevo y Vera por detención ilegal y malversación en el caso."
+        }
+      ]
+    },
+    {
+      "id": "rv145-barrionuevo",
+      "name": "José Barrionuevo",
+      "kind": "Persona",
+      "subtitle": "Exministro del Interior",
+      "note": "Condenado por el caso Marey en 1998.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condenado por el caso Marey en 1998."
+        }
+      ]
+    },
+    {
+      "id": "rv145-vera",
+      "name": "Rafael Vera",
+      "kind": "Persona",
+      "subtitle": "Exresponsable de Seguridad del Estado",
+      "note": "Condenado por el caso Marey en 1998.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condenado por el caso Marey en 1998."
+        }
+      ]
+    },
+    {
+      "id": "rv145-conde-pumpido",
+      "name": "Cándido Conde-Pumpido",
+      "kind": "Persona",
+      "subtitle": "Presidente del Tribunal Constitucional nombrado en 2023",
+      "note": "Nombrado por Real Decreto 10/2023, de 11 de enero. El nombramiento no prueba control partidista.",
+      "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3010,
+          "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombrado por Real Decreto 10/2023, de 11 de enero. El nombramiento no prueba control partidista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tc",
+      "name": "Tribunal Constitucional",
+      "kind": "Institución",
+      "subtitle": "Órgano constitucional",
+      "note": "Su presidencia fue atribuida a Conde-Pumpido mediante Real Decreto 10/2023.",
+      "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3010,
+          "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Su presidencia fue atribuida a Conde-Pumpido mediante Real Decreto 10/2023."
+        }
+      ]
     }
   ],
   "edges": [
@@ -1246,6 +1649,402 @@ window.IDEA_TELARANA_SOURCE03_EDITORIAL = {
           "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
           "status": "documentado",
           "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Dirección gubernamental de la defensa del Estado. Contexto institucional o familiar documentado; no acredita especulaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-1",
+      "a": "rv145-letizia",
+      "b": "rv145-efe",
+      "type": "Trayectoria periodística",
+      "confidence": "documentado",
+      "note": "Trayectoria periodística. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Trayectoria periodística. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-2",
+      "a": "rv145-letizia",
+      "b": "rv145-cnn-plus",
+      "type": "Trayectoria periodística",
+      "confidence": "documentado",
+      "note": "Trayectoria periodística. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Trayectoria periodística. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-3",
+      "a": "rv145-letizia",
+      "b": "rv145-tve",
+      "type": "Trayectoria periodística",
+      "confidence": "documentado",
+      "note": "Trayectoria periodística. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2816,
+          "source": "https://www.casareal.es/ES/FamiliaReal/ReinaLetizia/Paginas/biografia.aspx/1000",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Trayectoria periodística. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-4",
+      "a": "rv145-letizia",
+      "b": "rv145-felipe-vi",
+      "type": "Matrimonio desde 2004",
+      "confidence": "documentado",
+      "note": "Matrimonio desde 2004. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2494,
+          "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Matrimonio desde 2004. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-5",
+      "a": "rv145-letizia",
+      "b": "rv145-boda-2004",
+      "type": "Contrayente",
+      "confidence": "documentado",
+      "note": "Contrayente. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2494,
+          "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Contrayente. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-6",
+      "a": "rv145-felipe-vi",
+      "b": "rv145-boda-2004",
+      "type": "Contrayente",
+      "confidence": "documentado",
+      "note": "Contrayente. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2494,
+          "source": "https://www.rtve.es/play/colecciones/20-aniversario-de-la-boda-de-felipe-y-letizia/2952/",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Contrayente. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-7",
+      "a": "rv145-psoe",
+      "b": "rv145-congreso-psoe-2000",
+      "type": "Congreso federal del partido",
+      "confidence": "documentado",
+      "note": "Congreso federal del partido. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Congreso federal del partido. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-8",
+      "a": "rv145-zapatero",
+      "b": "rv145-congreso-psoe-2000",
+      "type": "Candidato elegido: 414 votos",
+      "confidence": "documentado",
+      "note": "Candidato elegido: 414 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Candidato elegido: 414 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-9",
+      "a": "rv145-bono",
+      "b": "rv145-congreso-psoe-2000",
+      "type": "Candidato: 405 votos",
+      "confidence": "documentado",
+      "note": "Candidato: 405 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Candidato: 405 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-10",
+      "a": "rv145-matilde",
+      "b": "rv145-congreso-psoe-2000",
+      "type": "Candidata: 109 votos",
+      "confidence": "documentado",
+      "note": "Candidata: 109 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Candidata: 109 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-11",
+      "a": "rv145-rosa-diez",
+      "b": "rv145-congreso-psoe-2000",
+      "type": "Candidata: 65 votos",
+      "confidence": "documentado",
+      "note": "Candidata: 65 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2903,
+          "source": "https://www.servimedia.es/noticias/psoe-rodriguez-zapatero-secretario-general-psoe-nueve-votos-diferencia-sobre-jose-bono/1411051134",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Candidata: 65 votos. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-12",
+      "a": "rv145-cni",
+      "b": "rv145-ley-11-2002",
+      "type": "Marco jurídico y control parlamentario",
+      "confidence": "documentado",
+      "note": "Marco jurídico y control parlamentario. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2620,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Marco jurídico y control parlamentario. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-13",
+      "a": "rv145-cni",
+      "b": "rv145-lo-2-2002",
+      "type": "Control judicial previo",
+      "confidence": "documentado",
+      "note": "Control judicial previo. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2620,
+          "source": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Control judicial previo. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-14",
+      "a": "rv145-ley-11-2002",
+      "b": "rv145-lo-2-2002",
+      "type": "Leyes complementarias",
+      "confidence": "documentado",
+      "note": "Leyes complementarias. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2620,
+          "source": "https://www.boe.es/eli/es/lo/2002/05/06/2",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Leyes complementarias. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-15",
+      "a": "rv145-gal",
+      "b": "rv145-caso-marey",
+      "type": "Contexto judicial documentado",
+      "confidence": "documentado",
+      "note": "Contexto judicial documentado. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Contexto judicial documentado. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-16",
+      "a": "rv145-barrionuevo",
+      "b": "rv145-caso-marey",
+      "type": "Condena judicial en 1998",
+      "confidence": "documentado",
+      "note": "Condena judicial en 1998. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condena judicial en 1998. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-17",
+      "a": "rv145-vera",
+      "b": "rv145-caso-marey",
+      "type": "Condena judicial en 1998",
+      "confidence": "documentado",
+      "note": "Condena judicial en 1998. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 2919,
+          "source": "https://elpais.com/diario/1998/07/23/espana/901144807_850215.html",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Condena judicial en 1998. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "rv145-tramo5-edge-18",
+      "a": "rv145-conde-pumpido",
+      "b": "rv145-tc",
+      "type": "Nombramiento presidencial de 2023",
+      "confidence": "documentado",
+      "note": "Nombramiento presidencial de 2023. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista.",
+      "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+      "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "vaquero-145-joaquin-abad-2026-09-10",
+          "title": "LA VIDA SECRETA DE FELIPE VI y el LOBBY GAY del PSOE: Lo que nadie se ha atrevido a publicar | #145",
+          "publishedAt": "2026-09-10",
+          "timeSec": 3010,
+          "source": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
+          "status": "documentado",
+          "text": "Contraste externo de contexto del tramo ASR (minutaje aproximado, sin cotejo audiovisual): Nombramiento presidencial de 2023. Contexto documentado; no acredita acusaciones ni motivaciones no demostradas de la entrevista."
         }
       ]
     }
