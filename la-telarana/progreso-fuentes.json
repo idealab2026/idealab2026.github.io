@@ -523,16 +523,16 @@
       "transcriptDocUrl": null,
       "transcriptDocHasFullText": true,
       "verifiedMinuteReferences": 0,
-      "sourceNodesDocumented": 78,
-      "sourceRelationsDocumented": 80,
+      "sourceNodesDocumented": 88,
+      "sourceRelationsDocumented": 92,
       "sourceClaimsVerified": 0,
       "imageActorsPrepared": 3,
       "personProfilesPrepared": 3,
-      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.\nTramo 6: segmentos 1750–2100 (base cero, extremo exclusivo), 00:50:58–01:00:35; diez contrastes, dieciocho fichas, diecinueve relaciones y cinco hitos. Indultos parciales de Vera y Barrionuevo acreditados por BOE; motivaciones de chantaje no acreditadas. La atribución de Blas Piñar depende del contexto y del reconocimiento ASR; requiere cotejo de audio. No se convierte la predicción de condena de Zapatero ni otras imputaciones en hechos.\nTramo 7: segmentos 2100–2450 (base cero, extremo exclusivo), 01:00:33–01:09:44; siete contrastes externos, doce fichas, dieciséis relaciones y tres hitos nuevos; dos hitos de F01 reutilizados. La STC 34/1996 desestima el amparo de Abad. No se acredita la alegación de intento de asesinato en prisión. No se asigna una tasa de fiabilidad a Villarejo basada en porcentajes hipotéticos de los interlocutores.",
+      "qualityNotes": "Iniciada mediante ficha editorial iVoox/Apple Podcasts, 3 personas identificadas y 5 nodos/5 vínculos clasificados. Existe documento de Drive preparado, pero no contiene transcripción; el servicio vidIQ carece de créditos. No reconstruir declaraciones literales ni afirmar rumores sobre vida sexual, espionaje o delitos sin texto y fuentes primarias.\nControl Drive 11/11/2026: documento recuperado con 92.493 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n2026-12-01: auditado tramo 0–350 (índice base cero, extremo exclusivo), 00:00:00–00:11:06, del archivo LA_TELARANA_TODAS_LAS_FUENTES.txt. Los subtítulos automáticos no están cotejados con audio. Cuatro comprobaciones documentales de contexto institucional; no acreditan las acusaciones de la entrevista. No se contabilizan como nuevos nodos o aristas hasta deduplicación e integración.\nTramo 2: segmentos 350–700 (base cero, extremo exclusivo), 00:11:05–00:21:09; nueve contrastes de contexto institucional. Las afirmaciones sobre contenidos de Pegasus, causas de nombramientos o ceses, autoría estatal del 11-M y vigilancia no se acreditan con los documentos consultados. La transcripción recoge reconocimiento de información indirecta a 00:12:15–00:12:22. Excluidos rumores privados. No se contabilizan nodos o aristas nuevos hasta deduplicación.\nTramo 3: segmentos 700–1050 (base cero, extremo exclusivo), 00:21:08–00:30:22; cinco contrastes de contexto, trece fichas y nueve relaciones en el módulo de fuente, cuatro eventos cronológicos nuevos; moción de 2018 ya consta en cronología. Las alegaciones patrimoniales, financiación, blanqueo y explicaciones causales no están acreditadas. Los nuevos registros de fuente no equivalen a incremento neto global.\nTramo 4: segmentos 1050–1400 (base cero, extremo exclusivo), 00:30:20–00:40:48; cinco contrastes externos, once fichas y trece relaciones documentadas, dos hitos cronológicos. No se incorporan especulaciones de vida privada ni alegaciones de presiones gubernamentales sin corroboración.\nTramo 5: segmentos 1400–1750 (base cero, extremo exclusivo), 00:40:46–00:51:00; siete contrastes externos, diecinueve fichas, dieciocho relaciones y cuatro hitos. El XXXV Congreso Federal del PSOE tuvo lugar en Madrid, no en Cuenca. El resultado electoral no acredita la motivación del voto atribuida por Abad. Las acusaciones de injerencia política, amenazas y rumores privados no se incorporan como hechos.\nTramo 6: segmentos 1750–2100 (base cero, extremo exclusivo), 00:50:58–01:00:35; diez contrastes, dieciocho fichas, diecinueve relaciones y cinco hitos. Indultos parciales de Vera y Barrionuevo acreditados por BOE; motivaciones de chantaje no acreditadas. La atribución de Blas Piñar depende del contexto y del reconocimiento ASR; requiere cotejo de audio. No se convierte la predicción de condena de Zapatero ni otras imputaciones en hechos.\nTramo 7: segmentos 2100–2450 (base cero, extremo exclusivo), 01:00:33–01:09:44; siete contrastes externos, doce fichas, dieciséis relaciones y tres hitos nuevos; dos hitos de F01 reutilizados. La STC 34/1996 desestima el amparo de Abad. No se acredita la alegación de intento de asesinato en prisión. No se asigna una tasa de fiabilidad a Villarejo basada en porcentajes hipotéticos de los interlocutores.\nTramo 8: segmentos 2450–2800 (base cero, extremo exclusivo), 01:09:40–01:19:49; diez contrastes, diez fichas, doce relaciones y seis hitos. La hemeroteca documenta ataques e incendio pero no acredita autoría de Asensio. Asensio fue absuelto por muerte de su esposa según prensa de 2004. Caso Poulin: procesamiento y condena referidos por prensa, pendiente fallo original. Se corrige el ingreso de Abad a 16/11/1992 según crónica del día siguiente.",
       "transcriptAudioMatched": false,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 92493,
-      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_2450_de_3224",
+      "transcriptReviewStatus": "transcripcion_ASR_disponible_auditoria_secuencial_2800_de_3224",
       "strictAudit": {
         "version": 1,
         "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
@@ -565,22 +565,26 @@
           [
             2100,
             2450
+          ],
+          [
+            2450,
+            2800
           ]
         ],
-        "reviewedSegments": 2450,
-        "textCoverage": 75.9925558312655,
+        "reviewedSegments": 2800,
+        "textCoverage": 86.848635235732,
         "lastReviewed": "2026-12-01",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 2450,
+        "nextSegment": 2800,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": false,
         "legacyEditorialPercent": 22,
-        "documentaryChecks": 47,
-        "sourceEntityRecordsAdded": 73,
-        "sourceRelationRecordsAdded": 75,
-        "unresolved": "Pendientes 774 segmentos, audio, atribución de turnos, QA, comprobación del despliegue y deduplicación global. No difundir rumores privados ni imputaciones no acreditadas."
+        "documentaryChecks": 57,
+        "sourceEntityRecordsAdded": 83,
+        "sourceRelationRecordsAdded": 87,
+        "unresolved": "Pendientes 424 segmentos, cotejo audiovisual, atribución de turnos, QA, despliegue y deduplicación global. Falta sentencia original del caso Poulin; no atribuir ataques a personas sin prueba."
       },
       "additionalOfficialContrasts": [
         {
@@ -878,10 +882,72 @@
           "event": "1996-11-11: ingreso en prisión de Abad, prensa contemporánea",
           "url": "https://elpais.com/diario/1996/11/12/sociedad/847753219_850215.html",
           "captionRange": "01:07:58–01:08:19",
+          "evidenceType": "contraste externo de contexto",
+          "status": "referencia_anterior_no_confirmada",
+          "note": "Ingreso de 16/11/1992 confirmado por hemeroteca contemporánea; no usar la fecha anterior como fecha acreditada."
+        },
+        {
+          "event": "STC 34/1996: Asensio denunciante y compareciente",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-1996-8575",
+          "captionRange": "01:09:40–01:11:10",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1985-09-29: incendio de rotativa, autoría no acreditada",
+          "url": "https://elpais.com/diario/1985/10/01/sociedad/496969208_850215.html",
+          "captionRange": "01:11:10–01:11:24",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1989-07-03: ataque contra Abad",
+          "url": "https://elpais.com/diario/1989/07/05/espana/615592817_850215.html",
+          "captionRange": "01:12:13–01:13:28",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1992-03-06: ataque contra Abad",
+          "url": "https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909",
+          "captionRange": "01:13:28–01:15:15",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1992-04-30: homicidio de Christian Poulin",
+          "url": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html",
+          "captionRange": "01:16:03–01:17:45",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Procesamiento de Asensio por Garzón según prensa de 1992",
+          "url": "https://elpais.com/diario/1992/11/30/sociedad/723078002_850215.html",
+          "captionRange": "01:19:28–01:19:49",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "Trayectoria de Garzón: CGPJ 1987 y Audiencia Nacional 1988",
+          "url": "https://www.juntadeandalucia.es/html/especiales/28f2009/2008.html",
+          "captionRange": "01:18:08–01:19:32",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "2004-02-06: fallecimiento de Asensio; prensa informa de absolución por muerte de esposa y condena por caso Poulin",
+          "url": "https://elpais.com/diario/2004/02/07/andalucia/1076109724_850215.html",
+          "captionRange": "01:10:08–01:10:54; 01:17:24–01:17:50",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1992-11-16: ingreso en prisión de Abad",
+          "url": "https://elpais.com/diario/1992/11/17/sociedad/721954808_850215.html",
+          "captionRange": "01:07:58–01:08:19",
+          "evidenceType": "contraste externo de contexto"
+        },
+        {
+          "event": "1992-11-20: excarcelación de Abad según prensa del día siguiente",
+          "url": "https://elpais.com/diario/1992/11/21/sociedad/722300406_850215.html",
+          "captionRange": "01:07:58–01:08:19",
           "evidenceType": "contraste externo de contexto"
         }
       ],
-      "timelineVerifiedEventsCommitted": 18,
+      "timelineVerifiedEventsCommitted": 24,
       "timelineEventIds": [
         "study-f03-nueva-izquierda-2001",
         "study-f03-memoria-2007",
@@ -900,7 +966,13 @@
         "study-f03-bolanos-2023",
         "study-f03-abad-condena-1992",
         "study-f03-abad-apelacion-1992",
-        "study-f03-abad-amparo-1996"
+        "study-f03-abad-amparo-1996",
+        "study-f03-incendio-cronica-1985",
+        "study-f03-ataque-abad-1989",
+        "study-f03-ataque-abad-1992",
+        "study-f03-poulin-1992",
+        "study-f03-abad-prision-1992",
+        "study-f03-asensio-2004"
       ],
       "timelineReusedEventIds": [
         "study-v1-tandem-2017",
