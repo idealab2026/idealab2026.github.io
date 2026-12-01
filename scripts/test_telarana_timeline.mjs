@@ -83,7 +83,7 @@ for(const e of feed.items){
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
-// F01: the five original events remain mandatory. The 83 subsequent
+// F01: the five original events remain mandatory. The 89 subsequent
 // contextual records were individually checked against the cited public
 // documents or contemporary reporting on 2026-11-29 and 2026-12-01. A source may establish
 // a procedural event or a public statement without proving its allegations.
@@ -148,6 +148,16 @@ const reviewedF01=[
     "study-f01-bbva-procesamiento-2026",
     "2026-02-20",
     "https://www.rtve.es/noticias/20260220/audiencia-nacional-confirma-procesamiento-bbva-expresidente-francisco-gonzalez-caso-villarejo/16947190.shtml"
+  ],
+  [
+    "study-f01-begona-pasaporte-devolucion-2026",
+    "2026-07-30",
+    "https://efe.com/espana/2026-07-30/begona-gomez-pasaporte/"
+  ],
+  [
+    "study-f01-begona-pasaporte-entrega-2026",
+    "2026-06-24",
+    "https://www.rtve.es/noticias/20260624/begona-gomez-entrega-juez-peinado-pasaporte/17130015.shtml"
   ],
   [
     "study-f01-bono-yak-senado-2005",
@@ -220,9 +230,19 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2018-614"
   ],
   [
+    "study-f01-cesid-archivo-1996",
+    "1996-02-08",
+    "https://elpais.com/diario/1996/02/09/espana/823820430_850215.html"
+  ],
+  [
     "study-f01-cesid-creacion-1977",
     "1977-07-04",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-15200"
+  ],
+  [
+    "study-f01-cesid-nota-villarejo-1994",
+    "1994-12-05",
+    "https://elpais.com/diario/1995/06/25/espana/804031205_850215.html"
   ],
   [
     "study-f01-ceuta-devoluciones-ts-2024",
@@ -350,6 +370,11 @@ const reviewedF01=[
     "https://transcripts.un.org/en/hrc/63/18"
   ],
   [
+    "study-f01-manglano-cese-1995",
+    "1995-07-07",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535"
+  ],
+  [
     "study-f01-marcha-verde-kissinger-1975",
     "1975-10-31",
     "https://history.state.gov/historicaldocuments/frus1969-76ve09p1/d102"
@@ -445,6 +470,11 @@ const reviewedF01=[
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-7004"
   ],
   [
+    "study-f01-sanchez-cese-2026",
+    "2026-11-30",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"
+  ],
+  [
     "study-f01-sanz-roldan-jemad-2004",
     "2004-06-25",
     "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-12021"
@@ -533,7 +563,7 @@ const reviewedF01=[
 const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .map(e=>[e.id,e.investigation.date,e.investigation.confirmedBy.url])
  .sort((a,b)=>a[0].localeCompare(b[0]));
-assert.equal(bySource[1],88,"F01: cinco hitos iniciales y 83 incorporaciones revisadas");
+assert.equal(bySource[1],94,"F01: cinco hitos iniciales y 89 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],8,"Ocho hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
