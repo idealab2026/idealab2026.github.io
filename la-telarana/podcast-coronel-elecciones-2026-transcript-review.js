@@ -38,25 +38,59 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
         [
           0,
           393
+        ],
+        [
+          393,
+          800
+        ],
+        [
+          800,
+          1240
+        ],
+        [
+          1240,
+          1660
+        ],
+        [
+          1660,
+          2075
+        ],
+        [
+          2075,
+          2487
         ]
       ],
-      "reviewedSegments": 393,
-      "textCoverage": 15.8,
+      "reviewedSegments": 2487,
+      "textCoverage": 100,
       "lastReviewed": "2026-12-01",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 393,
+      "nextSegment": 2487,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
       "legacyEditorialClosure": false,
       "legacyEditorialPercent": 62,
-      "reviewedClaims": 16,
-      "documentaryChecks": 7,
+      "reviewedClaims": 79,
+      "documentaryChecks": 33,
       "legacyClaimRecords": 18,
       "legacyEvidenceRecords": 9,
-      "sourceEntityRecordsAdded": 5,
-      "sourceRelationRecordsAdded": 5,
-      "unresolved": "Falta contrastar libro/ISBN, expediente de Roldán íntegro, órdenes y comparecencias concretas, incidentes de espionaje y contratación. Se reutilizan las fichas anteriores sin duplicar; ninguna acusación ilícita nueva se da por probada. Siguiente segmento 394 (base 1)."
+      "sourceEntityRecordsAdded": 19,
+      "sourceRelationRecordsAdded": 17,
+      "unresolved": "Cobertura textual íntegra; pendientes cotejo audiovisual y QA documental integral. Siguen sin acreditarse varias acusaciones de inteligencia, financiación, contratación, salud y vida privada; sin informes originales ni evidencia independiente no se elevan a hechos. Faltan ficha inequívoca del libro Ceuta invadida, expediente íntegro de Roldán y de compatibilidad, delimitación de cuatro fichas anteriores (dos tienen carácter de contexto externo); algunas referencias son secundarias.",
+      "distinctCombinedEvidenceUrls": 39,
+      "structuralQA": {
+        "version": 1,
+        "scope": "inventario local, anclajes y tramos contiguos; no validación semántica integral ni audio",
+        "segments": 2487,
+        "nodes": 52,
+        "edges": 51,
+        "legacyClaims": 18,
+        "sequentialNotes": 79,
+        "distinctCombinedEvidenceUrls": 39,
+        "timelineEvents": 17,
+        "audioVerified": false,
+        "fullEditorialQA": false
+      }
     }
   },
   "nodes": [
@@ -93,6 +127,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s001",
           "claimClassification": "contexto_editorial"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5615,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5615s",
+          "status": "relato",
+          "text": "Despedida y material de cierre, sin afirmaciones factuales nuevas que justifiquen entidades o vínculos adicionales.",
+          "captionSegment": 2475,
+          "captionStartSec": 5615,
+          "captionEndSec": 5640,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s079",
+          "claimClassification": "contexto_editorial"
         }
       ],
       "topic3d": "intelligence"
@@ -113,6 +164,168 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "relato",
           "text": "En la grabación, Villarejo declara basarse en antiguos contactos de inteligencia y formula varias acusaciones sin aportar en el episodio los informes que dice conocer. La autoría del testimonio está acreditada por la transcripción; la veracidad de esas acusaciones no."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1610,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1610s",
+          "status": "relato",
+          "text": "Se trata de recuerdos profesionales y atribuciones a terceros, sin documentación reproducida ni confirmación de identidad y cometido de todos los mencionados. No se registra una operación de inteligencia como hecho comprobado.",
+          "captionSegment": 670,
+          "captionStartSec": 1610,
+          "captionEndSec": 1693,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s029",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2045,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2045s",
+          "status": "relato",
+          "text": "La valoración de magistrados y alusiones a presiones no acreditan interferencia judicial. No se atribuye responsabilidad por causas o decisiones que no estén identificadas con resolución concreta.",
+          "captionSegment": 863,
+          "captionStartSec": 2045,
+          "captionEndSec": 2208,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s039",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2515,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2515s",
+          "status": "relato",
+          "text": "RTVE documenta prisión provisional desde noviembre de 2017 y puesta en libertad el 3 de marzo de 2021. No se verifican los testimonios de otros presos ni acusaciones genéricas.",
+          "captionSegment": 1065,
+          "captionStartSec": 2515,
+          "captionEndSec": 2564,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s042",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+          "status": "verificacion-externa",
+          "text": "RTVE documenta prisión provisional desde noviembre de 2017 y puesta en libertad el 3 de marzo de 2021. No se verifican los testimonios de otros presos ni acusaciones genéricas."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3220,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3220s",
+          "status": "relato",
+          "text": "Los recuerdos de condiciones de estancia y comparaciones retóricas no se han corroborado con documentación penitenciaria. No se infieren vulneraciones individuales.",
+          "captionSegment": 1377,
+          "captionStartSec": 3220,
+          "captionEndSec": 3326,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s051",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3610,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3610s",
+          "status": "relato",
+          "text": "No se aporta expediente académico. Las comparaciones personales y valoraciones se conservan como relato no corroborado.",
+          "captionSegment": 1560,
+          "captionStartSec": 3610,
+          "captionEndSec": 3647,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s055",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4120,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4120s",
+          "status": "relato",
+          "text": "Las afirmaciones sobre acuerdos personales y comportamiento de servicios extranjeros carecen de documentos verificables en el episodio. No se deduce una política oficial a partir de experiencias atribuidas.",
+          "captionSegment": 1787,
+          "captionStartSec": 4120,
+          "captionEndSec": 4216,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s064",
+          "claimClassification": "opinion_relato"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4232,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4232s",
+          "status": "relato",
+          "text": "Valoraciones personales de patriotismo, calidad institucional y recuerdos profesionales; no constituyen una medición de actuación de los partidos ni prueba de un plan de sabotaje.",
+          "captionSegment": 1835,
+          "captionStartSec": 4232,
+          "captionEndSec": 4416,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s066",
+          "claimClassification": "opinion_relato"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4620,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4620s",
+          "status": "relato",
+          "text": "El invitado relata un episodio de salud y atribuye presiones judiciales. No se dispone de informes médicos, autos o pruebas de intencionalidad; no se publican hipótesis de daño ni datos personales de terceros.",
+          "captionSegment": 2008,
+          "captionStartSec": 4620,
+          "captionEndSec": 4835,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s070",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5372,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5372s",
+          "status": "relato",
+          "text": "La entrevista incorpora recuerdos sobre salud, escritura y prisión, así como una defensa declarada del Estado de derecho. No se publican datos íntimos ni se presentan relatos de edición como hechos verificados.",
+          "captionSegment": 2365,
+          "captionStartSec": 5372,
+          "captionEndSec": 5480,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s077",
+          "claimClassification": "opinion_relato"
         }
       ],
       "topic3d": "intelligence"
@@ -133,6 +346,49 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "alegacion",
           "text": "El entrevistado especula con que presiones de información reservada explican la convocatoria electoral y atribuye al entorno de Sánchez conductas ilícitas. No aporta documentos que permitan acreditar chantajes, corrupción, complicidad con Marruecos ni ninguna implicación en una muerte."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1159,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1159s",
+          "status": "relato",
+          "text": "RTVE documenta la ratificación del 26 de julio de 2014 tras las primarias del día 13. No corrobora las hipótesis sobre motivación electoral ni las conversaciones privadas.",
+          "captionSegment": 482,
+          "captionStartSec": 1159,
+          "captionEndSec": 1218,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s020",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/",
+          "status": "verificacion-externa",
+          "text": "RTVE documenta la ratificación del 26 de julio de 2014 tras las primarias del día 13. No corrobora las hipótesis sobre motivación electoral ni las conversaciones privadas."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1873,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1873s",
+          "status": "relato",
+          "text": "Juicios de valor y especulaciones sobre estrategias de poder; no constituyen evidencia de delitos o de un propósito institucional concreto.",
+          "captionSegment": 786,
+          "captionStartSec": 1873,
+          "captionEndSec": 1962,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s034",
+          "claimClassification": "opinion"
         }
       ],
       "topic3d": "intelligence"
@@ -221,6 +477,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s010",
           "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1690,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1690s",
+          "status": "relato",
+          "text": "El relato no aporta nombramientos, expedientes ni evidencia representativa que permita establecer la división interna y sus motivos. Se conserva como apreciación atribuida.",
+          "captionSegment": 705,
+          "captionStartSec": 1690,
+          "captionEndSec": 1755,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s030",
+          "claimClassification": "alegacion_no_acreditada"
         }
       ],
       "topic3d": "geopolitics"
@@ -315,6 +588,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s008",
           "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1549,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1549s",
+          "status": "relato",
+          "text": "No se aporta comunicación, acta o documento oficial que permita probar el circuito de información ni las respuestas atribuidas a Casteleiro y Robles.",
+          "captionSegment": 646,
+          "captionStartSec": 1549,
+          "captionEndSec": 1583,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s026",
+          "claimClassification": "alegacion_no_acreditada"
         }
       ],
       "topic3d": "intelligence"
@@ -378,6 +668,40 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "alegacion",
           "text": "Político español y expresidente del Gobierno entre 2004 y 2011. Villarejo lo menciona como parte de un supuesto entorno de relaciones económicas y políticas con Marruecos y Venezuela. La transcripción no demuestra actuación ilícita ni vínculo específico de corrupción."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1960,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1960s",
+          "status": "relato",
+          "text": "El entrevistado admite incertidumbre sobre la empresa a la que alude y remite a declaraciones de terceros. No se crea una relación ilícita con una compañía sin prueba documental.",
+          "captionSegment": 825,
+          "captionStartSec": 1960,
+          "captionEndSec": 2008,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s035",
+          "claimClassification": "alegacion_no_acreditada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4214,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4214s",
+          "status": "relato",
+          "text": "El acontecimiento relativo a la bandera estadounidense de 2003 ya consta como hito F01. No se duplica; tampoco se prueba una consecuencia causal en las relaciones actuales.",
+          "captionSegment": 1828,
+          "captionStartSec": 4214,
+          "captionEndSec": 4234,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s065",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "intelligence"
@@ -398,6 +722,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "relato",
           "text": "Político español conocido como Pepiño Blanco, antiguo dirigente y ministro de Fomento. El entrevistado lo menciona al describir las relaciones políticas de Pedro Sánchez en el PSOE; la presentación está mezclada con insinuaciones personales que no se sostienen mediante documentación independiente en la entrevista."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1488,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1488s",
+          "status": "relato",
+          "text": "La entrevista atribuye el ascenso político a conexiones personales y a presuntos favores. No presenta pruebas independientes; no se infieren causas de la elección interna a partir de la mera pertenencia al mismo partido.",
+          "captionSegment": 619,
+          "captionStartSec": 1488,
+          "captionEndSec": 1552,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s025",
+          "claimClassification": "alegacion_no_acreditada"
         }
       ],
       "topic3d": "intelligence"
@@ -478,6 +819,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "relato",
           "text": "Político español y cofundador de Podemos, vicepresidente segundo del Gobierno entre 2020 y 2021. Villarejo lo menciona al realizar comparaciones políticas y al formular críticas sobre vivienda, patrimonio y relaciones internacionales que no aporta pruebas de forma integral."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4984,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4984s",
+          "status": "relato",
+          "text": "No se recupera documentación registral o contractual que acredite la acusación individual. No se infieren ilícitos por ser beneficiario de una vivienda protegida.",
+          "captionSegment": 2186,
+          "captionStartSec": 4984,
+          "captionEndSec": 5038,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s072",
+          "claimClassification": "alegacion_no_acreditada"
         }
       ],
       "topic3d": "intelligence"
@@ -515,6 +873,40 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-01"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1771,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1771s",
+          "status": "relato",
+          "text": "No se acredita aquí el número de efectivos presentes ni el propósito atribuido al despliegue. No se presentan valoraciones tácticas como hechos.",
+          "captionSegment": 739,
+          "captionStartSec": 1771,
+          "captionEndSec": 1824,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s032",
+          "claimClassification": "relato_no_verificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3820,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3820s",
+          "status": "relato",
+          "text": "Las conclusiones sobre lealtad, negocios e intención futura no derivan de una prueba independiente. No se convierte una valoración política en un vínculo criminal.",
+          "captionSegment": 1650,
+          "captionStartSec": 3820,
+          "captionEndSec": 3911,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s058",
+          "claimClassification": "opinion_prediccion"
         }
       ],
       "topic3d": "geopolitics"
@@ -606,6 +998,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
           "status": "verificacion-externa",
           "text": "El repositorio gubernamental de 40 documentos abarca comunicaciones de julio, no un archivo exhaustivo desde marzo. No demostrar la reunión del 15/03/2026 con esos materiales no prueba su inexistencia; simplemente deja sin verificar la versión del entrevistado."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2931,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2931s",
+          "status": "relato",
+          "text": "Se conserva c-02 y c-03. Las comunicaciones oficiales de julio no prueban una reunión clandestina en marzo. No se incorpora un supuesto hecho fechado a la cronología.",
+          "captionSegment": 1247,
+          "captionStartSec": 2931,
+          "captionEndSec": 2985,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s048",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -634,6 +1043,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-05"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 960,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=960s",
+          "status": "relato",
+          "text": "Se conserva c-05: el relato no aporta informe original ni corroboración independiente. No se identifica a terceros ni se publican datos íntimos, y no se atribuye espionaje como hecho.",
+          "captionSegment": 393,
+          "captionStartSec": 960,
+          "captionEndSec": 1095,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s017",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -707,6 +1133,40 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-07"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1216,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1216s",
+          "status": "relato",
+          "text": "Se conserva la atribución al entrevistado, sin dar por acreditados informantes privados ni circunstancias personales. No se crean fichas o relaciones acusatorias para personas no identificadas inequívocamente.",
+          "captionSegment": 509,
+          "captionStartSec": 1216,
+          "captionEndSec": 1327,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s021",
+          "claimClassification": "alegacion_no_acreditada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1335,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1335s",
+          "status": "relato",
+          "text": "Se reutiliza c-07. No hay material pericial, grabaciones autenticadas ni expediente aportado que permita convertir las acusaciones en hechos. No se vincula a personas con delitos ni se reproduce información íntima.",
+          "captionSegment": 557,
+          "captionStartSec": 1335,
+          "captionEndSec": 1491,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s024",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -744,6 +1204,58 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-08"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1094,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1094s",
+          "status": "relato",
+          "text": "La causa judicial documenta al menos 2,57 GB extraídos en mayo de 2021. No acredita la atribución del ataque, su mecanismo concreto en viaje ni el contenido de los archivos.",
+          "captionSegment": 449,
+          "captionStartSec": 1094,
+          "captionEndSec": 1160,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s018",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/noticias/20230710/audiencia-nacional-archiva-investigacion-pegasus-falta-cooperacion-israel/2451680.shtml",
+          "status": "verificacion-externa",
+          "text": "La causa judicial documenta al menos 2,57 GB extraídos en mayo de 2021. No acredita la atribución del ataque, su mecanismo concreto en viaje ni el contenido de los archivos."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1094,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1094s",
+          "status": "relato",
+          "text": "La prensa de enero de 2026 documenta un nuevo archivo por falta de cooperación de Israel. La intrusión comprobada no identifica autor ni contenido de la información extraída.",
+          "captionSegment": 449,
+          "captionStartSec": 1094,
+          "captionEndSec": 1160,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s019",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://elpais.com/espana/2026-01-22/israel-frustra-la-investigacion-de-la-justicia-espanola-sobre-el-espionaje-al-gobierno-de-sanchez-con-pegasus.html",
+          "status": "verificacion-externa",
+          "text": "La prensa de enero de 2026 documenta un nuevo archivo por falta de cooperación de Israel. La intrusión comprobada no identifica autor ni contenido de la información extraída."
         }
       ],
       "topic3d": "geopolitics"
@@ -798,6 +1310,40 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s012",
           "claimClassification": "reutilizacion_contraste"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2450,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2450s",
+          "status": "relato",
+          "text": "La cifra y las hipótesis sobre tráfico de drogas ya constan en c-10 y c-18. No se acreditan nuevas conexiones delictivas de autoridades o particulares.",
+          "captionSegment": 1034,
+          "captionStartSec": 2450,
+          "captionEndSec": 2518,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s041",
+          "claimClassification": "reutilizacion_contraste"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2561,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2561s",
+          "status": "relato",
+          "text": "El juicio sobre precios, incentivos y política de drogas carece de base estadística específica en el episodio. No se infiere que una autoridad determinada participe en tráfico.",
+          "captionSegment": 1086,
+          "captionStartSec": 2561,
+          "captionEndSec": 2599,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s043",
+          "claimClassification": "opinion"
         }
       ],
       "topic3d": "geopolitics"
@@ -818,6 +1364,49 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "alegacion",
           "text": "Villarejo expone rumores sobre la sucesión de Mohamed VI y relaciones familiares. No se han acreditado esas imputaciones personales ni deben ser repetidas como hechos. Se registra únicamente que la entrevista trató esas especulaciones, sin atribuirlas como realidad a sus protagonistas."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2206,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2206s",
+          "status": "relato",
+          "text": "Se mantiene c-09: las afirmaciones privadas y acusaciones no se corroboran ni se reproducen. El comunicado institucional reconoce a Moulay Hassan como príncipe heredero; no permite deducir hechos privados.",
+          "captionSegment": 930,
+          "captionStartSec": 2206,
+          "captionEndSec": 2453,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s040",
+          "claimClassification": "reutilizacion_contraste"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://maroc.ma/es/noticias/comunicado-del-gabinete-real-3",
+          "status": "verificacion-externa",
+          "text": "Se mantiene c-09: las afirmaciones privadas y acusaciones no se corroboran ni se reproducen. El comunicado institucional reconoce a Moulay Hassan como príncipe heredero; no permite deducir hechos privados."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2613,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2613s",
+          "status": "relato",
+          "text": "La entrevista mezcla predicciones sucesorias, detalles privados y acusaciones no documentadas. Se conserva la incertidumbre sin incorporar nuevas identidades, imputaciones o vínculos basados en rumores.",
+          "captionSegment": 1109,
+          "captionStartSec": 2613,
+          "captionEndSec": 2932,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s047",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -872,6 +1461,57 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s015",
           "claimClassification": "reutilizacion_contraste"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3325,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3325s",
+          "status": "relato",
+          "text": "El invitado expresa una valoración de nombramientos y anticipa incidentes sin criterios observables definidos. No se convierte una predicción vaga en hecho ni se reproducen referencias a atentados como evidencia causal.",
+          "captionSegment": 1429,
+          "captionStartSec": 3325,
+          "captionEndSec": 3498,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s052",
+          "claimClassification": "opinion_prediccion"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3939,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3939s",
+          "status": "relato",
+          "text": "La entrevista formula escenarios condicionales sin plazo ni criterio de éxito suficientemente definido. No se atribuye culpabilidad ni se verifica la intención de huir; no se registran como acontecimientos.",
+          "captionSegment": 1706,
+          "captionStartSec": 3939,
+          "captionEndSec": 4015,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s061",
+          "claimClassification": "prediccion_no_verificada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5280,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5280s",
+          "status": "relato",
+          "text": "Se conservan las predicciones vagas y alusiones a financiación sin documentos aportados. Las identidades mal transcritas no se resuelven por conjetura; no se crea una ficha acusatoria.",
+          "captionSegment": 2320,
+          "captionStartSec": 5280,
+          "captionEndSec": 5375,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s076",
+          "claimClassification": "prediccion_no_verificada"
         }
       ],
       "topic3d": "geopolitics"
@@ -917,6 +1557,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s002",
           "claimClassification": "relato_identificado"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5478,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5478s",
+          "status": "relato",
+          "text": "El cierre reitera la presentación de c-13 y las hipótesis de c-01 a c-04. No se ha localizado ficha bibliográfica independiente inequívoca de esta obra; no se duplica el registro ni se elevan sus acusaciones a hechos.",
+          "captionSegment": 2411,
+          "captionStartSec": 5478,
+          "captionEndSec": 5617,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s078",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -937,6 +1594,57 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://www.youtube.com/watch?v=qARZpON9_j0",
           "status": "alegacion",
           "text": "El invitado introduce sospechas sobre el fallecimiento de una mujer relacionada con un conflicto de vivienda. No expone prueba médica, forense ni judicial de actuación criminal. No se identifica a la persona ni se atribuye homicidio o autoría a terceros sin sustento documental."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4414,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4414s",
+          "status": "relato",
+          "text": "Se conserva c-12. No se han recuperado documentos contractuales, sanitarios, contables o judiciales que sustenten las imputaciones personales o cifras de subvenciones. No se publican datos privados ni vínculos criminales.",
+          "captionSegment": 1919,
+          "captionStartSec": 4414,
+          "captionEndSec": 4605,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s067",
+          "claimClassification": "reutilizacion_contraste"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4833,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4833s",
+          "status": "relato",
+          "text": "No se puede determinar la causa de un fallecimiento mediante imágenes o comentarios. Los relatos sobre activistas no se corroboran con expediente, estadísticas ni pruebas independientes.",
+          "captionSegment": 2116,
+          "captionStartSec": 4833,
+          "captionEndSec": 4986,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s071",
+          "claimClassification": "reutilizacion_contraste"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5113,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5113s",
+          "status": "relato",
+          "text": "Las propuestas sobre hipotecas son opiniones de política económica; no acreditan causas de muerte o manipulación electoral. No se crean relaciones con personas particulares ni se presenta una fecha de fallecimiento como hecho sin fuente independiente.",
+          "captionSegment": 2244,
+          "captionStartSec": 5113,
+          "captionEndSec": 5281,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s075",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -965,6 +1673,75 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-14"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3495,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3495s",
+          "status": "relato",
+          "text": "El USHMM explica el nombramiento de Hitler como canciller y la posterior Ley Habilitante aprobada bajo intimidación. Ganar pluralidades electorales no equivale a ser elegido canciller por mayoría absoluta. La analogía política actual no prueba equivalencia institucional.",
+          "captionSegment": 1508,
+          "captionStartSec": 3495,
+          "captionEndSec": 3561,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s053",
+          "claimClassification": "afirmacion_matizada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+          "status": "verificacion-externa",
+          "text": "El USHMM explica el nombramiento de Hitler como canciller y la posterior Ley Habilitante aprobada bajo intimidación. Ganar pluralidades electorales no equivale a ser elegido canciller por mayoría absoluta. La analogía política actual no prueba equivalencia institucional."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3646,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3646s",
+          "status": "relato",
+          "text": "El Congreso contextualiza los comicios municipales como plebiscito político entre monarquía y república. Reducir el origen de la guerra a una sola fuerza o a un único acontecimiento no se desprende de esta documentación.",
+          "captionSegment": 1577,
+          "captionStartSec": 3646,
+          "captionEndSec": 3723,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s056",
+          "claimClassification": "afirmacion_matizada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.congreso.es/en/web/guest/cem/iirepesp",
+          "status": "verificacion-externa",
+          "text": "El Congreso contextualiza los comicios municipales como plebiscito político entre monarquía y república. Reducir el origen de la guerra a una sola fuerza o a un único acontecimiento no se desprende de esta documentación."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3720,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3720s",
+          "status": "relato",
+          "text": "No se acredita la autoría ilícita de políticas públicas ni los recuerdos operativos relatados. Se omiten detalles de actuaciones violentas y acusaciones personales no documentadas.",
+          "captionSegment": 1609,
+          "captionStartSec": 3720,
+          "captionEndSec": 3823,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s057",
+          "claimClassification": "alegacion_no_acreditada"
         }
       ],
       "topic3d": "geopolitics"
@@ -1033,6 +1810,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "anchorScope": "ancla representativa de la afirmación; no del resumen completo",
           "legacyClaimId": "c-16"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2983,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2983s",
+          "status": "relato",
+          "text": "Se conservan c-01 y c-16. No se demuestra la existencia de un plan institucional ni su legalidad; la normativa sobre protección internacional impide presumir lícita una expulsión colectiva.",
+          "captionSegment": 1273,
+          "captionStartSec": 2983,
+          "captionEndSec": 3118,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s049",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -1073,6 +1867,23 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "source": "https://fra.europa.eu/et/publication/2026/migration-bulletin-3-2026?page=1",
           "status": "verificacion-externa",
           "text": "La comparecencia gubernamental del 25 de agosto afirmó que entre el 90 % y el 95 % de quienes entraron volvieron a Marruecos en las primeras 24–48 horas. La Agencia de Derechos Fundamentales de la UE recoge esa estimación y las denuncias de ONG de posibles devoluciones sumarias, rechazadas por el Gobierno. Las cifras de personas que quedaron y el carácter voluntario de todas las devoluciones están sujetos a contrastes y no deben darse por concluidos a partir de la entrevista."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3115,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3115s",
+          "status": "relato",
+          "text": "Se conserva c-17; las cifras alegadas no están acompañadas de una fecha de corte y definición compatibles. No se suman ni se equiparan entradas, retornos y personas presentes.",
+          "captionSegment": 1329,
+          "captionStartSec": 3115,
+          "captionEndSec": 3222,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s050",
+          "claimClassification": "reutilizacion_contraste"
         }
       ],
       "topic3d": "geopolitics"
@@ -1259,6 +2070,706 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "audioVerified": false,
           "sequentialClaimId": "f02-s014",
           "claimClassification": "relato_parcialmente_contrastado"
+        }
+      ]
+    },
+    {
+      "id": "ce26-psoe",
+      "name": "PSOE",
+      "kind": "Organización",
+      "subtitle": "Partido político español",
+      "note": "El congreso extraordinario del PSOE ratificó el 26 de julio de 2014 el resultado de la elección interna del día 13, que ganó Pedro Sánchez. El resultado documentado no acredita las motivaciones personales ni las acusaciones de la entrevista.",
+      "source": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/",
+          "status": "verificacion-externa",
+          "text": "El congreso extraordinario del PSOE ratificó el 26 de julio de 2014 el resultado de la elección interna del día 13, que ganó Pedro Sánchez. El resultado documentado no acredita las motivaciones personales ni las acusaciones de la entrevista."
+        }
+      ]
+    },
+    {
+      "id": "ce26-las-saunas",
+      "name": "Libro «Las saunas»",
+      "kind": "Publicación",
+      "subtitle": "Obra de José Manuel Villarejo y Joaquín Abad",
+      "note": "El catálogo bibliográfico comercial registra la obra de ambos autores, ISBN 9798275864502, con el título completo indicado en la ficha. La existencia de la publicación no constituye validación independiente de las acusaciones contenidas en ella.",
+      "source": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+          "status": "verificacion-externa",
+          "text": "El catálogo bibliográfico comercial registra la obra de ambos autores, ISBN 9798275864502, con el título completo indicado en la ficha. La existencia de la publicación no constituye validación independiente de las acusaciones contenidas en ella."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1324,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1324s",
+          "status": "relato",
+          "text": "Dos catálogos comerciales identifican una publicación de José Manuel Villarejo y Joaquín Abad, ISBN 9798275864502. Su existencia no corrobora el contenido del libro.",
+          "captionSegment": 553,
+          "captionStartSec": 1324,
+          "captionEndSec": 1339,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s022",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1324,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1324s",
+          "status": "relato",
+          "text": "Elkar coincide en autores e ISBN; no constituye prueba independiente sobre las alegaciones de la publicación.",
+          "captionSegment": 553,
+          "captionStartSec": 1324,
+          "captionEndSec": 1339,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s023",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.elkar.eus/es/liburu_fitxa/las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/villarejo-jose-manuel/abad-joaquin/9798275864502",
+          "status": "verificacion-externa",
+          "text": "Elkar coincide en autores e ISBN; no constituye prueba independiente sobre las alegaciones de la publicación."
+        }
+      ]
+    },
+    {
+      "id": "ce26-fuerzas-armadas",
+      "name": "Fuerzas Armadas de España",
+      "kind": "Organización",
+      "subtitle": "Institución militar española",
+      "note": "El Diario de Sesiones del Congreso de 24 de febrero de 2026 recoge 116.852 militares en servicio activo a 1 de enero de 2026; el BOE publica 128.305 en el universo definido para representación profesional a 31 de diciembre de 2025. Son magnitudes distintas, no 200.000 efectivos activos.",
+      "source": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-15-CO-492.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-15-CO-492.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "status": "verificacion-externa",
+          "text": "El Diario de Sesiones del Congreso de 24 de febrero de 2026 recoge 116.852 militares en servicio activo a 1 de enero de 2026; el BOE publica 128.305 en el universo definido para representación profesional a 31 de diciembre de 2025. Son magnitudes distintas, no 200.000 efectivos activos."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1580,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1580s",
+          "status": "relato",
+          "text": "El Diario de Sesiones del Congreso recoge 116.852 militares en servicio activo al 1 de enero de 2026. La afirmación de 200.000 no coincide con esta definición oficial.",
+          "captionSegment": 658,
+          "captionStartSec": 1580,
+          "captionEndSec": 1613,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s027",
+          "claimClassification": "afirmacion_contradicha"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1580,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1580s",
+          "status": "relato",
+          "text": "La resolución de 2 de enero de 2026 publica 128.305 efectivos en el universo establecido por la Ley Orgánica 9/2011 para representación profesional. No debe confundirse con el total de servicio activo.",
+          "captionSegment": 658,
+          "captionStartSec": 1580,
+          "captionEndSec": 1613,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s028",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-356",
+          "status": "verificacion-externa",
+          "text": "La resolución de 2 de enero de 2026 publica 128.305 efectivos en el universo establecido por la Ley Orgánica 9/2011 para representación profesional. No debe confundirse con el total de servicio activo."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4012,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4012s",
+          "status": "relato",
+          "text": "Se registran únicamente las valoraciones de carácter general. No se acreditan supuestas compras, amenazas o negociaciones y no se extraen detalles operativos o propuestas de coerción.",
+          "captionSegment": 1738,
+          "captionStartSec": 4012,
+          "captionEndSec": 4109,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s062",
+          "claimClassification": "opinion"
+        }
+      ]
+    },
+    {
+      "id": "ce26-regulares-ceuta",
+      "name": "Grupo de Regulares de Ceuta n.º 54",
+      "kind": "Organización",
+      "subtitle": "Unidad del Ejército de Tierra",
+      "note": "El historial institucional del Ejército de Tierra identifica al Grupo de Regulares de Ceuta número 54. Se registra la existencia e identidad de la unidad, no se verifican cifras de despliegue o las órdenes operativas alegadas en la entrevista.",
+      "source": "https://ejercito.defensa.gob.es/unidades/Ceuta/greg54/Historial/index.html",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://ejercito.defensa.gob.es/unidades/Ceuta/greg54/Historial/index.html",
+          "status": "verificacion-externa",
+          "text": "El historial institucional del Ejército de Tierra identifica al Grupo de Regulares de Ceuta número 54. Se registra la existencia e identidad de la unidad, no se verifican cifras de despliegue o las órdenes operativas alegadas en la entrevista."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1821,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1821s",
+          "status": "relato",
+          "text": "La página institucional del Ejército confirma la existencia e historial del Grupo de Regulares de Ceuta n.º 54. No se verifican detalles sobre capacidades concretas ni órdenes operativas alegadas.",
+          "captionSegment": 761,
+          "captionStartSec": 1821,
+          "captionEndSec": 1876,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s033",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-sanz-roldan",
+      "name": "Félix Sanz Roldán",
+      "kind": "Persona",
+      "subtitle": "Exdirector del CNI y asesor internacional",
+      "note": "La prensa de julio de 2020 documenta su incorporación al consejo asesor internacional de Iberdrola tras dejar la dirección del CNI, con autorización de la Oficina de Conflictos de Intereses. La incorporación no prueba que condicionara actuaciones judiciales.",
+      "source": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+          "status": "verificacion-externa",
+          "text": "La prensa de julio de 2020 documenta su incorporación al consejo asesor internacional de Iberdrola tras dejar la dirección del CNI, con autorización de la Oficina de Conflictos de Intereses. La incorporación no prueba que condicionara actuaciones judiciales."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2006,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2006s",
+          "status": "relato",
+          "text": "El País informó de la incorporación de Sanz Roldán al consejo asesor internacional de Iberdrola en julio de 2020. La relación profesional no acredita influencia sobre procedimientos judiciales.",
+          "captionSegment": 844,
+          "captionStartSec": 2006,
+          "captionEndSec": 2047,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s036",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-iberdrola",
+      "name": "Iberdrola",
+      "kind": "Organización",
+      "subtitle": "Empresa energética",
+      "note": "El País informó el 23 de julio de 2020 de la incorporación de Félix Sanz Roldán a su consejo asesor internacional. Es una relación profesional documentada; no acredita trato judicial de favor ni actividad ilícita.",
+      "source": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+          "status": "verificacion-externa",
+          "text": "El País informó el 23 de julio de 2020 de la incorporación de Félix Sanz Roldán a su consejo asesor internacional. Es una relación profesional documentada; no acredita trato judicial de favor ni actividad ilícita."
+        }
+      ]
+    },
+    {
+      "id": "ce26-oci",
+      "name": "Oficina de Conflictos de Intereses",
+      "kind": "Organización",
+      "subtitle": "Control de incompatibilidades de altos cargos",
+      "note": "La Ley 3/2015 regula las limitaciones posteriores al cese de altos cargos y la declaración previa de actividades ante la Oficina. La prensa documentó que esta había autorizado la incorporación de Sanz Roldán a Iberdrola.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3444",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3444",
+          "status": "verificacion-externa",
+          "text": "La Ley 3/2015 regula las limitaciones posteriores al cese de altos cargos y la declaración previa de actividades ante la Oficina. La prensa documentó que esta había autorizado la incorporación de Sanz Roldán a Iberdrola."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2006,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2006s",
+          "status": "relato",
+          "text": "La información contemporánea atribuye al Portal de Transparencia la autorización de 29 de junio de 2020. No se ha recuperado aquí el expediente íntegro de compatibilidad.",
+          "captionSegment": 844,
+          "captionStartSec": 2006,
+          "captionEndSec": 2047,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s037",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.eldiario.es/economia/iberdrola-ficha-ex-director-cni-asesor-galan-pleno-caso-villarejo_1_6124068.html",
+          "status": "verificacion-externa",
+          "text": "La información contemporánea atribuye al Portal de Transparencia la autorización de 29 de junio de 2020. No se ha recuperado aquí el expediente íntegro de compatibilidad."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2027,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2027s",
+          "status": "relato",
+          "text": "El artículo 15 de la Ley 3/2015 establece restricciones y un procedimiento de declaración y valoración previa. No equivale a una prohibición absoluta de toda actividad privada durante dos años.",
+          "captionSegment": 854,
+          "captionStartSec": 2027,
+          "captionEndSec": 2047,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s038",
+          "claimClassification": "afirmacion_matizada"
+        }
+      ]
+    },
+    {
+      "id": "ce26-iran-contra",
+      "name": "Caso Irán-Contra",
+      "kind": "Acontecimiento",
+      "subtitle": "Controversia política estadounidense de los años ochenta",
+      "note": "La historia institucional del Departamento de Estado describe el plan encubierto de venta de armas a Irán y financiación de la Contra nicaragüense. El asunto no prueba automáticamente todas las acusaciones paralelas de tráfico de drogas atribuidas a organismos estadounidenses.",
+      "source": "https://history.state.gov/departmenthistory/short-history/shultz",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://history.state.gov/departmenthistory/short-history/shultz",
+          "status": "verificacion-externa",
+          "text": "La historia institucional del Departamento de Estado describe el plan encubierto de venta de armas a Irán y financiación de la Contra nicaragüense. El asunto no prueba automáticamente todas las acusaciones paralelas de tráfico de drogas atribuidas a organismos estadounidenses."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2596,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2596s",
+          "status": "relato",
+          "text": "El Departamento de Estado describe la financiación encubierta de los contras mediante ingresos de ventas de armas a Irán. Debe separarse de las acusaciones paralelas de narcotráfico.",
+          "captionSegment": 1101,
+          "captionStartSec": 2596,
+          "captionEndSec": 2617,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s044",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2596,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2596s",
+          "status": "relato",
+          "text": "El informe del Inspector General de Justicia examina acusaciones relacionadas con la Contra y el tráfico de cocaína; no encontró evidencia suficiente para respaldar determinadas imputaciones directas de participación de la CIA. Su alcance no resuelve toda la controversia.",
+          "captionSegment": 1101,
+          "captionStartSec": 2596,
+          "captionEndSec": 2617,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s045",
+          "claimClassification": "afirmacion_matizada"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://oig.justice.gov/sites/default/files/archive/special/9712/ch09p2.htm",
+          "status": "verificacion-externa",
+          "text": "El informe del Inspector General de Justicia examina acusaciones relacionadas con la Contra y el tráfico de cocaína; no encontró evidencia suficiente para respaldar determinadas imputaciones directas de participación de la CIA. Su alcance no resuelve toda la controversia."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 2596,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2596s",
+          "status": "relato",
+          "text": "El resumen del informe precisa que se concentra en la conducta del Departamento de Justicia y no reinvestiga todas las acusaciones generales sobre los Contras; no cabe extrapolarlo a una exoneración universal.",
+          "captionSegment": 1101,
+          "captionStartSec": 2596,
+          "captionEndSec": 2617,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s046",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://oig.justice.gov/sites/default/files/archive/special/9712/exsump1.htm",
+          "status": "verificacion-externa",
+          "text": "El resumen del informe precisa que se concentra en la conducta del Departamento de Justicia y no reinvestiga todas las acusaciones generales sobre los Contras; no cabe extrapolarlo a una exoneración universal."
+        }
+      ]
+    },
+    {
+      "id": "ce26-constitucion-1978",
+      "name": "Constitución Española de 1978",
+      "kind": "Marco jurídico",
+      "subtitle": "Norma fundamental del Estado español",
+      "note": "Los artículos 86, 116 y 168 regulan respectivamente los decretos-leyes, los estados excepcionales y la revisión constitucional agravada. No cabe sustituir la forma política del Estado por un decreto ordinario o por una ley de memoria.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "verificacion-externa",
+          "text": "Los artículos 86, 116 y 168 regulan respectivamente los decretos-leyes, los estados excepcionales y la revisión constitucional agravada. No cabe sustituir la forma política del Estado por un decreto ordinario o por una ley de memoria."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 1754,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1754s",
+          "status": "relato",
+          "text": "El artículo 116 exige mayoría absoluta del Congreso a propuesta del Gobierno para declarar el estado de sitio. La especulación sobre provocarlo no demuestra intención o actuación real.",
+          "captionSegment": 732,
+          "captionStartSec": 1754,
+          "captionEndSec": 1774,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s031",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+          "status": "verificacion-externa",
+          "text": "El artículo 116 exige mayoría absoluta del Congreso a propuesta del Gobierno para declarar el estado de sitio. La especulación sobre provocarlo no demuestra intención o actuación real."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3559,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3559s",
+          "status": "relato",
+          "text": "El artículo 86 regula la extraordinaria y urgente necesidad, materias excluidas y sometimiento al Congreso en treinta días. No concede potestad legislativa ilimitada al Ejecutivo.",
+          "captionSegment": 1536,
+          "captionStartSec": 3559,
+          "captionEndSec": 3612,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s054",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3909,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3909s",
+          "status": "relato",
+          "text": "El artículo 168 exige mayorías reforzadas en ambas cámaras, disolución, ratificación por las nuevas Cortes y referéndum. Una ley ordinaria o un decreto no basta.",
+          "captionSegment": 1690,
+          "captionStartSec": 3909,
+          "captionEndSec": 3942,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s060",
+          "claimClassification": "afirmacion_contradicha"
+        }
+      ]
+    },
+    {
+      "id": "ce26-memoria-democratica",
+      "name": "Ley 20/2022 de Memoria Democrática",
+      "kind": "Marco jurídico",
+      "subtitle": "Norma española de memoria democrática",
+      "note": "La Ley 20/2022 regula políticas de memoria y reconocimiento de víctimas. Su texto no modifica por sí mismo la forma política del Estado ni elimina las garantías constitucionales de reforma agravada.",
+      "source": "https://www.boe.es/eli/es/l/2022/10/19/20/con",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/eli/es/l/2022/10/19/20/con",
+          "status": "verificacion-externa",
+          "text": "La Ley 20/2022 regula políticas de memoria y reconocimiento de víctimas. Su texto no modifica por sí mismo la forma política del Estado ni elimina las garantías constitucionales de reforma agravada."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 3909,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3909s",
+          "status": "relato",
+          "text": "El texto de la Ley 20/2022 no establece la abolición de la monarquía. La reforma de la forma política requeriría las garantías constitucionales correspondientes.",
+          "captionSegment": 1690,
+          "captionStartSec": 3909,
+          "captionEndSec": 3942,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s059",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-interconexion-electrica",
+      "name": "Interconexión eléctrica España-Marruecos",
+      "kind": "Organización",
+      "subtitle": "Infraestructura de intercambio eléctrico",
+      "note": "Red Eléctrica documenta dos enlaces puestos en servicio en 1997 y 2006. La existencia de una infraestructura compartida no demuestra los motivos atribuidos a decisiones gubernamentales ni la legalidad de restricciones propuestas por el entrevistado.",
+      "source": "https://www.ree.es/es/sala-de-prensa/especiales/2a-interconexion-electrica-espana-marruecos-proyecto-remo",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.ree.es/es/sala-de-prensa/especiales/2a-interconexion-electrica-espana-marruecos-proyecto-remo",
+          "status": "verificacion-externa",
+          "text": "Red Eléctrica documenta dos enlaces puestos en servicio en 1997 y 2006. La existencia de una infraestructura compartida no demuestra los motivos atribuidos a decisiones gubernamentales ni la legalidad de restricciones propuestas por el entrevistado."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4104,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4104s",
+          "status": "relato",
+          "text": "Red Eléctrica documenta la primera interconexión en 1997 y la segunda puesta en servicio en 2006. La existencia de enlaces no acredita los motivos de los gobiernos ni las insinuaciones sobre terceros.",
+          "captionSegment": 1780,
+          "captionStartSec": 4104,
+          "captionEndSec": 4122,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s063",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-rdl-boyer",
+      "name": "Real Decreto-ley 2/1985",
+      "kind": "Marco jurídico",
+      "subtitle": "Reforma de arrendamientos urbanos de 1985",
+      "note": "El artículo 9 del Real Decreto-ley 2/1985 modificó la prórroga forzosa para contratos posteriores a su entrada en vigor. Las disposiciones aplicables dependen de la fecha y naturaleza de cada contrato; no determinan por sí solas la situación de un caso individual.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1985-8402",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1985-8402",
+          "status": "verificacion-externa",
+          "text": "El artículo 9 del Real Decreto-ley 2/1985 modificó la prórroga forzosa para contratos posteriores a su entrada en vigor. Las disposiciones aplicables dependen de la fecha y naturaleza de cada contrato; no determinan por sí solas la situación de un caso individual."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4602,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4602s",
+          "status": "relato",
+          "text": "El Real Decreto-ley 2/1985 suprimió la prórroga forzosa para nuevos contratos dentro de su ámbito. No determina por sí solo el régimen de un contrato anterior.",
+          "captionSegment": 2001,
+          "captionStartSec": 4602,
+          "captionEndSec": 4623,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s068",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-lau-1994",
+      "name": "Ley 29/1994 de Arrendamientos Urbanos",
+      "kind": "Marco jurídico",
+      "subtitle": "Régimen de alquileres y normas transitorias",
+      "note": "La Ley de Arrendamientos Urbanos de 1994 establece el régimen de los arrendamientos y disposiciones transitorias para los contratos anteriores. No se puede inferir la legalidad de una ocupación o una resolución contractual sin documentos del caso concreto.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1994-26003",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1994-26003",
+          "status": "verificacion-externa",
+          "text": "La Ley de Arrendamientos Urbanos de 1994 establece el régimen de los arrendamientos y disposiciones transitorias para los contratos anteriores. No se puede inferir la legalidad de una ocupación o una resolución contractual sin documentos del caso concreto."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 4602,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4602s",
+          "status": "relato",
+          "text": "La Ley 29/1994 incluye un régimen transitorio diferenciado según las fechas de los contratos. La situación jurídica de una persona concreta requiere consultar su contrato y resoluciones.",
+          "captionSegment": 2001,
+          "captionStartSec": 4602,
+          "captionEndSec": 4623,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s069",
+          "claimClassification": "hecho_documentado_contexto"
+        }
+      ]
+    },
+    {
+      "id": "ce26-cgpj",
+      "name": "Consejo General del Poder Judicial",
+      "kind": "Organización",
+      "subtitle": "Estadísticas de actividad judicial",
+      "note": "La estadística judicial de lanzamientos permite distinguir causas hipotecarias, arrendaticias y otras. RTVE publicó el 29 de septiembre de 2026 una serie que muestra una reducción desde los máximos registrados en 2014; no son todos hogares ni viviendas habituales.",
+      "source": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+      "topic3d": "geopolitics",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · documentación contextual independiente",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+          "status": "verificacion-externa",
+          "text": "La estadística judicial de lanzamientos permite distinguir causas hipotecarias, arrendaticias y otras. RTVE publicó el 29 de septiembre de 2026 una serie que muestra una reducción desde los máximos registrados en 2014; no son todos hogares ni viviendas habituales."
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5036,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5036s",
+          "status": "relato",
+          "text": "RTVE, con datos del CGPJ, documenta descenso desde los niveles de 2014. La afirmación de máximos históricos no es compatible con la serie disponible. La causalidad atribuida a controles del alquiler requiere un análisis separado.",
+          "captionSegment": 2211,
+          "captionStartSec": 5036,
+          "captionEndSec": 5114,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s073",
+          "claimClassification": "afirmacion_contradicha"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · auditoría secuencial · tramo de cierre",
+          "publishedAt": "2026-10-12",
+          "timeSec": 5036,
+          "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5036s",
+          "status": "relato",
+          "text": "La serie derivada del CGPJ publicada por Aldato sitúa 68.091 lanzamientos en 2014 y 24.540 en 2025. Es una comprobación secundaria de una serie oficial; no todos los lanzamientos equivalen a pérdida de vivienda habitual.",
+          "captionSegment": 2211,
+          "captionStartSec": 5036,
+          "captionEndSec": 5114,
+          "captionTimeVerified": true,
+          "minuteVerified": false,
+          "audioVerified": false,
+          "sequentialClaimId": "f02-s074",
+          "claimClassification": "hecho_documentado_contexto"
+        },
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste documental",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://aldato.es/dato/lanzamientos_practicados_total/",
+          "status": "verificacion-externa",
+          "text": "La serie derivada del CGPJ publicada por Aldato sitúa 68.091 lanzamientos en 2014 y 24.540 en 2025. Es una comprobación secundaria de una serie oficial; no todos los lanzamientos equivalen a pérdida de vivienda habitual."
         }
       ]
     }
@@ -2121,6 +3632,270 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
           "text": "El invitado rectifica Tetuán por Tánger al tratar la actividad portuaria. El vínculo registra exclusivamente una mención, sin implicación criminal ni relación personal."
         }
       ]
+    },
+    {
+      "id": "ce26-audit2-edge-40",
+      "a": "ce26-sanchez",
+      "b": "ce26-psoe",
+      "type": "Secretaría general en 2014",
+      "confidence": "documentado",
+      "note": "RTVE documenta la ratificación de Pedro Sánchez como secretario general del PSOE por el congreso extraordinario del 26 de julio de 2014. No acredita motivaciones privadas.",
+      "source": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/",
+          "status": "verificacion-externa",
+          "text": "RTVE documenta la ratificación de Pedro Sánchez como secretario general del PSOE por el congreso extraordinario del 26 de julio de 2014. No acredita motivaciones privadas."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-41",
+      "a": "ce26-villarejo",
+      "b": "ce26-las-saunas",
+      "type": "Coautoría bibliográfica",
+      "confidence": "documentado",
+      "note": "La ficha comercial identifica a José Manuel Villarejo como uno de los autores de la obra con ISBN 9798275864502, sin verificar las alegaciones contenidas en el libro.",
+      "source": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+          "status": "verificacion-externa",
+          "text": "La ficha comercial identifica a José Manuel Villarejo como uno de los autores de la obra con ISBN 9798275864502, sin verificar las alegaciones contenidas en el libro."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-42",
+      "a": "ce26-joaquin-abad",
+      "b": "ce26-las-saunas",
+      "type": "Coautoría bibliográfica",
+      "confidence": "documentado",
+      "note": "El catálogo de Elkar identifica a Joaquín Abad como coautor de la publicación junto con Villarejo; la coautoría no demuestra ninguna acusación del texto.",
+      "source": "https://www.elkar.eus/es/liburu_fitxa/las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/villarejo-jose-manuel/abad-joaquin/9798275864502",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.elkar.eus/es/liburu_fitxa/las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/villarejo-jose-manuel/abad-joaquin/9798275864502",
+          "status": "verificacion-externa",
+          "text": "El catálogo de Elkar identifica a Joaquín Abad como coautor de la publicación junto con Villarejo; la coautoría no demuestra ninguna acusación del texto."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-43",
+      "a": "ce26-regulares-ceuta",
+      "b": "ce26-fuerzas-armadas",
+      "type": "Integración institucional",
+      "confidence": "documentado",
+      "note": "El historial oficial del Ejército identifica al Grupo de Regulares de Ceuta n.º 54 como unidad militar española. No acredita órdenes operativas mencionadas en el episodio.",
+      "source": "https://ejercito.defensa.gob.es/unidades/Ceuta/greg54/Historial/index.html",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://ejercito.defensa.gob.es/unidades/Ceuta/greg54/Historial/index.html",
+          "status": "verificacion-externa",
+          "text": "El historial oficial del Ejército identifica al Grupo de Regulares de Ceuta n.º 54 como unidad militar española. No acredita órdenes operativas mencionadas en el episodio."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-44",
+      "a": "ce26-sanz-roldan",
+      "b": "ce26-iberdrola",
+      "type": "Asesoría internacional",
+      "confidence": "documentado",
+      "note": "El País documenta la incorporación de Félix Sanz Roldán al consejo asesor internacional de Iberdrola en julio de 2020. No acredita influencia sobre investigaciones judiciales.",
+      "source": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+          "status": "verificacion-externa",
+          "text": "El País documenta la incorporación de Félix Sanz Roldán al consejo asesor internacional de Iberdrola en julio de 2020. No acredita influencia sobre investigaciones judiciales."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-45",
+      "a": "ce26-oci",
+      "b": "ce26-sanz-roldan",
+      "type": "Autorización de compatibilidad publicada",
+      "confidence": "documentado",
+      "note": "La información contemporánea atribuye al Portal de Transparencia el visto bueno de la Oficina de Conflictos de Intereses el 29 de junio de 2020. No se dispone del expediente completo.",
+      "source": "https://www.eldiario.es/economia/iberdrola-ficha-ex-director-cni-asesor-galan-pleno-caso-villarejo_1_6124068.html",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.eldiario.es/economia/iberdrola-ficha-ex-director-cni-asesor-galan-pleno-caso-villarejo_1_6124068.html",
+          "status": "verificacion-externa",
+          "text": "La información contemporánea atribuye al Portal de Transparencia el visto bueno de la Oficina de Conflictos de Intereses el 29 de junio de 2020. No se dispone del expediente completo."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-46",
+      "a": "ce26-constitucion-1978",
+      "b": "ce26-memoria-democratica",
+      "type": "Jerarquía normativa y reforma constitucional",
+      "confidence": "documentado",
+      "note": "La Constitución determina la forma política y el procedimiento agravado de modificación del Título II. La Ley 20/2022 no sustituye este procedimiento.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1978-31229",
+          "status": "verificacion-externa",
+          "text": "La Constitución determina la forma política y el procedimiento agravado de modificación del Título II. La Ley 20/2022 no sustituye este procedimiento."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-47",
+      "a": "ce26-rdl-boyer",
+      "b": "ce26-lau-1994",
+      "type": "Régimen transitorio de arrendamientos",
+      "confidence": "documentado",
+      "note": "La Ley 29/1994 distingue el régimen de los contratos de vivienda celebrados a partir de la entrada en vigor de la reforma de 1985. No resuelve un caso particular.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1994-26003",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1994-26003",
+          "status": "verificacion-externa",
+          "text": "La Ley 29/1994 distingue el régimen de los contratos de vivienda celebrados a partir de la entrada en vigor de la reforma de 1985. No resuelve un caso particular."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-48",
+      "a": "ce26-cgpj",
+      "b": "ce26-lau-1994",
+      "type": "Estadística de lanzamientos por arrendamiento",
+      "confidence": "documentado",
+      "note": "La estadística de lanzamientos publicada por el CGPJ incluye procedimientos derivados de la Ley de Arrendamientos Urbanos, distintos de los hipotecarios y otros.",
+      "source": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "hecho_documentado_contexto",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+          "status": "verificacion-externa",
+          "text": "La estadística de lanzamientos publicada por el CGPJ incluye procedimientos derivados de la Ley de Arrendamientos Urbanos, distintos de los hipotecarios y otros."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-49",
+      "a": "ce26-cgpj",
+      "b": "ce26-conspiracion-vivienda",
+      "type": "Contexto estadístico independiente",
+      "confidence": "indicio",
+      "note": "La serie judicial permite contextualizar el debate sobre vivienda. No acredita acusaciones sobre un fallecimiento concreto ni vincula al CGPJ con esos hechos.",
+      "source": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "mencion_contextual",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+          "status": "verificacion-externa",
+          "text": "La serie judicial permite contextualizar el debate sobre vivienda. No acredita acusaciones sobre un fallecimiento concreto ni vincula al CGPJ con esos hechos."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-50",
+      "a": "ce26-villarejo",
+      "b": "ce26-iran-contra",
+      "type": "Referencia histórica en la entrevista",
+      "confidence": "indicio",
+      "note": "El episodio menciona el caso Irán-Contra, documentado por el Departamento de Estado. La arista registra contexto temático, no participación del entrevistado.",
+      "source": "https://history.state.gov/departmenthistory/short-history/shultz",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "mencion_contextual",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://history.state.gov/departmenthistory/short-history/shultz",
+          "status": "verificacion-externa",
+          "text": "El episodio menciona el caso Irán-Contra, documentado por el Departamento de Estado. La arista registra contexto temático, no participación del entrevistado."
+        }
+      ]
+    },
+    {
+      "id": "ce26-audit2-edge-51",
+      "a": "ce26-villarejo",
+      "b": "ce26-interconexion-electrica",
+      "type": "Referencia temática a infraestructura energética",
+      "confidence": "indicio",
+      "note": "La entrevista alude al intercambio energético con Marruecos. Red Eléctrica confirma la infraestructura; no se atribuye al entrevistado responsabilidad en su operación.",
+      "source": "https://www.ree.es/es/sala-de-prensa/especiales/2a-interconexion-electrica-espana-marruecos-proyecto-remo",
+      "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+      "claimStatus": "mencion_contextual",
+      "podcastNotes": [
+        {
+          "episodeId": "coronel-villarejo-ceuta-2026-10-12",
+          "title": "F02 · contraste contextual",
+          "publishedAt": "2026-12-01",
+          "timeSec": null,
+          "source": "https://www.ree.es/es/sala-de-prensa/especiales/2a-interconexion-electrica-espana-marruecos-proyecto-remo",
+          "status": "verificacion-externa",
+          "text": "La entrevista alude al intercambio energético con Marruecos. Red Eléctrica confirma la infraestructura; no se atribuye al entrevistado responsabilidad en su operación."
+        }
+      ]
     }
   ],
   "claims": [
@@ -2637,6 +4412,951 @@ window.IDEA_TELARANA_CEUTA_TRANSCRIPT_REVIEW = {
         "captionStartSec": 812,
         "captionEndSec": 961,
         "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=812s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s017",
+      "topic": "Presunta fuga de información",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se conserva c-05: el relato no aporta informe original ni corroboración independiente. No se identifica a terceros ni se publican datos íntimos, y no se atribuye espionaje como hecho.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 393,
+        "captionEndSegmentExclusive": 449,
+        "captionStartSec": 960,
+        "captionEndSec": 1095,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=960s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s018",
+      "topic": "Infecciones y volumen extraído",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La causa judicial documenta al menos 2,57 GB extraídos en mayo de 2021. No acredita la atribución del ataque, su mecanismo concreto en viaje ni el contenido de los archivos.",
+      "evidence": "https://www.rtve.es/noticias/20230710/audiencia-nacional-archiva-investigacion-pegasus-falta-cooperacion-israel/2451680.shtml",
+      "captionAnchor": {
+        "captionStartSegment": 449,
+        "captionEndSegmentExclusive": 482,
+        "captionStartSec": 1094,
+        "captionEndSec": 1160,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1094s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s019",
+      "topic": "Estado de la investigación judicial en 2026",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La prensa de enero de 2026 documenta un nuevo archivo por falta de cooperación de Israel. La intrusión comprobada no identifica autor ni contenido de la información extraída.",
+      "evidence": "https://elpais.com/espana/2026-01-22/israel-frustra-la-investigacion-de-la-justicia-espanola-sobre-el-espionaje-al-gobierno-de-sanchez-con-pegasus.html",
+      "captionAnchor": {
+        "captionStartSegment": 449,
+        "captionEndSegmentExclusive": 482,
+        "captionStartSec": 1094,
+        "captionEndSec": 1160,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1094s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s020",
+      "topic": "Ratificación como secretario general del PSOE en 2014",
+      "classification": "hecho_documentado_contexto",
+      "finding": "RTVE documenta la ratificación del 26 de julio de 2014 tras las primarias del día 13. No corrobora las hipótesis sobre motivación electoral ni las conversaciones privadas.",
+      "evidence": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/",
+      "captionAnchor": {
+        "captionStartSegment": 482,
+        "captionEndSegmentExclusive": 509,
+        "captionStartSec": 1159,
+        "captionEndSec": 1218,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1159s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s021",
+      "topic": "Relatos personales y supuesta colaboración",
+      "classification": "alegacion_no_acreditada",
+      "finding": "Se conserva la atribución al entrevistado, sin dar por acreditados informantes privados ni circunstancias personales. No se crean fichas o relaciones acusatorias para personas no identificadas inequívocamente.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 509,
+        "captionEndSegmentExclusive": 553,
+        "captionStartSec": 1216,
+        "captionEndSec": 1327,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1216s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s022",
+      "topic": "Identificación bibliográfica de otra obra citada",
+      "classification": "hecho_documentado_contexto",
+      "finding": "Dos catálogos comerciales identifican una publicación de José Manuel Villarejo y Joaquín Abad, ISBN 9798275864502. Su existencia no corrobora el contenido del libro.",
+      "evidence": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+      "captionAnchor": {
+        "captionStartSegment": 553,
+        "captionEndSegmentExclusive": 557,
+        "captionStartSec": 1324,
+        "captionEndSec": 1339,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1324s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s023",
+      "topic": "Segundo catálogo bibliográfico",
+      "classification": "hecho_documentado_contexto",
+      "finding": "Elkar coincide en autores e ISBN; no constituye prueba independiente sobre las alegaciones de la publicación.",
+      "evidence": "https://www.elkar.eus/es/liburu_fitxa/las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/villarejo-jose-manuel/abad-joaquin/9798275864502",
+      "captionAnchor": {
+        "captionStartSegment": 553,
+        "captionEndSegmentExclusive": 557,
+        "captionStartSec": 1324,
+        "captionEndSec": 1339,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1324s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s024",
+      "topic": "Alegaciones de vigilancia y extorsión",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se reutiliza c-07. No hay material pericial, grabaciones autenticadas ni expediente aportado que permita convertir las acusaciones en hechos. No se vincula a personas con delitos ni se reproduce información íntima.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 557,
+        "captionEndSegmentExclusive": 619,
+        "captionStartSec": 1335,
+        "captionEndSec": 1491,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1335s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s025",
+      "topic": "Motivos atribuidos al ascenso político",
+      "classification": "alegacion_no_acreditada",
+      "finding": "La entrevista atribuye el ascenso político a conexiones personales y a presuntos favores. No presenta pruebas independientes; no se infieren causas de la elección interna a partir de la mera pertenencia al mismo partido.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 619,
+        "captionEndSegmentExclusive": 646,
+        "captionStartSec": 1488,
+        "captionEndSec": 1552,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1488s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s026",
+      "topic": "Supuestas comunicaciones internas de inteligencia",
+      "classification": "alegacion_no_acreditada",
+      "finding": "No se aporta comunicación, acta o documento oficial que permita probar el circuito de información ni las respuestas atribuidas a Casteleiro y Robles.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 646,
+        "captionEndSegmentExclusive": 658,
+        "captionStartSec": 1549,
+        "captionEndSec": 1583,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1549s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s027",
+      "topic": "Cifra de personal militar en activo",
+      "classification": "afirmacion_contradicha",
+      "finding": "El Diario de Sesiones del Congreso recoge 116.852 militares en servicio activo al 1 de enero de 2026. La afirmación de 200.000 no coincide con esta definición oficial.",
+      "evidence": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-15-CO-492.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "captionAnchor": {
+        "captionStartSegment": 658,
+        "captionEndSegmentExclusive": 670,
+        "captionStartSec": 1580,
+        "captionEndSec": 1613,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1580s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s028",
+      "topic": "Recuento alternativo oficial de efectivos",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La resolución de 2 de enero de 2026 publica 128.305 efectivos en el universo establecido por la Ley Orgánica 9/2011 para representación profesional. No debe confundirse con el total de servicio activo.",
+      "evidence": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-356",
+      "captionAnchor": {
+        "captionStartSegment": 658,
+        "captionEndSegmentExclusive": 670,
+        "captionStartSec": 1580,
+        "captionEndSec": 1613,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1580s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s029",
+      "topic": "Relato autobiográfico de actividad de inteligencia",
+      "classification": "relato_no_verificado",
+      "finding": "Se trata de recuerdos profesionales y atribuciones a terceros, sin documentación reproducida ni confirmación de identidad y cometido de todos los mencionados. No se registra una operación de inteligencia como hecho comprobado.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 670,
+        "captionEndSegmentExclusive": 705,
+        "captionStartSec": 1610,
+        "captionEndSec": 1693,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1610s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s030",
+      "topic": "Supuesta división política dentro del CNI",
+      "classification": "alegacion_no_acreditada",
+      "finding": "El relato no aporta nombramientos, expedientes ni evidencia representativa que permita establecer la división interna y sus motivos. Se conserva como apreciación atribuida.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 705,
+        "captionEndSegmentExclusive": 732,
+        "captionStartSec": 1690,
+        "captionEndSec": 1755,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1690s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s031",
+      "topic": "Estado de sitio y elecciones",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El artículo 116 exige mayoría absoluta del Congreso a propuesta del Gobierno para declarar el estado de sitio. La especulación sobre provocarlo no demuestra intención o actuación real.",
+      "evidence": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774",
+      "captionAnchor": {
+        "captionStartSegment": 732,
+        "captionEndSegmentExclusive": 739,
+        "captionStartSec": 1754,
+        "captionEndSec": 1774,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1754s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s032",
+      "topic": "Actuaciones policiales y estimación de efectivos locales",
+      "classification": "relato_no_verificado",
+      "finding": "No se acredita aquí el número de efectivos presentes ni el propósito atribuido al despliegue. No se presentan valoraciones tácticas como hechos.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 739,
+        "captionEndSegmentExclusive": 761,
+        "captionStartSec": 1771,
+        "captionEndSec": 1824,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1771s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s033",
+      "topic": "Identificación de la unidad militar",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La página institucional del Ejército confirma la existencia e historial del Grupo de Regulares de Ceuta n.º 54. No se verifican detalles sobre capacidades concretas ni órdenes operativas alegadas.",
+      "evidence": "https://ejercito.defensa.gob.es/unidades/Ceuta/greg54/Historial/index.html",
+      "captionAnchor": {
+        "captionStartSegment": 761,
+        "captionEndSegmentExclusive": 786,
+        "captionStartSec": 1821,
+        "captionEndSec": 1876,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1821s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s034",
+      "topic": "Valoración política y atribución de motivaciones",
+      "classification": "opinion",
+      "finding": "Juicios de valor y especulaciones sobre estrategias de poder; no constituyen evidencia de delitos o de un propósito institucional concreto.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 786,
+        "captionEndSegmentExclusive": 825,
+        "captionStartSec": 1873,
+        "captionEndSec": 1962,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1873s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s035",
+      "topic": "Referencias a otras empresas y personas",
+      "classification": "alegacion_no_acreditada",
+      "finding": "El entrevistado admite incertidumbre sobre la empresa a la que alude y remite a declaraciones de terceros. No se crea una relación ilícita con una compañía sin prueba documental.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 825,
+        "captionEndSegmentExclusive": 844,
+        "captionStartSec": 1960,
+        "captionEndSec": 2008,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=1960s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s036",
+      "topic": "Asesoría internacional de Iberdrola",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El País informó de la incorporación de Sanz Roldán al consejo asesor internacional de Iberdrola en julio de 2020. La relación profesional no acredita influencia sobre procedimientos judiciales.",
+      "evidence": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html",
+      "captionAnchor": {
+        "captionStartSegment": 844,
+        "captionEndSegmentExclusive": 863,
+        "captionStartSec": 2006,
+        "captionEndSec": 2047,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2006s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s037",
+      "topic": "Autorización previa de compatibilidad",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La información contemporánea atribuye al Portal de Transparencia la autorización de 29 de junio de 2020. No se ha recuperado aquí el expediente íntegro de compatibilidad.",
+      "evidence": "https://www.eldiario.es/economia/iberdrola-ficha-ex-director-cni-asesor-galan-pleno-caso-villarejo_1_6124068.html",
+      "captionAnchor": {
+        "captionStartSegment": 844,
+        "captionEndSegmentExclusive": 863,
+        "captionStartSec": 2006,
+        "captionEndSec": 2047,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2006s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s038",
+      "topic": "Alcance de la incompatibilidad durante dos años",
+      "classification": "afirmacion_matizada",
+      "finding": "El artículo 15 de la Ley 3/2015 establece restricciones y un procedimiento de declaración y valoración previa. No equivale a una prohibición absoluta de toda actividad privada durante dos años.",
+      "evidence": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3444",
+      "captionAnchor": {
+        "captionStartSegment": 854,
+        "captionEndSegmentExclusive": 863,
+        "captionStartSec": 2027,
+        "captionEndSec": 2047,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2027s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s039",
+      "topic": "Opiniones sobre independencia judicial y referencias a litigios",
+      "classification": "relato_no_verificado",
+      "finding": "La valoración de magistrados y alusiones a presiones no acreditan interferencia judicial. No se atribuye responsabilidad por causas o decisiones que no estén identificadas con resolución concreta.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 863,
+        "captionEndSegmentExclusive": 930,
+        "captionStartSec": 2045,
+        "captionEndSec": 2208,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2045s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s040",
+      "topic": "Sucesión monárquica y rumores de vida privada",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se mantiene c-09: las afirmaciones privadas y acusaciones no se corroboran ni se reproducen. El comunicado institucional reconoce a Moulay Hassan como príncipe heredero; no permite deducir hechos privados.",
+      "evidence": "https://maroc.ma/es/noticias/comunicado-del-gabinete-real-3",
+      "captionAnchor": {
+        "captionStartSegment": 930,
+        "captionEndSegmentExclusive": 1034,
+        "captionStartSec": 2206,
+        "captionEndSec": 2453,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2206s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s041",
+      "topic": "Estructura económica y acusaciones generales",
+      "classification": "reutilizacion_contraste",
+      "finding": "La cifra y las hipótesis sobre tráfico de drogas ya constan en c-10 y c-18. No se acreditan nuevas conexiones delictivas de autoridades o particulares.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1034,
+        "captionEndSegmentExclusive": 1065,
+        "captionStartSec": 2450,
+        "captionEndSec": 2518,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2450s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s042",
+      "topic": "Duración de prisión provisional",
+      "classification": "hecho_documentado_contexto",
+      "finding": "RTVE documenta prisión provisional desde noviembre de 2017 y puesta en libertad el 3 de marzo de 2021. No se verifican los testimonios de otros presos ni acusaciones genéricas.",
+      "evidence": "https://www.rtve.es/noticias/20210303/anticorrupcion-pide-libertad-comisario-villarejo-caso-tandem/2080231.shtml",
+      "captionAnchor": {
+        "captionStartSegment": 1065,
+        "captionEndSegmentExclusive": 1086,
+        "captionStartSec": 2515,
+        "captionEndSec": 2564,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2515s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s043",
+      "topic": "Opinión sobre incentivos económicos y política antidroga",
+      "classification": "opinion",
+      "finding": "El juicio sobre precios, incentivos y política de drogas carece de base estadística específica en el episodio. No se infiere que una autoridad determinada participe en tráfico.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1086,
+        "captionEndSegmentExclusive": 1101,
+        "captionStartSec": 2561,
+        "captionEndSec": 2599,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2561s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s044",
+      "topic": "Contexto histórico del caso Irán-Contra",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El Departamento de Estado describe la financiación encubierta de los contras mediante ingresos de ventas de armas a Irán. Debe separarse de las acusaciones paralelas de narcotráfico.",
+      "evidence": "https://history.state.gov/departmenthistory/short-history/shultz",
+      "captionAnchor": {
+        "captionStartSegment": 1101,
+        "captionEndSegmentExclusive": 1109,
+        "captionStartSec": 2596,
+        "captionEndSec": 2617,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2596s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s045",
+      "topic": "Límites de la evidencia sobre la CIA",
+      "classification": "afirmacion_matizada",
+      "finding": "El informe del Inspector General de Justicia examina acusaciones relacionadas con la Contra y el tráfico de cocaína; no encontró evidencia suficiente para respaldar determinadas imputaciones directas de participación de la CIA. Su alcance no resuelve toda la controversia.",
+      "evidence": "https://oig.justice.gov/sites/default/files/archive/special/9712/ch09p2.htm",
+      "captionAnchor": {
+        "captionStartSegment": 1101,
+        "captionEndSegmentExclusive": 1109,
+        "captionStartSec": 2596,
+        "captionEndSec": 2617,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2596s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s046",
+      "topic": "Alcance del informe del Inspector General",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El resumen del informe precisa que se concentra en la conducta del Departamento de Justicia y no reinvestiga todas las acusaciones generales sobre los Contras; no cabe extrapolarlo a una exoneración universal.",
+      "evidence": "https://oig.justice.gov/sites/default/files/archive/special/9712/exsump1.htm",
+      "captionAnchor": {
+        "captionStartSegment": 1101,
+        "captionEndSegmentExclusive": 1109,
+        "captionStartSec": 2596,
+        "captionEndSec": 2617,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2596s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s047",
+      "topic": "Especulaciones sobre cambios de poder e inteligencia",
+      "classification": "reutilizacion_contraste",
+      "finding": "La entrevista mezcla predicciones sucesorias, detalles privados y acusaciones no documentadas. Se conserva la incertidumbre sin incorporar nuevas identidades, imputaciones o vínculos basados en rumores.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1109,
+        "captionEndSegmentExclusive": 1247,
+        "captionStartSec": 2613,
+        "captionEndSec": 2932,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2613s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s048",
+      "topic": "Supuesta reunión del 15 de marzo de 2026",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se conserva c-02 y c-03. Las comunicaciones oficiales de julio no prueban una reunión clandestina en marzo. No se incorpora un supuesto hecho fechado a la cronología.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1247,
+        "captionEndSegmentExclusive": 1273,
+        "captionStartSec": 2931,
+        "captionEndSec": 2985,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2931s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s049",
+      "topic": "Propuesta de retorno y atribución de organización de crisis",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se conservan c-01 y c-16. No se demuestra la existencia de un plan institucional ni su legalidad; la normativa sobre protección internacional impide presumir lícita una expulsión colectiva.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1273,
+        "captionEndSegmentExclusive": 1329,
+        "captionStartSec": 2983,
+        "captionEndSec": 3118,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=2983s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s050",
+      "topic": "Cifras sucesivas de permanencia y retornos",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se conserva c-17; las cifras alegadas no están acompañadas de una fecha de corte y definición compatibles. No se suman ni se equiparan entradas, retornos y personas presentes.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1329,
+        "captionEndSegmentExclusive": 1377,
+        "captionStartSec": 3115,
+        "captionEndSec": 3222,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3115s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s051",
+      "topic": "Relato de condiciones de prisión y valoraciones",
+      "classification": "relato_no_verificado",
+      "finding": "Los recuerdos de condiciones de estancia y comparaciones retóricas no se han corroborado con documentación penitenciaria. No se infieren vulneraciones individuales.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1377,
+        "captionEndSegmentExclusive": 1429,
+        "captionStartSec": 3220,
+        "captionEndSec": 3326,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3220s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s052",
+      "topic": "Supuestas capturas institucionales y pronósticos electorales",
+      "classification": "opinion_prediccion",
+      "finding": "El invitado expresa una valoración de nombramientos y anticipa incidentes sin criterios observables definidos. No se convierte una predicción vaga en hecho ni se reproducen referencias a atentados como evidencia causal.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1429,
+        "captionEndSegmentExclusive": 1508,
+        "captionStartSec": 3325,
+        "captionEndSec": 3498,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3325s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s053",
+      "topic": "Ascenso al poder de Hitler y comparación contemporánea",
+      "classification": "afirmacion_matizada",
+      "finding": "El USHMM explica el nombramiento de Hitler como canciller y la posterior Ley Habilitante aprobada bajo intimidación. Ganar pluralidades electorales no equivale a ser elegido canciller por mayoría absoluta. La analogía política actual no prueba equivalencia institucional.",
+      "evidence": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power",
+      "captionAnchor": {
+        "captionStartSegment": 1508,
+        "captionEndSegmentExclusive": 1536,
+        "captionStartSec": 3495,
+        "captionEndSec": 3561,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3495s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s054",
+      "topic": "Límites constitucionales del decreto-ley",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El artículo 86 regula la extraordinaria y urgente necesidad, materias excluidas y sometimiento al Congreso en treinta días. No concede potestad legislativa ilimitada al Ejecutivo.",
+      "evidence": "https://boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "captionAnchor": {
+        "captionStartSegment": 1536,
+        "captionEndSegmentExclusive": 1560,
+        "captionStartSec": 3559,
+        "captionEndSec": 3612,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3559s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s055",
+      "topic": "Afirmaciones autobiográficas sobre estudios",
+      "classification": "relato_no_verificado",
+      "finding": "No se aporta expediente académico. Las comparaciones personales y valoraciones se conservan como relato no corroborado.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1560,
+        "captionEndSegmentExclusive": 1577,
+        "captionStartSec": 3610,
+        "captionEndSec": 3647,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3610s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s056",
+      "topic": "Elecciones municipales de 1931 y Guerra Civil",
+      "classification": "afirmacion_matizada",
+      "finding": "El Congreso contextualiza los comicios municipales como plebiscito político entre monarquía y república. Reducir el origen de la guerra a una sola fuerza o a un único acontecimiento no se desprende de esta documentación.",
+      "evidence": "https://www.congreso.es/en/web/guest/cem/iirepesp",
+      "captionAnchor": {
+        "captionStartSegment": 1577,
+        "captionEndSegmentExclusive": 1609,
+        "captionStartSec": 3646,
+        "captionEndSec": 3723,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3646s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s057",
+      "topic": "Memoria democrática y testimonios policiales",
+      "classification": "alegacion_no_acreditada",
+      "finding": "No se acredita la autoría ilícita de políticas públicas ni los recuerdos operativos relatados. Se omiten detalles de actuaciones violentas y acusaciones personales no documentadas.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1609,
+        "captionEndSegmentExclusive": 1650,
+        "captionStartSec": 3720,
+        "captionEndSec": 3823,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3720s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s058",
+      "topic": "Evaluación política de la crisis y expectativas",
+      "classification": "opinion_prediccion",
+      "finding": "Las conclusiones sobre lealtad, negocios e intención futura no derivan de una prueba independiente. No se convierte una valoración política en un vínculo criminal.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1650,
+        "captionEndSegmentExclusive": 1690,
+        "captionStartSec": 3820,
+        "captionEndSec": 3911,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3820s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s059",
+      "topic": "Alcance jurídico de la Ley de Memoria Democrática",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El texto de la Ley 20/2022 no establece la abolición de la monarquía. La reforma de la forma política requeriría las garantías constitucionales correspondientes.",
+      "evidence": "https://www.boe.es/eli/es/l/2022/10/19/20/con",
+      "captionAnchor": {
+        "captionStartSegment": 1690,
+        "captionEndSegmentExclusive": 1706,
+        "captionStartSec": 3909,
+        "captionEndSec": 3942,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3909s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s060",
+      "topic": "Procedimiento para cambiar la forma política del Estado",
+      "classification": "afirmacion_contradicha",
+      "finding": "El artículo 168 exige mayorías reforzadas en ambas cámaras, disolución, ratificación por las nuevas Cortes y referéndum. Una ley ordinaria o un decreto no basta.",
+      "evidence": "https://boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "captionAnchor": {
+        "captionStartSegment": 1690,
+        "captionEndSegmentExclusive": 1706,
+        "captionStartSec": 3909,
+        "captionEndSec": 3942,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3909s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s061",
+      "topic": "Predicción de huida y eventual conflicto territorial",
+      "classification": "prediccion_no_verificada",
+      "finding": "La entrevista formula escenarios condicionales sin plazo ni criterio de éxito suficientemente definido. No se atribuye culpabilidad ni se verifica la intención de huir; no se registran como acontecimientos.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1706,
+        "captionEndSegmentExclusive": 1738,
+        "captionStartSec": 3939,
+        "captionEndSec": 4015,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=3939s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s062",
+      "topic": "Comparaciones militares y propuestas geopolíticas",
+      "classification": "opinion",
+      "finding": "Se registran únicamente las valoraciones de carácter general. No se acreditan supuestas compras, amenazas o negociaciones y no se extraen detalles operativos o propuestas de coerción.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1738,
+        "captionEndSegmentExclusive": 1781,
+        "captionStartSec": 4012,
+        "captionEndSec": 4109,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4012s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s063",
+      "topic": "Infraestructura energética compartida",
+      "classification": "hecho_documentado_contexto",
+      "finding": "Red Eléctrica documenta la primera interconexión en 1997 y la segunda puesta en servicio en 2006. La existencia de enlaces no acredita los motivos de los gobiernos ni las insinuaciones sobre terceros.",
+      "evidence": "https://www.ree.es/es/sala-de-prensa/especiales/2a-interconexion-electrica-espana-marruecos-proyecto-remo",
+      "captionAnchor": {
+        "captionStartSegment": 1780,
+        "captionEndSegmentExclusive": 1787,
+        "captionStartSec": 4104,
+        "captionEndSec": 4122,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4104s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s064",
+      "topic": "Relatos y valoraciones de potencias y servicios de inteligencia",
+      "classification": "opinion_relato",
+      "finding": "Las afirmaciones sobre acuerdos personales y comportamiento de servicios extranjeros carecen de documentos verificables en el episodio. No se deduce una política oficial a partir de experiencias atribuidas.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1787,
+        "captionEndSegmentExclusive": 1828,
+        "captionStartSec": 4120,
+        "captionEndSec": 4216,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4120s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s065",
+      "topic": "Referencia a incidente diplomático de 2003",
+      "classification": "reutilizacion_contraste",
+      "finding": "El acontecimiento relativo a la bandera estadounidense de 2003 ya consta como hito F01. No se duplica; tampoco se prueba una consecuencia causal en las relaciones actuales.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1828,
+        "captionEndSegmentExclusive": 1835,
+        "captionStartSec": 4214,
+        "captionEndSec": 4234,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4214s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s066",
+      "topic": "Autobiografía y opiniones sobre la Transición y partidos",
+      "classification": "opinion_relato",
+      "finding": "Valoraciones personales de patriotismo, calidad institucional y recuerdos profesionales; no constituyen una medición de actuación de los partidos ni prueba de un plan de sabotaje.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1835,
+        "captionEndSegmentExclusive": 1919,
+        "captionStartSec": 4232,
+        "captionEndSec": 4416,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4232s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s067",
+      "topic": "Interpretación de un conflicto de vivienda",
+      "classification": "reutilizacion_contraste",
+      "finding": "Se conserva c-12. No se han recuperado documentos contractuales, sanitarios, contables o judiciales que sustenten las imputaciones personales o cifras de subvenciones. No se publican datos privados ni vínculos criminales.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 1919,
+        "captionEndSegmentExclusive": 2001,
+        "captionStartSec": 4414,
+        "captionEndSec": 4605,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4414s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s068",
+      "topic": "Reforma de arrendamientos de 1985",
+      "classification": "hecho_documentado_contexto",
+      "finding": "El Real Decreto-ley 2/1985 suprimió la prórroga forzosa para nuevos contratos dentro de su ámbito. No determina por sí solo el régimen de un contrato anterior.",
+      "evidence": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1985-8402",
+      "captionAnchor": {
+        "captionStartSegment": 2001,
+        "captionEndSegmentExclusive": 2008,
+        "captionStartSec": 4602,
+        "captionEndSec": 4623,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4602s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s069",
+      "topic": "Ley de Arrendamientos Urbanos y transición contractual",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La Ley 29/1994 incluye un régimen transitorio diferenciado según las fechas de los contratos. La situación jurídica de una persona concreta requiere consultar su contrato y resoluciones.",
+      "evidence": "https://boe.es/buscar/act.php?id=BOE-A-1994-26003",
+      "captionAnchor": {
+        "captionStartSegment": 2001,
+        "captionEndSegmentExclusive": 2008,
+        "captionStartSec": 4602,
+        "captionEndSec": 4623,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4602s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s070",
+      "topic": "Relatos médicos y judiciales no acreditados",
+      "classification": "relato_no_verificado",
+      "finding": "El invitado relata un episodio de salud y atribuye presiones judiciales. No se dispone de informes médicos, autos o pruebas de intencionalidad; no se publican hipótesis de daño ni datos personales de terceros.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2008,
+        "captionEndSegmentExclusive": 2116,
+        "captionStartSec": 4620,
+        "captionEndSec": 4835,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4620s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s071",
+      "topic": "Reiteración de sospechas y relatos sobre protestas",
+      "classification": "reutilizacion_contraste",
+      "finding": "No se puede determinar la causa de un fallecimiento mediante imágenes o comentarios. Los relatos sobre activistas no se corroboran con expediente, estadísticas ni pruebas independientes.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2116,
+        "captionEndSegmentExclusive": 2186,
+        "captionStartSec": 4833,
+        "captionEndSec": 4986,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4833s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s072",
+      "topic": "Afirmaciones sobre vivienda protegida",
+      "classification": "alegacion_no_acreditada",
+      "finding": "No se recupera documentación registral o contractual que acredite la acusación individual. No se infieren ilícitos por ser beneficiario de una vivienda protegida.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2186,
+        "captionEndSegmentExclusive": 2211,
+        "captionStartSec": 4984,
+        "captionEndSec": 5038,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=4984s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s073",
+      "topic": "Evolución de lanzamientos judiciales",
+      "classification": "afirmacion_contradicha",
+      "finding": "RTVE, con datos del CGPJ, documenta descenso desde los niveles de 2014. La afirmación de máximos históricos no es compatible con la serie disponible. La causalidad atribuida a controles del alquiler requiere un análisis separado.",
+      "evidence": "https://www.rtve.es/noticias/20260929/datos-desahucios-espana-tres-cada-cuatro-alquileres/17244517.shtml",
+      "captionAnchor": {
+        "captionStartSegment": 2211,
+        "captionEndSegmentExclusive": 2244,
+        "captionStartSec": 5036,
+        "captionEndSec": 5114,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5036s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s074",
+      "topic": "Comprobación de magnitudes históricas",
+      "classification": "hecho_documentado_contexto",
+      "finding": "La serie derivada del CGPJ publicada por Aldato sitúa 68.091 lanzamientos en 2014 y 24.540 en 2025. Es una comprobación secundaria de una serie oficial; no todos los lanzamientos equivalen a pérdida de vivienda habitual.",
+      "evidence": "https://aldato.es/dato/lanzamientos_practicados_total/",
+      "captionAnchor": {
+        "captionStartSegment": 2211,
+        "captionEndSegmentExclusive": 2244,
+        "captionStartSec": 5036,
+        "captionEndSec": 5114,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5036s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s075",
+      "topic": "Opiniones sobre política hipotecaria y sospechas sobre fallecimiento",
+      "classification": "reutilizacion_contraste",
+      "finding": "Las propuestas sobre hipotecas son opiniones de política económica; no acreditan causas de muerte o manipulación electoral. No se crean relaciones con personas particulares ni se presenta una fecha de fallecimiento como hecho sin fuente independiente.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2244,
+        "captionEndSegmentExclusive": 2320,
+        "captionStartSec": 5113,
+        "captionEndSec": 5281,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5113s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s076",
+      "topic": "Predicciones sobre campaña y alusiones mediáticas",
+      "classification": "prediccion_no_verificada",
+      "finding": "Se conservan las predicciones vagas y alusiones a financiación sin documentos aportados. Las identidades mal transcritas no se resuelven por conjetura; no se crea una ficha acusatoria.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2320,
+        "captionEndSegmentExclusive": 2365,
+        "captionStartSec": 5280,
+        "captionEndSec": 5375,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5280s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s077",
+      "topic": "Recuerdos personales y valoración del Estado de derecho",
+      "classification": "opinion_relato",
+      "finding": "La entrevista incorpora recuerdos sobre salud, escritura y prisión, así como una defensa declarada del Estado de derecho. No se publican datos íntimos ni se presentan relatos de edición como hechos verificados.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2365,
+        "captionEndSegmentExclusive": 2411,
+        "captionStartSec": 5372,
+        "captionEndSec": 5480,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5372s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s078",
+      "topic": "Recapitulación promocional del libro",
+      "classification": "reutilizacion_contraste",
+      "finding": "El cierre reitera la presentación de c-13 y las hipótesis de c-01 a c-04. No se ha localizado ficha bibliográfica independiente inequívoca de esta obra; no se duplica el registro ni se elevan sus acusaciones a hechos.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2411,
+        "captionEndSegmentExclusive": 2475,
+        "captionStartSec": 5478,
+        "captionEndSec": 5617,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5478s",
+        "audioVerified": false
+      }
+    },
+    {
+      "id": "f02-s079",
+      "topic": "Despedida y llamada a suscripción",
+      "classification": "contexto_editorial",
+      "finding": "Despedida y material de cierre, sin afirmaciones factuales nuevas que justifiquen entidades o vínculos adicionales.",
+      "evidence": null,
+      "captionAnchor": {
+        "captionStartSegment": 2475,
+        "captionEndSegmentExclusive": 2487,
+        "captionStartSec": 5615,
+        "captionEndSec": 5640,
+        "source": "https://www.youtube.com/watch?v=qARZpON9_j0&t=5615s",
         "audioVerified": false
       }
     }

@@ -9263,6 +9263,163 @@
         ],
         "methodologicalLimits": "Se acredita la declaración pública y su fecha, no se afirma que cada extremo de su relato haya sido verificado independientemente."
       }
+    },
+    {
+      "id": "study-f02-psoe-ratificacion-2014",
+      "y": 2014.5643835616438,
+      "t": "Pedro Sánchez ratificado como secretario general del PSOE",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El congreso federal extraordinario del PSOE ratificó el 26 de julio de 2014 el resultado de la consulta a sus militantes del día 13, que había elegido a Pedro Sánchez para suceder a Alfredo Pérez Rubalcaba.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "2014-07-26",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · Congreso extraordinario del PSOE",
+          "url": "https://www.rtve.es/play/videos/informativo-24h/pedro-sanchez-proclamado-secretario-general-del-psoe/2683295/"
+        },
+        "relatedTelarana": [
+          "ce26-sanchez",
+          "ce26-psoe"
+        ],
+        "methodologicalLimits": "Fecha de proclamación en congreso, distinta de las primarias; no acredita los motivos que atribuye el entrevistado."
+      }
+    },
+    {
+      "id": "study-f02-sanz-roldan-iberdrola-2020",
+      "y": 2020.5573770491803,
+      "t": "Anuncio de la incorporación de Félix Sanz Roldán a Iberdrola",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El País informó el 23 de julio de 2020 de la incorporación del exdirector del Centro Nacional de Inteligencia al consejo asesor internacional de Iberdrola, después de la autorización de compatibilidad.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "2020-07-23",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "El País · incorporación al consejo asesor",
+          "url": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html"
+        },
+        "relatedTelarana": [
+          "ce26-sanz-roldan",
+          "ce26-iberdrola",
+          "ce26-oci"
+        ],
+        "methodologicalLimits": "Fecha de publicación periodística, no necesariamente de inicio contractual. No acredita influencia en procedimientos judiciales."
+      }
+    },
+    {
+      "id": "study-f02-pegasus-archivo-2023",
+      "y": 2023.5205479452054,
+      "t": "Archivo provisional de la investigación española sobre Pegasus",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El juez de la Audiencia Nacional José Luis Calama acordó el sobreseimiento provisional de la causa relativa al espionaje de teléfonos de miembros del Gobierno de España, ante la falta de cooperación jurídica de Israel.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "2023-07-10",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "RTVE · resolución de archivo provisional",
+          "url": "https://www.rtve.es/noticias/20230710/audiencia-nacional-archiva-investigacion-pegasus-falta-cooperacion-israel/2451680.shtml"
+        },
+        "relatedTelarana": [
+          "ce26-pegasus",
+          "ce26-sanchez",
+          "ce26-robles"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada; no equivale a identificación de los autores ni demuestra el contenido de la información extraída."
+      }
+    },
+    {
+      "id": "study-f02-reforma-arrendamientos-1985",
+      "y": 1985.3260273972603,
+      "t": "Aprobación del Real Decreto-ley 2/1985 sobre medidas de política económica",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "El Real Decreto-ley 2/1985, de 30 de abril, introdujo cambios en el régimen de arrendamientos urbanos, incluyendo la supresión de la prórroga forzosa dentro del ámbito temporal definido en el artículo 9.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "1985-04-30",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto-ley 2/1985",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1985-8402"
+        },
+        "relatedTelarana": [
+          "ce26-rdl-boyer",
+          "ce26-lau-1994"
+        ],
+        "methodologicalLimits": "Fecha de la disposición; publicada el 9 de mayo de 1985. No resuelve la situación jurídica de contratos individuales."
+      }
+    },
+    {
+      "id": "study-f02-lau-1994",
+      "y": 1994.8958904109588,
+      "t": "Aprobación de la Ley 29/1994 de Arrendamientos Urbanos",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F02 · contexto documental",
+      "d": "La Ley 29/1994, de 24 de noviembre, estableció el régimen jurídico de arrendamientos urbanos y disposiciones transitorias que distinguen contratos anteriores y posteriores a la reforma de 1985.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 2,
+        "sourceTitle": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
+        "status": "hecho_documentado",
+        "date": "1994-11-24",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "BOE · Ley 29/1994",
+          "url": "https://boe.es/buscar/act.php?id=BOE-A-1994-26003"
+        },
+        "relatedTelarana": [
+          "ce26-lau-1994",
+          "ce26-rdl-boyer"
+        ],
+        "methodologicalLimits": "Fecha de la ley, publicada el 25 de noviembre; su aplicación a un contrato concreto requiere documentación propia del caso."
+      }
     }
   ]
 }

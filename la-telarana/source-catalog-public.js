@@ -51,7 +51,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 15,
       "targetReferences": 5,
-      "textCoverage": 15.8,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": {
         "total": 18,
@@ -63,12 +63,12 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       },
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 29,
-      "recordedChecks": 16,
+      "recordedStatements": 78,
+      "recordedChecks": 42,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 393,
+        "reviewedSegments": 2487,
         "totalSegments": 2487,
         "complete": false
       }

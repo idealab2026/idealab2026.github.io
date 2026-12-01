@@ -73,3 +73,13 @@ assert.equal(study.sequentialClaims.length,ep.strictAudit.reviewedClaims);
 assert(ep.strictAudit.reviewedSegments>=393);
 assert.equal(ep.strictAudit.textCoverage,Math.round(1000*ep.strictAudit.reviewedSegments/2487)/10);
 assert(study.sequentialClaims.every(c=>c.captionAnchor.captionEndSegmentExclusive<=ep.strictAudit.reviewedSegments&&c.captionAnchor.audioVerified===false));
+
+// F02: cierre exclusivamente textual, sin confundirlo con el cotejo audiovisual.
+assert.equal(ep.strictAudit.reviewedSegments,2487);
+assert.equal(ep.strictAudit.textCoverage,100);
+assert.equal(ep.strictAudit.strictComplete,false);
+assert.equal(ep.strictAudit.audioVerified,false);
+assert(ep.strictAudit.reviewedRanges.every((r,i)=>r[0]===(i?ep.strictAudit.reviewedRanges[i-1][1]:0)&&r[1]>r[0]));
+assert.equal(ep.strictAudit.reviewedRanges.at(-1)[1],2487);
+assert.equal(new Set([...study.claims,...study.sequentialClaims].filter(c=>c.evidence).map(c=>c.evidence)).size,ep.strictAudit.distinctCombinedEvidenceUrls);
+assert(hist.items.filter(x=>x.investigation.sourceOrder===2).every(e=>e.investigation.relatedTelarana.every(id=>ids.has(id)||id.startsWith("ce26-"))));

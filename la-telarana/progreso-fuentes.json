@@ -338,7 +338,7 @@
       "order": 2,
       "videoId": "qARZpON9_j0",
       "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
-      "status": "contrastes_18_afirmaciones_y_8_hitos_publicados_aun_sin_audio_minutado",
+      "status": "cobertura_textual_secuencial_100_audio_y_qa_integral_pendientes",
       "sourceUrl": "https://www.youtube.com/watch?v=qARZpON9_j0",
       "publishedAt": "2026-10-12",
       "publicData": "podcast-coronel-elecciones-2026-preliminar.js",
@@ -351,9 +351,9 @@
       "rawTranscriptAvailable": true,
       "verifiedMinuteReferences": 0,
       "reviewComplete": false,
-      "qualityNotes": "Transcripción completa revisada, sin minutajes ni identificación de hablante por segmento. Contrastadas 18 afirmaciones o bloques con fuentes externas, incluidos avisos oficiales del CNI, resolución de la Eurocámara, retornos y límites jurídicos. Cotejo del audio y minutajes todavía no disponible. No hay prueba pública para varias acusaciones de gravedad: relaciones ilícitas, espionaje contra Bolaños, supuesta reunión 15/03 ni detalles privados. Recuperadas 14 fichas con 13 anclas representativas en subtítulos automáticos, 4 sin ancla directa confirmada; no hay cotejo audiovisual. Se conservan las 18 fichas anteriores sin duplicar afirmaciones. Auditoría secuencial tramo 1: 393/2487 segmentos; las 18 fichas anteriores se conservan; incorporaciones de registros de entidades y vínculos sin contabilizar su novedad global antes de la fusión.",
+      "qualityNotes": "Transcripción completa revisada, sin minutajes ni identificación de hablante por segmento. Contrastadas 18 afirmaciones o bloques con fuentes externas, incluidos avisos oficiales del CNI, resolución de la Eurocámara, retornos y límites jurídicos. Cotejo del audio y minutajes todavía no disponible. No hay prueba pública para varias acusaciones de gravedad: relaciones ilícitas, espionaje contra Bolaños, supuesta reunión 15/03 ni detalles privados. Recuperadas 14 fichas con 13 anclas representativas en subtítulos automáticos, 4 sin ancla directa confirmada; no hay cotejo audiovisual. Se conservan las 18 fichas anteriores sin duplicar afirmaciones. Auditoría secuencial tramo 1: 393/2487 segmentos; las 18 fichas anteriores se conservan; incorporaciones de registros de entidades y vínculos sin contabilizar su novedad global antes de la fusión. Auditoría secuencial: 2487/2487 segmentos leídos; se conservan las fichas anteriores. No se afirma verificación audiovisual ni cierre documental integral. Nuevos registros de fuente no equivalen a entidades globales nuevas.",
       "primaryOfficialSource": "https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx",
-      "timelineVerifiedEventsCommitted": 12,
+      "timelineVerifiedEventsCommitted": 17,
       "timelineEventIds": [
         "study-v2-ceuta-aviso-2026",
         "study-v2-ceuta-crisis-2026",
@@ -366,7 +366,12 @@
         "study-f02-olivares-policia-1994",
         "study-f02-roldan-congreso-1995",
         "study-f02-roldan-rechazo-querella-1995",
-        "study-f02-vivas-declaraciones-2026"
+        "study-f02-vivas-declaraciones-2026",
+        "study-f02-psoe-ratificacion-2014",
+        "study-f02-sanz-roldan-iberdrola-2020",
+        "study-f02-pegasus-archivo-2023",
+        "study-f02-reforma-arrendamientos-1985",
+        "study-f02-lau-1994"
       ],
       "biographiesContextualized": 3,
       "biographiesContextualizedIds": [
@@ -418,8 +423,8 @@
       "transcriptAudioMatched": false,
       "textualReviewComplete": true,
       "transcriptReviewFile": "podcast-coronel-elecciones-2026-transcript-review.js",
-      "transcriptReviewNodes": 38,
-      "transcriptReviewEdges": 39,
+      "transcriptReviewNodes": 52,
+      "transcriptReviewEdges": 51,
       "verifiedIndependentBiographies": 13,
       "structuredClaims": 18,
       "unsupportedDatedClaimsExcludedFromTimeline": 5,
@@ -450,25 +455,59 @@
           [
             0,
             393
+          ],
+          [
+            393,
+            800
+          ],
+          [
+            800,
+            1240
+          ],
+          [
+            1240,
+            1660
+          ],
+          [
+            1660,
+            2075
+          ],
+          [
+            2075,
+            2487
           ]
         ],
-        "reviewedSegments": 393,
-        "textCoverage": 15.8,
+        "reviewedSegments": 2487,
+        "textCoverage": 100,
         "lastReviewed": "2026-12-01",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 393,
+        "nextSegment": 2487,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
         "legacyEditorialClosure": false,
         "legacyEditorialPercent": 62,
-        "reviewedClaims": 16,
-        "documentaryChecks": 7,
+        "reviewedClaims": 79,
+        "documentaryChecks": 33,
         "legacyClaimRecords": 18,
         "legacyEvidenceRecords": 9,
-        "sourceEntityRecordsAdded": 5,
-        "sourceRelationRecordsAdded": 5,
-        "unresolved": "Falta contrastar libro/ISBN, expediente de Roldán íntegro, órdenes y comparecencias concretas, incidentes de espionaje y contratación. Se reutilizan las fichas anteriores sin duplicar; ninguna acusación ilícita nueva se da por probada. Siguiente segmento 394 (base 1)."
+        "sourceEntityRecordsAdded": 19,
+        "sourceRelationRecordsAdded": 17,
+        "unresolved": "Cobertura textual íntegra; pendientes cotejo audiovisual y QA documental integral. Siguen sin acreditarse varias acusaciones de inteligencia, financiación, contratación, salud y vida privada; sin informes originales ni evidencia independiente no se elevan a hechos. Faltan ficha inequívoca del libro Ceuta invadida, expediente íntegro de Roldán y de compatibilidad, delimitación de cuatro fichas anteriores (dos tienen carácter de contexto externo); algunas referencias son secundarias.",
+        "distinctCombinedEvidenceUrls": 39,
+        "structuralQA": {
+          "version": 1,
+          "scope": "inventario local, anclajes y tramos contiguos; no validación semántica integral ni audio",
+          "segments": 2487,
+          "nodes": 52,
+          "edges": 51,
+          "legacyClaims": 18,
+          "sequentialNotes": 79,
+          "distinctCombinedEvidenceUrls": 39,
+          "timelineEvents": 17,
+          "audioVerified": false,
+          "fullEditorialQA": false
+        }
       }
     },
     {
@@ -2297,9 +2336,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 297,
+    "committedVerifiedEvents": 302,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 159,
+    "fromSourceInReview": 164,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -2415,7 +2454,12 @@
         "study-f02-olivares-policia-1994",
         "study-f02-roldan-congreso-1995",
         "study-f02-roldan-rechazo-querella-1995",
-        "study-f02-vivas-declaraciones-2026"
+        "study-f02-vivas-declaraciones-2026",
+        "study-f02-psoe-ratificacion-2014",
+        "study-f02-sanz-roldan-iberdrola-2020",
+        "study-f02-pegasus-archivo-2023",
+        "study-f02-reforma-arrendamientos-1985",
+        "study-f02-lau-1994"
       ],
       "4": [
         "study-v4-antonio-perez-detencion-1579",
@@ -3111,7 +3155,7 @@
         "importLine": 2,
         "status": "en_revision",
         "reviewComplete": false,
-        "contextEvents": 12,
+        "contextEvents": 17,
         "biographiesContextualized": 3,
         "textualReviewComplete": true,
         "transcriptAvailable": true,
@@ -3145,12 +3189,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 38,
-            "relations": 39,
+            "entities": 52,
+            "relations": 51,
             "biographies": 13,
-            "statements": 29,
-            "independentChecks": 16,
-            "verifiedTimelineEvents": 12,
+            "statements": 78,
+            "independentChecks": 42,
+            "verifiedTimelineEvents": 17,
             "captionSegments": 2487,
             "expectedEntities": 10,
             "expectedStatements": 15
@@ -3165,7 +3209,7 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Falta contrastar libro/ISBN, expediente de Roldán íntegro, órdenes y comparecencias concretas, incidentes de espionaje y contratación. Se reutilizan las fichas anteriores sin duplicar; ninguna acusación ilícita nueva se da por probada. Siguiente segmento 394 (base 1).",
+          "nextAction": "Cobertura textual íntegra; pendientes cotejo audiovisual y QA documental integral. Siguen sin acreditarse varias acusaciones de inteligencia, financiación, contratación, salud y vida privada; sin informes originales ni evidencia independiente no se elevan a hechos. Faltan ficha inequívoca del libro Ceuta invadida, expediente íntegro de Roldán y de compatibilidad, delimitación de cuatro fichas anteriores (dos tienen carácter de contexto externo); algunas referencias son secundarias.",
           "anchorRecovery": {
             "total": 18,
             "unique": 13,
@@ -3191,25 +3235,59 @@
               [
                 0,
                 393
+              ],
+              [
+                393,
+                800
+              ],
+              [
+                800,
+                1240
+              ],
+              [
+                1240,
+                1660
+              ],
+              [
+                1660,
+                2075
+              ],
+              [
+                2075,
+                2487
               ]
             ],
-            "reviewedSegments": 393,
-            "textCoverage": 15.8,
+            "reviewedSegments": 2487,
+            "textCoverage": 100,
             "lastReviewed": "2026-12-01",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 393,
+            "nextSegment": 2487,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
             "legacyEditorialClosure": false,
             "legacyEditorialPercent": 62,
-            "reviewedClaims": 16,
-            "documentaryChecks": 7,
+            "reviewedClaims": 79,
+            "documentaryChecks": 33,
             "legacyClaimRecords": 18,
             "legacyEvidenceRecords": 9,
-            "sourceEntityRecordsAdded": 5,
-            "sourceRelationRecordsAdded": 5,
-            "unresolved": "Falta contrastar libro/ISBN, expediente de Roldán íntegro, órdenes y comparecencias concretas, incidentes de espionaje y contratación. Se reutilizan las fichas anteriores sin duplicar; ninguna acusación ilícita nueva se da por probada. Siguiente segmento 394 (base 1)."
+            "sourceEntityRecordsAdded": 19,
+            "sourceRelationRecordsAdded": 17,
+            "unresolved": "Cobertura textual íntegra; pendientes cotejo audiovisual y QA documental integral. Siguen sin acreditarse varias acusaciones de inteligencia, financiación, contratación, salud y vida privada; sin informes originales ni evidencia independiente no se elevan a hechos. Faltan ficha inequívoca del libro Ceuta invadida, expediente íntegro de Roldán y de compatibilidad, delimitación de cuatro fichas anteriores (dos tienen carácter de contexto externo); algunas referencias son secundarias.",
+            "distinctCombinedEvidenceUrls": 39,
+            "structuralQA": {
+              "version": 1,
+              "scope": "inventario local, anclajes y tramos contiguos; no validación semántica integral ni audio",
+              "segments": 2487,
+              "nodes": 52,
+              "edges": 51,
+              "legacyClaims": 18,
+              "sequentialNotes": 79,
+              "distinctCombinedEvidenceUrls": 39,
+              "timelineEvents": 17,
+              "audioVerified": false,
+              "fullEditorialQA": false
+            }
           },
           "textAudit": {
             "sha256": "d59caf5f23f821e7fb5284a35a7cc162cf0c8387231e8dccbffa6fb061472c16",
@@ -3218,6 +3296,26 @@
               [
                 0,
                 393
+              ],
+              [
+                393,
+                800
+              ],
+              [
+                800,
+                1240
+              ],
+              [
+                1240,
+                1660
+              ],
+              [
+                1660,
+                2075
+              ],
+              [
+                2075,
+                2487
               ]
             ],
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",

@@ -590,7 +590,7 @@ const actualF01=feed.items.filter(e=>e.investigation.sourceOrder===1)
  .sort((a,b)=>a[0].localeCompare(b[0]));
 assert.equal(bySource[1],99,"F01: cinco hitos iniciales y 94 incorporaciones revisadas");
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
-assert.equal(bySource[2],12,"Doce hitos contrastados de la fuente 02");
+assert.equal(bySource[2],17,"Diecisiete hitos contrastados de la fuente 02");
 assert.equal(bySource[4],7,"Siete hitos de historia española de la fuente 04");
 assert.equal(bySource[7],5,"Cinco hechos independientes documentados de la fuente 07");
 assert.equal(bySource[8],2,"Archivo de 2022 y declaracion de culpabilidad Carvajal 2025, independientes del episodio F08");
