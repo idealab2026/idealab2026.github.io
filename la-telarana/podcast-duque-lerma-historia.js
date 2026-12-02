@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "revision_textual_secuencial_950_de_2347_audio_y_qa_pendientes",
+    "reviewStage": "revision_textual_secuencial_1300_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Revisión de los primeros 950 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se conserva el trabajo anterior y se distinguen hechos externos, fuentes de parte e interpretaciones.",
+    "methodologicalNote": "Revisión de los primeros 1300 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -254,7 +254,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
       "name": "Pedro de Villamizar (León, 1607; identificación parcial)",
       "kind": "Persona",
       "subtitle": "Personaje histórico citado por Margarita Torres · identidad exacta por verificar",
-      "note": "En la transcripción ASR de la fuente 04, Margarita Torres se refiere a un «Pedro de Villamizar y Tobar» y narra su intervención en un concejo municipal leonés en agosto de 1607, junto con circunstancias de su muerte. Un estudio académico de Studia Historica (2019) documenta que un Pedro de Villamizar fue asesinado en León en 1607, y una genealogía menciona a un Pedro de Villamizar y Tovar. Las coincidencias sugieren una identificación, pero no prueban todavía sin cotejo de partidas y actas municipales que el personaje de la entrevista sea inequívocamente el mismo de ambas publicaciones. La forma «Tobar» puede ser deformación ASR de «Tovar».",
+      "note": "En la transcripción ASR de la fuente 04, Margarita Torres se refiere a un «Pedro de Villamizar y Tobar» y narra su intervención en un concejo municipal leonés en agosto de 1607, junto con circunstancias de su muerte. Un estudio académico de Studia Historica (2019) documenta que un Pedro de Villamizar fue asesinado en León en 1607, y una genealogía menciona a un Pedro de Villamizar y Tovar. Las coincidencias sugieren una identificación, pero no prueban todavía sin cotejo de partidas y actas municipales que el personaje de la entrevista sea inequívocamente el mismo de ambas publicaciones. La forma «Tobar» puede ser deformación ASR de «Tovar». La nota 35 del estudio de Pérez Álvarez remite a AHCL exp. 448, AHML C.54 y AHPL C.268 y confirma el asesinato de un Pedro de Villamizar en 1607 y la acusación contra varios regidores. No se han leído los expedientes originales.",
       "photo": "",
       "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo201941271101/21520/74321",
       "topic3d": "politica",
@@ -285,6 +285,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "ASR 00:31:19–00:33:46: se atribuyen al personaje el cargo de regidor y una intervención sobre impuestos y pobreza en agosto de 1607. No se ha recuperado el acta municipal; identidad, cargo y discurso pendientes de contraste. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.researchgate.net/publication/338089041_Poder_y_conflicto_social_en_el_Cabildo_de_la_Catedral_de_Leon_a_finales_del_siglo_XVII",
+          "status": "alegacion",
+          "text": "ASR 00:33:44–00:42:39: se narra el asesinato, las acusaciones contra regidores, una confesión y el litigio de la viuda. Se corrobora el asesinato en 1607 y la existencia de acusaciones, no la identidad completa, los diálogos, la motivación, las responsabilidades individuales ni la resolución final. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -306,6 +315,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://historia-hispanica.rah.es/biografias/19721-francisco-gomez-de-sandoval-y-rojas",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Noble castellano nacido en Tordesillas, valido y ministro principal de Felipe III. Concentró una influencia política considerable entre 1598 y 1618. Su gestión se asoció al traslado de la Corte a Valladolid y a operaciones patrimoniales documentadas; la interpretación de su legado incluye debates historiográficos sobre el valimiento y el enriquecimiento cortesano."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+          "status": "alegacion",
+          "text": "ASR 00:43:38–00:46:08: se aborda la familia Sandoval y la reclusión de Juana. La correspondencia del marqués de Denia acredita su intervención administrativa; no acredita el conjunto de juicios morales ni las motivaciones personales. PARES documenta el cargo de Lerma como gentilhombre de Felipe II en 1580. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -682,6 +700,174 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://goya.unizar.es/InfoGoya/Aragon/1591.html",
           "status": "alegacion",
           "text": "La transferencia de Antonio Pérez a la jurisdicción inquisitorial en 1591 desencadenó oposición en Zaragoza, según la documentación contextual de PARES y la Universidad de Zaragoza. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-villamizar-1607",
+      "name": "Asesinato de Pedro de Villamizar (1607)",
+      "kind": "Acontecimiento",
+      "subtitle": "León · fecha anual acreditada",
+      "note": "María José Pérez Álvarez documenta el asesinato en 1607 y la acusación contra varios regidores en Studia Historica 41(2), 2019, pp. 82–83, nota 35. Remite a AHCL exp. 448, AHML C.54 y AHPL C.268. No identifica en ese pasaje a cada acusado ni prueba la motivación del relato.",
+      "photo": "",
+      "source": "https://www.researchgate.net/publication/338089041_Poder_y_conflicto_social_en_el_Cabildo_de_la_Catedral_de_Leon_a_finales_del_siglo_XVII",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.researchgate.net/publication/338089041_Poder_y_conflicto_social_en_el_Cabildo_de_la_Catedral_de_Leon_a_finales_del_siglo_XVII",
+          "status": "alegacion",
+          "text": "María José Pérez Álvarez documenta el asesinato en 1607 y la acusación contra varios regidores en Studia Historica 41(2), 2019, pp. 82–83, nota 35. Remite a AHCL exp. 448, AHML C.54 y AHPL C.268. No identifica en ese pasaje a cada acusado ni prueba la motivación del relato. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-juana-i",
+      "name": "Juana I de Castilla",
+      "kind": "Persona",
+      "subtitle": "Reina de Castilla (1504–1555)",
+      "note": "Hija de Isabel I y Fernando II, esposa de Felipe I y madre de Carlos I. PARES documenta su reclusión en Tordesillas desde 1509; no permite diagnosticar retrospectivamente una enfermedad concreta ni atribuir intenciones privadas.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "Hija de Isabel I y Fernando II, esposa de Felipe I y madre de Carlos I. PARES documenta su reclusión en Tordesillas desde 1509; no permite diagnosticar retrospectivamente una enfermedad concreta ni atribuir intenciones privadas. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-carlos-i",
+      "name": "Carlos I de España y V del Sacro Imperio",
+      "kind": "Persona",
+      "subtitle": "Hijo de Juana I y Felipe I",
+      "note": "PARES documenta su filiación y correspondencia con el marqués de Denia sobre la Casa de la reina. Mantuvo el encierro de su madre, que conservó su título regio hasta 1555.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "PARES documenta su filiación y correspondencia con el marqués de Denia sobre la Casa de la reina. Mantuvo el encierro de su madre, que conservó su título regio hasta 1555. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-felipe-i",
+      "name": "Felipe I de Castilla, el Hermoso",
+      "kind": "Persona",
+      "subtitle": "Esposo de Juana I",
+      "note": "El matrimonio con Juana I y la filiación de Carlos I constan en las fichas institucionales del Archivo Histórico Nacional y PARES. Los juicios morales del episodio no son pruebas históricas.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "El matrimonio con Juana I y la filiación de Carlos I constan en las fichas institucionales del Archivo Histórico Nacional y PARES. Los juicios morales del episodio no son pruebas históricas. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-isabel-i",
+      "name": "Isabel I de Castilla",
+      "kind": "Persona",
+      "subtitle": "Reina de Castilla y madre de Juana I",
+      "note": "La ficha de autoridad de Juana I identifica a Isabel la Católica como su madre. La comparación de sus caracteres y la valoración personal de su autoridad pertenecen a la interpretación de la entrevista.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503/imprimir",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503/imprimir",
+          "status": "alegacion",
+          "text": "La ficha de autoridad de Juana I identifica a Isabel la Católica como su madre. La comparación de sus caracteres y la valoración personal de su autoridad pertenecen a la interpretación de la entrevista. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-fernando-ii",
+      "name": "Fernando II de Aragón",
+      "kind": "Persona",
+      "subtitle": "Rey Católico y padre de Juana I",
+      "note": "PARES documenta su paternidad y la reclusión de Juana en Tordesillas desde 1509 por orden de su padre, posteriormente mantenida por Carlos I.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "PARES documenta su paternidad y la reclusión de Juana en Tordesillas desde 1509 por orden de su padre, posteriormente mantenida por Carlos I. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-bernardo-denia",
+      "name": "Bernardo Gómez de Sandoval y Rojas, marqués de Denia",
+      "kind": "Persona",
+      "subtitle": "1480–1536 · administración de la Casa de Juana I",
+      "note": "La correspondencia de septiembre y noviembre de 1518 conservada en PARES documenta su intervención en asuntos de la Casa de la reina, sus oficiales y su estado. No demuestra por sí sola el maltrato generalizado atribuido a toda la familia.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+          "status": "alegacion",
+          "text": "La correspondencia de septiembre y noviembre de 1518 conservada en PARES documenta su intervención en asuntos de la Casa de la reina, sus oficiales y su estado. No demuestra por sí sola el maltrato generalizado atribuido a toda la familia. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-carta-denia-1518",
+      "name": "Correspondencia del marqués de Denia con Carlos I (1518)",
+      "kind": "Documento",
+      "subtitle": "PARES · carta del 18 de septiembre de 1518",
+      "note": "La descripción archivística identifica una carta relativa al tesorero Ochoa de Landa y al pago de los oficiales y Casa de la Reina, fechada en Tordesillas. Es evidencia de la administración cortesana, no una confirmación de todos los juicios del episodio.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+          "status": "alegacion",
+          "text": "La descripción archivística identifica una carta relativa al tesorero Ochoa de Landa y al pago de los oficiales y Casa de la Reina, fechada en Tordesillas. Es evidencia de la administración cortesana, no una confirmación de todos los juicios del episodio. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
@@ -1410,6 +1596,226 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://goya.unizar.es/InfoGoya/Aragon/1591.html",
           "status": "alegacion",
           "text": "Traslado de jurisdicción como detonante. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-1",
+      "a": "f04-villamizar-epigrafe",
+      "b": "f04-villamizar-1607",
+      "type": "Identificación probable por coincidencia de nombre, año y ciudad",
+      "confidence": "documentado",
+      "note": "Identificación probable por coincidencia de nombre, año y ciudad. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://www.researchgate.net/publication/338089041_Poder_y_conflicto_social_en_el_Cabildo_de_la_Catedral_de_Leon_a_finales_del_siglo_XVII",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "identificacion_probable_no_concluyente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.researchgate.net/publication/338089041_Poder_y_conflicto_social_en_el_Cabildo_de_la_Catedral_de_Leon_a_finales_del_siglo_XVII",
+          "status": "alegacion",
+          "text": "Identificación probable por coincidencia de nombre, año y ciudad. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-2",
+      "a": "f04-juana-i",
+      "b": "f04-isabel-i",
+      "type": "Hija de Isabel I",
+      "confidence": "documentado",
+      "note": "Hija de Isabel I. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503/imprimir",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503/imprimir",
+          "status": "alegacion",
+          "text": "Hija de Isabel I. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-3",
+      "a": "f04-juana-i",
+      "b": "f04-fernando-ii",
+      "type": "Hija de Fernando II",
+      "confidence": "documentado",
+      "note": "Hija de Fernando II. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503/imprimir",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503/imprimir",
+          "status": "alegacion",
+          "text": "Hija de Fernando II. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-4",
+      "a": "f04-juana-i",
+      "b": "f04-felipe-i",
+      "type": "Matrimonio",
+      "confidence": "documentado",
+      "note": "Matrimonio. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "Matrimonio. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-5",
+      "a": "f04-juana-i",
+      "b": "f04-carlos-i",
+      "type": "Madre de Carlos I",
+      "confidence": "documentado",
+      "note": "Madre de Carlos I. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "Madre de Carlos I. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-6",
+      "a": "f04-felipe-i",
+      "b": "f04-carlos-i",
+      "type": "Padre de Carlos I",
+      "confidence": "documentado",
+      "note": "Padre de Carlos I. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503",
+          "status": "alegacion",
+          "text": "Padre de Carlos I. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-7",
+      "a": "f04-bernardo-denia",
+      "b": "f04-juana-i",
+      "type": "Administración de la Casa de la reina",
+      "confidence": "documentado",
+      "note": "Administración de la Casa de la reina. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+          "status": "alegacion",
+          "text": "Administración de la Casa de la reina. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-8",
+      "a": "f04-bernardo-denia",
+      "b": "f04-carta-denia-1518",
+      "type": "Remitente de la carta",
+      "confidence": "documentado",
+      "note": "Remitente de la carta. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+          "status": "alegacion",
+          "text": "Remitente de la carta. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-9",
+      "a": "f04-carlos-i",
+      "b": "f04-carta-denia-1518",
+      "type": "Destinatario de la carta",
+      "confidence": "documentado",
+      "note": "Destinatario de la carta. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
+          "status": "alegacion",
+          "text": "Destinatario de la carta. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo4-edge-10",
+      "a": "f04-lerma",
+      "b": "f04-felipe-ii",
+      "type": "Gentilhombre de cámara desde 1580",
+      "confidence": "documentado",
+      "note": "Gentilhombre de cámara desde 1580. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+          "status": "alegacion",
+          "text": "Gentilhombre de cámara desde 1580. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
