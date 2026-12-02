@@ -23,7 +23,7 @@ export function exportCatalog(source) {
     if(Object.hasOwn(p,'strictAudit')){
       const a=p.strictAudit;
       assert(exactKeys(a,['active','reviewedSegments','totalSegments','complete'])&&a.active===true&&typeof a.complete==='boolean'&&Number.isSafeInteger(a.reviewedSegments)&&Number.isSafeInteger(a.totalSegments)&&a.totalSegments>0&&a.reviewedSegments>=0&&a.reviewedSegments<=a.totalSegments,'Auditoría pública inválida');
-      assert(p.textBasis==='caption_segments'&&p.textCoverage===Math.round(1000*a.reviewedSegments/a.totalSegments)/10&&(!a.complete||(p.closed&&p.audioVerified&&p.textCoverage===100)),'Cobertura pública incoherente');
+      assert(p.textBasis==='caption_segments'&&p.textCoverage===Math.round(10000*a.reviewedSegments/a.totalSegments)/100&&(!a.complete||(p.closed&&p.audioVerified&&p.textCoverage===100)),'Cobertura pública incoherente');
     }
     if(p.anchorRecovery!==null){
       const a=p.anchorRecovery,base=['total','unique','ambiguous','missing'],extra=['sharedAnchorRecords','anchoredRecords'];
