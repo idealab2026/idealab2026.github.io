@@ -1,4 +1,4 @@
-/* IDEA LAB · fuente 04: contexto histórico independiente e índice editorial; texto audiovisual aún no disponible. */
+/* IDEA LAB · F04: contexto histórico independiente y revisión textual parcial; audio pendiente. */
 window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
   "metadata": {
     "id": "canal-coronel-margarita-torres-lerma-2024-04-04",
@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "revision_textual_secuencial_600_de_2347_audio_y_qa_pendientes",
+    "reviewStage": "revision_textual_secuencial_950_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Revisión de los primeros 600 de 2347 segmentos del TXT de subtítulos automáticos conservado en Drive. El audio y los turnos no están cotejados; las interpretaciones y el relato tradicional de las cuentas no se dan por hechos probados. Se conservan los siete hitos previos con sus fuentes independientes.",
+    "methodologicalNote": "Revisión de los primeros 950 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se conserva el trabajo anterior y se distinguen hechos externos, fuentes de parte e interpretaciones.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -177,6 +177,33 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "La entrevistada relaciona a Antonio Pérez, la princesa de Éboli y el asesinato de Juan de Escobedo. El Archivo Histórico Nacional documenta la detención de Pérez y Ana de Mendoza en 1579 por su implicación en el caso; los diálogos reconstruidos, motivos íntimos y descripciones psicológicas del episodio no constituyen prueba independiente. Fuente: https://www.cultura.gob.es/ca/cultura/areas/archivos/mc/archivos/ahn/actividades/la-pieza-del-mes/2010/marzo10.html La atribución procede de subtítulos automáticos y queda pendiente de cotejo de audio."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+          "status": "alegacion",
+          "text": "ASR 00:23:15–00:24:21: se describe a Pérez como beneficiario de una amnistía; el estudio de Gascón Pérez lo identifica entre los excluidos del perdón general de 24/12/1591. PARES documenta su condena a muerte por herejía en 1592. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/98279560/Las_relaciones_de_Antonio_P%C3%A9rez_un_texto_en_movimiento",
+          "status": "alegacion",
+          "text": "ASR 00:26:10–00:26:42: se atribuye a Pérez la coordinación del ataque a Cádiz de 1596 y se sugiere que iba a bordo. El patronazgo inglés documentado no acredita esa presencia ni la dirección operativa. Pendiente de fuentes específicas. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM2009000403",
+          "status": "alegacion",
+          "text": "ASR 00:27:08–00:29:20: la entrevista atribuye a las Relaciones el origen de toda la leyenda negra. La existencia de la obra está documentada; su papel causal exclusivo y las generalizaciones sobre colonización requieren análisis historiográfico separado. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -249,6 +276,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "Pasaje textual identificable «Pedro de Villamizar y Tobar pertenecía a una familia podríamos decir de la ». La fuente menciona a «Pedro de Villamizar y Tobar» en relación con una discusión sobre impuestos municipales y pobreza en León hacia agosto de 1607. La identidad exacta queda en revisión; la mención no constituye prueba de cada detalle del relato. Audio y hablante exacto sin cotejo audiovisual."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "ASR 00:31:19–00:33:46: se atribuyen al personaje el cargo de regidor y una intervención sobre impuestos y pobreza en agosto de 1607. No se ha recuperado el acta municipal; identidad, cargo y discurso pendientes de contraste. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -520,6 +556,132 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "En el tramo inicial, Margarita Torres presenta al Gran Capitán y narra una versión popular de las cuentas atribuidas a él ante Fernando el Católico. La lectura del relato no demuestra que esa conversación o las cifras se produjeran literalmente. La atribución y el momento proceden de subtítulos automáticos y están pendientes de cotejo de audio."
+        }
+      ]
+    },
+    {
+      "id": "f04-ana-mendoza",
+      "name": "Ana de Mendoza y de la Cerda, princesa de Éboli",
+      "kind": "Persona",
+      "subtitle": "Princesa de Éboli y duquesa de Pastrana",
+      "note": "Figura de la corte de Felipe II vinculada al proceso de Antonio Pérez. Su identidad y títulos constan en PARES; la detención de ambos en 1579 ya está registrada en la cronología de F04.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/48334",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/48334",
+          "status": "alegacion",
+          "text": "Figura de la corte de Felipe II vinculada al proceso de Antonio Pérez. Su identidad y títulos constan en PARES; la detención de ambos en 1579 ya está registrada en la cronología de F04. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-enrique-iv",
+      "name": "Enrique IV de Francia",
+      "kind": "Persona",
+      "subtitle": "Rey de Francia",
+      "note": "Según la ficha de autoridad de PARES, Antonio Pérez estaba refugiado en Francia bajo su protección cuando fue condenado en 1592. Esto no confirma todas las conversaciones reconstruidas en la entrevista.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "status": "alegacion",
+          "text": "Según la ficha de autoridad de PARES, Antonio Pérez estaba refugiado en Francia bajo su protección cuando fue condenado en 1592. Esto no confirma todas las conversaciones reconstruidas en la entrevista. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-essex",
+      "name": "Robert Devereux, segundo conde de Essex",
+      "kind": "Persona",
+      "subtitle": "Noble inglés",
+      "note": "La investigación de las ediciones de las Relaciones de Antonio Pérez documenta el patronazgo del conde de Essex en su exilio; no acredita que Pérez dirigiese el ataque a Cádiz.",
+      "photo": "",
+      "source": "https://www.academia.edu/98279560/Las_relaciones_de_Antonio_P%C3%A9rez_un_texto_en_movimiento",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/98279560/Las_relaciones_de_Antonio_P%C3%A9rez_un_texto_en_movimiento",
+          "status": "alegacion",
+          "text": "La investigación de las ediciones de las Relaciones de Antonio Pérez documenta el patronazgo del conde de Essex en su exilio; no acredita que Pérez dirigiese el ataque a Cádiz. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-relaciones-1598",
+      "name": "Relaciones de Antonio Pérez",
+      "kind": "Documento",
+      "subtitle": "Edición conservada de 1598",
+      "note": "La Biblioteca Digital de la Comunidad de Madrid cataloga una edición de 1598 de esta obra del antiguo secretario real. Es una fuente de parte, no una prueba independiente de todas sus acusaciones ni origen exclusivo de la leyenda negra.",
+      "photo": "",
+      "source": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM2009000403",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM2009000403",
+          "status": "alegacion",
+          "text": "La Biblioteca Digital de la Comunidad de Madrid cataloga una edición de 1598 de esta obra del antiguo secretario real. Es una fuente de parte, no una prueba independiente de todas sus acusaciones ni origen exclusivo de la leyenda negra. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-perdon-aragon-1591",
+      "name": "Perdón general de Aragón (1591)",
+      "kind": "Acontecimiento",
+      "subtitle": "24 de diciembre de 1591",
+      "note": "El estudio de Jesús Gascón Pérez identifica a Antonio Pérez entre los expresamente excluidos del perdón general despachado por Felipe II. No cabe identificarlo con un beneficiario de ese perdón.",
+      "photo": "",
+      "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+          "status": "alegacion",
+          "text": "El estudio de Jesús Gascón Pérez identifica a Antonio Pérez entre los expresamente excluidos del perdón general despachado por Felipe II. No cabe identificarlo con un beneficiario de ese perdón. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-inquisicion",
+      "name": "Inquisición española",
+      "kind": "Institución",
+      "subtitle": "Tribunal del Santo Oficio",
+      "note": "La transferencia de Antonio Pérez a la jurisdicción inquisitorial en 1591 desencadenó oposición en Zaragoza, según la documentación contextual de PARES y la Universidad de Zaragoza.",
+      "photo": "",
+      "source": "https://goya.unizar.es/InfoGoya/Aragon/1591.html",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://goya.unizar.es/InfoGoya/Aragon/1591.html",
+          "status": "alegacion",
+          "text": "La transferencia de Antonio Pérez a la jurisdicción inquisitorial en 1591 desencadenó oposición en Zaragoza, según la documentación contextual de PARES y la Universidad de Zaragoza. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
@@ -1050,6 +1212,204 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "El episodio dedica parte de la introducción a Gonzalo Fernández de Córdoba, conocido como el Gran Capitán, y a la tradición de sus cuentas. La atribución y el momento proceden de subtítulos automáticos y están pendientes de cotejo de audio."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-1",
+      "a": "f04-ana-mendoza",
+      "b": "f04-antonio-perez",
+      "type": "Detención en la misma causa (1579)",
+      "confidence": "documentado",
+      "note": "Detención en la misma causa (1579). Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "status": "alegacion",
+          "text": "Detención en la misma causa (1579). Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-2",
+      "a": "f04-enrique-iv",
+      "b": "f04-antonio-perez",
+      "type": "Protección durante el exilio francés",
+      "confidence": "documentado",
+      "note": "Protección durante el exilio francés. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "status": "alegacion",
+          "text": "Protección durante el exilio francés. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-3",
+      "a": "f04-essex",
+      "b": "f04-antonio-perez",
+      "type": "Patronazgo durante el exilio inglés",
+      "confidence": "documentado",
+      "note": "Patronazgo durante el exilio inglés. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://www.academia.edu/98279560/Las_relaciones_de_Antonio_P%C3%A9rez_un_texto_en_movimiento",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/98279560/Las_relaciones_de_Antonio_P%C3%A9rez_un_texto_en_movimiento",
+          "status": "alegacion",
+          "text": "Patronazgo durante el exilio inglés. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-4",
+      "a": "f04-antonio-perez",
+      "b": "f04-relaciones-1598",
+      "type": "Autor de la obra",
+      "confidence": "documentado",
+      "note": "Autor de la obra. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM2009000403",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM2009000403",
+          "status": "alegacion",
+          "text": "Autor de la obra. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-5",
+      "a": "f04-felipe-ii",
+      "b": "f04-perdon-aragon-1591",
+      "type": "Perdón general despachado por la Corona",
+      "confidence": "documentado",
+      "note": "Perdón general despachado por la Corona. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+          "status": "alegacion",
+          "text": "Perdón general despachado por la Corona. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-6",
+      "a": "f04-antonio-perez",
+      "b": "f04-perdon-aragon-1591",
+      "type": "Excluido expresamente del perdón",
+      "confidence": "documentado",
+      "note": "Excluido expresamente del perdón. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+          "status": "alegacion",
+          "text": "Excluido expresamente del perdón. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-7",
+      "a": "f04-perdon-aragon-1591",
+      "b": "f04-alteraciones-aragon",
+      "type": "Medida posterior a la rebelión",
+      "confidence": "documentado",
+      "note": "Medida posterior a la rebelión. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591",
+          "status": "alegacion",
+          "text": "Medida posterior a la rebelión. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-8",
+      "a": "f04-inquisicion",
+      "b": "f04-antonio-perez",
+      "type": "Proceso inquisitorial en 1591",
+      "confidence": "documentado",
+      "note": "Proceso inquisitorial en 1591. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/45072",
+          "status": "alegacion",
+          "text": "Proceso inquisitorial en 1591. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo3-edge-9",
+      "a": "f04-inquisicion",
+      "b": "f04-alteraciones-aragon",
+      "type": "Traslado de jurisdicción como detonante",
+      "confidence": "documentado",
+      "note": "Traslado de jurisdicción como detonante. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores.",
+      "source": "https://goya.unizar.es/InfoGoya/Aragon/1591.html",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://goya.unizar.es/InfoGoya/Aragon/1591.html",
+          "status": "alegacion",
+          "text": "Traslado de jurisdicción como detonante. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
