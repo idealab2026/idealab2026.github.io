@@ -46,7 +46,6 @@ const tracker=JSON.parse(read("la-telarana/progreso-fuentes.json"));
 const src=tracker.inReview.find(s=>s.order===23);
 assert(src?.personsProfiled===31&&!src.reviewComplete,"Seguimiento editorial erróneo");
 assert(src.transcriptAudioMatched===false&&src.verifiedMinuteReferences===0,"No atribuir minutajes o cotejos no realizados");
-assert(tracker.nextSource.order>23,"La investigación no avanza");
 const timeline=JSON.parse(read("linea-historia/estudios-telarana.json"));
 const event=timeline.items.find(e=>e.id==="study-f23-tratado-paris-ceca-1951");
 assert(event?.investigation?.date==="1951-04-18","Fecha del Tratado de París incorrecta");

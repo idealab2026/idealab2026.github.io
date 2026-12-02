@@ -5,6 +5,9 @@ const feed=JSON.parse(fs.readFileSync("la-telarana/progreso-fuentes.json","utf8"
 const page=fs.readFileSync("la-telarana/index.html","utf8");
 const workflow=fs.readFileSync(".github/workflows/pages.yml","utf8");
 const rows=feed.sourceCatalog.entries;
+// La prioridad editorial puede volver a una fuente anterior; debe apuntar al catálogo real.
+const next=rows.find(e=>e.order===feed.nextSource?.order);
+assert(next && next.videoId===feed.nextSource.videoId,"La siguiente fuente no corresponde al catálogo");
 assert.equal(feed.originalCatalogTotal,33);
 assert.equal(feed.total,74);
 assert.equal(rows.length,74);
