@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "revision_textual_secuencial_1300_de_2347_audio_y_qa_pendientes",
+    "reviewStage": "revision_textual_secuencial_1450_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Revisión de los primeros 1300 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
+    "methodologicalNote": "Revisión de los primeros 1450 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -324,6 +324,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
           "status": "alegacion",
           "text": "ASR 00:43:38–00:46:08: se aborda la familia Sandoval y la reclusión de Juana. La correspondencia del marqués de Denia acredita su intervención administrativa; no acredita el conjunto de juicios morales ni las motivaciones personales. PARES documenta el cargo de Lerma como gentilhombre de Felipe II en 1580. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://revistas.um.es/navegamerica/article/view/184281",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: Se narran redes de familiares y allegados; el patronazgo se acredita como fenómeno histórico, pero quedan sin acreditar el enriquecimiento comparativo máximo, sobornos individualizados, diálogos privados y motivaciones psicológicas. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -868,6 +877,120 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084",
           "status": "alegacion",
           "text": "La descripción archivística identifica una carta relativa al tesorero Ochoa de Landa y al pago de los oficiales y Casa de la Reina, fechada en Tordesillas. Es evidencia de la administración cortesana, no una confirmación de todos los juicios del episodio. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-margarita-austria",
+      "name": "Margarita de Austria-Estiria",
+      "kind": "Persona",
+      "subtitle": "Reina consorte de Felipe III (1584–1611)",
+      "note": "PARES documenta su matrimonio con Felipe III y su oposición a Lerma por la influencia del valido. Los diálogos íntimos y motivaciones psicológicas reconstruidos en la entrevista no quedan acreditados por la ficha archivística.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46052",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46052",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: PARES documenta su matrimonio con Felipe III y su oposición a Lerma por la influencia del valido. Los diálogos íntimos y motivaciones psicológicas reconstruidos en la entrevista no quedan acreditados por la ficha archivística. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-pedro-i-castilla",
+      "name": "Pedro I de Castilla",
+      "kind": "Persona",
+      "subtitle": "Rey de Castilla (1350–1369)",
+      "note": "Identificado por su reinado medieval y los sobrenombres contrapuestos Cruel y Justiciero. La mención sirve de analogía sobre la soledad del poder, no acredita la literalidad de la máxima que se le atribuye.",
+      "photo": "",
+      "source": "https://pares.mcu.es/ParesBusquedas20/catalogo/autoridad/46013",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.mcu.es/ParesBusquedas20/catalogo/autoridad/46013",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: Identificado por su reinado medieval y los sobrenombres contrapuestos Cruel y Justiciero. La mención sirve de analogía sobre la soledad del poder, no acredita la literalidad de la máxima que se le atribuye. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-conde-duque-olivares",
+      "name": "Gaspar de Guzmán, conde-duque de Olivares",
+      "kind": "Persona",
+      "subtitle": "Valido de Felipe IV · formación en Salamanca",
+      "note": "La investigación de la Revista Nueva de Filología Hispánica sitúa el inicio de sus estudios en Salamanca en 1601. El contraste con la formación y el desempeño de Lerma es una valoración del episodio, no una medición objetiva de su capacidad.",
+      "photo": "",
+      "source": "https://www.scielo.org.mx/scielo.php?pid=S2448-65582016000200429&script=sci_arttext",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.scielo.org.mx/scielo.php?pid=S2448-65582016000200429&script=sci_arttext",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: La investigación de la Revista Nueva de Filología Hispánica sitúa el inicio de sus estudios en Salamanca en 1601. El contraste con la formación y el desempeño de Lerma es una valoración del episodio, no una medición objetiva de su capacidad. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-red-patronazgo-lerma",
+      "name": "Redes de patronazgo del duque de Lerma",
+      "kind": "Trama",
+      "subtitle": "Patronazgo cortesano · 1598–1618",
+      "note": "La historiografía documenta redes de patronazgo vinculadas al gobierno de Felipe III y a la gestión de las Indias. Su existencia no demuestra que todos los parientes recibieran sobornos, cometieran delitos o que Lerma fuera el hombre más rico del imperio.",
+      "photo": "",
+      "source": "https://revistas.um.es/navegamerica/article/view/184281",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://revistas.um.es/navegamerica/article/view/184281",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: La historiografía documenta redes de patronazgo vinculadas al gobierno de Felipe III y a la gestión de las Indias. Su existencia no demuestra que todos los parientes recibieran sobornos, cometieran delitos o que Lerma fuera el hombre más rico del imperio. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-expulsion-moriscos",
+      "name": "Expulsión de los moriscos (1609–1614)",
+      "kind": "Acontecimiento",
+      "subtitle": "Monarquía Hispánica · decisión de 1609",
+      "note": "PARES sitúa la decisión general en abril de 1609 en el Consejo de Estado. La expulsión fue promovida durante el valimiento de Lerma y ordenada bajo Felipe III. Sus efectos demográficos y económicos fueron heterogéneos; no se atribuye toda la crisis de la Hacienda a una sola causa.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: PARES sitúa la decisión general en abril de 1609 en el Consejo de Estado. La expulsión fue promovida durante el valimiento de Lerma y ordenada bajo Felipe III. Sus efectos demográficos y económicos fueron heterogéneos; no se atribuye toda la crisis de la Hacienda a una sola causa. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://academic.oup.com/ereh/article/28/2/135/7379742",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: La investigación económica sobre Valencia documenta efectos institucionales y demográficos de la expulsión. Las consecuencias regionales no permiten afirmar un efecto fiscal uniforme en toda la Monarquía. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
@@ -1816,6 +1939,116 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
           "status": "alegacion",
           "text": "Gentilhombre de cámara desde 1580. Contexto histórico documentado en referencia independiente; no confirma las interpretaciones de los interlocutores. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo5-edge-1",
+      "a": "f04-margarita-austria",
+      "b": "f04-felipe-iii",
+      "type": "Matrimonio (1599)",
+      "confidence": "documentado",
+      "note": "PARES documenta el matrimonio de Felipe III y Margarita de Austria en 1599.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46877",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46877",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: PARES documenta el matrimonio de Felipe III y Margarita de Austria en 1599. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo5-edge-2",
+      "a": "f04-margarita-austria",
+      "b": "f04-lerma",
+      "type": "Oposición política al valimiento",
+      "confidence": "documentado",
+      "note": "La ficha de Margarita en PARES documenta su enfrentamiento con Lerma por su influencia en los asuntos del reino.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46052",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46052",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: La ficha de Margarita en PARES documenta su enfrentamiento con Lerma por su influencia en los asuntos del reino. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo5-edge-3",
+      "a": "f04-lerma",
+      "b": "f04-red-patronazgo-lerma",
+      "type": "Red de patronazgo documentada",
+      "confidence": "documentado",
+      "note": "La investigación académica analiza los vínculos de patronazgo vinculados a Lerma en la gestión indiana; no prueba delitos de todos los miembros.",
+      "source": "https://revistas.um.es/navegamerica/article/view/184281",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://revistas.um.es/navegamerica/article/view/184281",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: La investigación académica analiza los vínculos de patronazgo vinculados a Lerma en la gestión indiana; no prueba delitos de todos los miembros. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo5-edge-4",
+      "a": "f04-felipe-iii",
+      "b": "f04-expulsion-moriscos",
+      "type": "Decisión durante su reinado",
+      "confidence": "documentado",
+      "note": "PARES sitúa la decisión del Consejo de Estado en abril de 1609 durante el reinado de Felipe III.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: PARES sitúa la decisión del Consejo de Estado en abril de 1609 durante el reinado de Felipe III. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo5-edge-5",
+      "a": "f04-lerma",
+      "b": "f04-expulsion-moriscos",
+      "type": "Apoyo político en el proceso",
+      "confidence": "documentado",
+      "note": "La síntesis historiográfica atribuye relevancia al voto de Lerma, con cautela respecto a su carácter decisivo; no reduce la decisión colegiada a su sola voluntad.",
+      "source": "https://www.cervantesvirtual.com/portales/editores_editoriales_iberoamericanos_en/obra-visor/los-moriscos-antes-y-despues-de-la-expulsion--0/html/ff53f196-82b1-11df-acc7-002185ce6064_22.html",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.cervantesvirtual.com/portales/editores_editoriales_iberoamericanos_en/obra-visor/los-moriscos-antes-y-despues-de-la-expulsion--0/html/ff53f196-82b1-11df-acc7-002185ce6064_22.html",
+          "status": "alegacion",
+          "text": "ASR 00:46:06–00:51:30: La síntesis historiográfica atribuye relevancia al voto de Lerma, con cautela respecto a su carácter decisivo; no reduce la decisión colegiada a su sola voluntad. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }

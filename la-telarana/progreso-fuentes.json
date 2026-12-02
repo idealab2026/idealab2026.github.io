@@ -1040,13 +1040,13 @@
       "rawTranscriptAvailable": true,
       "chapterTimecodesVerifiedFromYouTubeDescription": true,
       "exactQuoteTimesVerified": 0,
-      "graphNodesDocumented": 33,
-      "graphRelationsDocumented": 43,
+      "graphNodesDocumented": 38,
+      "graphRelationsDocumented": 48,
       "contextualizedBiographies": 9,
       "portraitUrlsConfigured": 3,
       "wikimediaPortraitLookups": 5,
       "imageRuntimeVerified": false,
-      "timelineVerifiedEventsCommitted": 13,
+      "timelineVerifiedEventsCommitted": 15,
       "timelineEventIds": [
         "study-v4-antonio-perez-detencion-1579",
         "study-v4-alteraciones-aragon-1591",
@@ -1060,14 +1060,16 @@
         "study-f04-villamizar-1607",
         "study-f04-juana-reclusion-1509",
         "study-f04-denia-carta-1518",
-        "study-f04-lerma-gentilhombre-1580"
+        "study-f04-lerma-gentilhombre-1580",
+        "study-f04-felipe-iii-margarita-matrimonio-1599",
+        "study-f04-expulsion-moriscos-decision-1609"
       ],
-      "qualityNotes": "El episodio tiene cinco capítulos históricos. Solo se han revisado metadatos y referencias externas: PARES, RAH, Simancas, artículo académico Ayer y archivos del Congreso. No se dispone de la transcripción de la fuente. «Pedro de Villamizar» solo aparece como capítulo; identidad no resuelta. No afirmar declaraciones de la historiadora ni un delito específico sin documentación y análisis historiográfico.\nControl Drive 11/11/2026: documento recuperado con 84.334 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n02/12/2026: revisión de los segmentos 0–319 de 2347; subtítulos automáticos sin cotejo de audio. Se documenta al Gran Capitán y se distinguen la narración tradicional de las cuentas, las interpretaciones sobre intenciones y las comparaciones generales de sus contrastes pendientes. Tramo 320–599: hipótesis sobre paternidad, facciones cortesanas, origen patrimonial, caso Escobedo y descripciones psicológicas distinguidas de hechos documentados; falta cotejo audiovisual y contraste individual.\n02/12/2026: segmentos 600–949 (base cero), 00:21:05–00:33:46, seis fichas, nueve vínculos y dos acontecimientos añadidos; contraste de perdón excluyente, refugio francés, patronazgo inglés, edición de 1598, jurisdicción inquisitorial. Se conserva cautela de Villamizar y de afirmaciones sobre Cádiz.\n02/12/2026: segmentos 950–1299 (base cero), 00:33:44–00:46:08, ocho fichas, diez vínculos (uno de identificación probable), cuatro acontecimientos. Contrastes de Villamizar, Juana I, correspondencia de Denia y cargo de Lerma; se mantiene cautela respecto a los expedientes primarios pendientes.",
+      "qualityNotes": "El episodio tiene cinco capítulos históricos. Solo se han revisado metadatos y referencias externas: PARES, RAH, Simancas, artículo académico Ayer y archivos del Congreso. No se dispone de la transcripción de la fuente. «Pedro de Villamizar» solo aparece como capítulo; identidad no resuelta. No afirmar declaraciones de la historiadora ni un delito específico sin documentación y análisis historiográfico.\nControl Drive 11/11/2026: documento recuperado con 84.334 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n02/12/2026: revisión de los segmentos 0–319 de 2347; subtítulos automáticos sin cotejo de audio. Se documenta al Gran Capitán y se distinguen la narración tradicional de las cuentas, las interpretaciones sobre intenciones y las comparaciones generales de sus contrastes pendientes. Tramo 320–599: hipótesis sobre paternidad, facciones cortesanas, origen patrimonial, caso Escobedo y descripciones psicológicas distinguidas de hechos documentados; falta cotejo audiovisual y contraste individual.\n02/12/2026: segmentos 600–949 (base cero), 00:21:05–00:33:46, seis fichas, nueve vínculos y dos acontecimientos añadidos; contraste de perdón excluyente, refugio francés, patronazgo inglés, edición de 1598, jurisdicción inquisitorial. Se conserva cautela de Villamizar y de afirmaciones sobre Cádiz.\n02/12/2026: segmentos 950–1299 (base cero), 00:33:44–00:46:08, ocho fichas, diez vínculos (uno de identificación probable), cuatro acontecimientos. Contrastes de Villamizar, Juana I, correspondencia de Denia y cargo de Lerma; se mantiene cautela respecto a los expedientes primarios pendientes.\n02/12/2026: segmentos 1300–1449 (base cero), 00:46:06–00:51:30 aproximadamente. Cinco fichas, cinco vínculos y dos acontecimientos añadidos. Contraste de Pedro I, formación de Olivares, oposición de Margarita, redes de patronazgo, decisión de expulsión de 1609 e impacto económico desigual. No acreditados la máxima literal atribuida a Pedro I, la clasificación de riqueza de Lerma, diálogos privados, sobornos individualizados ni imputación monocausal de la crisis fiscal.",
       "transcriptAudioMatched": false,
       "verifiedMinuteReferences": 0,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 84334,
-      "transcriptReviewStatus": "revision_textual_secuencial_1300_de_2347_audio_pendiente"
+      "transcriptReviewStatus": "revision_textual_secuencial_1450_de_2347_audio_pendiente"
     },
     {
       "order": 5,
@@ -2834,9 +2836,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 334,
+    "committedVerifiedEvents": 336,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 196,
+    "fromSourceInReview": 198,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -3000,7 +3002,9 @@
         "study-f04-villamizar-1607",
         "study-f04-juana-reclusion-1509",
         "study-f04-denia-carta-1518",
-        "study-f04-lerma-gentilhombre-1580"
+        "study-f04-lerma-gentilhombre-1580",
+        "study-f04-felipe-iii-margarita-matrimonio-1599",
+        "study-f04-expulsion-moriscos-decision-1609"
       ],
       "7": [
         "study-v7-guantanamo-primeros-detenidos-2002",
@@ -4097,9 +4101,9 @@
         "chapterTimecodesAvailable": true,
         "fullTranscriptAvailable": false,
         "historicalContextVerified": true,
-        "contextEntities": 33,
-        "contextRelations": 43,
-        "contextHistoricalEvents": 13,
+        "contextEntities": 38,
+        "contextRelations": 48,
+        "contextHistoricalEvents": 15,
         "imagePortraitsConfigured": 3,
         "imageWikipediaCandidates": 5,
         "unresolvedHistoricalIdentity": "Pedro de Villamizar (epígrafe del vídeo, no biografía validada)",
@@ -4110,12 +4114,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 33,
-            "relations": 43,
+            "entities": 38,
+            "relations": 48,
             "biographies": 9,
             "statements": 0,
-            "independentChecks": 11,
-            "verifiedTimelineEvents": 13,
+            "independentChecks": 19,
+            "verifiedTimelineEvents": 15,
             "captionSegments": 2347,
             "expectedEntities": 10,
             "expectedStatements": 14
@@ -4130,7 +4134,7 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Continuar desde el segmento 1300 (base cero); audio y QA pendientes.",
+          "nextAction": "Continuar desde el segmento 1450 (base cero); audio y QA pendientes.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
@@ -4153,18 +4157,22 @@
               [
                 950,
                 1300
+              ],
+              [
+                1300,
+                1450
               ]
             ],
-            "reviewedSegments": 1300,
-            "textCoverage": 55.39,
+            "reviewedSegments": 1450,
+            "textCoverage": 61.78,
             "lastReviewed": "2026-12-02",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 1300,
+            "nextSegment": 1450,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "Cotejar audio y turnos; identificar la procedencia de la versión popular de las cuentas del Gran Capitán y distinguirla de los documentos contables. Delimitar la comparación de imperios y las condiciones jurídicas en América. Los juicios de intención no se dan por probados. Contrastar hipótesis de paternidad atribuida a Ruy Gómez de Silva, supuestas relaciones privadas y diálogos reconstruidos en el caso Escobedo. Tramo 601–950: comprobar acta municipal leonesa de agosto de 1607 y desambiguar Villamizar; no se acredita dirección o presencia de Pérez en ataque de Cádiz, ni origen exclusivo de la leyenda negra. El perdón general de 1591 excluía a Pérez. Tramo 951–1300: asesinato de Pedro de Villamizar en 1607 y acusación contra varios regidores confirmados en Pérez Álvarez (2019), nota 35. Expedientes AHCL 448, AHML C.54, AHPL C.268 pendientes; no acreditadas responsabilidades individuales, confesión, acta municipal, litigio de viuda ni motivaciones. Correspondencia de Denia documenta la administración de la Casa de Juana I, no todas las acusaciones de maltrato ni diagnóstico retrospectivo.",
-            "documentaryChecks": 11
+            "unresolved": "Cotejar audio y turnos; identificar la procedencia de la versión popular de las cuentas del Gran Capitán y distinguirla de los documentos contables. Delimitar la comparación de imperios y las condiciones jurídicas en América. Los juicios de intención no se dan por probados. Contrastar hipótesis de paternidad atribuida a Ruy Gómez de Silva, supuestas relaciones privadas y diálogos reconstruidos en el caso Escobedo. Tramo 601–950: comprobar acta municipal leonesa de agosto de 1607 y desambiguar Villamizar; no se acredita dirección o presencia de Pérez en ataque de Cádiz, ni origen exclusivo de la leyenda negra. El perdón general de 1591 excluía a Pérez. Tramo 951–1300: asesinato de Pedro de Villamizar en 1607 y acusación contra varios regidores confirmados en Pérez Álvarez (2019), nota 35. Expedientes AHCL 448, AHML C.54, AHPL C.268 pendientes; no acreditadas responsabilidades individuales, confesión, acta municipal, litigio de viuda ni motivaciones. Correspondencia de Denia documenta la administración de la Casa de Juana I, no todas las acusaciones de maltrato ni diagnóstico retrospectivo. Tramo 1301–1450: falta comprobar literalidad de la máxima de Pedro I, cuantificación comparativa de fortuna, imputaciones individualizadas y causalidad fiscal general. PARES confirma oposición de Margarita y decisión colegiada de expulsión; no se acreditan diálogos privados.",
+            "documentaryChecks": 19
           }
         }
       },

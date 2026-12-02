@@ -10480,6 +10480,63 @@
         ],
         "methodologicalLimits": "Contexto externo documentado. No confirma todas las interpretaciones ni los relatos de intención de la entrevista. No se asigna un minutaje de audio verificado."
       }
+    },
+    {
+      "id": "study-f04-felipe-iii-margarita-matrimonio-1599",
+      "y": 1599,
+      "t": "Matrimonio de Felipe III y Margarita de Austria",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La ficha de autoridad de Felipe III en PARES documenta el matrimonio con Margarita de Austria-Estiria en 1599. La reina se opuso posteriormente a la influencia política de Lerma; ese conflicto no permite reconstruir conversaciones privadas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1599",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Felipe III",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46877"
+        },
+        "relatedTelarana": [
+          "f04-margarita-austria",
+          "f04-felipe-iii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma los diálogos reconstruidos, las motivaciones personales ni las interpretaciones del episodio; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-expulsion-moriscos-decision-1609",
+      "y": 1609,
+      "t": "Decisión del Consejo de Estado de expulsar a los moriscos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La descripción archivística de PARES sitúa la decisión general de expulsión en abril de 1609, en el contexto de la Tregua de los Doce Años. El proceso tuvo consecuencias regionales diversas; no explica por sí solo todos los problemas de la Hacienda.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1609",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Expulsión de los moriscos",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961"
+        },
+        "relatedTelarana": [
+          "f04-expulsion-moriscos",
+          "f04-felipe-iii",
+          "f04-lerma"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma los diálogos reconstruidos, las motivaciones personales ni las interpretaciones del episodio; audio pendiente de cotejo."
+      }
     }
   ]
 }
