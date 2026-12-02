@@ -1,4 +1,4 @@
-/* Auditoría de la fuente 03: metadatos confirmados, transcripción aún pendiente. */
+/* Auditoría de la fuente 03: cobertura textual íntegra, audio y QA pendientes. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
 const load=(path,marker)=>{
@@ -19,17 +19,35 @@ assert.equal(third.metadata.transcriptAvailable,true);
 assert.equal(third.metadata.transcriptCharacters,92493);
 assert.equal(third.metadata.transcriptVerifiedAgainstAudio,false);
 assert.equal(third.metadata.timecodesVerified,false);
-assert.equal(third.nodes.length,5);
-assert.equal(third.edges.length,5);
-assert(third.nodes.every(x=>x.note.length>100));
+const audit=catalog.inReview.find(s=>s.order===3).strictAudit;
+assert.equal(audit.totalSegments,3224);
+assert.equal(audit.reviewedSegments,audit.totalSegments);
+assert.equal(audit.textCoverage,100);
+assert.equal(audit.strictComplete,false);
+assert.equal(audit.audioVerified,false);
+assert.equal(audit.fullEditorialQA,false);
+assert(audit.reviewedRanges.every(([a,b],i,rs)=>a===(i?rs[i-1][1]:0)&&b>a));
+assert.equal(audit.reviewedRanges.at(-1)[1],audit.totalSegments);
+assert.equal(third.metadata.strictAudit.reviewedSegments,audit.reviewedSegments);
+assert.equal(third.nodes.length,5+audit.sourceEntityRecordsAdded);
+assert.equal(third.edges.length,5+audit.sourceRelationRecordsAdded);
+assert(third.nodes.every(x=>typeof x.note==="string"&&x.note.trim().length>0));
+assert.equal(new Set(third.nodes.map(n=>n.id)).size,third.nodes.length);
+assert.equal(new Set(third.edges.map(e=>e.id)).size,third.edges.length);
 const ids=new Set(third.nodes.map(x=>x.id));
 for(const edge of third.edges){
  assert(ids.has(edge.a)&&ids.has(edge.b),"Fuente03: arista sin nodo "+edge.id);
- assert(edge.podcastNotes.every(n=>n.timeSec===null),"Fuente03: hora inventada");
+ assert(edge.podcastNotes.every(n=>n.timeSec===null||(Number.isInteger(n.timeSec)&&n.timeSec>=0&&n.timeSec<=5487&&/ASR|cotejo audiovisual/i.test(n.text))),"Fuente03: minutaje sin advertencia ASR");
+ if(/^rv145-tramo/.test(edge.id)){
+  assert.equal(edge.confidence,"documentado");
+  assert.equal(edge.claimStatus,"hecho_documentado_contexto_independiente");
+  assert(/^https:\/\//.test(edge.source));
+ }
 }
 const royalEdges=third.edges.filter(e=>e.a==="rv145-felipe-vi"||e.b==="rv145-felipe-vi");
-assert.equal(royalEdges.length,1,"No establecer vínculos íntimos o delictivos no acreditados con el rey");
-assert.equal(royalEdges[0].type,"Mención en el título editorial");
+const publicRoyalTypes=new Set(["Mención en el título editorial","Padre e hijo","Madre e hijo","Bisabuelo y bisnieto","Proclamado rey","Mando supremo constitucional del rey","Matrimonio desde 2004","Contrayente"]);
+assert(royalEdges.every(e=>publicRoyalTypes.has(e.type)),"No establecer vínculos íntimos o delictivos no acreditados con el rey");
+assert(royalEdges.some(e=>e.type==="Mención en el título editorial"));
 assert(!third.nodes.some(n=>n.kind==="Persona"&&/suegro|menores|personas privadas/i.test(n.name)));
 const photos=[
 frattini.nodes.find(n=>n.id==="vf150-roberto-vaquero")?.photo,
@@ -44,9 +62,12 @@ assert.equal(row.tracking.docTranscriptionCreated,true);
 assert.equal(row.tracking.transcriptContentImported,true);
 assert.equal(row.tracking.imageAtGraphNode,"configurada");
 assert.equal(row.reviewComplete,false);
-assert(!times.items.some(e=>e.investigation?.sourceOrder===3),"No inventar acontecimientos históricos de una sinopsis");
+const events=times.items.filter(e=>e.investigation?.sourceOrder===3);
+assert.equal(events.length,catalog.inReview.find(s=>s.order===3).timelineVerifiedEventsCommitted);
+assert(events.every(e=>e.investigation.status==="hecho_documentado"&&/^https:\/\//.test(e.investigation.confirmedBy?.url)&&e.investigation.relatedTelarana.every(id=>ids.has(id))));
+assert.deepEqual(new Set(events.map(e=>e.id)),new Set(catalog.timeline.eventsBySource["3"]));
 assert(html.includes("podcast-vaquero-145-editorial.js"));
 const modules=JSON.parse((/var modules=(\[[^\n]+\]);/.exec(html)||[])[1]||"[]");
 assert(modules.some(m=>m.key==="IDEA_TELARANA_SOURCE03_EDITORIAL"&&m.kind==="mergeNewEpisode")&&html.includes("mergeNewEpisode(doc)"),"La fuente no se carga mediante el registro modular: IDEA_TELARANA_SOURCE03_EDITORIAL");
 assert(!html.includes("source-review-rows"),"Control interno no debe publicarse");
-console.log("OK: fuente03 con ASR íntegro recuperado, 5 entidades y cero imputaciones privadas añadidas; audio sin cotejar");
+console.log("OK: fuente03 con ASR íntegro recuperado, cobertura textual completa, referencias externas y vínculos públicos controlados; audio sin cotejar");
