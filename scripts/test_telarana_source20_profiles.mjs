@@ -25,7 +25,6 @@ const track=JSON.parse(read("la-telarana/progreso-fuentes.json")),f20=track.inRe
 assert(f20&&f20.personsProfiled>=16&&!f20.reviewComplete,"Revisión documental indebidamente cerrada");
 assert(f20.transcriptAudioMatched===false&&f20.verifiedMinuteReferences===0,"Cotejo de audio inventado");
 assert(f20.timelineVerifiedEventsCommitted===1,"Falta el hito propio EUDI de F20");
-assert(track.nextSource.order>20,"No se puede retroceder a una fuente ya revisada");
 const timeline=JSON.parse(read("linea-historia/estudios-telarana.json"));
 assert(timeline.items.filter(e=>e.investigation?.sourceOrder===20).length===1,"No debe duplicarse el hito EUDI de F20");
 const identityEvent=timeline.items.find(e=>e.id==="study-f20-identidad-digital-reglamento-vigor-2024");

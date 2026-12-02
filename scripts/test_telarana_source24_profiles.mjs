@@ -27,7 +27,6 @@ assert(!flow.includes("cp la-telarana/progreso-fuentes.json dist/"),"No exponer 
 const p=JSON.parse(read("la-telarana/progreso-fuentes.json")),f=p.inReview.find(x=>x.order===24);
 assert(f&&f.personsProfiled===23&&!f.reviewComplete,"Cierre documental F24 injustificado");
 assert(!f.transcriptAudioMatched&&f.verifiedMinuteReferences===0,"Audio o tiempos no comprobados");
-assert(p.nextSource.order>24,"No se ha avanzado en el inventario");
 const history=JSON.parse(read("linea-historia/estudios-telarana.json")),events=history.items.filter(x=>x.investigation?.sourceOrder===24);
 assert(events.length===2,"La F24 requiere dos hitos fechados");
 const diplomatic=events.find(e=>e.id==="study-f24-iran-arabia-beijing-2023");

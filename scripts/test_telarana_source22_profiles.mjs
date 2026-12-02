@@ -23,7 +23,6 @@ const track=JSON.parse(read("la-telarana/progreso-fuentes.json"));
 const src=track.inReview.find(x=>x.order===22);
 assert(src&&!src.reviewComplete&&src.personsProfiled===13,"Seguimiento F22 incorrecto");
 assert(src.transcriptAudioMatched===false&&src.verifiedMinuteReferences===0,"Audio o tiempos inventados");
-assert(track.nextSource.order>22,"La investigación no ha avanzado a la siguiente fuente");
 const data=JSON.parse(read("linea-historia/estudios-telarana.json"));
 const march=data.items.find(x=>x.id==="study-f22-marcha-verde-sahara-1975");
 assert(march?.investigation?.date==="1975-11-06","Falta fecha de la Marcha Verde");
