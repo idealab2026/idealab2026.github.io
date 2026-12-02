@@ -1040,13 +1040,13 @@
       "rawTranscriptAvailable": true,
       "chapterTimecodesVerifiedFromYouTubeDescription": true,
       "exactQuoteTimesVerified": 0,
-      "graphNodesDocumented": 18,
-      "graphRelationsDocumented": 23,
+      "graphNodesDocumented": 25,
+      "graphRelationsDocumented": 33,
       "contextualizedBiographies": 9,
       "portraitUrlsConfigured": 3,
       "wikimediaPortraitLookups": 5,
       "imageRuntimeVerified": false,
-      "timelineVerifiedEventsCommitted": 7,
+      "timelineVerifiedEventsCommitted": 9,
       "timelineEventIds": [
         "study-v4-antonio-perez-detencion-1579",
         "study-v4-alteraciones-aragon-1591",
@@ -1054,14 +1054,16 @@
         "study-v4-corte-traslado-valladolid-1601",
         "study-v4-lerma-venta-corona-1601",
         "study-v4-regencia-maria-cristina-1833",
-        "study-v4-straperlo-congreso-1935"
+        "study-v4-straperlo-congreso-1935",
+        "study-f04-perdon-aragon-1591",
+        "study-f04-relaciones-edicion-1598"
       ],
-      "qualityNotes": "El episodio tiene cinco capítulos históricos. Solo se han revisado metadatos y referencias externas: PARES, RAH, Simancas, artículo académico Ayer y archivos del Congreso. No se dispone de la transcripción de la fuente. «Pedro de Villamizar» solo aparece como capítulo; identidad no resuelta. No afirmar declaraciones de la historiadora ni un delito específico sin documentación y análisis historiográfico.\nControl Drive 11/11/2026: documento recuperado con 84.334 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n02/12/2026: revisión de los segmentos 0–319 de 2347; subtítulos automáticos sin cotejo de audio. Se documenta al Gran Capitán y se distinguen la narración tradicional de las cuentas, las interpretaciones sobre intenciones y las comparaciones generales de sus contrastes pendientes. Tramo 320–599: hipótesis sobre paternidad, facciones cortesanas, origen patrimonial, caso Escobedo y descripciones psicológicas distinguidas de hechos documentados; falta cotejo audiovisual y contraste individual.",
+      "qualityNotes": "El episodio tiene cinco capítulos históricos. Solo se han revisado metadatos y referencias externas: PARES, RAH, Simancas, artículo académico Ayer y archivos del Congreso. No se dispone de la transcripción de la fuente. «Pedro de Villamizar» solo aparece como capítulo; identidad no resuelta. No afirmar declaraciones de la historiadora ni un delito específico sin documentación y análisis historiográfico.\nControl Drive 11/11/2026: documento recuperado con 84.334 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n02/12/2026: revisión de los segmentos 0–319 de 2347; subtítulos automáticos sin cotejo de audio. Se documenta al Gran Capitán y se distinguen la narración tradicional de las cuentas, las interpretaciones sobre intenciones y las comparaciones generales de sus contrastes pendientes. Tramo 320–599: hipótesis sobre paternidad, facciones cortesanas, origen patrimonial, caso Escobedo y descripciones psicológicas distinguidas de hechos documentados; falta cotejo audiovisual y contraste individual.\n02/12/2026: segmentos 600–949 (base cero), 00:21:05–00:33:46, seis fichas, nueve vínculos y dos acontecimientos añadidos; contraste de perdón excluyente, refugio francés, patronazgo inglés, edición de 1598, jurisdicción inquisitorial. Se conserva cautela de Villamizar y de afirmaciones sobre Cádiz.",
       "transcriptAudioMatched": false,
       "verifiedMinuteReferences": 0,
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 84334,
-      "transcriptReviewStatus": "revision_textual_secuencial_600_de_2347_audio_pendiente"
+      "transcriptReviewStatus": "revision_textual_secuencial_950_de_2347_audio_pendiente"
     },
     {
       "order": 5,
@@ -2828,9 +2830,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 328,
+    "committedVerifiedEvents": 330,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 190,
+    "fromSourceInReview": 192,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -2988,7 +2990,9 @@
         "study-v4-corte-traslado-valladolid-1601",
         "study-v4-lerma-venta-corona-1601",
         "study-v4-regencia-maria-cristina-1833",
-        "study-v4-straperlo-congreso-1935"
+        "study-v4-straperlo-congreso-1935",
+        "study-f04-perdon-aragon-1591",
+        "study-f04-relaciones-edicion-1598"
       ],
       "7": [
         "study-v7-guantanamo-primeros-detenidos-2002",
@@ -4085,9 +4089,9 @@
         "chapterTimecodesAvailable": true,
         "fullTranscriptAvailable": false,
         "historicalContextVerified": true,
-        "contextEntities": 18,
-        "contextRelations": 23,
-        "contextHistoricalEvents": 7,
+        "contextEntities": 25,
+        "contextRelations": 33,
+        "contextHistoricalEvents": 9,
         "imagePortraitsConfigured": 3,
         "imageWikipediaCandidates": 5,
         "unresolvedHistoricalIdentity": "Pedro de Villamizar (epígrafe del vídeo, no biografía validada)",
@@ -4098,12 +4102,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 25,
+            "relations": 33,
             "biographies": 9,
             "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 7,
+            "independentChecks": 6,
+            "verifiedTimelineEvents": 9,
             "captionSegments": 2347,
             "expectedEntities": 10,
             "expectedStatements": 14
@@ -4118,7 +4122,7 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Continuar desde el segmento 600; no dar por cotejado el audio ni cerrado el expediente.",
+          "nextAction": "Continuar desde el segmento 950 (base cero); audio y QA pendientes.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
@@ -4133,17 +4137,22 @@
               [
                 320,
                 600
+              ],
+              [
+                600,
+                950
               ]
             ],
-            "reviewedSegments": 600,
-            "textCoverage": 25.56,
+            "reviewedSegments": 950,
+            "textCoverage": 40.48,
             "lastReviewed": "2026-12-02",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 600,
+            "nextSegment": 950,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "Cotejar audio y turnos; identificar la procedencia de la versión popular de las cuentas del Gran Capitán y distinguirla de los documentos contables. Delimitar la comparación de imperios y las condiciones jurídicas en América. Los juicios de intención no se dan por probados. Contrastar hipótesis de paternidad atribuida a Ruy Gómez de Silva, supuestas relaciones privadas y diálogos reconstruidos en el caso Escobedo."
+            "unresolved": "Cotejar audio y turnos; identificar la procedencia de la versión popular de las cuentas del Gran Capitán y distinguirla de los documentos contables. Delimitar la comparación de imperios y las condiciones jurídicas en América. Los juicios de intención no se dan por probados. Contrastar hipótesis de paternidad atribuida a Ruy Gómez de Silva, supuestas relaciones privadas y diálogos reconstruidos en el caso Escobedo. Tramo 601–950: comprobar acta municipal leonesa de agosto de 1607 y desambiguar Villamizar; no se acredita dirección o presencia de Pérez en ataque de Cádiz, ni origen exclusivo de la leyenda negra. El perdón general de 1591 excluía a Pérez.",
+            "documentaryChecks": 6
           }
         }
       },
