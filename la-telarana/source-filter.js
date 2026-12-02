@@ -184,7 +184,7 @@ function mount(opts){
    var title=document.createElement("strong");title.textContent=(source.order?"F"+String(source.order).padStart(2,"0")+" · ":"")+source.title;
    var percent=document.createElement("span");percent.className="source-filter-percent";
    percent.textContent=Number.isFinite(source.progress?.textCoverage)?source.progress.textCoverage+" % analizado":"Sin medir";
-   percent.title="Cobertura textual medida; no indica veracidad ni cierre audiovisual."; cierre integral y audio separados":source.percentInherited?"Avance editorial heredado de F"+source.duplicateOf:"Puntos editoriales sobre 100; no mide cobertura real del audio";
+   percent.title="Cobertura textual medida. No indica veracidad ni cierre audiovisual.";
    titleLine.appendChild(title);titleLine.appendChild(percent);
    var detail=document.createElement("small");
    detail.textContent=source.available?
