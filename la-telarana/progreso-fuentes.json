@@ -589,7 +589,9 @@
         "sourceEntityRecordsAdded": 94,
         "sourceRelationRecordsAdded": 99,
         "unresolved": "0 segmentos pendientes de lectura textual. Pendientes cotejo audiovisual, atribución de turnos, QA de referencias y deduplicación global, verificación de despliegue. Falta sentencia original del caso Poulin. Hipótesis y acusaciones no acreditadas no se publican como hechos.",
-        "textComplete": true
+        "textComplete": true,
+        "sha256": "8e91e352fc634dd8565ad46e303119ccf2e65bf3543924808e918255716dabbb",
+        "hashBasis": "segmentos UTF8 del corpus TXT recuperado por líneas 6668–9891, LF entre líneas sin LF final"
       },
       "additionalOfficialContrasts": [
         {
@@ -3918,7 +3920,67 @@
             "qa": 2
           },
           "nextAction": "Cotejo audiovisual y QA de referencias pendientes",
-          "textCoverage": 100
+          "textCoverage": 100,
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
+            "totalSegments": 3224,
+            "reviewedRanges": [
+              [
+                0,
+                350
+              ],
+              [
+                350,
+                700
+              ],
+              [
+                700,
+                1050
+              ],
+              [
+                1050,
+                1400
+              ],
+              [
+                1400,
+                1750
+              ],
+              [
+                1750,
+                2100
+              ],
+              [
+                2100,
+                2450
+              ],
+              [
+                2450,
+                2800
+              ],
+              [
+                2800,
+                3224
+              ]
+            ],
+            "reviewedSegments": 3224,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-02",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 3224,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "legacyEditorialClosure": false,
+            "legacyEditorialPercent": 22,
+            "documentaryChecks": 63,
+            "sourceEntityRecordsAdded": 94,
+            "sourceRelationRecordsAdded": 99,
+            "unresolved": "0 segmentos pendientes de lectura textual. Pendientes cotejo audiovisual, atribución de turnos, QA de referencias y deduplicación global, verificación de despliegue. Falta sentencia original del caso Poulin. Hipótesis y acusaciones no acreditadas no se publican como hechos.",
+            "textComplete": true,
+            "sha256": "8e91e352fc634dd8565ad46e303119ccf2e65bf3543924808e918255716dabbb",
+            "hashBasis": "segmentos UTF8 del corpus TXT recuperado por líneas 6668–9891, LF entre líneas sin LF final"
+          }
         },
         "strictAudit": {
           "version": 1,
@@ -3976,7 +4038,9 @@
           "sourceEntityRecordsAdded": 94,
           "sourceRelationRecordsAdded": 99,
           "unresolved": "0 segmentos pendientes de lectura textual. Pendientes cotejo audiovisual, atribución de turnos, QA de referencias y deduplicación global, verificación de despliegue. Falta sentencia original del caso Poulin. Hipótesis y acusaciones no acreditadas no se publican como hechos.",
-          "textComplete": true
+          "textComplete": true,
+          "sha256": "8e91e352fc634dd8565ad46e303119ccf2e65bf3543924808e918255716dabbb",
+          "hashBasis": "segmentos UTF8 del corpus TXT recuperado por líneas 6668–9891, LF entre líneas sin LF final"
         }
       },
       {
