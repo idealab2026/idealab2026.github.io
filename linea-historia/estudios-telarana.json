@@ -10537,6 +10537,176 @@
         ],
         "methodologicalLimits": "Contexto externo documentado. No confirma los diálogos reconstruidos, las motivaciones personales ni las interpretaciones del episodio; audio pendiente de cotejo."
       }
+    },
+    {
+      "id": "study-f04-corte-regreso-madrid-1606",
+      "y": 1606,
+      "t": "Regreso de la Corte de Felipe III a Madrid",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La investigación de David Marcos Díez publicada en Cuadernos de Historia del Derecho sitúa la estancia cortesana en Valladolid entre 1601 y 1606; el regreso a Madrid y los movimientos institucionales asociados se sitúan en 1606.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1606",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Cuadernos de Historia del Derecho",
+          "url": "https://revistas.ucm.es/index.php/CUHD/it/article/view/91648"
+        },
+        "relatedTelarana": [
+          "f04-corte-valladolid",
+          "f04-felipe-iii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-suspension-pagos-1607",
+      "y": 1607,
+      "t": "Suspensión de pagos de la Hacienda de Felipe III",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La historiografía documenta la suspensión de pagos de corto plazo y el sobreseimiento de consignaciones y libranzas en noviembre de 1607, en el contexto de problemas de liquidez de la Hacienda real.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1607-11",
+        "datePrecision": "mes",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Estudio histórico · asentistas genoveses",
+          "url": "https://www.academia.edu/35084916/Entre_dos_bancarrotas_los_asentistas_genoveses_y_la_Real_Hacienda_de_Castilla_1607_1627_1"
+        },
+        "relatedTelarana": [
+          "f04-suspension-pagos-1607",
+          "f04-felipe-iii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-uceda-ducado-1610",
+      "y": 1610,
+      "t": "Felipe III concede el ducado de Uceda",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "PARES conserva la descripción de la concesión del ducado a Cristóbal Gómez de Sandoval y Rojas, hijo de Lerma, el 16 de mayo de 1610; el documento acredita la merced nobiliaria.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1610-05-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · ducado de Uceda",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962541"
+        },
+        "relatedTelarana": [
+          "f04-duque-uceda",
+          "f04-felipe-iii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-lerma-cardenal-1618",
+      "y": 1618,
+      "t": "Investidura cardenalicia del duque de Lerma",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "PARES registra la investidura de Lerma en 1618 y su ficha de autoridad identifica a Pablo V como el pontífice que lo eligió cardenal. La protección religiosa no equivale a una inmunidad absoluta.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1618",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · investidura del duque de Lerma",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159"
+        },
+        "relatedTelarana": [
+          "f04-cardenalato-1618",
+          "f04-lerma",
+          "f04-pablo-v"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-lerma-caida-1618",
+      "y": 1618,
+      "t": "Caída de Lerma y sucesión de Uceda en el valimiento",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "Las fichas de autoridad de PARES sitúan la caída política de Lerma en 1618 e identifican a su hijo Cristóbal como sucesor en el valimiento. Ello no implica que Uceda ejerciera idénticas competencias administrativas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1618",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Francisco Gómez de Sandoval Rojas",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231"
+        },
+        "relatedTelarana": [
+          "f04-lerma",
+          "f04-duque-uceda",
+          "f04-felipe-iii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-calderon-ejecucion-1621",
+      "y": 1621,
+      "t": "Ejecución de Rodrigo Calderón en Madrid",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La ficha de autoridad de PARES fecha la muerte de Rodrigo Calderón el 21 de octubre de 1621, tras su arresto en 1619 y el proceso judicial. La ejecución ocurrió después del cardenalato de Lerma.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1621-10-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Rodrigo Calderón",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200"
+        },
+        "relatedTelarana": [
+          "f04-rodrigo-calderon",
+          "f04-lerma"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
+      }
     }
   ]
 }

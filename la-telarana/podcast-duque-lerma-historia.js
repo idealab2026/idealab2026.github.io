@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "revision_textual_secuencial_1450_de_2347_audio_y_qa_pendientes",
+    "reviewStage": "revision_textual_secuencial_1750_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Revisión de los primeros 1450 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
+    "methodologicalNote": "Revisión de los primeros 1750 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -333,6 +333,24 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://revistas.um.es/navegamerica/article/view/184281",
           "status": "alegacion",
           "text": "ASR 00:46:06–00:51:30: Se narran redes de familiares y allegados; el patronazgo se acredita como fenómeno histórico, pero quedan sin acreditar el enriquecimiento comparativo máximo, sobornos individualizados, diálogos privados y motivaciones psicológicas. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/exposiciones-actividades/exposiciones-virtuales/palacio-real.html",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: Simancas acredita compraventas de casas en Valladolid. Quedan sin respaldo documental en esta revisión el 70% de la ciudad, multiplicadores generales de tres o cuatro, el supuesto uno por ciento del PIB, equivalencias monetarias y la primacía histórica del negocio. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: El cardenalato es de 1618 y la muerte de Calderón de 1621: el orden narrativo que presenta un secretario ya ejecutado antes de la investidura no concuerda con esas fechas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -375,6 +393,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/exposiciones-actividades/exposiciones-virtuales/palacio-real.html",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. La decisión de trasladar la Corte de Madrid a Valladolid se promulgó el 10 de enero de 1601. El rey y la familia real llegaron en febrero. El retorno a Madrid se produjo en 1606. Es un hecho documentado por el Archivo General de Simancas y no una inferencia extraída del vídeo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://revistas.ucm.es/index.php/CUHD/it/article/view/91648",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: La cronología de la corte vallisoletana comprende 1601–1606; no se confunde una eventual decisión preparatoria de 1605 con el retorno efectivo de 1606. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -396,6 +423,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/exposiciones-actividades/exposiciones-virtuales/palacio-real.html",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. La documentación del Archivo General de Simancas incluye la compra de la residencia vallisoletana que Lerma realizó al marqués de Camarasa el 20 de diciembre de 1600 y escrituras de venta al rey de propiedades en Valladolid el 11 de diciembre de 1601. Las operaciones están acreditadas, aunque su calificación causal como corrupción y el lucro neto exigen análisis histórico y contable específicos."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ags/exposiciones-actividades/exposiciones-virtuales/palacio-real.html",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: Los instrumentos notariales publicados por Simancas documentan compras y ventas específicas, no el porcentaje total del mercado inmobiliario ni beneficios agregados. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -898,6 +934,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46052",
           "status": "alegacion",
           "text": "ASR 00:46:06–00:51:30: PARES documenta su matrimonio con Felipe III y su oposición a Lerma por la influencia del valido. Los diálogos íntimos y motivaciones psicológicas reconstruidos en la entrevista no quedan acreditados por la ficha archivística. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: La oposición cortesana consta en PARES. No se acreditan las conversaciones privadas reconstruidas ni generalizaciones sobre aptitudes por sexo. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -991,6 +1036,111 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://academic.oup.com/ereh/article/28/2/135/7379742",
           "status": "alegacion",
           "text": "ASR 00:46:06–00:51:30: La investigación económica sobre Valencia documenta efectos institucionales y demográficos de la expulsión. Las consecuencias regionales no permiten afirmar un efecto fiscal uniforme en toda la Monarquía. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-rodrigo-calderon",
+      "name": "Rodrigo Calderón",
+      "kind": "Persona",
+      "subtitle": "1578–1621 · secretario y privado de Lerma",
+      "note": "PARES documenta sus cargos cortesanos, colaboración con Lerma, arresto en 1619 y condena en 1621. No se convierte la totalidad de las acusaciones del proceso en delitos probados ni se acredita que su ejecución precediera al cardenalato de Lerma.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: PARES documenta sus cargos cortesanos, colaboración con Lerma, arresto en 1619 y condena en 1621. No se convierte la totalidad de las acusaciones del proceso en delitos probados ni se acredita que su ejecución precediera al cardenalato de Lerma. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-duque-uceda",
+      "name": "Cristóbal Gómez de Sandoval y Rojas, duque de Uceda",
+      "kind": "Persona",
+      "subtitle": "1577–1624 · hijo y sucesor de Lerma",
+      "note": "PARES identifica su filiación, la concesión del ducado de Uceda en 1610 y su sucesión en el valimiento de Felipe III. La calificación moral de traición del episodio es interpretación y no una constatación jurídica.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49519/imprimir",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49519/imprimir",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: PARES identifica su filiación, la concesión del ducado de Uceda en 1610 y su sucesión en el valimiento de Felipe III. La calificación moral de traición del episodio es interpretación y no una constatación jurídica. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-pablo-v",
+      "name": "Pablo V",
+      "kind": "Persona",
+      "subtitle": "Papa · nombramiento cardenalicio de Lerma",
+      "note": "PARES identifica a Pablo V como el pontífice que concedió a Lerma el cardenalato. No acredita los diálogos atribuidos al rey ni los tiempos hiperbólicos de ordenación y nombramiento narrados en el episodio.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: PARES identifica a Pablo V como el pontífice que concedió a Lerma el cardenalato. No acredita los diálogos atribuidos al rey ni los tiempos hiperbólicos de ordenación y nombramiento narrados en el episodio. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-cardenalato-1618",
+      "name": "Cardenalato del duque de Lerma (1618)",
+      "kind": "Acontecimiento",
+      "subtitle": "Investidura documentada en PARES",
+      "note": "La descripción archivística fecha en 1618 la investidura cardenalicia. La entrada en la vida religiosa procuró protección ante la persecución política y judicial, pero no acredita una inmunidad penal absoluta ni el diálogo supuesto con Felipe III.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: La descripción archivística fecha en 1618 la investidura cardenalicia. La entrada en la vida religiosa procuró protección ante la persecución política y judicial, pero no acredita una inmunidad penal absoluta ni el diálogo supuesto con Felipe III. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-suspension-pagos-1607",
+      "name": "Suspensión de pagos de la Real Hacienda (1607)",
+      "kind": "Acontecimiento",
+      "subtitle": "Crisis de liquidez · Felipe III",
+      "note": "La historiografía documenta la suspensión de pagos de corto plazo en noviembre de 1607 y el sobreseimiento de consignaciones y libranzas. No demuestra una apropiación del uno por ciento del PIB por Lerma ni permite equiparar Hacienda real y producción nacional.",
+      "photo": "",
+      "source": "https://www.academia.edu/35084916/Entre_dos_bancarrotas_los_asentistas_genoveses_y_la_Real_Hacienda_de_Castilla_1607_1627_1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/35084916/Entre_dos_bancarrotas_los_asentistas_genoveses_y_la_Real_Hacienda_de_Castilla_1607_1627_1",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: La historiografía documenta la suspensión de pagos de corto plazo en noviembre de 1607 y el sobreseimiento de consignaciones y libranzas. No demuestra una apropiación del uno por ciento del PIB por Lerma ni permite equiparar Hacienda real y producción nacional. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
@@ -2049,6 +2199,182 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.cervantesvirtual.com/portales/editores_editoriales_iberoamericanos_en/obra-visor/los-moriscos-antes-y-despues-de-la-expulsion--0/html/ff53f196-82b1-11df-acc7-002185ce6064_22.html",
           "status": "alegacion",
           "text": "ASR 00:46:06–00:51:30: La síntesis historiográfica atribuye relevancia al voto de Lerma, con cautela respecto a su carácter decisivo; no reduce la decisión colegiada a su sola voluntad. Referencia de contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-1",
+      "a": "f04-rodrigo-calderon",
+      "b": "f04-lerma",
+      "type": "Colaboración y privanza",
+      "confidence": "documentado",
+      "note": "PARES identifica a Calderón como privado de Lerma; no todas las acusaciones de su proceso constituyen hechos probados.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: PARES identifica a Calderón como privado de Lerma; no todas las acusaciones de su proceso constituyen hechos probados. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-2",
+      "a": "f04-rodrigo-calderon",
+      "b": "f04-felipe-iii",
+      "type": "Secretario de cámara",
+      "confidence": "documentado",
+      "note": "PARES documenta los cargos cortesanos de Calderón.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: PARES documenta los cargos cortesanos de Calderón. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-3",
+      "a": "f04-duque-uceda",
+      "b": "f04-lerma",
+      "type": "Hijo y sucesor en el valimiento",
+      "confidence": "documentado",
+      "note": "Filiación y sucesión en el valimiento documentadas; no acredita el juicio moral del episodio.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49519/imprimir",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49519/imprimir",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: Filiación y sucesión en el valimiento documentadas; no acredita el juicio moral del episodio. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-4",
+      "a": "f04-duque-uceda",
+      "b": "f04-felipe-iii",
+      "type": "Valido y concesión del ducado",
+      "confidence": "documentado",
+      "note": "Felipe III concedió el título ducal el 16 de mayo de 1610.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962541",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962541",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: Felipe III concedió el título ducal el 16 de mayo de 1610. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-5",
+      "a": "f04-pablo-v",
+      "b": "f04-cardenalato-1618",
+      "type": "Concesión del cardenalato",
+      "confidence": "documentado",
+      "note": "PARES identifica al pontífice que eligió cardenal a Lerma.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: PARES identifica al pontífice que eligió cardenal a Lerma. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-6",
+      "a": "f04-lerma",
+      "b": "f04-cardenalato-1618",
+      "type": "Investidura cardenalicia",
+      "confidence": "documentado",
+      "note": "La descripción archivística fecha la investidura en 1618.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3942159",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: La descripción archivística fecha la investidura en 1618. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-7",
+      "a": "f04-felipe-iii",
+      "b": "f04-suspension-pagos-1607",
+      "type": "Suspensión de pagos en su reinado",
+      "confidence": "documentado",
+      "note": "Estudio histórico documenta la declaración de incapacidad de afrontar la deuda a corto plazo en noviembre de 1607.",
+      "source": "https://www.academia.edu/35084916/Entre_dos_bancarrotas_los_asentistas_genoveses_y_la_Real_Hacienda_de_Castilla_1607_1627_1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.academia.edu/35084916/Entre_dos_bancarrotas_los_asentistas_genoveses_y_la_Real_Hacienda_de_Castilla_1607_1627_1",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: Estudio histórico documenta la declaración de incapacidad de afrontar la deuda a corto plazo en noviembre de 1607. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo6-edge-8",
+      "a": "f04-duque-uceda",
+      "b": "f04-rodrigo-calderon",
+      "type": "Facción cortesana contraria a Calderón",
+      "confidence": "documentado",
+      "note": "La ficha de PARES sitúa a Uceda entre los adversarios cortesanos de Calderón; las acusaciones no se presumen ciertas.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
+          "status": "alegacion",
+          "text": "ASR 00:51:28–01:02:04: La ficha de PARES sitúa a Uceda entre los adversarios cortesanos de Calderón; las acusaciones no se presumen ciertas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
