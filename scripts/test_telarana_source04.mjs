@@ -30,8 +30,8 @@ assert.equal(src.metadata.transcriptAvailable,true,"La transcripción privada de
 assert.equal(src.metadata.transcriptCharacters,84334);
 assert.equal(src.metadata.transcriptVerifiedAgainstAudio,false,"No fabricated audio verification");
 assert.equal(src.metadata.chapterTimecodesVerifiedFromDescription,true);
-assert.equal(src.nodes.length,25);
-assert.equal(src.edges.length,33);
+assert.equal(src.nodes.length,33);
+assert.equal(src.edges.length,43);
 assert.equal(src.metadata.chapters.length,7);
 assert.equal(src.unresolved.length,1);
 assert.equal(src.unresolved[0].timeSec,1790);
@@ -57,7 +57,7 @@ for(const id of ["f04-margarita-torres","f04-antonio-perez","f04-felipe-ii","f04
  assert(b&&b.text.length>=250&&/^https:\/\//.test(b.source),"Missing biographical source: "+id);
 }
 const events=hist.items.filter(e=>e.investigation?.sourceOrder===4);
-assert.equal(events.length,9,"Nine independently sourced timeline events required");
+assert.equal(events.length,13,"Thirteen independently sourced timeline events required");
 assert(events.some(e=>e.id==="study-v4-lerma-compra-valladolid-1600"));
 assert(events.some(e=>e.id==="study-v4-lerma-venta-corona-1601"));
 assert(events.every(e=>e.investigation.status==="hecho_documentado"&&e.investigation.sourceUrl===src.metadata.url));
@@ -66,8 +66,8 @@ const row=p.sourceCatalog.entries.find(x=>x.order===4);
 assert(row.tracking.initiated&&row.tracking.docTranscriptionCreated&&row.tracking.inReview);
 assert.equal(row.tracking.transcriptContentImported,true);
 assert.equal(row.tracking.complete,false);
-assert.deepEqual(row.analysisCoverage.strictAudit.reviewedRanges,[[0,320],[320,600],[600,950]]);
-assert.equal(row.analysisCoverage.strictAudit.textCoverage,40.48);
+assert.deepEqual(row.analysisCoverage.strictAudit.reviewedRanges,[[0,320],[320,600],[600,950],[950,1300]]);
+assert.equal(row.analysisCoverage.strictAudit.textCoverage,55.39);
 assert.equal(row.analysisCoverage.strictAudit.audioVerified,false);
 assert(src.nodes.some(n=>n.id==="f04-gran-capitan"&&n.note.includes("no acredita")));
 assert.equal(row.tracking.imageRuntimeVerified,false);
