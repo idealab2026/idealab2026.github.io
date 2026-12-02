@@ -126,17 +126,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 14,
       "targetReferences": 5,
-      "textCoverage": 40.48,
+      "textCoverage": 55.39,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
-      "recordedChecks": 6,
+      "recordedChecks": 11,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 950,
+        "reviewedSegments": 1300,
         "totalSegments": 2347,
         "complete": false
       }
@@ -1000,17 +1000,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 14,
       "targetReferences": 5,
-      "textCoverage": 40.48,
+      "textCoverage": 55.39,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
-      "recordedChecks": 6,
+      "recordedChecks": 11,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 950,
+        "reviewedSegments": 1300,
         "totalSegments": 2347,
         "complete": false
       }
