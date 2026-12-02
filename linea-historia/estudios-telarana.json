@@ -1812,9 +1812,7 @@
           "url": "https://elpais.com/espana/2023-07-25/la-audiencia-encaja-la-primera-pieza-del-puzle-sobre-el-presunto-grupo-criminal-de-villarejo.html"
         },
         "relatedTelarana": [
-          "cv26-villarejo",
-          "rv145-villarejo",
-          "rv145-tandem"
+          "cv26-villarejo"
         ],
         "methodologicalLimits": "Referencia periodística independiente sobre la fecha de detención, no prueba indiscriminada de alegaciones relacionadas.",
         "additionalSourceReferences": [
@@ -1822,7 +1820,11 @@
             "sourceOrder": 3,
             "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
             "captionRange": "01:00:33–01:04:13",
-            "status": "contexto_documentado_sin_cotejo_de_audio"
+            "status": "contexto_documentado_sin_cotejo_de_audio",
+            "relatedTelarana": [
+              "rv145-villarejo",
+              "rv145-tandem"
+            ]
           }
         ]
       }
@@ -7061,9 +7063,7 @@
         "relatedTelarana": [
           "cv26-villarejo",
           "cv26-fiscalia",
-          "cv26-tandem",
-          "rv145-villarejo",
-          "rv145-tandem"
+          "cv26-tandem"
         ],
         "methodologicalLimits": "Se documenta el cambio de situación cautelar en esa fecha. La libertad provisional no supone absolución, archivo del procedimiento ni pronunciamiento definitivo sobre los hechos investigados.",
         "additionalSourceReferences": [
@@ -7071,7 +7071,11 @@
             "sourceOrder": 3,
             "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
             "captionRange": "01:00:33–01:04:13",
-            "status": "contexto_documentado_sin_cotejo_de_audio"
+            "status": "contexto_documentado_sin_cotejo_de_audio",
+            "relatedTelarana": [
+              "rv145-villarejo",
+              "rv145-tandem"
+            ]
           }
         ]
       }
@@ -7603,9 +7607,7 @@
         },
         "relatedTelarana": [
           "cv26-aznar",
-          "cv26-bush",
-          "rv145-perejil-2002",
-          "rv145-powell"
+          "cv26-bush"
         ],
         "methodologicalLimits": "Crónica contemporánea; no acredita ninguna conexión causal con los atentados del 11-M.",
         "additionalSourceReferences": [
@@ -7613,7 +7615,11 @@
             "sourceOrder": 3,
             "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
             "captionRange": "01:30:08–01:30:40",
-            "status": "contexto_historico_independiente_no_atribucion_literal"
+            "status": "contexto_historico_independiente_no_atribucion_literal",
+            "relatedTelarana": [
+              "rv145-perejil-2002",
+              "rv145-powell"
+            ]
           }
         ]
       }
@@ -8233,9 +8239,7 @@
           "url": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/ceuta-el-pe-rechaza-el-uso-de-menores-para-presionar-a-espana"
         },
         "relatedTelarana": [
-          "cv26-villarejo",
-          "rv145-ceuta-2021",
-          "rv145-parlamento-europeo"
+          "cv26-villarejo"
         ],
         "methodologicalLimits": "Resolución política de 2021; no demuestra relación causal con Pegasus ni con episodios posteriores.",
         "additionalSourceReferences": [
@@ -8243,7 +8247,11 @@
             "sourceOrder": 3,
             "sourceUrl": "https://www.youtube.com/watch?v=vUxPc3dTw5Y",
             "captionRange": "01:23:48–01:28:45",
-            "status": "contexto_historico_independiente_no_atribucion_literal"
+            "status": "contexto_historico_independiente_no_atribucion_literal",
+            "relatedTelarana": [
+              "rv145-ceuta-2021",
+              "rv145-parlamento-europeo"
+            ]
           }
         ]
       }
