@@ -10366,6 +10366,120 @@
         ],
         "methodologicalLimits": "Contexto externo documentado; no acredita motivaciones privadas ni todas las interpretaciones de la entrevista. No se asigna un minutaje de audio verificado."
       }
+    },
+    {
+      "id": "study-f04-villamizar-1607",
+      "y": 1607,
+      "t": "Asesinato de Pedro de Villamizar en León",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El estudio de María José Pérez Álvarez publicado en Studia Historica (2019), pp. 82–83, nota 35, registra el asesinato de Pedro de Villamizar en 1607 y la acusación contra varios regidores leoneses. Remite a tres archivos de León. No se han recuperado los procesos originales ni se acredita aquí el motivo concreto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1607",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Pérez Álvarez · Studia Historica 41(2), nota 35",
+          "url": "https://www.researchgate.net/publication/338089041_Poder_y_conflicto_social_en_el_Cabildo_de_la_Catedral_de_Leon_a_finales_del_siglo_XVII"
+        },
+        "relatedTelarana": [
+          "f04-villamizar-1607"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma todas las interpretaciones ni los relatos de intención de la entrevista. No se asigna un minutaje de audio verificado."
+      }
+    },
+    {
+      "id": "study-f04-juana-reclusion-1509",
+      "y": 1509,
+      "t": "Reclusión de Juana I en Tordesillas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La ficha de autoridad de PARES documenta que Juana I vivió recluida en Tordesillas desde 1509, primero por disposición de su padre Fernando II y posteriormente de su hijo Carlos I. Conservó el título regio hasta su muerte en 1555.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1509",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Juana I",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46503"
+        },
+        "relatedTelarana": [
+          "f04-juana-i",
+          "f04-fernando-ii",
+          "f04-carlos-i"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma todas las interpretaciones ni los relatos de intención de la entrevista. No se asigna un minutaje de audio verificado."
+      }
+    },
+    {
+      "id": "study-f04-denia-carta-1518",
+      "y": 1518.7123287671234,
+      "t": "El marqués de Denia escribe a Carlos I sobre la Casa de Juana I",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La descripción archivística de PARES fecha en Tordesillas el 18 de septiembre de 1518 la carta del marqués de Denia a Carlos I sobre el tesorero Ochoa de Landa y el pago de los oficiales y Casa de la Reina. Documenta una relación administrativa.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1518-09-18",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · descripción de carta del marqués de Denia",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12998084"
+        },
+        "relatedTelarana": [
+          "f04-carta-denia-1518",
+          "f04-bernardo-denia",
+          "f04-carlos-i",
+          "f04-juana-i"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma todas las interpretaciones ni los relatos de intención de la entrevista. No se asigna un minutaje de audio verificado."
+      }
+    },
+    {
+      "id": "study-f04-lerma-gentilhombre-1580",
+      "y": 1580,
+      "t": "El futuro duque de Lerma obtiene el cargo de gentilhombre de cámara de Felipe II",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La ficha de autoridad de PARES sitúa en 1580 la obtención del puesto de gentilhombre de cámara en la Casa de Felipe II. El cargo constituye un antecedente de su ascenso cortesano, sin implicar por sí solo el control de las decisiones del monarca.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1580",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Francisco Gómez de Sandoval Rojas",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47231"
+        },
+        "relatedTelarana": [
+          "f04-lerma",
+          "f04-felipe-ii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma todas las interpretaciones ni los relatos de intención de la entrevista. No se asigna un minutaje de audio verificado."
+      }
     }
   ]
 }
