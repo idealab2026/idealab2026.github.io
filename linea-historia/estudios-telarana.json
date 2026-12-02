@@ -10308,6 +10308,64 @@
         ],
         "methodologicalLimits": "Contexto externo. No acredita hipótesis causales ni imputaciones de la entrevista."
       }
+    },
+    {
+      "id": "study-f04-perdon-aragon-1591",
+      "y": 1591.978082191781,
+      "t": "Perdón general de Felipe II tras las alteraciones de Aragón",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El perdón general despachado el 24 de diciembre de 1591 incluía una relación de personas exceptuadas encabezada por Antonio Pérez, según el estudio de Jesús Gascón Pérez. No equivale a una amnistía personal para el secretario.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1591-12-24",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Jesús Gascón Pérez · El Aragón del siglo XVI y la rebelión de 1591",
+          "url": "https://www.academia.edu/9931935/El_Arag%C3%B3n_del_siglo_XVI_y_la_rebeli%C3%B3n_de_1591"
+        },
+        "relatedTelarana": [
+          "f04-perdon-aragon-1591",
+          "f04-antonio-perez",
+          "f04-felipe-ii",
+          "f04-alteraciones-aragon"
+        ],
+        "methodologicalLimits": "Contexto externo documentado; no acredita motivaciones privadas ni todas las interpretaciones de la entrevista. No se asigna un minutaje de audio verificado."
+      }
+    },
+    {
+      "id": "study-f04-relaciones-edicion-1598",
+      "y": 1598,
+      "t": "Edición de las Relaciones de Antonio Pérez conservada en la Biblioteca Regional de Madrid",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La Biblioteca Digital de la Comunidad de Madrid registra una edición fechada en 1598 de las Relaciones del antiguo secretario real. Es una edición documentada, no necesariamente la primera de la obra ni prueba independiente de todas sus acusaciones.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1598",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Biblioteca Digital de la Comunidad de Madrid · registro bibliográfico",
+          "url": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM2009000403"
+        },
+        "relatedTelarana": [
+          "f04-antonio-perez",
+          "f04-relaciones-1598"
+        ],
+        "methodologicalLimits": "Contexto externo documentado; no acredita motivaciones privadas ni todas las interpretaciones de la entrevista. No se asigna un minutaje de audio verificado."
+      }
     }
   ]
 }
