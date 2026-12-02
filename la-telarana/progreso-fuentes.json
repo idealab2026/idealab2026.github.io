@@ -2826,9 +2826,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 302,
+    "committedVerifiedEvents": 328,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 164,
+    "fromSourceInReview": 190,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -2950,6 +2950,34 @@
         "study-f02-pegasus-archivo-2023",
         "study-f02-reforma-arrendamientos-1985",
         "study-f02-lau-1994"
+      ],
+      "3": [
+        "study-f03-nueva-izquierda-2001",
+        "study-f03-memoria-2007",
+        "study-f03-memoria-2022",
+        "study-f03-madrid-2021",
+        "study-f03-botsuana-2012",
+        "study-f03-sucesion-2014",
+        "study-f03-congreso-psoe-2000",
+        "study-f03-marco-cni-2002",
+        "study-f03-boda-2004",
+        "study-f03-conde-pumpido-2023",
+        "study-f03-mocion-2023",
+        "study-f03-amnistia-2024",
+        "study-f03-indultos-1998",
+        "study-f03-lasa-zabala-2000",
+        "study-f03-bolanos-2023",
+        "study-f03-abad-condena-1992",
+        "study-f03-abad-apelacion-1992",
+        "study-f03-abad-amparo-1996",
+        "study-f03-incendio-cronica-1985",
+        "study-f03-ataque-abad-1989",
+        "study-f03-ataque-abad-1992",
+        "study-f03-poulin-1992",
+        "study-f03-abad-prision-1992",
+        "study-f03-asensio-2004",
+        "study-f03-lo-4-1981",
+        "study-f03-perejil-formalizacion-2002"
       ],
       "4": [
         "study-v4-antonio-perez-detencion-1579",
@@ -3835,7 +3863,7 @@
           "inReview": true,
           "imageAtGraphNode": "configurada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-02",
           "transcriptCharactersReadBack": 92493,
           "transcriptSource": "notebooklm_automatic_text_verified_in_private_drive_20261111",
           "audioMatched": false,
@@ -3853,7 +3881,7 @@
         },
         "summaryEvidence": "https://www.ivoox.com/vida-secreta-de-felipe-vi-el-audios-mp3_rf_180376510_1.html",
         "publishedAt": "2026-09-10",
-        "transcriptAvailable": false,
+        "transcriptAvailable": true,
         "sourceData": "podcast-vaquero-145-editorial.js",
         "primaryActors": [
           "Roberto Vaquero",
@@ -3861,7 +3889,7 @@
           "Felipe VI de España"
         ],
         "namedActorsWithImagesConfigured": 3,
-        "metadataReviewStage": "Solo sinopsis editorial y fuentes biográficas independientes; sin texto audiovisual",
+        "metadataReviewStage": "Cobertura textual íntegra; audio y QA pendientes",
         "analysisCoverage": {
           "percent": 22,
           "state": "en_revision",
@@ -3869,12 +3897,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 5,
-            "relations": 5,
+            "entities": 99,
+            "relations": 104,
             "biographies": 0,
             "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "independentChecks": 63,
+            "verifiedTimelineEvents": 26,
             "captionSegments": 3224,
             "expectedEntities": 10,
             "expectedStatements": 19
@@ -3889,7 +3917,66 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Cotejo audiovisual y QA de referencias pendientes",
+          "textCoverage": 100
+        },
+        "strictAudit": {
+          "version": 1,
+          "method": "auditoria_secuencial_segmentos_extraccion_y_contraste_con_reutilizacion",
+          "totalSegments": 3224,
+          "reviewedRanges": [
+            [
+              0,
+              350
+            ],
+            [
+              350,
+              700
+            ],
+            [
+              700,
+              1050
+            ],
+            [
+              1050,
+              1400
+            ],
+            [
+              1400,
+              1750
+            ],
+            [
+              1750,
+              2100
+            ],
+            [
+              2100,
+              2450
+            ],
+            [
+              2450,
+              2800
+            ],
+            [
+              2800,
+              3224
+            ]
+          ],
+          "reviewedSegments": 3224,
+          "textCoverage": 100,
+          "lastReviewed": "2026-12-02",
+          "segmentIndex": "zero_based_half_open",
+          "nextSegment": 3224,
+          "audioVerified": false,
+          "fullEditorialQA": false,
+          "strictComplete": false,
+          "legacyEditorialClosure": false,
+          "legacyEditorialPercent": 22,
+          "documentaryChecks": 63,
+          "sourceEntityRecordsAdded": 94,
+          "sourceRelationRecordsAdded": 99,
+          "unresolved": "0 segmentos pendientes de lectura textual. Pendientes cotejo audiovisual, atribución de turnos, QA de referencias y deduplicación global, verificación de despliegue. Falta sentencia original del caso Poulin. Hipótesis y acusaciones no acreditadas no se publican como hechos.",
+          "textComplete": true
         }
       },
       {
