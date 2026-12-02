@@ -10707,6 +10707,230 @@
         ],
         "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, motivaciones personales ni cuantificaciones del episodio; audio pendiente de cotejo."
       }
+    },
+    {
+      "id": "study-f04-tratado-trata-1817",
+      "y": 1817,
+      "t": "Tratado entre España y Reino Unido para suprimir la trata",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El Archivo General de Indias conserva el expediente sobre la trata en Cuba, que incluye el tratado firmado el 23 de septiembre de 1817. La supresión del tráfico no equivale a la emancipación de todas las personas esclavizadas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1817-09-23",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "PARES · Archivo General de Indias",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/111383"
+        },
+        "relatedTelarana": [
+          "f04-tratado-trata-1817"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-matrimonio-morganatico-1833",
+      "y": 1833,
+      "t": "Matrimonio secreto de María Cristina y Fernando Muñoz",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El diccionario biográfico de Castilla-La Mancha fecha el matrimonio el 28 de diciembre de 1833, tras la muerte de Fernando VII. PARES conserva copias de los expedientes matrimoniales y de reconocimiento de los hijos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1833-12-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Diccionario Biográfico de Castilla-La Mancha",
+          "url": "https://diccionariobiograficodecastillalamancha.es/biografias/agustin-fernando-munoz-y-sanchez-duque-de-riansares/"
+        },
+        "relatedTelarana": [
+          "f04-maria-cristina",
+          "f04-fernando-munoz"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-matrimonio-oficial-1844",
+      "y": 1844,
+      "t": "Formalización pública del matrimonio de María Cristina y Muñoz",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La investigación histórica de Miguel Ángel López-Morell fecha la formalización matrimonial el 13 de octubre de 1844, distinguiéndola de la unión secreta celebrada en 1833.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1844-10-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Ayer · López-Morell",
+          "url": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1"
+        },
+        "relatedTelarana": [
+          "f04-maria-cristina",
+          "f04-fernando-munoz"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-agustin-sanchez-cia-1844",
+      "y": 1844,
+      "t": "Constitución de Agustín Sánchez y Cía.",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El estudio de López-Morell documenta la creación de la sociedad entre Fernando Muñoz y Antonio Parejo, con actividad mercantil en Cuba, en 1844. La evidencia procede de la investigación histórica, no de la lectura directa de los originales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1844",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Ayer · López-Morell",
+          "url": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1"
+        },
+        "relatedTelarana": [
+          "f04-agustin-sanchez-cia",
+          "f04-fernando-munoz",
+          "f04-antonio-parejo"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-contabilidad-trata-1845",
+      "y": 1845,
+      "t": "Registro contable de una inversión en la trata de personas esclavizadas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La nota 38 del estudio de López-Morell remite a una anotación de 1845 en AHN, DTF, 3540, leg. 4, exp. 19, por 98.148,31 francos. Se ha leído el estudio, no inspeccionado el asiento original.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1845",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Ayer · López-Morell, nota 38",
+          "url": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1"
+        },
+        "relatedTelarana": [
+          "f04-maria-cristina",
+          "f04-negocios-regencia"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-ferrocarril-langreo-1846",
+      "y": 1846,
+      "t": "Constitución de la Compañía del Ferrocarril de Langreo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La investigación de López-Morell documenta la creación de la compañía en 1846 para conectar la actividad minera de Langreo con Gijón, con participación de Fernando Muñoz y otros inversores.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1846",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Ayer · López-Morell",
+          "url": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1"
+        },
+        "relatedTelarana": [
+          "f04-ferrocarril-langreo",
+          "f04-fernando-munoz"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-gloriosa-1868",
+      "y": 1868,
+      "t": "Inicio de la Revolución Gloriosa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El Congreso sitúa el comienzo del pronunciamiento el 18 de septiembre de 1868, con intervención de Topete, Prim y Serrano. La crisis de la monarquía isabelina tuvo causas múltiples.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1868-09-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados",
+          "url": "https://www.congreso.es/en/web/guest/cem/sexrevol"
+        },
+        "relatedTelarana": [
+          "f04-prim",
+          "f04-isabel-ii"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-amadeo-eleccion-1870",
+      "y": 1870,
+      "t": "Elección de Amadeo de Saboya por las Cortes",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El Congreso documenta la sesión del 16 de noviembre de 1870 en la que Amadeo de Saboya obtuvo 191 votos. La elección se produjo durante el gobierno presidido por Prim.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1870-11-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados",
+          "url": "https://www.congreso.es/en/web/guest/cem/sexrevol"
+        },
+        "relatedTelarana": [
+          "f04-prim",
+          "f04-amadeo-i"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
     }
   ]
 }

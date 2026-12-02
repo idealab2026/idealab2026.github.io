@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "revision_textual_secuencial_1750_de_2347_audio_y_qa_pendientes",
+    "reviewStage": "revision_textual_secuencial_2050_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Revisión de los primeros 1750 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
+    "methodologicalNote": "Revisión de los primeros 2050 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -462,6 +462,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "Pasaje textual identificable «María Cristina de Borbón dos Sicilias María Cristina de Borpón es la viuda ». La conversación presenta a la regente María Cristina y relata actividades de su entorno familiar. El ASR confunde el ordinal de Fernando VII, que debe rectificarse según la biografía académica. Las interpretaciones sobre motivaciones privadas quedan atribuidas, no acreditadas. Audio y hablante exacto sin cotejo audiovisual."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Nota 38, AHN, DTF, 3540, leg. 4, exp. 19: el autor identifica una partida contable de 1845 de 98.148,31 francos para compra de personas esclavizadas. Se consultó el estudio, no el documento original. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ],
       "photoCredit": "Retrato histórico de María Cristina de Borbón · Vicente López"
@@ -484,6 +493,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://doi.org/10.55509/ayer/1099",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Fernando Muñoz Sánchez (1808–1873) fue segundo esposo de María Cristina de Borbón y recibió el título de duque de Riánsares. Su actividad empresarial compartida con la reina fue objeto de investigación histórica, incluida la publicación académica de Miguel Ángel López-Morell. No extrapolar mecánicamente el juicio histórico a culpabilidades jurídicas no documentadas."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Se documenta el uso mercantil del nombre Agustín Sánchez, operaciones cubanas y ferrocarriles. No se ha reconstruido la secuencia completa de ascensos militares. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -505,6 +523,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://doi.org/10.55509/ayer/1099",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Objeto de un estudio publicado en la revista Ayer, basado en fuentes primarias, sobre el patrimonio y los negocios de María Cristina y Fernando Muñoz. La literatura histórica califica polémicas de corrupción y estudia sus mecanismos, distinguiendo relaciones patrimoniales documentadas de meras sospechas, estimaciones o acusaciones periodísticas."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Las cuentas permiten distinguir patrimonio neto, activos y gastos de tutela; no se atribuye todo el patrimonio a corrupción. El origen y destino de todos los gastos reservados no queda probado. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -1141,6 +1168,336 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.academia.edu/35084916/Entre_dos_bancarrotas_los_asentistas_genoveses_y_la_Real_Hacienda_de_Castilla_1607_1627_1",
           "status": "alegacion",
           "text": "ASR 00:51:28–01:02:04: La historiografía documenta la suspensión de pagos de corto plazo en noviembre de 1607 y el sobreseimiento de consignaciones y libranzas. No demuestra una apropiación del uno por ciento del PIB por Lerma ni permite equiparar Hacienda real y producción nacional. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-fernando-vii",
+      "name": "Fernando VII",
+      "kind": "Persona",
+      "subtitle": "1784–1833 · rey de España",
+      "note": "La ficha de PARES confirma su matrimonio con María Cristina, la controversia sucesoria y su muerte en 1833. El ASR confunde reiteradamente su ordinal con Fernando VI; no se atribuye ese error al interlocutor sin revisar el audio.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La ficha de PARES confirma su matrimonio con María Cristina, la controversia sucesoria y su muerte en 1833. El ASR confunde reiteradamente su ordinal con Fernando VI; no se atribuye ese error al interlocutor sin revisar el audio. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-isabel-ii",
+      "name": "Isabel II",
+      "kind": "Persona",
+      "subtitle": "1830–1904 · reina de España",
+      "note": "Hija de Fernando VII y María Cristina; accedió al trono en 1833 bajo regencia materna. PARES relaciona su caída en 1868 con múltiples factores políticos, no exclusivamente con la actuación de su madre.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Hija de Fernando VII y María Cristina; accedió al trono en 1833 bajo regencia materna. PARES relaciona su caída en 1868 con múltiples factores políticos, no exclusivamente con la actuación de su madre. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La revolución de 1868 responde a múltiples factores. Los juicios morales, interpretaciones psicológicas y analogías con políticos contemporáneos no se transforman en relaciones verificadas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-luisa-fernanda",
+      "name": "María Luisa Fernanda de Borbón",
+      "kind": "Persona",
+      "subtitle": "1832–1897 · infanta",
+      "note": "PARES acredita que fue la segunda hija de Fernando VII y María Cristina. Su filiación permite identificar las dos hijas del primer matrimonio de la regente.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/108911",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/108911",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: PARES acredita que fue la segunda hija de Fernando VII y María Cristina. Su filiación permite identificar las dos hijas del primer matrimonio de la regente. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-bolsillo-secreto",
+      "name": "Real Bolsillo Secreto",
+      "kind": "Institución",
+      "subtitle": "Administración de fondos de la Casa Real",
+      "note": "López-Morell documenta su administración por Manuel Gaviria y las dificultades para separar gastos de tutela de posibles apropiaciones. No se acredita cada supuesto soborno o uso político narrado.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: López-Morell documenta su administración por Manuel Gaviria y las dificultades para separar gastos de tutela de posibles apropiaciones. No se acredita cada supuesto soborno o uso político narrado. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-manuel-gaviria",
+      "name": "Manuel Gaviria Donza",
+      "kind": "Persona",
+      "subtitle": "Tesorero de la Casa Real",
+      "note": "La investigación de López-Morell identifica a Gaviria como administrador del bolsillo secreto y banquero vinculado a operaciones de financiación de la Casa Real con la casa Rothschild.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La investigación de López-Morell identifica a Gaviria como administrador del bolsillo secreto y banquero vinculado a operaciones de financiación de la Casa Real con la casa Rothschild. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-marques-salamanca",
+      "name": "José de Salamanca",
+      "kind": "Persona",
+      "subtitle": "Banquero y empresario · negocios ferroviarios y financieros",
+      "note": "López-Morell documenta operaciones de deuda, mercurio y financiación ferroviaria compartidas o vinculadas a la familia Muñoz. No implica que todos sus negocios fueran ilícitos.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: López-Morell documenta operaciones de deuda, mercurio y financiación ferroviaria compartidas o vinculadas a la familia Muñoz. No implica que todos sus negocios fueran ilícitos. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-antonio-parejo",
+      "name": "Antonio Parejo",
+      "kind": "Persona",
+      "subtitle": "Socio y apoderado de Muñoz en Cuba",
+      "note": "El estudio de Ayer identifica a Parejo como antiguo administrador de rentas de Cuba y socio de Agustín Sánchez y Cía., empresa involucrada en azúcar y trata de esclavos.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El estudio de Ayer identifica a Parejo como antiguo administrador de rentas de Cuba y socio de Agustín Sánchez y Cía., empresa involucrada en azúcar y trata de esclavos. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-agustin-sanchez-cia",
+      "name": "Agustín Sánchez y Cía.",
+      "kind": "Organización",
+      "subtitle": "Sociedad mercantil constituida en 1844",
+      "note": "López-Morell reconstruye la sociedad de Muñoz y Parejo, su constitución en 1844 y sus operaciones cubanas. El nombre comercial se vincula al seudónimo utilizado por Fernando Muñoz.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: López-Morell reconstruye la sociedad de Muñoz y Parejo, su constitución en 1844 y sus operaciones cubanas. El nombre comercial se vincula al seudónimo utilizado por Fernando Muñoz. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-julian-zulueta",
+      "name": "Julián de Zulueta y Amondo",
+      "kind": "Persona",
+      "subtitle": "1814–1878 · comerciante y político en Cuba",
+      "note": "PARES identifica su carrera política y sus alcaldías en La Habana. El episodio le atribuye una relación directa con el matrimonio; la documentación examinada no identifica inequívocamente esa operación personal concreta.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/120711",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/120711",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: PARES identifica su carrera política y sus alcaldías en La Habana. El episodio le atribuye una relación directa con el matrimonio; la documentación examinada no identifica inequívocamente esa operación personal concreta. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Se distingue la mención de Julián en el ASR de Pedro Juan, identificado por la nota 38 del estudio. No se crea una arista comercial directa no acreditada. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-pedro-juan-zulueta",
+      "name": "Pedro Juan de Zulueta",
+      "kind": "Persona",
+      "subtitle": "1784–1855 · comerciante establecido en Londres",
+      "note": "La nota 38 de López-Morell identifica a Pedro Juan de Zulueta como intermediario londinense de los envíos; se distingue de Julián de Zulueta. No se infiere que todos los miembros de la familia participasen en cada transacción.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La nota 38 de López-Morell identifica a Pedro Juan de Zulueta como intermediario londinense de los envíos; se distingue de Julián de Zulueta. No se infiere que todos los miembros de la familia participasen en cada transacción. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tratado-trata-1817",
+      "name": "Tratado hispanobritánico contra la trata (1817)",
+      "kind": "Documento",
+      "subtitle": "23 de septiembre de 1817",
+      "note": "El Archivo General de Indias conserva un ejemplar del tratado sobre supresión del tráfico de esclavos. No equivale a abolir la institución esclavista, que perduró en las Antillas españolas.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/111383",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/111383",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El Archivo General de Indias conserva un ejemplar del tratado sobre supresión del tráfico de esclavos. No equivale a abolir la institución esclavista, que perduró en las Antillas españolas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/ahn/actualidad/destacados/2020/expediente-general-exclavitud.html",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La abolición efectiva de la esclavitud en Puerto Rico y Cuba llegó en 1873 y 1886, respectivamente. Diferenciar prohibición de trata de abolición de esclavitud. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-prim",
+      "name": "Juan Prim y Prats",
+      "kind": "Persona",
+      "subtitle": "General y presidente del Consejo de Ministros",
+      "note": "El Congreso documenta su intervención en la revolución de 1868 y su apoyo a Amadeo de Saboya. No se ha acreditado la financiación de su asesinato por María Cristina ni una autoría a partir de la entrevista.",
+      "photo": "",
+      "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El Congreso documenta su intervención en la revolución de 1868 y su apoyo a Amadeo de Saboya. No se ha acreditado la financiación de su asesinato por María Cristina ni una autoría a partir de la entrevista. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Se documenta el atentado de diciembre de 1870, no el supuesto patrocinio de María Cristina. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-amadeo-i",
+      "name": "Amadeo I de Saboya",
+      "kind": "Persona",
+      "subtitle": "Rey elegido por las Cortes en 1870",
+      "note": "El Congreso documenta la elección de Amadeo de Saboya el 16 de noviembre de 1870, con 191 votos. Prim fue su principal valedor político.",
+      "photo": "",
+      "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El Congreso documenta la elección de Amadeo de Saboya el 16 de noviembre de 1870, con 191 votos. Prim fue su principal valedor político. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-ferrocarril-langreo",
+      "name": "Compañía del Ferrocarril de Langreo",
+      "kind": "Organización",
+      "subtitle": "1846 · conexión minera asturiana",
+      "note": "El estudio de Ayer documenta la constitución de la compañía en 1846 por iniciativa de Muñoz y sus socios, como parte de sus inversiones mineras y ferroviarias.",
+      "photo": "",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El estudio de Ayer documenta la constitución de la compañía en 1846 por iniciativa de Muñoz y sus socios, como parte de sus inversiones mineras y ferroviarias. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
@@ -2375,6 +2732,336 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/139200",
           "status": "alegacion",
           "text": "ASR 00:51:28–01:02:04: La ficha de PARES sitúa a Uceda entre los adversarios cortesanos de Calderón; las acusaciones no se presumen ciertas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-1",
+      "a": "f04-fernando-vii",
+      "b": "f04-maria-cristina",
+      "type": "Matrimonio",
+      "confidence": "documentado",
+      "note": "PARES acredita el matrimonio y la posterior regencia de la viuda.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46890",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: PARES acredita el matrimonio y la posterior regencia de la viuda. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-2",
+      "a": "f04-fernando-vii",
+      "b": "f04-isabel-ii",
+      "type": "Paternidad",
+      "confidence": "documentado",
+      "note": "La ficha de autoridad documenta la filiación.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46344",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La ficha de autoridad documenta la filiación. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-3",
+      "a": "f04-maria-cristina",
+      "b": "f04-isabel-ii",
+      "type": "Maternidad y regencia",
+      "confidence": "documentado",
+      "note": "María Cristina ejerció la regencia durante la minoría de Isabel II.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47012",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/47012",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: María Cristina ejerció la regencia durante la minoría de Isabel II. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-4",
+      "a": "f04-fernando-vii",
+      "b": "f04-luisa-fernanda",
+      "type": "Paternidad",
+      "confidence": "documentado",
+      "note": "PARES identifica la segunda hija del matrimonio.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/108911",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/108911",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: PARES identifica la segunda hija del matrimonio. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-5",
+      "a": "f04-maria-cristina",
+      "b": "f04-luisa-fernanda",
+      "type": "Maternidad",
+      "confidence": "documentado",
+      "note": "PARES identifica a María Cristina como madre de la infanta.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/108911",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/108911",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: PARES identifica a María Cristina como madre de la infanta. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-6",
+      "a": "f04-isabel-ii",
+      "b": "f04-fernando-munoz",
+      "type": "Concesión del ducado de Riánsares",
+      "confidence": "documentado",
+      "note": "PARES identifica a Isabel II como otorgante del título ducal.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/56283",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/56283",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: PARES identifica a Isabel II como otorgante del título ducal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-7",
+      "a": "f04-manuel-gaviria",
+      "b": "f04-bolsillo-secreto",
+      "type": "Administración de fondos",
+      "confidence": "documentado",
+      "note": "El estudio de López-Morell identifica a Gaviria como encargado de estos fondos.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El estudio de López-Morell identifica a Gaviria como encargado de estos fondos. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-8",
+      "a": "f04-bolsillo-secreto",
+      "b": "f04-maria-cristina",
+      "type": "Fondos de la regencia",
+      "confidence": "documentado",
+      "note": "Se documenta el mecanismo financiero; no se puede atribuir todo su gasto a apropiación.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Se documenta el mecanismo financiero; no se puede atribuir todo su gasto a apropiación. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-9",
+      "a": "f04-fernando-munoz",
+      "b": "f04-marques-salamanca",
+      "type": "Operaciones financieras y ferroviarias",
+      "confidence": "documentado",
+      "note": "Se documenta colaboración en deuda y mercurio, así como apoyo financiero a proyectos ferroviarios.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Se documenta colaboración en deuda y mercurio, así como apoyo financiero a proyectos ferroviarios. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-10",
+      "a": "f04-fernando-munoz",
+      "b": "f04-agustin-sanchez-cia",
+      "type": "Constitución de sociedad mercantil",
+      "confidence": "documentado",
+      "note": "El estudio atribuye a Muñoz la constitución conjunta de la sociedad en 1844.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El estudio atribuye a Muñoz la constitución conjunta de la sociedad en 1844. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-11",
+      "a": "f04-antonio-parejo",
+      "b": "f04-agustin-sanchez-cia",
+      "type": "Socio y apoderado",
+      "confidence": "documentado",
+      "note": "Parejo representó los intereses de la sociedad en Cuba.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Parejo representó los intereses de la sociedad en Cuba. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-12",
+      "a": "f04-agustin-sanchez-cia",
+      "b": "f04-negocios-regencia",
+      "type": "Negocios cubanos",
+      "confidence": "documentado",
+      "note": "La sociedad formó parte de los intereses mercantiles del matrimonio en Cuba, incluida la trata.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: La sociedad formó parte de los intereses mercantiles del matrimonio en Cuba, incluida la trata. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-13",
+      "a": "f04-pedro-juan-zulueta",
+      "b": "f04-negocios-regencia",
+      "type": "Intermediación de envíos desde Londres",
+      "confidence": "documentado",
+      "note": "Nota 38 del artículo: intermediación londinense vinculada a las operaciones estudiadas.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: Nota 38 del artículo: intermediación londinense vinculada a las operaciones estudiadas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-14",
+      "a": "f04-fernando-munoz",
+      "b": "f04-ferrocarril-langreo",
+      "type": "Inversión e iniciativa empresarial",
+      "confidence": "documentado",
+      "note": "López-Morell documenta la iniciativa ferroviaria de Muñoz y sus socios.",
+      "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: López-Morell documenta la iniciativa ferroviaria de Muñoz y sus socios. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo7-edge-15",
+      "a": "f04-prim",
+      "b": "f04-amadeo-i",
+      "type": "Apoyo a la candidatura al trono",
+      "confidence": "documentado",
+      "note": "El Congreso identifica a Prim como principal valedor de Amadeo.",
+      "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
+          "status": "alegacion",
+          "text": "ASR 01:02:03–01:12:39: El Congreso identifica a Prim como principal valedor de Amadeo. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
