@@ -30,15 +30,15 @@ assert.equal(src.metadata.transcriptAvailable,true,"La transcripción privada de
 assert.equal(src.metadata.transcriptCharacters,84334);
 assert.equal(src.metadata.transcriptVerifiedAgainstAudio,false,"No fabricated audio verification");
 assert.equal(src.metadata.chapterTimecodesVerifiedFromDescription,true);
-assert.equal(src.nodes.length,19);
-assert.equal(src.edges.length,24);
+assert.equal(src.nodes.length,25);
+assert.equal(src.edges.length,33);
 assert.equal(src.metadata.chapters.length,7);
 assert.equal(src.unresolved.length,1);
 assert.equal(src.unresolved[0].timeSec,1790);
 assert(src.nodes.find(x=>x.id==="f04-villamizar-epigrafe")?.kind==="Persona","El ASR identifica a Pedro de Villamizar, aunque la identidad exacta sigue en revisión");
 assert(src.nodes.find(x=>x.id==="f04-villamizar-epigrafe")?.note.includes("identificación"),"Debe mantenerse cautela documental Villamizar");
 const ids=new Set(src.nodes.map(n=>n.id));
-assert.equal(ids.size,19);
+assert.equal(ids.size,src.nodes.length);
 for(const n of src.nodes){
  assert(n.note.length>=100,"Need historical identity and context: "+n.id);
  assert(n.podcastNotes.every(note=>(typeof note.timeSec==="number" && /no es una cita literal/i.test(note.title))||(note.timeSec===null&&note.status==="alegacion"&&/audio/i.test(note.text))),"No confundir comienzos de capítulos con citas minutadas: "+n.id);
@@ -57,7 +57,7 @@ for(const id of ["f04-margarita-torres","f04-antonio-perez","f04-felipe-ii","f04
  assert(b&&b.text.length>=250&&/^https:\/\//.test(b.source),"Missing biographical source: "+id);
 }
 const events=hist.items.filter(e=>e.investigation?.sourceOrder===4);
-assert.equal(events.length,7,"Seven independently sourced timeline events required");
+assert.equal(events.length,9,"Nine independently sourced timeline events required");
 assert(events.some(e=>e.id==="study-v4-lerma-compra-valladolid-1600"));
 assert(events.some(e=>e.id==="study-v4-lerma-venta-corona-1601"));
 assert(events.every(e=>e.investigation.status==="hecho_documentado"&&e.investigation.sourceUrl===src.metadata.url));
@@ -66,8 +66,8 @@ const row=p.sourceCatalog.entries.find(x=>x.order===4);
 assert(row.tracking.initiated&&row.tracking.docTranscriptionCreated&&row.tracking.inReview);
 assert.equal(row.tracking.transcriptContentImported,true);
 assert.equal(row.tracking.complete,false);
-assert.deepEqual(row.analysisCoverage.strictAudit.reviewedRanges,[[0,320],[320,600]]);
-assert.equal(row.analysisCoverage.strictAudit.textCoverage,25.56);
+assert.deepEqual(row.analysisCoverage.strictAudit.reviewedRanges,[[0,320],[320,600],[600,950]]);
+assert.equal(row.analysisCoverage.strictAudit.textCoverage,40.48);
 assert.equal(row.analysisCoverage.strictAudit.audioVerified,false);
 assert(src.nodes.some(n=>n.id==="f04-gran-capitan"&&n.note.includes("no acredita")));
 assert.equal(row.tracking.imageRuntimeVerified,false);
