@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "texto_ASR_completo_recuperado_primeras_cuatro_notas_atribuidas_y_biografias_en_revision",
+    "reviewStage": "revision_textual_secuencial_600_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Texto ASR íntegro recuperado y conservado en Drive; las cuatro nuevas aportaciones no tienen minutaje/audio cotejado. Las identidades ambiguas y juicios históricos se clasifican como atribuciones, no como hechos independientes. Los siete hitos previos de la Línea de la Historia mantienen sus fuentes documentales externas.",
+    "methodologicalNote": "Revisión de los primeros 600 de 2347 segmentos del TXT de subtítulos automáticos conservado en Drive. El audio y los turnos no están cotejados; las interpretaciones y el relato tradicional de las cuentas no se dan por hechos probados. Se conservan los siete hitos previos con sus fuentes independientes.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -111,6 +111,24 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Episodio publicado en YouTube el 4 de abril de 2024. El índice editorial comienza con Antonio Pérez (09:26), continúa con el enigmático epígrafe «Pedro de Villamizar» (29:50), el duque de Lerma (42:37), María Cristina de Borbón (1:01:14) y el estraperlo (1:11:14). Los minutos señalan capítulos, no declaraciones literales."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "La entrevistada interpreta que las exigencias de cuentas respondían a rivalidades y envidia del monarca. Se trata de una interpretación de motivaciones; los documentos conservados por sí solos no prueban esa intención. La atribución y el momento proceden de subtítulos automáticos y están pendientes de cotejo de audio."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "En una comparación general, la entrevistada sostiene que el imperio español superaba en extensión a otros imperios y equipara las condiciones de todas las personas nacidas en América hacia 1600. Son afirmaciones que requieren delimitar época, territorio y condición jurídica; no se dan por verificadas. La atribución y el momento proceden de subtítulos automáticos y están pendientes de cotejo de audio."
         }
       ]
     },
@@ -141,6 +159,24 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "Pasaje textual identificable «nos ibas a hablar de Antonio Pérez ¿verdad sí menuda joyita eh de la corona». La historiadora describe a Antonio Pérez, secretario de Felipe II, como protagonista de las disputas cortesanas. Los juicios morales sobre su carácter pertenecen a la entrevista; los hechos comprobables se apoyan por separado en la documentación del Archivo Histórico Nacional. Audio y hablante exacto sin cotejo audiovisual."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "La entrevista expone una hipótesis de que Ruy Gómez de Silva fuera padre biológico de Antonio Pérez. PARES registra a Antonio como hijo legitimado y heredero de Gonzalo Pérez; la hipótesis alternativa y el supuesto fundamento de la atribución siguen pendientes de contraste. Fuente: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/132317 La atribución procede de subtítulos automáticos y queda pendiente de cotejo de audio."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "La entrevistada relaciona a Antonio Pérez, la princesa de Éboli y el asesinato de Juan de Escobedo. El Archivo Histórico Nacional documenta la detención de Pérez y Ana de Mendoza en 1579 por su implicación en el caso; los diálogos reconstruidos, motivos íntimos y descripciones psicológicas del episodio no constituyen prueba independiente. Fuente: https://www.cultura.gob.es/ca/cultura/areas/archivos/mc/archivos/ahn/actividades/la-pieza-del-mes/2010/marzo10.html La atribución procede de subtítulos automáticos y queda pendiente de cotejo de audio."
         }
       ]
     },
@@ -463,6 +499,27 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.congreso.es/es/cem/vidparl1933",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Comisión especial constituida para investigar las autorizaciones del aparato Straperlo, sus pagos y las actuaciones de funcionarios y políticos. El archivo del Congreso conserva su expediente y describe conclusiones de autenticidad documental y censura ética de varios intervinientes."
+        }
+      ]
+    },
+    {
+      "id": "f04-gran-capitan",
+      "name": "Gonzalo Fernández de Córdoba, el Gran Capitán",
+      "kind": "Persona",
+      "subtitle": "Militar y virrey de Nápoles · fallecido en 1515",
+      "note": "Militar y estadista conocido como el Gran Capitán; el portal PARES registra su identidad, su fallecimiento y su función como virrey de Nápoles. En el episodio se evoca la versión popular de sus cuentas: la existencia de documentos contables no acredita por sí sola el diálogo legendario ni sus cifras.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/49569/imprimir",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "En el tramo inicial, Margarita Torres presenta al Gran Capitán y narra una versión popular de las cuentas atribuidas a él ante Fernando el Católico. La lectura del relato no demuestra que esa conversación o las cifras se produjeran literalmente. La atribución y el momento proceden de subtítulos automáticos y están pendientes de cotejo de audio."
         }
       ]
     }
@@ -971,6 +1028,28 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.congreso.es/es/cem/vidparl1933",
           "status": "contexto-externo-verificado",
           "text": "Relación fundamentada en la fuente documental enlazada; el minuto indica inicio del tema editorial del vídeo y no cita literal. El caso salpicó al Partido Republicano Radical de Alejandro Lerroux y a personas de su entorno político. No implica imputación homogénea de todos los integrantes."
+        }
+      ]
+    },
+    {
+      "id": "f04-edge-gran-capitan-episode",
+      "a": "f04-episodio",
+      "b": "f04-gran-capitan",
+      "type": "Personaje tratado en el episodio",
+      "confidence": "documentado",
+      "note": "Los subtítulos recuperados identifican al Gran Capitán como tema de la entrevista; las interpretaciones y la versión popular de las cuentas no se presentan como hechos verificados.",
+      "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "mencion_en_transcripcion_automatica_sin_cotejo_de_audio",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+          "status": "alegacion",
+          "text": "El episodio dedica parte de la introducción a Gonzalo Fernández de Córdoba, conocido como el Gran Capitán, y a la tradición de sus cuentas. La atribución y el momento proceden de subtítulos automáticos y están pendientes de cotejo de audio."
         }
       ]
     }

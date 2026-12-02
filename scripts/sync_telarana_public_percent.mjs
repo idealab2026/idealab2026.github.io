@@ -51,7 +51,7 @@ function progressV2(parent,registry){
   let covered=0;
   for(const r of strict.reviewedRanges){assert(Array.isArray(r)&&r.length===2&&Number.isInteger(r[0])&&Number.isInteger(r[1])&&r[0]===covered&&r[1]>r[0]&&r[1]<=segments,"Tramos no contiguos F"+parent.order);covered=r[1];}
   assert.equal(covered,strict.reviewedSegments,"Recuento de tramos incoherente F"+parent.order);
-  textCoverage=Math.round(1000*covered/segments)/10;textBasis="caption_segments";
+  textCoverage=Math.round(10000*covered/segments)/100;textBasis="caption_segments";
   assert.equal(textCoverage,strict.textCoverage,"Cobertura estricta incoherente F"+parent.order);
   const complete=strict.strictComplete===true;
   if(complete)assert(covered===segments&&strict.audioVerified===true&&strict.fullEditorialQA===true,"Cierre integral sin auditoría F"+parent.order);
