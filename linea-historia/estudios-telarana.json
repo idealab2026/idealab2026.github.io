@@ -12229,6 +12229,257 @@
         ],
         "methodologicalLimits": "Comparecencia y versión de parte reportadas por prensa; no se ha consultado el acta ni se acredita la veracidad material de sus manifestaciones."
       }
+    },
+    {
+      "id": "study-f05-leire-apertura-2025",
+      "y": 2025,
+      "t": "Apertura de la investigación judicial inicial del caso Leire Díez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó retrospectivamente el 15 de julio de 2026 de la fecha de apertura de la instrucción inicial por presuntos delitos de cohecho y tráfico de influencias en Madrid.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-07-24",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 15/07/2026",
+          "url": "https://efe.com/espana/2026-07-15/juez-prorroga-instruccion-leire-diez/"
+        },
+        "relatedTelarana": [
+          "f05-leire-madrid9"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-usb-archivo-2026",
+      "y": 2026,
+      "t": "Fiscalía archiva las diligencias relativas al pendrive",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó del cierre de diligencias preprocesales tras analizar el dispositivo remitido por el PSOE. La decisión no archiva la investigación judicial principal contra Díez.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-03-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 17/03/2026",
+          "url": "https://www.rtve.es/noticias/20260317/fiscalia-audiencia-archiva-diligencias-pendrive-leire-diez-psoe/16984046.shtml"
+        },
+        "relatedTelarana": [
+          "f05-leire-usb",
+          "f05-psoe"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-acumulacion-2026",
+      "y": 2026,
+      "t": "Pedraz asume las diligencias de Madrid en el caso Leire",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la providencia de acumulación de las diligencias practicadas por el instructor madrileño con las de la Audiencia Nacional tras la inhibición del primero.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-08-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 17/08/2026",
+          "url": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/"
+        },
+        "relatedTelarana": [
+          "f05-leire-acumulacion",
+          "f05-leire-causa"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-volcado-2026",
+      "y": 2026,
+      "t": "Publicación de la resolución que avala el volcado de dispositivos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cadena SER informó de la desestimación de la pretensión de nulidad planteada por la defensa de Díez sobre la incautación y utilización del contenido de sus dispositivos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Cadena SER · 04/09/2026",
+          "url": "https://cadenaser.com/nacional/2026/09/04/la-audiencia-nacional-avala-el-volcado-del-movil-y-los-dispositivos-de-leire-diez-y-rechaza-anular-el-caso-cadena-ser/"
+        },
+        "relatedTelarana": [
+          "f05-leire-volcado",
+          "f05-leire-causa"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-psoe-imputacion-2026",
+      "y": 2026,
+      "t": "Pedraz considera prematura la imputación del PSOE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de que el juez compartía el criterio fiscal de esperar a la práctica de diligencias pendientes antes de resolver sobre la petición de imputación del partido.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 09/10/2026",
+          "url": "https://www.rtve.es/noticias/20261009/juez-del-caso-leire-comparte-criterio-fiscalia-anticorrupcion-considera-prematuro-imputar-psoe/17260044.shtml"
+        },
+        "relatedTelarana": [
+          "f05-leire-imputacion-psoe",
+          "f05-psoe"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-requerimiento-2026",
+      "y": 2026,
+      "t": "Reiteración del requerimiento de contratos de abogados al PSOE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE publicó que el juez concedió quince días al partido para entregar documentación de contratación de abogados y consultores de los años 2021 a 2025.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-23",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 23/10/2026",
+          "url": "https://www.rtve.es/noticias/20261023/juez-del-caso-leire-diez-da-15-dias-psoe-para-entregar-sin-mas-demora-documentacion-sobre-abogados/17280827.shtml"
+        },
+        "relatedTelarana": [
+          "f05-leire-abogados",
+          "f05-psoe"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-prorroga-2026",
+      "y": 2026,
+      "t": "Publicación de la prórroga de la investigación del caso Leire Díez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó de que la instrucción se amplió hasta el 10 de junio de 2027 debido a diligencias y declaraciones pendientes. No es una fecha prevista de juicio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press · 03/11/2026",
+          "url": "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html"
+        },
+        "relatedTelarana": [
+          "f05-leire-prorroga",
+          "f05-leire-causa"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-uco-sanchez-2026",
+      "y": 2026,
+      "t": "La UCO solicita investigar la posible participación de Pedro Sánchez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la petición policial basada en indicios descritos en un informe remitido al juez. Sánchez niega su implicación; no consta una decisión judicial del Supremo de investigarlo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 02/12/2026",
+          "url": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire/"
+        },
+        "relatedTelarana": [
+          "f05-leire-uco-2026",
+          "f05-leire-causa"
+        ],
+        "methodologicalLimits": "La noticia acredita la petición policial, no sus hipótesis. No se ha podido abrir el informe original ni se presume culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-fiscal-diligencias-2026",
+      "y": 2026,
+      "t": "Fiscalía pide declaraciones antes de decidir sobre Pedro Sánchez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El País informó del escrito fiscal que solicita declaraciones de Díez, Cerdán y Pérez Dolset antes de decidir sobre una eventual exposición razonada ante el Tribunal Supremo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "El País · 03/12/2026",
+          "url": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html"
+        },
+        "relatedTelarana": [
+          "f05-leire-fiscal-2026",
+          "f05-leire-causa"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
     }
   ]
 }

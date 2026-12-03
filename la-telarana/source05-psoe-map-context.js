@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "siete_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "ocho_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 7,
+      "caseCountWithPartialIndependentReview": 8,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Siete causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. En hidrocarburos se consultó la orden administrativa original, no los informes tributarios ni autos originales. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -1725,6 +1725,274 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "El País informa de que Rivas negó participación en el fraude y afirmó haber transmitido Villafuel antes de su actividad mayorista. No se ha consultado la declaración original ni el documento societario, y se evita dar por probada su versión o la hipótesis acusatoria."
         }
       ]
+    },
+    {
+      "id": "f05-leire-causa",
+      "name": "Caso Leire Díez · presuntas interferencias judiciales",
+      "kind": "Procedimiento",
+      "subtitle": "Juzgado Central de Instrucción 5 · instrucción",
+      "note": "Investigación de presuntas maniobras de interferencia en procedimientos judiciales. EFE documenta la acumulación de diligencias en agosto de 2026; Europa Press informa de prórroga hasta junio de 2027. No se ha localizado sentencia ni se atribuye culpabilidad colectiva.",
+      "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Investigación de presuntas maniobras de interferencia en procedimientos judiciales. EFE documenta la acumulación de diligencias en agosto de 2026; Europa Press informa de prórroga hasta junio de 2027. No se ha localizado sentencia ni se atribuye culpabilidad colectiva."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260610/fiscalia-general-reconoce-dos-reuniones-leire-diez-teijelo/17109423.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE atribuye a un informe de Fiscalía el reconocimiento de dos reuniones en 2025 de Díez y Jacobo Teijelo con Diego Villafañe. No se acreditan conversaciones, finalidad ilícita ni actos de terceros."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-05-27/quien-es-quien-caso-leire-diez/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE describe el auto de mayo y los investigados; sin acceso directo no se amplían las fichas personales."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://cadenaser.com/nacional/2026/12/03/vox-se-querella-contra-sanchez-y-bolanos-tras-el-informe-publicado-por-la-uco-cadena-ser/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Cadena SER informa el 03/12/2026 de querella de Vox ante el Supremo contra Sánchez y Bolaños; no se acredita admisión ni imputación."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-madrid9",
+      "name": "Instrucción inicial de Madrid · caso Leire Díez",
+      "kind": "Procedimiento",
+      "subtitle": "24/07/2025 · Tribunal de Instancia de Madrid",
+      "note": "EFE identifica la fecha de apertura de la investigación inicial y su posterior prórroga. RTVE informó de la citación de Díez como investigada por presuntos cohecho y tráfico de influencias. No se ha inspeccionado el auto original.",
+      "source": "https://efe.com/espana/2026-07-15/juez-prorroga-instruccion-leire-diez/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-07-15/juez-prorroga-instruccion-leire-diez/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE identifica la fecha de apertura de la investigación inicial y su posterior prórroga. RTVE informó de la citación de Díez como investigada por presuntos cohecho y tráfico de influencias. No se ha inspeccionado el auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-usb",
+      "name": "Diligencias preprocesales sobre el pendrive de Leire Díez",
+      "kind": "Procedimiento",
+      "subtitle": "Archivo fiscal anunciado el 17/03/2026",
+      "note": "RTVE informó del archivo por Fiscalía tras examinar la información entregada por Díez al partido y remitida al Ministerio Público. Esta decisión afecta al contenido del dispositivo; no supone archivo de la investigación penal principal.",
+      "source": "https://www.rtve.es/noticias/20260317/fiscalia-audiencia-archiva-diligencias-pendrive-leire-diez-psoe/16984046.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260317/fiscalia-audiencia-archiva-diligencias-pendrive-leire-diez-psoe/16984046.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informó del archivo por Fiscalía tras examinar la información entregada por Díez al partido y remitida al Ministerio Público. Esta decisión afecta al contenido del dispositivo; no supone archivo de la investigación penal principal."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-acumulacion",
+      "name": "Acumulación de diligencias ante la Audiencia Nacional",
+      "kind": "Actuación procesal",
+      "subtitle": "17/08/2026 · información EFE",
+      "note": "EFE describe una providencia de Pedraz para incorporar las actuaciones del magistrado de Madrid después de su inhibición. No se ha consultado la providencia íntegra ni se afirma que todas las causas vinculadas hayan quedado acumuladas.",
+      "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE describe una providencia de Pedraz para incorporar las actuaciones del magistrado de Madrid después de su inhibición. No se ha consultado la providencia íntegra ni se afirma que todas las causas vinculadas hayan quedado acumuladas."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-volcado",
+      "name": "Resolución sobre incautación y volcado de dispositivos",
+      "kind": "Actuación procesal",
+      "subtitle": "04/09/2026 · información Cadena SER",
+      "note": "La Sala de lo Penal avaló la incautación y rechazó la nulidad solicitada por la defensa de Díez, según Cadena SER. No equivale a una validación anticipada de todas las inferencias sobre el material intervenido.",
+      "source": "https://cadenaser.com/nacional/2026/09/04/la-audiencia-nacional-avala-el-volcado-del-movil-y-los-dispositivos-de-leire-diez-y-rechaza-anular-el-caso-cadena-ser/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://cadenaser.com/nacional/2026/09/04/la-audiencia-nacional-avala-el-volcado-del-movil-y-los-dispositivos-de-leire-diez-y-rechaza-anular-el-caso-cadena-ser/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Sala de lo Penal avaló la incautación y rechazó la nulidad solicitada por la defensa de Díez, según Cadena SER. No equivale a una validación anticipada de todas las inferencias sobre el material intervenido."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-imputacion-psoe",
+      "name": "Decisión sobre la posible imputación del PSOE",
+      "kind": "Actuación procesal",
+      "subtitle": "09/10/2026 · considerada prematura",
+      "note": "RTVE informó de que el instructor compartía el criterio fiscal de completar diligencias antes de decidir sobre la imputación del partido como persona jurídica. No se presenta al partido como condenado ni como formalmente investigado por esta decisión.",
+      "source": "https://www.rtve.es/noticias/20261009/juez-del-caso-leire-comparte-criterio-fiscalia-anticorrupcion-considera-prematuro-imputar-psoe/17260044.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261009/juez-del-caso-leire-comparte-criterio-fiscalia-anticorrupcion-considera-prematuro-imputar-psoe/17260044.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informó de que el instructor compartía el criterio fiscal de completar diligencias antes de decidir sobre la imputación del partido como persona jurídica. No se presenta al partido como condenado ni como formalmente investigado por esta decisión."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-abogados",
+      "name": "Requerimiento de contratación de abogados y consultores",
+      "kind": "Actuación procesal",
+      "subtitle": "23/10/2026 · plazo de 15 días",
+      "note": "RTVE informa de la reiteración del requerimiento dirigido al PSOE relativo a contratos de abogados, despachos y consultores entre 2021 y 2025. No se ha inspeccionado la documentación aportada ni se presume falsedad de las facturas.",
+      "source": "https://www.rtve.es/noticias/20261023/juez-del-caso-leire-diez-da-15-dias-psoe-para-entregar-sin-mas-demora-documentacion-sobre-abogados/17280827.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261023/juez-del-caso-leire-diez-da-15-dias-psoe-para-entregar-sin-mas-demora-documentacion-sobre-abogados/17280827.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la reiteración del requerimiento dirigido al PSOE relativo a contratos de abogados, despachos y consultores entre 2021 y 2025. No se ha inspeccionado la documentación aportada ni se presume falsedad de las facturas."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-prorroga",
+      "name": "Prórroga de instrucción · caso Leire Díez",
+      "kind": "Actuación procesal",
+      "subtitle": "Publicada 03/11/2026 · hasta 10/06/2027",
+      "note": "Europa Press describe el auto que amplía la instrucción seis meses desde el 10 de diciembre de 2026 por diligencias pendientes. No se considera el plazo como fecha prevista de sentencia ni se acredita culpabilidad.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press describe el auto que amplía la instrucción seis meses desde el 10 de diciembre de 2026 por diligencias pendientes. No se considera el plazo como fecha prevista de sentencia ni se acredita culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-uco-2026",
+      "name": "Informe policial sobre posible participación de Pedro Sánchez",
+      "kind": "Documento",
+      "subtitle": "Divulgado 02/12/2026 · hipótesis policial",
+      "note": "EFE y RTVE informaron de indicios atribuidos a la UCO y de su solicitud de investigar al presidente en funciones. La copia PDF localizada no se pudo abrir. No se han autenticado los mensajes ni se deduce que se celebraran las reuniones mencionadas.",
+      "source": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y RTVE informaron de indicios atribuidos a la UCO y de su solicitud de investigar al presidente en funciones. La copia PDF localizada no se pudo abrir. No se han autenticado los mensajes ni se deduce que se celebraran las reuniones mencionadas."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://fuentesinformadas.com/wp-content/uploads/2026/12/informe-uco-180-2026-sanchez.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Enlace a copia pública localizado, pero acceso fallido. No se certifica lectura directa ni autenticidad."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/expres/2026-12-03/la-uco-quiere-que-el-juez-investigue-a-pedro-sanchez-que-niega-vinculos-con-el-caso-leire-no-doy-credito.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Sánchez niega su implicación. No se ha localizado una decisión del Supremo de investigarlo."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.elespanol.com/espana/tribunales/20261203/anticorrupcion-pedira-declaren-senalan-sanchez-mensajes-decidir-pide-imputacion/1003744481623_0.amp.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Prensa atribuye al informe una hipótesis de al menos 57.225 euros en pagos; no se han examinado facturas, transferencias ni informe íntegro. No se añaden flujos ilícitos como relaciones probadas."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-fiscal-2026",
+      "name": "Petición de diligencias previas de Fiscalía Anticorrupción",
+      "kind": "Actuación procesal",
+      "subtitle": "03/12/2026 · antes de decidir sobre Sánchez",
+      "note": "El País informa de un escrito fiscal solicitando que declaren Díez, Cerdán y Pérez Dolset antes de decidir si corresponde elevar exposición razonada al Supremo. No se ha leído el escrito original; no equivale a imputación de Sánchez.",
+      "source": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El País informa de un escrito fiscal solicitando que declaren Díez, Cerdán y Pérez Dolset antes de decidir si corresponde elevar exposición razonada al Supremo. No se ha leído el escrito original; no equivale a imputación de Sánchez."
+        }
+      ]
+    },
+    {
+      "id": "f05-leire-correos",
+      "name": "Investigación separada por contratos de Correos",
+      "kind": "Procedimiento",
+      "subtitle": "Auto de 16/11/2026 · citaciones previstas 09/12/2026",
+      "note": "EFE informó el 25 de noviembre de la admisión a trámite de una querella contra Díez y Juan Manuel Serrano por presuntas irregularidades en contratación. Se mantiene separada de la causa principal; no consta sentencia y la comparecencia aún es futura.",
+      "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informó el 25 de noviembre de la admisión a trámite de una querella contra Díez y Juan Manuel Serrano por presuntas irregularidades en contratación. Se mantiene separada de la causa principal; no consta sentencia y la comparecencia aún es futura."
+        }
+      ]
     }
   ],
   "edges": [
@@ -2687,6 +2955,186 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-portal",
+      "a": "f05-portal",
+      "b": "f05-leire-causa",
+      "type": "Causa incluida en índice editorial",
+      "confidence": "documentado",
+      "note": "La etiqueta del índice secundario no acredita las acusaciones del portal.",
+      "source": "https://www.dondevantusimpuestos.com/archivo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-inicial",
+      "a": "f05-leire-madrid9",
+      "b": "f05-leire-acumulacion",
+      "type": "Remisión de diligencias",
+      "confidence": "documentado",
+      "note": "EFE describe la acumulación; no se ha cotejado providencia original.",
+      "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-acum",
+      "a": "f05-leire-acumulacion",
+      "b": "f05-leire-causa",
+      "type": "Incorporación de actuaciones",
+      "confidence": "documentado",
+      "note": "EFE documenta la providencia según su acceso; no se deduce culpabilidad.",
+      "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-organo",
+      "a": "f05-leire-causa",
+      "b": "f05-an-jci5",
+      "type": "Órgano instructor",
+      "confidence": "documentado",
+      "note": "La causa se instruye ante Pedraz; no se presupone el resultado.",
+      "source": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-usb",
+      "a": "f05-psoe",
+      "b": "f05-leire-usb",
+      "type": "Remisión del dispositivo a Fiscalía",
+      "confidence": "documentado",
+      "note": "RTVE documenta la remisión y el archivo; no implica archivo de la causa principal.",
+      "source": "https://www.rtve.es/noticias/20260317/fiscalia-audiencia-archiva-diligencias-pendrive-leire-diez-psoe/16984046.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-volcado",
+      "a": "f05-leire-causa",
+      "b": "f05-leire-volcado",
+      "type": "Revisión de medida investigadora",
+      "confidence": "documentado",
+      "note": "Resolución reportada por prensa; no acredita el fondo de la causa.",
+      "source": "https://cadenaser.com/nacional/2026/09/04/la-audiencia-nacional-avala-el-volcado-del-movil-y-los-dispositivos-de-leire-diez-y-rechaza-anular-el-caso-cadena-ser/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-psoe",
+      "a": "f05-leire-causa",
+      "b": "f05-leire-imputacion-psoe",
+      "type": "Valoración de posible imputación",
+      "confidence": "documentado",
+      "note": "Se consideró prematura; no implica imputación ni absolución.",
+      "source": "https://www.rtve.es/noticias/20261009/juez-del-caso-leire-comparte-criterio-fiscalia-anticorrupcion-considera-prematuro-imputar-psoe/17260044.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-contratos",
+      "a": "f05-leire-causa",
+      "b": "f05-leire-abogados",
+      "type": "Requerimiento de documentación",
+      "confidence": "documentado",
+      "note": "Actuación reportada; no acredita irregularidad de los contratos.",
+      "source": "https://www.rtve.es/noticias/20261023/juez-del-caso-leire-diez-da-15-dias-psoe-para-entregar-sin-mas-demora-documentacion-sobre-abogados/17280827.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-requerido",
+      "a": "f05-leire-abogados",
+      "b": "f05-psoe",
+      "type": "Destinatario de requerimiento",
+      "confidence": "documentado",
+      "note": "Se documenta el destinatario, no la falsedad de facturas.",
+      "source": "https://www.rtve.es/noticias/20261023/juez-del-caso-leire-diez-da-15-dias-psoe-para-entregar-sin-mas-demora-documentacion-sobre-abogados/17280827.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-pror",
+      "a": "f05-leire-causa",
+      "b": "f05-leire-prorroga",
+      "type": "Ampliación de instrucción",
+      "confidence": "documentado",
+      "note": "El plazo de instrucción no es fecha de juicio ni de sentencia.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-uco",
+      "a": "f05-leire-causa",
+      "b": "f05-leire-uco-2026",
+      "type": "Informe policial reportado",
+      "confidence": "documentado",
+      "note": "El contenido es una hipótesis policial; no prueba participación del presidente.",
+      "source": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "diligencia_reportada_no_hecho_penal_probado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-fis",
+      "a": "f05-leire-causa",
+      "b": "f05-leire-fiscal-2026",
+      "type": "Solicitud fiscal de diligencias",
+      "confidence": "documentado",
+      "note": "Fiscalía pide declaraciones previas; no se ha acordado imputación de Sánchez.",
+      "source": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-cerdan",
+      "a": "f05-leire-fiscal-2026",
+      "b": "f05-cerdan",
+      "type": "Declaración solicitada por Fiscalía",
+      "confidence": "documentado",
+      "note": "Petición reportada por prensa; no acredita declaración ya practicada ni culpabilidad.",
+      "source": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-eppo",
+      "a": "f05-fiscalia-europea",
+      "b": "f05-leire-causa",
+      "type": "Solicitud de información reportada",
+      "confidence": "documentado",
+      "note": "RTVE informa de la petición de datos sobre fondos europeos; no acredita afectación de fondos.",
+      "source": "https://www.rtve.es/noticias/20260924/fiscalia-europea-solicita-informacion-sobre-caso-leire-por-si-hubo-pagos-perjudicaron-a-intereses-union/17239054.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ld-correos",
+      "a": "f05-leire-correos",
+      "b": "f05-leire-causa",
+      "type": "Procedimientos diferenciados con coincidencia de investigados",
+      "confidence": "documentado",
+      "note": "EFE y otras fuentes describen causas distintas; no se presume identidad de hechos ni acumulación.",
+      "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -3069,6 +3517,81 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Declaración y negativa de Rivas 03/12/2026",
       "status": "manifestacion_reportada_no_declaracion_original",
       "ref": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html"
+    },
+    {
+      "statement": "Apertura de la causa inicial el 24/07/2025",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-07-15/juez-prorroga-instruccion-leire-diez/"
+    },
+    {
+      "statement": "Citación como investigada por cohecho y tráfico de influencias",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20250731/juzgado-imputa-a-exmilitante-del-psoe-leire-diez-por-presuntos-delitos-cohecho-trafico-influencias/16683306.shtml"
+    },
+    {
+      "statement": "Archivo de diligencias del pendrive, no causa principal",
+      "status": "verificado_prensa_no_decreto_original",
+      "ref": "https://www.rtve.es/noticias/20260317/fiscalia-audiencia-archiva-diligencias-pendrive-leire-diez-psoe/16984046.shtml"
+    },
+    {
+      "statement": "Investigados y alcance del auto de mayo",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-05-27/quien-es-quien-caso-leire-diez/"
+    },
+    {
+      "statement": "Acumulación de diligencias en agosto",
+      "status": "verificado_prensa_no_providencia_original",
+      "ref": "https://efe.com/espana/2026-08-17/leire-diez-audiencia-nacional-juez-pedraz/"
+    },
+    {
+      "statement": "Rechazo de nulidad de volcado",
+      "status": "verificado_prensa_no_resolucion_original",
+      "ref": "https://cadenaser.com/nacional/2026/09/04/la-audiencia-nacional-avala-el-volcado-del-movil-y-los-dispositivos-de-leire-diez-y-rechaza-anular-el-caso-cadena-ser/"
+    },
+    {
+      "statement": "Reconocimiento de dos reuniones por Fiscalía según RTVE",
+      "status": "informe_reportado_no_original",
+      "ref": "https://www.rtve.es/noticias/20260610/fiscalia-general-reconoce-dos-reuniones-leire-diez-teijelo/17109423.shtml"
+    },
+    {
+      "statement": "Solicitud de información de Fiscalía Europea",
+      "status": "verificado_prensa_no_oficio_original",
+      "ref": "https://www.rtve.es/noticias/20260924/fiscalia-europea-solicita-informacion-sobre-caso-leire-por-si-hubo-pagos-perjudicaron-a-intereses-union/17239054.shtml"
+    },
+    {
+      "statement": "Imputación del PSOE considerada prematura",
+      "status": "verificado_prensa_no_resolucion_original",
+      "ref": "https://www.rtve.es/noticias/20261009/juez-del-caso-leire-comparte-criterio-fiscalia-anticorrupcion-considera-prematuro-imputar-psoe/17260044.shtml"
+    },
+    {
+      "statement": "Requerimiento sobre contratos de abogados",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20261023/juez-del-caso-leire-diez-da-15-dias-psoe-para-entregar-sin-mas-demora-documentacion-sobre-abogados/17280827.shtml"
+    },
+    {
+      "statement": "Prórroga hasta 10/06/2027",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html"
+    },
+    {
+      "statement": "Querella de Correos admitida y citaciones futuras",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/"
+    },
+    {
+      "statement": "Petición policial de investigar a Sánchez y negativa de este",
+      "status": "informe_reportado_no_original",
+      "ref": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire/"
+    },
+    {
+      "statement": "Diligencias solicitadas por Fiscalía antes de decidir sobre Sánchez",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html"
+    },
+    {
+      "statement": "Querella Vox ante Supremo, no admisión acreditada",
+      "status": "verificado_prensa_no_querella_original",
+      "ref": "https://cadenaser.com/nacional/2026/12/03/vox-se-querella-contra-sanchez-y-bolanos-tras-el-informe-publicado-por-la-uco-cadena-ser/"
     }
   ]
 };
