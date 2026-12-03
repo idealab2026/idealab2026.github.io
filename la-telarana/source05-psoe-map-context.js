@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -409,57 +409,237 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "key": "abalos",
             "name": "José Luis Ábalos Meco",
             "caseOrders": [
-              4
+              4,
+              5
             ],
             "status": "condena_TS_amparo_anunciado",
-            "note": "Sentencia del Supremo de 22/06/2026: 24 años y tres meses de prisión según RTVE. En octubre anunció recurso de amparo; no se ha comprobado su presentación ni resolución. No extrapolar a otras piezas.",
+            "note": "Sentencia del Supremo de 22/06/2026: 24 años y tres meses de prisión según RTVE. En octubre anunció recurso de amparo; no se ha comprobado su presentación ni resolución. No extrapolar a otras piezas. En la pieza separada de obras públicas, El País (02/02/2026) los incluye entre los investigados; no trasladar a esta causa la condena de mascarillas.",
             "refs": [
               "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml",
-              "https://www.rtve.es/noticias/20261015/abalos-recurrira-ante-tribunal-constitucional-por-condena-del-supremo-caso-mascarillas/17267946.shtml"
+              "https://www.rtve.es/noticias/20261015/abalos-recurrira-ante-tribunal-constitucional-por-condena-del-supremo-caso-mascarillas/17267946.shtml",
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
             ],
             "related": [
               "f05-abalos",
               "f05-koldo-nulidad",
-              "f05-koldo-ejecutoria"
-            ]
+              "f05-koldo-ejecutoria",
+              "f05-koldo-obras"
+            ],
+            "caseSpecificStatus": {
+              "4": "condena_TS_amparo_anunciado",
+              "5": "investigado_segun_prensa_2026_02_02"
+            }
           },
           {
             "key": "koldo",
             "name": "Koldo García Izaguirre",
             "caseOrders": [
-              4
+              4,
+              5
             ],
             "status": "condena_TS_incidente_nulidad",
-            "note": "Condena del Supremo de 22/06/2026 a 19 años de prisión según RTVE; incidente de nulidad referido en julio. No se ha comprobado eventual amparo posterior. No extrapolar a otras piezas.",
+            "note": "Condena del Supremo de 22/06/2026 a 19 años de prisión según RTVE; incidente de nulidad referido en julio. No se ha comprobado eventual amparo posterior. No extrapolar a otras piezas. En la pieza separada de obras públicas, El País (02/02/2026) los incluye entre los investigados; no trasladar a esta causa la condena de mascarillas.",
             "refs": [
               "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml",
-              "https://www.rtve.es/noticias/20260722/supremo-retira-cautelares-contra-victor-aldama-caso-mascarillas/17165271.shtml"
+              "https://www.rtve.es/noticias/20260722/supremo-retira-cautelares-contra-victor-aldama-caso-mascarillas/17165271.shtml",
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
             ],
             "related": [
               "f05-koldo-garcia",
               "f05-koldo-nulidad",
-              "f05-koldo-ejecutoria"
-            ]
+              "f05-koldo-ejecutoria",
+              "f05-koldo-obras"
+            ],
+            "caseSpecificStatus": {
+              "4": "condena_TS_incidente_nulidad",
+              "5": "investigado_segun_prensa_2026_02_02"
+            }
           },
           {
             "key": "aldama",
             "name": "Víctor de Aldama Delgado",
             "caseOrders": [
-              4
+              4,
+              5
             ],
             "status": "condena_TS_ejecucion_suspendida",
-            "note": "Condena de cuatro años y medio de prisión con suspensión condicionada de ejecución según RTVE; medidas cautelares levantadas en julio. Suspensión no equivale a absolución. No extrapolar a otras causas.",
+            "note": "Condena de cuatro años y medio de prisión con suspensión condicionada de ejecución según RTVE; medidas cautelares levantadas en julio. Suspensión no equivale a absolución. No extrapolar a otras causas. En la pieza separada de obras públicas, El País (02/02/2026) los incluye entre los investigados; no trasladar a esta causa la condena de mascarillas.",
             "refs": [
               "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml",
-              "https://www.rtve.es/noticias/20260722/supremo-retira-cautelares-contra-victor-aldama-caso-mascarillas/17165271.shtml"
+              "https://www.rtve.es/noticias/20260722/supremo-retira-cautelares-contra-victor-aldama-caso-mascarillas/17165271.shtml",
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
             ],
             "related": [
               "f05-victor-aldama",
-              "f05-koldo-ejecutoria"
+              "f05-koldo-ejecutoria",
+              "f05-koldo-obras"
+            ],
+            "caseSpecificStatus": {
+              "4": "condena_TS_ejecucion_suspendida",
+              "5": "investigado_segun_prensa_2026_02_02"
+            }
+          },
+          {
+            "key": "ruz",
+            "name": "José Ruz",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Levantina Ingeniería y Construcción (LIC). No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras"
+            ]
+          },
+          {
+            "key": "antonio-fernandez",
+            "name": "Antonio Fernández Menéndez",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Obras Públicas y Regadíos (OPR). No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras"
+            ]
+          },
+          {
+            "key": "daniel-fernandez",
+            "name": "Daniel Fernández Menéndez",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Obras Públicas y Regadíos (OPR). No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras"
+            ]
+          },
+          {
+            "key": "merino",
+            "name": "Fernando Merino",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras",
+              "f05-acciona-construccion"
+            ]
+          },
+          {
+            "key": "pelegrini",
+            "name": "Justo Vicente Pelegrini",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras",
+              "f05-acciona-construccion"
+            ]
+          },
+          {
+            "key": "alconchel",
+            "name": "Manuel García Alconchel",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras",
+              "f05-acciona-construccion"
+            ]
+          },
+          {
+            "key": "olarte",
+            "name": "Tomás Olarte",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras",
+              "f05-acciona-construccion"
+            ]
+          },
+          {
+            "key": "alonso",
+            "name": "Joseba Antxon Alonso",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Servinabar. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "refs": [
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+            ],
+            "related": [
+              "f05-koldo-obras",
+              "f05-servinabar"
+            ]
+          },
+          {
+            "key": "cerdan",
+            "name": "Santos Cerdán León",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigado_libertad_provisional_documentada",
+            "note": "La copia del auto de 19/11/2025 recoge libertad provisional con medidas cautelares. EFE 05/11/2026 lo incluye entre los investigados por obra pública. No se ha comprobado el auto nominal de noviembre de 2026 ni se acredita titularidad efectiva de Servinabar.",
+            "refs": [
+              "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+              "https://efe.com/espana/2026-11-05/uco-sede-adif-caso-koldo/"
+            ],
+            "related": [
+              "f05-cerdan",
+              "f05-auto-cerdan-libertad",
+              "f05-koldo-obras"
+            ]
+          },
+          {
+            "key": "pardo-vera",
+            "name": "Isabel Pardo de Vera",
+            "caseOrders": [
+              5
+            ],
+            "status": "investigada_segun_prensa",
+            "note": "EFE 05/11/2026 identifica a la expresidenta de ADIF entre las personas investigadas en la rama de obra pública. No se ha leído auto nominal ni se equipara con la solicitud fiscal de procesamiento de otra rama.",
+            "refs": [
+              "https://efe.com/espana/2026-11-05/uco-sede-adif-caso-koldo/"
+            ],
+            "related": [
+              "f05-adif",
+              "f05-koldo-obras"
             ]
           }
         ],
-        "partialPersonReviews": 18,
+        "partialPersonReviews": 28,
         "fullyReviewedPersonRecords": 0
       }
     }
@@ -4062,6 +4242,126 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado."
         }
       ]
+    },
+    {
+      "id": "f05-obras-igae-2026",
+      "name": "Informe IGAE sobre once adjudicaciones",
+      "kind": "Documento",
+      "subtitle": "11/03/2026 · información de EFE",
+      "note": "EFE informa que la IGAE examinó once contratos y comunicó incrementos presupuestarios del 20 % en algunas obras. Informe original no consultado; no cuantifica un perjuicio judicialmente probado.",
+      "source": "https://efe.com/espana/2026-03-11/caso-koldo-obras-adif-acciona/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · obras públicas · 03/12/2026",
+          "source": "https://efe.com/espana/2026-03-11/caso-koldo-obras-adif-acciona/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa que la IGAE examinó once contratos y comunicó incrementos presupuestarios del 20 % en algunas obras. Informe original no consultado; no cuantifica un perjuicio judicialmente probado."
+        }
+      ]
+    },
+    {
+      "id": "f05-belate-comptos-2024",
+      "name": "Fiscalización de cuentas de Navarra 2024",
+      "kind": "Documento",
+      "subtitle": "17/03/2026 · Cámara de Comptos",
+      "note": "Resumen institucional: ocho certificaciones de obra por 5,5 millones en 2024 y propuesta de modificación por 8,5 millones paralizada por reparo suspensivo. No equiparar importe propuesto con importe pagado, ni con los 7,5 millones cuestionados por el auditor en prensa. Informe íntegro no leído.",
+      "source": "https://camaradecomptos.navarra.es/es/actividad/informes/cuentas-generales-de-navarra-2024",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · obras públicas · 03/12/2026",
+          "source": "https://camaradecomptos.navarra.es/es/actividad/informes/cuentas-generales-de-navarra-2024",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Resumen institucional: ocho certificaciones de obra por 5,5 millones en 2024 y propuesta de modificación por 8,5 millones paralizada por reparo suspensivo. No equiparar importe propuesto con importe pagado, ni con los 7,5 millones cuestionados por el auditor en prensa. Informe íntegro no leído."
+        }
+      ]
+    },
+    {
+      "id": "f05-belate-discrepancia-2026",
+      "name": "Comunicado institucional sobre discrepancia de auditoría",
+      "kind": "Documento",
+      "subtitle": "17/03/2026 · Cámara de Comptos",
+      "note": "La institución explica discrepancias técnicas y jurídicas con el borrador del auditor y la corrección por su Presidencia. Se registra su posición institucional, no una resolución judicial ni refutación automática de las pesquisas.",
+      "source": "https://camaradecomptos.navarra.es/es/actividad/noticias/comunicado-de-la-camara-de-comptos-ante-la-clausula-de-discrepancia-presentada",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · obras públicas · 03/12/2026",
+          "source": "https://camaradecomptos.navarra.es/es/actividad/noticias/comunicado-de-la-camara-de-comptos-ante-la-clausula-de-discrepancia-presentada",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La institución explica discrepancias técnicas y jurídicas con el borrador del auditor y la corrección por su Presidencia. Se registra su posición institucional, no una resolución judicial ni refutación automática de las pesquisas."
+        }
+      ]
+    },
+    {
+      "id": "f05-belate-ampliacion-2026",
+      "name": "Comunicación policial sobre ampliación de investigación de Belate",
+      "kind": "Documento",
+      "subtitle": "27/07/2026 · Europa Press",
+      "note": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito.",
+      "source": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · obras públicas · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito."
+        }
+      ]
+    },
+    {
+      "id": "f05-obras-pieza-secreta-2026",
+      "name": "Nueva pieza separada secreta de obra pública",
+      "kind": "Documento",
+      "subtitle": "05/11/2026 · EFE y RTVE",
+      "note": "EFE y RTVE informan de una nueva pieza declarada secreta y diligencias el 05/11, con seis detenciones seguidas de libertad. Difieren sobre el día concreto de apertura; no se fija sin auto. No se crean fichas nominales de detenidos.",
+      "source": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · obras públicas · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y RTVE informan de una nueva pieza declarada secreta y diligencias el 05/11, con seis detenciones seguidas de libertad. Difieren sobre el día concreto de apertura; no se fija sin auto. No se crean fichas nominales de detenidos."
+        }
+      ]
+    },
+    {
+      "id": "f05-obras-adif-requerimiento-2026",
+      "name": "Requerimiento de documentación a ADIF",
+      "kind": "Documento",
+      "subtitle": "05/11/2026 · EFE y RTVE",
+      "note": "ADIF confirmó entrega de documentación y precisó a RTVE que no hubo registro de sus oficinas. Solicitud de información no equivale a imputación de la entidad.",
+      "source": "https://www.rtve.es/noticias/20261105/uco-operacion-nueva-pieza-secreta-caso-koldo-audiencia-nacional/17300796.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · obras públicas · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261105/uco-operacion-nueva-pieza-secreta-caso-koldo-audiencia-nacional/17300796.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "ADIF confirmó entrega de documentación y precisó a RTVE que no hubo registro de sus oficinas. Solicitud de información no equivale a imputación de la entidad."
+        }
+      ]
     }
   ],
   "edges": [
@@ -6440,6 +6740,114 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-igae-pieza",
+      "a": "f05-obras-igae-2026",
+      "b": "f05-koldo-obras",
+      "type": "Informe fiscalizador referido",
+      "confidence": "documentado",
+      "note": "EFE informa que la IGAE examinó once contratos y comunicó incrementos presupuestarios del 20 % en algunas obras. Informe original no consultado; no cuantifica un perjuicio judicialmente probado.",
+      "source": "https://efe.com/espana/2026-03-11/caso-koldo-obras-adif-acciona/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-igae-adif",
+      "a": "f05-obras-igae-2026",
+      "b": "f05-adif",
+      "type": "Contratos examinados",
+      "confidence": "documentado",
+      "note": "EFE informa que la IGAE examinó once contratos y comunicó incrementos presupuestarios del 20 % en algunas obras. Informe original no consultado; no cuantifica un perjuicio judicialmente probado.",
+      "source": "https://efe.com/espana/2026-03-11/caso-koldo-obras-adif-acciona/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-comptos-belate",
+      "a": "f05-belate-comptos-2024",
+      "b": "f05-belate-contrato",
+      "type": "Fiscalización administrativa",
+      "confidence": "documentado",
+      "note": "Resumen institucional: ocho certificaciones de obra por 5,5 millones en 2024 y propuesta de modificación por 8,5 millones paralizada por reparo suspensivo. No equiparar importe propuesto con importe pagado, ni con los 7,5 millones cuestionados por el auditor en prensa. Informe íntegro no leído.",
+      "source": "https://camaradecomptos.navarra.es/es/actividad/informes/cuentas-generales-de-navarra-2024",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-comptos-discrepancia",
+      "a": "f05-belate-discrepancia-2026",
+      "b": "f05-belate-comptos-2024",
+      "type": "Respuesta institucional al borrador",
+      "confidence": "documentado",
+      "note": "La institución explica discrepancias técnicas y jurídicas con el borrador del auditor y la corrección por su Presidencia. Se registra su posición institucional, no una resolución judicial ni refutación automática de las pesquisas.",
+      "source": "https://camaradecomptos.navarra.es/es/actividad/noticias/comunicado-de-la-camara-de-comptos-ante-la-clausula-de-discrepancia-presentada",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-ampliacion-belate",
+      "a": "f05-belate-ampliacion-2026",
+      "b": "f05-belate-contrato",
+      "type": "Ampliación de pesquisa referida",
+      "confidence": "documentado",
+      "note": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito.",
+      "source": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-ampliacion-uco",
+      "a": "f05-belate-ampliacion-2026",
+      "b": "f05-uco-belate",
+      "type": "Antecedente de investigación",
+      "confidence": "documentado",
+      "note": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito.",
+      "source": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-secreta-obras",
+      "a": "f05-obras-pieza-secreta-2026",
+      "b": "f05-koldo-obras",
+      "type": "Pieza derivada referida",
+      "confidence": "documentado",
+      "note": "EFE y RTVE informan de una nueva pieza declarada secreta y diligencias el 05/11, con seis detenciones seguidas de libertad. Difieren sobre el día concreto de apertura; no se fija sin auto. No se crean fichas nominales de detenidos.",
+      "source": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-secreta-adif",
+      "a": "f05-obras-pieza-secreta-2026",
+      "b": "f05-obras-adif-requerimiento-2026",
+      "type": "Diligencia de obtención de información",
+      "confidence": "documentado",
+      "note": "EFE y RTVE informan de una nueva pieza declarada secreta y diligencias el 05/11, con seis detenciones seguidas de libertad. Difieren sobre el día concreto de apertura; no se fija sin auto. No se crean fichas nominales de detenidos.",
+      "source": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-obras-audit-requerimiento-adif",
+      "a": "f05-obras-adif-requerimiento-2026",
+      "b": "f05-adif",
+      "type": "Entrega de documentación confirmada",
+      "confidence": "documentado",
+      "note": "ADIF confirmó entrega de documentación y precisó a RTVE que no hubo registro de sus oficinas. Solicitud de información no equivale a imputación de la entidad.",
+      "source": "https://www.rtve.es/noticias/20261105/uco-operacion-nueva-pieza-secreta-caso-koldo-audiencia-nacional/17300796.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -7502,6 +7910,101 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
       "status": "verificado_prensa_con_limites",
       "ref": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/"
+    },
+    {
+      "statement": "José Ruz: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Levantina Ingeniería y Construcción (LIC). No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Antonio Fernández Menéndez: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Obras Públicas y Regadíos (OPR). No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Daniel Fernández Menéndez: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Obras Públicas y Regadíos (OPR). No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Fernando Merino: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Justo Vicente Pelegrini: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Manuel García Alconchel: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Tomás Olarte: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Acciona. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Joseba Antxon Alonso: El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Servinabar. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Santos Cerdán León: La copia del auto de 19/11/2025 recoge libertad provisional con medidas cautelares. EFE 05/11/2026 lo incluye entre los investigados por obra pública. No se ha comprobado el auto nominal de noviembre de 2026 ni se acredita titularidad efectiva de Servinabar.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf"
+    },
+    {
+      "statement": "Isabel Pardo de Vera: EFE 05/11/2026 identifica a la expresidenta de ADIF entre las personas investigadas en la rama de obra pública. No se ha leído auto nominal ni se equipara con la solicitud fiscal de procesamiento de otra rama.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/espana/2026-11-05/uco-sede-adif-caso-koldo/"
+    },
+    {
+      "statement": "José Luis Ábalos Meco: situación separada de obras públicas según información de 02/02/2026; no condena en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Koldo García Izaguirre: situación separada de obras públicas según información de 02/02/2026; no condena en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "Víctor de Aldama Delgado: situación separada de obras públicas según información de 02/02/2026; no condena en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+    },
+    {
+      "statement": "EFE informa que la IGAE examinó once contratos y comunicó incrementos presupuestarios del 20 % en algunas obras. Informe original no consultado; no cuantifica un perjuicio judicialmente probado.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-03-11/caso-koldo-obras-adif-acciona/"
+    },
+    {
+      "statement": "Resumen institucional: ocho certificaciones de obra por 5,5 millones en 2024 y propuesta de modificación por 8,5 millones paralizada por reparo suspensivo. No equiparar importe propuesto con importe pagado, ni con los 7,5 millones cuestionados por el auditor en prensa. Informe íntegro no leído.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://camaradecomptos.navarra.es/es/actividad/informes/cuentas-generales-de-navarra-2024"
+    },
+    {
+      "statement": "La institución explica discrepancias técnicas y jurídicas con el borrador del auditor y la corrección por su Presidencia. Se registra su posición institucional, no una resolución judicial ni refutación automática de las pesquisas.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://camaradecomptos.navarra.es/es/actividad/noticias/comunicado-de-la-camara-de-comptos-ante-la-clausula-de-discrepancia-presentada"
+    },
+    {
+      "statement": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html"
+    },
+    {
+      "statement": "EFE y RTVE informan de una nueva pieza declarada secreta y diligencias el 05/11, con seis detenciones seguidas de libertad. Difieren sobre el día concreto de apertura; no se fija sin auto. No se crean fichas nominales de detenidos.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/"
+    },
+    {
+      "statement": "ADIF confirmó entrega de documentación y precisó a RTVE que no hubo registro de sus oficinas. Solicitud de información no equivale a imputación de la entidad.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20261105/uco-operacion-nueva-pieza-secreta-caso-koldo-audiencia-nacional/17300796.shtml"
     }
   ]
 };
