@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "seis_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "siete_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 6,
+      "caseCountWithPartialIndependentReview": 7,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Seis causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. La pieza de financiación permanece bajo secreto según información de noviembre. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Siete causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. En hidrocarburos se consultó la orden administrativa original, no los informes tributarios ni autos originales. No calcular cobertura textual global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -1473,6 +1473,258 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "RTVE informa de la segunda declaración de Aldama en esta pieza y de la entrega anterior de un sobre cuya procedencia atribuye a Delcy Rodríguez. El testimonio no se convierte en hecho probado y no se crean vínculos personales basados solo en sus manifestaciones."
         }
       ]
+    },
+    {
+      "id": "f05-hidrocarburos",
+      "name": "Caso hidrocarburos · Villafuel",
+      "kind": "Procedimiento",
+      "subtitle": "Audiencia Nacional · instrucción",
+      "note": "Investigación separada de mascarillas, relativa a posible fraude de IVA y blanqueo. Europa Press documenta ampliación de instrucción en junio de 2026; no se ha localizado fallo condenatorio en esta causa ni se traslada la condena previa de Aldama.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Investigación separada de mascarillas, relativa a posible fraude de IVA y blanqueo. Europa Press documenta ampliación de instrucción en junio de 2026; no se ha localizado fallo condenatorio en esta causa ni se traslada la condena previa de Aldama."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press publicó el 16/11/2026 el rechazo a citar a determinados auditores y asesores solicitados por Villafuel."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.larazon.es/espana/juez-deniega-devolverle-moviles-socio-aldama-hidrocarburos-pregunta-informe-hacienda-clave_202611266b081892c0d5c85b96c813b4.html?outputType=amp",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El 26/11/2026 la prensa informó de que se valoraba otra prórroga. No se da por acordada sin resolución posterior."
+        }
+      ]
+    },
+    {
+      "id": "f05-villafuel",
+      "name": "Villafuel, S.L.",
+      "kind": "Organización",
+      "subtitle": "Operador mayorista inhabilitado por Orden TED/113/2025",
+      "note": "El BOE reconstruye dos comunicaciones de inicio de actividad y el procedimiento de inhabilitación por falta de acreditación de requisitos. La resolución administrativa no acredita por sí sola fraude fiscal, cohecho ni una licencia obtenida mediante corrupción.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El BOE reconstruye dos comunicaciones de inicio de actividad y el procedimiento de inhabilitación por falta de acreditación de requisitos. La resolución administrativa no acredita por sí sola fraude fiscal, cohecho ni una licencia obtenida mediante corrupción."
+        }
+      ]
+    },
+    {
+      "id": "f05-miteco-dg-energia",
+      "name": "Dirección General de Política Energética y Minas",
+      "kind": "Institución",
+      "subtitle": "Órgano administrativo · expediente Villafuel",
+      "note": "La Orden TED/113/2025 documenta las actuaciones administrativas de comprobación de requisitos, archivo del primer expediente y alta posterior. No se atribuye conducta penal a sus responsables por el ejercicio de competencias administrativas.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Orden TED/113/2025 documenta las actuaciones administrativas de comprobación de requisitos, archivo del primer expediente y alta posterior. No se atribuye conducta penal a sus responsables por el ejercicio de competencias administrativas."
+        }
+      ]
+    },
+    {
+      "id": "f05-ted-113-2025",
+      "name": "Orden TED/113/2025",
+      "kind": "Documento",
+      "subtitle": "03/02/2025 · publicada el 06/02/2025",
+      "note": "El texto oficial declara la inhabilitación de Villafuel por no acreditar requisitos de actividad mayorista, y ordena comunicar la baja a la CNMC. No se ha comprobado aquí el resultado de eventuales recursos administrativos o judiciales.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El texto oficial declara la inhabilitación de Villafuel por no acreditar requisitos de actividad mayorista, y ordena comunicar la baja a la CNMC. No se ha comprobado aquí el resultado de eventuales recursos administrativos o judiciales."
+        }
+      ]
+    },
+    {
+      "id": "f05-cnmc-hidrocarburos",
+      "name": "Comisión Nacional de los Mercados y la Competencia",
+      "kind": "Institución",
+      "subtitle": "Listado de operadores petrolíferos",
+      "note": "El BOE ordena notificar la inhabilitación a la CNMC para dar de baja a Villafuel una vez surta efectos. Se documenta el mandato administrativo; no se presume la fecha exacta de ejecución material de la baja.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El BOE ordena notificar la inhabilitación a la CNMC para dar de baja a Villafuel una vez surta efectos. Se documenta el mandato administrativo; no se presume la fecha exacta de ejecución material de la baja."
+        }
+      ]
+    },
+    {
+      "id": "f05-cores",
+      "name": "Corporación de Reservas Estratégicas de Productos Petrolíferos",
+      "kind": "Institución",
+      "subtitle": "Destinatario de la comunicación administrativa",
+      "note": "La Orden TED/113/2025 identifica a CORES entre los destinatarios de la comunicación de inicio de actividad mayorista de septiembre de 2022. No se atribuye participación en el supuesto fraude por esa relación administrativa.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Orden TED/113/2025 identifica a CORES entre los destinatarios de la comunicación de inicio de actividad mayorista de septiembre de 2022. No se atribuye participación en el supuesto fraude por esa relación administrativa."
+        }
+      ]
+    },
+    {
+      "id": "f05-an-jci5",
+      "name": "Juzgado Central de Instrucción n.º 5",
+      "kind": "Institución",
+      "subtitle": "Audiencia Nacional · instructor Santiago Pedraz",
+      "note": "La información de Europa Press identifica al órgano instructor de hidrocarburos y su prórroga de junio de 2026. La apertura y ampliación de diligencias no implican declaración judicial de culpabilidad de los investigados.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La información de Europa Press identifica al órgano instructor de hidrocarburos y su prórroga de junio de 2026. La apertura y ampliación de diligencias no implican declaración judicial de culpabilidad de los investigados."
+        }
+      ]
+    },
+    {
+      "id": "f05-aeat-informe-villafuel",
+      "name": "Informe tributario sobre el IVA de Villafuel",
+      "kind": "Documento",
+      "subtitle": "Informe fechado el 26/11/2026, publicado en prensa el 30/11",
+      "note": "El titular de elDiario.es y la información posterior sitúan la estimación en aproximadamente 182,5 millones de euros para 2022–2024. No se ha inspeccionado el informe original. La unidad mal redactada del cuerpo de la noticia no se multiplica por un millón.",
+      "source": "https://www.eldiario.es/politica/hacienda-propone-elevar-aldama-peticion-carcel-fraude-fiscal-agravado-caso-hidrocarburos_1_13705794.amp.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.eldiario.es/politica/hacienda-propone-elevar-aldama-peticion-carcel-fraude-fiscal-agravado-caso-hidrocarburos_1_13705794.amp.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El titular de elDiario.es y la información posterior sitúan la estimación en aproximadamente 182,5 millones de euros para 2022–2024. No se ha inspeccionado el informe original. La unidad mal redactada del cuerpo de la noticia no se multiplica por un millón."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-hacienda-cree-aldama-embolso-mas-medio-millon-euros-gestiones-ficticias-hidrocarburos-dominicana-20261104143050.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press atribuye a otro informe de Hacienda sospechas sobre 550.000 euros de gestiones supuestamente ficticias en República Dominicana; no se añaden como flujo probado."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La estimación aproximada de 182,5 millones se recoge también en la información del 03/12/2026."
+        }
+      ]
+    },
+    {
+      "id": "f05-fiscalia-europea",
+      "name": "Fiscalía Europea",
+      "kind": "Institución",
+      "subtitle": "Cooperación judicial · posibles transferencias a Portugal",
+      "note": "RTVE informa de un decreto trasladado al instructor español el 20 de julio de 2026, relativo a presuntos movimientos por 27,9 millones de euros. No se ha consultado el decreto original ni se declara acreditado un blanqueo.",
+      "source": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de un decreto trasladado al instructor español el 20 de julio de 2026, relativo a presuntos movimientos por 27,9 millones de euros. No se ha consultado el decreto original ni se declara acreditado un blanqueo."
+        }
+      ]
+    },
+    {
+      "id": "f05-decreto-portugal",
+      "name": "Decreto de Fiscalía Europea sobre movimientos hacia Portugal",
+      "kind": "Documento",
+      "subtitle": "20/07/2026 · divulgado el 02/09/2026",
+      "note": "RTVE atribuye al decreto una hipótesis de transferencias por 27,9 millones de euros entre 2022 y 2024. No se ha examinado el decreto ni los extractos bancarios; no se suma esta cifra a la cuota fiscal como si fueran pérdidas independientes.",
+      "source": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE atribuye al decreto una hipótesis de transferencias por 27,9 millones de euros entre 2022 y 2024. No se ha examinado el decreto ni los extractos bancarios; no se suma esta cifra a la cuota fiscal como si fueran pérdidas independientes."
+        }
+      ]
+    },
+    {
+      "id": "f05-declaracion-rivas",
+      "name": "Declaración judicial de Claudio Rivas",
+      "kind": "Actuación procesal",
+      "subtitle": "03/12/2026 · declaración como investigado reportada",
+      "note": "El País informa de que Rivas negó participación en el fraude y afirmó haber transmitido Villafuel antes de su actividad mayorista. No se ha consultado la declaración original ni el documento societario, y se evita dar por probada su versión o la hipótesis acusatoria.",
+      "source": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El País informa de que Rivas negó participación en el fraude y afirmó haber transmitido Villafuel antes de su actividad mayorista. No se ha consultado la declaración original ni el documento societario, y se evita dar por probada su versión o la hipótesis acusatoria."
+        }
+      ]
     }
   ],
   "edges": [
@@ -2291,6 +2543,150 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "diligencia_reportada_no_hecho_penal_probado",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-portal",
+      "a": "f05-portal",
+      "b": "f05-hidrocarburos",
+      "type": "Causa incluida en índice editorial",
+      "confidence": "documentado",
+      "note": "La etiqueta del índice secundario no acredita las acusaciones del portal.",
+      "source": "https://www.dondevantusimpuestos.com/archivo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-empresa",
+      "a": "f05-hidrocarburos",
+      "b": "f05-villafuel",
+      "type": "Empresa objeto de investigación",
+      "confidence": "documentado",
+      "note": "Se documenta el objeto de la investigación, no la comisión del delito.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-organo",
+      "a": "f05-hidrocarburos",
+      "b": "f05-an-jci5",
+      "type": "Órgano instructor",
+      "confidence": "documentado",
+      "note": "La prórroga fue reportada por prensa; no se ha inspeccionado el auto original.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-orden",
+      "a": "f05-ted-113-2025",
+      "b": "f05-villafuel",
+      "type": "Inhabilitación administrativa",
+      "confidence": "documentado",
+      "note": "El BOE acredita la orden; no es una condena penal.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-expediente",
+      "a": "f05-miteco-dg-energia",
+      "b": "f05-villafuel",
+      "type": "Tramitación administrativa",
+      "confidence": "documentado",
+      "note": "El BOE documenta comprobación de requisitos; no prueba tráfico de influencias.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-cnmc",
+      "a": "f05-ted-113-2025",
+      "b": "f05-cnmc-hidrocarburos",
+      "type": "Comunicación de baja",
+      "confidence": "documentado",
+      "note": "La orden dispone comunicar para la baja; no acredita la fecha de ejecución material.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-cores",
+      "a": "f05-miteco-dg-energia",
+      "b": "f05-cores",
+      "type": "Comunicación del inicio de actividad",
+      "confidence": "documentado",
+      "note": "La orden identifica a CORES como destinatario de la comunicación; no implica ilícito.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-aldama",
+      "a": "f05-victor-aldama",
+      "b": "f05-hidrocarburos",
+      "type": "Investigación penal diferenciada",
+      "confidence": "documentado",
+      "note": "RTVE documenta prisión provisional en esta causa en 2024; no se traslada la condena de mascarillas.",
+      "source": "https://www.rtve.es/noticias/20241010/victor-aldama-claudio-rivas-prision-provisional-fraude-hidrocarburos/16282499.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "situacion_procesal_reportada_no_culpabilidad",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-informe",
+      "a": "f05-hidrocarburos",
+      "b": "f05-aeat-informe-villafuel",
+      "type": "Informe pericial tributario reportado",
+      "confidence": "documentado",
+      "note": "La estimación se recoge en prensa; no se ha inspeccionado el informe original.",
+      "source": "https://www.eldiario.es/politica/hacienda-propone-elevar-aldama-peticion-carcel-fraude-fiscal-agravado-caso-hidrocarburos_1_13705794.amp.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-eppo",
+      "a": "f05-fiscalia-europea",
+      "b": "f05-decreto-portugal",
+      "type": "Decreto de investigación reportado",
+      "confidence": "documentado",
+      "note": "RTVE describe el decreto; no se ha consultado directamente.",
+      "source": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-decreto",
+      "a": "f05-decreto-portugal",
+      "b": "f05-hidrocarburos",
+      "type": "Cooperación judicial reportada",
+      "confidence": "documentado",
+      "note": "Se documenta la noticia de la remisión; no se declara probado el blanqueo.",
+      "source": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-hc-rivas",
+      "a": "f05-declaracion-rivas",
+      "b": "f05-hidrocarburos",
+      "type": "Comparecencia como investigado",
+      "confidence": "documentado",
+      "note": "El País informa de la comparecencia y la negativa; no se acredita la verdad material de sus manifestaciones.",
+      "source": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -2613,6 +3009,66 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Marco general de donaciones y aportaciones",
       "status": "verificado_texto_boe_no_aplicacion_individual",
       "ref": "https://boe.es/buscar/act.php?id=BOE-A-2007-13022"
+    },
+    {
+      "statement": "Archivo de primera comunicación de Villafuel el 09/12/2021",
+      "status": "verificado_boe",
+      "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+    },
+    {
+      "statement": "Nueva comunicación 15/07/2022 y comienzo de actividad 15/09/2022",
+      "status": "verificado_boe",
+      "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+    },
+    {
+      "statement": "Inhabilitación temporal 29/10/2024",
+      "status": "verificado_boe",
+      "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+    },
+    {
+      "statement": "Orden TED/113/2025 y comunicación a CNMC",
+      "status": "verificado_boe",
+      "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+    },
+    {
+      "statement": "Prisión provisional Aldama y Rivas en 2024",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20241010/victor-aldama-claudio-rivas-prision-provisional-fraude-hidrocarburos/16282499.shtml"
+    },
+    {
+      "statement": "Prórroga judicial 08/06/2026",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html"
+    },
+    {
+      "statement": "Decreto Fiscalía Europea y 27,9 millones investigados",
+      "status": "decreto_reportado_no_original",
+      "ref": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml"
+    },
+    {
+      "statement": "Estimación tributaria aproximada de 182,5 millones",
+      "status": "informe_reportado_no_original",
+      "ref": "https://www.eldiario.es/politica/hacienda-propone-elevar-aldama-peticion-carcel-fraude-fiscal-agravado-caso-hidrocarburos_1_13705794.amp.html"
+    },
+    {
+      "statement": "Sospecha tributaria de 550.000 euros",
+      "status": "informe_reportado_no_original",
+      "ref": "https://www.europapress.es/nacional/noticia-hacienda-cree-aldama-embolso-mas-medio-millon-euros-gestiones-ficticias-hidrocarburos-dominicana-20261104143050.html"
+    },
+    {
+      "statement": "Rechazo de diligencias testificales",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html"
+    },
+    {
+      "statement": "Posible nueva prórroga aún no acreditada",
+      "status": "estado_reportado",
+      "ref": "https://www.larazon.es/espana/juez-deniega-devolverle-moviles-socio-aldama-hidrocarburos-pregunta-informe-hacienda-clave_202611266b081892c0d5c85b96c813b4.html?outputType=amp"
+    },
+    {
+      "statement": "Declaración y negativa de Rivas 03/12/2026",
+      "status": "manifestacion_reportada_no_declaracion_original",
+      "ref": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html"
     }
   ]
 };

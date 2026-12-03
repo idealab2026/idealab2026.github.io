@@ -12004,6 +12004,231 @@
         ],
         "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
       }
+    },
+    {
+      "id": "study-f05-villafuel-archivo-2021",
+      "y": 2021,
+      "t": "Archivo del primer expediente de actividad mayorista de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El BOE reconstruye el rechazo de la primera comunicación de Villafuel por falta de acreditación de capacidad financiera para la distribución mayorista de productos petrolíferos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-12-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE · Orden TED/113/2025",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+        },
+        "relatedTelarana": [
+          "f05-villafuel",
+          "f05-miteco-dg-energia"
+        ],
+        "methodologicalLimits": "Actuación administrativa documentada en el BOE. No constituye por sí misma prueba de delito o corrupción en la autorización."
+      }
+    },
+    {
+      "id": "study-f05-villafuel-inicio-2022",
+      "y": 2022,
+      "t": "Inicio de actividad mayorista de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La orden publicada en el BOE identifica el comienzo comunicado a CNMC, CORES y Villafuel tras una nueva presentación de documentación de capacidad financiera, técnica y legal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2022-09-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE · Orden TED/113/2025",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+        },
+        "relatedTelarana": [
+          "f05-villafuel",
+          "f05-miteco-dg-energia",
+          "f05-cores"
+        ],
+        "methodologicalLimits": "Actuación administrativa documentada en el BOE. No constituye por sí misma prueba de delito o corrupción en la autorización."
+      }
+    },
+    {
+      "id": "study-f05-hc-prision-2024",
+      "y": 2024,
+      "t": "Prisión provisional de Aldama y Claudio Rivas en hidrocarburos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la medida cautelar acordada por el instructor en la investigación de un presunto fraude de IVA. La medida no constituye una sentencia condenatoria.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-10-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 10/10/2024",
+          "url": "https://www.rtve.es/noticias/20241010/victor-aldama-claudio-rivas-prision-provisional-fraude-hidrocarburos/16282499.shtml"
+        },
+        "relatedTelarana": [
+          "f05-hidrocarburos",
+          "f05-victor-aldama"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-villafuel-temporal-2024",
+      "y": 2024,
+      "t": "Inhabilitación temporal de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La orden ministerial posterior recoge la resolución de la Dirección General de Política Energética y Minas que adoptó una medida provisional por falta de acreditación de requisitos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-10-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE · Orden TED/113/2025",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+        },
+        "relatedTelarana": [
+          "f05-villafuel",
+          "f05-miteco-dg-energia"
+        ],
+        "methodologicalLimits": "Actuación administrativa documentada en el BOE. No constituye por sí misma prueba de delito o corrupción en la autorización."
+      }
+    },
+    {
+      "id": "study-f05-villafuel-orden-2025",
+      "y": 2025,
+      "t": "Orden ministerial de inhabilitación de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La Orden TED/113/2025 declara la inhabilitación de la mercantil para operar al por mayor por falta de acreditación de los requisitos. Fue publicada el 6 de febrero de 2025.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-02-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE · Orden TED/113/2025",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-2271"
+        },
+        "relatedTelarana": [
+          "f05-villafuel",
+          "f05-ted-113-2025"
+        ],
+        "methodologicalLimits": "Actuación administrativa documentada en el BOE. No constituye por sí misma prueba de delito o corrupción en la autorización."
+      }
+    },
+    {
+      "id": "study-f05-hc-prorroga-2026",
+      "y": 2026,
+      "t": "Prórroga de la instrucción del caso hidrocarburos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó de que el instructor amplió seis meses la investigación a petición de Fiscalía para completar diligencias pendientes, sin anticipar su resultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press · 08/06/2026",
+          "url": "https://www.europapress.es/nacional/noticia-audiencia-nacional-amplia-seis-meses-mas-investigacion-presunto-fraude-hidrocarburos-afecta-aldama-20260608180422.html"
+        },
+        "relatedTelarana": [
+          "f05-hidrocarburos",
+          "f05-an-jci5"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-hc-decreto-portugal-2026",
+      "y": 2026,
+      "t": "Remisión de decreto de Fiscalía Europea al instructor español",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó el 2 de septiembre de la remisión de un decreto que describe una hipótesis de transferencias de 27,9 millones de euros hacia Portugal. No se acredita un blanqueo consumado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 02/09/2026",
+          "url": "https://amp.rtve.es/noticias/20260902/fiscalia-europea-implica-a-aldama-red-desvio-279-millones-euros-a-portugal-caso-hidrocarburos/17209867.shtml"
+        },
+        "relatedTelarana": [
+          "f05-fiscalia-europea",
+          "f05-decreto-portugal"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-hc-declaracion-rivas-2026",
+      "y": 2026,
+      "t": "Claudio Rivas declara como investigado en hidrocarburos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El País informó de la comparecencia de Rivas ante la Audiencia Nacional, en la que negó su intervención en el fraude y sostuvo haberse desvinculado de Villafuel antes de su actividad mayorista.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "El País · 03/12/2026",
+          "url": "https://elpais.com/espana/2026-12-03/el-socio-de-aldama-se-desvincula-del-presunto-fraude-de-hidrocarburos.html"
+        },
+        "relatedTelarana": [
+          "f05-declaracion-rivas",
+          "f05-hidrocarburos"
+        ],
+        "methodologicalLimits": "Comparecencia y versión de parte reportadas por prensa; no se ha consultado el acta ni se acredita la veracidad material de sus manifestaciones."
+      }
     }
   ]
 }
