@@ -12480,6 +12480,233 @@
         ],
         "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento judicial original ni se acredita culpabilidad."
       }
+    },
+    {
+      "id": "study-f05-sepi-tubos-2021",
+      "y": 2021,
+      "t": "Autorización de préstamo público a Tubos Reunidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Consejo de Ministros autorizó un préstamo participativo de 112,8 millones de euros al grupo siderúrgico, tras aprobación previa del consejo gestor del fondo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-07-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "La Moncloa",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx"
+        },
+        "relatedTelarana": [
+          "f05-sepi-tubos-prestamo",
+          "f05-sepi-fasee"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-sepi-hirurok-2026",
+      "y": 2026,
+      "t": "Información sobre ampliación de la investigación de operaciones SEPI",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la ampliación de las pesquisas sobre posibles irregularidades en distintas operaciones públicas. Se documenta la noticia de la actuación, no la comisión de delitos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml"
+        },
+        "relatedTelarana": [
+          "f05-sepi-hirurok"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-sepi-teruel-2026",
+      "y": 2026,
+      "t": "Auto de inhibición de las diligencias de Teruel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Según prensa contemporánea y el comunicado posterior de Forestalia, el juzgado acordó inhibirse a favor de la Audiencia Nacional. No consta aquí aceptación definitiva.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press",
+          "url": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html"
+        },
+        "relatedTelarana": [
+          "f05-sepi-teruel-inhibicion",
+          "f05-an-jci5"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-sepi-forestalia-2026",
+      "y": 2026,
+      "t": "Forestalia publica su posición sobre la inhibición",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La empresa difundió un comunicado que cuestiona la descripción pública de su situación en las diligencias previas 429/2024 y solicita rectificación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Forestalia · comunicado",
+          "url": "https://forestalia.com/2026/11/20/comunicado/"
+        },
+        "relatedTelarana": [
+          "f05-sepi-forestalia-comunicado"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-pu-rescate-2021",
+      "y": 2021,
+      "t": "Autorización del rescate público a Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Consejo de Ministros autorizó dos préstamos por un total de 53 millones de euros, repartidos entre 34 millones participativos y 19 millones ordinarios.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-03-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "La Moncloa",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2021/refc20210309.aspx"
+        },
+        "relatedTelarana": [
+          "f05-pu-rescate",
+          "f05-sepi-fasee"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-pu-archivo-2023",
+      "y": 2023,
+      "t": "Se publica el archivo de la investigación inicial de Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE y EFE informaron del archivo de la investigación inicial en Madrid. El hito corresponde a la fecha de publicación de la noticia, no necesariamente a la del auto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-01-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE / EFE",
+          "url": "https://www.rtve.es/noticias/20230109/archivada-causa-rescate-aerolinea-plus-ultra/2414872.shtml"
+        },
+        "relatedTelarana": [
+          "f05-pu-archivo"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-pu-competencia-2026",
+      "y": 2026,
+      "t": "Audiencia Nacional asume la investigación posterior de Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de que el juez instructor aceptó la competencia para continuar las pesquisas sobre el eventual uso irregular del rescate, sin prejuzgar su resultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-03-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260303/audiencia-nacional-asume-competencia-para-investigar-caso-plus-ultra/16962441.shtml"
+        },
+        "relatedTelarana": [
+          "f05-pu-causa"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
+    },
+    {
+      "id": "study-f05-pu-concurso-prevision-2026",
+      "y": 2026,
+      "t": "Sindicatos informan de la previsión de concurso de Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cinco Días publicó que los sindicatos preveían que la compañía solicitara concurso el 4 de diciembre. Se registra únicamente el anuncio, no una solicitud ni declaración judicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Cinco Días",
+          "url": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html"
+        },
+        "relatedTelarana": [
+          "f05-pu-concurso-prevision"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
+      }
     }
   ]
 }

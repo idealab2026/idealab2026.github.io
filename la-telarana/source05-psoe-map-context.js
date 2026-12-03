@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "ocho_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "diez_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 8,
+      "caseCountWithPartialIndependentReview": 10,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -72,7 +72,12 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         ],
         "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
       },
-      "caseCountWithJudicialDecisionPartiallyInspected": 2
+      "caseCountWithJudicialDecisionPartiallyInspected": 2,
+      "crossSourceTimelineReferences": [
+        "study-f01-zapatero-imputacion-2026",
+        "study-f01-zapatero-declaracion-2026",
+        "study-f01-zapatero-prorroga-investigacion-2026"
+      ]
     }
   },
   "nodes": [
@@ -1993,6 +1998,246 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "EFE informó el 25 de noviembre de la admisión a trámite de una querella contra Díez y Juan Manuel Serrano por presuntas irregularidades en contratación. Se mantiene separada de la causa principal; no consta sentencia y la comparecencia aún es futura."
         }
       ]
+    },
+    {
+      "id": "f05-sepi-fasee",
+      "name": "Fondo de Apoyo a la Solvencia de Empresas Estratégicas",
+      "kind": "Instrumento financiero",
+      "subtitle": "FASEE · apoyo temporal",
+      "note": "El Consejo de Ministros identifica el fondo como instrumento temporal de apoyo empresarial durante la pandemia. La autorización de préstamos no acredita por sí misma irregularidades en su concesión o utilización.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El Consejo de Ministros identifica el fondo como instrumento temporal de apoyo empresarial durante la pandemia. La autorización de préstamos no acredita por sí misma irregularidades en su concesión o utilización."
+        }
+      ]
+    },
+    {
+      "id": "f05-sepi-tubos-prestamo",
+      "name": "Préstamo participativo a Tubos Reunidos",
+      "kind": "Operación administrativa",
+      "subtitle": "20/07/2021 · 112,8 M€",
+      "note": "El Consejo de Ministros autorizó el apoyo mediante préstamo participativo de 112,8 millones de euros, tras aprobación del consejo gestor el 13 de julio. No acredita comisiones ni irregularidad penal.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El Consejo de Ministros autorizó el apoyo mediante préstamo participativo de 112,8 millones de euros, tras aprobación del consejo gestor el 13 de julio. No acredita comisiones ni irregularidad penal."
+        }
+      ]
+    },
+    {
+      "id": "f05-sepi-hirurok",
+      "name": "Investigación de operaciones SEPI / Hirurok",
+      "kind": "Procedimiento",
+      "subtitle": "Contraste de prensa · 29/06/2026",
+      "note": "RTVE informa de la ampliación de la investigación sobre cinco operaciones y de una hipótesis de comisiones por 750.614 euros frente a ayudas y contratos de 132,9 millones. Ninguna cifra constituye aquí un daño judicialmente declarado.",
+      "source": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la ampliación de la investigación sobre cinco operaciones y de una hipótesis de comisiones por 750.614 euros frente a ayudas y contratos de 132,9 millones. Ninguna cifra constituye aquí un daño judicialmente declarado."
+        }
+      ]
+    },
+    {
+      "id": "f05-sepi-teruel-inhibicion",
+      "name": "Inhibición de diligencias de Teruel a favor de la Audiencia Nacional",
+      "kind": "Actuación procesal",
+      "subtitle": "Auto 17/11/2026 · publicado 18/11",
+      "note": "Europa Press recoge la decisión del juzgado de Teruel de remitir diligencias a la Audiencia Nacional. La inhibición no acredita la aceptación definitiva del traslado ni una responsabilidad penal de Forestalia.",
+      "source": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press recoge la decisión del juzgado de Teruel de remitir diligencias a la Audiencia Nacional. La inhibición no acredita la aceptación definitiva del traslado ni una responsabilidad penal de Forestalia."
+        }
+      ]
+    },
+    {
+      "id": "f05-sepi-forestalia-comunicado",
+      "name": "Comunicado de Forestalia sobre las diligencias 429/2024",
+      "kind": "Comunicado",
+      "subtitle": "20/11/2026 · posición empresarial",
+      "note": "Forestalia cuestiona que se identifique el procedimiento con su nombre y afirma no haber sido llamada como investigada en Teruel. Es evidencia directa de su postura, no verificación independiente del estado procesal.",
+      "source": "https://forestalia.com/2026/11/20/comunicado/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://forestalia.com/2026/11/20/comunicado/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Forestalia cuestiona que se identifique el procedimiento con su nombre y afirma no haber sido llamada como investigada en Teruel. Es evidencia directa de su postura, no verificación independiente del estado procesal."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-rescate",
+      "name": "Rescate de Plus Ultra Líneas Aéreas",
+      "kind": "Operación administrativa",
+      "subtitle": "09/03/2021 · 53 M€",
+      "note": "La referencia oficial del Consejo de Ministros autoriza 53 millones de euros mediante un préstamo participativo de 34 millones y otro ordinario de 19 millones. La cuantía no demuestra desvío o pérdida definitiva.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2021/refc20210309.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2021/refc20210309.aspx",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La referencia oficial del Consejo de Ministros autoriza 53 millones de euros mediante un préstamo participativo de 34 millones y otro ordinario de 19 millones. La cuantía no demuestra desvío o pérdida definitiva."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-archivo",
+      "name": "Archivo de la investigación inicial del rescate de Plus Ultra",
+      "kind": "Actuación procesal",
+      "subtitle": "Información publicada 09/01/2023",
+      "note": "RTVE y EFE informaron del archivo por el Juzgado de Instrucción 15 de Madrid. Se distingue de actuaciones posteriores sobre el uso de fondos; no se ha consultado el auto original ni se extiende el archivo a otras causas.",
+      "source": "https://www.rtve.es/noticias/20230109/archivada-causa-rescate-aerolinea-plus-ultra/2414872.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20230109/archivada-causa-rescate-aerolinea-plus-ultra/2414872.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE y EFE informaron del archivo por el Juzgado de Instrucción 15 de Madrid. Se distingue de actuaciones posteriores sobre el uso de fondos; no se ha consultado el auto original ni se extiende el archivo a otras causas."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-causa",
+      "name": "Caso Plus Ultra · investigación posterior",
+      "kind": "Procedimiento",
+      "subtitle": "Audiencia Nacional · instrucción",
+      "note": "RTVE informa que la Audiencia Nacional asumió la competencia en marzo de 2026 para investigar el posible uso irregular de fondos. Las hipótesis de blanqueo y tráfico de influencias no son hechos probados; no consta sentencia en fuentes consultadas.",
+      "source": "https://www.rtve.es/noticias/20260303/audiencia-nacional-asume-competencia-para-investigar-caso-plus-ultra/16962441.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260303/audiencia-nacional-asume-competencia-para-investigar-caso-plus-ultra/16962441.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa que la Audiencia Nacional asumió la competencia en marzo de 2026 para investigar el posible uso irregular de fondos. Las hipótesis de blanqueo y tráfico de influencias no son hechos probados; no consta sentencia en fuentes consultadas."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-contrato",
+      "name": "Contrato de intermediación Idella · Plus Ultra",
+      "kind": "Documento referido",
+      "subtitle": "19/01/2021 · referido por RTVE",
+      "note": "RTVE refiere un contrato con remuneración del 1% del rescate y una hipótesis investigadora sobre su posible canalización. No se ha consultado el contrato original ni se acredita que los 530.000 euros se pagaran ilícitamente.",
+      "source": "https://www.rtve.es/noticias/20260519/claves-caso-plus-ultra-por-que-han-imputado-zapatero/17075714.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260519/claves-caso-plus-ultra-por-que-han-imputado-zapatero/17075714.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE refiere un contrato con remuneración del 1% del rescate y una hipótesis investigadora sobre su posible canalización. No se ha consultado el contrato original ni se acredita que los 530.000 euros se pagaran ilícitamente."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-declaracion",
+      "name": "Declaración judicial de Rodríguez Zapatero · Plus Ultra",
+      "kind": "Actuación procesal",
+      "subtitle": "17/06/2026 · defensa",
+      "note": "RTVE y EFE informan que el expresidente declaró como investigado, negó influir en el rescate y defendió sus trabajos de consultoría. El juez rechazó medidas cautelares sin eliminar los indicios. No equivale a condena ni absolución.",
+      "source": "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE y EFE informan que el expresidente declaró como investigado, negó influir en el rescate y defendió sus trabajos de consultoría. El juez rechazó medidas cautelares sin eliminar los indicios. No equivale a condena ni absolución."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-prorroga",
+      "name": "Prórroga de instrucción · Plus Ultra",
+      "kind": "Actuación procesal",
+      "subtitle": "11/11/2026 · hasta mayo de 2027",
+      "note": "Europa Press informa que el juez prorrogó la instrucción hasta mayo de 2027. No se ha consultado el auto original; la prolongación procesal no acredita culpabilidad ni permite anticipar el resultado de la investigación.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-prorroga-mayo-2027-investigacion-zapatero-presunta-influencia-rescate-plus-ultra-20261111182502.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-juez-prorroga-mayo-2027-investigacion-zapatero-presunta-influencia-rescate-plus-ultra-20261111182502.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press informa que el juez prorrogó la instrucción hasta mayo de 2027. No se ha consultado el auto original; la prolongación procesal no acredita culpabilidad ni permite anticipar el resultado de la investigación."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-concurso-prevision",
+      "name": "Previsión de solicitud de concurso de Plus Ultra",
+      "kind": "Información empresarial",
+      "subtitle": "02/12/2026 · comunicación sindical",
+      "note": "Cinco Días recoge la previsión sindical de que la compañía solicite concurso el 4 de diciembre de 2026. A la fecha de análisis no se ha acreditado la presentación efectiva ni declaración judicial de concurso.",
+      "source": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Cinco Días recoge la previsión sindical de que la compañía solicite concurso el 4 de diciembre de 2026. A la fecha de análisis no se ha acreditado la presentación efectiva ni declaración judicial de concurso."
+        }
+      ]
     }
   ],
   "edges": [
@@ -3135,6 +3380,162 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-sepi-fasee-tubos",
+      "a": "f05-sepi-fasee",
+      "b": "f05-sepi-tubos-prestamo",
+      "type": "Instrumento de apoyo autorizado",
+      "confidence": "documentado",
+      "note": "Fuente institucional; no implica irregularidad.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-sepi-hir-tubos",
+      "a": "f05-sepi-hirurok",
+      "b": "f05-sepi-tubos-prestamo",
+      "type": "Operación examinada según prensa",
+      "confidence": "documentado",
+      "note": "La operación figura en las pesquisas; no se acredita comisión ilícita.",
+      "source": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-sepi-hir-portal",
+      "a": "f05-sepi-hirurok",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente externa sobre investigación; no prueba imputación del portal.",
+      "source": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-sepi-teruel-jci5",
+      "a": "f05-sepi-teruel-inhibicion",
+      "b": "f05-an-jci5",
+      "type": "Inhibición a favor de órgano instructor",
+      "confidence": "documentado",
+      "note": "Decisión descrita por prensa; no supone aceptación definitiva.",
+      "source": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-sepi-forest-reply",
+      "a": "f05-sepi-forestalia-comunicado",
+      "b": "f05-sepi-teruel-inhibicion",
+      "type": "Respuesta pública al auto",
+      "confidence": "documentado",
+      "note": "Fuente de parte, no prueba independiente de la condición procesal.",
+      "source": "https://forestalia.com/2026/11/20/comunicado/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-fasee",
+      "a": "f05-pu-rescate",
+      "b": "f05-sepi-fasee",
+      "type": "Financiación pública autorizada",
+      "confidence": "documentado",
+      "note": "Fuente institucional; no prueba destino ilícito.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2021/refc20210309.aspx",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-archivo-rescate",
+      "a": "f05-pu-archivo",
+      "b": "f05-pu-rescate",
+      "type": "Archivo de investigación inicial",
+      "confidence": "documentado",
+      "note": "No se extiende a procedimientos posteriores.",
+      "source": "https://www.rtve.es/noticias/20230109/archivada-causa-rescate-aerolinea-plus-ultra/2414872.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-causa-rescate",
+      "a": "f05-pu-causa",
+      "b": "f05-pu-rescate",
+      "type": "Objeto de investigación posterior",
+      "confidence": "documentado",
+      "note": "No se presenta el uso irregular como probado.",
+      "source": "https://www.rtve.es/noticias/20260303/audiencia-nacional-asume-competencia-para-investigar-caso-plus-ultra/16962441.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-causa-portal",
+      "a": "f05-pu-causa",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente externa sobre instrucción, no prueba culpabilidad.",
+      "source": "https://www.rtve.es/noticias/20260303/audiencia-nacional-asume-competencia-para-investigar-caso-plus-ultra/16962441.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-contrato-causa",
+      "a": "f05-pu-contrato",
+      "b": "f05-pu-causa",
+      "type": "Contrato citado en investigación",
+      "confidence": "documentado",
+      "note": "No se ha revisado el contrato original ni probado pago ilícito.",
+      "source": "https://www.rtve.es/noticias/20260519/claves-caso-plus-ultra-por-que-han-imputado-zapatero/17075714.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-declaracion-causa",
+      "a": "f05-pu-declaracion",
+      "b": "f05-pu-causa",
+      "type": "Declaración de investigado",
+      "confidence": "documentado",
+      "note": "No se presume culpabilidad; se recoge la negativa del declarante.",
+      "source": "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-prorroga-causa",
+      "a": "f05-pu-prorroga",
+      "b": "f05-pu-causa",
+      "type": "Prórroga de instrucción",
+      "confidence": "documentado",
+      "note": "No anticipa el resultado procesal.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-prorroga-mayo-2027-investigacion-zapatero-presunta-influencia-rescate-plus-ultra-20261111182502.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-pu-concurso-rescate",
+      "a": "f05-pu-concurso-prevision",
+      "b": "f05-pu-rescate",
+      "type": "Contexto empresarial posterior",
+      "confidence": "documentado",
+      "note": "No acredita concurso presentado ni relación causal con investigación.",
+      "source": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -3592,6 +3993,81 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Querella Vox ante Supremo, no admisión acreditada",
       "status": "verificado_prensa_no_querella_original",
       "ref": "https://cadenaser.com/nacional/2026/12/03/vox-se-querella-contra-sanchez-y-bolanos-tras-el-informe-publicado-por-la-uco-cadena-ser/"
+    },
+    {
+      "statement": "Fondo de Apoyo a la Solvencia de Empresas Estratégicas",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx"
+    },
+    {
+      "statement": "Préstamo participativo a Tubos Reunidos",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2021/refc20210720.aspx"
+    },
+    {
+      "statement": "Investigación de operaciones SEPI / Hirurok",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml"
+    },
+    {
+      "statement": "Inhibición de diligencias de Teruel a favor de la Audiencia Nacional",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html"
+    },
+    {
+      "statement": "Comunicado de Forestalia sobre las diligencias 429/2024",
+      "status": "declaracion_de_parte_documentada",
+      "ref": "https://forestalia.com/2026/11/20/comunicado/"
+    },
+    {
+      "statement": "Rescate de Plus Ultra Líneas Aéreas",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2021/refc20210309.aspx"
+    },
+    {
+      "statement": "Archivo de la investigación inicial del rescate de Plus Ultra",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20230109/archivada-causa-rescate-aerolinea-plus-ultra/2414872.shtml"
+    },
+    {
+      "statement": "Caso Plus Ultra · investigación posterior",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260303/audiencia-nacional-asume-competencia-para-investigar-caso-plus-ultra/16962441.shtml"
+    },
+    {
+      "statement": "Contrato de intermediación Idella · Plus Ultra",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260519/claves-caso-plus-ultra-por-que-han-imputado-zapatero/17075714.shtml"
+    },
+    {
+      "statement": "Declaración judicial de Rodríguez Zapatero · Plus Ultra",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260617/declaracion-zapatero-imputado-audiencia-nacional-caso-plus-ultra-joyas/17118930.shtml"
+    },
+    {
+      "statement": "Prórroga de instrucción · Plus Ultra",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-prorroga-mayo-2027-investigacion-zapatero-presunta-influencia-rescate-plus-ultra-20261111182502.html"
+    },
+    {
+      "statement": "Previsión de solicitud de concurso de Plus Ultra",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html"
+    },
+    {
+      "statement": "Hipótesis de desvío de aproximadamente 16 millones, no acreditado por sentencia",
+      "status": "hipotesis_judicial_reportada",
+      "ref": "https://elpais.com/espana/2026-05-27/el-juez-sospecha-que-plus-ultra-desvio-casi-16-millones-de-euros-del-rescate-a-una-red-de-blanqueo.html?comments_container=true"
+    },
+    {
+      "statement": "Documentación de tramitación ordinaria aportada y descrita en prensa; no prueba ausencia de intermediación",
+      "status": "contraste_prensa_no_original",
+      "ref": "https://www.eldiario.es/politica/mensajes-plus-ultra-sepi-documentan-proceso-rescate-posible-via-zapatero_1_13536170.html"
+    },
+    {
+      "statement": "Información de comparecencias del 30 de noviembre; no prueba culpabilidad",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://elpais.com/espana/2026-11-30/el-caso-plus-ultra-se-reactiva-con-los-interrogatorios-a-las-hijas-de-zapatero.html"
     }
   ]
 };

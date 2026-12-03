@@ -1102,14 +1102,14 @@
       "docTranscriptCreated": false,
       "publisher": "Partido Popular",
       "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
-      "sourceNodesDocumented": 78,
-      "sourceRelationsDocumented": 95,
+      "sourceNodesDocumented": 90,
+      "sourceRelationsDocumented": 108,
       "judicialFilesIndependentlyVerified": 0,
       "userRequestedSourceConsolidation": true,
-      "qualityNotes": "Causa 20557/2024 contrastada con memoria de Fiscalía y orden del día del TC; recursos y estado actual requieren resolución. No se cotejó expediente íntegro.\nActualizado expediente fiscal y recursos; se conservan dos hitos ya presentes en F01 sin duplicarlos. Inventario dinámico incompleto; no se ha verificado íntegramente ningún expediente.\nÍndice secundario histórico de 17 causas y versión indexada reciente de 19. Dos causas parcialmente contrastadas; no se dispone del inventario actual íntegro ni de autos originales del segundo caso.\nCaso David Sánchez: siete entidades documentales/institucionales y ocho relaciones. Se localizó copia de sentencia, sin acceso al PDF. Condena no firme y recursos incluidos.\nPieza mascarillas: consulta parcial de copia de STS 418/2026 y BOE. Tres condenados añadidos solo con respaldo directo del fallo. Ningún expediente íntegro verificado.\nPieza obras públicas: registro de contratación oficial de Navarra y copia de auto de libertad provisional consultada; Cerdán consta como investigado. No se duplica la separación de pieza ya registrada. No se ha revisado el expediente íntegro.\nPieza de financiación y pagos en efectivo: 9 entidades y 13 relaciones; prensa, BOE e índice TCu. No se han leído originales de la pieza secreta. Sin nuevas personas imputadas ni vínculos de financiación ilegal como hechos probados.\nHidrocarburos: 11 entidades, 12 relaciones, 12 contrastes y ocho acontecimientos. BOE original y prensa; no se han leído autos ni informes fiscales originales. No se añade nueva ficha personal sin respaldo judicial directo.\nCaso Leire: 11 entidades, 15 relaciones, 15 contrastes y nueve hitos. Actualización 03/12/2026. PDF policial inaccesible, fuentes periodísticas; no se añade nueva ficha personal sin respaldo judicial directo.",
-      "documentaryChecks": 86,
+      "qualityNotes": "Causa 20557/2024 contrastada con memoria de Fiscalía y orden del día del TC; recursos y estado actual requieren resolución. No se cotejó expediente íntegro.\nActualizado expediente fiscal y recursos; se conservan dos hitos ya presentes en F01 sin duplicarlos. Inventario dinámico incompleto; no se ha verificado íntegramente ningún expediente.\nÍndice secundario histórico de 17 causas y versión indexada reciente de 19. Dos causas parcialmente contrastadas; no se dispone del inventario actual íntegro ni de autos originales del segundo caso.\nCaso David Sánchez: siete entidades documentales/institucionales y ocho relaciones. Se localizó copia de sentencia, sin acceso al PDF. Condena no firme y recursos incluidos.\nPieza mascarillas: consulta parcial de copia de STS 418/2026 y BOE. Tres condenados añadidos solo con respaldo directo del fallo. Ningún expediente íntegro verificado.\nPieza obras públicas: registro de contratación oficial de Navarra y copia de auto de libertad provisional consultada; Cerdán consta como investigado. No se duplica la separación de pieza ya registrada. No se ha revisado el expediente íntegro.\nPieza de financiación y pagos en efectivo: 9 entidades y 13 relaciones; prensa, BOE e índice TCu. No se han leído originales de la pieza secreta. Sin nuevas personas imputadas ni vínculos de financiación ilegal como hechos probados.\nHidrocarburos: 11 entidades, 12 relaciones, 12 contrastes y ocho acontecimientos. BOE original y prensa; no se han leído autos ni informes fiscales originales. No se añade nueva ficha personal sin respaldo judicial directo.\nCaso Leire: 11 entidades, 15 relaciones, 15 contrastes y nueve hitos. Actualización 03/12/2026. PDF policial inaccesible, fuentes periodísticas; no se añade nueva ficha personal sin respaldo judicial directo.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.",
+      "documentaryChecks": 101,
       "lastUpdated": "2026-12-03",
-      "timelineVerifiedEventsCommitted": 50,
+      "timelineVerifiedEventsCommitted": 58,
       "timelineEventIds": [
         "study-f05-fiscalia-amparo-2026",
         "study-f05-defensa-amparo-2026",
@@ -1160,7 +1160,20 @@
         "study-f05-leire-requerimiento-2026",
         "study-f05-leire-prorroga-2026",
         "study-f05-leire-uco-sanchez-2026",
-        "study-f05-leire-fiscal-diligencias-2026"
+        "study-f05-leire-fiscal-diligencias-2026",
+        "study-f05-sepi-tubos-2021",
+        "study-f05-sepi-hirurok-2026",
+        "study-f05-sepi-teruel-2026",
+        "study-f05-sepi-forestalia-2026",
+        "study-f05-pu-rescate-2021",
+        "study-f05-pu-archivo-2023",
+        "study-f05-pu-competencia-2026",
+        "study-f05-pu-concurso-prevision-2026"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-f01-zapatero-imputacion-2026",
+        "study-f01-zapatero-declaracion-2026",
+        "study-f01-zapatero-prorroga-investigacion-2026"
       ]
     },
     {
@@ -2907,9 +2920,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 405,
+    "committedVerifiedEvents": 413,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 267,
+    "fromSourceInReview": 275,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -3146,7 +3159,15 @@
         "study-f05-leire-requerimiento-2026",
         "study-f05-leire-prorroga-2026",
         "study-f05-leire-uco-sanchez-2026",
-        "study-f05-leire-fiscal-diligencias-2026"
+        "study-f05-leire-fiscal-diligencias-2026",
+        "study-f05-sepi-tubos-2021",
+        "study-f05-sepi-hirurok-2026",
+        "study-f05-sepi-teruel-2026",
+        "study-f05-sepi-forestalia-2026",
+        "study-f05-pu-rescate-2021",
+        "study-f05-pu-archivo-2023",
+        "study-f05-pu-competencia-2026",
+        "study-f05-pu-concurso-prevision-2026"
       ],
       "7": [
         "study-v7-guantanamo-primeros-detenidos-2002",
@@ -4357,8 +4378,8 @@
         "publisherVerified": "Partido Popular",
         "provenanceVerifiedUrl": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
         "individualCasesVerified": 0,
-        "reviewedEditorialNodes": 78,
-        "editorialEdges": 95,
+        "reviewedEditorialNodes": 90,
+        "editorialEdges": 108,
         "publisherCountDiscrepancyFlagged": true,
         "transcriptNotApplicable": true,
         "transcriptRequired": false,
@@ -4369,12 +4390,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 78,
-            "relations": 95,
+            "entities": 90,
+            "relations": 108,
             "biographies": 0,
             "statements": 3,
-            "independentChecks": 86,
-            "verifiedTimelineEvents": 50,
+            "independentChecks": 101,
+            "verifiedTimelineEvents": 58,
             "captionSegments": 0,
             "expectedEntities": 12,
             "expectedStatements": 20
@@ -4389,17 +4410,17 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Contrastar caso SEPI/Hirurok y recuperar inventario original actualizado de 19 causas. Cobertura global no medida."
+          "nextAction": "Contrastar Forestalia / Perserte y recuperar inventario original actualizado de 19 causas. Cobertura global no medida."
         },
         "caseCoverage": {
           "asOf": "2026-12-03",
           "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
           "declaredCaseCountInAccessibleSnapshot": 17,
-          "caseCountWithPartialIndependentReview": 8,
+          "caseCountWithPartialIndependentReview": 10,
           "caseCountWithCompleteJudicialFileReview": 0,
           "inventoryComplete": false,
           "sourceTextCoverage": null,
-          "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.",
+          "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.",
           "latestIndexedDeclaredCaseCount": 19,
           "secondaryHistoricalIndex": {
             "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -4425,7 +4446,12 @@
             ],
             "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
           },
-          "caseCountWithJudicialDecisionPartiallyInspected": 2
+          "caseCountWithJudicialDecisionPartiallyInspected": 2,
+          "crossSourceTimelineReferences": [
+            "study-f01-zapatero-imputacion-2026",
+            "study-f01-zapatero-declaracion-2026",
+            "study-f01-zapatero-prorroga-investigacion-2026"
+          ]
         }
       },
       {
