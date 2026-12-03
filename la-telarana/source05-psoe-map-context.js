@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -610,41 +610,53 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "key": "alonso",
             "name": "Joseba Antxon Alonso",
             "caseOrders": [
-              5
+              5,
+              9
             ],
             "status": "investigado_segun_prensa_estado_individual_actual_no_verificado",
-            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Servinabar. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria.",
+            "note": "El País, 02/02/2026, incluye a esta persona entre los investigados en la pieza de obras públicas y la vincula profesionalmente a Servinabar. No se ha consultado el auto nominal ni verificado su situación individual posterior; no se presume responsabilidad penal ni titularidad societaria. Se distingue la investigación SEPI/Hirurok referida por prensa el 29/06/2026 de las demás causas; no supone condena.",
             "refs": [
-              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html"
+              "https://elpais.com/espana/2026-02-02/el-supremo-envia-a-la-audiencia-nacional-la-investigacion-a-cerdan-abalos-y-koldo-garcia-sobre-amano-de-obra-publica.html",
+              "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
             ],
             "related": [
               "f05-koldo-obras",
-              "f05-servinabar"
-            ]
+              "f05-servinabar",
+              "f05-sepi-hirurok"
+            ],
+            "caseSpecificStatus": {
+              "9": "investigacion_SEPI_Hirurok_segun_prensa"
+            }
           },
           {
             "key": "cerdan",
             "name": "Santos Cerdán León",
             "caseOrders": [
               5,
-              8
+              8,
+              9
             ],
             "status": "investigado_libertad_provisional_documentada",
-            "note": "La copia del auto de 19/11/2025 recoge libertad provisional con medidas cautelares. EFE 05/11/2026 lo incluye entre los investigados por obra pública. No se ha comprobado el auto nominal de noviembre de 2026 ni se acredita titularidad efectiva de Servinabar. Fiscalía pide nueva declaración en causa Leire; sin fallo localizado.",
+            "note": "La copia del auto de 19/11/2025 recoge libertad provisional con medidas cautelares. EFE 05/11/2026 lo incluye entre los investigados por obra pública. No se ha comprobado el auto nominal de noviembre de 2026 ni se acredita titularidad efectiva de Servinabar. Fiscalía pide nueva declaración en causa Leire; sin fallo localizado. Se distingue la investigación SEPI/Hirurok referida por prensa el 29/06/2026 de las demás causas; no supone condena.",
             "refs": [
               "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
               "https://efe.com/espana/2026-11-05/uco-sede-adif-caso-koldo/",
-              "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html"
+              "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+              "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
             ],
             "related": [
               "f05-cerdan",
               "f05-auto-cerdan-libertad",
               "f05-koldo-obras",
               "f05-leire-causa",
-              "f05-leire-fiscal-2026"
+              "f05-leire-fiscal-2026",
+              "f05-sepi-hirurok"
             ],
             "caseSpecificStatus": {
-              "8": "investigado_segun_prensa_leire"
+              "8": "investigado_segun_prensa_leire",
+              "9": "investigacion_SEPI_Hirurok_segun_prensa"
             }
           },
           {
@@ -750,19 +762,26 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "name": "Leire Díez",
             "caseOrders": [
               8,
-              17
+              17,
+              9
             ],
             "status": "investigada_segun_prensa",
-            "note": "Fiscalía solicita nueva declaración en causa principal el 03/12. No se ha consultado el escrito fiscal original ni verificado imputación específica en pieza económica separada.",
+            "note": "Fiscalía solicita nueva declaración en causa principal el 03/12. No se ha consultado el escrito fiscal original ni verificado imputación específica en pieza económica separada. Se distingue la investigación SEPI/Hirurok referida por prensa el 29/06/2026 de las demás causas; no supone condena.",
             "refs": [
               "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
-              "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html"
+              "https://www.europapress.es/nacional/noticia-juez-caso-leire-diez-prorroga-investigacion-junio-2027-no-descarta-nuevas-actuaciones-20261103135224.html",
+              "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml",
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
             ],
             "related": [
               "f05-leire-causa",
               "f05-leire-fiscal-2026",
-              "f05-cloacas-economica"
-            ]
+              "f05-cloacas-economica",
+              "f05-sepi-hirurok"
+            ],
+            "caseSpecificStatus": {
+              "9": "investigacion_SEPI_Hirurok_segun_prensa"
+            }
           },
           {
             "key": "perez-dolset",
@@ -814,9 +833,505 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "related": [
               "f05-leire-nacionalidad-villalobos"
             ]
+          },
+          {
+            "key": "gualda",
+            "name": "María Belén Gualda González",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza. Europa Press confirma María Belén; variante Beatriz en RTVE no constituye otra identidad.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "vicente-fernandez",
+            "name": "Vicente Fernández",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI, expresidente). Ya investigado antes de la ampliación. No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "berlanga",
+            "name": "José Vicente Berlanga Arona",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Enusa). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "arevalo",
+            "name": "Rosario Arévalo Sandez",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Enusa). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "irazusta",
+            "name": "Francisco Irazusta",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "lopez-heras",
+            "name": "Carlos López de las Heras",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "samper",
+            "name": "Fernando Samper Rivas",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Forestalia). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "mateos",
+            "name": "Julián Mateos Aparicio",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (FASEE). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "sempere",
+            "name": "José Ramón Sempere Vera",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Mercasa). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "figueroa",
+            "name": "Miguel Ángel Figueroa Teva",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "perez-agueda-roberto",
+            "name": "Roberto Pérez Águeda",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (proyectos Forestalia). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "perez-agueda-eduardo",
+            "name": "Eduardo Pérez Águeda",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (proyectos Forestalia). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "aznarez",
+            "name": "Carmelo Aznárez Pellicer",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (actividad empresarial). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "castillo-pasalodos",
+            "name": "María Teresa Castillo Pasalodos",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Isdefe). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "lopez-buciega",
+            "name": "Francisco Javier López Buciega",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Acciona, exdirectivo). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "carrillo-donaire",
+            "name": "Juan Antonio Carrillo Donaire",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Consejo Consultivo de Andalucía, exmiembro). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "martin-manzanedo",
+            "name": "Rosario Martín Manzanedo",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "azcona",
+            "name": "Félix Azcona Lacarra",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "santiago-mesa",
+            "name": "Miguel Ángel Santiago Mesa",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "perez-urrutia",
+            "name": "Jesús Pérez Rodríguez Urrutia",
+            "caseOrders": [
+              9
+            ],
+            "status": "investigado_segun_prensa_2026_06_29",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "refs": [
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+            ],
+            "related": [
+              "f05-sepi-hirurok"
+            ]
+          },
+          {
+            "key": "zapatero",
+            "name": "José Luis Rodríguez Zapatero",
+            "caseOrders": [
+              10
+            ],
+            "status": "investigado_segun_prensa",
+            "note": "Investigado desde mayo de 2026 según RTVE. Niega intervenir en el rescate. Las atribuciones de terceros no prueban recepción de dinero; no se ha localizado sentencia.",
+            "refs": [
+              "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
+              "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/"
+            ],
+            "related": [
+              "f05-pu-causa",
+              "f05-pu-declaracion"
+            ]
+          },
+          {
+            "key": "julio-martinez-martinez",
+            "name": "Julio Martínez Martínez",
+            "caseOrders": [
+              10
+            ],
+            "status": "investigado_segun_prensa",
+            "note": "Declaración como investigado referida por RTVE el 21/07. Identidad distinta del expresidente de la aerolínea.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml"
+            ],
+            "related": [
+              "f05-pu-declaracion-julio-martinez-2026",
+              "f05-pu-contrato"
+            ]
+          },
+          {
+            "key": "martinez-sola",
+            "name": "Julio Miguel Martínez Sola",
+            "caseOrders": [
+              10
+            ],
+            "status": "investigado_segun_prensa",
+            "note": "Identidad completa confirmada por el Senado. Dimisión de julio y declaración de septiembre referidas por prensa. No confundir con Julio Martínez Martínez.",
+            "refs": [
+              "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES",
+              "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
+              "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/"
+            ],
+            "related": [
+              "f05-pu-senado-2026",
+              "f05-pu-dimisiones-2026",
+              "f05-pu-declaracion-martinez-sola-2026"
+            ]
+          },
+          {
+            "key": "roselli",
+            "name": "Roberto Roselli",
+            "caseOrders": [
+              10
+            ],
+            "status": "investigado_segun_prensa",
+            "note": "Exconsejero delegado, dimisión de julio y declaración de septiembre referidas por RTVE. No hay fallo localizado.",
+            "refs": [
+              "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
+              "https://www.rtve.es/noticias/20260908/juez-interroga-exceo-plus-ultra-mediacion-zapatero-rescate/17216067.shtml"
+            ],
+            "related": [
+              "f05-pu-dimisiones-2026",
+              "f05-pu-declaracion-roselli-2026"
+            ]
+          },
+          {
+            "key": "laura-rodriguez",
+            "name": "Laura Rodríguez Espinosa",
+            "caseOrders": [
+              10
+            ],
+            "status": "investigada_segun_prensa",
+            "note": "Comparecencia del 30/11, defendió la actividad real de la empresa. No se atribuye culpabilidad ni se incluye en la pieza de joyas.",
+            "refs": [
+              "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml"
+            ],
+            "related": [
+              "f05-pu-comparecencias-noviembre-2026"
+            ]
+          },
+          {
+            "key": "alba-rodriguez",
+            "name": "Alba Rodríguez",
+            "caseOrders": [
+              10
+            ],
+            "status": "investigada_segun_prensa",
+            "note": "Comparecencia del 30/11; ejerció su derecho a no declarar. No implica culpabilidad ni se incluye en la pieza de joyas.",
+            "refs": [
+              "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml"
+            ],
+            "related": [
+              "f05-pu-comparecencias-noviembre-2026"
+            ]
+          },
+          {
+            "key": "eugenio-dominguez",
+            "name": "Eugenio Domínguez",
+            "caseOrders": [
+              11
+            ],
+            "status": "detencion_reportada_estado_posterior_no_verificado",
+            "note": "elDiario.es informa de su detención y de hipótesis policiales sobre operaciones privadas en marzo de 2026. No se ha leído atestado ni verificado situación procesal posterior.",
+            "refs": [
+              "https://www.eldiario.es/aragon/politica/guardia-civil-revela-supuesto-pago-5-2-millones-forestalia-excargo-transicion-ecologica-facilitar-proyectos_1_13053030.amp.html"
+            ],
+            "related": [
+              "f05-forest-perserte",
+              "f05-forest-ucoma-hipotesis"
+            ]
+          },
+          {
+            "key": "fuentes-curbelo",
+            "name": "Juan Bernardo Fuentes Curbelo",
+            "caseOrders": [
+              12
+            ],
+            "status": "juicio_oral_abierto_segun_prensa",
+            "note": "RTVE refiere apertura de juicio oral en pieza principal; Fiscalía pide ocho años, no pena impuesta.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+            ],
+            "related": [
+              "f05-mediador-auto-juicio",
+              "f05-mediador-fiscalia-peticion"
+            ]
+          },
+          {
+            "key": "taishet-fuentes",
+            "name": "Taishet Fuentes",
+            "caseOrders": [
+              12
+            ],
+            "status": "juicio_oral_abierto_segun_prensa",
+            "note": "RTVE refiere apertura de juicio oral en pieza principal; petición fiscal de once años, no condena.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+            ],
+            "related": [
+              "f05-mediador-auto-juicio",
+              "f05-mediador-fiscalia-peticion"
+            ]
+          },
+          {
+            "key": "navarro-tacoronte",
+            "name": "Marco Antonio Navarro Tacoronte",
+            "caseOrders": [
+              12
+            ],
+            "status": "condena_primera_pieza_firmeza_no_verificada_y_acusacion_principal",
+            "note": "EFE refiere condena de cuatro meses y quince días por cohecho continuado en primera pieza. RTVE refiere acusación en pieza principal. Firmeza no comprobada; no trasladar condena a segunda pieza.",
+            "refs": [
+              "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/",
+              "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+            ],
+            "related": [
+              "f05-mediador-sentencia",
+              "f05-mediador-auto-juicio"
+            ]
+          },
+          {
+            "key": "espinosa",
+            "name": "Francisco Espinosa Navas",
+            "caseOrders": [
+              12
+            ],
+            "status": "condena_primera_pieza_firmeza_no_verificada_y_acusacion_principal",
+            "note": "EFE refiere condena de nueve meses con suspensión condicionada en primera pieza. RTVE refiere acusación principal. Sin comprobación de firmeza.",
+            "refs": [
+              "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/",
+              "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+            ],
+            "related": [
+              "f05-mediador-sentencia",
+              "f05-mediador-auto-juicio"
+            ]
+          },
+          {
+            "key": "bautista",
+            "name": "Antonio Bautista",
+            "caseOrders": [
+              12
+            ],
+            "status": "condena_primera_pieza_firmeza_no_verificada",
+            "note": "EFE refiere condena de nueve meses con suspensión condicionada en primera pieza. No se infiere su condición procesal en pieza principal.",
+            "refs": [
+              "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/"
+            ],
+            "related": [
+              "f05-mediador-sentencia"
+            ]
           }
         ],
-        "partialPersonReviews": 37,
+        "partialPersonReviews": 69,
         "fullyReviewedPersonRecords": 0
       }
     }
@@ -4659,6 +5174,146 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Nota institucional sobre 25 formaciones: 14 carecían de sistema de prevención de riesgos penales. Dato agregado, no atribución al PSOE ni prueba de delitos en la pieza. No se ha consultado el informe íntegro."
         }
       ]
+    },
+    {
+      "id": "f05-fasee-fiscalizacion-2024",
+      "name": "Fiscalización del FASEE 2020–2022",
+      "kind": "Documento",
+      "subtitle": "27/09/2024 · Tribunal de Cuentas",
+      "note": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "source": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-senado-2026",
+      "name": "Comparecencia del presidente de Plus Ultra ante el Senado",
+      "kind": "Documento",
+      "subtitle": "25/02/2026 · Senado",
+      "note": "La nota oficial acredita la comparecencia de Julio Miguel Martínez Sola como presidente y cofundador. Permite distinguirlo de Julio Martínez Martínez. No se ha consultado íntegramente el diario de sesiones.",
+      "source": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La nota oficial acredita la comparecencia de Julio Miguel Martínez Sola como presidente y cofundador. Permite distinguirlo de Julio Martínez Martínez. No se ha consultado íntegramente el diario de sesiones."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-dimisiones-2026",
+      "name": "Dimisión de presidente y consejero delegado de Plus Ultra",
+      "kind": "Documento",
+      "subtitle": "15/07/2026 · comunicado referido el 25/07",
+      "note": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad.",
+      "source": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-declaracion-julio-martinez-2026",
+      "name": "Declaración judicial de Julio Martínez Martínez",
+      "kind": "Documento",
+      "subtitle": "21/07/2026 · RTVE",
+      "note": "El empresario ratificó ante el juez su relato sobre la mediación atribuida a Zapatero. No acredita por sí solo las gestiones concretas ni el destinatario final del dinero. Declaración original no consultada.",
+      "source": "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El empresario ratificó ante el juez su relato sobre la mediación atribuida a Zapatero. No acredita por sí solo las gestiones concretas ni el destinatario final del dinero. Declaración original no consultada."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-declaracion-martinez-sola-2026",
+      "name": "Declaración judicial del expresidente de Plus Ultra",
+      "kind": "Documento",
+      "subtitle": "07/09/2026 · EFE",
+      "note": "EFE refiere que Martínez Sola ratificó su escrito y su interpretación de la comisión del 1 %. Se conserva como declaración atribuida, no como prueba de que Zapatero recibiera fondos.",
+      "source": "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE refiere que Martínez Sola ratificó su escrito y su interpretación de la comisión del 1 %. Se conserva como declaración atribuida, no como prueba de que Zapatero recibiera fondos."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-declaracion-roselli-2026",
+      "name": "Declaración judicial del exconsejero delegado de Plus Ultra",
+      "kind": "Documento",
+      "subtitle": "08/09/2026 · RTVE",
+      "note": "RTVE refiere ratificación de pagos y atribuciones sobre la intermediación. No se ha examinado la declaración original, los contratos ni la trazabilidad bancaria.",
+      "source": "https://www.rtve.es/noticias/20260908/juez-interroga-exceo-plus-ultra-mediacion-zapatero-rescate/17216067.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260908/juez-interroga-exceo-plus-ultra-mediacion-zapatero-rescate/17216067.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE refiere ratificación de pagos y atribuciones sobre la intermediación. No se ha examinado la declaración original, los contratos ni la trazabilidad bancaria."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-comparecencias-noviembre-2026",
+      "name": "Comparecencias de dos investigadas en Plus Ultra",
+      "kind": "Documento",
+      "subtitle": "30/11/2026 · RTVE",
+      "note": "Laura Rodríguez defendió la realidad de los servicios de la empresa; Alba Rodríguez ejerció su derecho a no declarar. No se extrae inferencia adversa del silencio ni se atribuye a ambas la pieza de joyas.",
+      "source": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · quinto lote · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Laura Rodríguez defendió la realidad de los servicios de la empresa; Alba Rodríguez ejerció su derecho a no declarar. No se extrae inferencia adversa del silencio ni se atribuye a ambas la pieza de joyas."
+        }
+      ]
     }
   ],
   "edges": [
@@ -7265,6 +7920,138 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-0",
+      "a": "f05-fasee-fiscalizacion-2024",
+      "b": "f05-sepi-fasee",
+      "type": "Fiscalización institucional",
+      "confidence": "documentado",
+      "note": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "source": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-1",
+      "a": "f05-fasee-fiscalizacion-2024",
+      "b": "f05-tribunal-cuentas",
+      "type": "Órgano fiscalizador",
+      "confidence": "documentado",
+      "note": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "source": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-2",
+      "a": "f05-fasee-fiscalizacion-2024",
+      "b": "f05-pu-rescate",
+      "type": "Contexto de fiscalización del fondo",
+      "confidence": "documentado",
+      "note": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "source": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-3",
+      "a": "f05-fasee-fiscalizacion-2024",
+      "b": "f05-sepi-tubos-prestamo",
+      "type": "Contexto de financiación",
+      "confidence": "documentado",
+      "note": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "source": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-4",
+      "a": "f05-pu-senado-2026",
+      "b": "f05-pu-causa",
+      "type": "Comparecencia parlamentaria",
+      "confidence": "documentado",
+      "note": "La nota oficial acredita la comparecencia de Julio Miguel Martínez Sola como presidente y cofundador. Permite distinguirlo de Julio Martínez Martínez. No se ha consultado íntegramente el diario de sesiones.",
+      "source": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-5",
+      "a": "f05-pu-dimisiones-2026",
+      "b": "f05-pu-causa",
+      "type": "Cambio de dirección referido",
+      "confidence": "documentado",
+      "note": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad.",
+      "source": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-6",
+      "a": "f05-pu-declaracion-julio-martinez-2026",
+      "b": "f05-pu-contrato",
+      "type": "Declaración atribuida sobre intermediación",
+      "confidence": "documentado",
+      "note": "El empresario ratificó ante el juez su relato sobre la mediación atribuida a Zapatero. No acredita por sí solo las gestiones concretas ni el destinatario final del dinero. Declaración original no consultada.",
+      "source": "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-7",
+      "a": "f05-pu-declaracion-martinez-sola-2026",
+      "b": "f05-pu-contrato",
+      "type": "Declaración atribuida sobre intermediación",
+      "confidence": "documentado",
+      "note": "EFE refiere que Martínez Sola ratificó su escrito y su interpretación de la comisión del 1 %. Se conserva como declaración atribuida, no como prueba de que Zapatero recibiera fondos.",
+      "source": "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-8",
+      "a": "f05-pu-declaracion-martinez-sola-2026",
+      "b": "f05-pu-senado-2026",
+      "type": "Misma identidad, diferente comparecencia",
+      "confidence": "documentado",
+      "note": "EFE refiere que Martínez Sola ratificó su escrito y su interpretación de la comisión del 1 %. Se conserva como declaración atribuida, no como prueba de que Zapatero recibiera fondos.",
+      "source": "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-9",
+      "a": "f05-pu-declaracion-roselli-2026",
+      "b": "f05-pu-contrato",
+      "type": "Declaración atribuida sobre intermediación",
+      "confidence": "documentado",
+      "note": "RTVE refiere ratificación de pagos y atribuciones sobre la intermediación. No se ha examinado la declaración original, los contratos ni la trazabilidad bancaria.",
+      "source": "https://www.rtve.es/noticias/20260908/juez-interroga-exceo-plus-ultra-mediacion-zapatero-rescate/17216067.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit5-10",
+      "a": "f05-pu-comparecencias-noviembre-2026",
+      "b": "f05-pu-causa",
+      "type": "Comparecencias judiciales referidas",
+      "confidence": "documentado",
+      "note": "Laura Rodríguez defendió la realidad de los servicios de la empresa; Alba Rodríguez ejerció su derecho a no declarar. No se extrae inferencia adversa del silencio ni se atribuye a ambas la pieza de joyas.",
+      "source": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -8517,6 +9304,216 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Nota institucional sobre 25 formaciones: 14 carecían de sistema de prevención de riesgos penales. Dato agregado, no atribución al PSOE ni prueba de delitos en la pieza. No se ha consultado el informe íntegro.",
       "status": "verificado_fuente_institucional",
       "ref": "https://tcu.es/es/Comunicacion-y-Espacio-Divulgativo/Los-partidos-politicos-ingresaron-245-millones-de-euros-en-2020/"
+    },
+    {
+      "statement": "Leire Díez: contraste diferenciado de la pieza SEPI/Hirurok.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+    },
+    {
+      "statement": "Joseba Antxon Alonso: contraste diferenciado de la pieza SEPI/Hirurok.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+    },
+    {
+      "statement": "Santos Cerdán León: contraste diferenciado de la pieza SEPI/Hirurok.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+    },
+    {
+      "statement": "María Belén Gualda González: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza. Europa Press confirma María Belén; variante Beatriz en RTVE no constituye otra identidad.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+    },
+    {
+      "statement": "Vicente Fernández: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI, expresidente). Ya investigado antes de la ampliación. No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+    },
+    {
+      "statement": "José Vicente Berlanga Arona: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Enusa). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Rosario Arévalo Sandez: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Enusa). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Francisco Irazusta: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml"
+    },
+    {
+      "statement": "Carlos López de las Heras: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+    },
+    {
+      "statement": "Fernando Samper Rivas: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Forestalia). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Julián Mateos Aparicio: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (FASEE). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260629/pedraz-imputa-presidenta-sepi-veintena-personas-presuntos-amanos/17136133.shtml"
+    },
+    {
+      "statement": "José Ramón Sempere Vera: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Mercasa). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Miguel Ángel Figueroa Teva: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Roberto Pérez Águeda: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (proyectos Forestalia). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Eduardo Pérez Águeda: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (proyectos Forestalia). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Carmelo Aznárez Pellicer: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (actividad empresarial). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "María Teresa Castillo Pasalodos: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Isdefe). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Francisco Javier López Buciega: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Acciona, exdirectivo). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Juan Antonio Carrillo Donaire: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Consejo Consultivo de Andalucía, exmiembro). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Rosario Martín Manzanedo: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Félix Azcona Lacarra: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Miguel Ángel Santiago Mesa: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (SEPI). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "Jesús Pérez Rodríguez Urrutia: Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+    },
+    {
+      "statement": "José Luis Rodríguez Zapatero: Investigado desde mayo de 2026 según RTVE. Niega intervenir en el rescate. Las atribuciones de terceros no prueban recepción de dinero; no se ha localizado sentencia.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml"
+    },
+    {
+      "statement": "Julio Martínez Martínez: Declaración como investigado referida por RTVE el 21/07. Identidad distinta del expresidente de la aerolínea.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml"
+    },
+    {
+      "statement": "Julio Miguel Martínez Sola: Identidad completa confirmada por el Senado. Dimisión de julio y declaración de septiembre referidas por prensa. No confundir con Julio Martínez Martínez.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES"
+    },
+    {
+      "statement": "Roberto Roselli: Exconsejero delegado, dimisión de julio y declaración de septiembre referidas por RTVE. No hay fallo localizado.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml"
+    },
+    {
+      "statement": "Laura Rodríguez Espinosa: Comparecencia del 30/11, defendió la actividad real de la empresa. No se atribuye culpabilidad ni se incluye en la pieza de joyas.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml"
+    },
+    {
+      "statement": "Alba Rodríguez: Comparecencia del 30/11; ejerció su derecho a no declarar. No implica culpabilidad ni se incluye en la pieza de joyas.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml"
+    },
+    {
+      "statement": "Eugenio Domínguez: elDiario.es informa de su detención y de hipótesis policiales sobre operaciones privadas en marzo de 2026. No se ha leído atestado ni verificado situación procesal posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.eldiario.es/aragon/politica/guardia-civil-revela-supuesto-pago-5-2-millones-forestalia-excargo-transicion-ecologica-facilitar-proyectos_1_13053030.amp.html"
+    },
+    {
+      "statement": "Juan Bernardo Fuentes Curbelo: RTVE refiere apertura de juicio oral en pieza principal; Fiscalía pide ocho años, no pena impuesta.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+    },
+    {
+      "statement": "Taishet Fuentes: RTVE refiere apertura de juicio oral en pieza principal; petición fiscal de once años, no condena.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+    },
+    {
+      "statement": "Marco Antonio Navarro Tacoronte: EFE refiere condena de cuatro meses y quince días por cohecho continuado en primera pieza. RTVE refiere acusación en pieza principal. Firmeza no comprobada; no trasladar condena a segunda pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/"
+    },
+    {
+      "statement": "Francisco Espinosa Navas: EFE refiere condena de nueve meses con suspensión condicionada en primera pieza. RTVE refiere acusación principal. Sin comprobación de firmeza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/"
+    },
+    {
+      "statement": "Antonio Bautista: EFE refiere condena de nueve meses con suspensión condicionada en primera pieza. No se infiere su condición procesal en pieza principal.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/"
+    },
+    {
+      "statement": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/"
+    },
+    {
+      "statement": "La nota oficial acredita la comparecencia de Julio Miguel Martínez Sola como presidente y cofundador. Permite distinguirlo de Julio Martínez Martínez. No se ha consultado íntegramente el diario de sesiones.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES"
+    },
+    {
+      "statement": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml"
+    },
+    {
+      "statement": "El empresario ratificó ante el juez su relato sobre la mediación atribuida a Zapatero. No acredita por sí solo las gestiones concretas ni el destinatario final del dinero. Declaración original no consultada.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml"
+    },
+    {
+      "statement": "EFE refiere que Martínez Sola ratificó su escrito y su interpretación de la comisión del 1 %. Se conserva como declaración atribuida, no como prueba de que Zapatero recibiera fondos.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/"
+    },
+    {
+      "statement": "RTVE refiere ratificación de pagos y atribuciones sobre la intermediación. No se ha examinado la declaración original, los contratos ni la trazabilidad bancaria.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260908/juez-interroga-exceo-plus-ultra-mediacion-zapatero-rescate/17216067.shtml"
+    },
+    {
+      "statement": "Laura Rodríguez defendió la realidad de los servicios de la empresa; Alba Rodríguez ejerció su derecho a no declarar. No se extrae inferencia adversa del silencio ni se atribuye a ambas la pieza de joyas.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml"
     }
   ]
 };
