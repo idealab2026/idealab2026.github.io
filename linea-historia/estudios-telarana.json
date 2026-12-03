@@ -14530,6 +14530,202 @@
         ],
         "methodologicalLimits": "Nota institucional agregada, informe íntegro no leído."
       }
+    },
+    {
+      "id": "study-f05-fasee-fiscalizacion-2024",
+      "y": 2024,
+      "t": "El Tribunal de Cuentas publica conclusiones de fiscalización del FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La nota institucional concluye que los criterios de elegibilidad y financiación se aplicaron adecuadamente; también señala 355 días de tramitación media y deficiencias de imputación de costes generales. 30 operaciones por 3.256 millones. Fiscalización administrativa, no sentencia ni revisión de todas las conductas investigadas después. Informe íntegro no leído.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-09-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "27/09/2024 · Tribunal de Cuentas",
+          "url": "https://www.tcu.es/es/Comunicacion-y-Espacio-Divulgativo/El-Tribunal-de-Cuentas-concluye-que-la-SEPI-se-ajusto-a-la-normativa-en-la-tramitacion-del-apoyo-financiero-a-empresas-estrategicas-para-hacer-frente-a-los-efectos-del-COVID-19/"
+        },
+        "relatedTelarana": [
+          "f05-fasee-fiscalizacion-2024"
+        ],
+        "methodologicalLimits": "Nota institucional consultada, no informe o diario íntegro."
+      }
+    },
+    {
+      "id": "study-f05-pu-senado-2026",
+      "y": 2026,
+      "t": "Comparecencia del presidente de Plus Ultra en el Senado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La nota oficial acredita la comparecencia de Julio Miguel Martínez Sola como presidente y cofundador. Permite distinguirlo de Julio Martínez Martínez. No se ha consultado íntegramente el diario de sesiones.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-02-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "25/02/2026 · Senado",
+          "url": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_25_CINVDELORME&lang=es_ES"
+        },
+        "relatedTelarana": [
+          "f05-pu-senado-2026"
+        ],
+        "methodologicalLimits": "Nota institucional consultada, no informe o diario íntegro."
+      }
+    },
+    {
+      "id": "study-f05-pu-dimisiones-2026",
+      "y": 2026,
+      "t": "Dimisión del presidente y consejero delegado de Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "15/07/2026 · comunicado referido el 25/07",
+          "url": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml"
+        },
+        "relatedTelarana": [
+          "f05-pu-dimisiones-2026"
+        ],
+        "methodologicalLimits": "Actuación referida por prensa; original judicial no consultado. Declaraciones no equivalen a hechos probados."
+      }
+    },
+    {
+      "id": "study-f05-pu-martinez-declaracion-2026",
+      "y": 2026,
+      "t": "Declaración judicial de Julio Martínez Martínez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El empresario ratificó ante el juez su relato sobre la mediación atribuida a Zapatero. No acredita por sí solo las gestiones concretas ni el destinatario final del dinero. Declaración original no consultada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "21/07/2026 · RTVE",
+          "url": "https://www.rtve.es/noticias/20260721/empresario-amigo-zapatero-julio-martinez-declara-ante-juez-tras-implicarle-rescate-a-plus-ultra/17163635.shtml"
+        },
+        "relatedTelarana": [
+          "f05-pu-declaracion-julio-martinez-2026"
+        ],
+        "methodologicalLimits": "Actuación referida por prensa; original judicial no consultado. Declaraciones no equivalen a hechos probados."
+      }
+    },
+    {
+      "id": "study-f05-pu-martinez-sola-declaracion-2026",
+      "y": 2026,
+      "t": "Declaración judicial del expresidente de Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE refiere que Martínez Sola ratificó su escrito y su interpretación de la comisión del 1 %. Se conserva como declaración atribuida, no como prueba de que Zapatero recibiera fondos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-07",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "07/09/2026 · EFE",
+          "url": "https://efe.com/espana/2026-09-07/causa-plus-ultra-zapatero-declaracion-expresidente/"
+        },
+        "relatedTelarana": [
+          "f05-pu-declaracion-martinez-sola-2026"
+        ],
+        "methodologicalLimits": "Actuación referida por prensa; original judicial no consultado. Declaraciones no equivalen a hechos probados."
+      }
+    },
+    {
+      "id": "study-f05-pu-roselli-declaracion-2026",
+      "y": 2026,
+      "t": "Declaración judicial del exconsejero delegado de Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE refiere ratificación de pagos y atribuciones sobre la intermediación. No se ha examinado la declaración original, los contratos ni la trazabilidad bancaria.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "08/09/2026 · RTVE",
+          "url": "https://www.rtve.es/noticias/20260908/juez-interroga-exceo-plus-ultra-mediacion-zapatero-rescate/17216067.shtml"
+        },
+        "relatedTelarana": [
+          "f05-pu-declaracion-roselli-2026"
+        ],
+        "methodologicalLimits": "Actuación referida por prensa; original judicial no consultado. Declaraciones no equivalen a hechos probados."
+      }
+    },
+    {
+      "id": "study-f05-pu-comparecencias-noviembre-2026",
+      "y": 2026,
+      "t": "Comparecencias judiciales en el caso Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Laura Rodríguez defendió la realidad de los servicios de la empresa; Alba Rodríguez ejerció su derecho a no declarar. No se extrae inferencia adversa del silencio ni se atribuye a ambas la pieza de joyas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "30/11/2026 · RTVE",
+          "url": "https://www.rtve.es/noticias/20261130/hijas-zapatero-audiencia-nacional-caso-plus-ultra/17336623.shtml"
+        },
+        "relatedTelarana": [
+          "f05-pu-comparecencias-noviembre-2026"
+        ],
+        "methodologicalLimits": "Actuación referida por prensa; original judicial no consultado. Declaraciones no equivalen a hechos probados."
+      }
     }
   ]
 }
