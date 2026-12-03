@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -240,9 +240,226 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               "f05-sentencia-david-2026",
               "f05-apelaciones-david-2026"
             ]
+          },
+          {
+            "key": "moriano",
+            "name": "Elisa Moriano",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque A (creación inicial de plaza), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "nunez",
+            "name": "Cristina Núñez",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque A (creación inicial de plaza), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "gonzalez",
+            "name": "Félix González",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque A (creación inicial de plaza), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "cinta",
+            "name": "Juana Cinta",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque B (modificación del puesto), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "parejo",
+            "name": "Emilia Parejo",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque B (modificación del puesto), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "martos",
+            "name": "Francisco Martos",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque B (modificación del puesto), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "carrero",
+            "name": "Luis María Carrero",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque C (plaza de Carrero), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote. EFE informa además de una investigación contable separada abierta en noviembre; no determina responsabilidad.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+              "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david",
+              "f05-david-tcu-apertura-2026"
+            ]
+          },
+          {
+            "key": "cabezas",
+            "name": "Ricardo Cabezas",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque C (plaza de Carrero), autor. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "candalija",
+            "name": "Manuel Candalija",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelacion_individual_no_comprobada",
+            "note": "Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque C (plaza de Carrero), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+            "refs": [
+              "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en",
+              "https://www.infobae.com/espana/agencias/2026/07/14/las-condenas-de-la-audiencia-de-badajoz-a-los-once-procesados-y-los-tres-hechos-probados/?outputType=amp-type",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "abalos",
+            "name": "José Luis Ábalos Meco",
+            "caseOrders": [
+              4
+            ],
+            "status": "condena_TS_amparo_anunciado",
+            "note": "Sentencia del Supremo de 22/06/2026: 24 años y tres meses de prisión según RTVE. En octubre anunció recurso de amparo; no se ha comprobado su presentación ni resolución. No extrapolar a otras piezas.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml",
+              "https://www.rtve.es/noticias/20261015/abalos-recurrira-ante-tribunal-constitucional-por-condena-del-supremo-caso-mascarillas/17267946.shtml"
+            ],
+            "related": [
+              "f05-abalos",
+              "f05-koldo-nulidad",
+              "f05-koldo-ejecutoria"
+            ]
+          },
+          {
+            "key": "koldo",
+            "name": "Koldo García Izaguirre",
+            "caseOrders": [
+              4
+            ],
+            "status": "condena_TS_incidente_nulidad",
+            "note": "Condena del Supremo de 22/06/2026 a 19 años de prisión según RTVE; incidente de nulidad referido en julio. No se ha comprobado eventual amparo posterior. No extrapolar a otras piezas.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml",
+              "https://www.rtve.es/noticias/20260722/supremo-retira-cautelares-contra-victor-aldama-caso-mascarillas/17165271.shtml"
+            ],
+            "related": [
+              "f05-koldo-garcia",
+              "f05-koldo-nulidad",
+              "f05-koldo-ejecutoria"
+            ]
+          },
+          {
+            "key": "aldama",
+            "name": "Víctor de Aldama Delgado",
+            "caseOrders": [
+              4
+            ],
+            "status": "condena_TS_ejecucion_suspendida",
+            "note": "Condena de cuatro años y medio de prisión con suspensión condicionada de ejecución según RTVE; medidas cautelares levantadas en julio. Suspensión no equivale a absolución. No extrapolar a otras causas.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml",
+              "https://www.rtve.es/noticias/20260722/supremo-retira-cautelares-contra-victor-aldama-caso-mascarillas/17165271.shtml"
+            ],
+            "related": [
+              "f05-victor-aldama",
+              "f05-koldo-ejecutoria"
+            ]
           }
         ],
-        "partialPersonReviews": 6,
+        "partialPersonReviews": 18,
         "fullyReviewedPersonRecords": 0
       }
     }
@@ -3825,6 +4042,26 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Copia de 39 páginas del auto de 11/04/2026, procedimiento de jurado 1146/2024. Se comprobaron encabezamiento y parte dispositiva (páginas 38–39): continúa el procedimiento contra tres investigados y se sobresee intrusismo profesional. La resolución es anterior a las decisiones de julio y septiembre; no acredita culpabilidad. CSV no autenticado."
         }
       ]
+    },
+    {
+      "id": "f05-david-tcu-apertura-2026",
+      "name": "Tribunal de Cuentas · actuaciones sobre salarios en Diputación de Badajoz",
+      "kind": "Documento",
+      "subtitle": "18/11/2026 · decisión referida por EFE",
+      "note": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
+      "source": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · auditoría individual · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado."
+        }
+      ]
     }
   ],
   "edges": [
@@ -6167,6 +6404,42 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-david-tcu-tcu",
+      "a": "f05-david-tcu-apertura-2026",
+      "b": "f05-tribunal-cuentas",
+      "type": "Órgano de fiscalización y enjuiciamiento contable",
+      "confidence": "documentado",
+      "note": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
+      "source": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-david-tcu-causa",
+      "a": "f05-david-tcu-apertura-2026",
+      "b": "f05-causa-david",
+      "type": "Actuación contable diferenciada",
+      "confidence": "documentado",
+      "note": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
+      "source": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-david-tcu-sentencia",
+      "a": "f05-david-tcu-apertura-2026",
+      "b": "f05-sentencia-david-2026",
+      "type": "Antecedente penal no firme",
+      "confidence": "documentado",
+      "note": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
+      "source": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -7164,6 +7437,71 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Auto de abril: parte dispositiva revisada, sobreseimiento de intrusismo; copia sin autenticación",
       "status": "copia_judicial_consultada_no_autenticada",
       "ref": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf"
+    },
+    {
+      "statement": "Elisa Moriano: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque A (creación inicial de plaza), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Cristina Núñez: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque A (creación inicial de plaza), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Félix González: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque A (creación inicial de plaza), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Juana Cinta: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque B (modificación del puesto), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Emilia Parejo: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque B (modificación del puesto), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Francisco Martos: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque B (modificación del puesto), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Luis María Carrero: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque C (plaza de Carrero), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote. EFE informa además de una investigación contable separada abierta en noviembre; no determina responsabilidad.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Ricardo Cabezas: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque C (plaza de Carrero), autor. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "Manuel Candalija: Según Canal Extremadura y EFE, sentencia de 14/07/2026: nueve años de inhabilitación por prevaricación administrativa, bloque C (plaza de Carrero), cooperación necesaria. Absolución de los demás delitos. Sentencia no firme; Fiscalía recurrió. No se ha comprobado el recurso individual ni leído el fallo original en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.canalextremadura.es/noticias/provinciadebadajoz/condenados-once-responsables-por-la-contratacion-de-david-sanchez-en"
+    },
+    {
+      "statement": "José Luis Ábalos Meco: Sentencia del Supremo de 22/06/2026: 24 años y tres meses de prisión según RTVE. En octubre anunció recurso de amparo; no se ha comprobado su presentación ni resolución. No extrapolar a otras piezas.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml"
+    },
+    {
+      "statement": "Koldo García Izaguirre: Condena del Supremo de 22/06/2026 a 19 años de prisión según RTVE; incidente de nulidad referido en julio. No se ha comprobado eventual amparo posterior. No extrapolar a otras piezas.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml"
+    },
+    {
+      "statement": "Víctor de Aldama Delgado: Condena de cuatro años y medio de prisión con suspensión condicionada de ejecución según RTVE; medidas cautelares levantadas en julio. Suspensión no equivale a absolución. No extrapolar a otras causas.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260622/sentencia-supremo-caso-mascarillas-abalos-koldo/17108722.shtml"
+    },
+    {
+      "statement": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/"
     }
   ]
 };
