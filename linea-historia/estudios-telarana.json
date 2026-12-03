@@ -13905,6 +13905,260 @@
         ],
         "methodologicalLimits": "Se documenta la comunicación de la diligencia o hipótesis policial, no su conclusión penal. No se han consultado autos, informes o extractos bancarios originales."
       }
+    },
+    {
+      "id": "study-f05-ceuta-rd706-2026",
+      "y": 2026,
+      "t": "Modificación del dispositivo de seguridad nacional en Ceuta",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Real Decreto 706/2026 modifica los recursos materiales previstos en el Real Decreto 681/2026 para adaptar la respuesta institucional y la atención humanitaria.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE-A-2026-18430",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18430"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-rd706",
+          "f05-ceuta-rd681"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-ceuta-competencia-2026",
+      "y": 2026,
+      "t": "La Audiencia Nacional asume la investigación de la crisis de Ceuta",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la decisión de asumir competencia para investigar posibles delitos contra la integridad territorial y otras responsabilidades, sin prejuzgar su resultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-07",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260907/audiencia-nacional-investigara-entrada-masiva-ceuta-ser-ataque-grave-contra-integridad-territorial/17215105.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-causa"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-ceuta-remision-2026",
+      "y": 2026,
+      "t": "Comunicación de remisión de diligencias de Ceuta a la Audiencia Nacional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó del acuerdo de inhibición del juzgado de instrucción de Ceuta y del traslado de las actuaciones relativas a la conducta del delegado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-09-15/ceuta-delegado-gobierno-audiencia-nacional/"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-remision"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-ceuta-citacion-2026",
+      "y": 2026,
+      "t": "Comunicación de citación del exdelegado del Gobierno en Ceuta",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la citación como investigado y de diligencias sobre los avisos de que disponían las autoridades. No se considera acreditado delito por esta actuación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261112/jueza-imputa-exdelegado-del-gobierno-ceuta-por-entrada-masiva-migrantes/17310433.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-citacion-triano"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-ceuta-declaracion-2026",
+      "y": 2026,
+      "t": "Declaración judicial del exdelegado del Gobierno en Ceuta",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la comparecencia del exdelegado como investigado y recogió su versión de la información recibida antes de los hechos de julio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261201/exdelegado-gobierno-ceuta-causa-entrada-masiva/17338651.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-declaracion-triano"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-ceuta-peticion-2026",
+      "y": 2026,
+      "t": "Fiscalía solicita citar a la secretaria de Estado de Seguridad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la petición de Fiscalía de ampliar las diligencias personales a la secretaria de Estado, sin que la petición constituya una conclusión penal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261202/fiscalia-citar-investigada-secretaria-estado-seguridad-crisis-ceuta/17341270.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-peticion-fiscal"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-ceuta-calvo-2026",
+      "y": 2026,
+      "t": "Comunicación de citación judicial de la secretaria de Estado de Seguridad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El País informó de la decisión de citar a Aina Calvo para el 9 de diciembre en calidad de investigada. No se registra la comparecencia futura como realizada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "El País",
+          "url": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html"
+        },
+        "relatedTelarana": [
+          "f05-ceuta-citacion-calvo"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-correos-revocacion-2026",
+      "y": 2026,
+      "t": "Revocación de inadmisión de querella por contratación de Correos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Servimedia informó de la resolución de la Audiencia Provincial de Madrid que revocó la inadmisión inicial y ordenó comprobar los indicios mediante investigación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Servimedia",
+          "url": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855"
+        },
+        "relatedTelarana": [
+          "f05-correos-revocacion"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
+    },
+    {
+      "id": "study-f05-correos-apertura-2026",
+      "y": 2026,
+      "t": "Auto de admisión de querella por contratación de Correos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó el 25 de noviembre del auto de 16 de noviembre y de las citaciones de los investigados para el 9 de diciembre. No se ha leído la resolución original.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/"
+        },
+        "relatedTelarana": [
+          "f05-correos-auto",
+          "f05-leire-correos"
+        ],
+        "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
+      }
     }
   ]
 }

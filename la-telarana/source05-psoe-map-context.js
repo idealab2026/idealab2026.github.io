@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "inventario_historico_contraste_parcial_completo_reconciliacion_actual_pendiente",
+    "reviewStage": "diecinueve_etiquetas_contraste_parcial_directorio_pendiente",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 17,
+      "caseCountWithPartialIndependentReview": 19,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -78,12 +78,45 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         "study-f01-zapatero-declaracion-2026",
         "study-f01-zapatero-prorroga-investigacion-2026",
         "study-f05-sepi-teruel-2026",
-        "study-f05-sepi-forestalia-2026"
+        "study-f05-sepi-forestalia-2026",
+        "study-v2-ceuta-crisis-2026",
+        "study-v2-ceuta-seguridad-nacional-2026"
       ],
       "historicalIndexPartialReviewComplete": true,
       "inventoryRecheckedAt": "2026-12-03",
       "historicalIndexPartialReviewRatio": 1,
-      "latestInventoryReconciliationPending": true
+      "latestInventoryReconciliationPending": false,
+      "currentCaseLabelInventory": {
+        "url": "https://latramapsoe.es/",
+        "asOf": "2026-12-03",
+        "count": 19,
+        "labels": [
+          "Fiscal General del Estado",
+          "Begoña Gómez",
+          "David Sánchez",
+          "Koldo — mascarillas",
+          "Koldo — obra pública",
+          "Financiación del PSOE",
+          "Hidrocarburos",
+          "Leire / cloacas",
+          "SEPI / Hirurok",
+          "Plus Ultra",
+          "Forestalia / Perserte",
+          "Mediador",
+          "Air Europa / SEPI",
+          "Alfonso Carlos Moscoso",
+          "Pieza de joyas",
+          "Pieza de contrato Red.es",
+          "Pieza de pagos a las cloacas",
+          "Caso Ceuta · entrada masiva de migrantes",
+          "Caso Correos"
+        ],
+        "complete": true,
+        "basis": "Versión indexada con las 19 tarjetas numeradas; etiquetas normalizadas, no denominaciones judiciales oficiales.",
+        "personDirectoryComplete": false,
+        "caseDetailComplete": false
+      },
+      "currentCaseLabelPartialReviewRatio": 1
     }
   },
   "nodes": [
@@ -3424,6 +3457,226 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Cadena SER informa de que el partido presentó relación de abogados y despachos, encargos e importes en respuesta al requerimiento. Los documentos se incorporaron a una pieza reservada; no se han leído ni se declara su validez."
         }
       ]
+    },
+    {
+      "id": "f05-ceuta-causa",
+      "name": "Investigación judicial de la crisis fronteriza de Ceuta de julio de 2026",
+      "kind": "Procedimiento",
+      "subtitle": "Competencia asumida el 07/09/2026",
+      "note": "RTVE informa de la asunción de competencia por la Audiencia Nacional para investigar posibles delitos contra la integridad territorial y otras responsabilidades. No se ha leído el auto original ni se identifica la causa necesariamente con corrupción económica.",
+      "source": "https://www.rtve.es/noticias/20260907/audiencia-nacional-investigara-entrada-masiva-ceuta-ser-ataque-grave-contra-integridad-territorial/17215105.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260907/audiencia-nacional-investigara-entrada-masiva-ceuta-ser-ataque-grave-contra-integridad-territorial/17215105.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la asunción de competencia por la Audiencia Nacional para investigar posibles delitos contra la integridad territorial y otras responsabilidades. No se ha leído el auto original ni se identifica la causa necesariamente con corrupción económica."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-rd681",
+      "name": "Real Decreto 681/2026 · situación de interés para la seguridad nacional",
+      "kind": "Norma",
+      "subtitle": "25/08/2026 · BOE-A-2026-18149",
+      "note": "El BOE acredita la declaración de situación de interés para la seguridad nacional tras las entradas de los días 30 y 31 de julio. La norma es una respuesta institucional y no atribuye por sí misma responsabilidad penal.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18149",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18149",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El BOE acredita la declaración de situación de interés para la seguridad nacional tras las entradas de los días 30 y 31 de julio. La norma es una respuesta institucional y no atribuye por sí misma responsabilidad penal."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-rd706",
+      "name": "Real Decreto 706/2026 · modificación de medidas en Ceuta",
+      "kind": "Norma",
+      "subtitle": "01/09/2026 · BOE-A-2026-18430",
+      "note": "El BOE modifica los recursos materiales destinados a afrontar la crisis y la atención humanitaria. No se interpreta esta modificación como reconocimiento de un delito ni como prueba sobre decisiones previas.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18430",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18430",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El BOE modifica los recursos materiales destinados a afrontar la crisis y la atención humanitaria. No se interpreta esta modificación como reconocimiento de un delito ni como prueba sobre decisiones previas."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-remision",
+      "name": "Remisión de las diligencias de Ceuta a la Audiencia Nacional",
+      "kind": "Actuación procesal referida",
+      "subtitle": "Comunicada 15/09/2026",
+      "note": "EFE informa de la inhibición del Juzgado de Instrucción 6 de Ceuta y la remisión de actuaciones sobre el delegado. No se ha leído el auto original ni se atribuye culpabilidad por este traslado.",
+      "source": "https://efe.com/espana/2026-09-15/ceuta-delegado-gobierno-audiencia-nacional/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-15/ceuta-delegado-gobierno-audiencia-nacional/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la inhibición del Juzgado de Instrucción 6 de Ceuta y la remisión de actuaciones sobre el delegado. No se ha leído el auto original ni se atribuye culpabilidad por este traslado."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-citacion-triano",
+      "name": "Citación del exdelegado del Gobierno como investigado",
+      "kind": "Actuación procesal referida",
+      "subtitle": "12/11/2026 · declaración inicialmente prevista para el 18/11",
+      "note": "RTVE informa de la citación de Miguel Ángel Pérez Triano y de diligencias para esclarecer la información disponible antes y durante la crisis. La citación no equivale a condena; la comparecencia se aplazó.",
+      "source": "https://www.rtve.es/noticias/20261112/jueza-imputa-exdelegado-del-gobierno-ceuta-por-entrada-masiva-migrantes/17310433.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261112/jueza-imputa-exdelegado-del-gobierno-ceuta-por-entrada-masiva-migrantes/17310433.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la citación de Miguel Ángel Pérez Triano y de diligencias para esclarecer la información disponible antes y durante la crisis. La citación no equivale a condena; la comparecencia se aplazó."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-declaracion-triano",
+      "name": "Declaración judicial de Pérez Triano",
+      "kind": "Actuación procesal referida",
+      "subtitle": "01/12/2026",
+      "note": "RTVE recoge la comparecencia y la versión del exdelegado sobre la ausencia de aviso específico del CNI acerca de una entrada de magnitud excepcional. Es un testimonio atribuido, no una constatación independiente de su veracidad.",
+      "source": "https://www.rtve.es/noticias/20261201/exdelegado-gobierno-ceuta-causa-entrada-masiva/17338651.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261201/exdelegado-gobierno-ceuta-causa-entrada-masiva/17338651.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE recoge la comparecencia y la versión del exdelegado sobre la ausencia de aviso específico del CNI acerca de una entrada de magnitud excepcional. Es un testimonio atribuido, no una constatación independiente de su veracidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-peticion-fiscal",
+      "name": "Petición fiscal de citar a la secretaria de Estado de Seguridad",
+      "kind": "Actuación procesal referida",
+      "subtitle": "02/12/2026",
+      "note": "RTVE informa de que Fiscalía pidió citar a Aina Calvo como investigada tras las declaraciones del exdelegado. Una solicitud fiscal no equivale a una condena ni a decisión judicial hasta que esta se adopte.",
+      "source": "https://www.rtve.es/noticias/20261202/fiscalia-citar-investigada-secretaria-estado-seguridad-crisis-ceuta/17341270.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261202/fiscalia-citar-investigada-secretaria-estado-seguridad-crisis-ceuta/17341270.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de que Fiscalía pidió citar a Aina Calvo como investigada tras las declaraciones del exdelegado. Una solicitud fiscal no equivale a una condena ni a decisión judicial hasta que esta se adopte."
+        }
+      ]
+    },
+    {
+      "id": "f05-ceuta-citacion-calvo",
+      "name": "Citación judicial de la secretaria de Estado de Seguridad",
+      "kind": "Actuación procesal referida",
+      "subtitle": "Comunicada 03/12/2026 · comparecencia prevista 09/12",
+      "note": "El País informa de la citación de Aina Calvo como investigada para esclarecer información, decisiones y coordinación antes de la crisis. La declaración aún no se ha celebrado; no se ha leído el auto original.",
+      "source": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El País informa de la citación de Aina Calvo como investigada para esclarecer información, decisiones y coordinación antes de la crisis. La declaración aún no se ha celebrado; no se ha leído el auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-correos-revocacion",
+      "name": "Revocación de la inadmisión de querella sobre Correos",
+      "kind": "Actuación procesal referida",
+      "subtitle": "14/10/2026",
+      "note": "Servimedia informa de que la Sección Tercera de la Audiencia Provincial de Madrid anuló la inadmisión inicial y ordenó investigar los hechos. No se ha leído la resolución original ni se dan por acreditadas las irregularidades.",
+      "source": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Servimedia informa de que la Sección Tercera de la Audiencia Provincial de Madrid anuló la inadmisión inicial y ordenó investigar los hechos. No se ha leído la resolución original ni se dan por acreditadas las irregularidades."
+        }
+      ]
+    },
+    {
+      "id": "f05-correos-auto",
+      "name": "Auto de admisión de querella sobre contratación de Correos",
+      "kind": "Actuación procesal referida",
+      "subtitle": "16/11/2026 · comunicado 25/11",
+      "note": "EFE informa de la admisión de la querella contra Leire Díez y Juan Manuel Serrano y de su citación para el 9 de diciembre. No se ha leído el auto original ni ha tenido lugar la comparecencia.",
+      "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la admisión de la querella contra Leire Díez y Juan Manuel Serrano y de su citación para el 9 de diciembre. No se ha leído el auto original ni ha tenido lugar la comparecencia."
+        }
+      ]
+    },
+    {
+      "id": "f05-correos-documentos",
+      "name": "Diligencias de obtención de contratos y correos electrónicos",
+      "kind": "Actuación procesal referida",
+      "subtitle": "Comunicadas 25/11/2026",
+      "note": "Servimedia refiere requerimientos de documentación a la empresa pública para esclarecer las alegaciones de irregularidades contractuales. No se han leído los contratos solicitados ni se acredita un perjuicio económico.",
+      "source": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Servimedia refiere requerimientos de documentación a la empresa pública para esclarecer las alegaciones de irregularidades contractuales. No se han leído los contratos solicitados ni se acredita un perjuicio económico."
+        }
+      ]
     }
   ],
   "edges": [
@@ -5586,6 +5839,162 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-portal",
+      "a": "f05-ceuta-causa",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "No se identifica necesariamente con corrupción económica.",
+      "source": "https://www.rtve.es/noticias/20260907/audiencia-nacional-investigara-entrada-masiva-ceuta-ser-ataque-grave-contra-integridad-territorial/17215105.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-rd-context",
+      "a": "f05-ceuta-rd681",
+      "b": "f05-ceuta-causa",
+      "type": "Contexto normativo de la crisis",
+      "confidence": "documentado",
+      "note": "No atribuye responsabilidad penal.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18149",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-rd-mod",
+      "a": "f05-ceuta-rd706",
+      "b": "f05-ceuta-rd681",
+      "type": "Modificación normativa",
+      "confidence": "documentado",
+      "note": "Fuente oficial; no constituye prueba de delito.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18430",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-rem-causa",
+      "a": "f05-ceuta-remision",
+      "b": "f05-ceuta-causa",
+      "type": "Remisión de actuaciones",
+      "confidence": "documentado",
+      "note": "No acredita responsabilidad.",
+      "source": "https://efe.com/espana/2026-09-15/ceuta-delegado-gobierno-audiencia-nacional/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-tri-causa",
+      "a": "f05-ceuta-citacion-triano",
+      "b": "f05-ceuta-causa",
+      "type": "Citación como investigado",
+      "confidence": "documentado",
+      "note": "No equivale a condena.",
+      "source": "https://www.rtve.es/noticias/20261112/jueza-imputa-exdelegado-del-gobierno-ceuta-por-entrada-masiva-migrantes/17310433.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-decl-tri",
+      "a": "f05-ceuta-declaracion-triano",
+      "b": "f05-ceuta-citacion-triano",
+      "type": "Comparecencia posterior",
+      "confidence": "documentado",
+      "note": "No se ha comprobado independientemente el contenido declarado.",
+      "source": "https://www.rtve.es/noticias/20261201/exdelegado-gobierno-ceuta-causa-entrada-masiva/17338651.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-fisc-decl",
+      "a": "f05-ceuta-peticion-fiscal",
+      "b": "f05-ceuta-declaracion-triano",
+      "type": "Petición posterior al interrogatorio",
+      "confidence": "documentado",
+      "note": "No equivale a imputación judicial por sí misma.",
+      "source": "https://www.rtve.es/noticias/20261202/fiscalia-citar-investigada-secretaria-estado-seguridad-crisis-ceuta/17341270.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-calvo-fisc",
+      "a": "f05-ceuta-citacion-calvo",
+      "b": "f05-ceuta-peticion-fiscal",
+      "type": "Citación judicial comunicada",
+      "confidence": "documentado",
+      "note": "No equivale a condena; declaración futura.",
+      "source": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ceuta-calvo-causa",
+      "a": "f05-ceuta-citacion-calvo",
+      "b": "f05-ceuta-causa",
+      "type": "Ampliación de diligencias personales",
+      "confidence": "documentado",
+      "note": "No atribuye culpabilidad.",
+      "source": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-correos-portal",
+      "a": "f05-leire-correos",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "No se confunde con procedimiento de Leire en Audiencia Nacional.",
+      "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-correos-rev-auto",
+      "a": "f05-correos-revocacion",
+      "b": "f05-correos-auto",
+      "type": "Revocación y apertura posterior",
+      "confidence": "documentado",
+      "note": "No supone validación de los hechos de la querella.",
+      "source": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-correos-auto-causa",
+      "a": "f05-correos-auto",
+      "b": "f05-leire-correos",
+      "type": "Admisión de querella",
+      "confidence": "documentado",
+      "note": "No consta sentencia.",
+      "source": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-correos-doc-causa",
+      "a": "f05-correos-documentos",
+      "b": "f05-leire-correos",
+      "type": "Obtención de documentación",
+      "confidence": "documentado",
+      "note": "No se ha consultado documentación requerida.",
+      "source": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -6477,6 +6886,76 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     {
       "statement": "El portal declara 19 causas; el índice histórico contiene 17. No se han recuperado todas las tarjetas actuales",
       "status": "discrepancia_de_inventario_documentada",
+      "ref": "https://latramapsoe.es/"
+    },
+    {
+      "statement": "Investigación judicial de la crisis fronteriza de Ceuta de julio de 2026",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260907/audiencia-nacional-investigara-entrada-masiva-ceuta-ser-ataque-grave-contra-integridad-territorial/17215105.shtml"
+    },
+    {
+      "statement": "Real Decreto 681/2026 · situación de interés para la seguridad nacional",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18149"
+    },
+    {
+      "statement": "Real Decreto 706/2026 · modificación de medidas en Ceuta",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-18430"
+    },
+    {
+      "statement": "Remisión de las diligencias de Ceuta a la Audiencia Nacional",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-09-15/ceuta-delegado-gobierno-audiencia-nacional/"
+    },
+    {
+      "statement": "Citación del exdelegado del Gobierno como investigado",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20261112/jueza-imputa-exdelegado-del-gobierno-ceuta-por-entrada-masiva-migrantes/17310433.shtml"
+    },
+    {
+      "statement": "Declaración judicial de Pérez Triano",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20261201/exdelegado-gobierno-ceuta-causa-entrada-masiva/17338651.shtml"
+    },
+    {
+      "statement": "Petición fiscal de citar a la secretaria de Estado de Seguridad",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20261202/fiscalia-citar-investigada-secretaria-estado-seguridad-crisis-ceuta/17341270.shtml"
+    },
+    {
+      "statement": "Citación judicial de la secretaria de Estado de Seguridad",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html"
+    },
+    {
+      "statement": "Revocación de la inadmisión de querella sobre Correos",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855"
+    },
+    {
+      "statement": "Auto de admisión de querella sobre contratación de Correos",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-11-25/leire-diez-correos-querella-vox/"
+    },
+    {
+      "statement": "Diligencias de obtención de contratos y correos electrónicos",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.servimedia.es/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855"
+    },
+    {
+      "statement": "19 etiquetas de causa identificadas en versión indexada del portal, no 19 expedientes revisados",
+      "status": "inventario_editorial_reconciliado",
+      "ref": "https://latramapsoe.es/"
+    },
+    {
+      "statement": "El portal atribuye revelación de secretos a Moscoso; la prensa sobre apertura de causa refiere prevaricación. Mantener discrepancia, no incorporar el delito no contrastado.",
+      "status": "discrepancia_editorial",
+      "ref": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html"
+    },
+    {
+      "statement": "La cifra de personas del portal es inconsistente (97/131); la tarjeta de Ceuta no refleja la citación comunicada el 03/12",
+      "status": "discrepancia_editorial",
       "ref": "https://latramapsoe.es/"
     }
   ]
