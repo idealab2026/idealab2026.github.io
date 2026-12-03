@@ -14218,6 +14218,122 @@
         ],
         "methodologicalLimits": "Fecha de comunicación periodística; auto no consultado. Apertura no equivale a declaración de responsabilidad."
       }
+    },
+    {
+      "id": "study-f05-obras-igae-2026",
+      "y": 2026,
+      "t": "Publicación de información sobre el informe IGAE de adjudicaciones de obra pública",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informa que la IGAE examinó once contratos y comunicó incrementos presupuestarios del 20 % en algunas obras. Informe original no consultado; no cuantifica un perjuicio judicialmente probado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-03-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "11/03/2026 · información de EFE",
+          "url": "https://efe.com/espana/2026-03-11/caso-koldo-obras-adif-acciona/"
+        },
+        "relatedTelarana": [
+          "f05-obras-igae-2026",
+          "f05-koldo-obras"
+        ],
+        "methodologicalLimits": "Fecha de publicación o diligencia comunicada. No acredita culpabilidad. Original judicial no consultado."
+      }
+    },
+    {
+      "id": "study-f05-belate-comptos-2026",
+      "y": 2026,
+      "t": "Publicación de la fiscalización de cuentas de Navarra de 2024",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Resumen institucional: ocho certificaciones de obra por 5,5 millones en 2024 y propuesta de modificación por 8,5 millones paralizada por reparo suspensivo. No equiparar importe propuesto con importe pagado, ni con los 7,5 millones cuestionados por el auditor en prensa. Informe íntegro no leído.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-03-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "17/03/2026 · Cámara de Comptos",
+          "url": "https://camaradecomptos.navarra.es/es/actividad/informes/cuentas-generales-de-navarra-2024"
+        },
+        "relatedTelarana": [
+          "f05-belate-comptos-2024",
+          "f05-koldo-obras"
+        ],
+        "methodologicalLimits": "Fecha de publicación o diligencia comunicada. No acredita culpabilidad. Original judicial no consultado."
+      }
+    },
+    {
+      "id": "study-f05-belate-ampliacion-2026",
+      "y": 2026,
+      "t": "Comunicación publicada sobre ampliación de la investigación de Belate",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "27/07/2026 · Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html"
+        },
+        "relatedTelarana": [
+          "f05-belate-ampliacion-2026",
+          "f05-koldo-obras"
+        ],
+        "methodologicalLimits": "Fecha de publicación o diligencia comunicada. No acredita culpabilidad. Original judicial no consultado."
+      }
+    },
+    {
+      "id": "study-f05-obras-diligencias-2026",
+      "y": 2026,
+      "t": "Diligencias en una nueva pieza separada del caso Koldo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE y RTVE informan de una nueva pieza declarada secreta y diligencias el 05/11, con seis detenciones seguidas de libertad. Difieren sobre el día concreto de apertura; no se fija sin auto. No se crean fichas nominales de detenidos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "05/11/2026 · EFE y RTVE",
+          "url": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/"
+        },
+        "relatedTelarana": [
+          "f05-obras-pieza-secreta-2026",
+          "f05-koldo-obras"
+        ],
+        "methodologicalLimits": "Fecha de publicación o diligencia comunicada. No acredita culpabilidad. Original judicial no consultado."
+      }
     }
   ]
 }
