@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "inventario_dinamico_incompleto_primer_expediente_actualizado",
+    "reviewStage": "inventario_historico_secundario_17_version_reciente_19_dos_causas_parcialmente_contrastadas",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,36 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 1,
+      "caseCountWithPartialIndependentReview": 2,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 es el recuento declarado en la versión HTML accesible, no un inventario actual íntegro. El contenido dinámico no se recuperó. 1/17 solo indica expedientes con contraste parcial sobre ese recuento provisional; no es porcentaje global de texto analizado."
+      "limitations": "17 es el recuento declarado en la versión HTML antigua accesible y coincide con un índice secundario. Una versión indexada más reciente anuncia 19, sin acceso íntegro a su contenido. Dos causas con contraste parcial; no se han inspeccionado expedientes íntegros. No calcular cobertura textual global.",
+      "latestIndexedDeclaredCaseCount": 19,
+      "secondaryHistoricalIndex": {
+        "url": "https://www.dondevantusimpuestos.com/archivo/",
+        "count": 17,
+        "labels": [
+          "Fiscal General del Estado",
+          "Begoña Gómez",
+          "David Sánchez",
+          "Koldo — mascarillas",
+          "Koldo — obra pública",
+          "Financiación del PSOE",
+          "Hidrocarburos",
+          "Leire / cloacas",
+          "SEPI / Hirurok",
+          "Plus Ultra",
+          "Forestalia / Perserte",
+          "Mediador",
+          "Air Europa / SEPI",
+          "Alfonso Carlos Moscoso",
+          "Pieza de joyas",
+          "Pieza de contrato Red.es",
+          "Pieza de pagos a las cloacas"
+        ],
+        "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
+      }
     }
   },
   "nodes": [
@@ -299,6 +324,102 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "La Fiscalía presentó un recurso de amparo para solicitar la anulación de la sentencia, según RTVE de 10 de abril de 2026. La actuación procesal no prueba las demás imputaciones agrupadas por el portal partidista."
         }
       ]
+    },
+    {
+      "id": "f05-causa-begona",
+      "name": "Caso Begoña Gómez",
+      "kind": "Procedimiento",
+      "subtitle": "Juzgado de Instrucción 41 de Madrid · juicio oral pendiente",
+      "note": "EFE informa de la apertura del juicio oral con jurado contra Begoña Gómez por presuntos delitos de tráfico de influencias y malversación y contra Cristina Álvarez por malversación. Ambas tienen derecho a la presunción de inocencia. La Fiscalía solicita absolución; no consta sentencia en las fuentes consultadas.",
+      "source": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la apertura del juicio oral con jurado contra Begoña Gómez por presuntos delitos de tráfico de influencias y malversación y contra Cristina Álvarez por malversación. Ambas tienen derecho a la presunción de inocencia. La Fiscalía solicita absolución; no consta sentencia en las fuentes consultadas."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Fiscalía solicita absolución de ambas acusadas."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-begona-gomez-ve-sinsentido-pidan-quitarle-pasaporte-dimision-sanchez-destaca-arraigo-madrid-20261201204838.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El 1 de diciembre Europa Press informa de la oposición de la defensa a una nueva petición de retirada del pasaporte. No consta concesión judicial de esa petición."
+        }
+      ]
+    },
+    {
+      "id": "f05-audiencia-madrid-julio",
+      "name": "Resolución de la Audiencia de Madrid · julio de 2026",
+      "kind": "Documento",
+      "subtitle": "16 de julio de 2026 · información de RTVE",
+      "note": "RTVE informa de la confirmación de la vía del jurado y la retirada de medidas cautelares personales. La resolución también limita el alcance de las acusaciones. No se ha inspeccionado el texto íntegro del auto original.",
+      "source": "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la confirmación de la vía del jurado y la retirada de medidas cautelares personales. La resolución también limita el alcance de las acusaciones. No se ha inspeccionado el texto íntegro del auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-auto-juicio-begona",
+      "name": "Apertura de juicio oral · caso Begoña Gómez",
+      "kind": "Documento",
+      "subtitle": "21 de septiembre de 2026 · información de EFE",
+      "note": "EFE informa de la decisión de abrir juicio oral con jurado popular y de las peticiones de pena de las acusaciones populares, 13 años para Gómez y seis para Álvarez. Son peticiones de parte, no condenas. No se ha inspeccionado el auto original.",
+      "source": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la decisión de abrir juicio oral con jurado popular y de las peticiones de pena de las acusaciones populares, 13 años para Gómez y seis para Álvarez. Son peticiones de parte, no condenas. No se ha inspeccionado el auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-fiscalia-absolucion-begona",
+      "name": "Petición de absolución de Fiscalía · caso Begoña Gómez",
+      "kind": "Actuación procesal",
+      "subtitle": "7 de octubre de 2026 · información de RTVE",
+      "note": "RTVE informa de las conclusiones de Fiscalía solicitando la absolución de ambas acusadas al considerar que los hechos no constituyen infracción penal. No es una sentencia ni determina anticipadamente el resultado del juicio.",
+      "source": "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de las conclusiones de Fiscalía solicitando la absolución de ambas acusadas al considerar que los hechos no constituyen infracción penal. No es una sentencia ni determina anticipadamente el resultado del juicio."
+        }
+      ]
     }
   ],
   "edges": [
@@ -409,6 +530,54 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-portal-begona",
+      "a": "f05-portal",
+      "b": "f05-causa-begona",
+      "type": "Procedimiento incluido en el índice editorial",
+      "confidence": "documentado",
+      "note": "El índice secundario identifica esta causa en el portal; no acredita el conjunto de imputaciones.",
+      "source": "https://www.dondevantusimpuestos.com/archivo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-begona-audiencia",
+      "a": "f05-causa-begona",
+      "b": "f05-audiencia-madrid-julio",
+      "type": "Resolución sobre jurado y cautelares",
+      "confidence": "documentado",
+      "note": "RTVE informa de la resolución de julio; no se ha cotejado íntegramente el auto.",
+      "source": "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-begona-juicio",
+      "a": "f05-causa-begona",
+      "b": "f05-auto-juicio-begona",
+      "type": "Apertura de juicio oral",
+      "confidence": "documentado",
+      "note": "EFE documenta la apertura de juicio; no constituye una declaración de culpabilidad.",
+      "source": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-begona-absolucion",
+      "a": "f05-causa-begona",
+      "b": "f05-fiscalia-absolucion-begona",
+      "type": "Petición de absolución",
+      "confidence": "documentado",
+      "note": "RTVE informa de la petición de Fiscalía; no es una resolución del tribunal.",
+      "source": "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -476,6 +645,36 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "No se localizó resolución de admisión posterior; prensa del 01/12/2026 la sitúa pendiente",
       "status": "estado_reportado_no_certificacion_judicial",
       "ref": "https://www.elconfidencialdigital.com/judicial/fiscales/constitucional-mantiene-7-progresistas-encara-amparo-garcia-ortiz/202612011307531507353.amp.html"
+    },
+    {
+      "statement": "El índice secundario histórico enumera 17 causas",
+      "status": "dato_editorial_indice_secundario_no_verifica_acusaciones",
+      "ref": "https://www.dondevantusimpuestos.com/archivo/"
+    },
+    {
+      "statement": "La versión indexada reciente anuncia 19 causas",
+      "status": "dato_editorial_no_validado",
+      "ref": "https://latramapsoe.es/?hl=es-ES"
+    },
+    {
+      "statement": "La Audiencia mantiene la vía del jurado y retira cautelares en julio",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml"
+    },
+    {
+      "statement": "Se abre juicio oral con jurado en septiembre",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/"
+    },
+    {
+      "statement": "Fiscalía solicita absolución de ambas acusadas",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml"
+    },
+    {
+      "statement": "La defensa se opone a una nueva petición sobre el pasaporte",
+      "status": "verificado_prensa_no_resolucion",
+      "ref": "https://www.europapress.es/nacional/noticia-begona-gomez-ve-sinsentido-pidan-quitarle-pasaporte-dimision-sanchez-destaca-arraigo-madrid-20261201204838.html"
     }
   ]
 };

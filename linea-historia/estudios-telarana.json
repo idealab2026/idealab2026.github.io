@@ -11127,6 +11127,90 @@
         ],
         "methodologicalLimits": "Se documenta la presentación del recurso mediante prensa contemporánea; no se acredita su admisión, resolución ni la existencia de una trama colectiva."
       }
+    },
+    {
+      "id": "study-f05-begona-audiencia-julio-2026",
+      "y": 2026,
+      "t": "La Audiencia de Madrid mantiene la vía del jurado y retira cautelares",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la resolución de la Audiencia Provincial que mantuvo la vía del jurado en el caso Begoña Gómez y retiró las medidas cautelares personales. La devolución efectiva del pasaporte está registrada por separado en F01.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 16/07/2026",
+          "url": "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml"
+        },
+        "relatedTelarana": [
+          "f05-causa-begona",
+          "f05-audiencia-madrid-julio"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada mediante prensa contemporánea; no se ha cotejado el documento judicial original. No acredita culpabilidad ni resultado del proceso."
+      }
+    },
+    {
+      "id": "study-f05-begona-apertura-juicio-2026",
+      "y": 2026,
+      "t": "Apertura de juicio oral con jurado en el caso Begoña Gómez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la apertura de juicio oral contra Begoña Gómez por presunto tráfico de influencias y malversación y contra Cristina Álvarez por malversación. No equivale a condena.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 21/09/2026",
+          "url": "https://efe.com/espana/2026-09-21/juez-peinado-envia-juicio-con-jurado-begona-gomez-asesora/"
+        },
+        "relatedTelarana": [
+          "f05-causa-begona",
+          "f05-auto-juicio-begona"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada mediante prensa contemporánea; no se ha cotejado el documento judicial original. No acredita culpabilidad ni resultado del proceso."
+      }
+    },
+    {
+      "id": "study-f05-begona-fiscalia-absolucion-2026",
+      "y": 2026,
+      "t": "Fiscalía solicita la absolución de Gómez y Álvarez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la petición de absolución de ambas acusadas formulada por la Fiscalía en el caso Begoña Gómez. La petición no constituye una decisión judicial ni anticipa el resultado del juicio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-07",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 07/10/2026",
+          "url": "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml"
+        },
+        "relatedTelarana": [
+          "f05-causa-begona",
+          "f05-fiscalia-absolucion-begona"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada mediante prensa contemporánea; no se ha cotejado el documento judicial original. No acredita culpabilidad ni resultado del proceso."
+      }
     }
   ]
 }
