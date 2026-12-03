@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "cinco_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "seis_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 5,
+      "caseCountWithPartialIndependentReview": 6,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Cinco causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Seis causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. La pieza de financiación permanece bajo secreto según información de noviembre. No calcular cobertura textual global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -1245,6 +1245,234 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Europa Press informa de un escrito de la defensa de Acciona que reconoce facturación de Servinabar a la UTE por 1,9 millones de euros. No se ha inspeccionado dicho escrito ni las facturas, y no se califica el pago como comisión ilícita."
         }
       ]
+    },
+    {
+      "id": "f05-financiacion-psoe",
+      "name": "Pieza separada de pagos en efectivo del PSOE",
+      "kind": "Procedimiento",
+      "subtitle": "Juzgado Central de Instrucción 2 · investigación bajo secreto según última información consultada",
+      "note": "EFE y RTVE documentan la apertura de una pieza separada el 17 de diciembre de 2025 relativa a pagos en efectivo de 2017 a 2024. Se investigan posibles irregularidades y blanqueo; no se ha localizado sentencia que declare financiación ilegal del partido en esta pieza.",
+      "source": "https://efe.com/espana/2025-12-17/juez-abre-pieza-secreta-pagos-efectivo-psoe/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2025-12-17/juez-abre-pieza-secreta-pagos-efectivo-psoe/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y RTVE documentan la apertura de una pieza separada el 17 de diciembre de 2025 relativa a pagos en efectivo de 2017 a 2024. Se investigan posibles irregularidades y blanqueo; no se ha localizado sentencia que declare financiación ilegal del partido en esta pieza."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-01-21/secreto-investigacion-pagos-efectivo-psoe/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informó el 21/01/2026 de la prórroga del secreto por un mes."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261112/uco-tribunal-cuentas-informacion-presuntas-irregularidades-donaciones-psoe/17310701.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE recoge hipótesis de aprovechamiento del sistema de reembolso para blanqueo y posible desfalco contra la formación. No se considera demostrada ninguna de las dos hipótesis."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La última diligencia localizada al 03/12/2026 es de 12/11/2026. No se ha localizado una resolución condenatoria ni se certifica el estado íntegro de un expediente secreto."
+        }
+      ]
+    },
+    {
+      "id": "f05-justificantes-psoe",
+      "name": "Justificantes bancarios y registro de pagos del PSOE",
+      "kind": "Documento",
+      "subtitle": "39 justificantes aportados el 28/10/2025 · registro ampliado 16/12/2025",
+      "note": "RTVE informó de la entrega de 39 justificantes bancarios y una tabla explicativa al Supremo; Europa Press atribuye al escrito del partido retiradas por 940.388 euros entre 2017 y 2024. Se acredita la noticia de la aportación, no la conciliación completa de los movimientos ni su destino final.",
+      "source": "https://www.europapress.es/nacional/noticia-psoe-entrega-supremo-instrucciones-sacar-efectivo-solicitud-banco-recepcion-registro-contable-20251028132541.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-psoe-entrega-supremo-instrucciones-sacar-efectivo-solicitud-banco-recepcion-registro-contable-20251028132541.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informó de la entrega de 39 justificantes bancarios y una tabla explicativa al Supremo; Europa Press atribuye al escrito del partido retiradas por 940.388 euros entre 2017 y 2024. Se acredita la noticia de la aportación, no la conciliación completa de los movimientos ni su destino final."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20251028/psoe-entrega-supremo-justificantes-pagos-realizados-metalico/16789352.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE recoge una discrepancia de 95.000 euros relativos a Ábalos atribuida al informe UCO. No se identifica como ingreso ilegal del partido ni se suma a las retiradas de caja."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20251203/audiencia-nacional-reitera-psoe-debe-presentar-todos-pagos-metalico-entre-2017-2024/16843040.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El instructor reiteró el 03/12/2025 la solicitud de pagos a todas las personas y justificantes del periodo. No se ha leído el auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-informe-forense-psoe",
+      "name": "Informe forense sobre pagos en efectivo encargado por el PSOE",
+      "kind": "Documento",
+      "subtitle": "Conclusiones publicadas el 30/12/2025 · análisis de 2017–2024",
+      "note": "RTVE atribuye a dos catedráticos de la UAM contratados por el PSOE la conclusión de que no detectaron fondos no declarados o no trazados y la identificación de gastos llamativos. El documento es un informe de parte; no se ha inspeccionado directamente ni sustituye una resolución judicial.",
+      "source": "https://www.rtve.es/noticias/20251230/informe-psoe-financiacion-ilegal-gastos-llamativos/16877746.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20251230/informe-psoe-financiacion-ilegal-gastos-llamativos/16877746.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE atribuye a dos catedráticos de la UAM contratados por el PSOE la conclusión de que no detectaron fondos no declarados o no trazados y la identificación de gastos llamativos. El documento es un informe de parte; no se ha inspeccionado directamente ni sustituye una resolución judicial."
+        }
+      ]
+    },
+    {
+      "id": "f05-tribunal-cuentas",
+      "name": "Tribunal de Cuentas",
+      "kind": "Institución",
+      "subtitle": "Órgano fiscalizador · financiación de partidos",
+      "note": "El índice oficial reúne informes de fiscalización de partidos y fundaciones. EFE informa de una diligencia de la UCO en su sede el 12/11/2026, tras discordancias entre datos cotejados. La cooperación institucional no implica responsabilidad penal del órgano.",
+      "source": "https://www.tcu.es/es/partidos-politicos/Informes/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.tcu.es/es/partidos-politicos/Informes/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El índice oficial reúne informes de fiscalización de partidos y fundaciones. EFE informa de una diligencia de la UCO en su sede el 12/11/2026, tras discordancias entre datos cotejados. La cooperación institucional no implica responsabilidad penal del órgano."
+        }
+      ]
+    },
+    {
+      "id": "f05-tcu-informe-1573",
+      "name": "Informe de fiscalización de cuentas de partidos, ejercicio 2020",
+      "kind": "Documento",
+      "subtitle": "Tribunal de Cuentas · informe 1573",
+      "note": "El catálogo institucional fecha su aprobación el 27 de junio de 2024; la resolución de la Comisión Mixta se publicó en el BOE el 27 de diciembre de 2024. Su alcance temporal es 2020; no se ha analizado íntegramente el informe ni se deduce una certificación global de los pagos 2017–2024.",
+      "source": "https://www.tcu.es/es/partidos-politicos/Informes/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.tcu.es/es/partidos-politicos/Informes/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El catálogo institucional fecha su aprobación el 27 de junio de 2024; la resolución de la Comisión Mixta se publicó en el BOE el 27 de diciembre de 2024. Su alcance temporal es 2020; no se ha analizado íntegramente el informe ni se deduce una certificación global de los pagos 2017–2024."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-27233",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La resolución de 22/10/2024 de la Comisión Mixta asume las conclusiones del informe 2020; la publicación es de 27/12/2024. No se ha inspeccionado la totalidad de anexos y tablas."
+        }
+      ]
+    },
+    {
+      "id": "f05-lo-financiacion-partidos",
+      "name": "Ley Orgánica 8/2007 sobre financiación de partidos políticos",
+      "kind": "Marco jurídico",
+      "subtitle": "BOE · artículo 4 · aportaciones y donaciones",
+      "note": "El texto consolidado del BOE regula la financiación privada, las donaciones nominativas y los requisitos y límites aplicables. El análisis de una operación debe utilizar la redacción vigente cuando ocurrieron los hechos; la norma general no determina culpabilidad en esta causa.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-2007-13022",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-2007-13022",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El texto consolidado del BOE regula la financiación privada, las donaciones nominativas y los requisitos y límites aplicables. El análisis de una operación debe utilizar la redacción vigente cuando ocurrieron los hechos; la norma general no determina culpabilidad en esta causa."
+        }
+      ]
+    },
+    {
+      "id": "f05-uco-financiacion",
+      "name": "Diligencia de obtención de información en el Tribunal de Cuentas",
+      "kind": "Actuación procesal",
+      "subtitle": "12/11/2026 · información de EFE y RTVE",
+      "note": "EFE informa de la comparecencia de agentes de la UCO para recabar documentación sobre donaciones, tras detectar discordancias al cotejar datos. No se ha inspeccionado el mandato judicial o el informe policial ni puede inferirse el origen ilícito de fondos.",
+      "source": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la comparecencia de agentes de la UCO para recabar documentación sobre donaciones, tras detectar discordancias al cotejar datos. No se ha inspeccionado el mandato judicial o el informe policial ni puede inferirse el origen ilícito de fondos."
+        }
+      ]
+    },
+    {
+      "id": "f05-contrato-petroleo-2019",
+      "name": "Contrato de comercialización de petróleo venezolano investigado",
+      "kind": "Documento",
+      "subtitle": "2019 · importe nominal de 15 millones de euros según prensa",
+      "note": "Euronews recoge la investigación de un contrato aportado por Aldama, quien sostiene que habría servido para canalizar fondos hacia el PSOE. El contrato y los movimientos bancarios no se han inspeccionado. No se acredita ejecución, simulación judicialmente probada ni llegada de dinero al partido.",
+      "source": "https://es.euronews.com/2026/09/07/investigan-contrato-simulado-15-millones-con-venezuela-para-presunta-financiacion-psoe",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://es.euronews.com/2026/09/07/investigan-contrato-simulado-15-millones-con-venezuela-para-presunta-financiacion-psoe",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Euronews recoge la investigación de un contrato aportado por Aldama, quien sostiene que habría servido para canalizar fondos hacia el PSOE. El contrato y los movimientos bancarios no se han inspeccionado. No se acredita ejecución, simulación judicialmente probada ni llegada de dinero al partido."
+        }
+      ]
+    },
+    {
+      "id": "f05-aldama-declaracion-financiacion",
+      "name": "Declaración de Víctor de Aldama sobre financiación",
+      "kind": "Actuación procesal",
+      "subtitle": "08/07/2026 · Audiencia Nacional",
+      "note": "RTVE informa de la segunda declaración de Aldama en esta pieza y de la entrega anterior de un sobre cuya procedencia atribuye a Delcy Rodríguez. El testimonio no se convierte en hecho probado y no se crean vínculos personales basados solo en sus manifestaciones.",
+      "source": "https://www.rtve.es/noticias/20260708/aldama-juez-audiencia-nacional-investiga-financiacion-psoe/17148617.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260708/aldama-juez-audiencia-nacional-investiga-financiacion-psoe/17148617.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la segunda declaración de Aldama en esta pieza y de la entrega anterior de un sobre cuya procedencia atribuye a Delcy Rodríguez. El testimonio no se convierte en hecho probado y no se crean vínculos personales basados solo en sus manifestaciones."
+        }
+      ]
     }
   ],
   "edges": [
@@ -1907,6 +2135,162 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_periodistico",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-portal",
+      "a": "f05-portal",
+      "b": "f05-financiacion-psoe",
+      "type": "Pieza incluida en índice editorial",
+      "confidence": "documentado",
+      "note": "El índice secundario describe la investigación; no acredita financiación ilegal.",
+      "source": "https://www.dondevantusimpuestos.com/casos/financiacion/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-organo",
+      "a": "f05-financiacion-psoe",
+      "b": "f05-an-jci2",
+      "type": "Órgano instructor",
+      "confidence": "documentado",
+      "note": "EFE identifica al Juzgado Central de Instrucción 2; no consta fallo sobre el fondo.",
+      "source": "https://efe.com/espana/2025-12-17/juez-abre-pieza-secreta-pagos-efectivo-psoe/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-separacion",
+      "a": "f05-financiacion-psoe",
+      "b": "f05-koldo-mascarillas",
+      "type": "Procedimiento relacionado pero separado",
+      "confidence": "documentado",
+      "note": "La pieza procede del contexto del caso Koldo; no se trasladan las condenas de mascarillas.",
+      "source": "https://efe.com/espana/2025-12-17/juez-abre-pieza-secreta-pagos-efectivo-psoe/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-registros",
+      "a": "f05-psoe",
+      "b": "f05-justificantes-psoe",
+      "type": "Documentación aportada a la justicia",
+      "confidence": "documentado",
+      "note": "RTVE informa de la entrega; no se han verificado todos los justificantes.",
+      "source": "https://amp.rtve.es/noticias/20251028/psoe-entrega-supremo-justificantes-pagos-realizados-metalico/16789352.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-diligencias",
+      "a": "f05-financiacion-psoe",
+      "b": "f05-justificantes-psoe",
+      "type": "Documentación objeto de examen",
+      "confidence": "documentado",
+      "note": "La información de 2017–2024 fue remitida al juez; no acredita su conciliación completa.",
+      "source": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-koldo-pen-drive-pagos-metalico-2017-2024-justificantes-20251216142942.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-auditoria",
+      "a": "f05-psoe",
+      "b": "f05-informe-forense-psoe",
+      "type": "Encargo de informe de parte",
+      "confidence": "documentado",
+      "note": "El informe fue encargado por el partido; no es una absolución ni auditoría judicial.",
+      "source": "https://www.rtve.es/noticias/20251230/informe-psoe-financiacion-ilegal-gastos-llamativos/16877746.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-fiscalizacion",
+      "a": "f05-tribunal-cuentas",
+      "b": "f05-tcu-informe-1573",
+      "type": "Aprobación de informe de fiscalización",
+      "confidence": "documentado",
+      "note": "El índice oficial identifica el informe de 2020; no certifica el resto de ejercicios.",
+      "source": "https://www.tcu.es/es/partidos-politicos/Informes/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-marco",
+      "a": "f05-tcu-informe-1573",
+      "b": "f05-lo-financiacion-partidos",
+      "type": "Marco jurídico de fiscalización",
+      "confidence": "documentado",
+      "note": "Normativa general; no acredita incumplimientos individualizados.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-2007-13022",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-tcu",
+      "a": "f05-uco-financiacion",
+      "b": "f05-tribunal-cuentas",
+      "type": "Recogida de información",
+      "confidence": "documentado",
+      "note": "EFE documenta la diligencia; no se ha inspeccionado la orden ni se acredita delito.",
+      "source": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-investigacion",
+      "a": "f05-financiacion-psoe",
+      "b": "f05-uco-financiacion",
+      "type": "Diligencia de investigación reportada",
+      "confidence": "documentado",
+      "note": "Información atribuida a fuentes de la investigación; no equivale a hecho penal probado.",
+      "source": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-testimonio",
+      "a": "f05-victor-aldama",
+      "b": "f05-aldama-declaracion-financiacion",
+      "type": "Comparecencia judicial reportada",
+      "confidence": "documentado",
+      "note": "RTVE documenta la comparecencia; no valida el contenido de su testimonio.",
+      "source": "https://www.rtve.es/noticias/20260708/aldama-juez-audiencia-nacional-investiga-financiacion-psoe/17148617.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-declaracion",
+      "a": "f05-financiacion-psoe",
+      "b": "f05-aldama-declaracion-financiacion",
+      "type": "Diligencia testifical reportada",
+      "confidence": "documentado",
+      "note": "La declaración pertenece a esta pieza; no se presume la veracidad de las imputaciones.",
+      "source": "https://www.rtve.es/noticias/20260708/aldama-juez-audiencia-nacional-investiga-financiacion-psoe/17148617.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-fin-contrato",
+      "a": "f05-financiacion-psoe",
+      "b": "f05-contrato-petroleo-2019",
+      "type": "Documento investigado según prensa",
+      "confidence": "documentado",
+      "note": "Se documenta la publicación de la investigación; no se acredita un flujo de dinero al partido.",
+      "source": "https://es.euronews.com/2026/09/07/investigan-contrato-simulado-15-millones-con-venezuela-para-presunta-financiacion-psoe",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "diligencia_reportada_no_hecho_penal_probado",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -2159,6 +2543,76 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Nueva rama de investigación y registros de noviembre",
       "status": "verificado_prensa_no_auto_original",
       "ref": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/"
+    },
+    {
+      "statement": "Aportación de 39 justificantes y tabla explicativa",
+      "status": "verificado_prensa_no_justificantes_originales",
+      "ref": "https://amp.rtve.es/noticias/20251028/psoe-entrega-supremo-justificantes-pagos-realizados-metalico/16789352.shtml"
+    },
+    {
+      "statement": "Retiradas de 940.388 euros según escrito del partido",
+      "status": "manifestacion_de_parte_reportada",
+      "ref": "https://www.europapress.es/nacional/noticia-psoe-entrega-supremo-instrucciones-sacar-efectivo-solicitud-banco-recepcion-registro-contable-20251028132541.html"
+    },
+    {
+      "statement": "Descuadre de 95.000 euros relativo a Ábalos según informe UCO descrito",
+      "status": "informe_policial_reportado_no_original",
+      "ref": "https://amp.rtve.es/noticias/20251028/psoe-entrega-supremo-justificantes-pagos-realizados-metalico/16789352.shtml"
+    },
+    {
+      "statement": "Requerimiento ampliado de pagos 2017–2024",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20251203/audiencia-nacional-reitera-psoe-debe-presentar-todos-pagos-metalico-entre-2017-2024/16843040.shtml"
+    },
+    {
+      "statement": "Aportación de registro ampliado el 16/12/2025",
+      "status": "verificado_prensa_no_registro_original",
+      "ref": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-koldo-pen-drive-pagos-metalico-2017-2024-justificantes-20251216142942.html"
+    },
+    {
+      "statement": "Apertura de pieza separada secreta el 17/12/2025",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2025-12-17/juez-abre-pieza-secreta-pagos-efectivo-psoe/"
+    },
+    {
+      "statement": "Informe encargado por PSOE y límites de sus conclusiones",
+      "status": "informe_de_parte_reportado_no_original",
+      "ref": "https://www.rtve.es/noticias/20251230/informe-psoe-financiacion-ilegal-gastos-llamativos/16877746.shtml"
+    },
+    {
+      "statement": "Prórroga del secreto en enero",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-01-21/secreto-investigacion-pagos-efectivo-psoe/"
+    },
+    {
+      "statement": "Segunda comparecencia de Aldama en julio",
+      "status": "verificado_prensa_no_declaracion_original",
+      "ref": "https://www.rtve.es/noticias/20260708/aldama-juez-audiencia-nacional-investiga-financiacion-psoe/17148617.shtml"
+    },
+    {
+      "statement": "Contrato de 15 millones investigado; no prueba de financiación efectiva",
+      "status": "diligencia_reportada_no_documento_original",
+      "ref": "https://es.euronews.com/2026/09/07/investigan-contrato-simulado-15-millones-con-venezuela-para-presunta-financiacion-psoe"
+    },
+    {
+      "statement": "Diligencia UCO ante Tribunal de Cuentas el 12/11/2026",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/"
+    },
+    {
+      "statement": "Informe 1573 del Tribunal de Cuentas, aprobación y ejercicio",
+      "status": "verificado_indice_institucional_no_informe_integro",
+      "ref": "https://www.tcu.es/es/partidos-politicos/Informes/"
+    },
+    {
+      "statement": "Resolución Comisión Mixta publicada en BOE",
+      "status": "verificado_texto_boe",
+      "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-27233"
+    },
+    {
+      "statement": "Marco general de donaciones y aportaciones",
+      "status": "verificado_texto_boe_no_aplicacion_individual",
+      "ref": "https://boe.es/buscar/act.php?id=BOE-A-2007-13022"
     }
   ]
 };

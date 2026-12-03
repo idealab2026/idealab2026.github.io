@@ -11807,6 +11807,203 @@
         ],
         "methodologicalLimits": "Fecha de publicación de la noticia. No se ha consultado el oficio policial; sus apreciaciones no constituyen hechos penales probados."
       }
+    },
+    {
+      "id": "study-f05-psoe-justificantes-2025",
+      "y": 2025,
+      "t": "El PSOE entrega al Supremo justificantes de movimientos en efectivo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la entrega de 39 justificantes bancarios y una tabla explicativa para justificar movimientos de efectivo. La entrega de documentos no acredita la conciliación íntegra.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-10-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 28/10/2025",
+          "url": "https://amp.rtve.es/noticias/20251028/psoe-entrega-supremo-justificantes-pagos-realizados-metalico/16789352.shtml"
+        },
+        "relatedTelarana": [
+          "f05-psoe",
+          "f05-justificantes-psoe"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+      }
+    },
+    {
+      "id": "study-f05-psoe-registro-2025",
+      "y": 2025,
+      "t": "El PSOE remite registro ampliado de pagos en metálico a la Audiencia Nacional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó de la entrega de documentación relativa a los pagos realizados entre 2017 y 2024 junto con justificantes, en cumplimiento de un requerimiento judicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-12-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press · 16/12/2025",
+          "url": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-koldo-pen-drive-pagos-metalico-2017-2024-justificantes-20251216142942.html"
+        },
+        "relatedTelarana": [
+          "f05-justificantes-psoe",
+          "f05-an-jci2"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+      }
+    },
+    {
+      "id": "study-f05-psoe-pieza-secreta-2025",
+      "y": 2025,
+      "t": "Apertura de pieza separada secreta sobre pagos en efectivo del PSOE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de que el juez de la Audiencia Nacional abrió una pieza separada en el caso Koldo, decretó el secreto inicialmente por un mes y dio traslado a Fiscalía Anticorrupción.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-12-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 17/12/2025",
+          "url": "https://efe.com/espana/2025-12-17/juez-abre-pieza-secreta-pagos-efectivo-psoe/"
+        },
+        "relatedTelarana": [
+          "f05-financiacion-psoe",
+          "f05-an-jci2"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+      }
+    },
+    {
+      "id": "study-f05-psoe-informe-forense-2025",
+      "y": 2025,
+      "t": "Publicación de conclusiones del informe forense encargado por el PSOE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE publicó conclusiones atribuidas a un informe encargado por el partido sobre pagos de 2017 a 2024. El análisis no detectó fondos no trazados y señaló gastos que consideró llamativos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-12-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 30/12/2025",
+          "url": "https://www.rtve.es/noticias/20251230/informe-psoe-financiacion-ilegal-gastos-llamativos/16877746.shtml"
+        },
+        "relatedTelarana": [
+          "f05-informe-forense-psoe",
+          "f05-psoe"
+        ],
+        "methodologicalLimits": "Fecha de publicación, no de firma. Informe de parte no inspeccionado íntegramente; no constituye resolución judicial."
+      }
+    },
+    {
+      "id": "study-f05-psoe-secreto-prorroga-2026",
+      "y": 2026,
+      "t": "Prórroga del secreto de la investigación sobre pagos en efectivo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la prórroga por un mes del secreto de las actuaciones relativas a los pagos de 2017 a 2024, mientras se examinaba documentación reservada y se practicaban diligencias.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-01-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 21/01/2026",
+          "url": "https://efe.com/espana/2026-01-21/secreto-investigacion-pagos-efectivo-psoe/"
+        },
+        "relatedTelarana": [
+          "f05-financiacion-psoe",
+          "f05-an-jci2"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+      }
+    },
+    {
+      "id": "study-f05-aldama-declaracion-2026",
+      "y": 2026,
+      "t": "Nueva declaración de Aldama en la pieza de financiación",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la segunda declaración de Víctor de Aldama ante el instructor Ismael Moreno sobre los pagos en efectivo del PSOE. Sus manifestaciones no se transforman en hechos acreditados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 08/07/2026",
+          "url": "https://www.rtve.es/noticias/20260708/aldama-juez-audiencia-nacional-investiga-financiacion-psoe/17148617.shtml"
+        },
+        "relatedTelarana": [
+          "f05-victor-aldama",
+          "f05-aldama-declaracion-financiacion"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+      }
+    },
+    {
+      "id": "study-f05-uco-tcu-2026",
+      "y": 2026,
+      "t": "La UCO recaba documentación sobre donaciones en el Tribunal de Cuentas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la actuación de agentes en la sede del órgano fiscalizador para obtener documentación adicional en la pieza de pagos en efectivo, tras detectar discordancias en datos cotejados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 12/11/2026",
+          "url": "https://efe.com/espana/2026-11-12/tribunal-cuentas-financiacion-psoe-caso-koldo/"
+        },
+        "relatedTelarana": [
+          "f05-tribunal-cuentas",
+          "f05-uco-financiacion",
+          "f05-financiacion-psoe"
+        ],
+        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+      }
     }
   ]
 }
