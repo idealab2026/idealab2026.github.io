@@ -14188,6 +14188,36 @@
         ],
         "methodologicalLimits": "Parte dispositiva y encabezamiento consultados; copia no autenticada. No acredita culpabilidad ni revisión íntegra del expediente."
       }
+    },
+    {
+      "id": "study-f05-david-tcu-apertura-2026",
+      "y": 2026,
+      "t": "El Tribunal de Cuentas acuerda investigar salarios de dos puestos en la Diputación de Badajoz",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informa el 18/11/2026 de la decisión de remitir actuaciones a la sección de enjuiciamiento para nombrar instructor y examinar salarios de dos puestos. No determina responsabilidad contable ni cuantía de perjuicio; las cantidades de las acusaciones son discrepantes. Auto original no consultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · información sobre auto",
+          "url": "https://efe.com/espana/2026-11-18/tribunal-cuentas-david-sanchez-salarios-badajoz/"
+        },
+        "relatedTelarana": [
+          "f05-david-tcu-apertura-2026",
+          "f05-tribunal-cuentas",
+          "f05-causa-david"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; auto no consultado. Apertura no equivale a declaración de responsabilidad."
+      }
     }
   ]
 }
