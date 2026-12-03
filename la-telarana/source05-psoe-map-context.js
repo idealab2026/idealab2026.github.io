@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "cuatro_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "cinco_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 4,
+      "caseCountWithPartialIndependentReview": 5,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Cuatro causas con contraste parcial; una con copia de sentencia consultada parcialmente, ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Cinco causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -72,7 +72,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         ],
         "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
       },
-      "caseCountWithJudicialDecisionPartiallyInspected": 1
+      "caseCountWithJudicialDecisionPartiallyInspected": 2
     }
   },
   "nodes": [
@@ -961,6 +961,290 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "El País informa el 26/11/2026 de liquidaciones y fechas calculadas de cumplimiento. Las fechas pueden cambiar por decisiones penitenciarias o judiciales; suspensión condicional de Aldama."
         }
       ]
+    },
+    {
+      "id": "f05-koldo-obras",
+      "name": "Caso Koldo · pieza separada de obras públicas",
+      "kind": "Procedimiento",
+      "subtitle": "CE 20775/2020-II · remitida a Audiencia Nacional",
+      "note": "El auto de noviembre de 2025 identifica la pieza separada. RTVE informa del traslado de competencia a la Audiencia Nacional el 2 de febrero de 2026 tras la pérdida de aforamiento de Ábalos. No consta sentencia en esta pieza.",
+      "source": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El auto de noviembre de 2025 identifica la pieza separada. RTVE informa del traslado de competencia a la Audiencia Nacional el 2 de febrero de 2026 tras la pérdida de aforamiento de Ábalos. No consta sentencia en esta pieza."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260602/anticorrupcion-pide-prorrogar-investigacion-del-caso-koldo-audiencia-nacional-seis-meses-mas/17097466.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El 02/06/2026 se publicó la petición fiscal de prórroga de seis meses; no se da por concedida ni se utiliza el plazo de la pieza principal como plazo de esta pieza."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informó de registros y detenciones del 05/11/2026 en una rama separada declarada secreta; los detenidos quedaron en libertad. No se contabiliza como causa adicional del inventario sin recuperar la fuente original."
+        }
+      ]
+    },
+    {
+      "id": "f05-cerdan",
+      "name": "Santos Cerdán León",
+      "kind": "Persona",
+      "subtitle": "Investigado · libertad provisional acordada el 19/11/2025",
+      "note": "El auto de 19 de noviembre de 2025, parte dispositiva, documenta su condición de investigado y el acuerdo de libertad provisional con retirada de pasaporte y comparecencias. No existe aquí declaración judicial de culpabilidad ni se presenta el vínculo societario discutido como propiedad acreditada.",
+      "source": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El auto de 19 de noviembre de 2025, parte dispositiva, documenta su condición de investigado y el acuerdo de libertad provisional con retirada de pasaporte y comparecencias. No existe aquí declaración judicial de culpabilidad ni se presenta el vínculo societario discutido como propiedad acreditada."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20251119/juez-deja-libertad-a-santos-cerdan-tras-cinco-meses-prision/16821827.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE confirma la salida de prisión el 19/11/2025 y recoge la negativa de Cerdán a las imputaciones."
+        }
+      ]
+    },
+    {
+      "id": "f05-auto-cerdan-libertad",
+      "name": "Auto de libertad provisional de Santos Cerdán",
+      "kind": "Documento",
+      "subtitle": "Tribunal Supremo · 19/11/2025",
+      "note": "Copia pública del auto de seis páginas. Consultado texto y captura de página 6, parte dispositiva. Se acuerda libertad provisional, retirada del pasaporte, prohibición de salir de España y comparecencias los días 1 y 15. No equivale a absolución.",
+      "source": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Copia pública del auto de seis páginas. Consultado texto y captura de página 6, parte dispositiva. Se acuerda libertad provisional, retirada del pasaporte, prohibición de salir de España y comparecencias los días 1 y 15. No equivale a absolución."
+        }
+      ]
+    },
+    {
+      "id": "f05-tc-amparo-cerdan",
+      "name": "Inadmisión de amparo sobre prisión provisional",
+      "kind": "Actuación procesal",
+      "subtitle": "TC · nota informativa 70/2025 · 22/09/2025",
+      "note": "El Tribunal Constitucional comunicó inadmisión unánime por falta de especial trascendencia constitucional y, respecto de la queja de defensa, falta de agotamiento de vía judicial previa. No es un fallo sobre culpabilidad penal.",
+      "source": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2025_070/NOTA%20INFORMATIVA%20N%C2%BA%2070-2025.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2025_070/NOTA%20INFORMATIVA%20N%C2%BA%2070-2025.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El Tribunal Constitucional comunicó inadmisión unánime por falta de especial trascendencia constitucional y, respecto de la queja de defensa, falta de agotamiento de vía judicial previa. No es un fallo sobre culpabilidad penal."
+        }
+      ]
+    },
+    {
+      "id": "f05-an-jci2",
+      "name": "Juzgado Central de Instrucción n.º 2",
+      "kind": "Institución",
+      "subtitle": "Audiencia Nacional · instrucción del caso Koldo",
+      "note": "La investigación de presuntos amaños de obra pública se tramita en la Audiencia Nacional bajo la dirección del juez Ismael Moreno. La remisión de febrero de 2026 afecta a la pieza separada; no confundir con la sentencia de mascarillas.",
+      "source": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La investigación de presuntos amaños de obra pública se tramita en la Audiencia Nacional bajo la dirección del juez Ismael Moreno. La remisión de febrero de 2026 afecta a la pieza separada; no confundir con la sentencia de mascarillas."
+        }
+      ]
+    },
+    {
+      "id": "f05-navarra-dg-obras",
+      "name": "Dirección General de Obras Públicas e Infraestructuras de Navarra",
+      "kind": "Institución",
+      "subtitle": "Órgano de contratación · Belate",
+      "note": "El registro oficial identifica el órgano que adjudicó el contrato de duplicación del túnel el 26 de diciembre de 2023 mediante procedimiento abierto y con siete licitadores. No se imputa responsabilidad colectiva al personal.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El registro oficial identifica el órgano que adjudicó el contrato de duplicación del túnel el 26 de diciembre de 2023 mediante procedimiento abierto y con siete licitadores. No se imputa responsabilidad colectiva al personal."
+        }
+      ]
+    },
+    {
+      "id": "f05-belate-contrato",
+      "name": "Duplicación del túnel de Belate · adjudicación",
+      "kind": "Documento",
+      "subtitle": "26/12/2023 · 62.881.801,65 € sin IVA",
+      "note": "La ficha oficial de contratación identifica adjudicación a la agrupación de Acciona Construcción, Excavaciones Fermín Osés y Servinabar 2000. Total con IVA indicado: 76.086.980 euros. Publicación de la adjudicación el 17/01/2024. No constituye prueba de amaño.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La ficha oficial de contratación identifica adjudicación a la agrupación de Acciona Construcción, Excavaciones Fermín Osés y Servinabar 2000. Total con IVA indicado: 76.086.980 euros. Publicación de la adjudicación el 17/01/2024. No constituye prueba de amaño."
+        }
+      ]
+    },
+    {
+      "id": "f05-ute-belate",
+      "name": "UTE adjudicataria del túnel de Belate",
+      "kind": "Organización",
+      "subtitle": "Agrupación de tres operadores económicos",
+      "note": "El registro oficial de Navarra identifica los tres componentes de la agrupación adjudicataria del proyecto. La relación aquí incorporada es contractual y no implica que sus miembros hayan cometido un delito.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El registro oficial de Navarra identifica los tres componentes de la agrupación adjudicataria del proyecto. La relación aquí incorporada es contractual y no implica que sus miembros hayan cometido un delito."
+        }
+      ]
+    },
+    {
+      "id": "f05-acciona-construccion",
+      "name": "Acciona Construcción, S.A.",
+      "kind": "Organización",
+      "subtitle": "Integrante de agrupación adjudicataria de Belate",
+      "note": "La ficha oficial de Navarra identifica a Acciona Construcción entre los integrantes de la agrupación adjudicataria. No equivale a una condena de la sociedad ni de personas vinculadas a ella.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La ficha oficial de Navarra identifica a Acciona Construcción entre los integrantes de la agrupación adjudicataria. No equivale a una condena de la sociedad ni de personas vinculadas a ella."
+        }
+      ]
+    },
+    {
+      "id": "f05-servinabar",
+      "name": "Servinabar 2000, S.L.",
+      "kind": "Organización",
+      "subtitle": "Integrante de agrupación adjudicataria de Belate",
+      "note": "La ficha oficial de Navarra identifica a la sociedad como integrante de la agrupación adjudicataria. La titularidad efectiva controvertida y la eventual participación económica de Cerdán requieren documentos societarios contrastados; no se crean vínculos de propiedad sin acreditación.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La ficha oficial de Navarra identifica a la sociedad como integrante de la agrupación adjudicataria. La titularidad efectiva controvertida y la eventual participación económica de Cerdán requieren documentos societarios contrastados; no se crean vínculos de propiedad sin acreditación."
+        }
+      ]
+    },
+    {
+      "id": "f05-excavaciones-oses",
+      "name": "Excavaciones Fermín Osés, S.L.",
+      "kind": "Organización",
+      "subtitle": "Integrante de agrupación adjudicataria de Belate",
+      "note": "El registro administrativo identifica a esta sociedad como tercer operador integrante de la agrupación adjudicataria. La participación contractual no prueba conducta delictiva ni permite extender sospechas a sus empleados.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El registro administrativo identifica a esta sociedad como tercer operador integrante de la agrupación adjudicataria. La participación contractual no prueba conducta delictiva ni permite extender sospechas a sus empleados."
+        }
+      ]
+    },
+    {
+      "id": "f05-uco-belate",
+      "name": "Informe policial relativo a Belate · noviembre de 2026",
+      "kind": "Documento",
+      "subtitle": "Contenido descrito por RTVE · no inspeccionado directamente",
+      "note": "RTVE informó el 26/11/2026 de que la UCO trasladó al juzgado posibles irregularidades de relevancia penal al estudiar documentación de Navarra. No se ha leído el oficio original y sus apreciaciones son hipótesis de investigación, no hechos declarados probados.",
+      "source": "https://www.rtve.es/noticias/20261126/uco-posibles-irregularidades-obra-belate-nueva-documentacion/17331997.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261126/uco-posibles-irregularidades-obra-belate-nueva-documentacion/17331997.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informó el 26/11/2026 de que la UCO trasladó al juzgado posibles irregularidades de relevancia penal al estudiar documentación de Navarra. No se ha leído el oficio original y sus apreciaciones son hipótesis de investigación, no hechos declarados probados."
+        }
+      ]
+    },
+    {
+      "id": "f05-ute-variante-logrono",
+      "name": "UTE Variante de Logroño",
+      "kind": "Organización",
+      "subtitle": "Obra de la A-68 · tramo Arrúbal-Navarrete",
+      "note": "Europa Press informa de un escrito de la defensa de Acciona que reconoce facturación de Servinabar a la UTE por 1,9 millones de euros. No se ha inspeccionado dicho escrito ni las facturas, y no se califica el pago como comisión ilícita.",
+      "source": "https://www.europapress.es/nacional/noticia-acciona-admite-pago-casi-dos-millones-empresa-vinculada-cerdan-obra-publica-rioja-20261023132821.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-acciona-admite-pago-casi-dos-millones-empresa-vinculada-cerdan-obra-publica-rioja-20261023132821.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press informa de un escrito de la defensa de Acciona que reconoce facturación de Servinabar a la UTE por 1,9 millones de euros. No se ha inspeccionado dicho escrito ni las facturas, y no se califica el pago como comisión ilícita."
+        }
+      ]
     }
   ],
   "edges": [
@@ -1443,6 +1727,186 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-op-portal",
+      "a": "f05-portal",
+      "b": "f05-koldo-obras",
+      "type": "Pieza incluida en índice editorial",
+      "confidence": "documentado",
+      "note": "El índice secundario enumera la pieza; no acredita el conjunto de acusaciones del portal.",
+      "source": "https://www.dondevantusimpuestos.com/archivo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-separacion",
+      "a": "f05-koldo-mascarillas",
+      "b": "f05-koldo-obras",
+      "type": "Separación procesal",
+      "confidence": "documentado",
+      "note": "Los antecedentes de la sentencia de mascarillas documentan la separación; no se trasladan las condenas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-cerdan",
+      "a": "f05-koldo-obras",
+      "b": "f05-cerdan",
+      "type": "Condición procesal de investigado",
+      "confidence": "documentado",
+      "note": "La copia del auto acredita la condición procesal; no es una condena.",
+      "source": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "situacion_procesal_documentada_no_culpabilidad",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-libertad",
+      "a": "f05-auto-cerdan-libertad",
+      "b": "f05-cerdan",
+      "type": "Libertad provisional con cautelares",
+      "confidence": "documentado",
+      "note": "Parte dispositiva comprobada; no equivale a absolución.",
+      "source": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "situacion_procesal_documentada_no_culpabilidad",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-amparo",
+      "a": "f05-tc-amparo-cerdan",
+      "b": "f05-cerdan",
+      "type": "Inadmisión de recurso cautelar",
+      "confidence": "documentado",
+      "note": "Nota oficial del TC sobre prisión provisional; no resuelve el fondo penal.",
+      "source": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2025_070/NOTA%20INFORMATIVA%20N%C2%BA%2070-2025.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-competencia",
+      "a": "f05-koldo-obras",
+      "b": "f05-an-jci2",
+      "type": "Remisión de competencia",
+      "confidence": "documentado",
+      "note": "RTVE informa de la remisión; no se ha cotejado íntegramente el auto original.",
+      "source": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-navarra",
+      "a": "f05-navarra-dg-obras",
+      "b": "f05-belate-contrato",
+      "type": "Adjudicación administrativa",
+      "confidence": "documentado",
+      "note": "Registro oficial: fecha, procedimiento e importe; no implica ilícito penal.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-ute",
+      "a": "f05-belate-contrato",
+      "b": "f05-ute-belate",
+      "type": "Agrupación adjudicataria",
+      "confidence": "documentado",
+      "note": "Registro oficial de contratación; no se atribuye culpabilidad.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-acciona",
+      "a": "f05-acciona-construccion",
+      "b": "f05-ute-belate",
+      "type": "Integrante contractual",
+      "confidence": "documentado",
+      "note": "Identificación oficial como integrante; no se imputa conducta penal.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-servinabar",
+      "a": "f05-servinabar",
+      "b": "f05-ute-belate",
+      "type": "Integrante contractual",
+      "confidence": "documentado",
+      "note": "Identificación oficial como integrante; no se imputa conducta penal.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-oses",
+      "a": "f05-excavaciones-oses",
+      "b": "f05-ute-belate",
+      "type": "Integrante contractual",
+      "confidence": "documentado",
+      "note": "Identificación oficial como integrante; no se imputa conducta penal.",
+      "source": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-informe",
+      "a": "f05-koldo-obras",
+      "b": "f05-uco-belate",
+      "type": "Diligencia policial reportada",
+      "confidence": "documentado",
+      "note": "RTVE informa de las apreciaciones policiales; no se ha consultado el oficio íntegro.",
+      "source": "https://www.rtve.es/noticias/20261126/uco-posibles-irregularidades-obra-belate-nueva-documentacion/17331997.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-objeto",
+      "a": "f05-uco-belate",
+      "b": "f05-belate-contrato",
+      "type": "Contrato objeto de examen policial",
+      "confidence": "documentado",
+      "note": "El objeto del examen consta en prensa; no supone que las irregularidades estén probadas.",
+      "source": "https://www.rtve.es/noticias/20261126/uco-posibles-irregularidades-obra-belate-nueva-documentacion/17331997.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "diligencia_reportada_no_hecho_penal_probado",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-rioja",
+      "a": "f05-servinabar",
+      "b": "f05-ute-variante-logrono",
+      "type": "Facturación reconocida por defensa de Acciona",
+      "confidence": "documentado",
+      "note": "Europa Press atribuye a un escrito de parte facturación por 1,9 millones; no se ha cotejado ni se califica como ilícita.",
+      "source": "https://www.europapress.es/nacional/noticia-acciona-admite-pago-casi-dos-millones-empresa-vinculada-cerdan-obra-publica-rioja-20261023132821.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "manifestacion_de_parte_reportada",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-op-rioja2",
+      "a": "f05-acciona-construccion",
+      "b": "f05-ute-variante-logrono",
+      "type": "Participación en UTE descrita en prensa",
+      "confidence": "documentado",
+      "note": "Se documenta la noticia de la participación; no se ha consultado el contrato societario original.",
+      "source": "https://www.europapress.es/nacional/noticia-acciona-admite-pago-casi-dos-millones-empresa-vinculada-cerdan-obra-publica-rioja-20261023132821.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_periodistico",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -1645,6 +2109,56 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Fiscalía solicita procesamiento en rama de Audiencia Nacional",
       "status": "verificado_prensa_no_escrito_original",
       "ref": "https://efe.com/espana/2026-11-06/fiscalia-anticorrupcion-caso-koldo/"
+    },
+    {
+      "statement": "Identificación de CE 20775/2020-II y prisión provisional acordada el 30/06/2025",
+      "status": "verificado_texto_copia_auto_antecedentes",
+      "ref": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf"
+    },
+    {
+      "statement": "Inadmisión del amparo de Cerdán sobre prisión provisional",
+      "status": "verificado_texto_nota_institucional_captura_no_disponible",
+      "ref": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2025_070/NOTA%20INFORMATIVA%20N%C2%BA%2070-2025.pdf"
+    },
+    {
+      "statement": "Libertad provisional y medidas cautelares",
+      "status": "verificado_copia_auto_parte_dispositiva_pagina_6",
+      "ref": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf"
+    },
+    {
+      "statement": "Traslado de competencia a Audiencia Nacional",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml"
+    },
+    {
+      "statement": "Petición fiscal de prórroga de la pieza de obras",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://www.rtve.es/noticias/20260602/anticorrupcion-pide-prorrogar-investigacion-del-caso-koldo-audiencia-nacional-seis-meses-mas/17097466.shtml"
+    },
+    {
+      "statement": "Fecha e importe de adjudicación de Belate",
+      "status": "verificado_registro_administrativo_oficial",
+      "ref": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388"
+    },
+    {
+      "statement": "Identidad de los tres operadores de la agrupación adjudicataria",
+      "status": "verificado_registro_administrativo_oficial",
+      "ref": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388"
+    },
+    {
+      "statement": "Facturación de 1,9 millones a UTE Variante de Logroño reconocida en escrito de parte",
+      "status": "manifestacion_de_parte_reportada_no_facturas_originales",
+      "ref": "https://www.europapress.es/nacional/noticia-acciona-admite-pago-casi-dos-millones-empresa-vinculada-cerdan-obra-publica-rioja-20261023132821.html"
+    },
+    {
+      "statement": "Informe UCO sobre posibles irregularidades de Belate",
+      "status": "verificado_publicacion_periodistica_no_oficio_original",
+      "ref": "https://www.rtve.es/noticias/20261126/uco-posibles-irregularidades-obra-belate-nueva-documentacion/17331997.shtml"
+    },
+    {
+      "statement": "Nueva rama de investigación y registros de noviembre",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-11-05/detenidos-uco-caso-koldo/"
     }
   ]
 };

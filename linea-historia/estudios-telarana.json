@@ -11608,6 +11608,205 @@
         ],
         "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
       }
+    },
+    {
+      "id": "study-f05-belate-adjudicacion-2023",
+      "y": 2023,
+      "t": "Adjudicación de la duplicación del túnel de Belate",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El registro oficial de Navarra identifica la adjudicación a la agrupación de Acciona Construcción, Excavaciones Fermín Osés y Servinabar 2000 por 62.881.801,65 euros sin IVA. Se publicó el 17 de enero de 2024.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-12-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Portal de contratación de Navarra · ficha oficial",
+          "url": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?Ticket=2401171002174824E9F9&cod=8388"
+        },
+        "relatedTelarana": [
+          "f05-belate-contrato",
+          "f05-ute-belate",
+          "f05-navarra-dg-obras"
+        ],
+        "methodologicalLimits": "Actuación administrativa o procesal documentada. No equivale a una condena ni establece la comisión de un delito."
+      }
+    },
+    {
+      "id": "study-f05-cerdan-prision-2025",
+      "y": 2025,
+      "t": "Prisión provisional de Santos Cerdán",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Los antecedentes del auto de 19 de noviembre de 2025 documentan que se acordó prisión provisional comunicada y sin fianza el 30 de junio de 2025 en la causa que investiga presuntos delitos de organización criminal, cohecho y tráfico de influencias.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-06-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Tribunal Supremo · copia pública auto de 19/11/2025, antecedentes",
+          "url": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf"
+        },
+        "relatedTelarana": [
+          "f05-cerdan",
+          "f05-koldo-obras",
+          "f05-auto-cerdan-libertad"
+        ],
+        "methodologicalLimits": "Actuación administrativa o procesal documentada. No equivale a una condena ni establece la comisión de un delito."
+      }
+    },
+    {
+      "id": "study-f05-cerdan-amparo-2025",
+      "y": 2025,
+      "t": "Inadmisión del recurso de amparo de Cerdán sobre prisión provisional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Tribunal Constitucional anunció la inadmisión unánime del recurso sobre la medida cautelar por falta de especial trascendencia constitucional, y falta de agotamiento de vía previa respecto de una queja.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-09-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "TC · nota informativa 70/2025",
+          "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2025_070/NOTA%20INFORMATIVA%20N%C2%BA%2070-2025.pdf"
+        },
+        "relatedTelarana": [
+          "f05-cerdan",
+          "f05-tc-amparo-cerdan"
+        ],
+        "methodologicalLimits": "Actuación administrativa o procesal documentada. No equivale a una condena ni establece la comisión de un delito."
+      }
+    },
+    {
+      "id": "study-f05-cerdan-libertad-2025",
+      "y": 2025,
+      "t": "Libertad provisional de Santos Cerdán con medidas cautelares",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La parte dispositiva del auto establece libertad provisional, prohibición de salida de España con retirada del pasaporte y obligación de comparecer dos veces al mes. El juez consideró mitigado el riesgo de destrucción de pruebas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-11-19",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Tribunal Supremo · copia pública auto, p. 6",
+          "url": "https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf"
+        },
+        "relatedTelarana": [
+          "f05-cerdan",
+          "f05-auto-cerdan-libertad"
+        ],
+        "methodologicalLimits": "Actuación administrativa o procesal documentada. No equivale a una condena ni establece la comisión de un delito."
+      }
+    },
+    {
+      "id": "study-f05-obras-traslado-an-2026",
+      "y": 2026,
+      "t": "Remisión de la pieza de obras públicas a la Audiencia Nacional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la remisión por el instructor del Tribunal Supremo tras la pérdida de aforamiento de Ábalos y en ausencia de auto de apertura de juicio oral en esta pieza.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-02-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 02/02/2026",
+          "url": "https://www.rtve.es/noticias/20260202/supremo-envia-a-audiencia-nacional-causa-contra-abalos-cerdan-koldo-por-presuntos-amanos-obra-publica/16919707.shtml"
+        },
+        "relatedTelarana": [
+          "f05-koldo-obras",
+          "f05-an-jci2"
+        ],
+        "methodologicalLimits": "Actuación reportada en prensa; auto íntegro no consultado. No resuelve el fondo de la causa."
+      }
+    },
+    {
+      "id": "study-f05-obras-prorroga-solicitada-2026",
+      "y": 2026,
+      "t": "Fiscalía solicita ampliar la instrucción de la pieza de obras públicas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la solicitud fiscal de ampliar seis meses la investigación por diligencias pendientes y volumen de documentación, sin descartar nuevas imputaciones.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 02/06/2026",
+          "url": "https://www.rtve.es/noticias/20260602/anticorrupcion-pide-prorrogar-investigacion-del-caso-koldo-audiencia-nacional-seis-meses-mas/17097466.shtml"
+        },
+        "relatedTelarana": [
+          "f05-koldo-obras",
+          "f05-an-jci2"
+        ],
+        "methodologicalLimits": "Se documenta la petición, no la concesión ni una decisión sobre el fondo."
+      }
+    },
+    {
+      "id": "study-f05-belate-uco-noticia-2026",
+      "y": 2026,
+      "t": "Publicación de nuevas apreciaciones policiales sobre el contrato de Belate",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de que la UCO trasladó al juzgado posibles irregularidades al estudiar documentación oficial navarra sobre la adjudicación y ejecución del contrato de Belate.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 26/11/2026",
+          "url": "https://www.rtve.es/noticias/20261126/uco-posibles-irregularidades-obra-belate-nueva-documentacion/17331997.shtml"
+        },
+        "relatedTelarana": [
+          "f05-uco-belate",
+          "f05-belate-contrato",
+          "f05-koldo-obras"
+        ],
+        "methodologicalLimits": "Fecha de publicación de la noticia. No se ha consultado el oficio policial; sus apreciaciones no constituyen hechos penales probados."
+      }
     }
   ]
 }
