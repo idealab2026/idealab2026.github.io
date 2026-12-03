@@ -11,15 +11,15 @@ assert.equal(data.metadata.transcriptNeeded,false);
 assert.equal(data.metadata.publisher,"Partido Popular");
 assert.equal(data.metadata.individualCaseFactsVerified,false);
 assert.equal(data.metadata.officialJudicialFilesReviewed,0);
-assert.equal(data.nodes.length,160);
-assert.equal(data.edges.length,193);
+assert.equal(data.nodes.length,161);
+assert.equal(data.edges.length,195);
 assert.deepEqual(data.nodes.filter(n=>n.kind==="Persona").map(n=>n.id).sort(),["f05-abalos","f05-cerdan","f05-koldo-garcia","f05-victor-aldama"],"Solo personas con respaldo judicial directamente consultado");
 assert(data.nodes.filter(n=>n.kind==="Persona"&&n.id!=="f05-cerdan").every(n=>n.source.includes("sentencia_caso_mascarillas_220626.pdf")&&n.subtitle.includes("Condenado")));
 assert(data.nodes.some(n=>n.id==="f05-cerdan"&&n.subtitle.startsWith("Investigado")&&n.source.endsWith("auto-libertad-cerdan.pdf")&&/No existe aquí declaración judicial de culpabilidad/.test(n.note)));
 assert(!data.edges.some(e=>(e.a==="f05-cerdan"||e.b==="f05-cerdan")&&/Condena|Propietario|Titularidad/i.test(e.type)));
 assert(data.nodes.every(n=>n.note.length>=150));
 const ids=new Set(data.nodes.map(n=>n.id));
-assert.equal(ids.size,160);
+assert.equal(ids.size,161);
 for(const edge of data.edges){
  assert(edge.confidence==="documentado");
  assert(ids.has(edge.a)&&ids.has(edge.b));
@@ -50,4 +50,7 @@ assert.equal(data.metadata.coverageAudit.currentCaseLabelInventory.personDirecto
 assert.equal(s.analysisCoverage.signals.independentChecks,data.checks.length);
 assert(!data.edges.some(e=>/Financiación ilegal acreditada|Financia ilícitamente/i.test(e.type)));
 assert(!data.edges.some(e=>/Sánchez imputado|Participación de Sánchez acreditada/i.test(e.type)));
+assert.equal(data.metadata.coverageAudit.personAudit.personRecords.length,6);
+assert(data.metadata.coverageAudit.personAudit.personRecords.every(r=>r.refs.length>0&&r.related.every(id=>ids.has(id))));
+assert.equal(data.metadata.coverageAudit.personAudit.currentInventory.complete,false);
 console.log("OK: fuente05 iniciada, procedencia partidista identificada, sin imputaciones añadidas como hechos");

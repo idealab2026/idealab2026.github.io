@@ -14159,6 +14159,35 @@
         ],
         "methodologicalLimits": "Se documenta la norma o la comunicación procesal; no se acredita culpabilidad. No se han consultado los autos originales ni el expediente completo."
       }
+    },
+    {
+      "id": "study-f05-begona-auto-abril-2026",
+      "y": 2026,
+      "t": "Auto de continuación del procedimiento del jurado en el caso Begoña Gómez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La copia del auto de 11 de abril acuerda continuar el procedimiento contra tres investigados y sobreseer el delito de intrusismo profesional. Es anterior a las resoluciones posteriores de julio y septiembre.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Copia de auto publicada por Fuentes Informadas",
+          "url": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf"
+        },
+        "relatedTelarana": [
+          "f05-begona-auto-abril-2026",
+          "f05-causa-begona"
+        ],
+        "methodologicalLimits": "Parte dispositiva y encabezamiento consultados; copia no autenticada. No acredita culpabilidad ni revisión íntegra del expediente."
+      }
     }
   ]
 }

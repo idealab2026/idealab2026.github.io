@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -72,7 +72,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         ],
         "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
       },
-      "caseCountWithJudicialDecisionPartiallyInspected": 3,
+      "caseCountWithJudicialDecisionPartiallyInspected": 4,
       "crossSourceTimelineReferences": [
         "study-f01-zapatero-imputacion-2026",
         "study-f01-zapatero-declaracion-2026",
@@ -116,7 +116,135 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         "personDirectoryComplete": false,
         "caseDetailComplete": false
       },
-      "currentCaseLabelPartialReviewRatio": 1
+      "currentCaseLabelPartialReviewRatio": 1,
+      "personAudit": {
+        "asOf": "2026-12-03",
+        "method": "Identidad, situación procesal fechada, fuentes y límites; no inferir culpabilidad por asociación.",
+        "historicalInventory": {
+          "url": "https://www.dondevantusimpuestos.com/datos/archivo-fuentes.json",
+          "date": "2026-09-25",
+          "reportedNames": 127,
+          "reportedCases": 17,
+          "access": "JSON localizado; primeras entradas inspeccionadas, no extracción exhaustiva."
+        },
+        "currentInventory": {
+          "url": "https://latramapsoe.es/",
+          "declaredNames": 131,
+          "staticHeading": 97,
+          "complete": false
+        },
+        "personRecords": [
+          {
+            "key": "ortiz",
+            "name": "Álvaro García Ortiz",
+            "caseOrders": [
+              1
+            ],
+            "status": "condena_TS_amparo_sin_resultado_verificado",
+            "note": "La nota oficial del Supremo confirma condena por revelación de datos reservados, 2 años de inhabilitación, multa de 7.200 € e indemnización de 10.000 €. Dos magistradas discreparon. No se ha confirmado resolución posterior de amparo; no se ha leído la sentencia íntegra en este lote.",
+            "refs": [
+              "https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/Nota%20de%20prensa%20SENTENCIA%201000-2025%20.pdf"
+            ],
+            "related": [
+              "f05-sts-1000-2025",
+              "f05-amparo-fiscal"
+            ]
+          },
+          {
+            "key": "begona",
+            "name": "Begoña Gómez",
+            "caseOrders": [
+              2
+            ],
+            "status": "juicio_oral_abierto_sin_sentencia_localizada",
+            "note": "Auto de 11/04: continuación de procedimiento y sobreseimiento por intrusismo. Apertura de juicio oral de septiembre por tráfico de influencias y malversación. Fiscalía solicita absolución el 7/10; petición de 13 años procede de acusación popular, no Fiscalía ni condena.",
+            "refs": [
+              "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf",
+              "https://www.rtve.es/noticias/20260921/juez-peinado-abre-juicio-oral-contra-begona-gomez-por-presuntos-delitos-trafico-influencias-malversacion/17233341.shtml",
+              "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml"
+            ],
+            "related": [
+              "f05-causa-begona",
+              "f05-auto-juicio-begona",
+              "f05-fiscalia-absolucion-begona"
+            ]
+          },
+          {
+            "key": "alvarez",
+            "name": "María Cristina Álvarez Rodríguez",
+            "caseOrders": [
+              2
+            ],
+            "status": "juicio_oral_abierto_sin_sentencia_localizada",
+            "note": "Identidad comprobada en copia del auto de 11/04. Apertura de juicio por malversación según resolución de septiembre referida por RTVE. Fiscalía pide absolución. La solicitud de seis años procede de acusación popular, no es pena impuesta.",
+            "refs": [
+              "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf",
+              "https://www.rtve.es/noticias/20260921/juez-peinado-abre-juicio-oral-contra-begona-gomez-por-presuntos-delitos-trafico-influencias-malversacion/17233341.shtml",
+              "https://www.rtve.es/noticias/20261007/fiscalia-pide-audiencia-provincial-madrid-absuelva-begona-gomez-asesora/17256791.shtml"
+            ],
+            "related": [
+              "f05-auto-juicio-begona",
+              "f05-fiscalia-absolucion-begona"
+            ]
+          },
+          {
+            "key": "barrabes",
+            "name": "Juan Carlos Barrabés Cónsul",
+            "caseOrders": [
+              2,
+              16
+            ],
+            "status": "investigacion_separada_no_enjuiciado_con_gomez_y_alvarez",
+            "note": "Identidad comprobada en copia del auto de abril. EFE informa de separación de su investigación sobre adjudicaciones de contratos; no se le incluye en el juicio oral contra Gómez y Álvarez. No equiparar la separación con absolución ni afirmar condena.",
+            "refs": [
+              "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf",
+              "https://efe.com/espana/2026-09-07/juicio-begona-gomez-vista-previa-peinado/"
+            ],
+            "related": [
+              "f05-causa-begona",
+              "f05-redes-pieza",
+              "f05-redes-remision"
+            ]
+          },
+          {
+            "key": "david",
+            "name": "David Sánchez Pérez-Castejón",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelada",
+            "note": "RTVE informa de 9 años de inhabilitación por prevaricación; absolución de tráfico de influencias en primera instancia. Fiscalía apela la condena y Vox anunció recurso contra la absolución. No se ha confirmado resolución de apelación.",
+            "refs": [
+              "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+              "https://efe.com/espana/2026-07-20/vox-recurso-absolucion-david-sanchez-trafico-influencias/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-fiscalia-recurso-david"
+            ]
+          },
+          {
+            "key": "gallardo",
+            "name": "Miguel Ángel Gallardo Miranda",
+            "caseOrders": [
+              3
+            ],
+            "status": "condena_no_firme_apelada",
+            "note": "EFE recoge el recurso de la defensa del expresidente de la Diputación y la apelación de Fiscalía contra la condena por prevaricación. No se ha localizado fallo de apelación. No se presume firmeza.",
+            "refs": [
+              "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+              "https://efe.com/espana/2026-10-13/gallardo-diputacion-badajoz-recurso/"
+            ],
+            "related": [
+              "f05-sentencia-david-2026",
+              "f05-apelaciones-david-2026"
+            ]
+          }
+        ],
+        "partialPersonReviews": 6,
+        "fullyReviewedPersonRecords": 0
+      }
     }
   },
   "nodes": [
@@ -3677,6 +3805,26 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Servimedia refiere requerimientos de documentación a la empresa pública para esclarecer las alegaciones de irregularidades contractuales. No se han leído los contratos solicitados ni se acredita un perjuicio económico."
         }
       ]
+    },
+    {
+      "id": "f05-begona-auto-abril-2026",
+      "name": "Auto de continuación del procedimiento del jurado · abril de 2026",
+      "kind": "Documento",
+      "subtitle": "11/04/2026 · copia judicial no autenticada",
+      "note": "Copia de 39 páginas del auto de 11/04/2026, procedimiento de jurado 1146/2024. Se comprobaron encabezamiento y parte dispositiva (páginas 38–39): continúa el procedimiento contra tres investigados y se sobresee intrusismo profesional. La resolución es anterior a las decisiones de julio y septiembre; no acredita culpabilidad. CSV no autenticado.",
+      "source": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · auditoría individual · 03/12/2026",
+          "source": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Copia de 39 páginas del auto de 11/04/2026, procedimiento de jurado 1146/2024. Se comprobaron encabezamiento y parte dispositiva (páginas 38–39): continúa el procedimiento contra tres investigados y se sobresee intrusismo profesional. La resolución es anterior a las decisiones de julio y septiembre; no acredita culpabilidad. CSV no autenticado."
+        }
+      ]
     }
   ],
   "edges": [
@@ -5995,6 +6143,30 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-begona-abril-causa",
+      "a": "f05-begona-auto-abril-2026",
+      "b": "f05-causa-begona",
+      "type": "Continuación del procedimiento en abril",
+      "confidence": "documentado",
+      "note": "No constituye condena; intrusismo sobreseído.",
+      "source": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-begona-abril-juicio",
+      "a": "f05-begona-auto-abril-2026",
+      "b": "f05-auto-juicio-begona",
+      "type": "Antecedente procesal de resolución posterior",
+      "confidence": "documentado",
+      "note": "No se confunden las tres personas de abril con las dos acusadas del juicio posterior.",
+      "source": "https://www.rtve.es/noticias/20260921/juez-peinado-abre-juicio-oral-contra-begona-gomez-por-presuntos-delitos-trafico-influencias-malversacion/17233341.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -6957,6 +7129,41 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "La cifra de personas del portal es inconsistente (97/131); la tarjeta de Ceuta no refleja la citación comunicada el 03/12",
       "status": "discrepancia_editorial",
       "ref": "https://latramapsoe.es/"
+    },
+    {
+      "statement": "Álvaro García Ortiz: La nota oficial del Supremo confirma condena por revelación de datos reservados, 2 años de inhabilitación, multa de 7.200 € e indemnización de 10.000 €. Dos magistradas discreparon. No se ha confirmado resolución posterior de amparo; no se ha leído la sentencia íntegra en este lote.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/Nota%20de%20prensa%20SENTENCIA%201000-2025%20.pdf"
+    },
+    {
+      "statement": "Begoña Gómez: Auto de 11/04: continuación de procedimiento y sobreseimiento por intrusismo. Apertura de juicio oral de septiembre por tráfico de influencias y malversación. Fiscalía solicita absolución el 7/10; petición de 13 años procede de acusación popular, no Fiscalía ni condena.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf"
+    },
+    {
+      "statement": "María Cristina Álvarez Rodríguez: Identidad comprobada en copia del auto de 11/04. Apertura de juicio por malversación según resolución de septiembre referida por RTVE. Fiscalía pide absolución. La solicitud de seis años procede de acusación popular, no es pena impuesta.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf"
+    },
+    {
+      "statement": "Juan Carlos Barrabés Cónsul: Identidad comprobada en copia del auto de abril. EFE informa de separación de su investigación sobre adjudicaciones de contratos; no se le incluye en el juicio oral contra Gómez y Álvarez. No equiparar la separación con absolución ni afirmar condena.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf"
+    },
+    {
+      "statement": "David Sánchez Pérez-Castejón: RTVE informa de 9 años de inhabilitación por prevaricación; absolución de tráfico de influencias en primera instancia. Fiscalía apela la condena y Vox anunció recurso contra la absolución. No se ha confirmado resolución de apelación.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml"
+    },
+    {
+      "statement": "Miguel Ángel Gallardo Miranda: EFE recoge el recurso de la defensa del expresidente de la Diputación y la apelación de Fiscalía contra la condena por prevaricación. No se ha localizado fallo de apelación. No se presume firmeza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+    },
+    {
+      "statement": "Auto de abril: parte dispositiva revisada, sobreseimiento de intrusismo; copia sin autenticación",
+      "status": "copia_judicial_consultada_no_autenticada",
+      "ref": "https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf"
     }
   ]
 };
