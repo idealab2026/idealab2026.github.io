@@ -11867,10 +11867,10 @@
     {
       "id": "study-f05-psoe-pieza-secreta-2025",
       "y": 2025,
-      "t": "Apertura de pieza separada secreta sobre pagos en efectivo del PSOE",
+      "t": "Pieza secreta para documentación de pagos en efectivo del PSOE",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
-      "d": "EFE informó de que el juez de la Audiencia Nacional abrió una pieza separada en el caso Koldo, decretó el secreto inicialmente por un mes y dio traslado a Fiscalía Anticorrupción.",
+      "d": "EFE comunicó la incorporación de documentación de pagos 2017–2024 en pieza separada secreta el 17/12/2025; la línea de investigación ya se había abierto en noviembre.",
       "g": [
         "Europa"
       ],
@@ -11889,7 +11889,7 @@
           "f05-financiacion-psoe",
           "f05-an-jci2"
         ],
-        "methodologicalLimits": "Actuación documentada mediante prensa contemporánea. No se ha consultado el documento original ni se acredita culpabilidad o financiación ilegal."
+        "methodologicalLimits": "No confundir con apertura inicial de la investigación el 06/11/2025. Auto de diciembre no consultado."
       }
     },
     {
@@ -14333,6 +14333,202 @@
           "f05-koldo-obras"
         ],
         "methodologicalLimits": "Fecha de publicación o diligencia comunicada. No acredita culpabilidad. Original judicial no consultado."
+      }
+    },
+    {
+      "id": "study-f05-fin-testificales-2025",
+      "y": 2025,
+      "t": "Declaraciones testificales sobre pagos en efectivo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El auto de 31/10 recoge las declaraciones testificales del 29/10 del exgerente y una trabajadora. No se convierte la condición de testigo en imputación; tampoco se da por demostrada la regularidad o irregularidad de los reembolsos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-10-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "29/10/2025 · copia de auto y RTVE",
+          "url": "https://www.elnacional.cat/uploads/s1/55/26/21/76/auto-31-10-25-psoe.pdf"
+        },
+        "relatedTelarana": [
+          "f05-fin-testificales-2025"
+        ],
+        "methodologicalLimits": "Copia de auto no autenticada; se comprobó texto y capturas de cabecera y parte dispositiva. No determina culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-fin-remision-2025",
+      "y": 2025,
+      "t": "Auto del Supremo de remisión de documentación a la Audiencia Nacional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Causa especial 20775/2020. La parte dispositiva remite documentación y declaraciones al Juzgado Central de Instrucción 2 para valorar investigación. No determina responsabilidad penal. Copia publicada por prensa, texto de ocho páginas y capturas de primera y última página consultados; sin autenticación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-10-31",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "31/10/2025 · copia de resolución",
+          "url": "https://www.elnacional.cat/uploads/s1/55/26/21/76/auto-31-10-25-psoe.pdf"
+        },
+        "relatedTelarana": [
+          "f05-fin-auto-remision-2025"
+        ],
+        "methodologicalLimits": "Copia de auto no autenticada; se comprobó texto y capturas de cabecera y parte dispositiva. No determina culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-fin-apertura-noviembre-2025",
+      "y": 2025,
+      "t": "Apertura comunicada de investigación sobre pagos en efectivo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE refiere apertura de la pieza tras recibir documentación del Supremo. El 17/12 se comunicó una pieza secreta con material aportado por el partido, no el inicio de toda investigación. Auto de noviembre no consultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-11-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "06/11/2025 · EFE",
+          "url": "https://efe.com/espana/2025-11-06/psoe-pagos-efectivo-koldo-audiencia-nacional/"
+        },
+        "relatedTelarana": [
+          "f05-fin-apertura-noviembre-2025"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; auto original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-gaslow-2026",
+      "y": 2026,
+      "t": "Propuesta de enjuiciamiento en el caso Gaslow",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE refiere propuesta de juzgar a 16 personas por presunto fraude de IVA de 148 millones correspondiente a 2018–2021. Procedimiento distinto de Villafuel; cifra alegada, no condena ni importe acumulable automáticamente. Auto no consultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "15/06/2026 · EFE",
+          "url": "https://efe.com/economia/2026-06-15/pedraz-propone-juzgar-16-personas-fraude-148-millones-iva-hidrocarburos/"
+        },
+        "relatedTelarana": [
+          "f05-gaslow-2026"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; auto original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-villalobos-octubre-2026",
+      "y": 2026,
+      "t": "Comparecencia de investigado en diligencias sobre nacionalidad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press refiere que el exviceministro investigado se acogió al derecho a no declarar el 30/10; el 10/11 comunicó una nueva citación para el 24/11 tras recibirse documentación registral. No se ha comprobado el resultado de esa citación ni la falsedad documental.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "30/10 y 10/11/2026 · Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-exviceministro-venezolano-nervis-villalobos-rechaza-declarar-juez-caso-leire-diez-20261030110431.html"
+        },
+        "relatedTelarana": [
+          "f05-leire-nacionalidad-villalobos"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; auto original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-villalobos-noviembre-2026",
+      "y": 2026,
+      "t": "Comunicación de nueva citación en diligencias de nacionalidad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press refiere que el exviceministro investigado se acogió al derecho a no declarar el 30/10; el 10/11 comunicó una nueva citación para el 24/11 tras recibirse documentación registral. No se ha comprobado el resultado de esa citación ni la falsedad documental.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "30/10 y 10/11/2026 · Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-juez-caso-leire-cita-nuevo-exviceministro-venezolano-nervis-villalobos-imputado-24-noviembre-20261110120959.html"
+        },
+        "relatedTelarana": [
+          "f05-leire-nacionalidad-villalobos"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; auto original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-tcu-partidos-2024",
+      "y": 2024,
+      "t": "Publicación de fiscalización de cuentas de partidos de 2020",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Nota institucional sobre 25 formaciones: 14 carecían de sistema de prevención de riesgos penales. Dato agregado, no atribución al PSOE ni prueba de delitos en la pieza. No se ha consultado el informe íntegro.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-06-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "28/06/2024 · Tribunal de Cuentas",
+          "url": "https://tcu.es/es/Comunicacion-y-Espacio-Divulgativo/Los-partidos-politicos-ingresaron-245-millones-de-euros-en-2020/"
+        },
+        "relatedTelarana": [
+          "f05-tcu-partidos-2020"
+        ],
+        "methodologicalLimits": "Nota institucional agregada, informe íntegro no leído."
       }
     }
   ]
