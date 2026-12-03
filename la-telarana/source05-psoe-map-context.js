@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "trece_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "catorce_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 13,
+      "caseCountWithPartialIndependentReview": 14,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -2760,6 +2760,166 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "El diario oficial recoge la intervención de Lora sobre el consejo gestor, el plan de viabilidad y el reembolso. Es constancia institucional de su testimonio, no auditoría independiente del expediente de concesión."
         }
       ]
+    },
+    {
+      "id": "f05-moscoso-causa",
+      "name": "Causa sobre el nombramiento de jueza de paz en Villaluenga",
+      "kind": "Procedimiento",
+      "subtitle": "Comunicada 04/06/2026 · presunta prevaricación",
+      "note": "Europa Press y El País describen la admisión de una querella de Fiscalía contra el entonces senador Alfonso Carlos Moscoso y su esposa. No se ha leído el auto original ni se ha localizado sentencia o perjuicio económico cuantificado.",
+      "source": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press y El País describen la admisión de una querella de Fiscalía contra el entonces senador Alfonso Carlos Moscoso y su esposa. No se ha leído el auto original ni se ha localizado sentencia o perjuicio económico cuantificado."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-reglamento",
+      "name": "Reglamento 3/1995 de los Jueces de Paz · artículo 23",
+      "kind": "Norma",
+      "subtitle": "Acuerdo del CGPJ de 07/06/1995",
+      "note": "El texto publicado en el BOE establece la incompatibilidad de la función de juez de paz con la pertenencia a partidos políticos o sindicatos. Su existencia no prueba por sí sola el cumplimiento de los elementos de un delito en el caso concreto.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-17001&lang=es",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-17001&lang=es",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El texto publicado en el BOE establece la incompatibilidad de la función de juez de paz con la pertenencia a partidos políticos o sindicatos. Su existencia no prueba por sí sola el cumplimiento de los elementos de un delito en el caso concreto."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-constitucion",
+      "name": "Constitución española · artículo 127.1",
+      "kind": "Norma",
+      "subtitle": "Incompatibilidad de afiliación política de jueces en activo",
+      "note": "El texto oficial de la Constitución establece restricciones de afiliación política y sindical para jueces, magistrados y fiscales en activo. Se registra como marco normativo, no como una declaración judicial de culpabilidad de los investigados.",
+      "source": "https://www.boe.es/eli/es/c/1978/12/27/%281%29/con/20260520",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/eli/es/c/1978/12/27/%281%29/con/20260520",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El texto oficial de la Constitución establece restricciones de afiliación política y sindical para jueces, magistrados y fiscales en activo. Se registra como marco normativo, no como una declaración judicial de culpabilidad de los investigados."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-pleno",
+      "name": "Propuesta municipal de nombramiento de jueza de paz",
+      "kind": "Actuación institucional referida",
+      "subtitle": "30/03/2023 · Villaluenga del Rosario",
+      "note": "Diario de Cádiz describe el relato de Fiscalía sobre la aprobación unánime de la única candidatura en el pleno municipal. No se han leído el acta municipal original ni el expediente completo de selección.",
+      "source": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Diario de Cádiz describe el relato de Fiscalía sobre la aprobación unánime de la única candidatura en el pleno municipal. No se han leído el acta municipal original ni el expediente completo de selección."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-nombramiento",
+      "name": "Nombramiento por la Sala de Gobierno del TSJA",
+      "kind": "Actuación institucional referida",
+      "subtitle": "04/07/2023 · según relato publicado",
+      "note": "La prensa atribuye a la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía el nombramiento tras la propuesta municipal. No se ha consultado directamente el acuerdo ni se infiere responsabilidad del tribunal.",
+      "source": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La prensa atribuye a la Sala de Gobierno del Tribunal Superior de Justicia de Andalucía el nombramiento tras la propuesta municipal. No se ha consultado directamente el acuerdo ni se infiere responsabilidad del tribunal."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-defensa",
+      "name": "Comunicado de defensa de Moscoso difundido por el PSOE de Cádiz",
+      "kind": "Declaración pública",
+      "subtitle": "05/06/2026 · posición de parte",
+      "note": "ElDiario.es recoge la posición de que el cargo era honorífico y no remunerado, y los hechos carecerían de relevancia penal. Es una declaración de parte; no constituye prueba de inexistencia de incompatibilidad ni sentencia absolutoria.",
+      "source": "https://www.eldiario.es/andalucia/cadiz/psoe-cadiz-sale-defensa-senador-propone-esposa-jueza-paz-cargo-honorifico_1_13278741.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.eldiario.es/andalucia/cadiz/psoe-cadiz-sale-defensa-senador-propone-esposa-jueza-paz-cargo-honorifico_1_13278741.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "ElDiario.es recoge la posición de que el cargo era honorífico y no remunerado, y los hechos carecerían de relevancia penal. Es una declaración de parte; no constituye prueba de inexistencia de incompatibilidad ni sentencia absolutoria."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-baja",
+      "name": "Baja parlamentaria de Alfonso Carlos Moscoso",
+      "kind": "Actuación institucional",
+      "subtitle": "05/10/2026 · XV Legislatura",
+      "note": "La ficha oficial del Senado registra la baja del senador por Cádiz con la disolución de la Cámara el 5 de octubre de 2026. Este hecho institucional no acredita culpabilidad ni determina por sí solo el resultado de la causa.",
+      "source": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html%3Bjsessionid%3DhxclqzbC33xgCQmM9nH4MdsMgM5GwPsb3rXRMqlGZNsTfW0s8NQm%21664144263?id1=18311&legis=15",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html%3Bjsessionid%3DhxclqzbC33xgCQmM9nH4MdsMgM5GwPsb3rXRMqlGZNsTfW0s8NQm%21664144263?id1=18311&legis=15",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La ficha oficial del Senado registra la baja del senador por Cádiz con la disolución de la Cámara el 5 de octubre de 2026. Este hecho institucional no acredita culpabilidad ni determina por sí solo el resultado de la causa."
+        }
+      ]
+    },
+    {
+      "id": "f05-moscoso-remision",
+      "name": "Remisión de la causa Moscoso a Ubrique",
+      "kind": "Actuación procesal referida",
+      "subtitle": "Comunicada 14/10/2026 · prórroga hasta abril de 2027",
+      "note": "Cádiz Noticias informa de que el Supremo remitió las actuaciones al tribunal de instancia competente tras perder el investigado su aforamiento y prorrogó la instrucción. No se ha consultado el auto original ni se conoce el desenlace posterior.",
+      "source": "https://cadiznoticias.es/el-supremo-envia-a-ubrique-la-causa-contra-alfonso-moscoso-tras-perder-su-aforamiento/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://cadiznoticias.es/el-supremo-envia-a-ubrique-la-causa-contra-alfonso-moscoso-tras-perder-su-aforamiento/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Cádiz Noticias informa de que el Supremo remitió las actuaciones al tribunal de instancia competente tras perder el investigado su aforamiento y prorrogó la instrucción. No se ha consultado el auto original ni se conoce el desenlace posterior."
+        }
+      ]
     }
   ],
   "edges": [
@@ -4430,6 +4590,114 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-causa-portal",
+      "a": "f05-moscoso-causa",
+      "b": "f05-portal",
+      "type": "Contraste independiente de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente periodística externa; no acredita culpabilidad.",
+      "source": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-reg-causa",
+      "a": "f05-moscoso-reglamento",
+      "b": "f05-moscoso-causa",
+      "type": "Norma de incompatibilidad citada",
+      "confidence": "documentado",
+      "note": "No sustituye la resolución judicial de los hechos.",
+      "source": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-ce-reg",
+      "a": "f05-moscoso-constitucion",
+      "b": "f05-moscoso-reglamento",
+      "type": "Marco constitucional de incompatibilidad",
+      "confidence": "documentado",
+      "note": "Relación normativa, no atribución de delito.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-17001&lang=es",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-pleno-nombramiento",
+      "a": "f05-moscoso-pleno",
+      "b": "f05-moscoso-nombramiento",
+      "type": "Propuesta y nombramiento referidos",
+      "confidence": "documentado",
+      "note": "No se ha consultado el expediente original.",
+      "source": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-nombramiento-causa",
+      "a": "f05-moscoso-nombramiento",
+      "b": "f05-moscoso-causa",
+      "type": "Actuación objeto de investigación",
+      "confidence": "documentado",
+      "note": "No acredita nombramiento delictivo por sí solo.",
+      "source": "https://elpais.com/espana/2026-06-04/el-supremo-abre-una-causa-contra-un-senador-del-psoe-por-proponer-el-nombramiento-de-su-esposa-como-jueza-de-paz.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-defensa-causa",
+      "a": "f05-moscoso-defensa",
+      "b": "f05-moscoso-causa",
+      "type": "Posición pública de la defensa",
+      "confidence": "documentado",
+      "note": "Fuente de parte, no prueba de inocencia o culpabilidad.",
+      "source": "https://www.eldiario.es/andalucia/cadiz/psoe-cadiz-sale-defensa-senador-propone-esposa-jueza-paz-cargo-honorifico_1_13278741.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-baja-remision",
+      "a": "f05-moscoso-baja",
+      "b": "f05-moscoso-remision",
+      "type": "Pérdida de aforamiento y cambio de competencia",
+      "confidence": "documentado",
+      "note": "No equivale a archivo o condena.",
+      "source": "https://cadiznoticias.es/el-supremo-envia-a-ubrique-la-causa-contra-alfonso-moscoso-tras-perder-su-aforamiento/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-remision-causa",
+      "a": "f05-moscoso-remision",
+      "b": "f05-moscoso-causa",
+      "type": "Continuación en tribunal de instancia",
+      "confidence": "documentado",
+      "note": "No se ha leído el auto original.",
+      "source": "https://cadiznoticias.es/el-supremo-envia-a-ubrique-la-causa-contra-alfonso-moscoso-tras-perder-su-aforamiento/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-moscoso-reg-nombramiento",
+      "a": "f05-moscoso-reglamento",
+      "b": "f05-moscoso-nombramiento",
+      "type": "Marco aplicable a la función judicial",
+      "confidence": "documentado",
+      "note": "No acredita el conocimiento o intención de las personas investigadas.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-17001&lang=es",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -5117,6 +5385,56 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Comparecencia de asesor jurídico de Globalia 23/04/2026 sobre devolución y plan de viabilidad; testimonio de parte",
       "status": "testimonio_parlamentario_documentado",
       "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_675.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal"
+    },
+    {
+      "statement": "Causa sobre el nombramiento de jueza de paz en Villaluenga",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html"
+    },
+    {
+      "statement": "Reglamento 3/1995 de los Jueces de Paz · artículo 23",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-1995-17001&lang=es"
+    },
+    {
+      "statement": "Constitución española · artículo 127.1",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/eli/es/c/1978/12/27/%281%29/con/20260520"
+    },
+    {
+      "statement": "Propuesta municipal de nombramiento de jueza de paz",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html"
+    },
+    {
+      "statement": "Nombramiento por la Sala de Gobierno del TSJA",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html"
+    },
+    {
+      "statement": "Comunicado de defensa de Moscoso difundido por el PSOE de Cádiz",
+      "status": "declaracion_de_parte_documentada",
+      "ref": "https://www.eldiario.es/andalucia/cadiz/psoe-cadiz-sale-defensa-senador-propone-esposa-jueza-paz-cargo-honorifico_1_13278741.html"
+    },
+    {
+      "statement": "Baja parlamentaria de Alfonso Carlos Moscoso",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html%3Bjsessionid%3DhxclqzbC33xgCQmM9nH4MdsMgM5GwPsb3rXRMqlGZNsTfW0s8NQm%21664144263?id1=18311&legis=15"
+    },
+    {
+      "statement": "Remisión de la causa Moscoso a Ubrique",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://cadiznoticias.es/el-supremo-envia-a-ubrique-la-causa-contra-alfonso-moscoso-tras-perder-su-aforamiento/"
+    },
+    {
+      "statement": "Fiscalía atribuye afiliación y participación en actos de partido; no se ha consultado prueba original ni se declara acreditado un delito",
+      "status": "alegacion_atribuida_no_verificada_directamente",
+      "ref": "https://elpais.com/espana/2026-06-04/el-supremo-abre-una-causa-contra-un-senador-del-psoe-por-proponer-el-nombramiento-de-su-esposa-como-jueza-de-paz.html"
+    },
+    {
+      "statement": "Consulta previa a Fiscalía sobre competencia y prórroga tras pérdida de aforamiento, informada el 11 de octubre",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-estudia-causa-moscoso-perder-escano_0_2008213922.html"
     }
   ]
 };

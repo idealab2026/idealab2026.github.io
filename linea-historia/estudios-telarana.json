@@ -13223,6 +13223,176 @@
         ],
         "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
       }
+    },
+    {
+      "id": "study-f05-moscoso-pleno-2023",
+      "y": 2023,
+      "t": "Propuesta de nombramiento de jueza de paz en Villaluenga del Rosario",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Diario de Cádiz recoge el relato de la Fiscalía según el cual el pleno aprobó por unanimidad la única candidatura y la remitió al TSJA. No se ha consultado el acta original.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-03-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Diario de Cádiz",
+          "url": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html"
+        },
+        "relatedTelarana": [
+          "f05-moscoso-pleno"
+        ],
+        "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
+      }
+    },
+    {
+      "id": "study-f05-moscoso-nombramiento-2023",
+      "y": 2023,
+      "t": "Nombramiento de jueza de paz de Villaluenga del Rosario según actuaciones referidas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Diario de Cádiz informa de que la Sala de Gobierno del TSJA acordó el nombramiento el 4 de julio de 2023 tras recibir la propuesta municipal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-07-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Diario de Cádiz",
+          "url": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-abre-causa-alcalde-villaluenga_0_2006938184.html"
+        },
+        "relatedTelarana": [
+          "f05-moscoso-nombramiento"
+        ],
+        "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
+      }
+    },
+    {
+      "id": "study-f05-moscoso-apertura-2026",
+      "y": 2026,
+      "t": "Comunicación de apertura de causa sobre nombramiento judicial en Villaluenga",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó de la apertura de causa por el Supremo a raíz de una querella de Fiscalía. Se documenta la comunicación procesal y no la acreditación de los hechos investigados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-abre-causa-senador-psoe-proponer-jueza-paz-esposa-tambien-partido-20260604125250.html"
+        },
+        "relatedTelarana": [
+          "f05-moscoso-causa",
+          "f05-moscoso-reglamento"
+        ],
+        "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
+      }
+    },
+    {
+      "id": "study-f05-moscoso-defensa-2026",
+      "y": 2026,
+      "t": "Difusión de la posición de defensa de Moscoso",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "ElDiario.es informó del comunicado en que se alegó el carácter honorífico del puesto y la ausencia de relevancia penal. Se registra como declaración de parte, no como conclusión judicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "elDiario.es",
+          "url": "https://www.eldiario.es/andalucia/cadiz/psoe-cadiz-sale-defensa-senador-propone-esposa-jueza-paz-cargo-honorifico_1_13278741.html"
+        },
+        "relatedTelarana": [
+          "f05-moscoso-defensa"
+        ],
+        "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
+      }
+    },
+    {
+      "id": "study-f05-moscoso-baja-2026",
+      "y": 2026,
+      "t": "Baja parlamentaria de Alfonso Carlos Moscoso",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La ficha oficial del Senado registra la baja por disolución de la Cámara. La pérdida de condición parlamentaria es un hecho distinto de la resolución de la investigación judicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Senado de España",
+          "url": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/index.html%3Bjsessionid%3DhxclqzbC33xgCQmM9nH4MdsMgM5GwPsb3rXRMqlGZNsTfW0s8NQm%21664144263?id1=18311&legis=15"
+        },
+        "relatedTelarana": [
+          "f05-moscoso-baja"
+        ],
+        "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
+      }
+    },
+    {
+      "id": "study-f05-moscoso-remision-2026",
+      "y": 2026,
+      "t": "Comunicación de traslado a Ubrique de la causa sobre Moscoso",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cádiz Noticias informó de la remisión al tribunal de instancia y la ampliación de la instrucción hasta abril de 2027 tras la pérdida del aforamiento.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Cádiz Noticias",
+          "url": "https://cadiznoticias.es/el-supremo-envia-a-ubrique-la-causa-contra-alfonso-moscoso-tras-perder-su-aforamiento/"
+        },
+        "relatedTelarana": [
+          "f05-moscoso-remision",
+          "f05-moscoso-causa"
+        ],
+        "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
+      }
     }
   ]
 }
