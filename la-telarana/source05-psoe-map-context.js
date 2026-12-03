@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "dieciseis_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "inventario_historico_contraste_parcial_completo_reconciliacion_actual_pendiente",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 16,
+      "caseCountWithPartialIndependentReview": 17,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -79,7 +79,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         "study-f01-zapatero-prorroga-investigacion-2026",
         "study-f05-sepi-teruel-2026",
         "study-f05-sepi-forestalia-2026"
-      ]
+      ],
+      "historicalIndexPartialReviewComplete": true,
+      "inventoryRecheckedAt": "2026-12-03",
+      "historicalIndexPartialReviewRatio": 1,
+      "latestInventoryReconciliationPending": true
     }
   },
   "nodes": [
@@ -3260,6 +3264,166 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Cadena SER y El País describen el traslado de la investigación a la Fiscalía Europea y archivo de la pieza en el juzgado remitente. No equivale a sobreseimiento material definitivo de los hechos ni acredita culpabilidad."
         }
       ]
+    },
+    {
+      "id": "f05-cloacas-economica",
+      "name": "Pieza económica separada del caso Leire Díez",
+      "kind": "Procedimiento",
+      "subtitle": "Comunicada 31/07/2026",
+      "note": "EFE informa de la apertura de una pieza para almacenar y examinar documentación bancaria sensible, a solicitud de la UCO. Se distingue de la pieza de pagos en efectivo del caso Koldo. No se ha consultado el auto original.",
+      "source": "https://efe.com/espana/2026-07-31/caso-leire-rastrea-cuentas-psoe-zarrias/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-07-31/caso-leire-rastrea-cuentas-psoe-zarrias/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la apertura de una pieza para almacenar y examinar documentación bancaria sensible, a solicitud de la UCO. Se distingue de la pieza de pagos en efectivo del caso Koldo. No se ha consultado el auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-ferraz",
+      "name": "Requerimiento de documentación económica en Ferraz",
+      "kind": "Actuación procesal referida",
+      "subtitle": "27/05/2026",
+      "note": "RTVE informa de la actuación de la Guardia Civil ordenada por Pedraz para obtener documentación y archivos sobre pagos relacionados con Leire Díez. No acredita por sí misma financiación ilícita.",
+      "source": "https://www.rtve.es/noticias/20260527/uco-registra-ferraz-presunta-financiacion-irregular-psoe/17087384.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260527/uco-registra-ferraz-presunta-financiacion-irregular-psoe/17087384.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la actuación de la Guardia Civil ordenada por Pedraz para obtener documentación y archivos sobre pagos relacionados con Leire Díez. No acredita por sí misma financiación ilícita."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-informe",
+      "name": "Informe UCO sobre pagos recibidos por Leire Díez",
+      "kind": "Documento referido",
+      "subtitle": "Comunicado 14/07/2026 · 43.225 €",
+      "note": "EFE describe dos conjuntos de pagos, de 16.000 y 27.225 euros, que la UCO relaciona con fondos previamente abonados por el PSOE. No se han leído originales bancarios ni se ha probado finalidad delictiva.",
+      "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE describe dos conjuntos de pagos, de 16.000 y 27.225 euros, que la UCO relaciona con fondos previamente abonados por el PSOE. No se han leído originales bancarios ni se ha probado finalidad delictiva."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-zano",
+      "name": "Pagos atribuidos a Zaño Sociedad Consultora",
+      "kind": "Operación económica referida",
+      "subtitle": "Cuatro transferencias de 4.000 €",
+      "note": "EFE refiere que la UCO identificó cuatro transferencias a Díez y dedujo el origen de los fondos por la coincidencia temporal con facturas al PSOE. No se acredita que los servicios facturados fueran ficticios.",
+      "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE refiere que la UCO identificó cuatro transferencias a Díez y dedujo el origen de los fondos por la coincidencia temporal con facturas al PSOE. No se acredita que los servicios facturados fueran ficticios."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-oliver",
+      "name": "Pagos atribuidos a Oliver Gruppe",
+      "kind": "Operación económica referida",
+      "subtitle": "27.225 € · posible intermediación de otra sociedad",
+      "note": "EFE refiere pagos de Oliver Gruppe a Díez cuyo origen la UCO sitúa en el PSOE mediante I. Oliver & Partners. Es la hipótesis del informe policial descrito por prensa, no una resolución judicial ni prueba de ilicitud.",
+      "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE refiere pagos de Oliver Gruppe a Díez cuyo origen la UCO sitúa en el PSOE mediante I. Oliver & Partners. Es la hipótesis del informe policial descrito por prensa, no una resolución judicial ni prueba de ilicitud."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-cuentas",
+      "name": "Diligencia de obtención de información de cuentas",
+      "kind": "Actuación procesal referida",
+      "subtitle": "81 cuentas · 6 del PSOE · 12 entidades financieras",
+      "note": "EFE y RTVE informan de la solicitud judicial de movimientos y saldos de cuentas relacionadas con distintas personas y entidades. El alcance de la diligencia no constituye imputación de todos los titulares ni prueba de delito.",
+      "source": "https://www.rtve.es/noticias/20260731/juez-del-caso-leire-ordena-rastrear-cuentas-del-psoe-zarrias-desde-2024/17175478.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260731/juez-del-caso-leire-ordena-rastrear-cuentas-del-psoe-zarrias-desde-2024/17175478.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y RTVE informan de la solicitud judicial de movimientos y saldos de cuentas relacionadas con distintas personas y entidades. El alcance de la diligencia no constituye imputación de todos los titulares ni prueba de delito."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-requerimiento",
+      "name": "Requerimientos de justificación de pagos entre despachos",
+      "kind": "Actuación procesal referida",
+      "subtitle": "11/11/2026 · 105.122,76 € en una operación",
+      "note": "Cadena SER informa de la petición de justificar un pago entre despachos y de otra diligencia sobre los honorarios de defensa de Koldo. El receptor del primer pago lo atribuye a servicios legales; no se suma a los 43.225 euros.",
+      "source": "https://cadenaser.com/nacional/2026/11/11/el-juez-pedraz-pregunta-si-los-pagos-de-okdiario-son-los-unicos-por-la-defensa-de-koldo-cadena-ser/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://cadenaser.com/nacional/2026/11/11/el-juez-pedraz-pregunta-si-los-pagos-de-okdiario-son-los-unicos-por-la-defensa-de-koldo-cadena-ser/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Cadena SER informa de la petición de justificar un pago entre despachos y de otra diligencia sobre los honorarios de defensa de Koldo. El receptor del primer pago lo atribuye a servicios legales; no se suma a los 43.225 euros."
+        }
+      ]
+    },
+    {
+      "id": "f05-cloacas-entrega",
+      "name": "Entrega de documentación de servicios jurídicos por el PSOE",
+      "kind": "Actuación procesal referida",
+      "subtitle": "Comunicada 18/11/2026 · periodo 2021–2025",
+      "note": "Cadena SER informa de que el partido presentó relación de abogados y despachos, encargos e importes en respuesta al requerimiento. Los documentos se incorporaron a una pieza reservada; no se han leído ni se declara su validez.",
+      "source": "https://cadenaser.com/nacional/2026/11/18/el-psoe-entrega-al-juez-del-caso-leire-la-lista-de-todos-los-abogados-contratados-por-el-partido-desde-2021-cadena-ser/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://cadenaser.com/nacional/2026/11/18/el-psoe-entrega-al-juez-del-caso-leire-la-lista-de-todos-los-abogados-contratados-por-el-partido-desde-2021-cadena-ser/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Cadena SER informa de que el partido presentó relación de abogados y despachos, encargos e importes en respuesta al requerimiento. Los documentos se incorporaron a una pieza reservada; no se han leído ni se declara su validez."
+        }
+      ]
     }
   ],
   "edges": [
@@ -5290,6 +5454,138 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-pieza-leire",
+      "a": "f05-cloacas-economica",
+      "b": "f05-leire-causa",
+      "type": "Pieza económica del procedimiento",
+      "confidence": "documentado",
+      "note": "No se extienden hipótesis a otras piezas.",
+      "source": "https://efe.com/espana/2026-07-31/caso-leire-rastrea-cuentas-psoe-zarrias/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-pieza-portal",
+      "a": "f05-cloacas-economica",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente periodística externa; no atribuye culpabilidad.",
+      "source": "https://efe.com/espana/2026-07-31/caso-leire-rastrea-cuentas-psoe-zarrias/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-ferraz-pieza",
+      "a": "f05-cloacas-ferraz",
+      "b": "f05-cloacas-economica",
+      "type": "Obtención previa de documentos",
+      "confidence": "documentado",
+      "note": "No acredita por sí sola finalidad ilícita.",
+      "source": "https://www.rtve.es/noticias/20260527/uco-registra-ferraz-presunta-financiacion-irregular-psoe/17087384.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-informe-pieza",
+      "a": "f05-cloacas-informe",
+      "b": "f05-cloacas-economica",
+      "type": "Informe policial referido",
+      "confidence": "documentado",
+      "note": "No se ha leído el informe original.",
+      "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-zano-informe",
+      "a": "f05-cloacas-zano",
+      "b": "f05-cloacas-informe",
+      "type": "Componente de pagos referidos",
+      "confidence": "documentado",
+      "note": "No se suma al total de 43.225 euros.",
+      "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-oliver-informe",
+      "a": "f05-cloacas-oliver",
+      "b": "f05-cloacas-informe",
+      "type": "Componente de pagos referidos",
+      "confidence": "documentado",
+      "note": "No se suma al total de 43.225 euros.",
+      "source": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-cuentas-pieza",
+      "a": "f05-cloacas-cuentas",
+      "b": "f05-cloacas-economica",
+      "type": "Diligencia bancaria",
+      "confidence": "documentado",
+      "note": "No constituye imputación de todos los titulares.",
+      "source": "https://www.rtve.es/noticias/20260731/juez-del-caso-leire-ordena-rastrear-cuentas-del-psoe-zarrias-desde-2024/17175478.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-requerimiento-pieza",
+      "a": "f05-cloacas-requerimiento",
+      "b": "f05-cloacas-economica",
+      "type": "Justificación de otras operaciones",
+      "confidence": "documentado",
+      "note": "No acredita ilicitud ni se agrega al total anterior.",
+      "source": "https://cadenaser.com/nacional/2026/11/11/el-juez-pedraz-pregunta-si-los-pagos-de-okdiario-son-los-unicos-por-la-defensa-de-koldo-cadena-ser/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-entrega-abogados",
+      "a": "f05-cloacas-entrega",
+      "b": "f05-leire-abogados",
+      "type": "Respuesta a requerimiento previo",
+      "confidence": "documentado",
+      "note": "No se ha consultado documentación reservada.",
+      "source": "https://cadenaser.com/nacional/2026/11/18/el-psoe-entrega-al-juez-del-caso-leire-la-lista-de-todos-los-abogados-contratados-por-el-partido-desde-2021-cadena-ser/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-entrega-pieza",
+      "a": "f05-cloacas-entrega",
+      "b": "f05-cloacas-economica",
+      "type": "Documentación incorporada a pieza reservada",
+      "confidence": "documentado",
+      "note": "No permite validar contenido de facturas.",
+      "source": "https://cadenaser.com/nacional/2026/11/18/el-psoe-entrega-al-juez-del-caso-leire-la-lista-de-todos-los-abogados-contratados-por-el-partido-desde-2021-cadena-ser/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-cloacas-imputacion-pieza",
+      "a": "f05-leire-imputacion-psoe",
+      "b": "f05-cloacas-economica",
+      "type": "Decisión sobre posible imputación de persona jurídica",
+      "confidence": "documentado",
+      "note": "No se imputó al partido en esa decisión, ni se afirma archivo definitivo.",
+      "source": "https://www.huffingtonpost.es/politica/el-juez-pedraz-descarta-imputar-psoe-caso-leire-diez-f202610.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -6132,6 +6428,56 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Aclaración de ausencia de Begoña Gómez como investigada en la pieza y traslado de competencia",
       "status": "verificado_prensa_con_limites",
       "ref": "https://elpais.com/espana/2026-08-04/el-juez-peinado-devuelve-a-la-fiscalia-europea-la-investigacion-a-barrabes-por-presunto-fraude-en-una-adjudicacion-de-redes.html"
+    },
+    {
+      "statement": "Pieza económica separada del caso Leire Díez",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-07-31/caso-leire-rastrea-cuentas-psoe-zarrias/"
+    },
+    {
+      "statement": "Requerimiento de documentación económica en Ferraz",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260527/uco-registra-ferraz-presunta-financiacion-irregular-psoe/17087384.shtml"
+    },
+    {
+      "statement": "Informe UCO sobre pagos recibidos por Leire Díez",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/"
+    },
+    {
+      "statement": "Pagos atribuidos a Zaño Sociedad Consultora",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/"
+    },
+    {
+      "statement": "Pagos atribuidos a Oliver Gruppe",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/"
+    },
+    {
+      "statement": "Diligencia de obtención de información de cuentas",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260731/juez-del-caso-leire-ordena-rastrear-cuentas-del-psoe-zarrias-desde-2024/17175478.shtml"
+    },
+    {
+      "statement": "Requerimientos de justificación de pagos entre despachos",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://cadenaser.com/nacional/2026/11/11/el-juez-pedraz-pregunta-si-los-pagos-de-okdiario-son-los-unicos-por-la-defensa-de-koldo-cadena-ser/"
+    },
+    {
+      "statement": "Entrega de documentación de servicios jurídicos por el PSOE",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://cadenaser.com/nacional/2026/11/18/el-psoe-entrega-al-juez-del-caso-leire-la-lista-de-todos-los-abogados-contratados-por-el-partido-desde-2021-cadena-ser/"
+    },
+    {
+      "statement": "No imputación por ahora de la persona jurídica, sin archivo definitivo",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.huffingtonpost.es/politica/el-juez-pedraz-descarta-imputar-psoe-caso-leire-diez-f202610.html"
+    },
+    {
+      "statement": "El portal declara 19 causas; el índice histórico contiene 17. No se han recuperado todas las tarjetas actuales",
+      "status": "discrepancia_de_inventario_documentada",
+      "ref": "https://latramapsoe.es/"
     }
   ]
 };

@@ -13762,6 +13762,149 @@
         ],
         "methodologicalLimits": "Se documenta el acto administrativo, parlamentario o comunicación procesal; no se acredita culpabilidad ni perjuicio. No se han leído autos o informes policiales originales."
       }
+    },
+    {
+      "id": "study-f05-cloacas-ferraz-2026",
+      "y": 2026,
+      "t": "Requerimiento de documentación en Ferraz en el caso Leire",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la actuación de la Guardia Civil ordenada por el instructor para obtener documentación y archivos electrónicos sobre pagos relacionados con Leire Díez.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-05-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260527/uco-registra-ferraz-presunta-financiacion-irregular-psoe/17087384.shtml"
+        },
+        "relatedTelarana": [
+          "f05-cloacas-ferraz"
+        ],
+        "methodologicalLimits": "Se documenta la comunicación de la diligencia o hipótesis policial, no su conclusión penal. No se han consultado autos, informes o extractos bancarios originales."
+      }
+    },
+    {
+      "id": "study-f05-cloacas-informe-2026",
+      "y": 2026,
+      "t": "Comunicación de informe policial sobre 43.225 euros recibidos por Leire Díez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó del análisis policial de dos conjuntos de transferencias y del origen atribuido a fondos abonados por el PSOE. No se acredita finalidad delictiva.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-07-14/uco-pagos-psoe-a-leire-diez-por-valor-de-43-225-euros/"
+        },
+        "relatedTelarana": [
+          "f05-cloacas-informe",
+          "f05-cloacas-zano",
+          "f05-cloacas-oliver"
+        ],
+        "methodologicalLimits": "Se documenta la comunicación de la diligencia o hipótesis policial, no su conclusión penal. No se han consultado autos, informes o extractos bancarios originales."
+      }
+    },
+    {
+      "id": "study-f05-cloacas-apertura-2026",
+      "y": 2026,
+      "t": "Comunicación de apertura de pieza económica del caso Leire Díez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE y RTVE informaron de la apertura de una pieza reservada y de la petición de información sobre 81 cuentas bancarias, seis relacionadas con el PSOE.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-31",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-07-31/caso-leire-rastrea-cuentas-psoe-zarrias/"
+        },
+        "relatedTelarana": [
+          "f05-cloacas-economica",
+          "f05-cloacas-cuentas"
+        ],
+        "methodologicalLimits": "Se documenta la comunicación de la diligencia o hipótesis policial, no su conclusión penal. No se han consultado autos, informes o extractos bancarios originales."
+      }
+    },
+    {
+      "id": "study-f05-cloacas-requerimiento-2026",
+      "y": 2026,
+      "t": "Información sobre nuevos requerimientos de justificación de pagos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cadena SER informó de requerimientos judiciales relativos a honorarios y a un pago entre despachos por 105.122,76 euros, sin determinar su ilicitud.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Cadena SER",
+          "url": "https://cadenaser.com/nacional/2026/11/11/el-juez-pedraz-pregunta-si-los-pagos-de-okdiario-son-los-unicos-por-la-defensa-de-koldo-cadena-ser/"
+        },
+        "relatedTelarana": [
+          "f05-cloacas-requerimiento"
+        ],
+        "methodologicalLimits": "Se documenta la comunicación de la diligencia o hipótesis policial, no su conclusión penal. No se han consultado autos, informes o extractos bancarios originales."
+      }
+    },
+    {
+      "id": "study-f05-cloacas-entrega-2026",
+      "y": 2026,
+      "t": "Información sobre entrega de documentación jurídica del PSOE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cadena SER informó de la respuesta del partido al requerimiento de información de servicios jurídicos contratados entre 2021 y 2025, incorporada a una pieza reservada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Cadena SER",
+          "url": "https://cadenaser.com/nacional/2026/11/18/el-psoe-entrega-al-juez-del-caso-leire-la-lista-de-todos-los-abogados-contratados-por-el-partido-desde-2021-cadena-ser/"
+        },
+        "relatedTelarana": [
+          "f05-cloacas-entrega"
+        ],
+        "methodologicalLimits": "Se documenta la comunicación de la diligencia o hipótesis policial, no su conclusión penal. No se han consultado autos, informes o extractos bancarios originales."
+      }
     }
   ]
 }
