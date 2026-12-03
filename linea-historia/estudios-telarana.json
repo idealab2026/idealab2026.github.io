@@ -12995,6 +12995,234 @@
         ],
         "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
       }
+    },
+    {
+      "id": "study-f05-ae-rescate-2020",
+      "y": 2020,
+      "t": "Autorización de la financiación pública a Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Consejo de Ministros autorizó la operación de 475 millones de euros para las tres sociedades solicitantes, dividida en 240 millones de préstamo participativo y 235 millones ordinario.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-11-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "La Moncloa",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx"
+        },
+        "relatedTelarana": [
+          "f05-ae-rescate",
+          "f05-ae-participativo",
+          "f05-ae-ordinario"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-exclusion-2025",
+      "y": 2025,
+      "t": "Comunicación de exclusión del rescate Air Europa de la causa Begoña Gómez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó de que la Audiencia Provincial de Madrid dejó el rescate fuera del objeto de aquella instrucción y anuló el requerimiento de información dirigido a SEPI.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-05-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-audiencia-provincial-deja-fuera-caso-begona-gomez-rescate-air-europa-revoca-dos-imputaciones-20250516132248.html"
+        },
+        "relatedTelarana": [
+          "f05-ae-exclusion"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-devolucion-2025",
+      "y": 2025,
+      "t": "SEPI confirma la devolución anticipada de Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El fondo confirmó la recuperación del total de 475 millones de euros de principal y los intereses correspondientes, con un año de anticipación respecto del vencimiento.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-11-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "SEPI",
+          "url": "https://sepi.es/es/sala-de-prensa/noticias/el-fasee-recibe-la-devolucion-total-anticipada-de-la-ayuda-concedida-air"
+        },
+        "relatedTelarana": [
+          "f05-ae-devolucion",
+          "f05-ae-rescate"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-uco-2026",
+      "y": 2026,
+      "t": "Información sobre informe UCO relativo al rescate Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó de que la unidad policial no apreciaba nuevos hechos que justificasen investigar la concesión en el procedimiento contra Begoña Gómez.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-02-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-uco-responde-juez-caso-begona-gomez-no-hay-nuevos-hechos-rescate-air-europa-investigar-20260209140630.html"
+        },
+        "relatedTelarana": [
+          "f05-ae-uco"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-senado-2026",
+      "y": 2026,
+      "t": "Comparecencia parlamentaria de SEPI sobre el rescate Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Diario de Sesiones número 659 recoge preguntas y respuestas del vicepresidente de SEPI relativas al consejo gestor, al plan de viabilidad y a la devolución.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Diario de Sesiones",
+          "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_659.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "f05-ae-senado"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-apertura-2026",
+      "y": 2026,
+      "t": "Comunicación de admisión de querellas por la concesión del rescate Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la admisión por el Juzgado de Instrucción 49 de Madrid de querellas de PP y Vox y la citación del vicepresidente de SEPI como investigado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260608/juez-admite-querella-pp-vox-por-rescate-air-europa-cita-como-investigado-vicepresidente-sepi/17105500.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ae-causa"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-lora-2026",
+      "y": 2026,
+      "t": "Declaración judicial del vicepresidente de SEPI por Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la declaración judicial de Bartolomé Lora y de reuniones previas a la solicitud formal del apoyo. No se han consultado las actuaciones originales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260703/vicepresidente-sepi-reconoce-reuniones-con-air-europa-antes-se-abriera-plazo-para-rescate/17142312.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ae-declaracion"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
+    },
+    {
+      "id": "study-f05-ae-testigos-2026",
+      "y": 2026,
+      "t": "Comparecencias testificales en la investigación del rescate Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE y EFE informaron de cinco declaraciones de testigos y señalaron que el vicepresidente de SEPI continuaba siendo el único investigado en la causa a esa fecha.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-23",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20261123/aagesen-niega-presiones-irregularidades-rescate-air-europa/17327176.shtml"
+        },
+        "relatedTelarana": [
+          "f05-ae-testigos",
+          "f05-ae-causa"
+        ],
+        "methodologicalLimits": "Se documenta la decisión, comunicación o testimonio descrito, no culpabilidad ni regularidad integral. No se ha consultado el expediente judicial completo."
+      }
     }
   ]
 }

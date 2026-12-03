@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "doce_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "trece_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 12,
+      "caseCountWithPartialIndependentReview": 13,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -2560,6 +2560,206 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "RTVE recoge peticiones de ocho años para Juan Bernardo Fuentes Curbelo, once para Taishet Fuentes, trece para Navarro Tacoronte y dos para Espinosa. Son solicitudes de la acusación, no condenas; no se ha leído el escrito fiscal."
         }
       ]
+    },
+    {
+      "id": "f05-ae-rescate",
+      "name": "Financiación pública temporal a Air Europa",
+      "kind": "Operación administrativa",
+      "subtitle": "03/11/2020 · 475 M€",
+      "note": "El Consejo de Ministros autorizó la aprobación de apoyo a Air Europa Holding, Air Europa Líneas Aéreas y Aeronova mediante dos préstamos. La autorización no constituye prueba de la regularidad o irregularidad de todo el expediente.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El Consejo de Ministros autorizó la aprobación de apoyo a Air Europa Holding, Air Europa Líneas Aéreas y Aeronova mediante dos préstamos. La autorización no constituye prueba de la regularidad o irregularidad de todo el expediente."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-participativo",
+      "name": "Préstamo participativo Air Europa",
+      "kind": "Instrumento financiero",
+      "subtitle": "240 M€ · autorización 03/11/2020",
+      "note": "La referencia oficial del Consejo de Ministros desglosa 240 millones de euros como préstamo participativo. Es principal de financiación, no subvención perdida ni importe judicialmente defraudado.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La referencia oficial del Consejo de Ministros desglosa 240 millones de euros como préstamo participativo. Es principal de financiación, no subvención perdida ni importe judicialmente defraudado."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-ordinario",
+      "name": "Préstamo ordinario Air Europa",
+      "kind": "Instrumento financiero",
+      "subtitle": "235 M€ · autorización 03/11/2020",
+      "note": "El acuerdo oficial identifica 235 millones de euros como préstamo ordinario, complementario al participativo. El total de 475 millones no debe sumarse de nuevo a los dos componentes.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El acuerdo oficial identifica 235 millones de euros como préstamo ordinario, complementario al participativo. El total de 475 millones no debe sumarse de nuevo a los dos componentes."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-devolucion",
+      "name": "Cancelación anticipada del préstamo público de Air Europa",
+      "kind": "Operación financiera",
+      "subtitle": "06/11/2025 · comunicado SEPI",
+      "note": "SEPI confirma recuperación del principal completo y los intereses correspondientes un año antes del vencimiento previsto. No se publica importe exacto de intereses ni se considera resuelta la investigación sobre la concesión.",
+      "source": "https://sepi.es/es/sala-de-prensa/noticias/el-fasee-recibe-la-devolucion-total-anticipada-de-la-ayuda-concedida-air",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://sepi.es/es/sala-de-prensa/noticias/el-fasee-recibe-la-devolucion-total-anticipada-de-la-ayuda-concedida-air",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "SEPI confirma recuperación del principal completo y los intereses correspondientes un año antes del vencimiento previsto. No se publica importe exacto de intereses ni se considera resuelta la investigación sobre la concesión."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-exclusion",
+      "name": "Exclusión del rescate de la causa Begoña Gómez",
+      "kind": "Actuación procesal",
+      "subtitle": "Comunicada 16/05/2025",
+      "note": "Europa Press recoge la decisión de la Audiencia Provincial de Madrid de excluir el rescate del objeto de aquella instrucción. No se ha consultado el auto original ni se extiende la decisión a procedimientos diferentes.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-provincial-deja-fuera-caso-begona-gomez-rescate-air-europa-revoca-dos-imputaciones-20250516132248.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-audiencia-provincial-deja-fuera-caso-begona-gomez-rescate-air-europa-revoca-dos-imputaciones-20250516132248.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press recoge la decisión de la Audiencia Provincial de Madrid de excluir el rescate del objeto de aquella instrucción. No se ha consultado el auto original ni se extiende la decisión a procedimientos diferentes."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-uco",
+      "name": "Informe UCO sobre ausencia de nuevos hechos · Air Europa",
+      "kind": "Documento referido",
+      "subtitle": "Comunicado 09/02/2026",
+      "note": "Europa Press informa que la UCO no identificó nuevos hechos que justificasen investigar nuevamente el rescate en el procedimiento de Begoña Gómez. No se ha leído el informe original y no se extrapola a otra causa.",
+      "source": "https://www.europapress.es/nacional/noticia-uco-responde-juez-caso-begona-gomez-no-hay-nuevos-hechos-rescate-air-europa-investigar-20260209140630.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-uco-responde-juez-caso-begona-gomez-no-hay-nuevos-hechos-rescate-air-europa-investigar-20260209140630.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press informa que la UCO no identificó nuevos hechos que justificasen investigar nuevamente el rescate en el procedimiento de Begoña Gómez. No se ha leído el informe original y no se extrapola a otra causa."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-causa",
+      "name": "Investigación judicial sobre concesión del rescate Air Europa",
+      "kind": "Procedimiento",
+      "subtitle": "Juzgado de Instrucción 49 de Madrid",
+      "note": "RTVE informa de la admisión de querellas por presunta prevaricación administrativa y requerimiento de documentación a SEPI. No se ha leído el auto original ni se ha localizado sentencia sobre esta causa.",
+      "source": "https://www.rtve.es/noticias/20260608/juez-admite-querella-pp-vox-por-rescate-air-europa-cita-como-investigado-vicepresidente-sepi/17105500.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260608/juez-admite-querella-pp-vox-por-rescate-air-europa-cita-como-investigado-vicepresidente-sepi/17105500.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la admisión de querellas por presunta prevaricación administrativa y requerimiento de documentación a SEPI. No se ha leído el auto original ni se ha localizado sentencia sobre esta causa."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-declaracion",
+      "name": "Declaración judicial de Bartolomé Lora",
+      "kind": "Actuación procesal",
+      "subtitle": "03/07/2026 · investigado",
+      "note": "RTVE atribuye a fuentes jurídicas la declaración sobre reuniones previas de julio de 2020 con la aerolínea. No se ha consultado la grabación o acta y no se considera acreditado un trato de favor.",
+      "source": "https://www.rtve.es/noticias/20260703/vicepresidente-sepi-reconoce-reuniones-con-air-europa-antes-se-abriera-plazo-para-rescate/17142312.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260703/vicepresidente-sepi-reconoce-reuniones-con-air-europa-antes-se-abriera-plazo-para-rescate/17142312.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE atribuye a fuentes jurídicas la declaración sobre reuniones previas de julio de 2020 con la aerolínea. No se ha consultado la grabación o acta y no se considera acreditado un trato de favor."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-testigos",
+      "name": "Comparecencias testificales sobre el rescate Air Europa",
+      "kind": "Actuación procesal",
+      "subtitle": "23/11/2026 · cinco testigos",
+      "note": "EFE y RTVE informan de cinco comparecencias y de que Lora era el único investigado en esa fecha. Se distinguen testigos de investigados; las declaraciones de ausencia de irregularidades son testimonios, no conclusiones judiciales.",
+      "source": "https://www.rtve.es/noticias/20261123/aagesen-niega-presiones-irregularidades-rescate-air-europa/17327176.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261123/aagesen-niega-presiones-irregularidades-rescate-air-europa/17327176.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y RTVE informan de cinco comparecencias y de que Lora era el único investigado en esa fecha. Se distinguen testigos de investigados; las declaraciones de ausencia de irregularidades son testimonios, no conclusiones judiciales."
+        }
+      ]
+    },
+    {
+      "id": "f05-ae-senado",
+      "name": "Comparecencia parlamentaria del vicepresidente de SEPI",
+      "kind": "Actuación parlamentaria",
+      "subtitle": "15/04/2026 · Diario de Sesiones 659",
+      "note": "El diario oficial recoge la intervención de Lora sobre el consejo gestor, el plan de viabilidad y el reembolso. Es constancia institucional de su testimonio, no auditoría independiente del expediente de concesión.",
+      "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_659.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_659.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El diario oficial recoge la intervención de Lora sobre el consejo gestor, el plan de viabilidad y el reembolso. Es constancia institucional de su testimonio, no auditoría independiente del expediente de concesión."
+        }
+      ]
     }
   ],
   "edges": [
@@ -4086,6 +4286,150 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-fasee",
+      "a": "f05-ae-rescate",
+      "b": "f05-sepi-fasee",
+      "type": "Financiación autorizada con cargo al fondo",
+      "confidence": "documentado",
+      "note": "Fuente institucional; no implica regularidad o ilegalidad del expediente.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-part-rescate",
+      "a": "f05-ae-participativo",
+      "b": "f05-ae-rescate",
+      "type": "Componente de financiación",
+      "confidence": "documentado",
+      "note": "No sumar al total de 475 millones como importe adicional.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-ord-rescate",
+      "a": "f05-ae-ordinario",
+      "b": "f05-ae-rescate",
+      "type": "Componente de financiación",
+      "confidence": "documentado",
+      "note": "No sumar al total de 475 millones como importe adicional.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-dev-rescate",
+      "a": "f05-ae-devolucion",
+      "b": "f05-ae-rescate",
+      "type": "Cancelación íntegra anticipada",
+      "confidence": "documentado",
+      "note": "No prueba por sí sola regularidad administrativa de concesión.",
+      "source": "https://sepi.es/es/sala-de-prensa/noticias/el-fasee-recibe-la-devolucion-total-anticipada-de-la-ayuda-concedida-air",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-ex-begona",
+      "a": "f05-ae-exclusion",
+      "b": "f05-causa-begona",
+      "type": "Delimitación del objeto de instrucción",
+      "confidence": "documentado",
+      "note": "No equivale a cierre de otras causas.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-provincial-deja-fuera-caso-begona-gomez-rescate-air-europa-revoca-dos-imputaciones-20250516132248.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-uco-ex",
+      "a": "f05-ae-uco",
+      "b": "f05-ae-exclusion",
+      "type": "Contraste posterior de nuevos hechos",
+      "confidence": "documentado",
+      "note": "No se ha leído informe original.",
+      "source": "https://www.europapress.es/nacional/noticia-uco-responde-juez-caso-begona-gomez-no-hay-nuevos-hechos-rescate-air-europa-investigar-20260209140630.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-causa-rescate",
+      "a": "f05-ae-causa",
+      "b": "f05-ae-rescate",
+      "type": "Investigación diferenciada de concesión",
+      "confidence": "documentado",
+      "note": "No se atribuye culpabilidad ni se contabiliza el préstamo como daño.",
+      "source": "https://www.rtve.es/noticias/20260608/juez-admite-querella-pp-vox-por-rescate-air-europa-cita-como-investigado-vicepresidente-sepi/17105500.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-causa-portal",
+      "a": "f05-ae-causa",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente periodística externa; no acredita culpabilidad.",
+      "source": "https://www.rtve.es/noticias/20260608/juez-admite-querella-pp-vox-por-rescate-air-europa-cita-como-investigado-vicepresidente-sepi/17105500.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-decl-causa",
+      "a": "f05-ae-declaracion",
+      "b": "f05-ae-causa",
+      "type": "Declaración como investigado",
+      "confidence": "documentado",
+      "note": "No equivale a condena ni prueba trato de favor.",
+      "source": "https://www.rtve.es/noticias/20260703/vicepresidente-sepi-reconoce-reuniones-con-air-europa-antes-se-abriera-plazo-para-rescate/17142312.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-test-causa",
+      "a": "f05-ae-testigos",
+      "b": "f05-ae-causa",
+      "type": "Diligencias testificales",
+      "confidence": "documentado",
+      "note": "No convierte testigos en investigados.",
+      "source": "https://www.rtve.es/noticias/20261123/aagesen-niega-presiones-irregularidades-rescate-air-europa/17327176.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-sen-rescate",
+      "a": "f05-ae-senado",
+      "b": "f05-ae-rescate",
+      "type": "Testimonio parlamentario sobre concesión",
+      "confidence": "documentado",
+      "note": "Fuente primaria del testimonio, no prueba independiente de regularidad.",
+      "source": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_659.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-ae-ex-rescate",
+      "a": "f05-ae-exclusion",
+      "b": "f05-ae-rescate",
+      "type": "Exclusión de objeto en causa diferenciada",
+      "confidence": "documentado",
+      "note": "No implica archivo de la causa independiente.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-provincial-deja-fuera-caso-begona-gomez-rescate-air-europa-revoca-dos-imputaciones-20250516132248.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -4713,6 +5057,66 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Contra sentencia primera pieza cabía recurso; firmeza posterior no acreditada",
       "status": "verificado_prensa_con_limites",
       "ref": "https://www.europapress.es/islas-canarias/noticia-penas-carcel-cohecho-general-espinosa-bautista-navarro-primera-pieza-caso-mediador-20260225150145.html"
+    },
+    {
+      "statement": "Financiación pública temporal a Air Europa",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx"
+    },
+    {
+      "statement": "Préstamo participativo Air Europa",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx"
+    },
+    {
+      "statement": "Préstamo ordinario Air Europa",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2020/refc20201103.aspx"
+    },
+    {
+      "statement": "Cancelación anticipada del préstamo público de Air Europa",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://sepi.es/es/sala-de-prensa/noticias/el-fasee-recibe-la-devolucion-total-anticipada-de-la-ayuda-concedida-air"
+    },
+    {
+      "statement": "Exclusión del rescate de la causa Begoña Gómez",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-audiencia-provincial-deja-fuera-caso-begona-gomez-rescate-air-europa-revoca-dos-imputaciones-20250516132248.html"
+    },
+    {
+      "statement": "Informe UCO sobre ausencia de nuevos hechos · Air Europa",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-uco-responde-juez-caso-begona-gomez-no-hay-nuevos-hechos-rescate-air-europa-investigar-20260209140630.html"
+    },
+    {
+      "statement": "Investigación judicial sobre concesión del rescate Air Europa",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260608/juez-admite-querella-pp-vox-por-rescate-air-europa-cita-como-investigado-vicepresidente-sepi/17105500.shtml"
+    },
+    {
+      "statement": "Declaración judicial de Bartolomé Lora",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260703/vicepresidente-sepi-reconoce-reuniones-con-air-europa-antes-se-abriera-plazo-para-rescate/17142312.shtml"
+    },
+    {
+      "statement": "Comparecencias testificales sobre el rescate Air Europa",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20261123/aagesen-niega-presiones-irregularidades-rescate-air-europa/17327176.shtml"
+    },
+    {
+      "statement": "Comparecencia parlamentaria del vicepresidente de SEPI",
+      "status": "testimonio_parlamentario_documentado",
+      "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_659.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal"
+    },
+    {
+      "statement": "EFE informa de un único investigado a 23/11/2026; no se presume situación posterior",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/economia/2026-11-23/aagesen-ayuda-air-europa/"
+    },
+    {
+      "statement": "Comparecencia de asesor jurídico de Globalia 23/04/2026 sobre devolución y plan de viabilidad; testimonio de parte",
+      "status": "testimonio_parlamentario_documentado",
+      "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DS_C_15_675.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_state=normal"
     }
   ]
 };

@@ -11,15 +11,15 @@ assert.equal(data.metadata.transcriptNeeded,false);
 assert.equal(data.metadata.publisher,"Partido Popular");
 assert.equal(data.metadata.individualCaseFactsVerified,false);
 assert.equal(data.metadata.officialJudicialFilesReviewed,0);
-assert.equal(data.nodes.length,106);
-assert.equal(data.edges.length,127);
+assert.equal(data.nodes.length,116);
+assert.equal(data.edges.length,139);
 assert.deepEqual(data.nodes.filter(n=>n.kind==="Persona").map(n=>n.id).sort(),["f05-abalos","f05-cerdan","f05-koldo-garcia","f05-victor-aldama"],"Solo personas con respaldo judicial directamente consultado");
 assert(data.nodes.filter(n=>n.kind==="Persona"&&n.id!=="f05-cerdan").every(n=>n.source.includes("sentencia_caso_mascarillas_220626.pdf")&&n.subtitle.includes("Condenado")));
 assert(data.nodes.some(n=>n.id==="f05-cerdan"&&n.subtitle.startsWith("Investigado")&&n.source.endsWith("auto-libertad-cerdan.pdf")&&/No existe aquí declaración judicial de culpabilidad/.test(n.note)));
 assert(!data.edges.some(e=>(e.a==="f05-cerdan"||e.b==="f05-cerdan")&&/Condena|Propietario|Titularidad/i.test(e.type)));
 assert(data.nodes.every(n=>n.note.length>=150));
 const ids=new Set(data.nodes.map(n=>n.id));
-assert.equal(ids.size,106);
+assert.equal(ids.size,116);
 for(const edge of data.edges){
  assert(edge.confidence==="documentado");
  assert(ids.has(edge.a)&&ids.has(edge.b));
@@ -42,7 +42,7 @@ assert(modules.some(m=>m.key==="IDEA_TELARANA_SOURCE05_EDITORIAL"&&m.kind==="mer
 assert(!html.includes("source-review-rows"));
 assert.equal(data.metadata.coverageAudit.sourceTextCoverage,null);
 assert.equal(data.metadata.coverageAudit.inventoryComplete,false);
-assert.equal(data.metadata.coverageAudit.caseCountWithPartialIndependentReview,12);
+assert.equal(data.metadata.coverageAudit.caseCountWithPartialIndependentReview,13);
 assert.equal(data.metadata.coverageAudit.secondaryHistoricalIndex.labels.length,17);
 assert.equal(data.metadata.coverageAudit.latestIndexedDeclaredCaseCount,19);
 assert(!data.edges.some(e=>/Financiación ilegal acreditada|Financia ilícitamente/i.test(e.type)));
