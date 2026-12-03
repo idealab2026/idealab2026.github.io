@@ -1102,14 +1102,14 @@
       "docTranscriptCreated": false,
       "publisher": "Partido Popular",
       "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
-      "sourceNodesDocumented": 20,
-      "sourceRelationsDocumented": 21,
+      "sourceNodesDocumented": 34,
+      "sourceRelationsDocumented": 40,
       "judicialFilesIndependentlyVerified": 0,
       "userRequestedSourceConsolidation": true,
-      "qualityNotes": "Causa 20557/2024 contrastada con memoria de Fiscalía y orden del día del TC; recursos y estado actual requieren resolución. No se cotejó expediente íntegro.\nActualizado expediente fiscal y recursos; se conservan dos hitos ya presentes en F01 sin duplicarlos. Inventario dinámico incompleto; no se ha verificado íntegramente ningún expediente.\nÍndice secundario histórico de 17 causas y versión indexada reciente de 19. Dos causas parcialmente contrastadas; no se dispone del inventario actual íntegro ni de autos originales del segundo caso.\nCaso David Sánchez: siete entidades documentales/institucionales y ocho relaciones. Se localizó copia de sentencia, sin acceso al PDF. Condena no firme y recursos incluidos.",
-      "documentaryChecks": 23,
+      "qualityNotes": "Causa 20557/2024 contrastada con memoria de Fiscalía y orden del día del TC; recursos y estado actual requieren resolución. No se cotejó expediente íntegro.\nActualizado expediente fiscal y recursos; se conservan dos hitos ya presentes en F01 sin duplicarlos. Inventario dinámico incompleto; no se ha verificado íntegramente ningún expediente.\nÍndice secundario histórico de 17 causas y versión indexada reciente de 19. Dos causas parcialmente contrastadas; no se dispone del inventario actual íntegro ni de autos originales del segundo caso.\nCaso David Sánchez: siete entidades documentales/institucionales y ocho relaciones. Se localizó copia de sentencia, sin acceso al PDF. Condena no firme y recursos incluidos.\nPieza mascarillas: consulta parcial de copia de STS 418/2026 y BOE. Tres condenados añadidos solo con respaldo directo del fallo. Ningún expediente íntegro verificado.",
+      "documentaryChecks": 35,
       "lastUpdated": "2026-12-03",
-      "timelineVerifiedEventsCommitted": 11,
+      "timelineVerifiedEventsCommitted": 19,
       "timelineEventIds": [
         "study-f05-fiscalia-amparo-2026",
         "study-f05-defensa-amparo-2026",
@@ -1121,7 +1121,15 @@
         "study-f05-david-aclaracion-2026",
         "study-f05-david-recurso-defensa-2026",
         "study-f05-david-recurso-fiscalia-2026",
-        "study-f05-gallardo-recurso-2026"
+        "study-f05-gallardo-recurso-2026",
+        "study-f05-koldo-puertos-2020",
+        "study-f05-koldo-servicios-2020",
+        "study-f05-koldo-adif-2020",
+        "study-f05-koldo-apertura-ts-2024",
+        "study-f05-koldo-separacion-obras-2025",
+        "study-f05-koldo-sentencia-2026",
+        "study-f05-koldo-nulidad-2026",
+        "study-f05-koldo-ejecutoria-2026"
       ]
     },
     {
@@ -2868,9 +2876,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 366,
+    "committedVerifiedEvents": 374,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 228,
+    "fromSourceInReview": 236,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -3068,7 +3076,15 @@
         "study-f05-david-aclaracion-2026",
         "study-f05-david-recurso-defensa-2026",
         "study-f05-david-recurso-fiscalia-2026",
-        "study-f05-gallardo-recurso-2026"
+        "study-f05-gallardo-recurso-2026",
+        "study-f05-koldo-puertos-2020",
+        "study-f05-koldo-servicios-2020",
+        "study-f05-koldo-adif-2020",
+        "study-f05-koldo-apertura-ts-2024",
+        "study-f05-koldo-separacion-obras-2025",
+        "study-f05-koldo-sentencia-2026",
+        "study-f05-koldo-nulidad-2026",
+        "study-f05-koldo-ejecutoria-2026"
       ],
       "7": [
         "study-v7-guantanamo-primeros-detenidos-2002",
@@ -4279,8 +4295,8 @@
         "publisherVerified": "Partido Popular",
         "provenanceVerifiedUrl": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
         "individualCasesVerified": 0,
-        "reviewedEditorialNodes": 20,
-        "editorialEdges": 21,
+        "reviewedEditorialNodes": 34,
+        "editorialEdges": 40,
         "publisherCountDiscrepancyFlagged": true,
         "transcriptNotApplicable": true,
         "transcriptRequired": false,
@@ -4291,12 +4307,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 20,
-            "relations": 21,
+            "entities": 34,
+            "relations": 40,
             "biographies": 0,
             "statements": 3,
-            "independentChecks": 23,
-            "verifiedTimelineEvents": 11,
+            "independentChecks": 35,
+            "verifiedTimelineEvents": 19,
             "captionSegments": 0,
             "expectedEntities": 12,
             "expectedStatements": 20
@@ -4311,17 +4327,17 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Contrastar caso Koldo, pieza mascarillas; recuperar inventario original actualizado de 19 causas y sentencia íntegra del caso David Sánchez. Cobertura global no medida."
+          "nextAction": "Contrastar pieza separada de obras públicas del caso Koldo. Recuperar inventario original actualizado de 19 causas. Cobertura global no medida."
         },
         "caseCoverage": {
           "asOf": "2026-12-03",
           "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
           "declaredCaseCountInAccessibleSnapshot": 17,
-          "caseCountWithPartialIndependentReview": 3,
+          "caseCountWithPartialIndependentReview": 4,
           "caseCountWithCompleteJudicialFileReview": 0,
           "inventoryComplete": false,
           "sourceTextCoverage": null,
-          "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Tres causas con contraste parcial; ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
+          "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Cuatro causas con contraste parcial; una con copia de sentencia consultada parcialmente, ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
           "latestIndexedDeclaredCaseCount": 19,
           "secondaryHistoricalIndex": {
             "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -4346,7 +4362,8 @@
               "Pieza de pagos a las cloacas"
             ],
             "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
-          }
+          },
+          "caseCountWithJudicialDecisionPartiallyInspected": 1
         }
       },
       {

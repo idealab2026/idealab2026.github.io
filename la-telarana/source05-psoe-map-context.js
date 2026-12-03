@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "tres_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "cuatro_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 3,
+      "caseCountWithPartialIndependentReview": 4,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Tres causas con contraste parcial; ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Cuatro causas con contraste parcial; una con copia de sentencia consultada parcialmente, ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -71,7 +71,8 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "Pieza de pagos a las cloacas"
         ],
         "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
-      }
+      },
+      "caseCountWithJudicialDecisionPartiallyInspected": 1
     }
   },
   "nodes": [
@@ -632,6 +633,334 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "La Fiscalía, que no formuló acusación durante el juicio, recurrió la condena por considerar insuficientes los elementos del delito de prevaricación. Se documenta su posición procesal, no una resolución judicial absolutoria."
         }
       ]
+    },
+    {
+      "id": "f05-koldo-mascarillas",
+      "name": "Caso Koldo · pieza mascarillas",
+      "kind": "Procedimiento",
+      "subtitle": "Tribunal Supremo · CE 20775/2020",
+      "note": "La sentencia 418/2026 de 22 de junio de 2026 resuelve la pieza seguida contra tres acusados. No resuelve la totalidad de la causa de la Audiencia Nacional ni la pieza separada de obras públicas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sentencia 418/2026 de 22 de junio de 2026 resuelve la pieza seguida contra tres acusados. No resuelve la totalidad de la causa de la Audiencia Nacional ni la pieza separada de obras públicas."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Páginas 6–7: auto del 23/09/2025 formó pieza separada 20775/2020-II para obras públicas; no se atribuye culpabilidad de esa pieza por la sentencia de mascarillas."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-06/fiscalia-anticorrupcion-caso-koldo/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Fiscalía solicitó el 06/11/2026 el procesamiento de varias personas en la rama de Audiencia Nacional, según EFE. No es una condena ni forma parte del fallo contra los tres acusados."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Páginas 31–34: peticiones a Aldama de dos millones y quinientos mil euros respectivamente; no se presentan esos importes como cobro efectivo."
+        }
+      ]
+    },
+    {
+      "id": "f05-sts-418-2026",
+      "name": "Sentencia 418/2026 del Tribunal Supremo",
+      "kind": "Documento",
+      "subtitle": "22/06/2026 · causa especial 20775/2020",
+      "note": "Copia de 224 páginas alojada en prensa. Consultadas cabecera, antecedentes, apartados relevantes de hechos probados y fallo. No se ha revisado todo el expediente, ni autenticado el CSV independientemente.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Copia de 224 páginas alojada en prensa. Consultadas cabecera, antecedentes, apartados relevantes de hechos probados y fallo. No se ha revisado todo el expediente, ni autenticado el CSV independientemente."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Páginas 31–34 y 90: 6.676.046,09 euros de comisiones agregadas de varios suministros, incluidos otros no enjuiciados en esta pieza; no equivale al perjuicio económico ni al beneficio de solo Puertos y ADIF."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Páginas 218–223: condenas y absoluciones parciales; límites efectivos diferenciados. No se ha leído integralmente cada fundamento jurídico."
+        }
+      ]
+    },
+    {
+      "id": "f05-abalos",
+      "name": "José Luis Ábalos Meco",
+      "kind": "Persona",
+      "subtitle": "Condenado · STS 418/2026",
+      "note": "La Sala Segunda impuso 24 años y tres meses de prisión; límite efectivo de 16 años y seis meses. El fallo también absuelve de otras acusaciones; no se extrapola la condena a otros procedimientos.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Sala Segunda impuso 24 años y tres meses de prisión; límite efectivo de 16 años y seis meses. El fallo también absuelve de otras acusaciones; no se extrapola la condena a otros procedimientos."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-garcia",
+      "name": "Koldo García Izaguirre",
+      "kind": "Persona",
+      "subtitle": "Condenado · STS 418/2026",
+      "note": "El fallo impone penas que suman 19 años, ocho meses y un día de prisión, con máximo efectivo de 15 años. Incluye absoluciones de otros delitos; no se imputan conductas de otras piezas como probadas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El fallo impone penas que suman 19 años, ocho meses y un día de prisión, con máximo efectivo de 15 años. Incluye absoluciones de otros delitos; no se imputan conductas de otras piezas como probadas."
+        }
+      ]
+    },
+    {
+      "id": "f05-victor-aldama",
+      "name": "Víctor de Aldama Delgado",
+      "kind": "Persona",
+      "subtitle": "Condenado · STS 418/2026",
+      "note": "El fallo impone cuatro años y seis meses de prisión por organización criminal y cohecho y aprecia una atenuante cualificada de colaboración. La suspensión de prisión está sujeta a condiciones; no equivale a absolución.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El fallo impone cuatro años y seis meses de prisión por organización criminal y cohecho y aprecia una atenuante cualificada de colaboración. La suspensión de prisión está sujeta a condiciones; no equivale a absolución."
+        }
+      ]
+    },
+    {
+      "id": "f05-soluciones-gestion",
+      "name": "Soluciones de Gestión",
+      "kind": "Organización",
+      "subtitle": "Adjudicataria · contratos de mascarillas",
+      "note": "Los hechos probados, páginas 31–34, documentan adjudicaciones de Puertos del Estado y ADIF por 20 y 12,5 millones de euros. La ficha de la sociedad no constituye una condena penal de todos sus miembros.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Los hechos probados, páginas 31–34, documentan adjudicaciones de Puertos del Estado y ADIF por 20 y 12,5 millones de euros. La ficha de la sociedad no constituye una condena penal de todos sus miembros."
+        }
+      ]
+    },
+    {
+      "id": "f05-puertos-estado",
+      "name": "Puertos del Estado",
+      "kind": "Institución",
+      "subtitle": "Contrato E/019/20 · 20 millones de euros",
+      "note": "La sentencia documenta la adjudicación de ocho millones de mascarillas el 21 de marzo de 2020 a Soluciones de Gestión. No se atribuye responsabilidad penal colectiva al ente ni a su personal.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sentencia documenta la adjudicación de ocho millones de mascarillas el 21 de marzo de 2020 a Soluciones de Gestión. No se atribuye responsabilidad penal colectiva al ente ni a su personal."
+        }
+      ]
+    },
+    {
+      "id": "f05-adif",
+      "name": "ADIF",
+      "kind": "Institución",
+      "subtitle": "Contrato 2.20/04110.0055 · 12,5 millones de euros",
+      "note": "La sentencia documenta la segunda adquisición centralizada de cinco millones de mascarillas, adjudicada el 27 de marzo de 2020 a Soluciones de Gestión. No equivale a condena de la entidad.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sentencia documenta la segunda adquisición centralizada de cinco millones de mascarillas, adjudicada el 27 de marzo de 2020 a Soluciones de Gestión. No equivale a condena de la entidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-deluxe-fortune",
+      "name": "Deluxe Fortune, S.L.",
+      "kind": "Organización",
+      "subtitle": "Sociedad vinculada a Aldama",
+      "note": "La sentencia, páginas 32–34 y 90, identifica la sociedad como parte del contrato de servicios de 22 de marzo de 2020 y canal de comisiones. No se asigna a esta sociedad por separado el importe agregado.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sentencia, páginas 32–34 y 90, identifica la sociedad como parte del contrato de servicios de 22 de marzo de 2020 y canal de comisiones. No se asigna a esta sociedad por separado el importe agregado."
+        }
+      ]
+    },
+    {
+      "id": "f05-mtm180",
+      "name": "MTM 180 Capital, S.L.",
+      "kind": "Organización",
+      "subtitle": "Sociedad vinculada a Aldama",
+      "note": "La sentencia identifica a esta mercantil y Deluxe Fortune como canales de comisiones de varios suministros. El total agregado comprende también contratos fuera del objeto de esta condena.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sentencia identifica a esta mercantil y Deluxe Fortune como canales de comisiones de varios suministros. El total agregado comprende también contratos fuera del objeto de esta condena."
+        }
+      ]
+    },
+    {
+      "id": "f05-orden-tma263",
+      "name": "Orden TMA/263/2020",
+      "kind": "Documento",
+      "subtitle": "20/03/2020 · BOE 21/03/2020",
+      "note": "Regula la compra centralizada de hasta ocho millones de mascarillas mediante Puertos del Estado. La orden administrativa por sí sola no acredita una conducta penal; se contrasta separadamente con el fallo.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-3947",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-3947",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Regula la compra centralizada de hasta ocho millones de mascarillas mediante Puertos del Estado. La orden administrativa por sí sola no acredita una conducta penal; se contrasta separadamente con el fallo."
+        }
+      ]
+    },
+    {
+      "id": "f05-orden-tma292",
+      "name": "Orden TMA/292/2020",
+      "kind": "Documento",
+      "subtitle": "26/03/2020 · BOE 27/03/2020",
+      "note": "Regula la segunda adquisición centralizada de mascarillas mediante ADIF. La publicación en el BOE documenta el marco administrativo, no la responsabilidad penal de las entidades destinatarias.",
+      "source": "https://www.boe.es/eli/es/o/2020/03/26/tma292",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/eli/es/o/2020/03/26/tma292",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Regula la segunda adquisición centralizada de mascarillas mediante ADIF. La publicación en el BOE documenta el marco administrativo, no la responsabilidad penal de las entidades destinatarias."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-nulidad",
+      "name": "Incidentes de nulidad · mascarillas",
+      "kind": "Procedimiento",
+      "subtitle": "14/10/2026 · desestimados",
+      "note": "Europa Press y otros medios informan del rechazo de los incidentes de nulidad de Ábalos y García. No se ha localizado ni revisado en esta consulta una resolución ulterior de amparo constitucional.",
+      "source": "https://www.europapress.es/nacional/noticia-supremo-confirma-condenas-abalos-koldo-rechazar-peticiones-anular-sentencia-mascarillas-20261014131932.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-supremo-confirma-condenas-abalos-koldo-rechazar-peticiones-anular-sentencia-mascarillas-20261014131932.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press y otros medios informan del rechazo de los incidentes de nulidad de Ábalos y García. No se ha localizado ni revisado en esta consulta una resolución ulterior de amparo constitucional."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-ejecutoria",
+      "name": "Ejecutoria de la STS 418/2026",
+      "kind": "Procedimiento",
+      "subtitle": "04/11/2026 · ejecución de sentencia",
+      "note": "EFE informa del requerimiento conjunto de aproximadamente 647.000 euros por conceptos pecuniarios diversos y de los límites máximos de cumplimiento efectivo. No acredita que se hayan abonado ya esas cantidades.",
+      "source": "https://efe.com/espana/2026-11-04/tribunal-supremo-abalos-koldo-aldama/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-04/tribunal-supremo-abalos-koldo-aldama/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa del requerimiento conjunto de aproximadamente 647.000 euros por conceptos pecuniarios diversos y de los límites máximos de cumplimiento efectivo. No acredita que se hayan abonado ya esas cantidades."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-11-26/el-supremo-fija-el-fin-de-la-condena-de-prision-de-abalos-en-mayo-de-2042.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El País informa el 26/11/2026 de liquidaciones y fechas calculadas de cumplimiento. Las fechas pueden cambiar por decisiones penitenciarias o judiciales; suspensión condicional de Aldama."
+        }
+      ]
     }
   ],
   "edges": [
@@ -886,6 +1215,234 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-km-portal",
+      "a": "f05-portal",
+      "b": "f05-koldo-mascarillas",
+      "type": "Pieza incluida en índice editorial",
+      "confidence": "documentado",
+      "note": "El índice secundario del portal enumera esta pieza; no acredita el conjunto de acusaciones.",
+      "source": "https://www.dondevantusimpuestos.com/archivo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-sentencia",
+      "a": "f05-koldo-mascarillas",
+      "b": "f05-sts-418-2026",
+      "type": "Sentencia dictada",
+      "confidence": "documentado",
+      "note": "Cabecera y fallo de la sentencia 418/2026; no comprende las otras piezas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-abalos",
+      "a": "f05-sts-418-2026",
+      "b": "f05-abalos",
+      "type": "Condena judicial",
+      "confidence": "documentado",
+      "note": "Fallo de la sentencia; se distinguen condenas y absoluciones, no se extiende a otras causas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-koldo",
+      "a": "f05-sts-418-2026",
+      "b": "f05-koldo-garcia",
+      "type": "Condena judicial",
+      "confidence": "documentado",
+      "note": "Fallo de la sentencia y límite de cumplimiento; no se presume responsabilidad en otras piezas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-aldama",
+      "a": "f05-sts-418-2026",
+      "b": "f05-victor-aldama",
+      "type": "Condena judicial",
+      "confidence": "documentado",
+      "note": "Fallo y atenuante cualificada; no se confunde suspensión con absolución.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-puertos",
+      "a": "f05-puertos-estado",
+      "b": "f05-soluciones-gestion",
+      "type": "Adjudicación de contrato",
+      "confidence": "documentado",
+      "note": "Páginas 31–32: 20 millones de euros; no equivale a condena de la sociedad.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-adif",
+      "a": "f05-adif",
+      "b": "f05-soluciones-gestion",
+      "type": "Adjudicación de contrato",
+      "confidence": "documentado",
+      "note": "Páginas 33–34: 12,5 millones de euros; no equivale a condena institucional.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-orden1",
+      "a": "f05-orden-tma263",
+      "b": "f05-puertos-estado",
+      "type": "Marco de adquisición",
+      "confidence": "documentado",
+      "note": "Orden de adquisición centralizada; no es prueba de responsabilidad penal.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-3947",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-orden2",
+      "a": "f05-orden-tma292",
+      "b": "f05-adif",
+      "type": "Marco de adquisición",
+      "confidence": "documentado",
+      "note": "Orden de segunda adquisición; no es prueba de responsabilidad penal.",
+      "source": "https://www.boe.es/eli/es/o/2020/03/26/tma292",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-firma1",
+      "a": "f05-abalos",
+      "b": "f05-orden-tma263",
+      "type": "Firma ministerial",
+      "confidence": "documentado",
+      "note": "El BOE identifica al ministro firmante; no demuestra por sí solo el delito.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-3947",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-firma2",
+      "a": "f05-abalos",
+      "b": "f05-orden-tma292",
+      "type": "Firma ministerial",
+      "confidence": "documentado",
+      "note": "El BOE identifica al ministro firmante; no demuestra por sí solo el delito.",
+      "source": "https://www.boe.es/eli/es/o/2020/03/26/tma292",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-deluxe",
+      "a": "f05-victor-aldama",
+      "b": "f05-deluxe-fortune",
+      "type": "Socio y administrador",
+      "confidence": "documentado",
+      "note": "Páginas 33–34: vínculo societario; no se extiende responsabilidad a terceros.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-mtm",
+      "a": "f05-victor-aldama",
+      "b": "f05-mtm180",
+      "type": "Socio y administrador",
+      "confidence": "documentado",
+      "note": "Páginas 33–34: vínculo societario; no se presume responsabilidad de terceros.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-contrato1",
+      "a": "f05-soluciones-gestion",
+      "b": "f05-deluxe-fortune",
+      "type": "Contrato de servicios 22/03/2020",
+      "confidence": "documentado",
+      "note": "Página 32: contrato de servicios; el total de comisiones no corresponde únicamente a esta pieza.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-contrato2",
+      "a": "f05-soluciones-gestion",
+      "b": "f05-mtm180",
+      "type": "Contrato de servicios 22/03/2020",
+      "confidence": "documentado",
+      "note": "Página 32: contrato de servicios; no se atribuye el agregado íntegro a esta sociedad.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-nulidad",
+      "a": "f05-sts-418-2026",
+      "b": "f05-koldo-nulidad",
+      "type": "Incidentes de nulidad desestimados",
+      "confidence": "documentado",
+      "note": "Información de prensa de 14/10; no resuelve eventuales amparos.",
+      "source": "https://www.europapress.es/nacional/noticia-supremo-confirma-condenas-abalos-koldo-rechazar-peticiones-anular-sentencia-mascarillas-20261014131932.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-ejecucion",
+      "a": "f05-sts-418-2026",
+      "b": "f05-koldo-ejecutoria",
+      "type": "Apertura de ejecutoria",
+      "confidence": "documentado",
+      "note": "Información de EFE de 04/11; no prueba cobro efectivo de los importes.",
+      "source": "https://efe.com/espana/2026-11-04/tribunal-supremo-abalos-koldo-aldama/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-pagos",
+      "a": "f05-victor-aldama",
+      "b": "f05-abalos",
+      "type": "Cohecho declarado probado",
+      "confidence": "documentado",
+      "note": "Hechos probados y fallo describen retribuciones; no atribuyen responsabilidad a otros cargos por proximidad política.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-km-pagos2",
+      "a": "f05-victor-aldama",
+      "b": "f05-koldo-garcia",
+      "type": "Cohecho declarado probado",
+      "confidence": "documentado",
+      "note": "Hechos probados y fallo describen retribuciones; no se extrapolan a otras piezas.",
+      "source": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -1028,6 +1585,66 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Última información localizada sobre demora en remisión",
       "status": "estado_reportado_no_certificacion_judicial",
       "ref": "https://www.larazon.es/espana/recurso-david-sanchez-condena-tendra-que-esperar_202611236b0030b6f6da642efef68da1.html"
+    },
+    {
+      "statement": "Identificación de STS 418/2026 y CE 20775/2020",
+      "status": "verificado_copia_sentencia_cabecera",
+      "ref": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+    },
+    {
+      "statement": "Primera orden de compra TMA/263/2020",
+      "status": "verificado_boe",
+      "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-3947"
+    },
+    {
+      "statement": "Segunda orden de compra TMA/292/2020",
+      "status": "verificado_boe",
+      "ref": "https://www.boe.es/eli/es/o/2020/03/26/tma292"
+    },
+    {
+      "statement": "Dos adjudicaciones 20 y 12,5 millones",
+      "status": "verificado_copia_sentencia_hechos_probados",
+      "ref": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+    },
+    {
+      "statement": "Contrato de servicios con Deluxe Fortune y MTM 180",
+      "status": "verificado_copia_sentencia_hechos_probados",
+      "ref": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+    },
+    {
+      "statement": "Comisiones agregadas de varios contratos; no solo Puertos y ADIF",
+      "status": "verificado_copia_sentencia_pagina_90",
+      "ref": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+    },
+    {
+      "statement": "Condenas y absoluciones parciales",
+      "status": "verificado_copia_sentencia_fallo",
+      "ref": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+    },
+    {
+      "statement": "Separación de pieza de obras públicas",
+      "status": "verificado_copia_sentencia_antecedentes",
+      "ref": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+    },
+    {
+      "statement": "Desestimación de incidentes de nulidad",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.europapress.es/nacional/noticia-supremo-confirma-condenas-abalos-koldo-rechazar-peticiones-anular-sentencia-mascarillas-20261014131932.html"
+    },
+    {
+      "statement": "Ejecutoria y requerimiento pecuniario",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://efe.com/espana/2026-11-04/tribunal-supremo-abalos-koldo-aldama/"
+    },
+    {
+      "statement": "Liquidación de condena y suspensión condicional",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://elpais.com/espana/2026-11-26/el-supremo-fija-el-fin-de-la-condena-de-prision-de-abalos-en-mayo-de-2042.html"
+    },
+    {
+      "statement": "Fiscalía solicita procesamiento en rama de Audiencia Nacional",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://efe.com/espana/2026-11-06/fiscalia-anticorrupcion-caso-koldo/"
     }
   ]
 };

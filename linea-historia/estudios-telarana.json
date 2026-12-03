@@ -11379,6 +11379,235 @@
         ],
         "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
       }
+    },
+    {
+      "id": "study-f05-koldo-puertos-2020",
+      "y": 2020,
+      "t": "Adjudicación de mascarillas de Puertos del Estado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La STS 418/2026 documenta la adjudicación del expediente E/019/20 por 20 millones de euros a Soluciones de Gestión, en el marco de la orden ministerial publicada ese día.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-03-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "STS 418/2026 · pp. 31–32",
+          "url": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+        },
+        "relatedTelarana": [
+          "f05-puertos-estado",
+          "f05-soluciones-gestion",
+          "f05-orden-tma263"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-servicios-2020",
+      "y": 2020,
+      "t": "Contrato de servicios entre Soluciones de Gestión y sociedades de Aldama",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La sentencia documenta un contrato de prestación de servicios de Soluciones de Gestión con Deluxe Fortune y MTM 180 Capital, relativo a operaciones de suministros sanitarios.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-03-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "STS 418/2026 · p. 32",
+          "url": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+        },
+        "relatedTelarana": [
+          "f05-soluciones-gestion",
+          "f05-deluxe-fortune",
+          "f05-mtm180"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-adif-2020",
+      "y": 2020,
+      "t": "Adjudicación de mascarillas de ADIF",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La sentencia documenta el contrato de ADIF por 12,5 millones de euros, adjudicado a Soluciones de Gestión el día de publicación de la segunda orden ministerial de adquisición.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-03-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "STS 418/2026 · pp. 33–34",
+          "url": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+        },
+        "relatedTelarana": [
+          "f05-adif",
+          "f05-soluciones-gestion",
+          "f05-orden-tma292"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-apertura-ts-2024",
+      "y": 2024,
+      "t": "El Supremo asume competencia en la causa de Ábalos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Los antecedentes de la sentencia recogen el auto de reapertura de la causa especial 20775/2020 y designación del magistrado instructor, con continuación de actuaciones ante otros órganos competentes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-11-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "STS 418/2026 · p. 3",
+          "url": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+        },
+        "relatedTelarana": [
+          "f05-koldo-mascarillas",
+          "f05-abalos"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-separacion-obras-2025",
+      "y": 2025,
+      "t": "Separación procesal de la pieza de obras públicas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La sentencia reproduce el auto que separa determinados hechos de obras públicas en la causa especial 20775/2020-II. Esta decisión delimita qué hechos se enjuiciaron en la pieza de mascarillas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-09-23",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "STS 418/2026 · pp. 6–7",
+          "url": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+        },
+        "relatedTelarana": [
+          "f05-koldo-mascarillas",
+          "f05-sts-418-2026"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-sentencia-2026",
+      "y": 2026,
+      "t": "Sentencia del Supremo en la pieza de mascarillas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La Sala Segunda condena a Ábalos, García y Aldama por los delitos especificados en el fallo, que incluye absoluciones parciales y límites de cumplimiento efectivo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "STS 418/2026 · fallo",
+          "url": "https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf"
+        },
+        "relatedTelarana": [
+          "f05-sts-418-2026",
+          "f05-abalos",
+          "f05-koldo-garcia",
+          "f05-victor-aldama"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-nulidad-2026",
+      "y": 2026,
+      "t": "Desestimación de incidentes de nulidad en la pieza de mascarillas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informa del rechazo de las solicitudes de nulidad formuladas por Ábalos y Koldo García contra la sentencia condenatoria. No se determina el resultado de eventuales recursos constitucionales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press · 14/10/2026",
+          "url": "https://www.europapress.es/nacional/noticia-supremo-confirma-condenas-abalos-koldo-rechazar-peticiones-anular-sentencia-mascarillas-20261014131932.html"
+        },
+        "relatedTelarana": [
+          "f05-koldo-nulidad",
+          "f05-sts-418-2026"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
+    },
+    {
+      "id": "study-f05-koldo-ejecutoria-2026",
+      "y": 2026,
+      "t": "Apertura de ejecutoria de la sentencia de mascarillas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informa del requerimiento de pago conjunto por aproximadamente 647.000 euros en varios conceptos y de la liquidación de las penas privativas de libertad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 04/11/2026",
+          "url": "https://efe.com/espana/2026-11-04/tribunal-supremo-abalos-koldo-aldama/"
+        },
+        "relatedTelarana": [
+          "f05-koldo-ejecutoria",
+          "f05-sts-418-2026"
+        ],
+        "methodologicalLimits": "Actuación documentada en BOE, copia judicial o prensa según referencia. No se extrapola responsabilidad a otras piezas ni a personas o instituciones no condenadas."
+      }
     }
   ]
 }

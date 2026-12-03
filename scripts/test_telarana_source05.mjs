@@ -11,12 +11,13 @@ assert.equal(data.metadata.transcriptNeeded,false);
 assert.equal(data.metadata.publisher,"Partido Popular");
 assert.equal(data.metadata.individualCaseFactsVerified,false);
 assert.equal(data.metadata.officialJudicialFilesReviewed,0);
-assert.equal(data.nodes.length,20);
-assert.equal(data.edges.length,21);
-assert.equal(data.nodes.filter(n=>n.kind==="Persona").length,0,"No publicar personas imputadas mediante este catálogo sin autos judiciales");
+assert.equal(data.nodes.length,34);
+assert.equal(data.edges.length,40);
+assert.deepEqual(data.nodes.filter(n=>n.kind==="Persona").map(n=>n.id).sort(),["f05-abalos","f05-koldo-garcia","f05-victor-aldama"],"Solo personas condenadas con fallo judicial directamente consultado");
+assert(data.nodes.filter(n=>n.kind==="Persona").every(n=>n.source.includes("sentencia_caso_mascarillas_220626.pdf")&&n.subtitle.includes("Condenado")));
 assert(data.nodes.every(n=>n.note.length>=150));
 const ids=new Set(data.nodes.map(n=>n.id));
-assert.equal(ids.size,20);
+assert.equal(ids.size,34);
 for(const edge of data.edges){
  assert(edge.confidence==="documentado");
  assert(ids.has(edge.a)&&ids.has(edge.b));
@@ -39,7 +40,7 @@ assert(modules.some(m=>m.key==="IDEA_TELARANA_SOURCE05_EDITORIAL"&&m.kind==="mer
 assert(!html.includes("source-review-rows"));
 assert.equal(data.metadata.coverageAudit.sourceTextCoverage,null);
 assert.equal(data.metadata.coverageAudit.inventoryComplete,false);
-assert.equal(data.metadata.coverageAudit.caseCountWithPartialIndependentReview,3);
+assert.equal(data.metadata.coverageAudit.caseCountWithPartialIndependentReview,4);
 assert.equal(data.metadata.coverageAudit.secondaryHistoricalIndex.labels.length,17);
 assert.equal(data.metadata.coverageAudit.latestIndexedDeclaredCaseCount,19);
 console.log("OK: fuente05 iniciada, procedencia partidista identificada, sin imputaciones añadidas como hechos");
