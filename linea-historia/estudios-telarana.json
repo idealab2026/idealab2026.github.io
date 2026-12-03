@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -10930,6 +10930,146 @@
           "f04-amadeo-i"
         ],
         "methodologicalLimits": "Contexto externo documentado. No confirma diálogos reconstruidos, intenciones ni imputaciones adicionales; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-straperlo-conformidad-1934",
+      "y": 1934,
+      "t": "Conformidad de Gobernación en el expediente Straperlo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El documento número 4 del dictamen parlamentario identifica la conformidad del ministro Rafael Salazar Alonso de 25 de agosto de 1934 en el expediente de declaración de no prohibición del juego.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1934-08-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso · dictamen de 1935",
+          "url": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf"
+        },
+        "relatedTelarana": [
+          "f04-rafael-salazar-alonso",
+          "f04-straperlo"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. La prueba de una actuación administrativa o parlamentaria no constituye sentencia penal; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-straperlo-autorizacion-1934",
+      "y": 1934,
+      "t": "Carta de autorización experimental del juego Straperlo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El documento número 12 del dictamen parlamentario registra una carta del subsecretario Eduardo Benzo a Daniel Strauss de 29 de agosto de 1934, en la que se comunica una autorización experimental.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1934-08-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso · dictamen de 1935",
+          "url": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf"
+        },
+        "relatedTelarana": [
+          "f04-eduardo-benzo",
+          "f04-daniel-strauss"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. La prueba de una actuación administrativa o parlamentaria no constituye sentencia penal; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-straperlo-carta-denuncia-1935",
+      "y": 1935,
+      "t": "Carta de denuncia de Strauss al presidente de la República",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El dictamen parlamentario identifica una carta de Daniel Strauss fechada el 5 de septiembre de 1935 y dirigida a Niceto Alcalá-Zamora, acompañada por documentación relativa a los permisos del juego.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1935-09-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso · dictamen de 1935",
+          "url": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf"
+        },
+        "relatedTelarana": [
+          "f04-daniel-strauss",
+          "f04-alcala-zamora"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. La prueba de una actuación administrativa o parlamentaria no constituye sentencia penal; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-straperlo-dictamen-1935",
+      "y": 1935,
+      "t": "Dictamen de la comisión parlamentaria del estraperlo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "El 25 de octubre de 1935 la comisión especial presentó un dictamen que cuestionó la conducta pública de ocho personas, propuso el cese de quienes ejercían funciones delegadas y solicitó investigación judicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1935-10-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso · apéndice 7 al diario 249",
+          "url": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf"
+        },
+        "relatedTelarana": [
+          "f04-congreso-comision",
+          "f04-dictamen-straperlo-1935"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. La prueba de una actuación administrativa o parlamentaria no constituye sentencia penal; audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f04-lerroux-cese-ministro-1935",
+      "y": 1935,
+      "t": "Alejandro Lerroux deja el Ministerio de Estado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 04 · referencia histórica independiente del episodio",
+      "d": "La ficha histórica del Congreso registra el final de su mandato como ministro de Estado el 29 de octubre de 1935. Había dejado la Presidencia del Consejo de Ministros el 25 de septiembre del mismo año.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1935-10-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 4,
+        "sourceTitle": "El duque de Lerma y la corrupción política · Margarita Torres en El Canal del Coronel",
+        "sourceUrl": "https://www.youtube.com/watch?v=DLgQ78xC-54",
+        "confirmedBy": {
+          "label": "Congreso · ficha histórica de Alejandro Lerroux",
+          "url": "https://www.congreso.es/es/historico-diputados?_historicodiputados_mvcRenderCommandName=mostrarDetalle&_historicodiputados_nume=55434&p_p_id=historicodiputados&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "f04-alejandro-lerroux",
+          "f04-straperlo"
+        ],
+        "methodologicalLimits": "Contexto externo documentado. La prueba de una actuación administrativa o parlamentaria no constituye sentencia penal; audio pendiente de cotejo."
       }
     }
   ]

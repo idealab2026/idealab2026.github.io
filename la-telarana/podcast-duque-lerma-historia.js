@@ -8,7 +8,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
     "notebookSourceId": null,
     "guest": "Margarita Torres Sevilla",
     "host": "Pedro Baños",
-    "reviewStage": "revision_textual_secuencial_2050_de_2347_audio_y_qa_pendientes",
+    "reviewStage": "revision_textual_secuencial_2347_de_2347_audio_y_qa_pendientes",
     "transcriptAvailable": true,
     "chapterTimecodesVerifiedFromDescription": true,
     "minutesAreChapterBeginningsNotQuoteTimestamps": true,
@@ -44,7 +44,7 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
         "timeSec": 4885
       }
     ],
-    "methodologicalNote": "Revisión de los primeros 2050 de 2347 segmentos del TXT de subtítulos automáticos. Audio y turnos sin cotejo. Se preserva el trabajo anterior y los límites probatorios.",
+    "methodologicalNote": "Revisión textual secuencial de los 2347 segmentos del TXT de subtítulos automáticos completada. Audio y turnos sin cotejo; contrastes y limitaciones conservados. La cobertura textual no equivale a validación de todas las afirmaciones.",
     "transcriptStoredPrivately": true,
     "transcriptCharacters": 84334,
     "transcriptPrivateDocVerifiedDate": "2026-11-11"
@@ -562,6 +562,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.youtube.com/watch?v=DLgQ78xC-54",
           "status": "alegacion",
           "text": "Pasaje textual identificable «la palabra straperlo nace de una ruleta que acabó por causar el final de y ». El episodio explica el origen del término «estraperlo» en el escándalo de una ruleta de 1935. Se conserva el comentario interpretativo de la fuente, mientras que la existencia de la comisión investigadora se acredita con los archivos del Congreso. Audio y hablante exacto sin cotejo audiovisual."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El Congreso documenta que el negocio no prosperó en Cataluña, pero no acredita aquí la intervención personal de Companys narrada. Distingue el origen del término en 1935 y su uso posterior para el mercado negro. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -604,6 +613,33 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.congreso.es/es/cem/vidparl1933",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Político español, fundador y dirigente del Partido Republicano Radical, que presidió gobiernos de la Segunda República. El caso Straperlo de 1935 implicó a integrantes de su entorno político, entre ellos Aurelio Lerroux. El expediente parlamentario distingue las personas mencionadas y sus actuaciones; no es riguroso imputar por asociación toda conducta a Alejandro Lerroux."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/es/historico-diputados?_historicodiputados_mvcRenderCommandName=mostrarDetalle&_historicodiputados_nume=55434&p_p_id=historicodiputados&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El Congreso fecha el final de su presidencia del Consejo en 25 de septiembre de 1935 y el final de su cargo de ministro de Estado en 29 de octubre de 1935. No se confunden ambos ceses. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El apartado tercero no enumera a Alejandro Lerroux entre los ocho señalados. Las participaciones porcentuales denunciadas no prueban cobros efectivos. No se acredita la anécdota de la carta arrojada ni la cita atribuida a Santiago Carrillo. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/52300",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: PARES documenta actividad periodística en El País, La Publicidad, El Progreso, El Intransigente y El Radical. Las caracterizaciones morales y psicológicas del episodio no son constataciones clínicas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -625,6 +661,15 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.congreso.es/es/cem/vidparl1933",
           "status": "contexto-externo-verificado",
           "text": "El canal marca el inicio de este capítulo en su descripción; el siguiente es contexto independiente y NO una transcripción del vídeo. Comisión especial constituida para investigar las autorizaciones del aparato Straperlo, sus pagos y las actuaciones de funcionarios y políticos. El archivo del Congreso conserva su expediente y describe conclusiones de autenticidad documental y censura ética de varios intervinientes."
+        },
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: La comisión no autenticó todos los documentos; el dictamen enumera los comprobados y solicita investigación judicial. Se ha leído el texto digital del dictamen; las imágenes de las páginas no pudieron recuperarse. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     },
@@ -1498,6 +1543,342 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.revistasmarcialpons.es/revistaayer/article/download/la-estrategia-de-la-corrupcion-el-patrimonio-y-los-negocios-de-l/1409?inline=1",
           "status": "alegacion",
           "text": "ASR 01:02:03–01:12:39: El estudio de Ayer documenta la constitución de la compañía en 1846 por iniciativa de Muñoz y sus socios, como parte de sus inversiones mineras y ferroviarias. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-perlowitz",
+      "name": "Perlowitz (socio de Daniel Strauss)",
+      "kind": "Persona",
+      "subtitle": "Promotor de la ruleta Straperlo",
+      "note": "El Congreso identifica a Perlowitz como socio de Strauss y copromotor de la patente de la ruleta. Se conserva solo el apellido documentado en esta referencia; no se fija nombre completo ni nacionalidad individual adicional.",
+      "photo": "",
+      "source": "https://www.congreso.es/es/cem/vidparl1933",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El Congreso identifica a Perlowitz como socio de Strauss y copromotor de la patente de la ruleta. Se conserva solo el apellido documentado en esta referencia; no se fija nombre completo ni nacionalidad individual adicional. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-aurelio-lerroux",
+      "name": "Aurelio Lerroux",
+      "kind": "Persona",
+      "subtitle": "Sobrino e hijo adoptivo de Alejandro Lerroux",
+      "note": "El Congreso acredita su parentesco y su participación en la investigación parlamentaria. El dictamen del 25 de octubre de 1935 lo incluye entre las personas cuya actuación pública se cuestiona; no equivale a condena penal.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El Congreso acredita su parentesco y su participación en la investigación parlamentaria. El dictamen del 25 de octubre de 1935 lo incluye entre las personas cuya actuación pública se cuestiona; no equivale a condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-juan-pich-pon",
+      "name": "Juan Pich i Pon",
+      "kind": "Persona",
+      "subtitle": "Subsecretario de Marina · Partido Republicano Radical",
+      "note": "El expediente documenta contactos y comunicaciones con Strauss; incluye un cheque de 3.000 pesetas cobrado por Pich. La comisión lo incluyó en la relación de conductas cuestionadas, sin que ello pruebe todos los porcentajes atribuidos.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El expediente documenta contactos y comunicaciones con Strauss; incluye un cheque de 3.000 pesetas cobrado por Pich. La comisión lo incluyó en la relación de conductas cuestionadas, sin que ello pruebe todos los porcentajes atribuidos. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-rafael-salazar-alonso",
+      "name": "Rafael Salazar Alonso",
+      "kind": "Persona",
+      "subtitle": "Ministro de la Gobernación en 1934",
+      "note": "El dictamen reproduce la existencia de una declaración de no prohibición con su conformidad de 25 de agosto y lo incluye entre las personas cuya actuación pública se cuestiona. No es una sentencia penal.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen reproduce la existencia de una declaración de no prohibición con su conformidad de 25 de agosto y lo incluye entre las personas cuya actuación pública se cuestiona. No es una sentencia penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-eduardo-benzo",
+      "name": "Eduardo Benzo Cano",
+      "kind": "Persona",
+      "subtitle": "Subsecretario de Gobernación",
+      "note": "El documento número 12 del dictamen describe una carta suya a Strauss de 29 de agosto de 1934 sobre autorización experimental. La comisión lo incluyó en la relación de conductas cuestionadas.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El documento número 12 del dictamen describe una carta suya a Strauss de 29 de agosto de 1934 sobre autorización experimental. La comisión lo incluyó en la relación de conductas cuestionadas. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-jose-valdivia",
+      "name": "José Valdivia",
+      "kind": "Persona",
+      "subtitle": "Persona identificada por la comisión parlamentaria",
+      "note": "El apartado tercero del dictamen de 25 de octubre de 1935 incluye a José Valdivia en la relación de responsables políticos señalados. No se asigna un pago concreto ni una responsabilidad penal no documentada.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El apartado tercero del dictamen de 25 de octubre de 1935 incluye a José Valdivia en la relación de responsables políticos señalados. No se asigna un pago concreto ni una responsabilidad penal no documentada. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-sigfrido-blasco",
+      "name": "Sigfrido Blasco-Ibáñez Blasco",
+      "kind": "Persona",
+      "subtitle": "Persona identificada por la comisión parlamentaria",
+      "note": "El dictamen recoge su comparecencia y lo incluye en la enumeración de personas cuya actuación pública fue cuestionada. No se le atribuyen todos los hechos denunciados por Strauss.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen recoge su comparecencia y lo incluye en la enumeración de personas cuya actuación pública fue cuestionada. No se le atribuyen todos los hechos denunciados por Strauss. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-santiago-vinardell",
+      "name": "Santiago Vinardell",
+      "kind": "Persona",
+      "subtitle": "Periodista vinculado al asunto Strauss",
+      "note": "El dictamen recoge un telegrama solicitando fondos y una carta de septiembre de 1934 que lo confirma. La existencia de esos documentos no demuestra por sí misma el destino final de todo el dinero solicitado.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen recoge un telegrama solicitando fondos y una carta de septiembre de 1934 que lo confirma. La existencia de esos documentos no demuestra por sí misma el destino final de todo el dinero solicitado. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-miguel-galante",
+      "name": "Miguel Galante",
+      "kind": "Persona",
+      "subtitle": "Persona identificada por la comisión parlamentaria",
+      "note": "El apartado tercero del dictamen parlamentario lo incluye en la relación de conductas cuestionadas. Se conserva el alcance político de la conclusión, sin convertirla en una condena penal.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El apartado tercero del dictamen parlamentario lo incluye en la relación de conductas cuestionadas. Se conserva el alcance político de la conclusión, sin convertirla en una condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-paulino-uzcudun",
+      "name": "Paulino Uzcudun",
+      "kind": "Persona",
+      "subtitle": "Boxeador · participante en el proyecto empresarial",
+      "note": "El documento número 18 del dictamen describe una carta-contrato original de 26 de septiembre de 1934 firmada por Strauss y Uzcudun, relativa a la participación en beneficios de la patente.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El documento número 18 del dictamen describe una carta-contrato original de 26 de septiembre de 1934 firmada por Strauss y Uzcudun, relativa a la participación en beneficios de la patente. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-joaquin-gassa",
+      "name": "Joaquín Gassá",
+      "kind": "Persona",
+      "subtitle": "Participante citado en el expediente del juego",
+      "note": "El documento número 19 del dictamen describe una copia de carta de Strauss a Gassá de 26 de septiembre de 1934 sobre participación en beneficios. No se presume la ejecución del acuerdo ni un delito.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El documento número 19 del dictamen describe una copia de carta de Strauss a Gassá de 26 de septiembre de 1934 sobre participación en beneficios. No se presume la ejecución del acuerdo ni un delito. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-alcala-zamora",
+      "name": "Niceto Alcalá-Zamora",
+      "kind": "Persona",
+      "subtitle": "Presidente de la República",
+      "note": "El dictamen identifica al presidente como destinatario de la carta de denuncia de Strauss fechada el 5 de septiembre de 1935. No se infiere que participara en el negocio ni se fija una fecha de recepción no acreditada.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen identifica al presidente como destinatario de la carta de denuncia de Strauss fechada el 5 de septiembre de 1935. No se infiere que participara en el negocio ni se fija una fecha de recepción no acreditada. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-partido-radical",
+      "name": "Partido Republicano Radical",
+      "kind": "Organización",
+      "subtitle": "Formación política de Alejandro Lerroux",
+      "note": "PARES documenta la trayectoria política de Lerroux y su vinculación al partido. El caso Straperlo y el caso Nombela contribuyeron a su deterioro político; no se atribuye culpabilidad colectiva a sus afiliados.",
+      "photo": "",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/52300",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/52300",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: PARES documenta la trayectoria política de Lerroux y su vinculación al partido. El caso Straperlo y el caso Nombela contribuyeron a su deterioro político; no se atribuye culpabilidad colectiva a sus afiliados. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-dictamen-straperlo-1935",
+      "name": "Dictamen parlamentario del asunto Strauss",
+      "kind": "Documento",
+      "subtitle": "25 de octubre de 1935 · apéndice séptimo al número 249",
+      "note": "La comisión examinó documentos y declaraciones, cuestionó la ética pública de ocho personas y pidió una investigación judicial. El propio dictamen distingue documentos comprobados y otros no comprobados.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: La comisión examinó documentos y declaraciones, cuestionó la ética pública de ocho personas y pidió una investigación judicial. El propio dictamen distingue documentos comprobados y otros no comprobados. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-gran-casino-san-sebastian",
+      "name": "Gran Casino de San Sebastián",
+      "kind": "Organización",
+      "subtitle": "Establecimiento de juego citado en el expediente",
+      "note": "El dictamen acredita que funcionó una sala de juego en San Sebastián y describe el expediente de autorización de dos aparatos Straperlo. No se reproducen como literales los diálogos de la entrevista.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen acredita que funcionó una sala de juego en San Sebastián y describe el expediente de autorización de dos aparatos Straperlo. No se reproducen como literales los diálogos de la entrevista. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-hotel-formentor",
+      "name": "Hotel Formentor",
+      "kind": "Organización",
+      "subtitle": "Establecimiento mallorquín citado en el expediente",
+      "note": "El dictamen acredita que se practicó el juego durante algunos días en Formentor, con publicidad recogida en periódicos. No implica responsabilidad penal de todos los trabajadores o propietarios.",
+      "photo": "",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "topic3d": "historia",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen acredita que se practicó el juego durante algunos días en Formentor, con publicidad recogida en periódicos. No implica responsabilidad penal de todos los trabajadores o propietarios. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
@@ -3062,6 +3443,468 @@ window.IDEA_TELARANA_SOURCE04_HISTORICAL = {
           "source": "https://www.congreso.es/en/web/guest/cem/sexrevol",
           "status": "alegacion",
           "text": "ASR 01:02:03–01:12:39: El Congreso identifica a Prim como principal valedor de Amadeo. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-1",
+      "a": "f04-perlowitz",
+      "b": "f04-daniel-strauss",
+      "type": "Socios promotores de la patente",
+      "confidence": "documentado",
+      "note": "La historia institucional del Congreso identifica a ambos como socios.",
+      "source": "https://www.congreso.es/es/cem/vidparl1933",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: La historia institucional del Congreso identifica a ambos como socios. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-2",
+      "a": "f04-aurelio-lerroux",
+      "b": "f04-alejandro-lerroux",
+      "type": "Sobrino e hijo adoptivo",
+      "confidence": "documentado",
+      "note": "Parentesco documentado por el Congreso; no implica responsabilidad penal compartida.",
+      "source": "https://www.congreso.es/es/cem/vidparl1933",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/es/cem/vidparl1933",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Parentesco documentado por el Congreso; no implica responsabilidad penal compartida. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-3",
+      "a": "f04-daniel-strauss",
+      "b": "f04-juan-pich-pon",
+      "type": "Correspondencia y cheque documentados",
+      "confidence": "documentado",
+      "note": "El dictamen recoge un cheque de 3.000 pesetas ingresadas por Strauss y cobrado por Pich.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen recoge un cheque de 3.000 pesetas ingresadas por Strauss y cobrado por Pich. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-4",
+      "a": "f04-daniel-strauss",
+      "b": "f04-eduardo-benzo",
+      "type": "Carta de autorización experimental",
+      "confidence": "documentado",
+      "note": "Documento número 12, carta de 29 de agosto de 1934.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Documento número 12, carta de 29 de agosto de 1934. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-5",
+      "a": "f04-rafael-salazar-alonso",
+      "b": "f04-straperlo",
+      "type": "Conformidad ministerial en expediente",
+      "confidence": "documentado",
+      "note": "Documento número 4: conformidad ministerial de 25 de agosto de 1934.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Documento número 4: conformidad ministerial de 25 de agosto de 1934. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-6",
+      "a": "f04-daniel-strauss",
+      "b": "f04-santiago-vinardell",
+      "type": "Solicitud de fondos por telegrama y carta",
+      "confidence": "documentado",
+      "note": "Documentos 13 y 14; la solicitud no equivale a prueba del destino final de los fondos.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Documentos 13 y 14; la solicitud no equivale a prueba del destino final de los fondos. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-7",
+      "a": "f04-daniel-strauss",
+      "b": "f04-paulino-uzcudun",
+      "type": "Carta-contrato sobre participación en beneficios",
+      "confidence": "documentado",
+      "note": "Documento 18, original de 26 de septiembre de 1934.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Documento 18, original de 26 de septiembre de 1934. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-8",
+      "a": "f04-daniel-strauss",
+      "b": "f04-joaquin-gassa",
+      "type": "Carta sobre participación en beneficios",
+      "confidence": "documentado",
+      "note": "Documento 19, copia de carta de 26 de septiembre de 1934; no prueba cobro.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Documento 19, copia de carta de 26 de septiembre de 1934; no prueba cobro. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-9",
+      "a": "f04-daniel-strauss",
+      "b": "f04-alcala-zamora",
+      "type": "Destinatario de la denuncia",
+      "confidence": "documentado",
+      "note": "Carta fechada el 5 de septiembre de 1935, no fecha acreditada de recepción.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Carta fechada el 5 de septiembre de 1935, no fecha acreditada de recepción. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-10",
+      "a": "f04-alejandro-lerroux",
+      "b": "f04-partido-radical",
+      "type": "Dirigente político",
+      "confidence": "documentado",
+      "note": "PARES documenta su trayectoria y afiliación.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/52300",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/52300",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: PARES documenta su trayectoria y afiliación. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-11",
+      "a": "f04-congreso-comision",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Emisión del dictamen",
+      "confidence": "documentado",
+      "note": "Dictamen de la comisión especial fechado el 25 de octubre de 1935.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: Dictamen de la comisión especial fechado el 25 de octubre de 1935. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-12",
+      "a": "f04-straperlo",
+      "b": "f04-gran-casino-san-sebastian",
+      "type": "Explotación del juego",
+      "confidence": "documentado",
+      "note": "El apartado segundo del dictamen acredita el funcionamiento de una sala de juego.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El apartado segundo del dictamen acredita el funcionamiento de una sala de juego. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-13",
+      "a": "f04-straperlo",
+      "b": "f04-hotel-formentor",
+      "type": "Explotación del juego",
+      "confidence": "documentado",
+      "note": "El apartado segundo del dictamen acredita que se practicó el juego durante algunos días.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El apartado segundo del dictamen acredita que se practicó el juego durante algunos días. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-14",
+      "a": "f04-jose-valdivia",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-15",
+      "a": "f04-rafael-salazar-alonso",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-16",
+      "a": "f04-eduardo-benzo",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-17",
+      "a": "f04-sigfrido-blasco",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-18",
+      "a": "f04-aurelio-lerroux",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-19",
+      "a": "f04-juan-pich-pon",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-20",
+      "a": "f04-santiago-vinardell",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
+        }
+      ]
+    },
+    {
+      "id": "f04-tramo8-edge-21",
+      "a": "f04-miguel-galante",
+      "b": "f04-dictamen-straperlo-1935",
+      "type": "Persona señalada en el apartado tercero",
+      "confidence": "documentado",
+      "note": "El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal.",
+      "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+      "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+      "claimStatus": "hecho_documentado_contexto_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "canal-coronel-margarita-torres-lerma-2024-04-04",
+          "title": "Fuente 04 · revisión de subtítulos automáticos, sin cotejo de audio",
+          "publishedAt": "2024-04-04",
+          "timeSec": null,
+          "source": "https://www.congreso.es/docu/PHist/docs/07repu/apendice_7_al_249.pdf",
+          "status": "alegacion",
+          "text": "ASR 01:12:36–01:23:33: El dictamen parlamentario identifica su actuación pública como contraria a la ética exigible; solicita investigación judicial y no constituye condena penal. Contexto externo; atribución y minutaje de audio pendientes de cotejo."
         }
       ]
     }
