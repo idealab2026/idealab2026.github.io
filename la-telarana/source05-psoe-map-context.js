@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "diez_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "once_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 10,
+      "caseCountWithPartialIndependentReview": 11,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -76,7 +76,9 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "crossSourceTimelineReferences": [
         "study-f01-zapatero-imputacion-2026",
         "study-f01-zapatero-declaracion-2026",
-        "study-f01-zapatero-prorroga-investigacion-2026"
+        "study-f01-zapatero-prorroga-investigacion-2026",
+        "study-f05-sepi-teruel-2026",
+        "study-f05-sepi-forestalia-2026"
       ]
     }
   },
@@ -2238,6 +2240,146 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Cinco Días recoge la previsión sindical de que la compañía solicite concurso el 4 de diciembre de 2026. A la fecha de análisis no se ha acreditado la presentación efectiva ni declaración judicial de concurso."
         }
       ]
+    },
+    {
+      "id": "f05-forest-teruel",
+      "name": "Diligencias previas 429/2024 · Teruel",
+      "kind": "Procedimiento",
+      "subtitle": "Investigación ambiental · operación Perserte",
+      "note": "El comunicado empresarial identifica el número de diligencias y confirma el auto de inhibición del 17 de noviembre. La compañía niega haber sido llamada como investigada en Teruel; no se ha consultado el expediente original.",
+      "source": "https://forestalia.com/2026/11/20/comunicado/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://forestalia.com/2026/11/20/comunicado/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El comunicado empresarial identifica el número de diligencias y confirma el auto de inhibición del 17 de noviembre. La compañía niega haber sido llamada como investigada en Teruel; no se ha consultado el expediente original."
+        }
+      ]
+    },
+    {
+      "id": "f05-forest-perserte",
+      "name": "Operación Perserte",
+      "kind": "Actuación policial",
+      "subtitle": "03/03/2026 · UCOMA / Guardia Civil",
+      "note": "RTVE informó de seis detenciones en pesquisas sobre autorizaciones de instalaciones renovables en Teruel. No se ha consultado el atestado original; las detenciones no equivalen a condena ni acreditan responsabilidad empresarial.",
+      "source": "https://www.rtve.es/noticias/20260303/seis-detenidos-empresa-forestalia-operacion-contratos-irregulares-renovables/16962763.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260303/seis-detenidos-empresa-forestalia-operacion-contratos-irregulares-renovables/16962763.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informó de seis detenciones en pesquisas sobre autorizaciones de instalaciones renovables en Teruel. No se ha consultado el atestado original; las detenciones no equivalen a condena ni acreditan responsabilidad empresarial."
+        }
+      ]
+    },
+    {
+      "id": "f05-forest-maestrazgo",
+      "name": "Clúster Maestrazgo · PEol 449 AC",
+      "kind": "Proyecto energético",
+      "subtitle": "22 parques y 882,85 MW en la evaluación de 2022",
+      "note": "El BOE identifica el proyecto original, la evaluación ambiental y el promotor Energías Renovables de Ormuz, S.L. No se identifica como acreditada ninguna irregularidad penal ni se presume que la configuración inicial sea la definitiva.",
+      "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El BOE identifica el proyecto original, la evaluación ambiental y el promotor Energías Renovables de Ormuz, S.L. No se identifica como acreditada ninguna irregularidad penal ni se presume que la configuración inicial sea la definitiva."
+        }
+      ]
+    },
+    {
+      "id": "f05-forest-dia",
+      "name": "Declaración de impacto ambiental del Clúster Maestrazgo",
+      "kind": "Resolución administrativa",
+      "subtitle": "01/12/2022 · BOE-A-2022-22101",
+      "note": "Resolución de la Dirección General de Calidad y Evaluación Ambiental que formula condiciones ambientales del proyecto, publicada el 23 de diciembre. No sustituye a las restantes autorizaciones exigibles ni prueba infracción penal.",
+      "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Resolución de la Dirección General de Calidad y Evaluación Ambiental que formula condiciones ambientales del proyecto, publicada el 23 de diciembre. No sustituye a las restantes autorizaciones exigibles ni prueba infracción penal."
+        }
+      ]
+    },
+    {
+      "id": "f05-forest-mod2023",
+      "name": "Información pública sobre modificación del expediente PEol 449 AC",
+      "kind": "Documento administrativo",
+      "subtitle": "17/05/2023 · BOE-B-2023-14486",
+      "note": "El anuncio describe solicitudes de modificación, construcción y utilidad pública para veinte parques y 727,1 MW. No equivale por sí mismo a autorización final ni constituye prueba de una irregularidad.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-14486",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-14486",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El anuncio describe solicitudes de modificación, construcción y utilidad pública para veinte parques y 727,1 MW. No equivale por sí mismo a autorización final ni constituye prueba de una irregularidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-forest-senado",
+      "name": "Comparecencia de Fernando Samper ante comisión del Senado",
+      "kind": "Actuación parlamentaria",
+      "subtitle": "06/04/2026 · sesión celebrada",
+      "note": "La ficha oficial del Senado identifica al compareciente como presidente ejecutivo y fundador de Forestalia y documenta los turnos de intervención. No se ha visionado toda la sesión ni se equipara la comparecencia a declaración judicial.",
+      "source": "https://www.senado.es/web/actividadparlamentaria/sesionescomision/detallecomisiones/sesionescomision/sesioncelebrada/index.html?id=S015001&idConv=1&idSes=184&lang=gl_ES&legis=15",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.senado.es/web/actividadparlamentaria/sesionescomision/detallecomisiones/sesionescomision/sesioncelebrada/index.html?id=S015001&idConv=1&idSes=184&lang=gl_ES&legis=15",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La ficha oficial del Senado identifica al compareciente como presidente ejecutivo y fundador de Forestalia y documenta los turnos de intervención. No se ha visionado toda la sesión ni se equipara la comparecencia a declaración judicial."
+        }
+      ]
+    },
+    {
+      "id": "f05-forest-ucoma-hipotesis",
+      "name": "Hipótesis de contraprestaciones en la investigación ambiental",
+      "kind": "Documento referido",
+      "subtitle": "Marzo 2026 · informe policial referido",
+      "note": "La prensa atribuye a la UCOMA una hipótesis de pagos de unos 5,2 millones de euros. Una publicación parlamentaria reproduce la alegación, no la verifica judicialmente. No se ha consultado el atestado ni se acredita pago ilícito.",
+      "source": "https://www.lavanguardia.com/vida/20260307/11484034/guardia-civil-cree-forestalia-pago-5-2-millones-ex-alto-cargo-miteco-detenido.amp.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.lavanguardia.com/vida/20260307/11484034/guardia-civil-cree-forestalia-pago-5-2-millones-ex-alto-cargo-miteco-detenido.amp.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La prensa atribuye a la UCOMA una hipótesis de pagos de unos 5,2 millones de euros. Una publicación parlamentaria reproduce la alegación, no la verifica judicialmente. No se ha consultado el atestado ni se acredita pago ilícito."
+        }
+      ]
     }
   ],
   "edges": [
@@ -3536,6 +3678,114 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-perserte-teruel",
+      "a": "f05-forest-perserte",
+      "b": "f05-forest-teruel",
+      "type": "Actuación policial en investigación",
+      "confidence": "documentado",
+      "note": "La prensa documenta la operación; no acredita responsabilidad penal.",
+      "source": "https://www.rtve.es/noticias/20260303/seis-detenidos-empresa-forestalia-operacion-contratos-irregulares-renovables/16962763.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-teruel-inhibicion",
+      "a": "f05-forest-teruel",
+      "b": "f05-sepi-teruel-inhibicion",
+      "type": "Resolución de inhibición",
+      "confidence": "documentado",
+      "note": "La empresa reconoce la decisión; no consta aquí aceptación definitiva.",
+      "source": "https://forestalia.com/2026/11/20/comunicado/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-teruel-leire",
+      "a": "f05-forest-teruel",
+      "b": "f05-leire-causa",
+      "type": "Conexión procesal descrita en resolución",
+      "confidence": "documentado",
+      "note": "La prensa recoge la remisión por conexión de actuaciones; no prueba culpabilidad común.",
+      "source": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-teruel-reply",
+      "a": "f05-sepi-forestalia-comunicado",
+      "b": "f05-forest-teruel",
+      "type": "Posición empresarial sobre condición procesal",
+      "confidence": "documentado",
+      "note": "Fuente de parte; no se acredita situación procesal por esta sola declaración.",
+      "source": "https://forestalia.com/2026/11/20/comunicado/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-dia-maestrazgo",
+      "a": "f05-forest-dia",
+      "b": "f05-forest-maestrazgo",
+      "type": "Evaluación ambiental del proyecto",
+      "confidence": "documentado",
+      "note": "Documento original; no acredita corrupción.",
+      "source": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-mod-maestrazgo",
+      "a": "f05-forest-mod2023",
+      "b": "f05-forest-maestrazgo",
+      "type": "Solicitud de modificación del proyecto",
+      "confidence": "documentado",
+      "note": "Anuncio oficial; no constituye autorización definitiva.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-14486",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-perserte-maestrazgo",
+      "a": "f05-forest-perserte",
+      "b": "f05-forest-maestrazgo",
+      "type": "Proyecto mencionado en pesquisas",
+      "confidence": "documentado",
+      "note": "Fuente periodística; no implica ilegalidad del proyecto.",
+      "source": "https://www.rtve.es/noticias/20260303/seis-detenidos-empresa-forestalia-operacion-contratos-irregulares-renovables/16962763.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-ucoma-teruel",
+      "a": "f05-forest-ucoma-hipotesis",
+      "b": "f05-forest-teruel",
+      "type": "Hipótesis policial referida en prensa",
+      "confidence": "documentado",
+      "note": "No se ha consultado atestado ni se acredita delito.",
+      "source": "https://www.lavanguardia.com/vida/20260307/11484034/guardia-civil-cree-forestalia-pago-5-2-millones-ex-alto-cargo-miteco-detenido.amp.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-forest-senado-portal",
+      "a": "f05-forest-senado",
+      "b": "f05-portal",
+      "type": "Contraste institucional de contexto",
+      "confidence": "documentado",
+      "note": "No es una resolución penal ni acredita las alegaciones del portal.",
+      "source": "https://www.senado.es/web/actividadparlamentaria/sesionescomision/detallecomisiones/sesionescomision/sesioncelebrada/index.html?id=S015001&idConv=1&idSes=184&lang=gl_ES&legis=15",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -4068,6 +4318,51 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Información de comparecencias del 30 de noviembre; no prueba culpabilidad",
       "status": "verificado_prensa_no_auto_original",
       "ref": "https://elpais.com/espana/2026-11-30/el-caso-plus-ultra-se-reactiva-con-los-interrogatorios-a-las-hijas-de-zapatero.html"
+    },
+    {
+      "statement": "Diligencias previas 429/2024 · Teruel",
+      "status": "declaracion_de_parte_documentada",
+      "ref": "https://forestalia.com/2026/11/20/comunicado/"
+    },
+    {
+      "statement": "Operación Perserte",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260303/seis-detenidos-empresa-forestalia-operacion-contratos-irregulares-renovables/16962763.shtml"
+    },
+    {
+      "statement": "Clúster Maestrazgo · PEol 449 AC",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101"
+    },
+    {
+      "statement": "Declaración de impacto ambiental del Clúster Maestrazgo",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101"
+    },
+    {
+      "statement": "Información pública sobre modificación del expediente PEol 449 AC",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-14486"
+    },
+    {
+      "statement": "Comparecencia de Fernando Samper ante comisión del Senado",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.senado.es/web/actividadparlamentaria/sesionescomision/detallecomisiones/sesionescomision/sesioncelebrada/index.html?id=S015001&idConv=1&idSes=184&lang=gl_ES&legis=15"
+    },
+    {
+      "statement": "Hipótesis de contraprestaciones en la investigación ambiental",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.lavanguardia.com/vida/20260307/11484034/guardia-civil-cree-forestalia-pago-5-2-millones-ex-alto-cargo-miteco-detenido.amp.html"
+    },
+    {
+      "statement": "Publicación parlamentaria reproduce hipótesis policial de 5,2 millones; no es prueba de culpabilidad",
+      "status": "alegacion_atribuida_en_documento_parlamentario",
+      "ref": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28BOCG-15-D-498.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+    },
+    {
+      "statement": "Inhibición de DP 429/2024 en favor de DP 150/2025 según prensa y comunicado; no auto original",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html"
     }
   ]
 };

@@ -12707,6 +12707,121 @@
         ],
         "methodologicalLimits": "Se documenta el acto administrativo, la publicación o la actuación procesal descrita; no se acredita culpabilidad. No se ha examinado íntegramente el expediente judicial."
       }
+    },
+    {
+      "id": "study-f05-forest-dia-2022",
+      "y": 2022,
+      "t": "Declaración de impacto ambiental del Clúster Maestrazgo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La resolución de la Dirección General de Calidad y Evaluación Ambiental formula condiciones para el proyecto original de 22 parques eólicos y su infraestructura de evacuación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2022-12-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE · BOE-A-2022-22101",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2022-22101"
+        },
+        "relatedTelarana": [
+          "f05-forest-dia",
+          "f05-forest-maestrazgo"
+        ],
+        "methodologicalLimits": "Se documenta la actuación administrativa, parlamentaria o policial descrita, no la culpabilidad. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-forest-mod-2023",
+      "y": 2023,
+      "t": "Información pública de modificación del Clúster Maestrazgo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El BOE publica el anuncio sobre las solicitudes de modificación, construcción y utilidad pública de veinte parques, con 727,1 MW. No se registra como autorización definitiva.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-05-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE · BOE-B-2023-14486",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2023-14486"
+        },
+        "relatedTelarana": [
+          "f05-forest-mod2023",
+          "f05-forest-maestrazgo"
+        ],
+        "methodologicalLimits": "Se documenta la actuación administrativa, parlamentaria o policial descrita, no la culpabilidad. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-forest-perserte-2026",
+      "y": 2026,
+      "t": "Actuaciones policiales de la operación Perserte",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de seis detenciones en las pesquisas sobre posibles irregularidades en la tramitación de proyectos de renovables. La actuación no acredita comisión de delito.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-03-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260303/seis-detenidos-empresa-forestalia-operacion-contratos-irregulares-renovables/16962763.shtml"
+        },
+        "relatedTelarana": [
+          "f05-forest-perserte",
+          "f05-forest-teruel"
+        ],
+        "methodologicalLimits": "Se documenta la actuación administrativa, parlamentaria o policial descrita, no la culpabilidad. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-forest-senado-2026",
+      "y": 2026,
+      "t": "Comparecencia de Fernando Samper en el Senado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La ficha oficial de la comisión de investigación documenta la comparecencia del entonces presidente ejecutivo y fundador de Forestalia, con turnos de intervención y contestación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Senado de España",
+          "url": "https://www.senado.es/web/actividadparlamentaria/sesionescomision/detallecomisiones/sesionescomision/sesioncelebrada/index.html?id=S015001&idConv=1&idSes=184&lang=gl_ES&legis=15"
+        },
+        "relatedTelarana": [
+          "f05-forest-senado"
+        ],
+        "methodologicalLimits": "Se documenta la actuación administrativa, parlamentaria o policial descrita, no la culpabilidad. No se ha consultado el expediente judicial íntegro."
+      }
     }
   ]
 }
