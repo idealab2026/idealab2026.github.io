@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "catorce_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "quince_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 14,
+      "caseCountWithPartialIndependentReview": 15,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -72,7 +72,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
         ],
         "qualification": "Etiquetas editoriales abreviadas de un índice secundario histórico; no son denominaciones oficiales ni acreditan delitos. No se ha recuperado el inventario actual íntegro del portal."
       },
-      "caseCountWithJudicialDecisionPartiallyInspected": 2,
+      "caseCountWithJudicialDecisionPartiallyInspected": 3,
       "crossSourceTimelineReferences": [
         "study-f01-zapatero-imputacion-2026",
         "study-f01-zapatero-declaracion-2026",
@@ -2920,6 +2920,206 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Cádiz Noticias informa de que el Supremo remitió las actuaciones al tribunal de instancia competente tras perder el investigado su aforamiento y prorrogó la instrucción. No se ha consultado el auto original ni se conoce el desenlace posterior."
         }
       ]
+    },
+    {
+      "id": "f05-joyas-causa",
+      "name": "Pieza separada de las joyas · caso Plus Ultra",
+      "kind": "Procedimiento",
+      "subtitle": "12/06/2026 · presuntos delitos fiscal y de contrabando",
+      "note": "EFE informa de la apertura de una investigación autónoma por las joyas incautadas el 19 de mayo. Su objeto difiere del rescate de la aerolínea. No se ha localizado sentencia ni se atribuye culpabilidad.",
+      "source": "https://efe.com/espana/2026-06-12/zapatero-joyas-contrabando-delito-fiscal/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-06-12/zapatero-joyas-contrabando-delito-fiscal/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la apertura de una investigación autónoma por las joyas incautadas el 19 de mayo. Su objeto difiere del rescate de la aerolínea. No se ha localizado sentencia ni se atribuye culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-tasacion-encargo",
+      "name": "Encargo de tasación preliminar de las joyas",
+      "kind": "Actuación procesal",
+      "subtitle": "Comunicado 03/06/2026",
+      "note": "EFE informa de la solicitud judicial de análisis de autenticidad y valor de reposición de las piezas, susceptible de una pericial ulterior. No se ha consultado la providencia original.",
+      "source": "https://efe.com/espana/2026-06-03/joyas-zapatero-tasacion-relojes-plus-ultra/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-06-03/joyas-zapatero-tasacion-relojes-plus-ultra/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la solicitud judicial de análisis de autenticidad y valor de reposición de las piezas, susceptible de una pericial ulterior. No se ha consultado la providencia original."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-ansorena",
+      "name": "Tasación preliminar de Ansorena",
+      "kind": "Documento pericial referido",
+      "subtitle": "Junio 2026 · 1.323.915 €",
+      "note": "La copia consultada del auto de 17 de junio recoge un valor estimado de mercado de reposición de 1.323.915 euros. No se ha leído íntegramente el peritaje ni equivale a cuota tributaria defraudada.",
+      "source": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La copia consultada del auto de 17 de junio recoge un valor estimado de mercado de reposición de 1.323.915 euros. No se ha leído íntegramente el peritaje ni equivale a cuota tributaria defraudada."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-auto-cautelares",
+      "name": "Auto de rechazo de medidas cautelares personales",
+      "kind": "Resolución judicial",
+      "subtitle": "17/06/2026 · copia publicada en prensa",
+      "note": "La copia del auto deniega las cautelares personales solicitadas por ausencia de riesgo procesal suficiente, aunque mantiene indicios para investigar. No equivale a absolución; no se ha autenticado firma o CSV.",
+      "source": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La copia del auto deniega las cautelares personales solicitadas por ausencia de riesgo procesal suficiente, aunque mantiene indicios para investigar. No equivale a absolución; no se ha autenticado firma o CSV."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-abogacia",
+      "name": "Personación de la Abogacía del Estado en la pieza de joyas",
+      "kind": "Actuación procesal",
+      "subtitle": "02/07/2026 · Hacienda",
+      "note": "RTVE informa de la personación en defensa de los intereses de Hacienda, tras el ofrecimiento judicial de acciones como posible perjudicada. No acredita deuda tributaria liquidada ni daño definitivo.",
+      "source": "https://www.rtve.es/noticias/20260702/abogacia-del-estado-personar-investigacion-sobre-joyas-zapatero/17140339.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260702/abogacia-del-estado-personar-investigacion-sobre-joyas-zapatero/17140339.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la personación en defensa de los intereses de Hacienda, tras el ofrecimiento judicial de acciones como posible perjudicada. No acredita deuda tributaria liquidada ni daño definitivo."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-yanes-encargo",
+      "name": "Encargo judicial de segunda pericial gemológica",
+      "kind": "Actuación procesal",
+      "subtitle": "21/09/2026 · Yanes",
+      "note": "EFE informa del nuevo encargo para caracterizar y valorar individualmente las piezas. No se ha leído el auto original ni se interpreta el encargo como aceptación de la hipótesis delictiva.",
+      "source": "https://efe.com/espana/2026-09-21/hijas-zapatero-caso-plus-ultra/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-21/hijas-zapatero-caso-plus-ultra/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa del nuevo encargo para caracterizar y valorar individualmente las piezas. No se ha leído el auto original ni se interpreta el encargo como aceptación de la hipótesis delictiva."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-recusacion",
+      "name": "Rechazo de recusación del segundo perito",
+      "kind": "Actuación procesal",
+      "subtitle": "29/09/2026 · información RTVE",
+      "note": "RTVE informa de la desestimación de la recusación por la defensa de la firma designada. No se ha consultado el auto original y la decisión no acredita por sí sola el valor final de las piezas.",
+      "source": "https://www.rtve.es/noticias/20260929/juez-plus-ultra-recusacion-zapatero-yanes-informe-joyas/17245608.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260929/juez-plus-ultra-recusacion-zapatero-yanes-informe-joyas/17245608.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la desestimación de la recusación por la defensa de la firma designada. No se ha consultado el auto original y la decisión no acredita por sí sola el valor final de las piezas."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-yanes",
+      "name": "Segunda tasación judicial referida · Yanes",
+      "kind": "Documento pericial referido",
+      "subtitle": "Octubre 2026 · 1.023.320 €",
+      "note": "Maldita.es recoge la segunda valoración de 1.023.320 euros, inferior en 300.595 euros a la preliminar. Son tasaciones alternativas de los mismos bienes, no importes acumulables ni daños públicos acreditados.",
+      "source": "https://maldita.es/desinfo/20260612/el-valor-de-las-joyas-encontradas-en-el-despacho-de-zapatero/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://maldita.es/desinfo/20260612/el-valor-de-las-joyas-encontradas-en-el-despacho-de-zapatero/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Maldita.es recoge la segunda valoración de 1.023.320 euros, inferior en 300.595 euros a la preliminar. Son tasaciones alternativas de los mismos bienes, no importes acumulables ni daños públicos acreditados."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-malversacion",
+      "name": "Rechazo de ampliar la investigación a malversación",
+      "kind": "Actuación procesal",
+      "subtitle": "06/11/2026 · información EFE",
+      "note": "EFE y Europa Press informan del rechazo judicial de la petición fiscal de ampliar a malversación por las joyas. No se da por probado el origen alegado ni se interpreta la decisión como cierre de los restantes delitos investigados.",
+      "source": "https://efe.com/espana/2026-11-06/zapatero-malversacion-joyas/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-06/zapatero-malversacion-joyas/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y Europa Press informan del rechazo judicial de la petición fiscal de ampliar a malversación por las joyas. No se da por probado el origen alegado ni se interpreta la decisión como cierre de los restantes delitos investigados."
+        }
+      ]
+    },
+    {
+      "id": "f05-joyas-defensa",
+      "name": "Encargo de pericial contradictoria por la defensa",
+      "kind": "Actuación procesal",
+      "subtitle": "17/11/2026 · valoración pendiente",
+      "note": "EFE informa del encargo de una valoración por dos peritos de parte. El País recoge la versión del investigado sobre un regalo recibido en 2007; no se da por acreditada ni se dispone de resultado de la nueva tasación.",
+      "source": "https://efe.com/espana/2026-11-17/zapatero-encarga-informe-pericial-propio-joyas/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-11-17/zapatero-encarga-informe-pericial-propio-joyas/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa del encargo de una valoración por dos peritos de parte. El País recoge la versión del investigado sobre un regalo recibido en 2007; no se da por acreditada ni se dispone de resultado de la nueva tasación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -4698,6 +4898,150 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-pu",
+      "a": "f05-joyas-causa",
+      "b": "f05-pu-causa",
+      "type": "Pieza separada del procedimiento principal",
+      "confidence": "documentado",
+      "note": "No se extienden las hipótesis de una pieza a otra.",
+      "source": "https://efe.com/espana/2026-06-12/zapatero-joyas-contrabando-delito-fiscal/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-portal",
+      "a": "f05-joyas-causa",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente externa, no declaración de culpabilidad.",
+      "source": "https://efe.com/espana/2026-06-12/zapatero-joyas-contrabando-delito-fiscal/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-encargo-causa",
+      "a": "f05-joyas-tasacion-encargo",
+      "b": "f05-joyas-causa",
+      "type": "Diligencia pericial preliminar",
+      "confidence": "documentado",
+      "note": "No equivale a peritaje definitivo.",
+      "source": "https://efe.com/espana/2026-06-03/joyas-zapatero-tasacion-relojes-plus-ultra/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-ans-encargo",
+      "a": "f05-joyas-ansorena",
+      "b": "f05-joyas-tasacion-encargo",
+      "type": "Valoración preliminar referida",
+      "confidence": "documentado",
+      "note": "No identifica deuda o daño público.",
+      "source": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-auto-causa",
+      "a": "f05-joyas-auto-cautelares",
+      "b": "f05-joyas-causa",
+      "type": "Valoración indiciaria y rechazo de cautelares",
+      "confidence": "documentado",
+      "note": "No equivale a condena ni archivo; copia sin autenticación.",
+      "source": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-abog-causa",
+      "a": "f05-joyas-abogacia",
+      "b": "f05-joyas-causa",
+      "type": "Personación por posible perjuicio tributario",
+      "confidence": "documentado",
+      "note": "No acredita cuota tributaria defraudada.",
+      "source": "https://www.rtve.es/noticias/20260702/abogacia-del-estado-personar-investigacion-sobre-joyas-zapatero/17140339.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-yanes-causa",
+      "a": "f05-joyas-yanes-encargo",
+      "b": "f05-joyas-causa",
+      "type": "Nuevo encargo pericial",
+      "confidence": "documentado",
+      "note": "No constituye conclusión judicial.",
+      "source": "https://efe.com/espana/2026-09-21/hijas-zapatero-caso-plus-ultra/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-rec-yanes",
+      "a": "f05-joyas-recusacion",
+      "b": "f05-joyas-yanes-encargo",
+      "type": "Rechazo de recusación",
+      "confidence": "documentado",
+      "note": "No valida anticipadamente la valoración.",
+      "source": "https://www.rtve.es/noticias/20260929/juez-plus-ultra-recusacion-zapatero-yanes-informe-joyas/17245608.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-yanes-val",
+      "a": "f05-joyas-yanes",
+      "b": "f05-joyas-yanes-encargo",
+      "type": "Segunda valoración referida",
+      "confidence": "documentado",
+      "note": "No se ha consultado el peritaje original.",
+      "source": "https://maldita.es/desinfo/20260612/el-valor-de-las-joyas-encontradas-en-el-despacho-de-zapatero/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-contraste-val",
+      "a": "f05-joyas-yanes",
+      "b": "f05-joyas-ansorena",
+      "type": "Valoraciones alternativas de los mismos bienes",
+      "confidence": "documentado",
+      "note": "No sumar ambas cifras ni equipararlas a perjuicio.",
+      "source": "https://maldita.es/desinfo/20260612/el-valor-de-las-joyas-encontradas-en-el-despacho-de-zapatero/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-mal-causa",
+      "a": "f05-joyas-malversacion",
+      "b": "f05-joyas-causa",
+      "type": "Rechazo de ampliación a malversación",
+      "confidence": "documentado",
+      "note": "No supone cierre de delitos fiscal y contrabando.",
+      "source": "https://efe.com/espana/2026-11-06/zapatero-malversacion-joyas/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-joyas-def-yanes",
+      "a": "f05-joyas-defensa",
+      "b": "f05-joyas-yanes",
+      "type": "Impugnación pericial de parte",
+      "confidence": "documentado",
+      "note": "No consta resultado de la valoración alternativa.",
+      "source": "https://efe.com/espana/2026-11-17/zapatero-encarga-informe-pericial-propio-joyas/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -5435,6 +5779,66 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Consulta previa a Fiscalía sobre competencia y prórroga tras pérdida de aforamiento, informada el 11 de octubre",
       "status": "verificado_prensa_con_limites",
       "ref": "https://www.diariodecadiz.es/noticias-provincia-cadiz/supremo-estudia-causa-moscoso-perder-escano_0_2008213922.html"
+    },
+    {
+      "statement": "Pieza separada de las joyas · caso Plus Ultra",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-06-12/zapatero-joyas-contrabando-delito-fiscal/"
+    },
+    {
+      "statement": "Encargo de tasación preliminar de las joyas",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-06-03/joyas-zapatero-tasacion-relojes-plus-ultra/"
+    },
+    {
+      "statement": "Tasación preliminar de Ansorena",
+      "status": "copia_judicial_consultada_no_autenticada",
+      "ref": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf"
+    },
+    {
+      "statement": "Auto de rechazo de medidas cautelares personales",
+      "status": "copia_judicial_consultada_no_autenticada",
+      "ref": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf"
+    },
+    {
+      "statement": "Personación de la Abogacía del Estado en la pieza de joyas",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260702/abogacia-del-estado-personar-investigacion-sobre-joyas-zapatero/17140339.shtml"
+    },
+    {
+      "statement": "Encargo judicial de segunda pericial gemológica",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-09-21/hijas-zapatero-caso-plus-ultra/"
+    },
+    {
+      "statement": "Rechazo de recusación del segundo perito",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260929/juez-plus-ultra-recusacion-zapatero-yanes-informe-joyas/17245608.shtml"
+    },
+    {
+      "statement": "Segunda tasación judicial referida · Yanes",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://maldita.es/desinfo/20260612/el-valor-de-las-joyas-encontradas-en-el-despacho-de-zapatero/"
+    },
+    {
+      "statement": "Rechazo de ampliar la investigación a malversación",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-11-06/zapatero-malversacion-joyas/"
+    },
+    {
+      "statement": "Encargo de pericial contradictoria por la defensa",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-11-17/zapatero-encarga-informe-pericial-propio-joyas/"
+    },
+    {
+      "statement": "Versión de la defensa sobre regalo de 2007 y método de valoración, no origen acreditado",
+      "status": "declaracion_de_parte_documentada",
+      "ref": "https://elpais.com/espana/2026-11-17/zapatero-pide-acceso-a-sus-joyas-para-que-sus-peritos-elaboren-una-nueva-tasacion.html"
+    },
+    {
+      "statement": "Rechazo de malversación según resolución descrita en prensa, sin cierre de pieza fiscal",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-rechaza-investigar-zapatero-presunta-malversacion-no-entregar-joyas-patrimonio-estado-20261106123740.html"
     }
   ]
 };

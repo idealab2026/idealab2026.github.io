@@ -13393,6 +13393,232 @@
         ],
         "methodologicalLimits": "Se documenta la actuación institucional, comunicación o declaración referida, no la culpabilidad. No se han consultado los autos ni las actas originales del procedimiento."
       }
+    },
+    {
+      "id": "study-f05-joyas-encargo-2026",
+      "y": 2026,
+      "t": "Comunicación del encargo de tasación preliminar de las joyas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de que el instructor solicitó un análisis inicial de las piezas intervenidas en mayo, para estimar autenticidad, naturaleza y valor de reposición.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-06-03/joyas-zapatero-tasacion-relojes-plus-ultra/"
+        },
+        "relatedTelarana": [
+          "f05-joyas-tasacion-encargo"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-apertura-2026",
+      "y": 2026,
+      "t": "Apertura de pieza separada por las joyas de Rodríguez Zapatero",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la apertura de una investigación diferenciada relativa a posibles delitos fiscal y de contrabando, después de la tasación preliminar de los bienes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-06-12/zapatero-joyas-contrabando-delito-fiscal/"
+        },
+        "relatedTelarana": [
+          "f05-joyas-causa",
+          "f05-joyas-ansorena"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-auto-2026",
+      "y": 2026,
+      "t": "Auto que rechaza medidas cautelares personales en el caso Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La resolución de 17 de junio, cuya copia se consultó en prensa, deniega las medidas cautelares personales solicitadas por ausencia de riesgo procesal suficiente.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Copia del auto publicada en El Independiente",
+          "url": "https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf"
+        },
+        "relatedTelarana": [
+          "f05-joyas-auto-cautelares"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-abogacia-2026",
+      "y": 2026,
+      "t": "Personación de la Abogacía del Estado en la pieza de joyas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la personación en representación de Hacienda como posible perjudicada, sin que ello acredite una cuota tributaria defraudada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260702/abogacia-del-estado-personar-investigacion-sobre-joyas-zapatero/17140339.shtml"
+        },
+        "relatedTelarana": [
+          "f05-joyas-abogacia"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-segunda-2026",
+      "y": 2026,
+      "t": "Comunicación de encargo de segunda pericial de las joyas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de un nuevo encargo judicial de análisis gemológico y valoración individual de las piezas intervenidas, a cargo de una segunda joyería.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-09-21/hijas-zapatero-caso-plus-ultra/"
+        },
+        "relatedTelarana": [
+          "f05-joyas-yanes-encargo"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-recusacion-2026",
+      "y": 2026,
+      "t": "Rechazo de la recusación de la segunda firma pericial",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la decisión judicial de desestimar la recusación de la defensa contra la joyería designada para elaborar la nueva valoración.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260929/juez-plus-ultra-recusacion-zapatero-yanes-informe-joyas/17245608.shtml"
+        },
+        "relatedTelarana": [
+          "f05-joyas-recusacion"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-malversacion-2026",
+      "y": 2026,
+      "t": "Comunicación del rechazo de investigar por malversación en la pieza de joyas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de que el instructor rechazó la ampliación de la investigación solicitada por Fiscalía. La resolución no equivale al cierre de los demás delitos investigados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-11-06/zapatero-malversacion-joyas/"
+        },
+        "relatedTelarana": [
+          "f05-joyas-malversacion"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
+    },
+    {
+      "id": "study-f05-joyas-defensa-2026",
+      "y": 2026,
+      "t": "Comunicación de encargo de una nueva tasación por la defensa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de la designación de dos expertos por la defensa para elaborar un informe alternativo que examine las piezas y el método de valoración previo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-11-17/zapatero-encarga-informe-pericial-propio-joyas/"
+        },
+        "relatedTelarana": [
+          "f05-joyas-defensa",
+          "f05-joyas-yanes"
+        ],
+        "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
+      }
     }
   ]
 }
