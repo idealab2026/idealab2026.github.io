@@ -11211,6 +11211,174 @@
         ],
         "methodologicalLimits": "Actuación procesal documentada mediante prensa contemporánea; no se ha cotejado el documento judicial original. No acredita culpabilidad ni resultado del proceso."
       }
+    },
+    {
+      "id": "study-f05-david-prescripcion-2026",
+      "y": 2026,
+      "t": "Prescripción del delito de aceptación de nombramiento ilegal",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la resolución de cuestiones previas por la Audiencia Provincial de Badajoz que declaró prescrito el delito de aceptación de nombramiento ilegal, manteniendo el juicio por otros delitos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 01/06/2026",
+          "url": "https://www.rtve.es/noticias/20260601/juicio-david-sanchez-audiencia-badajoz-contratacion/17094164.shtml"
+        },
+        "relatedTelarana": [
+          "f05-causa-david",
+          "f05-audiencia-badajoz"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
+      }
+    },
+    {
+      "id": "study-f05-david-sentencia-2026",
+      "y": 2026,
+      "t": "Condena no firme por prevaricación en el caso David Sánchez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó de la sentencia de la Audiencia Provincial de Badajoz que impuso nueve años de inhabilitación a David Sánchez y dieciocho a Miguel Ángel Gallardo. No se impuso prisión; Fiscalía había pedido absolución.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 14/07/2026",
+          "url": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml"
+        },
+        "relatedTelarana": [
+          "f05-causa-david",
+          "f05-sentencia-david-2026"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
+      }
+    },
+    {
+      "id": "study-f05-david-aclaracion-2026",
+      "y": 2026,
+      "t": "Publicación de la aclaración de las inhabilitaciones del caso David Sánchez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE y El País informaron de la aclaración judicial sobre el alcance de las inhabilitaciones para cargos electivos y discrecionales, sin que la sentencia fuera firme.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "El País · 16/09/2026",
+          "url": "https://elpais.com/espana/2026-09-16/la-audiencia-de-badajoz-aclara-que-david-sanchez-no-podra-ocupar-ningun-cargo-publico-durante-los-nueve-anos-de-inhabilitacion.html?outputType=amp"
+        },
+        "relatedTelarana": [
+          "f05-sentencia-david-2026",
+          "f05-aclaracion-david-2026"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
+      }
+    },
+    {
+      "id": "study-f05-david-recurso-defensa-2026",
+      "y": 2026,
+      "t": "Publicación del recurso de apelación de David Sánchez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó del recurso de la defensa de David Sánchez, que pide absolución e invoca vulneraciones de derechos fundamentales. Se documenta la presentación, no su resolución.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 08/10/2026",
+          "url": "https://efe.com/espana/2026-10-08/david-sanchez-recurso-condena/"
+        },
+        "relatedTelarana": [
+          "f05-causa-david",
+          "f05-apelaciones-david-2026"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
+      }
+    },
+    {
+      "id": "study-f05-david-recurso-fiscalia-2026",
+      "y": 2026,
+      "t": "Fiscalía recurre la condena del caso David Sánchez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE difundió el 9 de octubre una noticia fechada internamente en Mérida el día 8, relativa a la apelación del Ministerio Fiscal por insuficiencia de elementos del delito de prevaricación. No es un fallo absolutorio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · noticia del 08/10/2026 publicada el 09/10/2026",
+          "url": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+        },
+        "relatedTelarana": [
+          "f05-fiscalia-recurso-david",
+          "f05-apelaciones-david-2026"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
+      }
+    },
+    {
+      "id": "study-f05-gallardo-recurso-2026",
+      "y": 2026,
+      "t": "Publicación del recurso de apelación de Miguel Ángel Gallardo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó del recurso de la defensa del expresidente de la Diputación de Badajoz, que negó haber decidido crear el puesto para David Sánchez y solicitó revisar la condena.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE · 13/10/2026",
+          "url": "https://efe.com/espana/2026-10-13/gallardo-diputacion-badajoz-recurso/"
+        },
+        "relatedTelarana": [
+          "f05-causa-david",
+          "f05-apelaciones-david-2026"
+        ],
+        "methodologicalLimits": "Actuación procesal documentada por prensa contemporánea. No se ha inspeccionado íntegramente el documento judicial original. La condena no es firme."
+      }
     }
   ]
 }

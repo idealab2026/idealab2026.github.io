@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "inventario_historico_secundario_17_version_reciente_19_dos_causas_parcialmente_contrastadas",
+    "reviewStage": "tres_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 2,
+      "caseCountWithPartialIndependentReview": 3,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 es el recuento declarado en la versión HTML antigua accesible y coincide con un índice secundario. Una versión indexada más reciente anuncia 19, sin acceso íntegro a su contenido. Dos causas con contraste parcial; no se han inspeccionado expedientes íntegros. No calcular cobertura textual global.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Tres causas con contraste parcial; ninguna con expediente íntegro inspeccionado. No calcular cobertura textual global.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -420,6 +420,218 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "RTVE informa de las conclusiones de Fiscalía solicitando la absolución de ambas acusadas al considerar que los hechos no constituyen infracción penal. No es una sentencia ni determina anticipadamente el resultado del juicio."
         }
       ]
+    },
+    {
+      "id": "f05-causa-david",
+      "name": "Caso David Sánchez · Diputación de Badajoz",
+      "kind": "Procedimiento",
+      "subtitle": "Audiencia Provincial de Badajoz · sentencia no firme",
+      "note": "La Audiencia condenó por prevaricación administrativa a David Sánchez y otros diez acusados, según RTVE. La sentencia fue recurrida por defensas y Fiscalía. No se acredita intervención penal de Pedro Sánchez por su relación de parentesco.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Audiencia condenó por prevaricación administrativa a David Sánchez y otros diez acusados, según RTVE. La sentencia fue recurrida por defensas y Fiscalía. No se acredita intervención penal de Pedro Sánchez por su relación de parentesco."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260601/juicio-david-sanchez-audiencia-badajoz-contratacion/17094164.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Se declaró prescrito el delito de aceptación de nombramiento ilegal al resolver las cuestiones previas."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Fiscalía solicitó absolución y la Audiencia dictó condena por prevaricación; no se impuso prisión."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-10-13/gallardo-diputacion-badajoz-recurso/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La defensa de Gallardo negó haber decidido crear la plaza para adjudicársela a David Sánchez."
+        }
+      ]
+    },
+    {
+      "id": "f05-diputacion-badajoz",
+      "name": "Diputación Provincial de Badajoz",
+      "kind": "Institución",
+      "subtitle": "Administración provincial · contratación examinada",
+      "note": "El procedimiento examina decisiones relativas a puestos públicos de coordinación de conservatorios, modificación de la plaza y contratación posterior. No se atribuye responsabilidad penal colectiva a la institución ni al personal ajeno a la causa.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El procedimiento examina decisiones relativas a puestos públicos de coordinación de conservatorios, modificación de la plaza y contratación posterior. No se atribuye responsabilidad penal colectiva a la institución ni al personal ajeno a la causa."
+        }
+      ]
+    },
+    {
+      "id": "f05-audiencia-badajoz",
+      "name": "Audiencia Provincial de Badajoz",
+      "kind": "Institución",
+      "subtitle": "Órgano sentenciador · Sección Primera",
+      "note": "El tribunal celebró juicio entre el 28 de mayo y el 9 de junio de 2026 y comunicó sentencia condenatoria el 14 de julio. La revisión de la condena corresponde al órgano de apelación competente, sin anticipar su resultado.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El tribunal celebró juicio entre el 28 de mayo y el 9 de junio de 2026 y comunicó sentencia condenatoria el 14 de julio. La revisión de la condena corresponde al órgano de apelación competente, sin anticipar su resultado."
+        }
+      ]
+    },
+    {
+      "id": "f05-sentencia-david-2026",
+      "name": "Sentencia condenatoria del caso David Sánchez",
+      "kind": "Documento",
+      "subtitle": "14 de julio de 2026 · no firme",
+      "note": "RTVE recoge nueve años de inhabilitación para David Sánchez y dieciocho para Miguel Ángel Gallardo por prevaricación. Fiscalía había solicitado la absolución. La copia PDF enlazada por elDiario.es no pudo abrirse; se ha contrastado la información periodística.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE recoge nueve años de inhabilitación para David Sánchez y dieciocho para Miguel Ángel Gallardo por prevaricación. Fiscalía había solicitado la absolución. La copia PDF enlazada por elDiario.es no pudo abrirse; se ha contrastado la información periodística."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.eldiario.es/extremadura/consulta-integra-sentencia-caso-david-sanchez-hermano-presidente_1_13378172.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Localizado enlace de copia judicial alojada en prensa: acceso al PDF fallido. No se certifica lectura directa ni se incrementa contador de expedientes íntegros."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Audiencia no tuvo por acreditado que la creación se produjera por petición del beneficiario o de su entorno; no se infiere intervención de Pedro Sánchez."
+        }
+      ]
+    },
+    {
+      "id": "f05-aclaracion-david-2026",
+      "name": "Auto de aclaración de las inhabilitaciones",
+      "kind": "Documento",
+      "subtitle": "16 de septiembre de 2026 · información publicada",
+      "note": "EFE y El País describen el alcance de la inhabilitación para puestos electivos o discrecionales, una vez firme la condena. No se ha inspeccionado el original del auto ni se afirma que la pena se esté ejecutando.",
+      "source": "https://elpais.com/espana/2026-09-16/la-audiencia-de-badajoz-aclara-que-david-sanchez-no-podra-ocupar-ningun-cargo-publico-durante-los-nueve-anos-de-inhabilitacion.html?outputType=amp",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-09-16/la-audiencia-de-badajoz-aclara-que-david-sanchez-no-podra-ocupar-ningun-cargo-publico-durante-los-nueve-anos-de-inhabilitacion.html?outputType=amp",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE y El País describen el alcance de la inhabilitación para puestos electivos o discrecionales, una vez firme la condena. No se ha inspeccionado el original del auto ni se afirma que la pena se esté ejecutando."
+        }
+      ]
+    },
+    {
+      "id": "f05-apelaciones-david-2026",
+      "name": "Recursos de apelación · caso David Sánchez",
+      "kind": "Procedimiento",
+      "subtitle": "TSJ de Extremadura · pendientes según última información consultada",
+      "note": "EFE informa de las impugnaciones de la defensa de David Sánchez, la Fiscalía y la defensa de Gallardo en octubre. La última noticia localizada, del 23 de noviembre, señala demora en la remisión. No se ha encontrado resolución posterior.",
+      "source": "https://www.larazon.es/espana/recurso-david-sanchez-condena-tendra-que-esperar_202611236b0030b6f6da642efef68da1.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.larazon.es/espana/recurso-david-sanchez-condena-tendra-que-esperar_202611236b0030b6f6da642efef68da1.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de las impugnaciones de la defensa de David Sánchez, la Fiscalía y la defensa de Gallardo en octubre. La última noticia localizada, del 23 de noviembre, señala demora en la remisión. No se ha encontrado resolución posterior."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-10-08/david-sanchez-recurso-condena/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Recurso de David Sánchez publicado el 8 de octubre; pide absolución."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Recurso de Fiscalía publicado por EFE el 9 de octubre; la noticia está fechada internamente el 8."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-10-13/gallardo-diputacion-badajoz-recurso/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Recurso de Gallardo publicado el 13 de octubre."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.larazon.es/espana/recurso-david-sanchez-condena-tendra-que-esperar_202611236b0030b6f6da642efef68da1.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Información de 23 de noviembre sitúa pendiente la remisión de las apelaciones; no se ha localizado fallo posterior."
+        }
+      ]
+    },
+    {
+      "id": "f05-fiscalia-recurso-david",
+      "name": "Recurso de Fiscalía · caso David Sánchez",
+      "kind": "Actuación procesal",
+      "subtitle": "Octubre de 2026 · petición de absolución",
+      "note": "La Fiscalía, que no formuló acusación durante el juicio, recurrió la condena por considerar insuficientes los elementos del delito de prevaricación. Se documenta su posición procesal, no una resolución judicial absolutoria.",
+      "source": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Fiscalía, que no formuló acusación durante el juicio, recurrió la condena por considerar insuficientes los elementos del delito de prevaricación. Se documenta su posición procesal, no una resolución judicial absolutoria."
+        }
+      ]
     }
   ],
   "edges": [
@@ -578,6 +790,102 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-portal-david",
+      "a": "f05-portal",
+      "b": "f05-causa-david",
+      "type": "Procedimiento incluido en el índice editorial",
+      "confidence": "documentado",
+      "note": "El índice secundario registrado incluye la causa; no acredita el conjunto de acusaciones del portal.",
+      "source": "https://www.dondevantusimpuestos.com/archivo/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-david-diputacion",
+      "a": "f05-causa-david",
+      "b": "f05-diputacion-badajoz",
+      "type": "Contrataciones examinadas",
+      "confidence": "documentado",
+      "note": "El procedimiento examina plazas de la Diputación; no presupone culpabilidad colectiva.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-david-audiencia",
+      "a": "f05-causa-david",
+      "b": "f05-audiencia-badajoz",
+      "type": "Órgano de enjuiciamiento",
+      "confidence": "documentado",
+      "note": "RTVE documenta el juicio ante la Audiencia; no se ha revisado el expediente íntegro.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-audiencia-sentencia-david",
+      "a": "f05-audiencia-badajoz",
+      "b": "f05-sentencia-david-2026",
+      "type": "Sentencia condenatoria recurrida",
+      "confidence": "documentado",
+      "note": "La resolución no es firme y no se ha podido abrir su copia PDF.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-david-aclaracion",
+      "a": "f05-sentencia-david-2026",
+      "b": "f05-aclaracion-david-2026",
+      "type": "Aclaración de alcance de la pena",
+      "confidence": "documentado",
+      "note": "El alcance se concreta mediante auto; no implica ejecución inmediata de la pena.",
+      "source": "https://elpais.com/espana/2026-09-16/la-audiencia-de-badajoz-aclara-que-david-sanchez-no-podra-ocupar-ningun-cargo-publico-durante-los-nueve-anos-de-inhabilitacion.html?outputType=amp",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-david-apelaciones",
+      "a": "f05-sentencia-david-2026",
+      "b": "f05-apelaciones-david-2026",
+      "type": "Impugnación de sentencia",
+      "confidence": "documentado",
+      "note": "La defensa recurrió la condena; no se conoce el resultado de la apelación.",
+      "source": "https://efe.com/espana/2026-10-08/david-sanchez-recurso-condena/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-david-fiscalia",
+      "a": "f05-fiscalia-recurso-david",
+      "b": "f05-apelaciones-david-2026",
+      "type": "Apelación del Ministerio Fiscal",
+      "confidence": "documentado",
+      "note": "Fiscalía impugna la condena; no equivale a absolución.",
+      "source": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-causa-david-sentencia",
+      "a": "f05-causa-david",
+      "b": "f05-sentencia-david-2026",
+      "type": "Fallo de primera instancia",
+      "confidence": "documentado",
+      "note": "La sentencia no firme distingue delitos y penas; no se extrapola a personas no acusadas.",
+      "source": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -675,6 +983,51 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "La defensa se opone a una nueva petición sobre el pasaporte",
       "status": "verificado_prensa_no_resolucion",
       "ref": "https://www.europapress.es/nacional/noticia-begona-gomez-ve-sinsentido-pidan-quitarle-pasaporte-dimision-sanchez-destaca-arraigo-madrid-20261201204838.html"
+    },
+    {
+      "statement": "Prescripción del delito de aceptación de nombramiento ilegal",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://www.rtve.es/noticias/20260601/juicio-david-sanchez-audiencia-badajoz-contratacion/17094164.shtml"
+    },
+    {
+      "statement": "Condena de David Sánchez a nueve años y Gallardo a dieciocho años de inhabilitación",
+      "status": "verificado_prensa_sentencia_no_firme",
+      "ref": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml"
+    },
+    {
+      "statement": "Fiscalía solicita absolución y no formula acusación; no se acredita solicitud del entorno para crear la plaza",
+      "status": "verificado_prensa_extractos_no_original",
+      "ref": "https://www.rtve.es/noticias/20260714/sentencia-david-sanchez-audiencia-badajoz-contratacion-diputacion/17141369.shtml"
+    },
+    {
+      "statement": "Copia PDF de sentencia localizada, no accesible",
+      "status": "documento_localizado_no_inspeccionado",
+      "ref": "https://static.eldiario.es/eldiario/public/content/file/original/2026/0714/14/sentenciadavidsanchezc.pdf"
+    },
+    {
+      "statement": "Aclaración de la inhabilitación para puestos electivos o discrecionales",
+      "status": "verificado_prensa_no_auto_original",
+      "ref": "https://elpais.com/espana/2026-09-16/la-audiencia-de-badajoz-aclara-que-david-sanchez-no-podra-ocupar-ningun-cargo-publico-durante-los-nueve-anos-de-inhabilitacion.html?outputType=amp"
+    },
+    {
+      "statement": "Recurso de apelación de la defensa de David Sánchez",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://efe.com/espana/2026-10-08/david-sanchez-recurso-condena/"
+    },
+    {
+      "statement": "Recurso de apelación de Fiscalía",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://efe.com/extremadura/2026-10-09/fiscalia-recurre-condena-david-sanchez/"
+    },
+    {
+      "statement": "Recurso de apelación de la defensa de Gallardo",
+      "status": "verificado_prensa_no_escrito_original",
+      "ref": "https://efe.com/espana/2026-10-13/gallardo-diputacion-badajoz-recurso/"
+    },
+    {
+      "statement": "Última información localizada sobre demora en remisión",
+      "status": "estado_reportado_no_certificacion_judicial",
+      "ref": "https://www.larazon.es/espana/recurso-david-sanchez-condena-tendra-que-esperar_202611236b0030b6f6da642efef68da1.html"
     }
   ]
 };
