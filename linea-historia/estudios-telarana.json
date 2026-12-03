@@ -12822,6 +12822,179 @@
         ],
         "methodologicalLimits": "Se documenta la actuación administrativa, parlamentaria o policial descrita, no la culpabilidad. No se ha consultado el expediente judicial íntegro."
       }
+    },
+    {
+      "id": "study-f05-mediador-baja-2023",
+      "y": 2023,
+      "t": "Baja parlamentaria de Juan Bernardo Fuentes Curbelo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El registro oficial del Congreso acredita que el diputado por Las Palmas causó baja en la XIV Legislatura el 14 de febrero de 2023, sin atribuir por ello culpabilidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-02-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados",
+          "url": "https://www.congreso.es/es/web/guest/busqueda-de-diputados?codParlamentario=359&idLegislatura=XIV&mostrarFicha=true"
+        },
+        "relatedTelarana": [
+          "f05-mediador-baja-congreso"
+        ],
+        "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-mediador-inicio-2026",
+      "y": 2026,
+      "t": "Inicio del juicio de la primera pieza del caso Mediador",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press informó el día siguiente del inicio del juicio ante la Audiencia Provincial de Santa Cruz de Tenerife, por hechos relacionados con contratos fotovoltaicos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-01-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-juicio-caso-mediador-continua-declaraciones-testificales-agentes-guardia-civil-20260123071948.html"
+        },
+        "relatedTelarana": [
+          "f05-mediador-fotovoltaica",
+          "f05-mediador-audiencia"
+        ],
+        "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-mediador-veredicto-2026",
+      "y": 2026,
+      "t": "Veredicto de culpabilidad en la primera pieza Mediador",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó del veredicto del jurado por cohecho respecto de tres acusados, sin que esta decisión se extienda a otras personas ni a la pieza principal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-01-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/canarias/2026-01-29/el-jurado-declara-culpable-de-cohecho-a-los-tres-procesados-en-la-primera-pieza-del-caso-mediador/"
+        },
+        "relatedTelarana": [
+          "f05-mediador-veredicto",
+          "f05-mediador-fotovoltaica"
+        ],
+        "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-mediador-abreviado-2026",
+      "y": 2026,
+      "t": "Auto de continuación de procedimiento abreviado del caso Mediador",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El País informó el 12 de febrero del auto dictado el día anterior respecto de veintitrés personas investigadas. No se ha examinado directamente el auto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-02-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "El País",
+          "url": "https://elpais.com/espana/2026-02-12/la-jueza-del-caso-mediador-acerca-a-juicio-al-exdiputado-socialista-tito-berni-por-delitos-de-corrupcion.html"
+        },
+        "relatedTelarana": [
+          "f05-mediador-abreviado",
+          "f05-mediador-principal"
+        ],
+        "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-mediador-sentencia-2026",
+      "y": 2026,
+      "t": "Comunicación de sentencia condenatoria de la primera pieza Mediador",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de tres penas inferiores a un año de prisión por cohecho continuado. Se registra la fecha de comunicación de la sentencia, cuya firmeza posterior no se ha acreditado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-02-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/"
+        },
+        "relatedTelarana": [
+          "f05-mediador-sentencia",
+          "f05-mediador-fotovoltaica"
+        ],
+        "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
+      }
+    },
+    {
+      "id": "study-f05-mediador-juicio-2026",
+      "y": 2026,
+      "t": "Comunicación de apertura de juicio oral de la pieza principal Mediador",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE informó de que la instructora acordó abrir juicio oral contra catorce personas. La fecha corresponde a la noticia; no se ha verificado directamente la fecha de firma del auto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-24",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "EFE",
+          "url": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/"
+        },
+        "relatedTelarana": [
+          "f05-mediador-auto-juicio",
+          "f05-mediador-principal"
+        ],
+        "methodologicalLimits": "Se documenta el acto institucional o la información procesal, no la culpabilidad en la pieza principal. No se ha consultado el expediente judicial íntegro."
+      }
     }
   ]
 }

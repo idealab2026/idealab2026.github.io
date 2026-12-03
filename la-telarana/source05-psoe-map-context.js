@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "once_causas_parcialmente_contrastadas_inventario_actual_incompleto",
+    "reviewStage": "doce_causas_parcialmente_contrastadas_inventario_actual_incompleto",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -42,11 +42,11 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "asOf": "2026-12-03",
       "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
       "declaredCaseCountInAccessibleSnapshot": 17,
-      "caseCountWithPartialIndependentReview": 11,
+      "caseCountWithPartialIndependentReview": 12,
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -2380,6 +2380,186 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "La prensa atribuye a la UCOMA una hipótesis de pagos de unos 5,2 millones de euros. Una publicación parlamentaria reproduce la alegación, no la verifica judicialmente. No se ha consultado el atestado ni se acredita pago ilícito."
         }
       ]
+    },
+    {
+      "id": "f05-mediador-principal",
+      "name": "Caso Mediador · pieza principal",
+      "kind": "Procedimiento",
+      "subtitle": "Apertura de juicio oral comunicada 24/09/2026",
+      "note": "EFE informa de la apertura del juicio oral contra catorce acusados por presuntos delitos de corrupción. No se ha leído el auto original, ni se ha localizado sentencia de esta pieza o fecha confirmada de celebración.",
+      "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de la apertura del juicio oral contra catorce acusados por presuntos delitos de corrupción. No se ha leído el auto original, ni se ha localizado sentencia de esta pieza o fecha confirmada de celebración."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-fotovoltaica",
+      "name": "Caso Mediador · primera pieza separada",
+      "kind": "Procedimiento",
+      "subtitle": "Contratación fotovoltaica · juicio iniciado 22/01/2026",
+      "note": "Europa Press describe el inicio del juicio de la primera pieza en la Audiencia Provincial de Santa Cruz de Tenerife, relativo a contratos de energía fotovoltaica. No es el juicio de la pieza principal.",
+      "source": "https://www.europapress.es/nacional/noticia-juicio-caso-mediador-continua-declaraciones-testificales-agentes-guardia-civil-20260123071948.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-juicio-caso-mediador-continua-declaraciones-testificales-agentes-guardia-civil-20260123071948.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press describe el inicio del juicio de la primera pieza en la Audiencia Provincial de Santa Cruz de Tenerife, relativo a contratos de energía fotovoltaica. No es el juicio de la pieza principal."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-baja-congreso",
+      "name": "Baja parlamentaria de Juan Bernardo Fuentes Curbelo",
+      "kind": "Actuación institucional",
+      "subtitle": "14/02/2023 · XIV Legislatura",
+      "note": "El registro oficial del Congreso confirma la fecha de baja de Fuentes Curbelo, diputado por Las Palmas. Este acto institucional no acredita motivos penales ni supone reconocimiento de culpabilidad.",
+      "source": "https://www.congreso.es/es/web/guest/busqueda-de-diputados?codParlamentario=359&idLegislatura=XIV&mostrarFicha=true",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.congreso.es/es/web/guest/busqueda-de-diputados?codParlamentario=359&idLegislatura=XIV&mostrarFicha=true",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El registro oficial del Congreso confirma la fecha de baja de Fuentes Curbelo, diputado por Las Palmas. Este acto institucional no acredita motivos penales ni supone reconocimiento de culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-audiencia",
+      "name": "Audiencia Provincial de Santa Cruz de Tenerife",
+      "kind": "Institución",
+      "subtitle": "Órgano de enjuiciamiento",
+      "note": "EFE identifica la Audiencia Provincial como órgano que juzgó la primera pieza y que deberá enjuiciar la pieza principal. No se confunden las resoluciones dictadas en procedimientos diferentes.",
+      "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE identifica la Audiencia Provincial como órgano que juzgó la primera pieza y que deberá enjuiciar la pieza principal. No se confunden las resoluciones dictadas en procedimientos diferentes."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-veredicto",
+      "name": "Veredicto del jurado · primera pieza Mediador",
+      "kind": "Actuación procesal",
+      "subtitle": "29/01/2026 · cohecho",
+      "note": "EFE informa del veredicto de culpabilidad de tres acusados por cohecho en la primera pieza. No se ha consultado el acta original y no se extiende este veredicto a otras personas o actuaciones.",
+      "source": "https://efe.com/canarias/2026-01-29/el-jurado-declara-culpable-de-cohecho-a-los-tres-procesados-en-la-primera-pieza-del-caso-mediador/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/canarias/2026-01-29/el-jurado-declara-culpable-de-cohecho-a-los-tres-procesados-en-la-primera-pieza-del-caso-mediador/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa del veredicto de culpabilidad de tres acusados por cohecho en la primera pieza. No se ha consultado el acta original y no se extiende este veredicto a otras personas o actuaciones."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-sentencia",
+      "name": "Sentencia de la primera pieza del caso Mediador",
+      "kind": "Resolución judicial referida",
+      "subtitle": "Comunicada 25/02/2026 · firmeza no verificada",
+      "note": "EFE informa de penas de nueve meses a Francisco Espinosa y Antonio Bautista, y cuatro meses y quince días a Marco Antonio Navarro Tacoronte. Europa Press señala que cabía recurso. No se ha leído el fallo original.",
+      "source": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE informa de penas de nueve meses a Francisco Espinosa y Antonio Bautista, y cuatro meses y quince días a Marco Antonio Navarro Tacoronte. Europa Press señala que cabía recurso. No se ha leído el fallo original."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-abreviado",
+      "name": "Auto de continuación de procedimiento abreviado · Mediador",
+      "kind": "Actuación procesal",
+      "subtitle": "11/02/2026 · 23 personas",
+      "note": "El País describe el auto de 11 de febrero de 2026 que permite continuar el procedimiento abreviado respecto de 23 personas. Se trata de una fase previa, no de una condena ni del número definitivo de acusados de la pieza principal.",
+      "source": "https://elpais.com/espana/2026-02-12/la-jueza-del-caso-mediador-acerca-a-juicio-al-exdiputado-socialista-tito-berni-por-delitos-de-corrupcion.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://elpais.com/espana/2026-02-12/la-jueza-del-caso-mediador-acerca-a-juicio-al-exdiputado-socialista-tito-berni-por-delitos-de-corrupcion.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El País describe el auto de 11 de febrero de 2026 que permite continuar el procedimiento abreviado respecto de 23 personas. Se trata de una fase previa, no de una condena ni del número definitivo de acusados de la pieza principal."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-auto-juicio",
+      "name": "Apertura de juicio oral de la pieza principal",
+      "kind": "Actuación procesal",
+      "subtitle": "Comunicada 24/09/2026 · 14 acusados",
+      "note": "EFE afirma haber accedido al auto de apertura de juicio oral. La cifra de catorce acusados corresponde a esta resolución reportada en septiembre y no se equipara a la cifra de veintitrés de febrero.",
+      "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE afirma haber accedido al auto de apertura de juicio oral. La cifra de catorce acusados corresponde a esta resolución reportada en septiembre y no se equipara a la cifra de veintitrés de febrero."
+        }
+      ]
+    },
+    {
+      "id": "f05-mediador-fiscalia-peticion",
+      "name": "Peticiones de pena de Fiscalía · pieza principal Mediador",
+      "kind": "Actuación procesal",
+      "subtitle": "Septiembre 2026 · acusación",
+      "note": "RTVE recoge peticiones de ocho años para Juan Bernardo Fuentes Curbelo, once para Taishet Fuentes, trece para Navarro Tacoronte y dos para Espinosa. Son solicitudes de la acusación, no condenas; no se ha leído el escrito fiscal.",
+      "source": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE recoge peticiones de ocho años para Juan Bernardo Fuentes Curbelo, once para Taishet Fuentes, trece para Navarro Tacoronte y dos para Espinosa. Son solicitudes de la acusación, no condenas; no se ha leído el escrito fiscal."
+        }
+      ]
     }
   ],
   "edges": [
@@ -3786,6 +3966,126 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-portal",
+      "a": "f05-mediador-principal",
+      "b": "f05-portal",
+      "type": "Contraste de etiqueta editorial",
+      "confidence": "documentado",
+      "note": "Fuente externa sobre procedimiento; no acredita culpabilidad de los mencionados en el portal.",
+      "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-piezas",
+      "a": "f05-mediador-fotovoltaica",
+      "b": "f05-mediador-principal",
+      "type": "Piezas procesales diferenciadas",
+      "confidence": "documentado",
+      "note": "No se extienden las condenas de una pieza a otra.",
+      "source": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-baja-principal",
+      "a": "f05-mediador-baja-congreso",
+      "b": "f05-mediador-principal",
+      "type": "Contexto institucional del acusado",
+      "confidence": "documentado",
+      "note": "La baja consta en el Congreso; no implica admisión de culpa.",
+      "source": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-audiencia-foto",
+      "a": "f05-mediador-audiencia",
+      "b": "f05-mediador-fotovoltaica",
+      "type": "Órgano de enjuiciamiento",
+      "confidence": "documentado",
+      "note": "No implica condena de la pieza principal.",
+      "source": "https://www.europapress.es/nacional/noticia-juicio-caso-mediador-continua-declaraciones-testificales-agentes-guardia-civil-20260123071948.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-audiencia-principal",
+      "a": "f05-mediador-audiencia",
+      "b": "f05-mediador-principal",
+      "type": "Órgano previsto de enjuiciamiento",
+      "confidence": "documentado",
+      "note": "No consta fecha de celebración ni sentencia.",
+      "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-veredicto-foto",
+      "a": "f05-mediador-veredicto",
+      "b": "f05-mediador-fotovoltaica",
+      "type": "Veredicto del jurado",
+      "confidence": "documentado",
+      "note": "No se traslada a otros acusados o piezas.",
+      "source": "https://efe.com/canarias/2026-01-29/el-jurado-declara-culpable-de-cohecho-a-los-tres-procesados-en-la-primera-pieza-del-caso-mediador/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-sentencia-veredicto",
+      "a": "f05-mediador-sentencia",
+      "b": "f05-mediador-veredicto",
+      "type": "Sentencia posterior al veredicto",
+      "confidence": "documentado",
+      "note": "No se ha comprobado firmeza ni consultado el fallo original.",
+      "source": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-abreviado-principal",
+      "a": "f05-mediador-abreviado",
+      "b": "f05-mediador-principal",
+      "type": "Continuación del procedimiento",
+      "confidence": "documentado",
+      "note": "No equivale a condena ni a apertura de juicio de los veintitrés.",
+      "source": "https://elpais.com/espana/2026-02-12/la-jueza-del-caso-mediador-acerca-a-juicio-al-exdiputado-socialista-tito-berni-por-delitos-de-corrupcion.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-auto-principal",
+      "a": "f05-mediador-auto-juicio",
+      "b": "f05-mediador-principal",
+      "type": "Apertura de juicio oral",
+      "confidence": "documentado",
+      "note": "No se ha leído el auto original ni se afirma culpabilidad.",
+      "source": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-mediador-fiscalia-auto",
+      "a": "f05-mediador-fiscalia-peticion",
+      "b": "f05-mediador-auto-juicio",
+      "type": "Peticiones de la acusación",
+      "confidence": "documentado",
+      "note": "No son penas impuestas ni firmeza judicial.",
+      "source": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -4363,6 +4663,56 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "Inhibición de DP 429/2024 en favor de DP 150/2025 según prensa y comunicado; no auto original",
       "status": "verificado_prensa_con_limites",
       "ref": "https://www.europapress.es/aragon/noticia-juez-instructor-caso-forestalia-teruel-remite-diligencias-audiencia-nacional-20261118135955.html"
+    },
+    {
+      "statement": "Caso Mediador · pieza principal",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/"
+    },
+    {
+      "statement": "Caso Mediador · primera pieza separada",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-juicio-caso-mediador-continua-declaraciones-testificales-agentes-guardia-civil-20260123071948.html"
+    },
+    {
+      "statement": "Baja parlamentaria de Juan Bernardo Fuentes Curbelo",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.congreso.es/es/web/guest/busqueda-de-diputados?codParlamentario=359&idLegislatura=XIV&mostrarFicha=true"
+    },
+    {
+      "statement": "Audiencia Provincial de Santa Cruz de Tenerife",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/"
+    },
+    {
+      "statement": "Veredicto del jurado · primera pieza Mediador",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/canarias/2026-01-29/el-jurado-declara-culpable-de-cohecho-a-los-tres-procesados-en-la-primera-pieza-del-caso-mediador/"
+    },
+    {
+      "statement": "Sentencia de la primera pieza del caso Mediador",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/canarias/2026-02-25/condenas-de-meses-por-cohecho-para-los-tres-encausados-en-la-primera-pieza-del-caso-mediador/"
+    },
+    {
+      "statement": "Auto de continuación de procedimiento abreviado · Mediador",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://elpais.com/espana/2026-02-12/la-jueza-del-caso-mediador-acerca-a-juicio-al-exdiputado-socialista-tito-berni-por-delitos-de-corrupcion.html"
+    },
+    {
+      "statement": "Apertura de juicio oral de la pieza principal",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-09-24/juicio-caso-mediador-tito-berni/"
+    },
+    {
+      "statement": "Peticiones de pena de Fiscalía · pieza principal Mediador",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.rtve.es/noticias/20260924/jueza-del-caso-mediador-envia-a-juicio-a-tito-berni-a-otros-13-acusados-por-pieza-principal-trama/17239484.shtml"
+    },
+    {
+      "statement": "Contra sentencia primera pieza cabía recurso; firmeza posterior no acreditada",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/islas-canarias/noticia-penas-carcel-cohecho-general-espinosa-bautista-navarro-primera-pieza-caso-mediador-20260225150145.html"
     }
   ]
 };
