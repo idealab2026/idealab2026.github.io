@@ -13619,6 +13619,149 @@
         ],
         "methodologicalLimits": "Se documenta la resolución o información procesal, no la culpabilidad. La copia judicial de 17 de junio no se ha autenticado; no se ha consultado el expediente íntegro."
       }
+    },
+    {
+      "id": "study-f05-redes-licitacion-2020",
+      "y": 2020,
+      "t": "Publicación de licitación de Oficina Acelera Pyme 044/20-ED",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El BOE publicó la convocatoria de Red.es para servicios de apoyo y asesoramiento a empresas. El procedimiento abierto tenía un presupuesto de licitación distinto del importe finalmente adjudicado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-06-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE-B-2020-16083",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2020-16083"
+        },
+        "relatedTelarana": [
+          "f05-redes-exp044"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, parlamentario o comunicación procesal; no se acredita culpabilidad ni perjuicio. No se han leído autos o informes policiales originales."
+      }
+    },
+    {
+      "id": "study-f05-redes-adjudicacion-2021",
+      "y": 2021,
+      "t": "Adjudicación del expediente 044/20-ED a UTE KPMG-INNOVA",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El anuncio oficial posterior de formalización confirma adjudicación por 2.149.200 euros, diez ofertas y financiación europea. Se documenta el acto administrativo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-03-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE-B-2021-20693",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2021-20693"
+        },
+        "relatedTelarana": [
+          "f05-redes-exp044",
+          "f05-redes-ute"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, parlamentario o comunicación procesal; no se acredita culpabilidad ni perjuicio. No se han leído autos o informes policiales originales."
+      }
+    },
+    {
+      "id": "study-f05-redes-fiscalizacion-2026",
+      "y": 2026,
+      "t": "Comisión Mixta insta a fiscalización complementaria de contratos Red.es",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La resolución publicada el 14 de julio en el BOE insta al Tribunal de Cuentas a examinar al menos cuatro contratos vinculados a empresas de Barrabés, incluido 044/20-ED.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-05-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "BOE-A-2026-15351",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2026-15351"
+        },
+        "relatedTelarana": [
+          "f05-redes-audit",
+          "f05-tribunal-cuentas"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, parlamentario o comunicación procesal; no se acredita culpabilidad ni perjuicio. No se han leído autos o informes policiales originales."
+      }
+    },
+    {
+      "id": "study-f05-redes-apertura-2026",
+      "y": 2026,
+      "t": "Providencia de apertura de pieza separada sobre contrato Red.es",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó el 19 de junio de la providencia fechada el día anterior sobre una nueva línea de investigación, diferenciada de la causa principal de Begoña Gómez.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE",
+          "url": "https://www.rtve.es/noticias/20260619/juez-peinado-pieza-caso-begona-gomez-barrabes-prevaricacion-fraude/17122701.shtml"
+        },
+        "relatedTelarana": [
+          "f05-redes-pieza"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, parlamentario o comunicación procesal; no se acredita culpabilidad ni perjuicio. No se han leído autos o informes policiales originales."
+      }
+    },
+    {
+      "id": "study-f05-redes-remision-2026",
+      "y": 2026,
+      "t": "Comunicación de remisión de la pieza Red.es a Fiscalía Europea",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cadena SER informó del traslado de las actuaciones por la financiación europea del contrato y de su archivo en el juzgado remitente, sin resolución material definitiva.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-08-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "Cadena SER",
+          "url": "https://cadenaser.com/nacional/2026/08/04/peinado-entrega-a-la-fiscalia-europea-la-investigacion-que-abrio-en-el-caso-begona-sobre-un-contrato-publico-con-la-empresa-de-barrabes-cadena-ser/"
+        },
+        "relatedTelarana": [
+          "f05-redes-remision",
+          "f05-redes-pieza"
+        ],
+        "methodologicalLimits": "Se documenta el acto administrativo, parlamentario o comunicación procesal; no se acredita culpabilidad ni perjuicio. No se han leído autos o informes policiales originales."
+      }
     }
   ]
 }
