@@ -163,7 +163,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 3,
-      "recordedChecks": 4,
+      "recordedChecks": 9,
       "originalUnavailable": false
     }
   },

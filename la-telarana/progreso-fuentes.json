@@ -328,10 +328,9 @@
     }
   ],
   "nextSource": {
-    "order": 4,
-    "videoId": "DLgQ78xC-54",
-    "status": "revision_textual_en_curso_audio_y_QA_pendientes",
-    "sourceType": "Podcast / entrevista"
+    "order": 5,
+    "status": "inventario_dinamico_pendiente_contraste_en_curso",
+    "sourceType": "Artículo o web"
   },
   "inReview": [
     {
@@ -1103,13 +1102,18 @@
       "docTranscriptCreated": false,
       "publisher": "Partido Popular",
       "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
-      "sourceNodesDocumented": 6,
-      "sourceRelationsDocumented": 5,
+      "sourceNodesDocumented": 9,
+      "sourceRelationsDocumented": 9,
       "judicialFilesIndependentlyVerified": 0,
       "userRequestedSourceConsolidation": true,
-      "qualityNotes": "Causa 20557/2024 contrastada con memoria de Fiscalía y orden del día del TC; recursos y estado actual requieren resolución. No se cotejó expediente íntegro.",
-      "documentaryChecks": 4,
-      "lastUpdated": "2026-11-16"
+      "qualityNotes": "Causa 20557/2024 contrastada con memoria de Fiscalía y orden del día del TC; recursos y estado actual requieren resolución. No se cotejó expediente íntegro.\nActualizado expediente fiscal y recursos; se conservan dos hitos ya presentes en F01 sin duplicarlos. Inventario dinámico incompleto; no se ha verificado íntegramente ningún expediente.",
+      "documentaryChecks": 9,
+      "lastUpdated": "2026-12-03",
+      "timelineVerifiedEventsCommitted": 2,
+      "timelineEventIds": [
+        "study-f05-fiscalia-amparo-2026",
+        "study-f05-defensa-amparo-2026"
+      ]
     },
     {
       "order": 6,
@@ -2855,9 +2859,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 355,
+    "committedVerifiedEvents": 357,
     "fromReviewedSource": 131,
-    "fromSourceInReview": 217,
+    "fromSourceInReview": 219,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -3043,6 +3047,10 @@
         "study-f04-straperlo-carta-denuncia-1935",
         "study-f04-straperlo-dictamen-1935",
         "study-f04-lerroux-cese-ministro-1935"
+      ],
+      "5": [
+        "study-f05-fiscalia-amparo-2026",
+        "study-f05-defensa-amparo-2026"
       ],
       "7": [
         "study-v7-guantanamo-primeros-detenidos-2002",
@@ -4247,14 +4255,14 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16"
+          "lastUpdated": "2026-12-03"
         },
         "sourceData": "source05-psoe-map-context.js",
         "publisherVerified": "Partido Popular",
         "provenanceVerifiedUrl": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
         "individualCasesVerified": 0,
-        "reviewedEditorialNodes": 6,
-        "editorialEdges": 5,
+        "reviewedEditorialNodes": 9,
+        "editorialEdges": 9,
         "publisherCountDiscrepancyFlagged": true,
         "transcriptNotApplicable": true,
         "transcriptRequired": false,
@@ -4265,12 +4273,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 6,
-            "relations": 5,
+            "entities": 9,
+            "relations": 9,
             "biographies": 0,
             "statements": 3,
-            "independentChecks": 4,
-            "verifiedTimelineEvents": 0,
+            "independentChecks": 9,
+            "verifiedTimelineEvents": 2,
             "captionSegments": 0,
             "expectedEntities": 12,
             "expectedStatements": 20
@@ -4285,7 +4293,17 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Cotejar el expediente judicial original, verificar el estado actual de los amparos y continuar con las demás causas sin atribuir culpabilidad por agregación."
+          "nextAction": "Recuperar y fijar inventario dinámico de causas y fichas; seguir contraste independiente de expedientes. Cobertura global no medida."
+        },
+        "caseCoverage": {
+          "asOf": "2026-12-03",
+          "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
+          "declaredCaseCountInAccessibleSnapshot": 17,
+          "caseCountWithPartialIndependentReview": 1,
+          "caseCountWithCompleteJudicialFileReview": 0,
+          "inventoryComplete": false,
+          "sourceTextCoverage": null,
+          "limitations": "17 es el recuento declarado en la versión HTML accesible, no un inventario actual íntegro. El contenido dinámico no se recuperó. 1/17 solo indica expedientes con contraste parcial sobre ese recuento provisional; no es porcentaje global de texto analizado."
         }
       },
       {

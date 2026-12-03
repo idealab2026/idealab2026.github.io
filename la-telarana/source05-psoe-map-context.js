@@ -6,7 +6,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
     "url": "https://latramapsoe.es/",
     "type": "web_page",
     "publishedAt": "2026-06-14",
-    "reviewStage": "source_provenance_and_methodology_initial",
+    "reviewStage": "inventario_dinamico_incompleto_primer_expediente_actualizado",
     "publisher": "Partido Popular",
     "publisherEvidence": "https://www.pp.es/actualidad/videos/latramapsoe-es/",
     "externalContext": "https://www.lasexta.com/noticias/nacional/mueve-ficha-lanza-web-mapa-corrupcion-psoe-ayudar-entender-procesos-judiciales-que-rondan-sanchez_202606146a2e800c0f0ef63eb6733dd1.html",
@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -37,7 +37,17 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "offenceTypesClaimed": 23,
       "qualification": "Cifras declaradas por el portal en la visita; no se ha auditado la población ni se han comprobado individualmente las causas o condenas."
     },
-    "officialInstitutionalCasesReviewed": 1
+    "officialInstitutionalCasesReviewed": 1,
+    "coverageAudit": {
+      "asOf": "2026-12-03",
+      "method": "inventario_de_causas_fijado_por_version_y_verificacion_documental_separada",
+      "declaredCaseCountInAccessibleSnapshot": 17,
+      "caseCountWithPartialIndependentReview": 1,
+      "caseCountWithCompleteJudicialFileReview": 0,
+      "inventoryComplete": false,
+      "sourceTextCoverage": null,
+      "limitations": "17 es el recuento declarado en la versión HTML accesible, no un inventario actual íntegro. El contenido dinámico no se recuperó. 1/17 solo indica expedientes con contraste parcial sobre ese recuento provisional; no es porcentaje global de texto analizado."
+    }
   },
   "nodes": [
     {
@@ -65,6 +75,14 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "timeSec": null,
           "status": "relato",
           "text": "El sitio distingue penas solicitadas, condenas que presenta como firmes y máximos teóricos. Esos rótulos y los procesos individuales no se han cotejado con sus resoluciones."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · auditoría del acceso · 03/12/2026",
+          "source": "https://latramapsoe.es/",
+          "timeSec": null,
+          "status": "relato",
+          "text": "La versión HTML accesible conserva el encabezado de 17 causas y recuentos incompatibles (97 y 127); el resultado indexado reciente menciona 131 en el cálculo. Las tarjetas y directorio dinámicos no se han recuperado íntegramente. No se mezclan instantáneas ni se da por válida la cifra de personas."
         }
       ]
     },
@@ -143,6 +161,22 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "timeSec": null,
           "status": "verificacion-externa",
           "text": "La Inspección Fiscal describe multa de doce meses e inhabilitación especial para el cargo de fiscal general durante dos años; aclara que no se impuso prisión."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://efe.com/espana/2025-12-09/sentencia-fiscal-general-tribunal-supremo/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sentencia impuso multa de 7.200 euros y dos años de inhabilitación especial; existió voto particular de dos magistradas discrepantes. No se extrapola a otros procedimientos."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260226/supremo-rechaza-anular-condena-exfiscal-general-estado-revelacion-secretos/16955912.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El Supremo rechazó la nulidad el 26/02/2026."
         }
       ]
     },
@@ -171,6 +205,98 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "timeSec": null,
           "status": "verificacion-externa",
           "text": "La Fiscalía relata la desestimación del incidente de nulidad y que había recursos de amparo pendientes al redactar su memoria. El estado procesal debe actualizarse con una resolución oficial posterior."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20260410/fiscalia-recurre-constitucional-condena-ex-fiscal-general/17017566.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la presentación del amparo de Fiscalía el 10/04/2026."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20260413/garcia-ortiz-recurre-ante-constitucional-sentencia-del-supremo-condeno-por-revelacion-secretos/17020913.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "RTVE informa de la presentación del amparo de la defensa el 13/04/2026."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.rtve.es/noticias/20261001/conde-pumpido-tc-constitucional-amnistia-malversacion-decision-vinculante/17248706.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El presidente del TC declaró el 01/10/2026 que aún no se había decidido su admisión."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.elconfidencialdigital.com/judicial/fiscales/constitucional-mantiene-7-progresistas-encara-amparo-garcia-ortiz/202612011307531507353.amp.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Información periodística del 01/12/2026 sitúa pendiente la decisión sobre admisión. No se ha localizado resolución posterior en esta consulta."
+        }
+      ]
+    },
+    {
+      "id": "f05-sts-1000-2025",
+      "name": "Sentencia 1000/2025 de la Sala Segunda",
+      "kind": "Documento",
+      "subtitle": "Tribunal Supremo · 9 de diciembre de 2025",
+      "note": "La memoria de Fiscalía identifica la condena por revelación de datos reservados del artículo 417.1. EFE documenta la multa y la inhabilitación, así como un voto discrepante de dos magistradas. No se impuso prisión. No se ha inspeccionado íntegramente el original de la sentencia.",
+      "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La memoria de Fiscalía identifica la condena por revelación de datos reservados del artículo 417.1. EFE documenta la multa y la inhabilitación, así como un voto discrepante de dos magistradas. No se impuso prisión. No se ha inspeccionado íntegramente el original de la sentencia."
+        }
+      ]
+    },
+    {
+      "id": "f05-auto-nulidad-2026",
+      "name": "Auto de 26 de febrero de 2026",
+      "kind": "Documento",
+      "subtitle": "Tribunal Supremo · incidente de nulidad",
+      "note": "La memoria institucional y RTVE documentan el rechazo de los incidentes de nulidad contra la sentencia condenatoria. No equivale a una resolución de los recursos de amparo posteriores ante el Tribunal Constitucional.",
+      "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La memoria institucional y RTVE documentan el rechazo de los incidentes de nulidad contra la sentencia condenatoria. No equivale a una resolución de los recursos de amparo posteriores ante el Tribunal Constitucional."
+        }
+      ]
+    },
+    {
+      "id": "f05-fiscalia-general",
+      "name": "Fiscalía General del Estado · recurso de amparo",
+      "kind": "Institución",
+      "subtitle": "Actuación procesal documentada · abril de 2026",
+      "note": "La Fiscalía presentó un recurso de amparo para solicitar la anulación de la sentencia, según RTVE de 10 de abril de 2026. La actuación procesal no prueba las demás imputaciones agrupadas por el portal partidista.",
+      "source": "https://amp.rtve.es/noticias/20260410/fiscalia-recurre-constitucional-condena-ex-fiscal-general/17017566.shtml",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 03/12/2026",
+          "source": "https://amp.rtve.es/noticias/20260410/fiscalia-recurre-constitucional-condena-ex-fiscal-general/17017566.shtml",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Fiscalía presentó un recurso de amparo para solicitar la anulación de la sentencia, según RTVE de 10 de abril de 2026. La actuación procesal no prueba las demás imputaciones agrupadas por el portal partidista."
         }
       ]
     }
@@ -235,6 +361,54 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
       "episodeId": "web-psoe-map-2026-source05",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-sts",
+      "a": "f05-causa-fiscal",
+      "b": "f05-sts-1000-2025",
+      "type": "Sentencia dictada en la causa",
+      "confidence": "documentado",
+      "note": "La memoria oficial identifica la sentencia de 9 de diciembre de 2025; no acredita imputaciones en otras causas.",
+      "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-nulidad",
+      "a": "f05-sts-1000-2025",
+      "b": "f05-auto-nulidad-2026",
+      "type": "Incidente de nulidad desestimado",
+      "confidence": "documentado",
+      "note": "La memoria de Fiscalía documenta el auto de febrero; no resuelve los recursos constitucionales.",
+      "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-amparo-sts",
+      "a": "f05-sts-1000-2025",
+      "b": "f05-amparo-fiscal",
+      "type": "Sentencia recurrida en amparo",
+      "confidence": "documentado",
+      "note": "RTVE documenta la presentación del recurso de la defensa; no implica admisión o estimación.",
+      "source": "https://www.rtve.es/noticias/20260413/garcia-ortiz-recurre-ante-constitucional-sentencia-del-supremo-condeno-por-revelacion-secretos/17020913.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-edge-fiscalia-amparo",
+      "a": "f05-fiscalia-general",
+      "b": "f05-amparo-fiscal",
+      "type": "Interposición de recurso",
+      "confidence": "documentado",
+      "note": "La Fiscalía presentó recurso de amparo el 10/04/2026, según RTVE; no se presume su resultado.",
+      "source": "https://amp.rtve.es/noticias/20260410/fiscalia-recurre-constitucional-condena-ex-fiscal-general/17017566.shtml",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -272,6 +446,36 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "El orden del día del TC identifica el recurso 2738-2026 sobre esa causa",
       "status": "verificado_registro_no_resultado",
       "ref": "https://www.tribunalconstitucional.es/es/tribunal/orden-del-dia/OrdenDelDia/2026_05_25_Sala1_OD_d2f78582e4ff4686b3e641c909df6727.pdf"
+    },
+    {
+      "statement": "El recuento indexado reciente menciona 131 personas en el cálculo, sin inventario verificable",
+      "status": "dato_editorial_no_validado",
+      "ref": "https://latramapsoe.es/"
+    },
+    {
+      "statement": "La sentencia se dictó el 9/12/2025 y no impuso prisión",
+      "status": "verificado_documento_institucional_y_prensa",
+      "ref": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_II/cap_II_1_2.html"
+    },
+    {
+      "statement": "El auto de 26/02/2026 desestimó la nulidad",
+      "status": "verificado_documento_institucional_y_prensa",
+      "ref": "https://www.rtve.es/noticias/20260226/supremo-rechaza-anular-condena-exfiscal-general-estado-revelacion-secretos/16955912.shtml"
+    },
+    {
+      "statement": "La Fiscalía presentó amparo el 10/04/2026",
+      "status": "verificado_prensa",
+      "ref": "https://amp.rtve.es/noticias/20260410/fiscalia-recurre-constitucional-condena-ex-fiscal-general/17017566.shtml"
+    },
+    {
+      "statement": "La defensa presentó amparo el 13/04/2026",
+      "status": "verificado_prensa",
+      "ref": "https://www.rtve.es/noticias/20260413/garcia-ortiz-recurre-ante-constitucional-sentencia-del-supremo-condeno-por-revelacion-secretos/17020913.shtml"
+    },
+    {
+      "statement": "No se localizó resolución de admisión posterior; prensa del 01/12/2026 la sitúa pendiente",
+      "status": "estado_reportado_no_certificacion_judicial",
+      "ref": "https://www.elconfidencialdigital.com/judicial/fiscales/constitucional-mantiene-7-progresistas-encara-amparo-garcia-ortiz/202612011307531507353.amp.html"
     }
   ]
 };

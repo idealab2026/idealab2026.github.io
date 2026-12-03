@@ -11071,6 +11071,62 @@
         ],
         "methodologicalLimits": "Contexto externo documentado. La prueba de una actuación administrativa o parlamentaria no constituye sentencia penal; audio pendiente de cotejo."
       }
+    },
+    {
+      "id": "study-f05-fiscalia-amparo-2026",
+      "y": 2026,
+      "t": "La Fiscalía presenta recurso de amparo contra la sentencia 1000/2025",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó el 10 de abril de 2026 de la interposición del recurso de amparo de la Fiscalía General del Estado solicitando la anulación de la condena dictada por el Tribunal Supremo contra el ex fiscal general.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 10/04/2026",
+          "url": "https://amp.rtve.es/noticias/20260410/fiscalia-recurre-constitucional-condena-ex-fiscal-general/17017566.shtml"
+        },
+        "relatedTelarana": [
+          "f05-fiscalia-general",
+          "f05-amparo-fiscal"
+        ],
+        "methodologicalLimits": "Se documenta la presentación del recurso mediante prensa contemporánea; no se acredita su admisión, resolución ni la existencia de una trama colectiva."
+      }
+    },
+    {
+      "id": "study-f05-defensa-amparo-2026",
+      "y": 2026,
+      "t": "La defensa de García Ortiz presenta recurso de amparo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE informó el 13 de abril de 2026 de la interposición del recurso de amparo de la defensa contra la sentencia del Tribunal Supremo por revelación de datos reservados. La presentación no equivale a admisión.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "RTVE · 13/04/2026",
+          "url": "https://www.rtve.es/noticias/20260413/garcia-ortiz-recurre-ante-constitucional-sentencia-del-supremo-condeno-por-revelacion-secretos/17020913.shtml"
+        },
+        "relatedTelarana": [
+          "f05-amparo-fiscal",
+          "f05-sts-1000-2025"
+        ],
+        "methodologicalLimits": "Se documenta la presentación del recurso mediante prensa contemporánea; no se acredita su admisión, resolución ni la existencia de una trama colectiva."
+      }
     }
   ]
 }
