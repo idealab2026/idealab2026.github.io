@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.\n04/12/2026: noveno lote. 26 nuevos registros nominales y dos ampliados. Siete nodos documentales, diez relaciones, 35 contrastes y seis hitos. Copia de auto de 04/02/2025 consultada (texto y capturas páginas 1,2,6), no autenticada. Se distingue petición de archivo de resolución judicial, y coincidencia nominal de correspondencia por causa. 105/127 coincidencias nominales históricas; 94/135 correspondencias de etiqueta. No se crean fichas personales; directorio actual y expedientes íntegros pendientes.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.\n04/12/2026: noveno lote. 26 nuevos registros nominales y dos ampliados. Siete nodos documentales, diez relaciones, 35 contrastes y seis hitos. Copia de auto de 04/02/2025 consultada (texto y capturas páginas 1,2,6), no autenticada. Se distingue petición de archivo de resolución judicial, y coincidencia nominal de correspondencia por causa. 105/127 coincidencias nominales históricas; 94/135 correspondencias de etiqueta. No se crean fichas personales; directorio actual y expedientes íntegros pendientes.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -133,12 +133,12 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "sourceDeclaredUnique": 127,
             "uniqueRecovered": 127,
             "totalCaseMemberships": 135,
-            "matchedIdentityRecords": 79,
-            "unmatchedHistoricalIdentities": 48,
+            "matchedIdentityRecords": 105,
+            "unmatchedHistoricalIdentities": 22,
             "auditRecordsOutsideHistoricalMatch": 20,
-            "matchedSameCaseMemberships": 77,
-            "identityMatchRatio": 0.6220472440944882,
-            "caseMembershipRatio": 0.5703703703703704,
+            "matchedSameCaseMemberships": 94,
+            "identityMatchRatio": 0.8267716535433071,
+            "caseMembershipRatio": 0.6962962962962963,
             "perCase": [
               {
                 "caseOrder": 1,
@@ -161,13 +161,13 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               {
                 "caseOrder": 4,
                 "sourceMemberships": 14,
-                "matchedIdentityRecords": 6,
-                "matchedSameCaseAuditRecords": 3
+                "matchedIdentityRecords": 13,
+                "matchedSameCaseAuditRecords": 11
               },
               {
                 "caseOrder": 5,
                 "sourceMemberships": 13,
-                "matchedIdentityRecords": 7,
+                "matchedIdentityRecords": 13,
                 "matchedSameCaseAuditRecords": 7
               },
               {
@@ -179,8 +179,8 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               {
                 "caseOrder": 7,
                 "sourceMemberships": 35,
-                "matchedIdentityRecords": 18,
-                "matchedSameCaseAuditRecords": 16
+                "matchedIdentityRecords": 31,
+                "matchedSameCaseAuditRecords": 25
               },
               {
                 "caseOrder": 8,
@@ -243,7 +243,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
                 "matchedSameCaseAuditRecords": 0
               }
             ],
-            "method": "Lectura directa de los 17 bloques searchNames del JSON secundario; claves normalizadas y alias manuales. Un match nominal no verifica culpabilidad, situación procesal ni pertenencia al directorio vigente. No se publican nombres históricos sin contrastar. Revisión de equivalencias y directorio actual pendientes. Actualización 04/12: incluye coincidencia nominal de una testifical rechazada; ninguna métrica equivale a número de investigados."
+            "method": "Lectura directa de los 17 bloques searchNames del JSON secundario; claves normalizadas y alias manuales. Un match nominal no verifica culpabilidad, situación procesal ni pertenencia al directorio vigente. No se publican nombres históricos sin contrastar. Revisión de equivalencias y directorio actual pendientes. Actualización 04/12: incluye coincidencia nominal de una testifical rechazada; ninguna métrica equivale a número de investigados. Noveno lote: coincidencias nominales y coincidencias en la misma etiqueta se contabilizan separadamente; no transferir condición procesal entre ramas."
           }
         },
         "currentInventory": {
@@ -782,17 +782,24 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "key": "pardo-vera",
             "name": "Isabel Pardo de Vera",
             "caseOrders": [
-              5
+              5,
+              4
             ],
             "status": "investigada_segun_prensa",
-            "note": "EFE 05/11/2026 identifica a la expresidenta de ADIF entre las personas investigadas en la rama de obra pública. No se ha leído auto nominal ni se equipara con la solicitud fiscal de procesamiento de otra rama.",
+            "note": "EFE 05/11/2026 identifica a la expresidenta de ADIF entre las personas investigadas en la rama de obra pública. No se ha leído auto nominal ni se equipara con la solicitud fiscal de procesamiento de otra rama. Petición fiscal de procesamiento en rama residual, 06/11/2026, no sentencia.",
             "refs": [
-              "https://efe.com/espana/2026-11-05/uco-sede-adif-caso-koldo/"
+              "https://efe.com/espana/2026-11-05/uco-sede-adif-caso-koldo/",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/",
+              "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html"
             ],
             "related": [
               "f05-adif",
-              "f05-koldo-obras"
-            ]
+              "f05-koldo-obras",
+              "f05-koldo-fiscal-procesamiento-2026"
+            ],
+            "caseSpecificStatus": {
+              "4": "procesamiento_solicitado_fiscalia_no_resuelto"
+            }
           },
           {
             "key": "moreno-pavon",
@@ -831,17 +838,24 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "key": "carmen-pano",
             "name": "María del Carmen Pano Sánchez",
             "caseOrders": [
-              6
+              6,
+              7
             ],
             "status": "testigo_TS_2025_02_25",
-            "note": "El auto recoge su declaración de febrero; su relato sobre entregas de dinero no es un hecho judicialmente probado. No se ha determinado su situación en otras causas.",
+            "note": "El auto recoge su declaración de febrero; su relato sobre entregas de dinero no es un hecho judicialmente probado. No se ha determinado su situación en otras causas. Citada en hidrocarburos para 19/03/2025 según providencia referida por Europa Press, diferenciada de su testifical en el Supremo.",
             "refs": [
               "https://www.elnacional.cat/uploads/s1/55/26/21/76/auto-31-10-25-psoe.pdf",
-              "https://efe.com/espana/2025-11-06/psoe-pagos-efectivo-koldo-audiencia-nacional/"
+              "https://efe.com/espana/2025-11-06/psoe-pagos-efectivo-koldo-audiencia-nacional/",
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
             ],
             "related": [
-              "f05-fin-auto-remision-2025"
-            ]
+              "f05-fin-auto-remision-2025",
+              "f05-hc-citacion-enero-2025"
+            ],
+            "caseSpecificStatus": {
+              "7": "citada_como_investigada_2025"
+            }
           },
           {
             "key": "claudio-rivas",
@@ -1938,9 +1952,451 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "related": [
               "f05-hc-citaciones-octubre-2025"
             ]
+          },
+          {
+            "key": "javier-sequi",
+            "name": "Javier Sequí",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "citado_investigado_2025_comparecencia_no_verificada",
+            "note": "La providencia referida el 23/01 programa su declaración para 14/03/2025. No se confirma comparecencia ni situación procesal posterior.",
+            "refs": [
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+            ],
+            "related": [
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "aaron-gomez",
+            "name": "Aarón Gómez",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "citado_investigado_2025_comparecencia_no_verificada",
+            "note": "La providencia referida el 23/01 programa su declaración para 14/03/2025. No se confirma comparecencia ni situación procesal posterior.",
+            "refs": [
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+            ],
+            "related": [
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "francisca-de-los-santos",
+            "name": "Francisca de los Santos",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "citado_investigado_2025_comparecencia_no_verificada",
+            "note": "La providencia referida el 23/01 programa su declaración para 02/04/2025. No se confirma comparecencia ni situación procesal posterior.",
+            "refs": [
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+            ],
+            "related": [
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "francisco-javier-rodriguez",
+            "name": "Francisco Javier Rodríguez",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "citado_investigado_2025_comparecencia_no_verificada",
+            "note": "La providencia referida el 23/01 programa su declaración para 02/04/2025. No se confirma comparecencia ni situación procesal posterior.",
+            "refs": [
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+            ],
+            "related": [
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "juan-manuel-rodriguez",
+            "name": "Juan Manuel Rodríguez",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "citado_investigado_2025_comparecencia_no_verificada",
+            "note": "La providencia referida el 23/01 programa su declaración para 12/03/2025. No se confirma comparecencia ni situación procesal posterior.",
+            "refs": [
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+            ],
+            "related": [
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "ivan-castaner",
+            "name": "Iván Castañer",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "declaracion_como_investigado_reportada_2025_04_03",
+            "note": "Europa Press refiere su comparecencia el 03/04/2025 y recoge su versión sobre un cargo societario. No se ha leído acta ni localizado fallo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-presunto-testaferro-caso-hidrocarburos-dice-acepto-administrar-empresa-pantalla-drogas-20250403121807.html",
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+            ],
+            "related": [
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "leonor-gonzalez",
+            "name": "Leonor María González Pano",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "detencion_libertad_y_citacion_reportadas",
+            "note": "EFE refiere detención y puesta en libertad en diciembre de 2024; Europa Press refiere posterior citación como investigado en 2025. Estado ulterior no comprobado.",
+            "refs": [
+              "https://efe.com/espana/2024-12-16/detencion-mujer-90-000-euros-sede-psoe-caso-hidrocarburos/",
+              "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/",
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+            ],
+            "related": [
+              "f05-hc-detenciones-diciembre-2024",
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "carlos-del-castillo",
+            "name": "Carlos del Castillo Recio",
+            "caseOrders": [
+              7
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "detencion_libertad_y_citacion_reportadas",
+            "note": "EFE refiere detención y puesta en libertad en diciembre de 2024; Europa Press refiere posterior citación como investigado en 2025. Estado ulterior no comprobado.",
+            "refs": [
+              "https://efe.com/espana/2024-12-16/detencion-mujer-90-000-euros-sede-psoe-caso-hidrocarburos/",
+              "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/",
+              "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+              "https://elpais.com/espana/2024-12-16/la-guardia-civil-registra-varias-empresas-de-un-socio-de-aldama-en-calatayud.html?comments_container=true"
+            ],
+            "related": [
+              "f05-hc-detenciones-diciembre-2024",
+              "f05-hc-citacion-enero-2025"
+            ]
+          },
+          {
+            "key": "jesus-manuel-gomez",
+            "name": "Jesús Manuel Gómez García",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Petición de archivo comunicada el 06/11/2026 en rama residual de la Audiencia Nacional; no se ha localizado decisión judicial posterior. No equivale a absolución.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-archivo-2026"
+            ]
+          },
+          {
+            "key": "alvaro-sanchez-manzanares",
+            "name": "Álvaro Sánchez Manzanares",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Petición de archivo comunicada el 06/11/2026 en rama residual de la Audiencia Nacional; no se ha localizado decisión judicial posterior. No equivale a absolución.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-archivo-2026"
+            ]
+          },
+          {
+            "key": "michaux-miranda",
+            "name": "Michaux Miranda",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Petición de archivo comunicada el 06/11/2026 en rama residual de la Audiencia Nacional; no se ha localizado decisión judicial posterior. No equivale a absolución.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-archivo-2026"
+            ]
+          },
+          {
+            "key": "patricia-uriz",
+            "name": "Patricia Uriz Uriarte",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "joseba-garcia",
+            "name": "Joseba García Izaguirre",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "jessica-rodriguez",
+            "name": "Jessica Rodríguez García",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/",
+              "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "ignacio-zaldivar",
+            "name": "Ignacio Zaldívar García",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 4,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/",
+              "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "cueto",
+            "name": "Juan Carlos Cueto Martín",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 5,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-auto-4feb-2025",
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "rotaeche",
+            "name": "Íñigo Rotaeche Lachiondo",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 5,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-auto-4feb-2025",
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "jose-luis-rodriguez-garcia",
+            "name": "José Luis Rodríguez García",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 5,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://www.infobae.com/espana/agencias/2026/11/06/anticorrupcion-reclama-acercar-a-juicio-a-pardo-de-vera-y-a-la-ex-de-abalos-y-pide-archivar-para-excargos-de-transportes/"
+            ],
+            "related": [
+              "f05-koldo-auto-4feb-2025",
+              "f05-koldo-fiscal-archivo-2026"
+            ]
+          },
+          {
+            "key": "israel-pilar",
+            "name": "Israel Pilar Ortiz",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 5,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://www.infobae.com/espana/agencias/2026/11/06/anticorrupcion-reclama-acercar-a-juicio-a-pardo-de-vera-y-a-la-ex-de-abalos-y-pide-archivar-para-excargos-de-transportes/"
+            ],
+            "related": [
+              "f05-koldo-auto-4feb-2025",
+              "f05-koldo-fiscal-archivo-2026"
+            ]
+          },
+          {
+            "key": "daniel-sierra",
+            "name": "Daniel Sierra Monedero",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 5,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://www.infobae.com/espana/agencias/2026/11/06/anticorrupcion-reclama-acercar-a-juicio-a-pardo-de-vera-y-a-la-ex-de-abalos-y-pide-archivar-para-excargos-de-transportes/"
+            ],
+            "related": [
+              "f05-koldo-auto-4feb-2025",
+              "f05-koldo-fiscal-archivo-2026"
+            ]
+          },
+          {
+            "key": "escorial",
+            "name": "José Ángel Escorial Senante",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 5,
+            "status": "querellado_en_antecedente_2025_estado_actual_no_verificado",
+            "note": "Identidad recogida en los antecedentes del auto de 04/02/2025; no se verifica estado ulterior. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+            "refs": [
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+              "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+            ],
+            "related": [
+              "f05-koldo-auto-4feb-2025"
+            ]
+          },
+          {
+            "key": "cesar-moreno",
+            "name": "César Moreno García",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "ignacio-diaz",
+            "name": "Ignacio Díaz Tapia",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "javier-serrano",
+            "name": "Javier Serrano Costumero",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "ruben-villalba",
+            "name": "Rubén Villalba",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "procesamiento_solicitado_fiscalia_no_resuelto",
+            "note": "Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-procesamiento-2026"
+            ]
+          },
+          {
+            "key": "patricia-ramos",
+            "name": "Patricia Ramos",
+            "caseOrders": [
+              4
+            ],
+            "historicalEditorialCaseOrder": 7,
+            "status": "sobreseimiento_solicitado_fiscalia_no_resuelto",
+            "note": "Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+            "refs": [
+              "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+            ],
+            "related": [
+              "f05-koldo-fiscal-archivo-2026"
+            ]
           }
         ],
-        "partialPersonReviews": 99,
+        "partialPersonReviews": 125,
         "fullyReviewedPersonRecords": 0
       },
       "penaltyAudit": {
@@ -6274,6 +6730,146 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado."
         }
       ]
+    },
+    {
+      "id": "f05-koldo-auto-4feb-2025",
+      "name": "Auto del Tribunal Supremo de 4 de febrero de 2025",
+      "kind": "Documento",
+      "subtitle": "04/02/2025 · copia publicada por Newtral",
+      "note": "Causa especial 20775/2020. Antecedentes distinguen el procedimiento 65/2023 y competencia del Supremo respecto del aforado; ordena diligencias y citaciones testificales. Texto y capturas de páginas 1, 2 y 6 consultados, copia no autenticada. Ser testigo en el Supremo no excluye investigación en otro órgano.",
+      "source": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Causa especial 20775/2020. Antecedentes distinguen el procedimiento 65/2023 y competencia del Supremo respecto del aforado; ordena diligencias y citaciones testificales. Texto y capturas de páginas 1, 2 y 6 consultados, copia no autenticada. Ser testigo en el Supremo no excluye investigación en otro órgano."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-prorroga-2026",
+      "name": "Prórroga de la instrucción principal ante la Audiencia Nacional",
+      "kind": "Documento",
+      "subtitle": "05/08/2026 · EFE",
+      "note": "EFE refiere auto de prórroga hasta 08/03/2027 por diligencias pendientes, en particular análisis de evidencias digitales. Fecha límite comunicada, no previsión de sentencia.",
+      "source": "https://efe.com/espana/2026-08-05/analisis-moviles-caso-koldo-extension-instruccion-marzo-2027/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://efe.com/espana/2026-08-05/analisis-moviles-caso-koldo-extension-instruccion-marzo-2027/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE refiere auto de prórroga hasta 08/03/2027 por diligencias pendientes, en particular análisis de evidencias digitales. Fecha límite comunicada, no previsión de sentencia."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-dispositivos-2026",
+      "name": "Requerimiento de evidencias digitales",
+      "kind": "Documento",
+      "subtitle": "05/11/2026 · Europa Press",
+      "note": "Providencia referida por prensa solicita copias de dispositivos y evidencias intervenidas a cuatro investigados. No implica nueva condena ni valida contenido de los dispositivos.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-pide-uco-copia-movil-koldo-intervenido-socios-aldama-20261105134502.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-juez-pide-uco-copia-movil-koldo-intervenido-socios-aldama-20261105134502.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Providencia referida por prensa solicita copias de dispositivos y evidencias intervenidas a cuatro investigados. No implica nueva condena ni valida contenido de los dispositivos."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-fiscal-archivo-2026",
+      "name": "Solicitud fiscal de sobreseimientos en rama residual",
+      "kind": "Documento",
+      "subtitle": "06/11/2026 · Cadena SER y Europa Press",
+      "note": "Fiscalía solicita el archivo para doce investigados en una rama residual de mascarillas. Es petición, no resolución judicial firme. No se extiende a otras piezas.",
+      "source": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Fiscalía solicita el archivo para doce investigados en una rama residual de mascarillas. Es petición, no resolución judicial firme. No se extiende a otras piezas."
+        }
+      ]
+    },
+    {
+      "id": "f05-koldo-fiscal-procesamiento-2026",
+      "name": "Solicitud fiscal de procesamiento en rama residual",
+      "kind": "Documento",
+      "subtitle": "06/11/2026 · El País y Cadena SER",
+      "note": "Fiscalía propone avanzar a juicio respecto de trece personas por diferentes hechos. La petición no equivale a auto de apertura de juicio ni condena. No se ha consultado escrito original.",
+      "source": "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Fiscalía propone avanzar a juicio respecto de trece personas por diferentes hechos. La petición no equivale a auto de apertura de juicio ni condena. No se ha consultado escrito original."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-detenciones-diciembre-2024",
+      "name": "Detenciones y puesta en libertad en hidrocarburos",
+      "kind": "Documento",
+      "subtitle": "16–17/12/2024 · EFE",
+      "note": "EFE documenta cuatro detenciones y posterior puesta en libertad; no se presume el estado procesal posterior ni responsabilidad. Citaciones de enero de 2025 confirmadas por Europa Press.",
+      "source": "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "EFE documenta cuatro detenciones y posterior puesta en libertad; no se presume el estado procesal posterior ni responsabilidad. Citaciones de enero de 2025 confirmadas por Europa Press."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-citacion-enero-2025",
+      "name": "Citación de investigados de marzo y abril de 2025",
+      "kind": "Documento",
+      "subtitle": "23/01/2025 · Europa Press / Heraldo",
+      "note": "Providencia referida por prensa programa declaraciones de dieciséis personas físicas y Villafuel. Citación no prueba comparecencia efectiva ni culpabilidad.",
+      "source": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · noveno lote · 04/12/2026",
+          "source": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Providencia referida por prensa programa declaraciones de dieciséis personas físicas y Villafuel. Citación no prueba comparecencia efectiva ni culpabilidad."
+        }
+      ]
     }
   ],
   "edges": [
@@ -9264,6 +9860,126 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-0",
+      "a": "f05-koldo-auto-4feb-2025",
+      "b": "f05-koldo-mascarillas",
+      "type": "Antecedente procesal",
+      "confidence": "documentado",
+      "note": "Causa especial 20775/2020. Antecedentes distinguen el procedimiento 65/2023 y competencia del Supremo respecto del aforado; ordena diligencias y citaciones testificales. Texto y capturas de páginas 1, 2 y 6 consultados, copia no autenticada. Ser testigo en el Supremo no excluye investigación en otro órgano.",
+      "source": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-1",
+      "a": "f05-koldo-prorroga-2026",
+      "b": "f05-koldo-mascarillas",
+      "type": "Prórroga de rama principal",
+      "confidence": "documentado",
+      "note": "EFE refiere auto de prórroga hasta 08/03/2027 por diligencias pendientes, en particular análisis de evidencias digitales. Fecha límite comunicada, no previsión de sentencia.",
+      "source": "https://efe.com/espana/2026-08-05/analisis-moviles-caso-koldo-extension-instruccion-marzo-2027/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-2",
+      "a": "f05-koldo-dispositivos-2026",
+      "b": "f05-koldo-prorroga-2026",
+      "type": "Diligencias de investigación",
+      "confidence": "documentado",
+      "note": "Providencia referida por prensa solicita copias de dispositivos y evidencias intervenidas a cuatro investigados. No implica nueva condena ni valida contenido de los dispositivos.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-pide-uco-copia-movil-koldo-intervenido-socios-aldama-20261105134502.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-3",
+      "a": "f05-koldo-dispositivos-2026",
+      "b": "f05-soluciones-gestion",
+      "type": "Evidencias requeridas a investigados vinculados a la sociedad",
+      "confidence": "documentado",
+      "note": "Providencia referida por prensa solicita copias de dispositivos y evidencias intervenidas a cuatro investigados. No implica nueva condena ni valida contenido de los dispositivos.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-pide-uco-copia-movil-koldo-intervenido-socios-aldama-20261105134502.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-4",
+      "a": "f05-koldo-fiscal-archivo-2026",
+      "b": "f05-koldo-mascarillas",
+      "type": "Solicitud de archivo parcial",
+      "confidence": "documentado",
+      "note": "Fiscalía solicita el archivo para doce investigados en una rama residual de mascarillas. Es petición, no resolución judicial firme. No se extiende a otras piezas.",
+      "source": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-5",
+      "a": "f05-koldo-fiscal-procesamiento-2026",
+      "b": "f05-koldo-mascarillas",
+      "type": "Solicitud de procesamiento",
+      "confidence": "documentado",
+      "note": "Fiscalía propone avanzar a juicio respecto de trece personas por diferentes hechos. La petición no equivale a auto de apertura de juicio ni condena. No se ha consultado escrito original.",
+      "source": "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-6",
+      "a": "f05-koldo-fiscal-procesamiento-2026",
+      "b": "f05-koldo-fiscal-archivo-2026",
+      "type": "Peticiones fiscales diferenciadas",
+      "confidence": "documentado",
+      "note": "Fiscalía propone avanzar a juicio respecto de trece personas por diferentes hechos. La petición no equivale a auto de apertura de juicio ni condena. No se ha consultado escrito original.",
+      "source": "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-7",
+      "a": "f05-hc-detenciones-diciembre-2024",
+      "b": "f05-hidrocarburos",
+      "type": "Actuaciones procesales referidas",
+      "confidence": "documentado",
+      "note": "EFE documenta cuatro detenciones y posterior puesta en libertad; no se presume el estado procesal posterior ni responsabilidad. Citaciones de enero de 2025 confirmadas por Europa Press.",
+      "source": "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-8",
+      "a": "f05-hc-citacion-enero-2025",
+      "b": "f05-hc-detenciones-diciembre-2024",
+      "type": "Citaciones posteriores",
+      "confidence": "documentado",
+      "note": "Providencia referida por prensa programa declaraciones de dieciséis personas físicas y Villafuel. Citación no prueba comparecencia efectiva ni culpabilidad.",
+      "source": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit9-9",
+      "a": "f05-hc-citacion-enero-2025",
+      "b": "f05-hc-declaraciones-marzo-2025",
+      "type": "Antecedente de ronda de citaciones",
+      "confidence": "documentado",
+      "note": "Providencia referida por prensa programa declaraciones de dieciséis personas físicas y Villafuel. Citación no prueba comparecencia efectiva ni culpabilidad.",
+      "source": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -11011,6 +11727,181 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado.",
       "status": "verificado_prensa_con_limites",
       "ref": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html"
+    },
+    {
+      "statement": "María del Carmen Pano Sánchez: Citada en hidrocarburos para 19/03/2025 según providencia referida por Europa Press, diferenciada de su testifical en el Supremo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+    },
+    {
+      "statement": "Isabel Pardo de Vera: Petición fiscal de procesamiento en rama residual, 06/11/2026, no sentencia.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Javier Sequí: La providencia referida el 23/01 programa su declaración para 14/03/2025. No se confirma comparecencia ni situación procesal posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+    },
+    {
+      "statement": "Aarón Gómez: La providencia referida el 23/01 programa su declaración para 14/03/2025. No se confirma comparecencia ni situación procesal posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+    },
+    {
+      "statement": "Francisca de los Santos: La providencia referida el 23/01 programa su declaración para 02/04/2025. No se confirma comparecencia ni situación procesal posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+    },
+    {
+      "statement": "Francisco Javier Rodríguez: La providencia referida el 23/01 programa su declaración para 02/04/2025. No se confirma comparecencia ni situación procesal posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+    },
+    {
+      "statement": "Juan Manuel Rodríguez: La providencia referida el 23/01 programa su declaración para 12/03/2025. No se confirma comparecencia ni situación procesal posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+    },
+    {
+      "statement": "Iván Castañer: Europa Press refiere su comparecencia el 03/04/2025 y recoge su versión sobre un cargo societario. No se ha leído acta ni localizado fallo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-presunto-testaferro-caso-hidrocarburos-dice-acepto-administrar-empresa-pantalla-drogas-20250403121807.html"
+    },
+    {
+      "statement": "Leonor María González Pano: EFE refiere detención y puesta en libertad en diciembre de 2024; Europa Press refiere posterior citación como investigado en 2025. Estado ulterior no comprobado.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/espana/2024-12-16/detencion-mujer-90-000-euros-sede-psoe-caso-hidrocarburos/"
+    },
+    {
+      "statement": "Carlos del Castillo Recio: EFE refiere detención y puesta en libertad en diciembre de 2024; Europa Press refiere posterior citación como investigado en 2025. Estado ulterior no comprobado.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://efe.com/espana/2024-12-16/detencion-mujer-90-000-euros-sede-psoe-caso-hidrocarburos/"
+    },
+    {
+      "statement": "Jesús Manuel Gómez García: Petición de archivo comunicada el 06/11/2026 en rama residual de la Audiencia Nacional; no se ha localizado decisión judicial posterior. No equivale a absolución.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Álvaro Sánchez Manzanares: Petición de archivo comunicada el 06/11/2026 en rama residual de la Audiencia Nacional; no se ha localizado decisión judicial posterior. No equivale a absolución.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Michaux Miranda: Petición de archivo comunicada el 06/11/2026 en rama residual de la Audiencia Nacional; no se ha localizado decisión judicial posterior. No equivale a absolución.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Patricia Uriz Uriarte: Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Joseba García Izaguirre: Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Jessica Rodríguez García: Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Ignacio Zaldívar García: Fiscalía solicita procesamiento en rama residual según prensa del 06/11/2026. No se ha localizado auto posterior ni se traslada la condena del Supremo a esta persona.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Juan Carlos Cueto Martín: Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Íñigo Rotaeche Lachiondo: Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "José Luis Rodríguez García: Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Israel Pilar Ortiz: Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "Daniel Sierra Monedero: Identidad recogida en los antecedentes del auto de 04/02/2025; prensa del 06/11/2026 refiere petición fiscal, sin resolución judicial comprobada. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "José Ángel Escorial Senante: Identidad recogida en los antecedentes del auto de 04/02/2025; no se verifica estado ulterior. La etiqueta histórica de obras públicas no acredita participación en esa pieza.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "César Moreno García: Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Ignacio Díaz Tapia: Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Javier Serrano Costumero: Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Rubén Villalba: Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Patricia Ramos: Coincidencia nominal con el índice histórico de hidrocarburos, pero la referencia contrastada corresponde a la rama residual de Koldo, no acredita imputación en Villafuel. Petición fiscal comunicada el 06/11/2026, sin resolución verificada.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Causa especial 20775/2020. Antecedentes distinguen el procedimiento 65/2023 y competencia del Supremo respecto del aforado; ordena diligencias y citaciones testificales. Texto y capturas de páginas 1, 2 y 6 consultados, copia no autenticada. Ser testigo en el Supremo no excluye investigación en otro órgano.",
+      "status": "copia_judicial_consultada_no_autenticada",
+      "ref": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+    },
+    {
+      "statement": "EFE refiere auto de prórroga hasta 08/03/2027 por diligencias pendientes, en particular análisis de evidencias digitales. Fecha límite comunicada, no previsión de sentencia.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2026-08-05/analisis-moviles-caso-koldo-extension-instruccion-marzo-2027/"
+    },
+    {
+      "statement": "Providencia referida por prensa solicita copias de dispositivos y evidencias intervenidas a cuatro investigados. No implica nueva condena ni valida contenido de los dispositivos.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-pide-uco-copia-movil-koldo-intervenido-socios-aldama-20261105134502.html"
+    },
+    {
+      "statement": "Fiscalía solicita el archivo para doce investigados en una rama residual de mascarillas. Es petición, no resolución judicial firme. No se extiende a otras piezas.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://cadenaser.com/nacional/2026/11/06/anticorrupcion-pide-exonerar-del-caso-koldo-a-doce-imputados-incluidos-tres-altos-cargos-de-transportes-puertos-y-adif-cadena-ser/"
+    },
+    {
+      "statement": "Fiscalía propone avanzar a juicio respecto de trece personas por diferentes hechos. La petición no equivale a auto de apertura de juicio ni condena. No se ha consultado escrito original.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html"
+    },
+    {
+      "statement": "EFE documenta cuatro detenciones y posterior puesta en libertad; no se presume el estado procesal posterior ni responsabilidad. Citaciones de enero de 2025 confirmadas por Europa Press.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/"
+    },
+    {
+      "statement": "Providencia referida por prensa programa declaraciones de dieciséis personas físicas y Villafuel. Citación no prueba comparecencia efectiva ni culpabilidad.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
     }
   ]
 };
