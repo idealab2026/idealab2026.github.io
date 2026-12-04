@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.\n04/12/2026: noveno lote. 26 nuevos registros nominales y dos ampliados. Siete nodos documentales, diez relaciones, 35 contrastes y seis hitos. Copia de auto de 04/02/2025 consultada (texto y capturas páginas 1,2,6), no autenticada. Se distingue petición de archivo de resolución judicial, y coincidencia nominal de correspondencia por causa. 105/127 coincidencias nominales históricas; 94/135 correspondencias de etiqueta. No se crean fichas personales; directorio actual y expedientes íntegros pendientes.\n04/12/2026: décimo lote. 16 registros nuevos, dos ampliados. Seis nodos documentales, ocho relaciones, 24 contrastes y cinco hitos; no se duplica ampliación SEPI del 29/06 ya registrada. 121/127 coincidencias nominales históricas, 107/135 coincidencias de etiqueta. Índice actual consultado: mantiene discrepancia 97/131; directorio dinámico no recuperado. Originales judiciales no consultados en este lote; no se crean fichas personales ni se atribuye culpabilidad.\n04/12/2026: undécimo lote. Tres coincidencias nominales y de etiqueta adicionales con límites: dos menciones en diligencias europeas referidas por prensa (no condición procesal verificada), y una identidad/cargo acreditados en documento oficial SEPI de 2017 más investigación referida por prensa. Cuatro comprobaciones documentales añadidas. 124/127 coincidencias nominales y 110/135 correspondencias de etiqueta; tres registros pendientes (dos hidrocarburos, uno Leire). Para estos últimos no se ha obtenido evidencia suficiente de correspondencia procesal: un anuncio mercantil no acredita identidad con la causa y las fuentes de menor calidad no bastan. Se conserva discrepancia 97/131 y directorio dinámico incompleto. Sin fichas personales nuevas, nuevos nodos, aristas o acontecimientos: se reutilizan los documentos y procedimientos existentes. No se incrementa cobertura integral ni se afirma culpabilidad.\n04/12/2026: duodécimo lote. Dos nodos documentales, dos aristas, seis contrastes y dos hitos de comunicación periodística nuevos. Diario de Sesiones núm. 648 consultado directamente para ampliar comparecencia ya registrada. Se amplían tres registros existentes con estado separado en investigación ambiental; solo Samper añade correspondencia histórica de etiqueta (111/135); 124/127 coincidencias nominales permanecen. Se consultan referencias BORME adicionales sin atribuir condición procesal a identidades pendientes. Sin nuevas fichas personales ni revisión íntegra de autos. Directorio vigente pendiente; se mantiene 20% de planificación.\n04/12/2026: decimotercer lote. Nueve artículos adicionales del Código Penal consolidado revisados (19 en auditoría), un recurso de defensa referido por prensa, un contraste de etiqueta pendiente. Un nodo documental, dos relaciones, once contrastes y un hito nuevo. Relectura del índice histórico y HTML original; sin evidencia suficiente para nuevas coincidencias nominales o de etiqueta ni recuperación del directorio dinámico. No se afirma condición procesal por mera actividad profesional, no se crean fichas personales. Se mantiene indicador de planificación 20% y cero expedientes íntegros.\n04/12/2026: decimocuarto lote. Cuatro textos normativos/parlamentarios originales consultados en BOE y ampliación de la nota oficial TCu sobre FASEE. Cinco nodos institucionales/documentales, ocho relaciones, seis contrastes y cuatro hitos. Se distingue dotación, solicitudes, operaciones aprobadas y costes; no se atribuyen perjuicios o responsabilidad por competencia administrativa. Enlace al PDF íntegro TCu redirige a buscador; no se ha leído informe completo. Sin nuevos cruces nominales ni fichas personales; cobertura global 20% se mantiene.\n04/12/2026: decimoquinto lote. Recuperado texto indexado del informe TCu 1581 (26/09/2024), lectura parcial de conclusiones 2,7,11–12,14,16,19–20,23,29–33 y anexos I,IV,X. Descarga y capturas redirigidas al buscador. Tres nodos documentales, nueve relaciones, nueve contrastes y un hito de aprobación distinto de la nota de prensa del 27/09. Se documenta saldo a cierre de 2022 sin inferir saldo actual o daño, e informes sectoriales sin atribuir culpabilidad. Los contrastes proceden del mismo informe, no de nueve fuentes independientes. Sin nuevas coincidencias nominales ni expedientes judiciales íntegros; indicador de planificación 20% se mantiene.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.\n04/12/2026: noveno lote. 26 nuevos registros nominales y dos ampliados. Siete nodos documentales, diez relaciones, 35 contrastes y seis hitos. Copia de auto de 04/02/2025 consultada (texto y capturas páginas 1,2,6), no autenticada. Se distingue petición de archivo de resolución judicial, y coincidencia nominal de correspondencia por causa. 105/127 coincidencias nominales históricas; 94/135 correspondencias de etiqueta. No se crean fichas personales; directorio actual y expedientes íntegros pendientes.\n04/12/2026: décimo lote. 16 registros nuevos, dos ampliados. Seis nodos documentales, ocho relaciones, 24 contrastes y cinco hitos; no se duplica ampliación SEPI del 29/06 ya registrada. 121/127 coincidencias nominales históricas, 107/135 coincidencias de etiqueta. Índice actual consultado: mantiene discrepancia 97/131; directorio dinámico no recuperado. Originales judiciales no consultados en este lote; no se crean fichas personales ni se atribuye culpabilidad.\n04/12/2026: undécimo lote. Tres coincidencias nominales y de etiqueta adicionales con límites: dos menciones en diligencias europeas referidas por prensa (no condición procesal verificada), y una identidad/cargo acreditados en documento oficial SEPI de 2017 más investigación referida por prensa. Cuatro comprobaciones documentales añadidas. 124/127 coincidencias nominales y 110/135 correspondencias de etiqueta; tres registros pendientes (dos hidrocarburos, uno Leire). Para estos últimos no se ha obtenido evidencia suficiente de correspondencia procesal: un anuncio mercantil no acredita identidad con la causa y las fuentes de menor calidad no bastan. Se conserva discrepancia 97/131 y directorio dinámico incompleto. Sin fichas personales nuevas, nuevos nodos, aristas o acontecimientos: se reutilizan los documentos y procedimientos existentes. No se incrementa cobertura integral ni se afirma culpabilidad.\n04/12/2026: duodécimo lote. Dos nodos documentales, dos aristas, seis contrastes y dos hitos de comunicación periodística nuevos. Diario de Sesiones núm. 648 consultado directamente para ampliar comparecencia ya registrada. Se amplían tres registros existentes con estado separado en investigación ambiental; solo Samper añade correspondencia histórica de etiqueta (111/135); 124/127 coincidencias nominales permanecen. Se consultan referencias BORME adicionales sin atribuir condición procesal a identidades pendientes. Sin nuevas fichas personales ni revisión íntegra de autos. Directorio vigente pendiente; se mantiene 20% de planificación.\n04/12/2026: decimotercer lote. Nueve artículos adicionales del Código Penal consolidado revisados (19 en auditoría), un recurso de defensa referido por prensa, un contraste de etiqueta pendiente. Un nodo documental, dos relaciones, once contrastes y un hito nuevo. Relectura del índice histórico y HTML original; sin evidencia suficiente para nuevas coincidencias nominales o de etiqueta ni recuperación del directorio dinámico. No se afirma condición procesal por mera actividad profesional, no se crean fichas personales. Se mantiene indicador de planificación 20% y cero expedientes íntegros.\n04/12/2026: decimocuarto lote. Cuatro textos normativos/parlamentarios originales consultados en BOE y ampliación de la nota oficial TCu sobre FASEE. Cinco nodos institucionales/documentales, ocho relaciones, seis contrastes y cuatro hitos. Se distingue dotación, solicitudes, operaciones aprobadas y costes; no se atribuyen perjuicios o responsabilidad por competencia administrativa. Enlace al PDF íntegro TCu redirige a buscador; no se ha leído informe completo. Sin nuevos cruces nominales ni fichas personales; cobertura global 20% se mantiene.\n04/12/2026: decimoquinto lote. Recuperado texto indexado del informe TCu 1581 (26/09/2024), lectura parcial de conclusiones 2,7,11–12,14,16,19–20,23,29–33 y anexos I,IV,X. Descarga y capturas redirigidas al buscador. Tres nodos documentales, nueve relaciones, nueve contrastes y un hito de aprobación distinto de la nota de prensa del 27/09. Se documenta saldo a cierre de 2022 sin inferir saldo actual o daño, e informes sectoriales sin atribuir culpabilidad. Los contrastes proceden del mismo informe, no de nueve fuentes independientes. Sin nuevas coincidencias nominales ni expedientes judiciales íntegros; indicador de planificación 20% se mantiene.\n04/12/2026: decimosexto lote. Estados financieros intermedios de Tubos Reunidos depositados en CNMV: texto y capturas PDF de páginas 24,27,33; comunicación de liquidación texto y captura primera página; registro CNMV y prensa para Plus Ultra. Siete nodos, nueve relaciones, ocho contrastes y siete hitos. Actualizados dos registros nominales existentes con fuente directa del emisor; sin aumentar cruces nominales. Distinción entre deuda contable y pérdida definitiva, concurso y liquidación, y previsión y declaración. No se han consultado autos originales. Indicador global 20% se mantiene.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.\n04/12/2026: noveno lote. 26 nuevos registros nominales y dos ampliados. Siete nodos documentales, diez relaciones, 35 contrastes y seis hitos. Copia de auto de 04/02/2025 consultada (texto y capturas páginas 1,2,6), no autenticada. Se distingue petición de archivo de resolución judicial, y coincidencia nominal de correspondencia por causa. 105/127 coincidencias nominales históricas; 94/135 correspondencias de etiqueta. No se crean fichas personales; directorio actual y expedientes íntegros pendientes.\n04/12/2026: décimo lote. 16 registros nuevos, dos ampliados. Seis nodos documentales, ocho relaciones, 24 contrastes y cinco hitos; no se duplica ampliación SEPI del 29/06 ya registrada. 121/127 coincidencias nominales históricas, 107/135 coincidencias de etiqueta. Índice actual consultado: mantiene discrepancia 97/131; directorio dinámico no recuperado. Originales judiciales no consultados en este lote; no se crean fichas personales ni se atribuye culpabilidad.\n04/12/2026: undécimo lote. Tres coincidencias nominales y de etiqueta adicionales con límites: dos menciones en diligencias europeas referidas por prensa (no condición procesal verificada), y una identidad/cargo acreditados en documento oficial SEPI de 2017 más investigación referida por prensa. Cuatro comprobaciones documentales añadidas. 124/127 coincidencias nominales y 110/135 correspondencias de etiqueta; tres registros pendientes (dos hidrocarburos, uno Leire). Para estos últimos no se ha obtenido evidencia suficiente de correspondencia procesal: un anuncio mercantil no acredita identidad con la causa y las fuentes de menor calidad no bastan. Se conserva discrepancia 97/131 y directorio dinámico incompleto. Sin fichas personales nuevas, nuevos nodos, aristas o acontecimientos: se reutilizan los documentos y procedimientos existentes. No se incrementa cobertura integral ni se afirma culpabilidad.\n04/12/2026: duodécimo lote. Dos nodos documentales, dos aristas, seis contrastes y dos hitos de comunicación periodística nuevos. Diario de Sesiones núm. 648 consultado directamente para ampliar comparecencia ya registrada. Se amplían tres registros existentes con estado separado en investigación ambiental; solo Samper añade correspondencia histórica de etiqueta (111/135); 124/127 coincidencias nominales permanecen. Se consultan referencias BORME adicionales sin atribuir condición procesal a identidades pendientes. Sin nuevas fichas personales ni revisión íntegra de autos. Directorio vigente pendiente; se mantiene 20% de planificación.\n04/12/2026: decimotercer lote. Nueve artículos adicionales del Código Penal consolidado revisados (19 en auditoría), un recurso de defensa referido por prensa, un contraste de etiqueta pendiente. Un nodo documental, dos relaciones, once contrastes y un hito nuevo. Relectura del índice histórico y HTML original; sin evidencia suficiente para nuevas coincidencias nominales o de etiqueta ni recuperación del directorio dinámico. No se afirma condición procesal por mera actividad profesional, no se crean fichas personales. Se mantiene indicador de planificación 20% y cero expedientes íntegros.\n04/12/2026: decimocuarto lote. Cuatro textos normativos/parlamentarios originales consultados en BOE y ampliación de la nota oficial TCu sobre FASEE. Cinco nodos institucionales/documentales, ocho relaciones, seis contrastes y cuatro hitos. Se distingue dotación, solicitudes, operaciones aprobadas y costes; no se atribuyen perjuicios o responsabilidad por competencia administrativa. Enlace al PDF íntegro TCu redirige a buscador; no se ha leído informe completo. Sin nuevos cruces nominales ni fichas personales; cobertura global 20% se mantiene.\n04/12/2026: decimoquinto lote. Recuperado texto indexado del informe TCu 1581 (26/09/2024), lectura parcial de conclusiones 2,7,11–12,14,16,19–20,23,29–33 y anexos I,IV,X. Descarga y capturas redirigidas al buscador. Tres nodos documentales, nueve relaciones, nueve contrastes y un hito de aprobación distinto de la nota de prensa del 27/09. Se documenta saldo a cierre de 2022 sin inferir saldo actual o daño, e informes sectoriales sin atribuir culpabilidad. Los contrastes proceden del mismo informe, no de nueve fuentes independientes. Sin nuevas coincidencias nominales ni expedientes judiciales íntegros; indicador de planificación 20% se mantiene.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.\n04/12/2026: noveno lote. 26 nuevos registros nominales y dos ampliados. Siete nodos documentales, diez relaciones, 35 contrastes y seis hitos. Copia de auto de 04/02/2025 consultada (texto y capturas páginas 1,2,6), no autenticada. Se distingue petición de archivo de resolución judicial, y coincidencia nominal de correspondencia por causa. 105/127 coincidencias nominales históricas; 94/135 correspondencias de etiqueta. No se crean fichas personales; directorio actual y expedientes íntegros pendientes.\n04/12/2026: décimo lote. 16 registros nuevos, dos ampliados. Seis nodos documentales, ocho relaciones, 24 contrastes y cinco hitos; no se duplica ampliación SEPI del 29/06 ya registrada. 121/127 coincidencias nominales históricas, 107/135 coincidencias de etiqueta. Índice actual consultado: mantiene discrepancia 97/131; directorio dinámico no recuperado. Originales judiciales no consultados en este lote; no se crean fichas personales ni se atribuye culpabilidad.\n04/12/2026: undécimo lote. Tres coincidencias nominales y de etiqueta adicionales con límites: dos menciones en diligencias europeas referidas por prensa (no condición procesal verificada), y una identidad/cargo acreditados en documento oficial SEPI de 2017 más investigación referida por prensa. Cuatro comprobaciones documentales añadidas. 124/127 coincidencias nominales y 110/135 correspondencias de etiqueta; tres registros pendientes (dos hidrocarburos, uno Leire). Para estos últimos no se ha obtenido evidencia suficiente de correspondencia procesal: un anuncio mercantil no acredita identidad con la causa y las fuentes de menor calidad no bastan. Se conserva discrepancia 97/131 y directorio dinámico incompleto. Sin fichas personales nuevas, nuevos nodos, aristas o acontecimientos: se reutilizan los documentos y procedimientos existentes. No se incrementa cobertura integral ni se afirma culpabilidad.\n04/12/2026: duodécimo lote. Dos nodos documentales, dos aristas, seis contrastes y dos hitos de comunicación periodística nuevos. Diario de Sesiones núm. 648 consultado directamente para ampliar comparecencia ya registrada. Se amplían tres registros existentes con estado separado en investigación ambiental; solo Samper añade correspondencia histórica de etiqueta (111/135); 124/127 coincidencias nominales permanecen. Se consultan referencias BORME adicionales sin atribuir condición procesal a identidades pendientes. Sin nuevas fichas personales ni revisión íntegra de autos. Directorio vigente pendiente; se mantiene 20% de planificación.\n04/12/2026: decimotercer lote. Nueve artículos adicionales del Código Penal consolidado revisados (19 en auditoría), un recurso de defensa referido por prensa, un contraste de etiqueta pendiente. Un nodo documental, dos relaciones, once contrastes y un hito nuevo. Relectura del índice histórico y HTML original; sin evidencia suficiente para nuevas coincidencias nominales o de etiqueta ni recuperación del directorio dinámico. No se afirma condición procesal por mera actividad profesional, no se crean fichas personales. Se mantiene indicador de planificación 20% y cero expedientes íntegros.\n04/12/2026: decimocuarto lote. Cuatro textos normativos/parlamentarios originales consultados en BOE y ampliación de la nota oficial TCu sobre FASEE. Cinco nodos institucionales/documentales, ocho relaciones, seis contrastes y cuatro hitos. Se distingue dotación, solicitudes, operaciones aprobadas y costes; no se atribuyen perjuicios o responsabilidad por competencia administrativa. Enlace al PDF íntegro TCu redirige a buscador; no se ha leído informe completo. Sin nuevos cruces nominales ni fichas personales; cobertura global 20% se mantiene.\n04/12/2026: decimoquinto lote. Recuperado texto indexado del informe TCu 1581 (26/09/2024), lectura parcial de conclusiones 2,7,11–12,14,16,19–20,23,29–33 y anexos I,IV,X. Descarga y capturas redirigidas al buscador. Tres nodos documentales, nueve relaciones, nueve contrastes y un hito de aprobación distinto de la nota de prensa del 27/09. Se documenta saldo a cierre de 2022 sin inferir saldo actual o daño, e informes sectoriales sin atribuir culpabilidad. Los contrastes proceden del mismo informe, no de nueve fuentes independientes. Sin nuevas coincidencias nominales ni expedientes judiciales íntegros; indicador de planificación 20% se mantiene.\n04/12/2026: decimosexto lote. Estados financieros intermedios de Tubos Reunidos depositados en CNMV: texto y capturas PDF de páginas 24,27,33; comunicación de liquidación texto y captura primera página; registro CNMV y prensa para Plus Ultra. Siete nodos, nueve relaciones, ocho contrastes y siete hitos. Actualizados dos registros nominales existentes con fuente directa del emisor; sin aumentar cruces nominales. Distinción entre deuda contable y pérdida definitiva, concurso y liquidación, y previsión y declaración. No se han consultado autos originales. Indicador global 20% se mantiene.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -1058,12 +1058,14 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               9
             ],
             "status": "investigado_segun_prensa_2026_06_29",
-            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza. La nota 19.2 de estados financieros intermedios depositados en CNMV comunica notificación de condición de investigado el 04/06/2026. Fuente directa del emisor, no auto original ni condena.",
             "refs": [
-              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html"
+              "https://www.europapress.es/nacional/noticia-juez-cita-investigada-presidenta-sepi-caso-leire-diez-pieza-presuntos-amanos-20260629152128.html",
+              "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33"
             ],
             "related": [
-              "f05-sepi-hirurok"
+              "f05-sepi-hirurok",
+              "f05-tr-actuaciones-judiciales-2026"
             ]
           },
           {
@@ -1297,12 +1299,14 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               9
             ],
             "status": "investigado_segun_prensa_2026_06_29",
-            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza.",
+            "note": "Identificado en información de 29/06/2026 sobre la pieza SEPI/Hirurok (Tubos Reunidos). No se ha comprobado el auto nominal ni la evolución individual posterior; sin condena localizada en esta pieza. La nota 19.2 de estados financieros intermedios depositados en CNMV comunica notificación de condición de investigado el 04/06/2026. Fuente directa del emisor, no auto original ni condena.",
             "refs": [
-              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/"
+              "https://cadenaser.com/aragon/2026/06/29/samper-los-hermanos-perez-agueda-y-carmelo-aznarez-imputados-por-pedraz-en-el-caso-leire-radio-zaragoza/",
+              "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33"
             ],
             "related": [
-              "f05-sepi-hirurok"
+              "f05-sepi-hirurok",
+              "f05-tr-actuaciones-judiciales-2026"
             ]
           },
           {
@@ -5030,7 +5034,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "name": "Previsión de solicitud de concurso de Plus Ultra",
       "kind": "Información empresarial",
       "subtitle": "02/12/2026 · comunicación sindical",
-      "note": "Cinco Días recoge la previsión sindical de que la compañía solicite concurso el 4 de diciembre de 2026. A la fecha de análisis no se ha acreditado la presentación efectiva ni declaración judicial de concurso.",
+      "note": "Cinco Días recoge la previsión sindical de que la compañía solicite concurso el 4 de diciembre de 2026. A la fecha de análisis no se ha acreditado la presentación efectiva ni declaración judicial de concurso. Actualización 04/12/2026: medios citan a sindicatos informando de aplazamiento; no se registra concurso celebrado.",
       "source": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
       "photo": "",
       "topic3d": "politica",
@@ -5042,6 +5046,14 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "timeSec": null,
           "status": "verificacion-externa",
           "text": "Cinco Días recoge la previsión sindical de que la compañía solicite concurso el 4 de diciembre de 2026. A la fecha de análisis no se ha acreditado la presentación efectiva ni declaración judicial de concurso."
+        },
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · actualización 04/12/2026",
+          "source": "https://www.heraldo.es/noticias/nacional/2026/12/04/plus-ultra-aplaza-solicitud-concurso-acreedores-sindicatos-deciden-personarse-proceso-2074781.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Aplazamiento comunicado por fuentes sindicales."
         }
       ]
     },
@@ -7654,6 +7666,146 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "timeSec": null,
           "status": "verificacion-externa",
           "text": "El Tribunal recomienda criterios claros para el seguimiento de compromisos y criterios técnicos objetivos para imputar costes indirectos. No cuantifica en estas conclusiones un perjuicio penal ni identifica culpables."
+        }
+      ]
+    },
+    {
+      "id": "f05-tr-cnmv-deuda-2026",
+      "name": "Estados financieros intermedios · préstamo FASEE",
+      "kind": "Documento contable",
+      "subtitle": "30/06/2026 · notas 13 y 19",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24",
+      "note": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva."
+        }
+      ]
+    },
+    {
+      "id": "f05-tr-fasee-impago-2026",
+      "name": "Vencimiento FASEE no atendido",
+      "kind": "Hecho financiero comunicado",
+      "subtitle": "18/06/2026 · nota 13.b",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=27",
+      "note": "La sociedad informa de que no atendió principal e intereses del vencimiento por su situación concursal. Hipotecas por 79,6 M€ y otras garantías contractuales no equivalen a recuperación asegurada.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=27",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sociedad informa de que no atendió principal e intereses del vencimiento por su situación concursal. Hipotecas por 79,6 M€ y otras garantías contractuales no equivalen a recuperación asegurada."
+        }
+      ]
+    },
+    {
+      "id": "f05-tr-concurso-2026",
+      "name": "Concurso voluntario de Tubos Reunidos",
+      "kind": "Actuación concursal comunicada",
+      "subtitle": "19/06/2026 · CNMV registro 3257",
+      "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
+      "note": "La sociedad comunica la declaración de concurso voluntario de la matriz. Solicitud comunicada el 04/05. No confundir concurso de la matriz con el de sus filiales.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sociedad comunica la declaración de concurso voluntario de la matriz. Solicitud comunicada el 04/05. No confundir concurso de la matriz con el de sus filiales."
+        }
+      ]
+    },
+    {
+      "id": "f05-tr-liquidacion-2026",
+      "name": "Apertura de liquidación de Tubos Reunidos",
+      "kind": "Actuación concursal comunicada",
+      "subtitle": "26/10/2026 · CNMV registro 3370",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B12bfea8a-b8a5-4290-a22a-522e4d38ee45%7D",
+      "note": "La sociedad comunica notificación de auto del procedimiento 296/2026 en Vitoria-Gasteiz: apertura de liquidación, disolución y sustitución de administradores. No se ha consultado el auto original.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B12bfea8a-b8a5-4290-a22a-522e4d38ee45%7D",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La sociedad comunica notificación de auto del procedimiento 296/2026 en Vitoria-Gasteiz: apertura de liquidación, disolución y sustitución de administradores. No se ha consultado el auto original."
+        }
+      ]
+    },
+    {
+      "id": "f05-tr-exclusion-2026",
+      "name": "Acuerdo de exclusión de negociación",
+      "kind": "Actuación regulatoria",
+      "subtitle": "06/11/2026 · CNMV registro 3412",
+      "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
+      "note": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación."
+        }
+      ]
+    },
+    {
+      "id": "f05-tr-actuaciones-judiciales-2026",
+      "name": "Actuaciones judiciales declaradas en cuentas de Tubos Reunidos",
+      "kind": "Documento financiero",
+      "subtitle": "04/06/2026 · nota 19.2",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33",
+      "note": "El emisor comunica un registro policial y la notificación de condición de investigados a dos directivos ya auditados. No se han leído autos originales ni se acredita culpabilidad. La valoración del emisor sobre ausencia de provisión no es resolución judicial.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "El emisor comunica un registro policial y la notificación de condición de investigados a dos directivos ya auditados. No se han leído autos originales ni se acredita culpabilidad. La valoración del emisor sobre ausencia de provisión no es resolución judicial."
+        }
+      ]
+    },
+    {
+      "id": "f05-pu-concurso-aplazado-2026",
+      "name": "Aplazamiento de la solicitud de concurso de Plus Ultra",
+      "kind": "Comunicación periodística",
+      "subtitle": "04/12/2026 · fuentes sindicales",
+      "source": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
+      "note": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte.",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · contraste documental · 04/12/2026",
+          "source": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte."
         }
       ]
     }
@@ -11114,6 +11266,114 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-0",
+      "a": "f05-tr-cnmv-deuda-2026",
+      "b": "f05-sepi-tubos-prestamo",
+      "type": "Saldo contable posterior",
+      "confidence": "documentado",
+      "note": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva.",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-1",
+      "a": "f05-tr-fasee-impago-2026",
+      "b": "f05-tr-cnmv-deuda-2026",
+      "type": "Vencimiento no atendido",
+      "confidence": "documentado",
+      "note": "La sociedad informa de que no atendió principal e intereses del vencimiento por su situación concursal. Hipotecas por 79,6 M€ y otras garantías contractuales no equivalen a recuperación asegurada.",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=27",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-2",
+      "a": "f05-tr-concurso-2026",
+      "b": "f05-tr-fasee-impago-2026",
+      "type": "Contexto concursal declarado",
+      "confidence": "documentado",
+      "note": "La sociedad comunica la declaración de concurso voluntario de la matriz. Solicitud comunicada el 04/05. No confundir concurso de la matriz con el de sus filiales.",
+      "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-3",
+      "a": "f05-tr-liquidacion-2026",
+      "b": "f05-tr-concurso-2026",
+      "type": "Fase posterior del procedimiento",
+      "confidence": "documentado",
+      "note": "La sociedad comunica notificación de auto del procedimiento 296/2026 en Vitoria-Gasteiz: apertura de liquidación, disolución y sustitución de administradores. No se ha consultado el auto original.",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B12bfea8a-b8a5-4290-a22a-522e4d38ee45%7D",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-4",
+      "a": "f05-tr-exclusion-2026",
+      "b": "f05-tr-liquidacion-2026",
+      "type": "Actuación regulatoria posterior",
+      "confidence": "documentado",
+      "note": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-5",
+      "a": "f05-tr-actuaciones-judiciales-2026",
+      "b": "f05-sepi-tubos-prestamo",
+      "type": "Investigación comunicada por el emisor",
+      "confidence": "documentado",
+      "note": "El emisor comunica un registro policial y la notificación de condición de investigados a dos directivos ya auditados. No se han leído autos originales ni se acredita culpabilidad. La valoración del emisor sobre ausencia de provisión no es resolución judicial.",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-6",
+      "a": "f05-tr-actuaciones-judiciales-2026",
+      "b": "f05-sepi-hirurok",
+      "type": "Contexto de investigación",
+      "confidence": "documentado",
+      "note": "El emisor comunica un registro policial y la notificación de condición de investigados a dos directivos ya auditados. No se han leído autos originales ni se acredita culpabilidad. La valoración del emisor sobre ausencia de provisión no es resolución judicial.",
+      "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-7",
+      "a": "f05-pu-concurso-aplazado-2026",
+      "b": "f05-pu-concurso-prevision",
+      "type": "Actualización de previsión previa",
+      "confidence": "documentado",
+      "note": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte.",
+      "source": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit16-8",
+      "a": "f05-pu-concurso-aplazado-2026",
+      "b": "f05-pu-rescate",
+      "type": "Contexto financiero",
+      "confidence": "documentado",
+      "note": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte.",
+      "source": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -13336,6 +13596,46 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "El Tribunal recomienda criterios claros para el seguimiento de compromisos y criterios técnicos objetivos para imputar costes indirectos. No cuantifica en estas conclusiones un perjuicio penal ni identifica culpables.",
       "status": "verificado_texto_indexado_documento_institucional",
       "ref": "https://www.tcu.es/repositorio/e68f63a9-c8a3-4045-a136-112a3e5e900c/I1581.pdf#page=14"
+    },
+    {
+      "statement": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva.",
+      "status": "verificado_documento_emisor_o_regulador",
+      "ref": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24"
+    },
+    {
+      "statement": "La sociedad informa de que no atendió principal e intereses del vencimiento por su situación concursal. Hipotecas por 79,6 M€ y otras garantías contractuales no equivalen a recuperación asegurada.",
+      "status": "verificado_documento_emisor_o_regulador",
+      "ref": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=27"
+    },
+    {
+      "statement": "La sociedad comunica la declaración de concurso voluntario de la matriz. Solicitud comunicada el 04/05. No confundir concurso de la matriz con el de sus filiales.",
+      "status": "verificado_documento_emisor_o_regulador",
+      "ref": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555"
+    },
+    {
+      "statement": "La sociedad comunica notificación de auto del procedimiento 296/2026 en Vitoria-Gasteiz: apertura de liquidación, disolución y sustitución de administradores. No se ha consultado el auto original.",
+      "status": "verificado_documento_emisor_o_regulador",
+      "ref": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B12bfea8a-b8a5-4290-a22a-522e4d38ee45%7D"
+    },
+    {
+      "statement": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "status": "verificado_documento_emisor_o_regulador",
+      "ref": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555"
+    },
+    {
+      "statement": "El emisor comunica un registro policial y la notificación de condición de investigados a dos directivos ya auditados. No se han leído autos originales ni se acredita culpabilidad. La valoración del emisor sobre ausencia de provisión no es resolución judicial.",
+      "status": "verificado_documento_emisor_o_regulador",
+      "ref": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33"
+    },
+    {
+      "statement": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html"
+    },
+    {
+      "statement": "Europa Press, recogida por Heraldo, confirma comunicación sindical del aplazamiento de la solicitud de concurso; no acredita presentación.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.heraldo.es/noticias/nacional/2026/12/04/plus-ultra-aplaza-solicitud-concurso-acreedores-sindicatos-deciden-personarse-proceso-2074781.html"
     }
   ]
 };
