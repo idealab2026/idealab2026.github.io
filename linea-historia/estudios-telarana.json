@@ -15455,6 +15455,37 @@
         ],
         "methodologicalLimits": "Texto oficial consultado; no establece responsabilidad penal individual."
       }
+    },
+    {
+      "id": "study-f05-fasee-tcu1581-aprobacion-2024",
+      "y": 2024,
+      "t": "Aprobación del informe 1581 de fiscalización del FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El Pleno del Tribunal de Cuentas aprueba el informe el 26/09/2024; se distingue de la comunicación pública del día siguiente.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-09-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "26/09/2024 · Informe 1581",
+          "url": "https://www.tcu.es/repositorio/e68f63a9-c8a3-4045-a136-112a3e5e900c/I1581.pdf#page=14"
+        },
+        "relatedTelarana": [
+          "f05-fasee-fiscalizacion-2024",
+          "f05-fasee-tcu1581-anexos-2024",
+          "f05-fasee-tcu1581-anexo-x-2024",
+          "f05-fasee-tcu1581-recomendaciones-2024"
+        ],
+        "methodologicalLimits": "Texto indexado del informe, lectura parcial; capturas y descarga directa redirigidas al buscador. No constituye revisión judicial."
+      }
     }
   ]
 }
