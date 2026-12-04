@@ -22,7 +22,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "personDirectory": 97,
       "theoreticalSumPersons": 127
     },
-    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.",
+    "qualityNotes": "Conservar la instantánea de 09/11. El 16/11 el directorio dinámico declara 130 personas y muestra 129; el texto introductorio del cálculo aún menciona 97 y el desglose menciona 130. Es una divergencia de presentación o actualización que requiere comprobación del universo de datos. Las penas teóricas no son condenas. Primer cotejo institucional limitado de la causa 20557/2024; no se ha cotejado el expediente judicial íntegro ni resuelto el estado actual de los recursos.\n03/12/2026: actualizado contraste de causa 20557/2024 con memoria institucional, RTVE y EFE. Dos recursos de amparo presentados; según prensa del 01/12/2026 pendiente decisión de admisión, sin resolución posterior localizada. No se ha examinado íntegramente el expediente. El HTML accesible no recupera las tarjetas del directorio; el índice reciente menciona 131, sin inventario completo.\n03/12/2026: recuperado índice secundario de 17 causas; la versión indexada reciente anuncia 19, sin acceso completo. Caso Begoña Gómez contrastado con RTVE, EFE y Europa Press. No se publican nuevas fichas de personas investigadas sin autos originales; se distinguen acusaciones, petición fiscal de absolución y resoluciones reportadas.\n03/12/2026: caso David Sánchez contrastado con RTVE, EFE, El País y La Razón. Condena no firme por prevaricación; recursos de defensas y Fiscalía. Enlace a copia de sentencia localizado, PDF inaccesible; no se atribuye responsabilidad a personas no acusadas.\n03/12/2026: pieza mascarillas contrastada directamente con secciones de la STS 418/2026, copia alojada en prensa, y dos órdenes BOE; nulidades y ejecutoria mediante prensa. Tres fichas personales autorizadas únicamente por fallo condenatorio directamente consultado. No se autentica CSV ni se examina expediente completo; no se extiende culpabilidad a terceros.\n03/12/2026: pieza obras públicas contrastada con registro oficial de adjudicación de Belate, texto del auto de libertad provisional y captura de parte dispositiva, nota del TC y prensa. Ficha de Cerdán únicamente como investigado. No acreditadas titularidad efectiva controvertida ni culpabilidad; no se convierte facturación reconocida en comisión ilícita. Falló captura de la nota TC y de página 2 del auto, textos accesibles.\n03/12/2026: pieza de pagos en efectivo y supuesta financiación contrastada mediante EFE, RTVE, Europa Press y Euronews; BOE y catálogo TCu consultados. Sin acceso a justificantes originales, informe forense íntegro, contrato petrolero, auto o actuaciones secretas. No se acreditan flujos ilícitos al PSOE, no se suman cifras de distinta naturaleza ni se traslada la condena de mascarillas.\n03/12/2026: hidrocarburos contrastados con BOE original TED/113/2025 y prensa contemporánea hasta la declaración de Rivas del día 3. No se han leído autos, informes tributarios, decreto europeo ni declaraciones originales. No se incorpora ficha personal nueva sin respaldo judicial directo, ni se afirma vínculo de financiación ilícita con partido o ministro.\n03/12/2026: caso Leire contrastado mediante EFE, RTVE, Cadena SER, Europa Press y El País. Archivo del USB diferenciado de instrucción principal, prórroga, requerimientos, informe UCO y respuesta fiscal del día 3. No se han leído originales ni el PDF policial localizado. No se añaden fichas personales ni vínculos de culpabilidad no acreditados; no consta imputación del presidente en las fuentes consultadas.\n03/12/2026: SEPI/Hirurok y Plus Ultra contrastados con referencias originales del Consejo de Ministros, comunicado empresarial y prensa. Doce nodos documentales, trece relaciones y quince contrastes añadidos. Ocho hitos nuevos; tres hitos de Plus Ultra ya existentes en F01 se reutilizan sin duplicación. No se incorporan fichas personales ni se atribuye culpabilidad. Inventario actualizado incompleto; cero expedientes íntegros.\n03/12/2026: Forestalia/Perserte: siete nodos documentales, nueve relaciones y nueve contrastes; cuatro hitos nuevos y dos hitos previos reutilizados (inhibición y comunicado). BOE y Senado consultados directamente; prensa y comunicado para las actuaciones procesales. No se consultaron atestados ni auto íntegro; no se añade ficha personal ni se acredita soborno. Once causas con contraste parcial.\n03/12/2026: caso Mediador contrastado mediante Congreso, EFE, Europa Press, RTVE y El País. Nueve nodos documentales, diez relaciones, diez contrastes y seis hitos. Se distingue la primera pieza con condenas comunicadas de la pieza principal con apertura de juicio oral. No se han leído originales judiciales ni verificado firmeza; no se crean fichas personales. Doce causas parcialmente contrastadas.\n03/12/2026: Air Europa/SEPI: diez nodos documentales, doce relaciones, doce contrastes y ocho hitos. Consejo de Ministros, SEPI y diarios parlamentarios consultados; prensa sobre actuaciones procesales. Devolución íntegra del principal e intereses acreditada; no confundir con regularidad de concesión ni acumular 475 M€ como daño. No se han leído autos originales; trece causas parcialmente contrastadas.\n03/12/2026: caso Alfonso Carlos Moscoso: ocho nodos documentales, nueve relaciones, diez contrastes y seis hitos. Constitución, Reglamento 3/1995 y ficha del Senado consultados; prensa sobre nombramiento, apertura, defensa y remisión a Ubrique. No se han leído autos ni actas originales; no se ha localizado sentencia o daño económico cuantificado. Catorce causas parcialmente contrastadas.\n03/12/2026: pieza de joyas: diez nodos, doce relaciones, doce contrastes y ocho hitos. Copia del auto de 17/06 consultada (texto y capturas de primera y última página), sin autenticación. Dos tasaciones alternativas, rechazo de malversación y pericial de parte pendiente. No se ha leído el expediente íntegro ni los peritajes originales; quince causas parcialmente contrastadas.\n03/12/2026: Red.es 044/20-ED: siete nodos, nueve relaciones, nueve contrastes y cinco hitos. BOE y Transparencia consultados: adjudicación de 2.149.200 euros, modificación a 2.360.000 sin IVA, presupuesto distinto de ambos. Resolución parlamentaria de fiscalización y traslado a Fiscalía Europea documentados; Begoña Gómez no consta investigada en esta pieza. Sin autos originales ni perjuicio acreditado. Dieciséis causas parcialmente contrastadas.\n03/12/2026: pieza económica de Leire: ocho nodos, 11 relaciones, diez contrastes y cinco hitos; se reutiliza decisión de 09/10 sin duplicar. Los 43.225 euros se desglosan en 16.000 y 27.225; no se agregan otras operaciones ni se presume ilicitud. Se ha completado el primer contraste parcial de las 17 etiquetas del índice histórico, no el inventario actual de 19 ni la revisión integral.\n03/12/2026: inventario de 19 etiquetas reconciliado; Ceuta y Correos contrastados mediante BOE y prensa. Once nodos, trece relaciones, catorce contrastes y nueve hitos nuevos. Dos hitos previos de Ceuta reutilizados. Se reconcilia además el contador de contrastes con la longitud real de checks (diferencia histórica de cinco registros), sin afirmar independencia de todas las referencias. No se crean fichas personales; quedan pendientes directorio, autos y cobertura integral.\n03/12/2026: primer lote nominal de seis registros de auditoría, un nodo documental, dos relaciones, siete contrastes y un hito nuevo. Archivo JSON histórico localizado, no extraído íntegramente. No se crean fichas Persona adicionales para mantener la regla de publicación existente; los registros se enlazan a nodos de procedimiento. Se distingue condena no firme, juicio oral e investigación separada.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.",
     "sourceDocUrl": null,
     "sourceNotebooks": [
       "CULTURA - GEOPOLÍTICA - ESPAÑA"
@@ -46,7 +46,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "caseCountWithCompleteJudicialFileReview": 0,
       "inventoryComplete": false,
       "sourceTextCoverage": null,
-      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.",
+      "limitations": "17 causas en índice histórico; 19 en versión indexada reciente, sin inventario actual íntegro. Ocho causas con contraste parcial; dos con copia de resolución judicial consultada parcialmente, ninguna con expediente íntegro inspeccionado. Caso Leire: prensa, sin acceso al PDF policial ni originales judiciales. Correos se menciona como procedimiento diferenciado sin contabilizarlo como nueva causa del inventario. No calcular cobertura textual global.\nSEPI/Hirurok y Plus Ultra: contraste parcial con documentos administrativos y prensa; diez causas contrastadas parcialmente, ninguna íntegra. Forestalia únicamente como referencia cruzada.\nForestalia/Perserte: contraste propio de documentación administrativa y parlamentaria, prensa y comunicado; once causas parcialmente revisadas; ninguna íntegra.\nMediador: contraste institucional de baja parlamentaria y prensa judicial; doce causas parcialmente contrastadas, ninguna con expediente íntegro.\nAir Europa: autorización y cancelación acreditadas institucionalmente; contraste judicial parcial por prensa. Trece causas parcialmente contrastadas, ninguna íntegra.\nMoscoso: incompatibilidad normativa y baja parlamentaria contrastadas con fuentes oficiales; actuaciones judiciales y nombramiento referidos en prensa, sin autos ni actas originales. Catorce causas parcialmente contrastadas, ninguna íntegra.\nJoyas: copia del auto de 17/06 consultada sin autenticación; otras actuaciones por prensa. Quince causas parcialmente contrastadas, ninguna íntegra.\nRed.es: documentación administrativa y resolución parlamentaria oficiales; actuaciones procesales referidas por prensa. Dieciséis causas parcialmente contrastadas, ninguna íntegra.\nPieza económica: contraste periodístico de diligencias, sin originales. 17/17 etiquetas históricas parcialmente contrastadas; inventario actual de 19 sin recuperar íntegramente. Discrepancia en el portal: 97 frente a 131 personas en distintos textos; el índice secundario histórico declara 127. No equiparar estas poblaciones ni estimar cobertura global.\n03/12: recuperadas las 19 etiquetas actuales, todas con primer contraste parcial. No se han recuperado todas las fichas individuales ni detalles de tarjetas; inventoryComplete permanece false. Ceuta y Correos sin autos originales. El portal muestra recuentos contradictorios y una calificación de Moscoso divergente de la prensa judicial. No calcular cobertura textual integral.\nAuditoría nominal inicial: seis identidades y estados procesales contrastados parcialmente, no directorio íntegro. Copia de auto del caso Begoña de 11/04 consultada en su parte dispositiva, sin autenticar.\n03/12/2026: segundo lote nominal: nueve restantes del caso David Sánchez y tres condenados del caso mascarillas, contrastados mediante Canal Extremadura, EFE y RTVE. 18 registros parciales acumulados, no directorio íntegro; no se crean fichas personales. Un nodo documental, tres relaciones, trece contrastes y un hito de investigación contable. No se han leído originales adicionales ni confirmado recursos individuales; no se presume firmeza de sentencia de Badajoz.\n03/12/2026: tercer lote nominal de obras públicas. Diez identidades nuevas parcialmente contrastadas y tres registros existentes ampliados con estado separado; 28 registros nominales únicos. Seis nodos documentales, nueve relaciones, 19 contrastes y cuatro hitos. Cámara de Comptos consultada mediante resumen y comunicado oficiales, no informe PDF íntegro. Prensa para identidades y diligencias, sin nuevos autos nominales. No se crean fichas personales; se evita inferir culpabilidad y se separa propuesta de modificación de perjuicio acreditado.\n03/12/2026: cuarto lote nominal. Nueve registros nuevos y cuatro ampliados; 37 identidades únicas contrastadas parcialmente. Seis nodos documentales, diez relaciones, 19 contrastes y siete hitos. Copia del auto de 31/10/2025 revisada (texto y capturas primera y última), sin autenticación. Se distingue apertura 06/11 de pieza secreta 17/12; se separa Gaslow de Villafuel. No se pudo recuperar el informe UCO de diciembre. No se crean fichas personales. Directorio y expedientes íntegros pendientes.\n03/12/2026: quinto lote nominal. 32 registros nuevos, tres ampliados; 69 identidades únicas contrastadas parcialmente. Siete nodos documentales, once relaciones, 42 contrastes y siete hitos. Se distingue Julio Miguel Martínez Sola de Julio Martínez Martínez y se normaliza María Belén Gualda. Nota oficial TCu favorable a requisitos de FASEE con deficiencias de gestión, no exoneración judicial. Nota oficial del Senado consultada. No se han leído autos originales nuevos ni se crean fichas personales. Directorio y expedientes íntegros pendientes.\n04/12/2026: sexto lote: 17 registros nuevos, incluidos testigos y citados sin comparecencia verificada; dos ampliados. 86 identidades únicas auditadas parcialmente, no equivalentes al directorio de investigados. Cinco nodos documentales, nueve relaciones, 24 contrastes y tres hitos. BOE arts. 405 y 406 contrastado; prensa para actuaciones. Portal consultado nuevamente: HTML declara 19 causas y 25 tipos, mantiene divergencia 97/131 y directorio dinámico no recuperado. Sin nuevos autos originales ni fichas personales.\n04/12/2026: séptimo lote de QA: cruce de 17 bloques nominales históricos (127 claves únicas y 135 menciones); 66 coincidencias nominales y 64 coincidencias identidad-causa. No equivalen a directorio vigente ni validación de condición procesal. Diez artículos BOE contrastados, cuatro discrepancias específicas del baremo; no se valida 2444 años. Dos nodos documentales, tres relaciones y doce contrastes; sin nuevos acontecimientos fechados ni fichas personales.\n04/12/2026: octavo lote hidrocarburos. 13 registros nuevos, una identidad ampliada; tres anuncios BORME comprobados directamente y cuatro documentos procesales por prensa. Siete nodos, nueve relaciones, 21 contrastes y cinco hitos. 79/127 coincidencias nominales históricas; hidrocarburos 18/35. No se verificaron vigencia de citaciones, autos originales ni directorio actual. No se crean fichas personales.",
       "latestIndexedDeclaredCaseCount": 19,
       "secondaryHistoricalIndex": {
         "url": "https://www.dondevantusimpuestos.com/archivo/",
@@ -133,12 +133,12 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
             "sourceDeclaredUnique": 127,
             "uniqueRecovered": 127,
             "totalCaseMemberships": 135,
-            "matchedIdentityRecords": 66,
-            "unmatchedHistoricalIdentities": 61,
+            "matchedIdentityRecords": 79,
+            "unmatchedHistoricalIdentities": 48,
             "auditRecordsOutsideHistoricalMatch": 20,
-            "matchedSameCaseMemberships": 64,
-            "identityMatchRatio": 0.5196850393700787,
-            "caseMembershipRatio": 0.4740740740740741,
+            "matchedSameCaseMemberships": 77,
+            "identityMatchRatio": 0.6220472440944882,
+            "caseMembershipRatio": 0.5703703703703704,
             "perCase": [
               {
                 "caseOrder": 1,
@@ -179,8 +179,8 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               {
                 "caseOrder": 7,
                 "sourceMemberships": 35,
-                "matchedIdentityRecords": 5,
-                "matchedSameCaseAuditRecords": 3
+                "matchedIdentityRecords": 18,
+                "matchedSameCaseAuditRecords": 16
               },
               {
                 "caseOrder": 8,
@@ -243,7 +243,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
                 "matchedSameCaseAuditRecords": 0
               }
             ],
-            "method": "Lectura directa de los 17 bloques searchNames del JSON secundario; claves normalizadas y alias manuales. Un match nominal no verifica culpabilidad, situación procesal ni pertenencia al directorio vigente. No se publican nombres históricos sin contrastar. Revisión de equivalencias y directorio actual pendientes."
+            "method": "Lectura directa de los 17 bloques searchNames del JSON secundario; claves normalizadas y alias manuales. Un match nominal no verifica culpabilidad, situación procesal ni pertenencia al directorio vigente. No se publican nombres históricos sin contrastar. Revisión de equivalencias y directorio actual pendientes. Actualización 04/12: incluye coincidencia nominal de una testifical rechazada; ninguna métrica equivale a número de investigados."
           }
         },
         "currentInventory": {
@@ -862,18 +862,20 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           },
           {
             "key": "maria-luisa-rivas",
-            "name": "María Luisa Rivas",
+            "name": "María Luisa Rivas Ruiz-Capillas",
             "caseOrders": [
               7
             ],
             "status": "investigada_segun_prensa",
-            "note": "Europa Press la identifica como investigada en Villafuel; la versión de su hermano sobre transmisión de la empresa no está acreditada mediante documentos societarios en este lote.",
+            "note": "Europa Press la identifica como investigada en Villafuel; la versión de su hermano sobre transmisión de la empresa no está acreditada mediante documentos societarios en este lote. Nombramiento como administradora única inscrito el 14/01/2025 y publicado el 21/01/2025 en BORME; cargo registral no acredita responsabilidad.",
             "refs": [
-              "https://www.europapress.es/nacional/noticia-socio-aldama-desvincula-presunto-fraude-hidrocarburos-niega-irregularidades-conseguir-licencia-20261203124344.html"
+              "https://www.europapress.es/nacional/noticia-socio-aldama-desvincula-presunto-fraude-hidrocarburos-niega-irregularidades-conseguir-licencia-20261203124344.html",
+              "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28"
             ],
             "related": [
               "f05-hidrocarburos",
-              "f05-declaracion-rivas"
+              "f05-declaracion-rivas",
+              "f05-hc-borme-2025"
             ]
           },
           {
@@ -1734,9 +1736,211 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
               "f05-correos-auto",
               "f05-correos-requerimientos-detalle"
             ]
+          },
+          {
+            "key": "pedro-antonio-marin",
+            "name": "Pedro Antonio Marín Alba",
+            "caseOrders": [
+              7
+            ],
+            "status": "investigado_segun_prensa_2025",
+            "note": "Nombramiento y cese acreditados por BORME; Europa Press documenta citación como investigado para 05/03/2025. No se ha comprobado el estado procesal actual.",
+            "refs": [
+              "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28",
+              "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-escucha-miercoles-presunto-cerebro-operativa-varios-testaferros-20250305072547.html"
+            ],
+            "related": [
+              "f05-hc-borme-2020",
+              "f05-hc-borme-2025",
+              "f05-hc-declaraciones-marzo-2025"
+            ]
+          },
+          {
+            "key": "cillan",
+            "name": "Francisco Javier Cillán",
+            "caseOrders": [
+              7
+            ],
+            "status": "investigado_comparecencia_reportada_2025_03_05",
+            "note": "Servimedia recoge su declaración y su negativa a dirigir la operativa investigada. No se ha leído acta original ni fallo posterior.",
+            "refs": [
+              "https://www.servimedia.es/noticias/presunto-cerebro-caso-hidrocarburos-dice-juez-seguia-ordenes-una-supuestas-cabecillas/1411503199",
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-escucha-miercoles-presunto-cerebro-operativa-varios-testaferros-20250305072547.html"
+            ],
+            "related": [
+              "f05-hc-declaraciones-marzo-2025"
+            ]
+          },
+          {
+            "key": "oriana-aciego",
+            "name": "Oriana Elisset Aciego",
+            "caseOrders": [
+              7
+            ],
+            "status": "investigada_comparecencia_reportada_2025_03_07",
+            "note": "Europa Press recoge su versión sobre el IVA de Canary Island Fuel Company. Declaración de parte, no prueba de inocencia o culpabilidad.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-presunta-testaferro-caso-hidrocarburos-niega-fraude-iva-porque-canarias-no-tenian-liquidarlo-20250307114239.html"
+            ],
+            "related": [
+              "f05-hc-declaraciones-marzo-2025"
+            ]
+          },
+          {
+            "key": "felix-aparicio",
+            "name": "Félix Aparicio",
+            "caseOrders": [
+              7
+            ],
+            "status": "investigado_comparecencia_reportada_2025_03_07",
+            "note": "Europa Press informa de comparecencia y ejercicio del derecho a no declarar. No se extrae inferencia adversa.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-presunta-testaferro-caso-hidrocarburos-niega-fraude-iva-porque-canarias-no-tenian-liquidarlo-20250307114239.html"
+            ],
+            "related": [
+              "f05-hc-declaraciones-marzo-2025"
+            ]
+          },
+          {
+            "key": "callejon",
+            "name": "Jesús Callejón Amorós",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_2025_10_07_comparecencia_no_verificada",
+            "note": "Cese registral en Villafuel acreditado. Europa Press refiere citación como investigado para 07/10/2025; no se ha verificado comparecencia ni estado posterior.",
+            "refs": [
+              "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28",
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-borme-2020",
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "jose-luis-caballero",
+            "name": "José Luis Caballero",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_comparecencia_no_verificada",
+            "note": "Europa Press refiere citación como investigado para 07/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "julio-marquez",
+            "name": "Julio Márquez",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_comparecencia_no_verificada",
+            "note": "Europa Press refiere citación como investigado para 07/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "anastasia-pylpchuck",
+            "name": "Anastasia Pylypchuk",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_comparecencia_no_verificada",
+            "note": "Europa Press refiere citación como investigado para 09/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "bernabe-alcalde",
+            "name": "Bernabé Alcalde",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_comparecencia_no_verificada",
+            "note": "Europa Press refiere citación como investigado para 09/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "cristian-aruicai",
+            "name": "Cristian Aruicai",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_comparecencia_no_verificada",
+            "note": "Europa Press refiere citación como investigado para 09/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "valentin-lopez",
+            "name": "Valentín López Rico",
+            "caseOrders": [
+              7
+            ],
+            "status": "citado_investigado_comparecencia_no_verificada",
+            "note": "Europa Press refiere citación como investigado para 14/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
+          },
+          {
+            "key": "jaime-salmeron",
+            "name": "Jaime Salmerón",
+            "caseOrders": [
+              7
+            ],
+            "status": "orden_detencion_reportada_2025_05_vigencia_no_verificada",
+            "note": "Heraldo informa de la orden judicial en mayo de 2025. No se ha comprobado el auto original, su vigencia actual ni la existencia de condena.",
+            "refs": [
+              "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html"
+            ],
+            "related": [
+              "f05-hc-orden-mayo-2025"
+            ]
+          },
+          {
+            "key": "david-rivas",
+            "name": "David Rivas Macías",
+            "caseOrders": [
+              7
+            ],
+            "status": "testifical_solicitada_y_rechazada_no_imputacion_acreditada",
+            "note": "Europa Press refiere que se rechazó citarlo como testigo. Esto no acredita condición de investigado ni participación delictiva.",
+            "refs": [
+              "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+            ],
+            "related": [
+              "f05-hc-citaciones-octubre-2025"
+            ]
           }
         ],
-        "partialPersonReviews": 86,
+        "partialPersonReviews": 99,
         "fullyReviewedPersonRecords": 0
       },
       "penaltyAudit": {
@@ -5930,6 +6134,146 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "text": "Copia secundaria fechada 25/09/2026: 127 claves nominales únicas reconstruidas en 135 menciones por causa; 66 coincidencias con registros de auditoría, no verificación de pertenencia al directorio actual. No se publican las identidades no contrastadas."
         }
       ]
+    },
+    {
+      "id": "f05-hc-borme-2020",
+      "name": "Cambio de administrador de Villafuel",
+      "kind": "Documento",
+      "subtitle": "26/11/2020 · BORME 414887",
+      "note": "Publicación de cese de Jesús Callejón Amorós y nombramiento de Pedro Antonio Marín Alba como administrador único; asiento de 19/11/2020. Acredita cargo registral, no control efectivo ni responsabilidad penal.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Publicación de cese de Jesús Callejón Amorós y nombramiento de Pedro Antonio Marín Alba como administrador único; asiento de 19/11/2020. Acredita cargo registral, no control efectivo ni responsabilidad penal."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-borme-capital-2021",
+      "name": "Ampliación de capital de Villafuel",
+      "kind": "Documento",
+      "subtitle": "01/03/2021 · BORME 97610",
+      "note": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-borme-2025",
+      "name": "Cambio de administrador de Villafuel",
+      "kind": "Documento",
+      "subtitle": "21/01/2025 · BORME 28376",
+      "note": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-declaraciones-marzo-2025",
+      "name": "Ronda de citaciones de marzo de 2025",
+      "kind": "Documento",
+      "subtitle": "05–07/03/2025 · Europa Press y Servimedia",
+      "note": "Europa Press refiere providencia con citaciones de 16 personas físicas y Villafuel. Servimedia recoge declaración de Cillán y su rechazo de la hipótesis policial; Europa Press recoge comparecencias de Aciego y Aparicio el 7/03. No se ha leído providencia original ni actas.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-escucha-miercoles-presunto-cerebro-operativa-varios-testaferros-20250305072547.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-escucha-miercoles-presunto-cerebro-operativa-varios-testaferros-20250305072547.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press refiere providencia con citaciones de 16 personas físicas y Villafuel. Servimedia recoge declaración de Cillán y su rechazo de la hipótesis policial; Europa Press recoge comparecencias de Aciego y Aparicio el 7/03. No se ha leído providencia original ni actas."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-citaciones-octubre-2025",
+      "name": "Providencia de citaciones de octubre de 2025",
+      "kind": "Documento",
+      "subtitle": "31/07/2025 · Europa Press",
+      "note": "Europa Press refiere 13 citaciones para octubre y rechazo de varias testificales. Se distinguen las personas citadas de quienes no figuraban como querellados; comparecencias y estados posteriores no verificados.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Europa Press refiere 13 citaciones para octubre y rechazo de varias testificales. Se distinguen las personas citadas de quienes no figuraban como querellados; comparecencias y estados posteriores no verificados."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-orden-mayo-2025",
+      "name": "Orden de búsqueda y detención referida en mayo de 2025",
+      "kind": "Documento",
+      "subtitle": "15/05/2025 · Heraldo",
+      "note": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual.",
+      "source": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual."
+        }
+      ]
+    },
+    {
+      "id": "f05-hc-recurso-compliance-2026",
+      "name": "Recurso sobre testificales del sistema de prevención penal",
+      "kind": "Documento",
+      "subtitle": "16/11/2026 · Europa Press",
+      "note": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado.",
+      "source": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html",
+      "photo": "",
+      "topic3d": "politica",
+      "podcastNotes": [
+        {
+          "episodeId": "web-psoe-map-2026-source05",
+          "title": "F05 · octavo lote · 04/12/2026",
+          "source": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html",
+          "timeSec": null,
+          "status": "verificacion-externa",
+          "text": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado."
+        }
+      ]
     }
   ],
   "edges": [
@@ -8812,6 +9156,114 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-0",
+      "a": "f05-hc-borme-2020",
+      "b": "f05-villafuel",
+      "type": "Cambio registral de administrador",
+      "confidence": "documentado",
+      "note": "Publicación de cese de Jesús Callejón Amorós y nombramiento de Pedro Antonio Marín Alba como administrador único; asiento de 19/11/2020. Acredita cargo registral, no control efectivo ni responsabilidad penal.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-1",
+      "a": "f05-hc-borme-capital-2021",
+      "b": "f05-villafuel",
+      "type": "Ampliación registral de capital",
+      "confidence": "documentado",
+      "note": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-2",
+      "a": "f05-hc-borme-2025",
+      "b": "f05-villafuel",
+      "type": "Cambio registral de administrador",
+      "confidence": "documentado",
+      "note": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-3",
+      "a": "f05-hc-borme-2025",
+      "b": "f05-hc-borme-2020",
+      "type": "Sucesión de administradores documentada",
+      "confidence": "documentado",
+      "note": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal.",
+      "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-4",
+      "a": "f05-hc-declaraciones-marzo-2025",
+      "b": "f05-hidrocarburos",
+      "type": "Citaciones y declaraciones referidas",
+      "confidence": "documentado",
+      "note": "Europa Press refiere providencia con citaciones de 16 personas físicas y Villafuel. Servimedia recoge declaración de Cillán y su rechazo de la hipótesis policial; Europa Press recoge comparecencias de Aciego y Aparicio el 7/03. No se ha leído providencia original ni actas.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-escucha-miercoles-presunto-cerebro-operativa-varios-testaferros-20250305072547.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-5",
+      "a": "f05-hc-citaciones-octubre-2025",
+      "b": "f05-hidrocarburos",
+      "type": "Citaciones judiciales referidas",
+      "confidence": "documentado",
+      "note": "Europa Press refiere 13 citaciones para octubre y rechazo de varias testificales. Se distinguen las personas citadas de quienes no figuraban como querellados; comparecencias y estados posteriores no verificados.",
+      "source": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-6",
+      "a": "f05-hc-orden-mayo-2025",
+      "b": "f05-hidrocarburos",
+      "type": "Diligencia cautelar referida",
+      "confidence": "documentado",
+      "note": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual.",
+      "source": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-7",
+      "a": "f05-hc-recurso-compliance-2026",
+      "b": "f05-hidrocarburos",
+      "type": "Resolución procesal referida",
+      "confidence": "documentado",
+      "note": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado.",
+      "source": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "f05-audit8-8",
+      "a": "f05-hc-recurso-compliance-2026",
+      "b": "f05-villafuel",
+      "type": "Recurso de la defensa de la sociedad",
+      "confidence": "documentado",
+      "note": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado.",
+      "source": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html",
+      "episodeId": "web-psoe-map-2026-source05",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ],
   "checks": [
@@ -10454,6 +10906,111 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "statement": "El portal conserva encabezado de 97, texto de 131, 19 causas y 25 tipos; no se recupera directorio dinámico ni matriz completa.",
       "status": "discrepancia_editorial",
       "ref": "https://latramapsoe.es/"
+    },
+    {
+      "statement": "Pedro Antonio Marín Alba: Nombramiento y cese acreditados por BORME; Europa Press documenta citación como investigado para 05/03/2025. No se ha comprobado el estado procesal actual.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28"
+    },
+    {
+      "statement": "Francisco Javier Cillán: Servimedia recoge su declaración y su negativa a dirigir la operativa investigada. No se ha leído acta original ni fallo posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.servimedia.es/noticias/presunto-cerebro-caso-hidrocarburos-dice-juez-seguia-ordenes-una-supuestas-cabecillas/1411503199"
+    },
+    {
+      "statement": "Oriana Elisset Aciego: Europa Press recoge su versión sobre el IVA de Canary Island Fuel Company. Declaración de parte, no prueba de inocencia o culpabilidad.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-presunta-testaferro-caso-hidrocarburos-niega-fraude-iva-porque-canarias-no-tenian-liquidarlo-20250307114239.html"
+    },
+    {
+      "statement": "Félix Aparicio: Europa Press informa de comparecencia y ejercicio del derecho a no declarar. No se extrae inferencia adversa.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-presunta-testaferro-caso-hidrocarburos-niega-fraude-iva-porque-canarias-no-tenian-liquidarlo-20250307114239.html"
+    },
+    {
+      "statement": "Jesús Callejón Amorós: Cese registral en Villafuel acreditado. Europa Press refiere citación como investigado para 07/10/2025; no se ha verificado comparecencia ni estado posterior.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28"
+    },
+    {
+      "statement": "José Luis Caballero: Europa Press refiere citación como investigado para 07/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Julio Márquez: Europa Press refiere citación como investigado para 07/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Anastasia Pylypchuk: Europa Press refiere citación como investigado para 09/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Bernabé Alcalde: Europa Press refiere citación como investigado para 09/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Cristian Aruicai: Europa Press refiere citación como investigado para 09/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Valentín López Rico: Europa Press refiere citación como investigado para 14/10/2025. No consta en este lote comparecencia efectiva, situación posterior ni resolución de fondo.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Jaime Salmerón: Heraldo informa de la orden judicial en mayo de 2025. No se ha comprobado el auto original, su vigencia actual ni la existencia de condena.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html"
+    },
+    {
+      "statement": "David Rivas Macías: Europa Press refiere que se rechazó citarlo como testigo. Esto no acredita condición de investigado ni participación delictiva.",
+      "status": "contraste_individual_parcial",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Nombramiento registral de María Luisa Rivas Ruiz-Capillas en enero de 2025.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28"
+    },
+    {
+      "statement": "Publicación de cese de Jesús Callejón Amorós y nombramiento de Pedro Antonio Marín Alba como administrador único; asiento de 19/11/2020. Acredita cargo registral, no control efectivo ni responsabilidad penal.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28"
+    },
+    {
+      "statement": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es"
+    },
+    {
+      "statement": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal.",
+      "status": "verificado_fuente_institucional",
+      "ref": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28"
+    },
+    {
+      "statement": "Europa Press refiere providencia con citaciones de 16 personas físicas y Villafuel. Servimedia recoge declaración de Cillán y su rechazo de la hipótesis policial; Europa Press recoge comparecencias de Aciego y Aparicio el 7/03. No se ha leído providencia original ni actas.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-escucha-miercoles-presunto-cerebro-operativa-varios-testaferros-20250305072547.html"
+    },
+    {
+      "statement": "Europa Press refiere 13 citaciones para octubre y rechazo de varias testificales. Se distinguen las personas citadas de quienes no figuraban como querellados; comparecencias y estados posteriores no verificados.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+    },
+    {
+      "statement": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html"
+    },
+    {
+      "statement": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado.",
+      "status": "verificado_prensa_con_limites",
+      "ref": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html"
     }
   ]
 };
