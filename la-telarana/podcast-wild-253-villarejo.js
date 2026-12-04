@@ -50,12 +50,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 2406,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "trayectoria policial, afirmaciones sobre viaje internacional, actividad empresarial y contexto institucional; sin cotejo audio"
+        },
+        {
+          "startSec": 2406,
+          "endSec": 3607,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "actividad sindical, excedencia, GAL, financiación y comienzo de hipótesis sobre Carrero Blanco; texto automático sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 2402,
-      "coveragePercent": 13.194902219292462,
-      "nextStartSec": 2406,
+      "reviewedSeconds": 3603,
+      "coveragePercent": 19.792353328938695,
+      "nextStartSec": 3607,
       "audioVerified": false,
       "checks": [
         {
@@ -112,17 +118,56 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "El País informa de la anulación de la primera sentencia de Tándem en mayo de 2024; no tratarla como resolución vigente.",
           "status": "contraste_prensa_con_limites",
           "ref": "https://elpais.com/espana/2024-05-21/la-audiencia-nacional-anula-la-primera-condena-a-villarejo-y-obliga-a-redactar-una-nueva-sentencia.html"
+        },
+        {
+          "statement": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/"
+        },
+        {
+          "statement": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885"
+        },
+        {
+          "statement": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196"
+        },
+        {
+          "statement": "El País del 04/07/1981 identifica a Villarejo como secretario de coordinación del sindicato y a Pablo Sánchez como presidente. No se resuelve la diferencia terminológica con la ficha RTVE sin actas sindicales.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/diario/1981/07/04/espana/363045613_850215.html"
+        },
+        {
+          "statement": "La LO 2/1986 reconoció el derecho sindical del Cuerpo Nacional de Policía; reutilizar el nodo normativo existente sin añadir otro.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-6859"
+        },
+        {
+          "statement": "La STC 69/2001 documenta la condena de Rafael Vera por secuestro y malversación en el caso Marey; no acredita el conjunto de acusaciones económicas de la entrevista.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6814"
+        },
+        {
+          "statement": "La STC 68/2001 documenta la condena de José Barrionuevo por malversación y detención ilegal en la causa Marey; no prueba participación de Villarejo.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6813"
         }
       ],
       "crossSourceTimelineReferences": [
-        "study-f01-huelga-policia-villarejo-1980"
+        "study-f01-huelga-policia-villarejo-1980",
+        "study-v1-carrero-1973"
       ],
       "timelineEventIds": [
         "study-twp253-boe-ingreso-1972",
         "study-twp253-lo2-1986",
         "study-twp253-alkassar-extradicion",
         "study-twp253-alkassar-veredicto",
-        "study-twp253-ley55-1978"
+        "study-twp253-ley55-1978",
+        "study-twp253-rtve-1981",
+        "study-twp253-marey-sentencia-1998",
+        "study-twp253-frus-memo-1973"
       ],
       "updatedAt": "2026-12-04"
     }
@@ -228,6 +273,51 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "timeSec": 2133,
           "text": "Afirma haber estado presente durante el 23-F. La cronología institucional del Congreso acredita el intento de golpe, pero no su presencia personal.",
           "status": "testimonio_no_verificado"
+        },
+        {
+          "timeSec": 2514,
+          "text": "Afirma haber ganado varios expedientes disciplinarios. No se han recuperado los expedientes ni sus resoluciones.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 2539,
+          "text": "Refiere reuniones con dirigentes políticos durante su actividad sindical. No se han recuperado agendas, actas ni confirmaciones independientes.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 2645,
+          "text": "Refiere una etapa empresarial en seguridad e investigación privada. La denominación y titularidad de las sociedades mencionadas requieren documentos mercantiles; no crear relaciones personales sin ellos.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 3152,
+          "text": "Afirma que recibió una propuesta de participación en los GAL. No se ha corroborado independientemente y no se crea una relación operativa.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 3434,
+          "text": "Presenta una hipótesis de implicación de servicios de inteligencia extranjeros en el atentado contra Carrero Blanco. No se ha acreditado con documentación independiente; no crear aristas causales.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
         }
       ],
       "topic3d": "politica",
@@ -653,6 +743,69 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "RTVE describe los encargos privados investigados en Tándem mediante el grupo empresarial. La primera sentencia de julio de 2023 fue anulada en mayo de 2024 y posteriormente se dictó nueva sentencia; no se usa el fallo inicial como situación vigente. No acredita la totalidad de afirmaciones económicas del entrevistado."
         }
       ]
+    },
+    {
+      "id": "twp253-rtve-1981",
+      "name": "Entrevista sindical de Villarejo en Esta noche",
+      "kind": "Archivo audiovisual",
+      "subtitle": "1981-07-02",
+      "source": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/",
+      "note": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 2556,
+          "status": "contraste_independiente",
+          "source": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/",
+          "text": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea."
+        }
+      ]
+    },
+    {
+      "id": "twp253-marey-sentencia-1998",
+      "name": "Sentencia del Tribunal Supremo en el caso Marey",
+      "kind": "Actuación judicial documentada",
+      "subtitle": "1998-07-27",
+      "source": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885",
+      "note": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 2873,
+          "status": "contraste_independiente",
+          "source": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885",
+          "text": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo."
+        }
+      ]
+    },
+    {
+      "id": "twp253-frus-memo-1973",
+      "name": "Memorando de Kissinger a Nixon sobre la muerte de Carrero Blanco",
+      "kind": "Documento diplomático",
+      "subtitle": "1973-12-21",
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196",
+      "note": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · tercer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 3434,
+          "status": "contraste_independiente",
+          "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196",
+          "text": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis."
+        }
+      ]
     }
   ],
   "edges": [
@@ -968,6 +1121,42 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "documentado",
       "note": "RTVE describe los encargos privados investigados en Tándem mediante el grupo empresarial. La primera sentencia de julio de 2023 fue anulada en mayo de 2024 y posteriormente se dictó nueva sentencia; no se usa el fallo inicial como situación vigente. No acredita la totalidad de afirmaciones económicas del entrevistado.",
       "source": "https://www.rtve.es/noticias/20230724/audiencia-nacional-condena-a-villarejo-a-19-anos-carcel-primera-sentencia-del-caso-tandem/2452715.shtml",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo3-0",
+      "a": "twp253-rtve-1981",
+      "b": "twp253-villarejo",
+      "type": "Entrevista archivada",
+      "confidence": "documentado",
+      "note": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea.",
+      "source": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo3-1",
+      "a": "twp253-marey-sentencia-1998",
+      "b": "twp253-episodio",
+      "type": "Contraste judicial del contexto GAL",
+      "confidence": "documentado",
+      "note": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo.",
+      "source": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo3-2",
+      "a": "twp253-frus-memo-1973",
+      "b": "twp253-episodio",
+      "type": "Contraste diplomático de contexto histórico",
+      "confidence": "documentado",
+      "note": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
+      "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
