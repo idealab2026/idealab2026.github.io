@@ -15315,6 +15315,34 @@
         ],
         "methodologicalLimits": "Fecha de comunicación periodística; documento original no consultado. No acredita culpabilidad."
       }
+    },
+    {
+      "id": "study-f05-cloacas-recurso-cuentas-2026",
+      "y": 2026,
+      "t": "Comunicación del recurso contra el rastreo de cuentas en caso Leire",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El 31/07/2026 elDiario.es informa de un recurso de la defensa de Gaspar Zarrías contra el acceso a once cuentas vinculadas con él. La defensa cuestiona la amplitud temporal y material de la diligencia. Es una posición procesal referida por prensa, no prueba de licitud ni de ilicitud. No se ha consultado el recurso original ni constatado su resolución.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-31",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "31/07/2026 · elDiario.es",
+          "url": "https://www.eldiario.es/politica/zarrias-advierte-juez-caso-leire-diez-mirar-cuentas-prospectivo-absurdo_1_13421132.amp.html"
+        },
+        "relatedTelarana": [
+          "f05-cloacas-recurso-cuentas-2026"
+        ],
+        "methodologicalLimits": "Fecha de publicación; recurso original no consultado y resultado no verificado."
+      }
     }
   ]
 }
