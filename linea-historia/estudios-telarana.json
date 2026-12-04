@@ -15740,6 +15740,90 @@
         ],
         "methodologicalLimits": "Documento oficial; no acredita el conjunto del relato autobiográfico."
       }
+    },
+    {
+      "id": "study-twp253-alkassar-extradicion",
+      "y": 2008,
+      "t": "Autorización de extradición de Monzer Al Kassar",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El Consejo de Ministros autorizó la entrega en extradición a Estados Unidos. Corrobora el contexto biográfico de la persona aludida en el relato, no una relación con Villarejo ni un viaje a Somalia.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2008-06-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "06/06/2008 · Consejo de Ministros",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2008/refc20080606.aspx"
+        },
+        "relatedTelarana": [
+          "twp253-alkassar-extradicion"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto del relato del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-alkassar-veredicto",
+      "y": 2008,
+      "t": "Veredicto federal en el procedimiento de Monzer Al Kassar",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La ficha institucional del Departamento de Justicia documenta el veredicto de culpabilidad de 20/11/2008. No se ha revisado la sentencia íntegra; no corrobora el relato de Villarejo sobre Somalia.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2008-11-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "20/11/2008 · Departamento de Justicia de EE. UU.",
+          "url": "https://www.justice.gov/archives/opa/pr/fact-sheet-prosecuting-and-detaining-terror-suspects-us-criminal-justice-system"
+        },
+        "relatedTelarana": [
+          "twp253-alkassar-veredicto"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto del relato del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-ley55-1978",
+      "y": 1978,
+      "t": "Aprobación de la Ley 55/1978 de la Policía",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La ley regulaba la Policía Nacional como cuerpo de organización militar no integrado en las Fuerzas Armadas, con aplicación supletoria del ordenamiento militar. La LO 2/1986 estableció el carácter civil del Cuerpo Nacional de Policía. Corrobora contexto normativo, no las afirmaciones sobre decisiones individuales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1978-12-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "04/12/1978 · BOE-A-1978-29844",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-29844"
+        },
+        "relatedTelarana": [
+          "twp253-ley55-1978"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto del relato del entrevistado."
+      }
     }
   ]
 }
