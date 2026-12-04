@@ -1301,13 +1301,13 @@
       "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
       "captionsSource": "HappyScribe, reconocimiento automático de voz con marcas de tiempo",
       "transcriptAudioMatched": false,
-      "sourceNodesDocumented": 18,
-      "sourceRelationsDocumented": 18,
+      "sourceNodesDocumented": 21,
+      "sourceRelationsDocumented": 21,
       "biographiesContextualized": 3,
       "imagesViaWikipediaCandidate": 3,
       "imagesRuntimeVerified": 0,
-      "sourceTimelineVerifiedEventsCommitted": 5,
-      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.",
+      "sourceTimelineVerifiedEventsCommitted": 8,
+      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.",
       "transcriptDocUrl": null,
       "transcriptIndexDocUrl": null,
       "transcriptTextFromUserImported": true,
@@ -1323,7 +1323,7 @@
       "timecodedTranscriptReadbackVerified": true,
       "timecodedTranscriptCharactersReadBack": 411445,
       "timecodedTranscriptNewEditorialAnnotations": 13,
-      "documentaryChecks": 11,
+      "documentaryChecks": 18,
       "sequentialReview": {
         "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
         "reviewedIntervals": [
@@ -1338,12 +1338,18 @@
             "endSec": 2406,
             "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
             "scope": "trayectoria policial, afirmaciones sobre viaje internacional, actividad empresarial y contexto institucional; sin cotejo audio"
+          },
+          {
+            "startSec": 2406,
+            "endSec": 3607,
+            "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+            "scope": "actividad sindical, excedencia, GAL, financiación y comienzo de hipótesis sobre Carrero Blanco; texto automático sin cotejo audio"
           }
         ],
         "durationSec": 18204,
-        "reviewedSeconds": 2402,
-        "coveragePercent": 13.194902219292462,
-        "nextStartSec": 2406,
+        "reviewedSeconds": 3603,
+        "coveragePercent": 19.792353328938695,
+        "nextStartSec": 3607,
         "audioVerified": false,
         "checks": [
           {
@@ -1400,17 +1406,56 @@
             "statement": "El País informa de la anulación de la primera sentencia de Tándem en mayo de 2024; no tratarla como resolución vigente.",
             "status": "contraste_prensa_con_limites",
             "ref": "https://elpais.com/espana/2024-05-21/la-audiencia-nacional-anula-la-primera-condena-a-villarejo-y-obliga-a-redactar-una-nueva-sentencia.html"
+          },
+          {
+            "statement": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/"
+          },
+          {
+            "statement": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885"
+          },
+          {
+            "statement": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196"
+          },
+          {
+            "statement": "El País del 04/07/1981 identifica a Villarejo como secretario de coordinación del sindicato y a Pablo Sánchez como presidente. No se resuelve la diferencia terminológica con la ficha RTVE sin actas sindicales.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://elpais.com/diario/1981/07/04/espana/363045613_850215.html"
+          },
+          {
+            "statement": "La LO 2/1986 reconoció el derecho sindical del Cuerpo Nacional de Policía; reutilizar el nodo normativo existente sin añadir otro.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-6859"
+          },
+          {
+            "statement": "La STC 69/2001 documenta la condena de Rafael Vera por secuestro y malversación en el caso Marey; no acredita el conjunto de acusaciones económicas de la entrevista.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6814"
+          },
+          {
+            "statement": "La STC 68/2001 documenta la condena de José Barrionuevo por malversación y detención ilegal en la causa Marey; no prueba participación de Villarejo.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6813"
           }
         ],
         "crossSourceTimelineReferences": [
-          "study-f01-huelga-policia-villarejo-1980"
+          "study-f01-huelga-policia-villarejo-1980",
+          "study-v1-carrero-1973"
         ],
         "timelineEventIds": [
           "study-twp253-boe-ingreso-1972",
           "study-twp253-lo2-1986",
           "study-twp253-alkassar-extradicion",
           "study-twp253-alkassar-veredicto",
-          "study-twp253-ley55-1978"
+          "study-twp253-ley55-1978",
+          "study-twp253-rtve-1981",
+          "study-twp253-marey-sentencia-1998",
+          "study-twp253-frus-memo-1973"
         ],
         "updatedAt": "2026-12-04"
       }
@@ -7598,8 +7643,8 @@
         "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
         "fullTranscriptAccessibleExternally": true,
         "docTranscriptHasFullText": true,
-        "sourceNodesContextualized": 18,
-        "sourceRelationsContextualized": 18,
+        "sourceNodesContextualized": 21,
+        "sourceRelationsContextualized": 21,
         "sourceBiographiesPrepared": 3,
         "directImageCountVerified": 0,
         "imageWikipediaLookupCandidates": 3,
@@ -7620,12 +7665,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 18,
-            "relations": 18,
+            "entities": 21,
+            "relations": 21,
             "biographies": 3,
             "statements": 13,
-            "independentChecks": 11,
-            "verifiedTimelineEvents": 5,
+            "independentChecks": 18,
+            "verifiedTimelineEvents": 8,
             "captionSegments": 6975,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -7640,7 +7685,7 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Continuar desde 00:40:06; revisar transición, actividad sindical y contexto de la excedencia."
+          "nextAction": "Continuar desde 01:00:07; contrastar hipótesis sobre Carrero Blanco mediante archivos históricos sin crear aristas causales no acreditadas."
         },
         "sequentialReview": {
           "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
@@ -7656,12 +7701,18 @@
               "endSec": 2406,
               "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
               "scope": "trayectoria policial, afirmaciones sobre viaje internacional, actividad empresarial y contexto institucional; sin cotejo audio"
+            },
+            {
+              "startSec": 2406,
+              "endSec": 3607,
+              "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+              "scope": "actividad sindical, excedencia, GAL, financiación y comienzo de hipótesis sobre Carrero Blanco; texto automático sin cotejo audio"
             }
           ],
           "durationSec": 18204,
-          "reviewedSeconds": 2402,
-          "coveragePercent": 13.194902219292462,
-          "nextStartSec": 2406,
+          "reviewedSeconds": 3603,
+          "coveragePercent": 19.792353328938695,
+          "nextStartSec": 3607,
           "audioVerified": false,
           "checks": [
             {
@@ -7718,17 +7769,56 @@
               "statement": "El País informa de la anulación de la primera sentencia de Tándem en mayo de 2024; no tratarla como resolución vigente.",
               "status": "contraste_prensa_con_limites",
               "ref": "https://elpais.com/espana/2024-05-21/la-audiencia-nacional-anula-la-primera-condena-a-villarejo-y-obliga-a-redactar-una-nueva-sentencia.html"
+            },
+            {
+              "statement": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/"
+            },
+            {
+              "statement": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885"
+            },
+            {
+              "statement": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196"
+            },
+            {
+              "statement": "El País del 04/07/1981 identifica a Villarejo como secretario de coordinación del sindicato y a Pablo Sánchez como presidente. No se resuelve la diferencia terminológica con la ficha RTVE sin actas sindicales.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://elpais.com/diario/1981/07/04/espana/363045613_850215.html"
+            },
+            {
+              "statement": "La LO 2/1986 reconoció el derecho sindical del Cuerpo Nacional de Policía; reutilizar el nodo normativo existente sin añadir otro.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-1986-6859"
+            },
+            {
+              "statement": "La STC 69/2001 documenta la condena de Rafael Vera por secuestro y malversación en el caso Marey; no acredita el conjunto de acusaciones económicas de la entrevista.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6814"
+            },
+            {
+              "statement": "La STC 68/2001 documenta la condena de José Barrionuevo por malversación y detención ilegal en la causa Marey; no prueba participación de Villarejo.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6813"
             }
           ],
           "crossSourceTimelineReferences": [
-            "study-f01-huelga-policia-villarejo-1980"
+            "study-f01-huelga-policia-villarejo-1980",
+            "study-v1-carrero-1973"
           ],
           "timelineEventIds": [
             "study-twp253-boe-ingreso-1972",
             "study-twp253-lo2-1986",
             "study-twp253-alkassar-extradicion",
             "study-twp253-alkassar-veredicto",
-            "study-twp253-ley55-1978"
+            "study-twp253-ley55-1978",
+            "study-twp253-rtve-1981",
+            "study-twp253-marey-sentencia-1998",
+            "study-twp253-frus-memo-1973"
           ],
           "updatedAt": "2026-12-04"
         }
