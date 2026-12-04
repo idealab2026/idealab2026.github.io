@@ -15259,6 +15259,62 @@
         ],
         "methodologicalLimits": "Fecha de actuación o comunicación periodística; original no consultado. No acredita culpabilidad."
       }
+    },
+    {
+      "id": "study-f05-forest-samper-renuncia-2026",
+      "y": 2026,
+      "t": "Comunicación de renuncia a la presidencia de Forestalia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE comunica la renuncia de Fernando Samper a la presidencia de Forestalia, después de su detención y puesta en libertad del 03/03. No se ha consultado acuerdo societario original. La renuncia no acredita culpabilidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "08/04/2026 · EFE",
+          "url": "https://efe.com/aragon/2026-04-08/fernando-samper-deja-presidencia-forestalia-investigacion-corrupcion/"
+        },
+        "relatedTelarana": [
+          "f05-forest-samper-renuncia-2026"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; documento original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-forest-recurso-nulidad-2026",
+      "y": 2026,
+      "t": "Comunicación del rechazo de recurso de nulidad en Forestalia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cadena SER informa el 21/04 de que el Juzgado de Instrucción 1 de Teruel rechazó el recurso de Samper. Heraldo el 19/05 refiere también rechazo de nulidad instada por Samper y dos colaboradores. No se han leído autos originales ni se afirma que ambas noticias correspondan a resoluciones distintas. No equivale a condena.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-04-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "21/04/2026 · Cadena SER",
+          "url": "https://cadenaser.com/aragon/2026/04/21/el-juez-rechaza-el-recurso-de-fernando-samper-y-avala-seguir-con-la-investigacion-a-forestalia-ser-teruel/"
+        },
+        "relatedTelarana": [
+          "f05-forest-recurso-nulidad-2026"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; documento original no consultado. No acredita culpabilidad."
+      }
     }
   ]
 }
