@@ -35,7 +35,58 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
     "timestampedTranscriptSegments": 6975,
     "timestampedTranscriptLastTimestamp": "05:03:25",
     "timestampedTranscriptDriveUrl": null,
-    "timestampedTranscriptAudioVerified": false
+    "timestampedTranscriptAudioVerified": false,
+    "sequentialReview": {
+      "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
+      "reviewedIntervals": [
+        {
+          "startSec": 4,
+          "endSec": 1204,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "primer tramo: trayectoria, contexto policial y testimonios personales; no verificados individualmente todos los relatos"
+        }
+      ],
+      "durationSec": 18204,
+      "reviewedSeconds": 1200,
+      "coveragePercent": 6.591957811470007,
+      "nextStartSec": 1204,
+      "audioVerified": false,
+      "checks": [
+        {
+          "statement": "La resolución de la Dirección General de Seguridad incluye a José Manuel Villarejo Pérez entre los opositores aprobados. Se verifica la inclusión en la lista, no la fecha de toma de posesión ni los destinos posteriores.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/boe/dias/1972/08/21/pdfs/A15383-15388.pdf#page=3"
+        },
+        {
+          "statement": "Villarejo relata actividad sindical en el tramo inicial. La Vanguardia refiere que ejerció como secretario general de coordinación hasta aproximadamente 1983. No se han recuperado actas sindicales originales; se reutiliza el hito histórico de F01 de 1980.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.lavanguardia.com/politica/20170625/423627007877/comisario-villarejo-perfil.html?facet=amp"
+        },
+        {
+          "statement": "La prensa corrobora el inicio de la excedencia en 1983. El entrevistado sitúa la vuelta en 1993; otras fuentes la sitúan en 1994. No se ha consultado expediente personal ni se acredita la motivación del regreso.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.elindependiente.com/politica/2018/03/06/zoido-enmienda-fernandez-diaz-villarejo-no-tenia-permiso-para-sus-negocios-privados/"
+        },
+        {
+          "statement": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#primera"
+        },
+        {
+          "statement": "El País sitúa la reincorporación en 1994 y otras referencias en 1993; pendiente expediente de personal.",
+          "status": "discrepancia_no_resuelta",
+          "ref": "https://elpais.com/politica/2019/03/05/actualidad/1551800770_639204.html"
+        }
+      ],
+      "crossSourceTimelineReferences": [
+        "study-f01-huelga-policia-villarejo-1980"
+      ],
+      "timelineEventIds": [
+        "study-twp253-boe-ingreso-1972",
+        "study-twp253-lo2-1986"
+      ],
+      "updatedAt": "2026-12-04"
+    }
   },
   "nodes": [
     {
@@ -102,6 +153,15 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=12667s",
           "status": "testimonio_sobre_actuaciones_procesales",
           "text": "Villarejo declara que durante su internamiento elaboró escritos sobre sus hipótesis del 11-M y fue citado como testigo después de insistir en ellas. La entrevista no aporta aquí un cotejo de los escritos, su recepción procesal o la aceptación judicial de las hipótesis."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · contraste de cronología profesional · 00:10:14",
+          "publishedAt": "2024-01-04",
+          "timeSec": 614,
+          "status": "contraste_parcial",
+          "source": "https://elpais.com/politica/2019/03/05/actualidad/1551800770_639204.html",
+          "text": "La fecha de reincorporación difiere entre referencias periodísticas (1993/1994); no resuelta con documento de personal."
         }
       ],
       "topic3d": "politica",
@@ -359,6 +419,90 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "Villarejo afirma que Javier de la Rosa habló con el Pequeño Nicolás y atribuye a distintas personas requerimientos de dinero y actuaciones ante la familia Pujol. La transcripción acredita la narración de Villarejo, no la veracidad de esas imputaciones."
         }
       ]
+    },
+    {
+      "id": "twp253-boe-ingreso-1972",
+      "name": "Relación de aprobados de la Escuela General de Policía (1972)",
+      "kind": "Documento administrativo",
+      "subtitle": "BOE 200 · 21/08/1972 · p. 15385",
+      "source": "https://www.boe.es/boe/dias/1972/08/21/pdfs/A15383-15388.pdf#page=3",
+      "note": "La resolución de la Dirección General de Seguridad incluye a José Manuel Villarejo Pérez entre los opositores aprobados. Se verifica la inclusión en la lista, no la fecha de toma de posesión ni los destinos posteriores.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · primer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 344,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/boe/dias/1972/08/21/pdfs/A15383-15388.pdf#page=3",
+          "text": "La resolución de la Dirección General de Seguridad incluye a José Manuel Villarejo Pérez entre los opositores aprobados. Se verifica la inclusión en la lista, no la fecha de toma de posesión ni los destinos posteriores."
+        }
+      ]
+    },
+    {
+      "id": "twp253-spp",
+      "name": "Sindicato Profesional de Policía (SPP)",
+      "kind": "Organización",
+      "subtitle": "Actividad sindical en la Transición",
+      "source": "https://www.lavanguardia.com/politica/20170625/423627007877/comisario-villarejo-perfil.html?facet=amp",
+      "note": "Villarejo relata actividad sindical en el tramo inicial. La Vanguardia refiere que ejerció como secretario general de coordinación hasta aproximadamente 1983. No se han recuperado actas sindicales originales; se reutiliza el hito histórico de F01 de 1980.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · primer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 524,
+          "status": "contraste_independiente",
+          "source": "https://www.lavanguardia.com/politica/20170625/423627007877/comisario-villarejo-perfil.html?facet=amp",
+          "text": "Villarejo relata actividad sindical en el tramo inicial. La Vanguardia refiere que ejerció como secretario general de coordinación hasta aproximadamente 1983. No se han recuperado actas sindicales originales; se reutiliza el hito histórico de F01 de 1980."
+        }
+      ]
+    },
+    {
+      "id": "twp253-excedencia",
+      "name": "Excedencia policial de Villarejo",
+      "kind": "Trayectoria profesional",
+      "subtitle": "1983 · reincorporación referida en 1993/1994",
+      "source": "https://www.elindependiente.com/politica/2018/03/06/zoido-enmienda-fernandez-diaz-villarejo-no-tenia-permiso-para-sus-negocios-privados/",
+      "note": "La prensa corrobora el inicio de la excedencia en 1983. El entrevistado sitúa la vuelta en 1993; otras fuentes la sitúan en 1994. No se ha consultado expediente personal ni se acredita la motivación del regreso.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · primer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 614,
+          "status": "contraste_independiente",
+          "source": "https://www.elindependiente.com/politica/2018/03/06/zoido-enmienda-fernandez-diaz-villarejo-no-tenia-permiso-para-sus-negocios-privados/",
+          "text": "La prensa corrobora el inicio de la excedencia en 1983. El entrevistado sitúa la vuelta en 1993; otras fuentes la sitúan en 1994. No se ha consultado expediente personal ni se acredita la motivación del regreso."
+        }
+      ]
+    },
+    {
+      "id": "twp253-lo2-1986",
+      "name": "Ley Orgánica 2/1986 de Fuerzas y Cuerpos de Seguridad",
+      "kind": "Norma",
+      "subtitle": "13/03/1986 · BOE-A-1986-6859",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#primera",
+      "note": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · primer tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 285,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#primera",
+          "text": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas."
+        }
+      ]
     }
   ],
   "edges": [
@@ -581,6 +725,54 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "La entrevista menciona a Javier de la Rosa en una narración de Villarejo sobre el Pequeño Nicolás; no se establece como hecho una relación económica o criminal entre terceros mencionados."
         }
       ]
+    },
+    {
+      "id": "twp253-tramo1-0",
+      "a": "twp253-boe-ingreso-1972",
+      "b": "twp253-villarejo",
+      "type": "Inclusión en lista oficial de aprobados",
+      "confidence": "documentado",
+      "note": "La resolución de la Dirección General de Seguridad incluye a José Manuel Villarejo Pérez entre los opositores aprobados. Se verifica la inclusión en la lista, no la fecha de toma de posesión ni los destinos posteriores.",
+      "source": "https://www.boe.es/boe/dias/1972/08/21/pdfs/A15383-15388.pdf#page=3",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo1-1",
+      "a": "twp253-spp",
+      "b": "twp253-villarejo",
+      "type": "Actividad sindical referida por prensa",
+      "confidence": "parcial",
+      "note": "Villarejo relata actividad sindical en el tramo inicial. La Vanguardia refiere que ejerció como secretario general de coordinación hasta aproximadamente 1983. No se han recuperado actas sindicales originales; se reutiliza el hito histórico de F01 de 1980.",
+      "source": "https://www.lavanguardia.com/politica/20170625/423627007877/comisario-villarejo-perfil.html?facet=amp",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo1-2",
+      "a": "twp253-excedencia",
+      "b": "twp253-villarejo",
+      "type": "Excedencia profesional referida",
+      "confidence": "parcial",
+      "note": "La prensa corrobora el inicio de la excedencia en 1983. El entrevistado sitúa la vuelta en 1993; otras fuentes la sitúan en 1994. No se ha consultado expediente personal ni se acredita la motivación del regreso.",
+      "source": "https://www.elindependiente.com/politica/2018/03/06/zoido-enmienda-fernandez-diaz-villarejo-no-tenia-permiso-para-sus-negocios-privados/",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo1-3",
+      "a": "twp253-lo2-1986",
+      "b": "twp253-episodio",
+      "type": "Contexto normativo de declaración",
+      "confidence": "documentado",
+      "note": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#primera",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
     }
   ]
 };
