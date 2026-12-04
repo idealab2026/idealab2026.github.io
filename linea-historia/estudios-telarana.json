@@ -14810,6 +14810,146 @@
         ],
         "methodologicalLimits": "Actuación comunicada por prensa; original judicial no consultado. No acredita culpabilidad."
       }
+    },
+    {
+      "id": "study-f05-hc-borme-2020",
+      "y": 2020,
+      "t": "Publicación del cambio de administrador de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Publicación de cese de Jesús Callejón Amorós y nombramiento de Pedro Antonio Marín Alba como administrador único; asiento de 19/11/2020. Acredita cargo registral, no control efectivo ni responsabilidad penal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-11-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "26/11/2020 · BORME 414887",
+          "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2020-228-28"
+        },
+        "relatedTelarana": [
+          "f05-hc-borme-2020"
+        ],
+        "methodologicalLimits": "Publicación oficial del asiento; no acredita control efectivo ni responsabilidad penal."
+      }
+    },
+    {
+      "id": "study-f05-hc-capital-2021",
+      "y": 2021,
+      "t": "Publicación de la ampliación de capital de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-03-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "01/03/2021 · BORME 97610",
+          "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es"
+        },
+        "relatedTelarana": [
+          "f05-hc-borme-capital-2021"
+        ],
+        "methodologicalLimits": "Publicación oficial del asiento; no acredita control efectivo ni responsabilidad penal."
+      }
+    },
+    {
+      "id": "study-f05-hc-borme-2025",
+      "y": 2025,
+      "t": "Publicación del nuevo cambio de administración de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-01-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "21/01/2025 · BORME 28376",
+          "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28"
+        },
+        "relatedTelarana": [
+          "f05-hc-borme-2025"
+        ],
+        "methodologicalLimits": "Publicación oficial del asiento; no acredita control efectivo ni responsabilidad penal."
+      }
+    },
+    {
+      "id": "study-f05-hc-citaciones-octubre-2025",
+      "y": 2025,
+      "t": "Comunicación de nuevas citaciones en hidrocarburos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Europa Press refiere 13 citaciones para octubre y rechazo de varias testificales. Se distinguen las personas citadas de quienes no figuraban como querellados; comparecencias y estados posteriores no verificados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-07-31",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "31/07/2025 · Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-juez-caso-hidrocarburos-descarta-citar-ministro-torres-escuchara-13-investigados-octubre-20250731173644.html"
+        },
+        "relatedTelarana": [
+          "f05-hc-citaciones-octubre-2025"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; resolución original no consultada."
+      }
+    },
+    {
+      "id": "study-f05-hc-recurso-compliance-2026",
+      "y": 2026,
+      "t": "Comunicación de resolución sobre diligencias de defensa de Villafuel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La Sala considera inadmisible la apelación directa contra providencia y entiende que la prueba de eventual eximente podría corresponder al juicio oral. No equivale a declarar ineficaz el sistema ni a condena de la empresa; auto original no consultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "16/11/2026 · Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-an-rechaza-citar-testigos-auditores-asesores-sistema-antidelitos-empresa-caso-hidrocarburos-20261116185155.html"
+        },
+        "relatedTelarana": [
+          "f05-hc-recurso-compliance-2026"
+        ],
+        "methodologicalLimits": "Fecha de comunicación periodística; resolución original no consultada."
+      }
     }
   ]
 }
