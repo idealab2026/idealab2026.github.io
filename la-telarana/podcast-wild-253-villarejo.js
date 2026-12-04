@@ -44,12 +44,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 1204,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "primer tramo: trayectoria, contexto policial y testimonios personales; no verificados individualmente todos los relatos"
+        },
+        {
+          "startSec": 1204,
+          "endSec": 2406,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "trayectoria policial, afirmaciones sobre viaje internacional, actividad empresarial y contexto institucional; sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 1200,
-      "coveragePercent": 6.591957811470007,
-      "nextStartSec": 1204,
+      "reviewedSeconds": 2402,
+      "coveragePercent": 13.194902219292462,
+      "nextStartSec": 2406,
       "audioVerified": false,
       "checks": [
         {
@@ -76,6 +82,36 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "El País sitúa la reincorporación en 1994 y otras referencias en 1993; pendiente expediente de personal.",
           "status": "discrepancia_no_resuelta",
           "ref": "https://elpais.com/politica/2019/03/05/actualidad/1551800770_639204.html"
+        },
+        {
+          "statement": "El Consejo de Ministros autorizó la entrega en extradición a Estados Unidos. Corrobora el contexto biográfico de la persona aludida en el relato, no una relación con Villarejo ni un viaje a Somalia.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2008/refc20080606.aspx"
+        },
+        {
+          "statement": "La ficha institucional del Departamento de Justicia documenta el veredicto de culpabilidad de 20/11/2008. No se ha revisado la sentencia íntegra; no corrobora el relato de Villarejo sobre Somalia.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.justice.gov/archives/opa/pr/fact-sheet-prosecuting-and-detaining-terror-suspects-us-criminal-justice-system"
+        },
+        {
+          "statement": "La ley regulaba la Policía Nacional como cuerpo de organización militar no integrado en las Fuerzas Armadas, con aplicación supletoria del ordenamiento militar. La LO 2/1986 estableció el carácter civil del Cuerpo Nacional de Policía. Corrobora contexto normativo, no las afirmaciones sobre decisiones individuales.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-29844"
+        },
+        {
+          "statement": "RTVE describe los encargos privados investigados en Tándem mediante el grupo empresarial. La primera sentencia de julio de 2023 fue anulada en mayo de 2024 y posteriormente se dictó nueva sentencia; no se usa el fallo inicial como situación vigente. No acredita la totalidad de afirmaciones económicas del entrevistado.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20230724/audiencia-nacional-condena-a-villarejo-a-19-anos-carcel-primera-sentencia-del-caso-tandem/2452715.shtml"
+        },
+        {
+          "statement": "El Congreso documenta la interrupción de la investidura el 23 de febrero de 1981 por el intento de golpe. No acredita presencia de Villarejo.",
+          "status": "contexto_verificado_no_atribucion_personal",
+          "ref": "https://www.congreso.es/es/cem/sesiones-de-investidura"
+        },
+        {
+          "statement": "El País informa de la anulación de la primera sentencia de Tándem en mayo de 2024; no tratarla como resolución vigente.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/espana/2024-05-21/la-audiencia-nacional-anula-la-primera-condena-a-villarejo-y-obliga-a-redactar-una-nueva-sentencia.html"
         }
       ],
       "crossSourceTimelineReferences": [
@@ -83,7 +119,10 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       ],
       "timelineEventIds": [
         "study-twp253-boe-ingreso-1972",
-        "study-twp253-lo2-1986"
+        "study-twp253-lo2-1986",
+        "study-twp253-alkassar-extradicion",
+        "study-twp253-alkassar-veredicto",
+        "study-twp253-ley55-1978"
       ],
       "updatedAt": "2026-12-04"
     }
@@ -162,6 +201,33 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "contraste_parcial",
           "source": "https://elpais.com/politica/2019/03/05/actualidad/1551800770_639204.html",
           "text": "La fecha de reincorporación difiere entre referencias periodísticas (1993/1994); no resuelta con documento de personal."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "timeSec": 1355,
+          "text": "Relata un viaje a Somalia con personas que identifica en la entrevista. El viaje y las circunstancias narradas no se han acreditado independientemente; no se crean relaciones personales probadas.",
+          "status": "testimonio_no_verificado"
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "timeSec": 1777,
+          "text": "Afirma haber reinvertido los beneficios empresariales y haber declarado sus ingresos. No se han revisado cuentas ni expedientes fiscales completos; su declaración no acredita dichas afirmaciones.",
+          "status": "declaracion_economica_no_verificada"
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "timeSec": 2133,
+          "text": "Afirma haber estado presente durante el 23-F. La cronología institucional del Congreso acredita el intento de golpe, pero no su presencia personal.",
+          "status": "testimonio_no_verificado"
         }
       ],
       "topic3d": "politica",
@@ -503,6 +569,90 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas."
         }
       ]
+    },
+    {
+      "id": "twp253-alkassar-extradicion",
+      "name": "Acuerdo de extradición de Monzer Al Kassar",
+      "kind": "Documento administrativo",
+      "subtitle": "06/06/2008 · Consejo de Ministros",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2008/refc20080606.aspx",
+      "note": "El Consejo de Ministros autorizó la entrega en extradición a Estados Unidos. Corrobora el contexto biográfico de la persona aludida en el relato, no una relación con Villarejo ni un viaje a Somalia.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 1355,
+          "status": "contraste_independiente",
+          "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2008/refc20080606.aspx",
+          "text": "El Consejo de Ministros autorizó la entrega en extradición a Estados Unidos. Corrobora el contexto biográfico de la persona aludida en el relato, no una relación con Villarejo ni un viaje a Somalia."
+        }
+      ]
+    },
+    {
+      "id": "twp253-alkassar-veredicto",
+      "name": "Veredicto federal sobre Monzer Al Kassar",
+      "kind": "Actuación judicial documentada",
+      "subtitle": "20/11/2008 · Departamento de Justicia de EE. UU.",
+      "source": "https://www.justice.gov/archives/opa/pr/fact-sheet-prosecuting-and-detaining-terror-suspects-us-criminal-justice-system",
+      "note": "La ficha institucional del Departamento de Justicia documenta el veredicto de culpabilidad de 20/11/2008. No se ha revisado la sentencia íntegra; no corrobora el relato de Villarejo sobre Somalia.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 1355,
+          "status": "contraste_independiente",
+          "source": "https://www.justice.gov/archives/opa/pr/fact-sheet-prosecuting-and-detaining-terror-suspects-us-criminal-justice-system",
+          "text": "La ficha institucional del Departamento de Justicia documenta el veredicto de culpabilidad de 20/11/2008. No se ha revisado la sentencia íntegra; no corrobora el relato de Villarejo sobre Somalia."
+        }
+      ]
+    },
+    {
+      "id": "twp253-ley55-1978",
+      "name": "Ley 55/1978 de la Policía",
+      "kind": "Norma",
+      "subtitle": "04/12/1978 · BOE-A-1978-29844",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-29844",
+      "note": "La ley regulaba la Policía Nacional como cuerpo de organización militar no integrado en las Fuerzas Armadas, con aplicación supletoria del ordenamiento militar. La LO 2/1986 estableció el carácter civil del Cuerpo Nacional de Policía. Corrobora contexto normativo, no las afirmaciones sobre decisiones individuales.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 2406,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-29844",
+          "text": "La ley regulaba la Policía Nacional como cuerpo de organización militar no integrado en las Fuerzas Armadas, con aplicación supletoria del ordenamiento militar. La LO 2/1986 estableció el carácter civil del Cuerpo Nacional de Policía. Corrobora contexto normativo, no las afirmaciones sobre decisiones individuales."
+        }
+      ]
+    },
+    {
+      "id": "twp253-cenyt-contexto",
+      "name": "Actividad empresarial de Cenyt en el caso Tándem",
+      "kind": "Contexto judicial",
+      "subtitle": "Primera sentencia de 2023 y anulación en 2024",
+      "source": "https://www.rtve.es/noticias/20230724/audiencia-nacional-condena-a-villarejo-a-19-anos-carcel-primera-sentencia-del-caso-tandem/2452715.shtml",
+      "note": "RTVE describe los encargos privados investigados en Tándem mediante el grupo empresarial. La primera sentencia de julio de 2023 fue anulada en mayo de 2024 y posteriormente se dictó nueva sentencia; no se usa el fallo inicial como situación vigente. No acredita la totalidad de afirmaciones económicas del entrevistado.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · segundo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 1777,
+          "status": "contraste_independiente",
+          "source": "https://www.rtve.es/noticias/20230724/audiencia-nacional-condena-a-villarejo-a-19-anos-carcel-primera-sentencia-del-caso-tandem/2452715.shtml",
+          "text": "RTVE describe los encargos privados investigados en Tándem mediante el grupo empresarial. La primera sentencia de julio de 2023 fue anulada en mayo de 2024 y posteriormente se dictó nueva sentencia; no se usa el fallo inicial como situación vigente. No acredita la totalidad de afirmaciones económicas del entrevistado."
+        }
+      ]
     }
   ],
   "edges": [
@@ -770,6 +920,54 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "documentado",
       "note": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas.",
       "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#primera",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo2-0",
+      "a": "twp253-alkassar-extradicion",
+      "b": "twp253-episodio",
+      "type": "Contexto documental de persona mencionada",
+      "confidence": "documentado",
+      "note": "El Consejo de Ministros autorizó la entrega en extradición a Estados Unidos. Corrobora el contexto biográfico de la persona aludida en el relato, no una relación con Villarejo ni un viaje a Somalia.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2008/refc20080606.aspx",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo2-1",
+      "a": "twp253-alkassar-veredicto",
+      "b": "twp253-alkassar-extradicion",
+      "type": "Actuación judicial posterior a autorización",
+      "confidence": "documentado",
+      "note": "La ficha institucional del Departamento de Justicia documenta el veredicto de culpabilidad de 20/11/2008. No se ha revisado la sentencia íntegra; no corrobora el relato de Villarejo sobre Somalia.",
+      "source": "https://www.justice.gov/archives/opa/pr/fact-sheet-prosecuting-and-detaining-terror-suspects-us-criminal-justice-system",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo2-2",
+      "a": "twp253-ley55-1978",
+      "b": "twp253-lo2-1986",
+      "type": "Antecedente normativo derogado",
+      "confidence": "documentado",
+      "note": "La ley regulaba la Policía Nacional como cuerpo de organización militar no integrado en las Fuerzas Armadas, con aplicación supletoria del ordenamiento militar. La LO 2/1986 estableció el carácter civil del Cuerpo Nacional de Policía. Corrobora contexto normativo, no las afirmaciones sobre decisiones individuales.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-29844",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo2-3",
+      "a": "twp253-cenyt-contexto",
+      "b": "twp253-episodio",
+      "type": "Contraste de actividad empresarial referida",
+      "confidence": "documentado",
+      "note": "RTVE describe los encargos privados investigados en Tándem mediante el grupo empresarial. La primera sentencia de julio de 2023 fue anulada en mayo de 2024 y posteriormente se dictó nueva sentencia; no se usa el fallo inicial como situación vigente. No acredita la totalidad de afirmaciones económicas del entrevistado.",
+      "source": "https://www.rtve.es/noticias/20230724/audiencia-nacional-condena-a-villarejo-a-19-anos-carcel-primera-sentencia-del-caso-tandem/2452715.shtml",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
