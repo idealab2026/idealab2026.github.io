@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -14725,6 +14725,90 @@
           "f05-pu-comparecencias-noviembre-2026"
         ],
         "methodologicalLimits": "Actuación referida por prensa; original judicial no consultado. Declaraciones no equivalen a hechos probados."
+      }
+    },
+    {
+      "id": "study-f05-ae-testigos-24nov-2026",
+      "y": 2026,
+      "t": "Nuevas comparecencias testificales del caso Air Europa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Errejón y Partearroyo comparecieron como testigos; ambos negaron conocer irregularidades. Otros cuatro cargos estaban citados según RTVE el día anterior; no se presume comparecencia efectiva de todos. Lora seguía siendo el único investigado según El País. No se han leído actas judiciales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-24",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "24/11/2026 · El País y EFE",
+          "url": "https://elpais.com/espana/2026-11-24/errejon-y-otros-testigos-niegan-conocer-irregularidades-en-el-rescate-de-air-europa.html"
+        },
+        "relatedTelarana": [
+          "f05-ae-testigos-24nov"
+        ],
+        "methodologicalLimits": "Actuación comunicada por prensa; original judicial no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-joyas-fabricante-2026",
+      "y": 2026,
+      "t": "Comunicación de diligencia para identificar fabricante de joyas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE refiere solicitud judicial a UDEF de identificar el fabricante, con posible colaboración internacional. El informe gemológico sugiere posibles procedencias sin identificar definitivamente origen o fabricante. La versión de regalo personal es declaración de parte; auto y peritaje original no consultados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "03/11/2026 · EFE",
+          "url": "https://efe.com/espana/2026-11-03/juez-pide-saber-quien-fabrico-joyas-incautadas-zapatero/"
+        },
+        "relatedTelarana": [
+          "f05-joyas-fabricante"
+        ],
+        "methodologicalLimits": "Actuación comunicada por prensa; original judicial no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-correos-inadmision-2026",
+      "y": 2026,
+      "t": "Inadmisión inicial de querella por contratación de Correos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La instructora rechazó inicialmente la querella; Fiscalía se opuso al recurso. El 14/10 la Audiencia revocó esa decisión. No se equipara la inadmisión inicial con absolución ni la revocación con condena. Resoluciones originales no leídas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "27/06/2026 · resolución referida por Servimedia",
+          "url": "https://www.servimedia.es/index.php/noticias/una-jueza-cita-como-imputados-contratos-correos-leire-diez-juanma-serrano/1413693855"
+        },
+        "relatedTelarana": [
+          "f05-correos-inadmision-junio"
+        ],
+        "methodologicalLimits": "Actuación comunicada por prensa; original judicial no consultado. No acredita culpabilidad."
       }
     }
   ]
