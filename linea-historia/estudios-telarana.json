@@ -15824,6 +15824,90 @@
         ],
         "methodologicalLimits": "Contexto documental; no acredita el conjunto del relato del entrevistado."
       }
+    },
+    {
+      "id": "study-twp253-rtve-1981",
+      "y": 1981,
+      "t": "Entrevista sindical de Villarejo en Esta noche",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La ficha de RTVE identifica a Villarejo como dirigente del Sindicato Profesional de Policía y documenta su entrevista. La denominación exacta del cargo difiere en prensa contemporánea.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1981-07-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1981-07-02 · Archivo audiovisual",
+          "url": "https://www.rtve.es/play/videos/esta-noche/esta-noche-02-07-1981/3534507/"
+        },
+        "relatedTelarana": [
+          "twp253-rtve-1981"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-marey-sentencia-1998",
+      "y": 1998,
+      "t": "Sentencia del Tribunal Supremo en el caso Marey",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El auto del Tribunal Constitucional documenta la condena de Julián Sancristóbal por sentencia de 27/07/1998. Las resoluciones de amparo de Vera y Barrionuevo corroboran las condenas por el secuestro de Marey y la malversación. No acredita participación o reclutamiento de Villarejo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1998-07-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1998-07-27 · Actuación judicial documentada",
+          "url": "https://hj.tribunalconstitucional.es/gu/Resolucion/Show/17885"
+        },
+        "relatedTelarana": [
+          "twp253-marey-sentencia-1998"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-frus-memo-1973",
+      "y": 1973,
+      "t": "Memorando de Kissinger a Nixon sobre la muerte de Carrero Blanco",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1973-12-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1973-12-21 · Documento diplomático",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196"
+        },
+        "relatedTelarana": [
+          "twp253-frus-memo-1973"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
     }
   ]
 }
