@@ -14950,6 +14950,175 @@
         ],
         "methodologicalLimits": "Fecha de comunicación periodística; resolución original no consultada."
       }
+    },
+    {
+      "id": "study-f05-koldo-auto-4feb-2025",
+      "y": 2025,
+      "t": "Auto del Supremo sobre diligencias y citaciones",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Causa especial 20775/2020. Antecedentes distinguen el procedimiento 65/2023 y competencia del Supremo respecto del aforado; ordena diligencias y citaciones testificales. Texto y capturas de páginas 1, 2 y 6 consultados, copia no autenticada. Ser testigo en el Supremo no excluye investigación en otro órgano.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-02-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "04/02/2025 · copia publicada por Newtral",
+          "url": "https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf"
+        },
+        "relatedTelarana": [
+          "f05-koldo-auto-4feb-2025"
+        ],
+        "methodologicalLimits": "Copia de auto no autenticada; texto y capturas de páginas 1, 2 y 6 consultados."
+      }
+    },
+    {
+      "id": "study-f05-koldo-prorroga-an-2026",
+      "y": 2026,
+      "t": "Comunicación de prórroga de instrucción ante la Audiencia Nacional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE refiere auto de prórroga hasta 08/03/2027 por diligencias pendientes, en particular análisis de evidencias digitales. Fecha límite comunicada, no previsión de sentencia.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-08-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "05/08/2026 · EFE",
+          "url": "https://efe.com/espana/2026-08-05/analisis-moviles-caso-koldo-extension-instruccion-marzo-2027/"
+        },
+        "relatedTelarana": [
+          "f05-koldo-prorroga-2026"
+        ],
+        "methodologicalLimits": "Fecha de actuación o publicación periodística, original judicial no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-koldo-peticiones-fiscales-2026",
+      "y": 2026,
+      "t": "Comunicación de peticiones fiscales de procesamiento y sobreseimiento en rama residual",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Fiscalía solicita el archivo para doce investigados en una rama residual de mascarillas. Es petición, no resolución judicial firme. No se extiende a otras piezas. Fiscalía propone avanzar a juicio respecto de trece personas por diferentes hechos. La petición no equivale a auto de apertura de juicio ni condena. No se ha consultado escrito original.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "06/11/2026 · El País y Cadena SER",
+          "url": "https://elpais.com/espana/2026-11-06/la-fiscalia-pide-sentar-en-el-banquillo-a-koldo-aldama-y-a-la-expresidenta-de-adif-pardo-de-vera-en-otra-rama-del-caso-koldo.html"
+        },
+        "relatedTelarana": [
+          "f05-koldo-fiscal-archivo-2026",
+          "f05-koldo-fiscal-procesamiento-2026"
+        ],
+        "methodologicalLimits": "Fecha de actuación o publicación periodística, original judicial no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-hc-detenciones-diciembre-2024",
+      "y": 2024,
+      "t": "Detenciones en investigación de hidrocarburos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE documenta cuatro detenciones y posterior puesta en libertad; no se presume el estado procesal posterior ni responsabilidad. Citaciones de enero de 2025 confirmadas por Europa Press.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-12-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "16–17/12/2024 · EFE",
+          "url": "https://efe.com/espana/2024-12-16/detencion-mujer-90-000-euros-sede-psoe-caso-hidrocarburos/"
+        },
+        "relatedTelarana": [
+          "f05-hc-detenciones-diciembre-2024"
+        ],
+        "methodologicalLimits": "Fecha de actuación o publicación periodística, original judicial no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-hc-libertad-diciembre-2024",
+      "y": 2024,
+      "t": "Puesta en libertad de los cuatro detenidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE documenta cuatro detenciones y posterior puesta en libertad; no se presume el estado procesal posterior ni responsabilidad. Citaciones de enero de 2025 confirmadas por Europa Press.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-12-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "16–17/12/2024 · EFE",
+          "url": "https://efe.com/espana/2024-12-17/caso-hidrocarburos-mujer-dijo-llevar-90-000-euros-al-psoe/"
+        },
+        "relatedTelarana": [
+          "f05-hc-detenciones-diciembre-2024"
+        ],
+        "methodologicalLimits": "Fecha de actuación o publicación periodística, original judicial no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-hc-citaciones-enero-2025",
+      "y": 2025,
+      "t": "Comunicación de citaciones para marzo y abril en hidrocarburos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Providencia referida por prensa programa declaraciones de dieciséis personas físicas y Villafuel. Citación no prueba comparecencia efectiva ni culpabilidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-01-23",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "23/01/2025 · Europa Press / Heraldo",
+          "url": "https://www.heraldo.es/noticias/nacional/2025/01/23/el-juez-del-caso-hidrocarburos-cita-a-un-socio-de-de-aldama-y-a-la-mujer-que-presuntamente-llevo-dinero-a-ferraz-1794341.amp.html"
+        },
+        "relatedTelarana": [
+          "f05-hc-citacion-enero-2025"
+        ],
+        "methodologicalLimits": "Fecha de actuación o publicación periodística, original judicial no consultado. No acredita culpabilidad."
+      }
     }
   ]
 }
