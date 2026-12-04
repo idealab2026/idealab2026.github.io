@@ -15343,6 +15343,118 @@
         ],
         "methodologicalLimits": "Fecha de publicación; recurso original no consultado y resultado no verificado."
       }
+    },
+    {
+      "id": "study-f05-fasee-rdl25-2020",
+      "y": 2020,
+      "t": "Creación legal del FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El artículo 2 crea el fondo y establece una dotación inicial de 10.000 millones de euros. La dotación presupuestaria no es importe concedido, desembolsado o perdido.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-07-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "03/07/2020 · BOE-A-2020-7311",
+          "url": "https://www.boe.es/eli/es/rdl/2020/07/03/25"
+        },
+        "relatedTelarana": [
+          "f05-fasee-rdl25-2020"
+        ],
+        "methodologicalLimits": "Texto oficial consultado; no establece responsabilidad penal individual."
+      }
+    },
+    {
+      "id": "study-f05-fasee-orden679-2020",
+      "y": 2020,
+      "t": "Acuerdo sobre el funcionamiento del FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El acuerdo atribuye a SEPI análisis y valoración, al Consejo Gestor la resolución y al Consejo de Ministros la autorización de operaciones. Regula elegibilidad, financiación, reembolso y restricciones de gobernanza. El reparto de funciones no acredita responsabilidad individual.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-07-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "21/07/2020 · acuerdo del Consejo de Ministros",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2020-8450"
+        },
+        "relatedTelarana": [
+          "f05-fasee-orden679-2020"
+        ],
+        "methodologicalLimits": "Texto oficial consultado; no establece responsabilidad penal individual."
+      }
+    },
+    {
+      "id": "study-f05-fasee-delegacion-2020",
+      "y": 2020,
+      "t": "Delegación de competencias para la gestión del FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La resolución delega en la presidencia de SEPI la contabilidad específica, recaudación voluntaria, actuaciones preparatorias e instrucción, y ejercicio de determinados derechos societarios. No delega de forma general la aprobación final de las ayudas. La delegación es revocable.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-08-07",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "07/08/2020 · BOE-A-2020-9534",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-9534"
+        },
+        "relatedTelarana": [
+          "f05-fasee-delegacion-2020"
+        ],
+        "methodologicalLimits": "Texto oficial consultado; no establece responsabilidad penal individual."
+      }
+    },
+    {
+      "id": "study-f05-fasee-comision-mixta-2025",
+      "y": 2025,
+      "t": "Resolución parlamentaria sobre control del FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La Comisión Mixta insta al Gobierno a revisar expedientes, publicar informes de viabilidad y reforzar los controles. Formula peticiones de rendición de cuentas, incluidas las diferencias de plazo de Air Europa. La resolución parlamentaria no es un fallo judicial ni convierte alegaciones en hechos probados.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-06-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "10/06/2025 · BOE-A-2025-16921",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-16921&lang=es"
+        },
+        "relatedTelarana": [
+          "f05-fasee-comision-mixta-2025"
+        ],
+        "methodologicalLimits": "Texto oficial consultado; no establece responsabilidad penal individual."
+      }
     }
   ]
 }
