@@ -15486,6 +15486,202 @@
         ],
         "methodologicalLimits": "Texto indexado del informe, lectura parcial; capturas y descarga directa redirigidas al buscador. No constituye revisión judicial."
       }
+    },
+    {
+      "id": "study-f05-tr-cnmv-deuda-2026",
+      "y": 2026,
+      "t": "Cierre contable semestral de Tubos Reunidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "30/06/2026 · notas 13 y 19",
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24"
+        },
+        "relatedTelarana": [
+          "f05-tr-cnmv-deuda-2026"
+        ],
+        "methodologicalLimits": "Documento del emisor o registro regulatorio; no acredita responsabilidad penal ni recuperación final."
+      }
+    },
+    {
+      "id": "study-f05-tr-fasee-impago-2026",
+      "y": 2026,
+      "t": "Vencimiento no atendido del préstamo FASEE",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La sociedad informa de que no atendió principal e intereses del vencimiento por su situación concursal. Hipotecas por 79,6 M€ y otras garantías contractuales no equivalen a recuperación asegurada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "18/06/2026 · nota 13.b",
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=27"
+        },
+        "relatedTelarana": [
+          "f05-tr-fasee-impago-2026"
+        ],
+        "methodologicalLimits": "Documento del emisor o registro regulatorio; no acredita responsabilidad penal ni recuperación final."
+      }
+    },
+    {
+      "id": "study-f05-tr-concurso-2026",
+      "y": 2026,
+      "t": "Comunicación del concurso de Tubos Reunidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La sociedad comunica la declaración de concurso voluntario de la matriz. Solicitud comunicada el 04/05. No confundir concurso de la matriz con el de sus filiales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-19",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "19/06/2026 · CNMV registro 3257",
+          "url": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555"
+        },
+        "relatedTelarana": [
+          "f05-tr-concurso-2026"
+        ],
+        "methodologicalLimits": "Documento del emisor o registro regulatorio; no acredita responsabilidad penal ni recuperación final."
+      }
+    },
+    {
+      "id": "study-f05-tr-liquidacion-2026",
+      "y": 2026,
+      "t": "Comunicación de apertura de liquidación",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La sociedad comunica notificación de auto del procedimiento 296/2026 en Vitoria-Gasteiz: apertura de liquidación, disolución y sustitución de administradores. No se ha consultado el auto original.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "26/10/2026 · CNMV registro 3370",
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B12bfea8a-b8a5-4290-a22a-522e4d38ee45%7D"
+        },
+        "relatedTelarana": [
+          "f05-tr-liquidacion-2026"
+        ],
+        "methodologicalLimits": "Documento del emisor o registro regulatorio; no acredita responsabilidad penal ni recuperación final."
+      }
+    },
+    {
+      "id": "study-f05-tr-exclusion-2026",
+      "y": 2026,
+      "t": "CNMV acuerda la exclusión de negociación",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "06/11/2026 · CNMV registro 3412",
+          "url": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555"
+        },
+        "relatedTelarana": [
+          "f05-tr-exclusion-2026"
+        ],
+        "methodologicalLimits": "Documento del emisor o registro regulatorio; no acredita responsabilidad penal ni recuperación final."
+      }
+    },
+    {
+      "id": "study-f05-tr-actuaciones-judiciales-2026",
+      "y": 2026,
+      "t": "Registro y notificaciones judiciales comunicados por Tubos Reunidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El emisor comunica un registro policial y la notificación de condición de investigados a dos directivos ya auditados. No se han leído autos originales ni se acredita culpabilidad. La valoración del emisor sobre ausencia de provisión no es resolución judicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "04/06/2026 · nota 19.2",
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=33"
+        },
+        "relatedTelarana": [
+          "f05-tr-actuaciones-judiciales-2026"
+        ],
+        "methodologicalLimits": "Documento del emisor o registro regulatorio; no acredita responsabilidad penal ni recuperación final."
+      }
+    },
+    {
+      "id": "study-f05-pu-concurso-aplazado-2026",
+      "y": 2026,
+      "t": "Plus Ultra aplaza la solicitud de concurso",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "04/12/2026 · fuentes sindicales",
+          "url": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html"
+        },
+        "relatedTelarana": [
+          "f05-pu-concurso-aplazado-2026"
+        ],
+        "methodologicalLimits": "Comunicación periodística; no declaración judicial."
+      }
     }
   ]
 }
