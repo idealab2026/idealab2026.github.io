@@ -15119,6 +15119,146 @@
         ],
         "methodologicalLimits": "Fecha de actuación o publicación periodística, original judicial no consultado. No acredita culpabilidad."
       }
+    },
+    {
+      "id": "study-f05-leire-fge-respuesta-2026",
+      "y": 2026,
+      "t": "Comunicación de la respuesta de Fiscalía sobre reuniones de 2025",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE recoge la respuesta remitida al instructor: dos reuniones en fecha no determinada de finales de marzo o principios de abril de 2025, sin actuación posterior según Fiscalía. El informe original no está disponible en este lote; no se presume intervención delictiva.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "10/06/2026 · RTVE",
+          "url": "https://www.rtve.es/noticias/20260610/fiscalia-general-reconoce-dos-reuniones-leire-diez-teijelo/17109423.shtml"
+        },
+        "relatedTelarana": [
+          "f05-leire-fge-reuniones-2026"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-guardia-civil-2026",
+      "y": 2026,
+      "t": "Comunicación de ampliación de investigación al exdirector de Guardia Civil",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "EFE refiere que el instructor otorgó la condición de investigado a Leonardo Marcos después de incorporar a Mercedes González y Manuel Llamas. No se ha leído resolución original ni localizado fallo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-07-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "29/07/2026 · EFE",
+          "url": "https://efe.com/espana/2026-07-29/caso-leire-diez-colaborador-guardia-civil/"
+        },
+        "relatedTelarana": [
+          "f05-leire-guardia-civil-2026"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-leire-gerencia-declaracion-2026",
+      "y": 2026,
+      "t": "Declaración de la gerente del PSOE en la investigación",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "La investigada atribuyó los encargos de contratos a la Secretaría de Organización y negó conocer a Leire Díez. Es su versión recogida por prensa, no prueba de licitud o ilicitud de los contratos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "09/09/2026 · EFE y RTVE",
+          "url": "https://efe.com/espana/2026-09-09/gerente-psoe-audiencia-nacional-pagos-leire-diez/"
+        },
+        "relatedTelarana": [
+          "f05-leire-gerencia-declaracion-2026"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-pu-citacion-febrero-2027",
+      "y": 2026,
+      "t": "Comunicación de citaciones para febrero de 2027 en Plus Ultra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "El instructor ha citado para el 26/02/2027 a Rodríguez Zapatero por dos líneas de investigación y a Gertrudis Alcázar en la pieza principal. Se registra la comunicación, no una comparecencia celebrada; auto original no consultado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-12-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "02/12/2026 · Cadena SER",
+          "url": "https://cadenaser.com/nacional/2026/12/02/el-juez-del-caso-plus-ultra-cita-a-zapatero-a-declarar-como-investigado-por-las-joyas-de-su-despacho-y-pagos-a-una-empresa-de-peru-cadena-ser/"
+        },
+        "relatedTelarana": [
+          "f05-pu-citacion-febrero-2027"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; original no consultado. No acredita culpabilidad."
+      }
+    },
+    {
+      "id": "study-f05-obras-cautelares-julio-2025",
+      "y": 2025,
+      "t": "Comunicación de medidas cautelares personales en obra pública",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
+      "d": "RTVE refiere retirada de pasaporte y prohibición de salir de España a Isabel Pardo de Vera y Javier Herrero. No se verifica vigencia actual ni responsabilidad penal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-07-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 5,
+        "sourceType": "web_page",
+        "sourceTitle": "Mapa de la corrupción del PSOE",
+        "sourceUrl": "https://latramapsoe.es/",
+        "confirmedBy": {
+          "label": "21/07/2025 · RTVE",
+          "url": "https://www.rtve.es/noticias/20250721/isabel-pardo-vera-javier-herrero-declaran-este-lunes-como-investigados-audiencia-nacional-por-caso-koldo/16670045.shtml"
+        },
+        "relatedTelarana": [
+          "f05-obras-cautelares-julio-2025"
+        ],
+        "methodologicalLimits": "Fecha de actuación o comunicación periodística; original no consultado. No acredita culpabilidad."
+      }
     }
   ]
 }
