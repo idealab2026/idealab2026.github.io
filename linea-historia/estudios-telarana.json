@@ -15682,6 +15682,64 @@
         ],
         "methodologicalLimits": "Comunicación periodística; no declaración judicial."
       }
+    },
+    {
+      "id": "study-twp253-boe-ingreso-1972",
+      "y": 1972,
+      "t": "Publicación de la lista de aprobados de Policía que incluye a Villarejo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La resolución de la Dirección General de Seguridad incluye a José Manuel Villarejo Pérez entre los opositores aprobados. Se verifica la inclusión en la lista, no la fecha de toma de posesión ni los destinos posteriores.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1972-08-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "BOE 200 · 21/08/1972 · p. 15385",
+          "url": "https://www.boe.es/boe/dias/1972/08/21/pdfs/A15383-15388.pdf#page=3"
+        },
+        "relatedTelarana": [
+          "twp253-boe-ingreso-1972",
+          "twp253-villarejo"
+        ],
+        "methodologicalLimits": "Documento oficial; no acredita el conjunto del relato autobiográfico."
+      }
+    },
+    {
+      "id": "study-twp253-lo2-1986",
+      "y": 1986,
+      "t": "Aprobación de la ley de integración de los cuerpos policiales",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La disposición transitoria primera establece la integración de los cuerpos Superior de Policía y Policía Nacional en el Cuerpo Nacional de Policía. Corrobora el contexto institucional relatado, no sus juicios sobre intenciones políticas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1986-03-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "13/03/1986 · BOE-A-1986-6859",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#primera"
+        },
+        "relatedTelarana": [
+          "twp253-lo2-1986",
+          "twp253-villarejo"
+        ],
+        "methodologicalLimits": "Documento oficial; no acredita el conjunto del relato autobiográfico."
+      }
     }
   ]
 }
