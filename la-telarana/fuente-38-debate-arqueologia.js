@@ -5,11 +5,63 @@ window.IDEA_TELARANA_F38_REVIEW = {
     "sourceOrder": 38,
     "title": "F38 · Debate de arqueología, pirámides y Atlántida",
     "url": "https://www.youtube.com/watch?v=aiN_M5fykfg",
-    "reviewStage": "sexta_revision_gobekli_datacion_habitacion_enterramientos_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Debate con cuatro invitados y varias voces; la transcripción automática tiene 201.881 caracteres y no contiene diarización ni minutajes fiables. Las posturas se registran como argumentos debatidos, no se adjudican a una persona cuando no hay cotejo de audio. Los documentos externos acreditan hechos concretos, no toda la discusión. 16-11-2026: contraste posterior de huellas de White Sands (Science 2023 y Science Advances 2026, 23.500–21.700 años), lectura original de Timeo 23e–25d y retractación Remote Sensing 2026 del estudio SAR de Jufu de Biondi/Malanga. Se distingue de la alegación distinta sobre Kefrén (2025), sin validación independiente. Ninguna nota implica verificación de voz o minuto del vídeo. 16-11-2026: nueva auditoría de Monte Verde: Science marzo 2026 (datación cuestionada) y PaleoAmerica agosto 2026 (réplica que sostiene c.14.500 años); Doñana y posible localización de Tartessos en estudios CSIC 2005–2015 y Frontiers 2024, sin evidencia de Atlántida; YDIH separada del Younger Dryas climático y contrastada con Holliday et al. 2023. Ningún nuevo minutaje ni diarización. 17-11-2026: revisión de fragmentos literales sobre la supuesta visibilidad exclusivamente aérea de Nazca y cráneos alargados; PNAS 2024 distingue 303 hallazgos confirmados en campo mediante IA de candidatos informáticos, y la investigación Paracas de Gómez-Mejía et al. (2022) documenta 159 cráneos humanos y modificación intencional en 98 %. Fuentes externas no atribuidas a los invitados. Sin voces ni minutos cotejados. 17-11-2026: auditoría de offsets contra TXT original, 16 referencias que eran aproximadas se han corregido a posiciones literales exactas (carácter y término verificados); no se han generado minutajes ni identidades de voz. 17-11-2026: contraste del pasaje Pumapunku/Sascoamán: el primero es Tiwanaku preincaico, el segundo es Saqsaywaman, gran conjunto inca sobre una zona con antecedentes, y no deben homogeneizarse. Estudio de reconstrucción Vranich et al., Heritage Science 2018; estudio cronológico PLOS ONE 2023; Saqsaywaman Ministerio Cultura Perú y Heritage Science 2026. Tassili: lecturas de escafandra no verificadas; UNESCO documenta notoriedad del conjunto desde 1933 y Met advierte cronologías estilísticas regionales inciertas. Audio y voces sin cotejo. 17-11-2026: contraste de pasajes textuales «Gobegli Tepe» y «cazadores recolectores» con UNESCO (9600–8200 a. C.), DAI (radiocarbono/estratigrafía, evidencias de uso doméstico y asentamiento) y publicación PLOS ONE Gresky/Clare septiembre 2026 (dos enterramientos intactos PPNB). El estudio de 2026 es contraste externo posterior, no afirmación del podcast. No hay verificación de voces ni minutajes."
+    "methodologicalNote": "Debate con cuatro invitados y varias voces; la transcripción automática tiene 201.881 caracteres y no contiene diarización ni minutajes fiables. Las posturas se registran como argumentos debatidos, no se adjudican a una persona cuando no hay cotejo de audio. Los documentos externos acreditan hechos concretos, no toda la discusión. 16-11-2026: contraste posterior de huellas de White Sands (Science 2023 y Science Advances 2026, 23.500–21.700 años), lectura original de Timeo 23e–25d y retractación Remote Sensing 2026 del estudio SAR de Jufu de Biondi/Malanga. Se distingue de la alegación distinta sobre Kefrén (2025), sin validación independiente. Ninguna nota implica verificación de voz o minuto del vídeo. 16-11-2026: nueva auditoría de Monte Verde: Science marzo 2026 (datación cuestionada) y PaleoAmerica agosto 2026 (réplica que sostiene c.14.500 años); Doñana y posible localización de Tartessos en estudios CSIC 2005–2015 y Frontiers 2024, sin evidencia de Atlántida; YDIH separada del Younger Dryas climático y contrastada con Holliday et al. 2023. Ningún nuevo minutaje ni diarización. 17-11-2026: revisión de fragmentos literales sobre la supuesta visibilidad exclusivamente aérea de Nazca y cráneos alargados; PNAS 2024 distingue 303 hallazgos confirmados en campo mediante IA de candidatos informáticos, y la investigación Paracas de Gómez-Mejía et al. (2022) documenta 159 cráneos humanos y modificación intencional en 98 %. Fuentes externas no atribuidas a los invitados. Sin voces ni minutos cotejados. 17-11-2026: auditoría de offsets contra TXT original, 16 referencias que eran aproximadas se han corregido a posiciones literales exactas (carácter y término verificados); no se han generado minutajes ni identidades de voz. 17-11-2026: contraste del pasaje Pumapunku/Sascoamán: el primero es Tiwanaku preincaico, el segundo es Saqsaywaman, gran conjunto inca sobre una zona con antecedentes, y no deben homogeneizarse. Estudio de reconstrucción Vranich et al., Heritage Science 2018; estudio cronológico PLOS ONE 2023; Saqsaywaman Ministerio Cultura Perú y Heritage Science 2026. Tassili: lecturas de escafandra no verificadas; UNESCO documenta notoriedad del conjunto desde 1933 y Met advierte cronologías estilísticas regionales inciertas. Audio y voces sin cotejo. 17-11-2026: contraste de pasajes textuales «Gobegli Tepe» y «cazadores recolectores» con UNESCO (9600–8200 a. C.), DAI (radiocarbono/estratigrafía, evidencias de uso doméstico y asentamiento) y publicación PLOS ONE Gresky/Clare septiembre 2026 (dos enterramientos intactos PPNB). El estudio de 2026 es contraste externo posterior, no afirmación del podcast. No hay verificación de voces ni minutajes.",
+    "canonicalDriveReview": {
+      "sha256": "d6b60e2f15dccc66d03ce367e531533a89264dec575ca585b95260dc351e5708",
+      "unit": "characters",
+      "totalUnits": 201884,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24000,
+          "sha256": "4e067edf0284ad534ccaf361a404c2083c990d3cd586deab107334a6ecdb9fd5"
+        },
+        {
+          "start": 24000,
+          "end": 48000,
+          "sha256": "b1faf1069c50871809d15db960512eae91e6985403dee9e31dcaecd42b71c84f"
+        },
+        {
+          "start": 48000,
+          "end": 72000,
+          "sha256": "b256f90dd083763e8def6c232d7131d2fee2cf6228ca389c353170b214d8ae66"
+        },
+        {
+          "start": 72000,
+          "end": 96000,
+          "sha256": "9cea521622694232f96c9cadf5e86fec8240aaa901911e384a1711fcc817ca82"
+        },
+        {
+          "start": 96000,
+          "end": 120000,
+          "sha256": "2c75b0dae55282649fc74c601f76b5cd9abd61080474ad939b2b2b41c0e0c433"
+        },
+        {
+          "start": 120000,
+          "end": 144000,
+          "sha256": "d9f9086cb5cfc0a93f29835b585a682d30652b4016fb43d24f713e32d28f4d64"
+        },
+        {
+          "start": 144000,
+          "end": 168000,
+          "sha256": "226f7572c1404878fca1e173cd5e59a34a94f9b37909ac56394f81958e2390b0"
+        },
+        {
+          "start": 168000,
+          "end": 192000,
+          "sha256": "4d14b61f8cb0f901ac46640009cdd127c31ed44bc9878bdc2af4b73d8aca152e"
+        },
+        {
+          "start": 192000,
+          "end": 201884,
+          "sha256": "14d3845b055a75f0ac64c162009c9fe7fb578ed191917a5d552ec6c2d2d11f86"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +73,52 @@ window.IDEA_TELARANA_F38_REVIEW = {
       "source": "https://www.youtube.com/watch?v=aiN_M5fykfg",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f38-debate-arqueologia",
+          "title": "F38 · Alineación solsticial de Stonehenge",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/",
+          "status": "verificacion-externa",
+          "text": "English Heritage describe el eje principal en términos de fenómenos observables. En el solsticio estival el sol sale al noreste cerca de la Heel Stone, y en el invernal se pone al suroeste alineado con los trilitos más altos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f38-debate-arqueologia",
+          "title": "F38 · Hipótesis y revisión de transitorios en placas de Palomar",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1017/pasa.2026.10230",
+          "status": "verificacion-externa",
+          "text": "Bruehl y Villarroel examinaron posibles asociaciones estadísticas en placas digitalizadas de Palomar. El reanálisis de Watters y colaboradores examina fuentes ya catalogadas, posibles artefactos de las placas y la diferencia entre el periodo total y los días con observaciones. La clasificación física de los candidatos sigue siendo un problema de medición.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f38-debate-arqueologia",
+          "title": "F38 · Reconstrucción del antiguo brazo Ahramat del Nilo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1038/s43247-024-01379-7",
+          "status": "verificacion-externa",
+          "text": "Ghoneim y colaboradores combinaron imágenes de radar, geofísica y sondeos de sedimento para identificar un antiguo brazo del Nilo junto a varios complejos piramidales. La relación espacial con calzadas y templos del valle apoya su posible papel en el transporte.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f38-debate-arqueologia",
+          "title": "F38 · Reconocimiento de las pinturas de Altamira",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.cultura.gob.es/mnaltamira/cueva-altamira/descubrimiento.html",
+          "status": "verificacion-externa",
+          "text": "El Museo Nacional de Altamira registra la publicación de Sanz de Sautuola en 1880 y el reconocimiento posterior, tras hallazgos de arte paleolítico en otras cuevas. Émile Cartailhac publicó en 1902 el texto de rectificación que se menciona en el debate.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f30-jordi-wild",
