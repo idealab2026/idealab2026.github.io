@@ -2392,7 +2392,7 @@
       "sourceNodesDocumented": 13,
       "sourceRelationsDocumented": 12,
       "verifiedIndependentChecks": 1,
-      "qualityNotes": "Segunda lectura de transcripción NotebookLM: 32 personas contextualizadas con biografía y resumen expresamente atribuido a la fuente. Las menciones solo enlazan persona↔episodio; no validación audiovisual ni cotejo visual de retratos. La revisión exhaustiva de todas las afirmaciones permanece abierta.\nCapa de fichas personales completada: 33 declaraciones con tema, declarante, condición probatoria y texto atribuido. 25 anclas literales confirmadas en documento ASR institucional. 8 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones.",
+      "qualityNotes": "Segunda lectura de transcripción NotebookLM: 32 personas contextualizadas con biografía y resumen expresamente atribuido a la fuente. Las menciones solo enlazan persona↔episodio; no validación audiovisual ni cotejo visual de retratos. La revisión exhaustiva de todas las afirmaciones permanece abierta.\nCapa de fichas personales completada: 33 declaraciones con tema, declarante, condición probatoria y texto atribuido. 25 anclas literales confirmadas en documento ASR institucional. 8 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones.\n05/12/2026: lectura de los 3972 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "timelineVerifiedEventsCommitted": 1,
       "personsProfiled": 32,
       "sourceAttributedSummaries": 32,
@@ -2411,6 +2411,218 @@
         "documentaryClaimsVerifiedIndependently": false,
         "date": "2026-11-10",
         "notes": "Capa de fichas personales completada: 33 declaraciones con tema, declarante, condición probatoria y texto atribuido. 25 anclas literales confirmadas en documento ASR institucional. 8 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones."
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "c472b5d2e4dadd1df6bc2eaec23b8995bcbc5709221bbc18b8f980ea4de6b4bd",
+        "unit": "caption_segments",
+        "totalUnits": 3972,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 320,
+            "sha256": "75c9eaad01b3116bb8ae6417dc3c927c163dc8df68e0fa2dc026651ebd9931be",
+            "startSec": 0,
+            "endSec": 812,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Prólogo y arranque: el entrevistado presenta sus declaraciones como parte de su defensa. Relata supuestos flujos financieros y un supuesto encargo de inteligencia sin documentación primaria en este tramo. Se conservan las notas preexistentes sobre primarias, magistratura y financiación como contexto; se excluyen detalles íntimos y acusaciones a terceros."
+          },
+          {
+            "start": 320,
+            "end": 640,
+            "sha256": "cbc9ee4092e63ad1323dd46398f9ee019462d8740bfbe98ab92659642136b478",
+            "startSec": 810,
+            "endSec": 1608,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se leen la pausa promocional, el relato sobre informes y coincidencia con Carvajal en prisión, las atribuciones a servicios de inteligencia y referencias a un supuesto archivo y encargos. Se distinguen conversaciones recordadas, interpretaciones y posibles actuaciones documentables; ningún dato del relato acredita por sí solo financiación, sobornos ni operaciones."
+          },
+          {
+            "start": 640,
+            "end": 960,
+            "sha256": "3ee58b68294f7c9beea686244d3bb590e0f8cd8771cd09243013af9a97f2a311",
+            "startSec": 1605,
+            "endSec": 2413,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El entrevistado entrelaza la circulación de un supuesto informe de 2014, recortes en medios y su interpretación de un accidente ferroviario con opiniones políticas. Se registra la mención del accidente como tema del episodio, sin atribuir responsabilidades a partir de esa especulación. Publicidad y reflexiones sobre prisión incluidos."
+          },
+          {
+            "start": 960,
+            "end": 1280,
+            "sha256": "0a257dc5fa65c370612c182097643076c6b835ae2e6e354a7d9010c4ff552f00",
+            "startSec": 2411,
+            "endSec": 3209,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se diferencian el relato personal sobre trato penitenciario y detención, las conjeturas sobre archivos, cuentas y procesos, y el inicio de su versión sobre una declaración en la causa de la tarjeta digital. No se asignan órdenes ni conductas personales sin expedientes o resoluciones."
+          },
+          {
+            "start": 1280,
+            "end": 1600,
+            "sha256": "fb031f97fa866eb237eb37095a5fcb8bdb5f2b181e6b33b7f5c442a8f03328de",
+            "startSec": 3207,
+            "endSec": 4027,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Continuación de la versión de parte sobre circulación de datos, actuación fiscal y judicial, sus empresas y las distintas piezas de Tándem y Kitchen. Se separan hechos procesales de hipótesis y se excluyen datos íntimos. La transcripción registra una pausa publicitaria."
+          },
+          {
+            "start": 1600,
+            "end": 1920,
+            "sha256": "0725bce57b4eb35c4f1b62c87b9d9fae1c39bbce64925e423a0e567923879d60",
+            "startSec": 4025,
+            "endSec": 4842,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El entrevistado plantea una hipotética investigación parlamentaria y ofrece su interpretación del ascenso político y su trayectoria profesional. Los comentarios sobre identidad, salud y vida privada son inferencias no verificadas y quedan fuera del grafo. No se resuelven iniciales como identificaciones."
+          },
+          {
+            "start": 1920,
+            "end": 2240,
+            "sha256": "dbbd9de7a8bf2b45ce71b6ef5bce80937dcb1c9158f0f7f2bc3952b0d777da01",
+            "startSec": 4840,
+            "endSec": 5634,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Revisadas las afirmaciones sobre vigilancia, grabaciones, inteligencia y Pegasus. La investigación judicial del programa, que requiere fuentes propias, no corroboraría por sí sola la autoría ni el contenido que se le atribuye. Ante afirmaciones no corroboradas, no se incorporan relaciones de espionaje, coerción ni actividad económica."
+          },
+          {
+            "start": 2240,
+            "end": 2560,
+            "sha256": "fe63d4e9b6c5a7aa59ebf2f0c5252090fbcbbd72a11b802e9e19dcbc48e7ade8",
+            "startSec": 5630,
+            "endSec": 6403,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se leen las versiones de la defensa relativas a dos procedimientos de naturaleza distinta, el supuesto origen de otras piezas y una absolución tratada en auditorías previas. Preservada la diferencia entre resolución de una pieza y sentido de un segundo procedimiento. Sin detalles personales ni acusaciones de autoría."
+          },
+          {
+            "start": 2560,
+            "end": 2880,
+            "sha256": "916779b38b01c722704d639ee8069ad87b51d96a58195a7f1cb553294af8e8b3",
+            "startSec": 6400,
+            "endSec": 7202,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se distinguen reflexiones del entrevistado, versiones sobre contactos y salida de Carvajal de Venezuela y conjeturas sobre actuaciones en Estados Unidos. Los datos judiciales fechados requieren comprobación propia; se excluyen patrimonio y vida privada presentados sin evidencia verificable."
+          },
+          {
+            "start": 2880,
+            "end": 3200,
+            "sha256": "1d7c19595bc58c10d062f246228fd354ed652c974ec289450994a9331a10e134",
+            "startSec": 7199,
+            "endSec": 8017,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo combina la interpretación sobre Venezuela y Cuba, recuerdos de inteligencia vinculados a los años de la Transición, comparaciones militares y una predicción sobre María Corina Machado. No se convierten pronósticos, opiniones o bravatas en hechos. Se excluyen detalles operativos especulativos."
+          },
+          {
+            "start": 3200,
+            "end": 3520,
+            "sha256": "03f1c372ebe073c0692e1aea6ccf0dd16a14523e00f29938730d7cbd126b2ffa",
+            "startSec": 8015,
+            "endSec": 8820,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Relatos sobre Almaraz, Guinea Ecuatorial y la política exterior de Estados Unidos. Se delimitan tesis del entrevistado y atribuciones que solo podrían acreditarse mediante documentos independientes. No se elevan a hechos acusaciones de sabotaje, financiación, narcotráfico o actuación judicial futura."
+          },
+          {
+            "start": 3520,
+            "end": 3840,
+            "sha256": "3a072eb6ece6ba700166136faf49f6d678533af33bb18594331a54176a0aae57",
+            "startSec": 8819,
+            "endSec": 9613,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se lee la versión del entrevistado sobre las circunstancias de la abdicación, sus relaciones con el servicio de inteligencia, archivos, causas judiciales y repercusión mediática. La fecha de la sucesión institucional es verificable por separado; las atribuciones privadas y de salud quedan excluidas."
+          },
+          {
+            "start": 3840,
+            "end": 3972,
+            "sha256": "12c32aae756f166bbc077e56edf947c934ad89e6af655b13b6c24677e6944723",
+            "startSec": 9612,
+            "endSec": 9883,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Tramo final: cierra su versión sobre un aplazamiento procesal, agradece la entrevista y presenta sus publicaciones. Leídos también promoción y despedida. Sigue pendiente cotejo de voces y audio, revisión editorial integral y verificación independiente de las afirmaciones."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "c472b5d2e4dadd1df6bc2eaec23b8995bcbc5709221bbc18b8f980ea4de6b4bd",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 3972,
+        "reviewedRanges": [
+          [
+            0,
+            320
+          ],
+          [
+            320,
+            640
+          ],
+          [
+            640,
+            960
+          ],
+          [
+            960,
+            1280
+          ],
+          [
+            1280,
+            1600
+          ],
+          [
+            1600,
+            1920
+          ],
+          [
+            1920,
+            2240
+          ],
+          [
+            2240,
+            2560
+          ],
+          [
+            2560,
+            2880
+          ],
+          [
+            2880,
+            3200
+          ],
+          [
+            3200,
+            3520
+          ],
+          [
+            3520,
+            3840
+          ],
+          [
+            3840,
+            3972
+          ]
+        ],
+        "reviewedSegments": 3972,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 3972,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
       }
     },
     {
@@ -2425,7 +2637,7 @@
       "sourceNodesDocumented": 7,
       "sourceRelationsDocumented": 6,
       "verifiedIndependentChecks": 1,
-      "qualityNotes": "Segunda lectura de transcripción NotebookLM: 15 personas contextualizadas con biografía y resumen expresamente atribuido a la fuente. Las menciones solo enlazan persona↔episodio; no validación audiovisual ni cotejo visual de retratos. La revisión exhaustiva de todas las afirmaciones permanece abierta.\n12/11/2026: nueva lectura de subtítulos con marcas de tiempo. Se añadieron 12 anotaciones (incluidas las de personajes nuevos de F08) con enlaces al minuto. Sin cotejo del audio. Los textos antiguos del Doc son separados del TXT auténtico. No marcar cierre editorial.",
+      "qualityNotes": "Segunda lectura de transcripción NotebookLM: 15 personas contextualizadas con biografía y resumen expresamente atribuido a la fuente. Las menciones solo enlazan persona↔episodio; no validación audiovisual ni cotejo visual de retratos. La revisión exhaustiva de todas las afirmaciones permanece abierta.\n12/11/2026: nueva lectura de subtítulos con marcas de tiempo. Se añadieron 12 anotaciones (incluidas las de personajes nuevos de F08) con enlaces al minuto. Sin cotejo del audio. Los textos antiguos del Doc son separados del TXT auténtico. No marcar cierre editorial.\n05/12/2026: lectura de los 2294 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 1,
@@ -2435,7 +2647,136 @@
       "personProfilesSourceFile": "la-telarana/personas-fuentes-09-10.js",
       "imageRuntimeVerified": false,
       "timecodedTranscriptStoredInDrive": true,
-      "timecodedTranscriptReviewedNotes": 12
+      "timecodedTranscriptReviewedNotes": 12,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac",
+        "unit": "caption_segments",
+        "totalUnits": 2294,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 320,
+            "sha256": "b56056492bc70756065f093175f31f00b0ae9bd667453d4d981e179923c0b843",
+            "startSec": 0,
+            "endSec": 722,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Presentación de Pedro Baños y Juan Manuel de Prada y contextualización de la novela con el pícaro y la batalla. Se reusan los anclajes previos sobre alistamiento, operación Barbarroja y retirada. El relato combina ficción, testimonios familiares, memorias del capitán Palacios y referencias a Krasny Bor, prisioneros y el retorno en el Semíramis. Las cifras de combatientes y bajas se mantienen atribuidas cuando la entrevista no aporta documentación."
+          },
+          {
+            "start": 320,
+            "end": 640,
+            "sha256": "100fa33c3ca44110ce3b5e5b5c998450dccb56b741704e320bf68d8189f479cc",
+            "startSec": 719,
+            "endSec": 1460,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se conserva la lectura previa de las memorias y del cautiverio. De Prada atribuye a Carrero Blanco el giro de Franco y menciona un documento que no se muestra en este pasaje. El relevo de Serrano Suñer por Jordana, la Guerra Fría, el retorno de prisioneros y el Madrid de los años cincuenta sirven de marco histórico y literario. La analogía con el PSOE se conserva como interpretación del autor."
+          },
+          {
+            "start": 640,
+            "end": 960,
+            "sha256": "6607f602670a425324178f8262cfe136a947b45c2589c6b427b28c07f82a4f9c",
+            "startSec": 1456,
+            "endSec": 2247,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El diálogo interpreta el desarrollismo, la oposición al franquismo, la hegemonía partidista y la definición constitucional, junto con valoraciones morales y políticas. El «99 %» de apoyo al régimen es una expresión del invitado sin encuesta o serie identificada en la transcripción. Las analogías y las alegaciones personales de los interlocutores no sustentan continuidad probada ni culpabilidad."
+          },
+          {
+            "start": 960,
+            "end": 1280,
+            "sha256": "9b74b2069fe103eb47ccb61df19996b5e664a8d02dbc22c96c3a186073d5db9b",
+            "startSec": 2243,
+            "endSec": 3020,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Los pasajes sobre familia, derechos, aborto, educación, Trump, Milei y polarización expresan opiniones y pronósticos de los participantes. Al abordar el accidente ferroviario, los interlocutores sugieren una conexión entre liberalización y mantenimiento. El episodio no aporta una reconstrucción técnica que permita atribuir una causa."
+          },
+          {
+            "start": 1280,
+            "end": 1600,
+            "sha256": "799da2f53633daf75e5cdec7add6a5bb8f287f5603cbd205df7e21b222956a58",
+            "startSec": 3018,
+            "endSec": 3791,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El cierre de la discusión ferroviaria enlaza con una interpretación de plutocracia y afirmaciones sobre vacunas, presupuestos y Ucrania. Se distingue el alcance de la evidencia de la EMA sobre Comirnaty de la afirmación genérica del invitado. Las alusiones a estrategia estadounidense, Líbano, OTAN, Ceuta, Melilla, Maduro y Le Pen se registran como posiciones, incidentes aludidos o escenarios, según la evidencia aportada en el texto."
+          },
+          {
+            "start": 1600,
+            "end": 1920,
+            "sha256": "2f7df9bc0d410ee98aeffe7a6c1a4789e0b587d16bdb6751c1e67ec4f757fe27",
+            "startSec": 3788,
+            "endSec": 4581,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Los comentarios sobre Junta de Paz, Groenlandia, ONU, derecho internacional, identidad europea e inmigración se contextualizan como opiniones y pronósticos. El debate incluye Rusia y UE, gasto, pensiones y analogías históricas. Las descalificaciones personales o por colectivos no se incorporan como entidades, relaciones ni hechos en el grafo."
+          },
+          {
+            "start": 1920,
+            "end": 2294,
+            "sha256": "e84bdb7cab1576958c126538fef980f11c9743388e3dc57c6203324a704aedb7",
+            "startSec": 4579,
+            "endSec": 5490,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se reusan las notas previas sobre Rusia. La afirmación territorial sobre Ucrania se delimita con A/RES/ES-11/4. Las valoraciones sobre universidades y la política española, incluidas alusiones a corrupción, quedan atribuidas. Las conjeturas sobre apagón, accidente ferroviario y DANA se mantienen como tales. Para el apagón se añade el contraste de los informes técnicos sobre el 28 de abril de 2025. Se cubren las previsiones demoscópicas y la despedida hasta el último segmento."
+          }
+        ],
+        "readbackCharacters": 129967
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 2294,
+        "reviewedRanges": [
+          [
+            0,
+            320
+          ],
+          [
+            320,
+            640
+          ],
+          [
+            640,
+            960
+          ],
+          [
+            960,
+            1280
+          ],
+          [
+            1280,
+            1600
+          ],
+          [
+            1600,
+            1920
+          ],
+          [
+            1920,
+            2294
+          ]
+        ],
+        "reviewedSegments": 2294,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 2294,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 11,
@@ -2449,7 +2790,7 @@
       "sourceNodesDocumented": 11,
       "sourceRelationsDocumented": 10,
       "verifiedIndependentChecks": 1,
-      "qualityNotes": "Segunda capa de transcripción automática: biografías y declaraciones expresamente atribuidas al entrevistado; separación de personas homónimas. Análisis exhaustivo, diarización/audio e imágenes aún no verificados.\nTercera revisión de precisión: 15 comentarios personales estructurados con declarante, tema, límites y ancla textual comprobada en Google Docs. Quedan 13 comentarios en formato anterior. Audio/minutos no cotejados; no implica veracidad material.\nRevisión estructural completa de las 28 menciones personales: tema, declarante, afirmación y condición probatoria. 28 anclas ASR localizadas en el texto íntegro. No equivale a verificar audio, datación de minutaje ni exactitud de acusaciones.",
+      "qualityNotes": "Segunda capa de transcripción automática: biografías y declaraciones expresamente atribuidas al entrevistado; separación de personas homónimas. Análisis exhaustivo, diarización/audio e imágenes aún no verificados.\nTercera revisión de precisión: 15 comentarios personales estructurados con declarante, tema, límites y ancla textual comprobada en Google Docs. Quedan 13 comentarios en formato anterior. Audio/minutos no cotejados; no implica veracidad material.\nRevisión estructural completa de las 28 menciones personales: tema, declarante, afirmación y condición probatoria. 28 anclas ASR localizadas en el texto íntegro. No equivale a verificar audio, datación de minutaje ni exactitud de acusaciones.\n05/12/2026: lectura de los 3847 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 1,
@@ -2472,6 +2813,218 @@
         "documentaryClaimsVerifiedIndependently": false,
         "notes": "Revisión estructural completa de las 28 menciones personales: tema, declarante, afirmación y condición probatoria. 28 anclas ASR localizadas en el texto íntegro. No equivale a verificar audio, datación de minutaje ni exactitud de acusaciones.",
         "date": "2026-11-10"
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27",
+        "unit": "caption_segments",
+        "totalUnits": 3847,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 320,
+            "sha256": "fb82cc71563684b16bbd7aee48761aa38a8f6e567e42f8b54db89b5e4050fbe7",
+            "startSec": 0,
+            "endSec": 729,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El montaje de apertura, la promoción editorial y la entrevista cumplen funciones distintas. La defensa del golpe de julio de 1936 y la crítica a la ley de memoria son valoraciones del entrevistado. La escena atribuida al Madrid de marzo de 1939 requiere separar recuerdo, fecha y documentación de la capitulación."
+          },
+          {
+            "start": 320,
+            "end": 640,
+            "sha256": "c9e770e92a673da95aad50d23df2fed667d66609da1ef24d86e0e58d9a787b4a",
+            "startSec": 726,
+            "endSec": 1422,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo mezcla bajas de combate, víctimas de retaguardia, mortalidad indirecta y natalidad contrafactual. Distingue categorías y bases antes de comparar cifras. Se anclan las discusiones sobre Constitución de 1931, elecciones de 1933, octubre de 1934, elecciones de 1936 y asesinato de Calvo Sotelo como declaraciones atribuidas."
+          },
+          {
+            "start": 640,
+            "end": 960,
+            "sha256": "2afad4cadd17dad59d22d717a637b1722b427aab46a4683c393b5f2389acf857",
+            "startSec": 1420,
+            "endSec": 2116,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El relato interpreta la carta de Franco, las intenciones de Azaña y la actuación de Martínez Barrio, Mola y las organizaciones de la época. La lectura del golpe de 1936 y la comparación con el 23-F son tesis del invitado. La propia conversación corrige al 20 de julio la fecha de la muerte de Sanjurjo."
+          },
+          {
+            "start": 960,
+            "end": 1280,
+            "sha256": "c1d08ac39552da6bf1a1ef2e18a56e21c7fe927af528004f821b6d65ede4ae84",
+            "startSec": 2115,
+            "endSec": 2861,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "La carrera y el ascenso de Franco, el Ejército de África y la distribución de efectivos se tratan como temas ya anclados. La discusión sobre el mando único distingue deliberación y nombramiento. La cronología entre la caída de la monarquía y la violencia anticlerical requiere separar episodios."
+          },
+          {
+            "start": 1280,
+            "end": 1600,
+            "sha256": "7d46d1afa74395f21d6e85b87ee19d0e59196edb82076820eaf761703d622def",
+            "startSec": 2859,
+            "endSec": 3635,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se mantienen diferenciados la persecución religiosa, los daños patrimoniales, las cifras atribuidas, las anécdotas sin acreditación y la calificación propuesta por el entrevistado. Se identifica la discusión de la represión en ambas zonas y el asesinato de Lorca. Las explicaciones de motivos requieren respaldo independiente."
+          },
+          {
+            "start": 1600,
+            "end": 1920,
+            "sha256": "9969762cc370db4e9a4ca02cd1e73f0c77ed1bbca959e4dfd341b778de69f46d",
+            "startSec": 3633,
+            "endSec": 4354,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan los ejemplos sobre posicionamientos de intelectuales, depuraciones y exilios, distinguiendo adscripción política de desplazamiento biográfico. La conversación sobre el Guernica mezcla motivos iconográficos con una afirmación sobre el encargo y los bocetos. Se retoma el avance del Ejército de África como explicación del entrevistado."
+          },
+          {
+            "start": 1920,
+            "end": 2240,
+            "sha256": "530b984ec92f1ed134e690d80399de1f68dbeb791db673fbcb35a32f0f514ad8",
+            "startSec": 4352,
+            "endSec": 5075,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo distingue no intervención, ayuda gubernamental, opinión pública y voluntariado. Se conserva la atribución de la lectura del memorando Hossbach. Las comparaciones de ayuda exterior y de las Brigadas Internacionales manejan efectivos, estimaciones y fechas con criterios distintos."
+          },
+          {
+            "start": 2240,
+            "end": 2560,
+            "sha256": "44cfa4a3cc0b41c974bbb26a6af67e187c25a17a1b2e2ba31e85738cbec05fc8",
+            "startSec": 5072,
+            "endSec": 5806,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El relato aborda violencia contra extranjeros, la continuidad institucional republicana y las sacas de Paracuellos. Las anécdotas y los recuentos se mantienen atribuidos. Se distingue el bombardeo documentado de Gernika de las afirmaciones del entrevistado sobre legalidad, objetivos y población."
+          },
+          {
+            "start": 2560,
+            "end": 2880,
+            "sha256": "71928c30e75d2af0cde9b1dba128a2c29b538334b7df6328bf5f89eb88f97bba",
+            "startSec": 5803,
+            "endSec": 6549,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El entrevistado propone cifras de víctimas, atribuye la destrucción al bombardeo y a los incendios posteriores y ofrece una hipótesis sobre George Steer y el rearme británico. Se mantiene la diferencia entre un listado nominal, un total de víctimas y las motivaciones no demostradas. Empieza el bloque sobre financiación y reservas de oro."
+          },
+          {
+            "start": 2880,
+            "end": 3200,
+            "sha256": "76a654db635b25605fc6e02827b5d122efe77e03f18f9f73e73d76b83822282d",
+            "startSec": 6546,
+            "endSec": 7244,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisa la secuencia del traslado del oro, las tesis sobre custodia y financiación, la digresión sobre la Segunda Guerra Mundial y la evacuación a la URSS. Se separan hechos, atribuciones y analogías. Comienza el sitio del Alcázar de Toledo, con las explicaciones dadas para el desvío de las fuerzas sublevadas."
+          },
+          {
+            "start": 3200,
+            "end": 3520,
+            "sha256": "7f48fae4b2df4ca2452841e803d08ebee9778a424e68e491b3e6756ff050dab3",
+            "startSec": 7242,
+            "endSec": 7970,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo cubre Alcázar, fuerzas de orden, frente norte, Brunete, Jarama, Guadalajara y Teruel. Las fechas y sucesos quedan separados de las valoraciones sobre moral, fuerzas y carácter decisivo de cada batalla, y de las alternativas contrafactuales."
+          },
+          {
+            "start": 3520,
+            "end": 3840,
+            "sha256": "7f8a20f45e74992a8119a2b8b7ca667e9972dfe5cec12ca3778fc5e3f369c263",
+            "startSec": 7968,
+            "endSec": 8658,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan los tramos sobre Rojo, Teruel y Ebro y el supuesto escenario de una victoria republicana. Se detectan correcciones orales y errores de reconocimiento. Las respuestas rápidas sobre intervención extranjera, represión y cronología condensan las posturas del invitado y requieren el contexto de la conversación."
+          },
+          {
+            "start": 3840,
+            "end": 3847,
+            "sha256": "15ce6f3245a13fc25150a20f85c86caa5a47f081e54b2d7070cb89d33f8d06dc",
+            "startSec": 8656,
+            "endSec": 8673,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Cierre y agradecimientos. El último segmento termina en 02:24:33. El texto minutado concluye con la despedida y queda completo."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 3847,
+        "reviewedRanges": [
+          [
+            0,
+            320
+          ],
+          [
+            320,
+            640
+          ],
+          [
+            640,
+            960
+          ],
+          [
+            960,
+            1280
+          ],
+          [
+            1280,
+            1600
+          ],
+          [
+            1600,
+            1920
+          ],
+          [
+            1920,
+            2240
+          ],
+          [
+            2240,
+            2560
+          ],
+          [
+            2560,
+            2880
+          ],
+          [
+            2880,
+            3200
+          ],
+          [
+            3200,
+            3520
+          ],
+          [
+            3520,
+            3840
+          ],
+          [
+            3840,
+            3847
+          ]
+        ],
+        "reviewedSegments": 3847,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 3847,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
       }
     },
     {
@@ -2486,7 +3039,7 @@
       "sourceNodesDocumented": 8,
       "sourceRelationsDocumented": 7,
       "verifiedIndependentChecks": 0,
-      "qualityNotes": "Segunda capa de transcripción automática: biografías y declaraciones expresamente atribuidas al entrevistado; separación de personas homónimas. Análisis exhaustivo, diarización/audio e imágenes aún no verificados.",
+      "qualityNotes": "Segunda capa de transcripción automática: biografías y declaraciones expresamente atribuidas al entrevistado; separación de personas homónimas. Análisis exhaustivo, diarización/audio e imágenes aún no verificados.\n05/12/2026: lectura de los 2182 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 0,
@@ -2499,6 +3052,121 @@
         "stageNetNodesAdded": 4,
         "stageNetEdgesAdded": 7,
         "scope": "source_script_in_current_pipeline_before_following_sources_and_biography_merge"
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e",
+        "unit": "caption_segments",
+        "totalUnits": 2182,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 350,
+            "sha256": "14995f833523e4d90879b2da89ad244ad6206ac5446681cabb2fc97236e12ab5",
+            "startSec": 0,
+            "endSec": 941,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La apertura es un avance del episodio. La entrevista pasa de la presentación y la promoción de La ciudad sin luz a la novela de ficción ambientada en el París ocupado. De Prada describe una investigación con correspondencia, expedientes y hemerotecas francesas y catalanas. Sus cálculos sobre la proporción documental y juicios sobre artistas se mantienen atribuidos. La conexión ya registrada con Falange se sitúa desde 00:05:28. Entre 00:13:59 y el cierre del lote, el invitado aborda el armisticio de 1940, la resistencia y la legislación antisemita de Vichy. Distinguir la existencia de legislación persecutoria de la comparación de su rigor con la alemana."
+          },
+          {
+            "start": 350,
+            "end": 700,
+            "sha256": "1ababfad4e8ad1df64919a5f2c1b08305a7427d628117270b39dd70d113b43b8",
+            "startSec": 938,
+            "endSec": 1869,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se conservan los anclajes sobre el trato a exiliados españoles en Francia y el papel de Hitler, Stalin y la URSS en la cronología de 1941. La tesis de ausencia absoluta de resistencia hasta entonces se contrasta con un informe policial de noviembre de 1940 que recoge una manifestación en París. El relato sobre Pétain y de Gaulle se distingue de alegaciones colectivas sobre colaboración. Respecto de Picasso, separar su candidatura como caso excepcional, las anécdotas de Breker, el salvoconducto y la caja bancaria —carentes de expediente en la entrevista— y la afiliación comunista de 1944 documentada por el museo."
+          },
+          {
+            "start": 700,
+            "end": 1050,
+            "sha256": "8b596340e337843caf40157293e538a493f2edeff119b00b34277fbff1b5fb95",
+            "startSec": 1866,
+            "endSec": 2797,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se cierra la discusión sobre el peso relativo del frente oriental y Normandía. La oposición entre ambos frentes y las acusaciones de ocultamiento son interpretaciones del invitado. Le siguen la leyenda negra, carlismo, éxodo republicano, retornos y cooperación cultural en el exilio. Los motivos y cifras propuestos se registran como alegaciones o ejemplos y se conserva la nota biográfica de Marañón. La RANME sitúa su partida a París en otoño de 1936, frente al año 1937 que se dice en el episodio."
+          },
+          {
+            "start": 1050,
+            "end": 1400,
+            "sha256": "30dc9a459bde81e19f814f22e5b29e623515e1019fa10ab53ef042c6c5f794ad",
+            "startSec": 2793,
+            "endSec": 3735,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El invitado ubica en enero de 1939 una escena de Marañón y Lequerica en una estación; el nombramiento oficial de Lequerica a Francia es de 10 de marzo. Se distingue ese dato de los detalles de la escena, del acto de 1941 y de la discusión de la «tercera España», que requieren fuentes propias. Se preservan las notas sobre Franco y Serrano Súñer y se contrastan con los decretos de septiembre de 1942. Las opiniones sobre la memoria, Paracuellos, fidelidades familiares y cambios sociales se atribuyen al invitado sin derivar vínculos o intenciones."
+          },
+          {
+            "start": 1400,
+            "end": 1750,
+            "sha256": "34ca76d73609323db296b4013364d9c189bd5cef07b9024ded7851fda6ae84a7",
+            "startSec": 3733,
+            "endSec": 4650,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se revisan las opiniones sobre miedo, estigma, propaganda y memoria histórica, y la secuencia filosofía-ideología que incluye Descartes, Kant y Hegel. La interpretación que el invitado hace de la Ley de Memoria Democrática se acota con su artículo 38. Los comentarios sobre precios, clima, identidad de género y migración son valoraciones del invitado. El pasaje incluye expresiones despectivas y causalidades que no aportan evidencia específica ni requieren entradas nuevas en el grafo."
+          },
+          {
+            "start": 1750,
+            "end": 2182,
+            "sha256": "f7d4f9cd4bffdcb855d44a8ba707f108c71839908ade2189b4fb0b80438e3973",
+            "startSec": 4647,
+            "endSec": 5763,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se cubren la lectura atribuida a Tolkien, la discusión religiosa sobre Iglesia, parusía, cifras de creyentes, testimonio y pensamiento tradicional, y las alusiones a C. S. Lewis y Chesterton. Son referencias o valoraciones contextuales, con posibles errores de reconocimiento en nombres y citas. El Decreto de Unificación se fecha por su texto original. La entrevista termina con la caracterización de la novela como esperpento y picaresca, la crítica literaria y la despedida. No se repiten perfiles ni se convierten valoraciones culturales o teológicas en hitos."
+          }
+        ],
+        "readbackCharacters": 125106
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 2182,
+        "reviewedRanges": [
+          [
+            0,
+            350
+          ],
+          [
+            350,
+            700
+          ],
+          [
+            700,
+            1050
+          ],
+          [
+            1050,
+            1400
+          ],
+          [
+            1400,
+            1750
+          ],
+          [
+            1750,
+            2182
+          ]
+        ],
+        "reviewedSegments": 2182,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 2182,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
       }
     },
     {
@@ -2513,7 +3181,7 @@
       "sourceNodesDocumented": 9,
       "sourceRelationsDocumented": 8,
       "verifiedIndependentChecks": 4,
-      "qualityNotes": "Texto automático completo consultado en Drive institucional. Se publican 20 fichas biográficas independientes y resúmenes impersonales atribuidos al episodio; sin inferir relaciones sustantivas por mera co-mención. Cuatro acontecimientos (incluido Valquiria) cotejados con Bundesarchiv y USHMM, incorporados a la Línea de la Historia. Falta revisión exhaustiva línea a línea del ASR, cotejo de audio, identificación de hablantes/minutajes, comprobación de anécdotas discutidas y validación visual de retratos.\nTercera revisión de precisión: 9 comentarios personales estructurados con declarante, tema, límites y ancla textual comprobada en Google Docs. Quedan 11 comentarios en formato anterior. Audio/minutos no cotejados; no implica veracidad material.\nRevisión estructural completa de las 20 menciones personales: tema, declarante, afirmación y condición probatoria. 20 anclas ASR localizadas en el texto íntegro. No equivale a verificar audio, datación de minutaje ni exactitud de acusaciones.",
+      "qualityNotes": "Texto automático completo consultado en Drive institucional. Se publican 20 fichas biográficas independientes y resúmenes impersonales atribuidos al episodio; sin inferir relaciones sustantivas por mera co-mención. Cuatro acontecimientos (incluido Valquiria) cotejados con Bundesarchiv y USHMM, incorporados a la Línea de la Historia. Falta revisión exhaustiva línea a línea del ASR, cotejo de audio, identificación de hablantes/minutajes, comprobación de anécdotas discutidas y validación visual de retratos.\nTercera revisión de precisión: 9 comentarios personales estructurados con declarante, tema, límites y ancla textual comprobada en Google Docs. Quedan 11 comentarios en formato anterior. Audio/minutos no cotejados; no implica veracidad material.\nRevisión estructural completa de las 20 menciones personales: tema, declarante, afirmación y condición probatoria. 20 anclas ASR localizadas en el texto íntegro. No equivale a verificar audio, datación de minutaje ni exactitud de acusaciones.\n05/12/2026: lectura de los 7278 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 4,
@@ -2543,6 +3211,163 @@
         "documentaryClaimsVerifiedIndependently": false,
         "notes": "Revisión estructural completa de las 20 menciones personales: tema, declarante, afirmación y condición probatoria. 20 anclas ASR localizadas en el texto íntegro. No equivale a verificar audio, datación de minutaje ni exactitud de acusaciones.",
         "date": "2026-11-10"
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "3a7235f67fb267016beb38c8b8a5bf028ac57e7423323f37062174f7719fef48",
+        "unit": "caption_segments",
+        "totalUnits": 7278,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 800,
+            "sha256": "61d23296e11d40d104d6ad8de9b6184ee393148334f2f2dbd7f6e94c17dfd922",
+            "readAt": "2026-12-05",
+            "startSec": 1,
+            "endSec": 1791,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Apertura, relato personal de recreaciones de Omaha en los aniversarios 75 y 80, contexto de entreguerras, reparaciones e inflación y lectura del ascenso de Hitler. El invitado usa la metáfora del póker para explicar cómo interpreta la política exterior alemana y la reacción ante la invasión de Polonia. Pasa por el debate del Acuerdo de Múnich, la militancia inicial, el intento de golpe de 1923, la condena y el nombramiento de 1933, la represión y los comentarios sobre Mein Kampf y un segundo manuscrito. Se preservan las fichas anteriores de Hitler, Hess y Göring y la cronología de Polonia; las anécdotas y las reconstrucciones psicológicas quedan como afirmaciones atribuidas. El registro fotográfico distingue la llegada de Chamberlain al aeródromo y su intervención posterior."
+          },
+          {
+            "start": 800,
+            "end": 1600,
+            "sha256": "33af73d0fead6aab32a5ba43720815d1df88aa1efcd3c9e0aec4a0615d3387d8",
+            "readAt": "2026-12-05",
+            "startSec": 1788,
+            "endSec": 3684,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Consolidación de la dictadura, Dachau, persecución antijudía y boicot a comercios, ley habilitante, muerte de Hindenburg, obra pública, propaganda, fines políticos de los Juegos de Berlín, purga de las SA y pogromo de noviembre de 1938. Luego se repasan el pacto germano-soviético, la invasión de Polonia, las declaraciones de guerra, Noruega, la posición de Japón y el inicio de la campaña francesa. El análisis previo cubría a Stalin, Mussolini, Goebbels, Hindenburg, Speer, Polonia y los dos hitos de 1939. Se añaden precisiones documentales sobre la persecución legal y el régimen jurídico de Danzig. Las explicaciones del invitado sobre motivaciones, popularidad y alcance de los acuerdos son atribuidas."
+          },
+          {
+            "start": 1600,
+            "end": 2400,
+            "sha256": "222a1f73cd2e2b019219de4dd20226a571b2f664839ccd3ad0e58a7a8d8a0d82",
+            "readAt": "2026-12-05",
+            "startSec": 3681,
+            "endSec": 5471,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Campaña de Francia, evacuación de Dunkerque, ocupación y colaboración, resistencia británica y ataque alemán a la URSS. Hernández plantea contrafactuales sobre Gran Bretaña y el frente oriental y atribuye peso a decisiones de mando, represión, ocupación y recursos. El ataque a la URSS y la ficha de Stalin ya estaban documentados. Sigue el debate sobre Pearl Harbor en el que el invitado descarta la tesis de la bandera falsa, la entrada estadounidense y su capacidad industrial y logística, y el contraste entre el frente del Pacífico y el peso del frente oriental. Quedan como interpretaciones y cifras aproximadas las hipótesis sobre conocimiento previo, preparación, motivaciones individuales y comparativas de producción que el texto no permite confirmar."
+          },
+          {
+            "start": 2400,
+            "end": 3200,
+            "sha256": "407de388b11d7e56444101ba1464a6bc74a235e4fa506de6c9d5ab6add81e2ce",
+            "readAt": "2026-12-05",
+            "startSec": 5469,
+            "endSec": 7360,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Compara la ofensiva soviética Bagration con el peso de Normandía y narra Dieppe, el aplazamiento meteorológico del Día D, Omaha y la campaña posterior, con incidentes de fuego amigo. Continúa por las Ardenas, el cierre en Berlín, la muerte de Hitler y Eva Braun, los rumores de fuga que el invitado descarta y el perfil de Goebbels. El texto discrepa del informe aliado sobre la luz lunar prevista para Normandía. La eficacia relativa, la moral militar, el efecto de sustancias y las anécdotas del búnker requieren atribución y contraste independiente; las fichas anteriores de Hitler, Goebbels, Rommel y Valquiria se conservan."
+          },
+          {
+            "start": 3200,
+            "end": 4000,
+            "sha256": "5685d4f4edcfc71e62d848ee857e5bdaa162a35f874d7f2820894ed7d69a08da",
+            "readAt": "2026-12-05",
+            "startSec": 7356,
+            "endSec": 9241,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Cierra el perfil de Himmler con su interés por el ocultismo, las SS, un castillo que el texto identifica de forma imprecisa y la cautela sobre su finalidad. Sigue el perfil de Göring y el de Rommel, con mitificación, logística, preguntas sobre posición ideológica y su muerte tras la represión de la conjura de 1944. Se cotejan las fichas anteriores de Himmler, Göring, Rommel, Montgomery y Stauffenberg con el episodio. Después se habla de intentos contra Hitler, Valquiria, Auschwitz y otros centros de asesinato, la persecución, los asesinatos masivos de judíos y los indicios sobre lo que sabían los responsables. Se documenta el papel de Wannsee y se corrige la generalización sobre la ausencia de las SS en el norte de África. Descripciones operativas y anécdotas sensibles se omiten de las nuevas notas."
+          },
+          {
+            "start": 4000,
+            "end": 4800,
+            "sha256": "3dc4741550e55fb940dec8eba8ea2cc53e5dab99ab39fb3a61e87cde16f2a88a",
+            "readAt": "2026-12-05",
+            "startSec": 9239,
+            "endSec": 11132,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Continúa el relato de los campos, el Batallón 101 a partir de Christopher Browning, la presión del grupo, Babyn Yar, la representación cinematográfica de Płaszów, los crímenes de Amon Göth y Martin Sommer, los experimentos médicos de Mengele y su huida. Las fechas vacilantes de condenas o recuerdos de escenas deben comprobarse en archivos; los detalles gráficos quedan fuera de las notas. Sigue con los guetos, la administración impuesta por los nazis y varios casos individuales que cuenta el invitado. La verificación documental permite corregir el topónimo de Babyn Yar y precisar su fecha, así como contextualizar la coacción en los consejos judíos y la actuación de Czerniaków."
+          },
+          {
+            "start": 4800,
+            "end": 5600,
+            "sha256": "4eb904aac7709fa75a977e521eb2f213c1ef755e24df2d4ee4ff84c4bea4fd11",
+            "readAt": "2026-12-05",
+            "startSec": 11130,
+            "endSec": 13033,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Termina el relato de delaciones bajo coacción y pasa a la astrología y el ocultismo en el entorno nazi. Hernández reconoce que dio credibilidad sin suficiente comprobación a un relato sobre la lanza de Longinos. Los casos atribuidos sobre astrólogos, Hess, Himmler y Mussolini muestran creencias o tentativas según el invitado y no validan predicciones ni métodos. Retoma protagonistas aliados con Churchill, Stalin, conferencias de Casablanca, El Cairo y Yalta, Roosevelt, Eisenhower y Patton. La ficha de Roosevelt y las menciones de Churchill y De Gaulle ya están publicadas. Se conservan las reservas sobre cantidades, motivaciones y memorias personales y no se convierten en hechos los relatos privados ni las conjeturas."
+          },
+          {
+            "start": 5600,
+            "end": 6400,
+            "sha256": "2e118830bb4e74bc04329460d93eb9ba22d094c54492f43ada162422a54ed7e7",
+            "readAt": "2026-12-05",
+            "startSec": 13029,
+            "endSec": 14946,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Termina el perfil de Patton con relatos privados y el rodaje de la película en España, ya incorporado a las fichas de Franco y Patton. La fecha transcrita para la muerte del general difiere de los documentos históricos. Después Hernández explica el uso de testimonios directos para su libro sobre el ámbito privado de Hitler y comenta su madre y escenas de la vida social, relaciones vinculadas a Ángela Raubal, Eva Braun y Maria Reiter, y relatos atribuidos a un director sobre Renate Müller y el entorno de la UFA. Introduce a Unity Mitford. Se distinguen las memorias y relatos de terceros, a veces incompatibles, de conclusiones verificadas. No se repiten ni dan por probadas anécdotas íntimas, motivos personales o circunstancias de muertes a partir del ASR."
+          },
+          {
+            "start": 6400,
+            "end": 7278,
+            "sha256": "dcaef11c33e6d9af2135845162594774c673d878d8f63cc7c4942968847a02ec",
+            "readAt": "2026-12-05",
+            "startSec": 14944,
+            "endSec": 16998,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Cierre del relato sobre Unity Mitford. Se comentan el uso atribuido de fármacos por Hitler, su método de trabajo, el registro de su conversación con Mannerheim ya localizado en el análisis previo y las valoraciones sobre su oratoria. Las hipótesis médicas retrospectivas y supuestas relaciones causales entre medicación y decisiones no se elevan a diagnóstico ni hecho. Se corrige el vínculo insinuado entre Lídice y quienes mataron a Heydrich y se registra la fecha de la represalia. El cierre incluye el legado que Hernández atribuye al nazismo y afirmaciones sobre el origen de productos de consumo. Se documenta la diferencia entre el aceite desnaturalizado asociado a la intoxicación española de 1981 y los aceites vegetales comercializados para alimentación. Se examinan además los últimos intercambios, el cierre y la despedida."
+          }
+        ],
+        "readbackCharacters": 434651
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "3a7235f67fb267016beb38c8b8a5bf028ac57e7423323f37062174f7719fef48",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 7278,
+        "reviewedRanges": [
+          [
+            0,
+            800
+          ],
+          [
+            800,
+            1600
+          ],
+          [
+            1600,
+            2400
+          ],
+          [
+            2400,
+            3200
+          ],
+          [
+            3200,
+            4000
+          ],
+          [
+            4000,
+            4800
+          ],
+          [
+            4800,
+            5600
+          ],
+          [
+            5600,
+            6400
+          ],
+          [
+            6400,
+            7278
+          ]
+        ],
+        "reviewedSegments": 7278,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 7278,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
       }
     },
     {
@@ -2557,7 +3382,7 @@
       "sourceNodesDocumented": 8,
       "sourceRelationsDocumented": 7,
       "verifiedIndependentChecks": 2,
-      "qualityNotes": "ASR completo recuperado del Doc institucional. Segunda revisión con 16 personas identificadas y atribuciones textuales. Documento F14 contiene '297 personas' mientras el Memorial registra 2.977 víctimas: contraste marcado, sin concluir si es error oral o de ASR. Se añade a la cronología la publicación oficial del informe de la Comisión del 11-S. No se asume ninguna hipótesis sobre preconocimiento, manipulación de simulacros, seguros o intencionalidad como hecho acreditado. Pendientes el cotejo audiovisual, minutajes, control visual de retratos y la revisión temática exhaustiva.",
+      "qualityNotes": "ASR completo recuperado del Doc institucional. Segunda revisión con 16 personas identificadas y atribuciones textuales. Documento F14 contiene '297 personas' mientras el Memorial registra 2.977 víctimas: contraste marcado, sin concluir si es error oral o de ASR. Se añade a la cronología la publicación oficial del informe de la Comisión del 11-S. No se asume ninguna hipótesis sobre preconocimiento, manipulación de simulacros, seguros o intencionalidad como hecho acreditado. Pendientes el cotejo audiovisual, minutajes, control visual de retratos y la revisión temática exhaustiva.\n05/12/2026: lectura de los 4240 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.\nLa versión de vídeo termina en torno a 02:42:17. El catálogo del feed de audio indica una duración distinta (~02:48:00). Cada formato se debe cotejar con su edición correspondiente.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 2,
@@ -2581,7 +3406,192 @@
         "status": "error_o_elision_ASR_no_atribuible_sin_audio",
         "note": "No sobrescribir el documento íntegro; usar cifra de 2.977 para fichas históricas y conservar cadena ASR para cotejo de audio."
       },
-      "lastUpdated": "2026-11-10"
+      "lastUpdated": "2026-11-10",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd",
+        "unit": "caption_segments",
+        "totalUnits": 4240,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 400,
+            "sha256": "d525a93164eea5ecbbcbfd7ceb355e93acd72b4114c3903e0b52ba20c67f80d0",
+            "startSec": 0,
+            "endSec": 927,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La apertura fija la secuencia de los atentados y presenta a Ron DiFrancesco, superviviente de la Torre Sur. El texto automático conserva el desfase de 297 frente a las 2.977 víctimas del Memorial. El patrocinio situado entre la apertura y el inicio de la entrevista se reconoce como pausa publicitaria. DiFrancesco cuenta su llegada al trabajo, su experiencia como agente del mercado monetario y la confusión tras el primer impacto. Su referencia al atentado de 1993 es contexto vivido indirectamente y no acredita autoría compartida. Los detalles de su recuerdo se distinguen de la cronología oficial."
+          },
+          {
+            "start": 400,
+            "end": 800,
+            "sha256": "aa43fa8c09f31f278e7617b530db56bf3fdfabfb021bf993a935b0d93e11dba5",
+            "startSec": 925,
+            "endSec": 1887,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El superviviente describe la evacuación, la asistencia de quienes respondieron a la emergencia, la pérdida de conocimiento y la hospitalización. Las horas y distancias aproximadas son recuerdos del entrevistado. En los pasajes sobre la causa del derrumbe se separa su explicación espontánea de la investigación técnica del NIST. El cierre del tramo trata el esfuerzo de recuperación de la zona y los primeros pasos del regreso al trabajo."
+          },
+          {
+            "start": 800,
+            "end": 1200,
+            "sha256": "384753f774bd2da5e63367a25bc35af6c28fd757d7bccd7903cd0d435fed79f9",
+            "startSec": 1885,
+            "endSec": 2844,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "DiFrancesco relata duelo, secuelas personales y familiares, vuelta a Toronto y continuidad del negocio. La dimensión religiosa de su relato se registra como interpretación personal. Las cifras de su entorno laboral son recuerdos que no se convierten en recuento oficial. Comienza la reconstrucción histórica de Sergio Hidalgo. Se acredita la identidad del participante con la ficha editorial del propio episodio y se reserva la verificación de hechos a los informes oficiales."
+          },
+          {
+            "start": 1200,
+            "end": 1600,
+            "sha256": "5d11ae2f87e0c0f737430a2fc52e09de740142b16af08e56fc9444b26cd9cd67",
+            "startSec": 2842,
+            "endSec": 3734,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Hidalgo narra cómo diversas instituciones conocieron los hechos durante la mañana y cómo evolucionó la respuesta civil, militar y presidencial. La secuencia de impactos y la gestión de la emergencia se cotejan con los capítulos 1 y 9 de la Comisión. El relato combina una cronología histórica, valoraciones retrospectivas y anécdotas. Se conservan las entradas existentes sobre Bush y el 11-S, y se evita usar datos de conocimiento posterior para atribuir a los intervinientes certeza en tiempo real."
+          },
+          {
+            "start": 1600,
+            "end": 2000,
+            "sha256": "fb49ec1756c80d97467759827bdfbbb1a059a6dc19c85976748e78bce7cbbc05",
+            "startSec": 3733,
+            "endSec": 4698,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se contrasta el desenlace del vuelo 93 con el memorial del National Park Service y la Comisión. Los pasajes sobre cambios posteriores en aviación se resumen como reformas de seguridad. Mark Rossini inicia su testimonio sobre las alertas previas y el intercambio CIA-FBI. Su estimación sobre la posibilidad de evitar los atentados se atribuye al entrevistado, ya que el contrafactual no es un resultado de la inspección oficial."
+          },
+          {
+            "start": 2000,
+            "end": 2400,
+            "sha256": "a0e63cfc55f0c6cb12cd1ed0b4d04544f901b858a656da75152ebb201909c237",
+            "startSec": 4694,
+            "endSec": 5888,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Rossini describe su trabajo de enlace y sostiene que un informe crítico no llegó al FBI antes de los atentados. El inspector general corroboró que quedó sin enviar y documentó varias oportunidades perdidas, sin establecer la causa de ese episodio. Sus hipótesis sobre una operación de inteligencia y motivos diplomáticos requieren pruebas adicionales. Las 28 páginas pertenecen a una investigación conjunta del Congreso y fueron publicadas con tachaduras en 2016."
+          },
+          {
+            "start": 2400,
+            "end": 2800,
+            "sha256": "098f8894f7ee27e51c3ed549bc936120c66626c13cf1deeb87eaa2b98ecbffc9",
+            "startSec": 5884,
+            "endSec": 7019,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El testimonio de Rossini separa el fallo de inteligencia de las teorías de autoría interna. Sus interpretaciones sobre archivos, deberes y rivalidades quedan atribuidas. Se reutilizan las notas sobre el memorando de Phoenix, Ken Williams y Jim Bamford. La intervención de Lorenzo Ramírez comienza con el contexto del fin de la Guerra Fría y los debates de política exterior. Es un análisis del entrevistado."
+          },
+          {
+            "start": 2800,
+            "end": 3200,
+            "sha256": "96ac9d0a476186e1f2075bac3be661a4eafb1afe2aacb4c516390c1389fd07ba",
+            "startSec": 7017,
+            "endSec": 7781,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Ramírez vincula la política exterior, la crisis tecnológica y las alertas previas. La Comisión reproduce el informe presidencial de 6 de agosto de 2001; el informe identifica una amenaza y no anticipa el plan específico tal como se desarrolló. Se coteja su afirmación de que las 28 páginas siguen siendo secretas y se contextualizan su lectura del Proyecto para el Nuevo Siglo Estadounidense, el edificio 7 y el papel de la televisión. Las hipótesis de autoría o preconocimiento no se trasladan como hechos."
+          },
+          {
+            "start": 3200,
+            "end": 3600,
+            "sha256": "9451f65895ae1e6c6c2cfae3555efa18799232e4fae81918530cf10438a0457e",
+            "startSec": 7779,
+            "endSec": 8545,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El entrevistado plantea hipótesis sobre ejercicios de seguridad, derribo del vuelo 93, decisiones de gobierno y relaciones empresariales. El estudio público del vuelo documenta el impacto en Pensilvania a las 10:03 y el memorial histórico describe las circunstancias de su caída. La segunda parte trata de Irak, política exterior y poderes de vigilancia. Se distinguen las interpretaciones de Ramírez de la cronología de la ley federal del 26 de octubre de 2001. Se reusan los perfiles y atribuciones vigentes."
+          },
+          {
+            "start": 3600,
+            "end": 4000,
+            "sha256": "154078d3af1c946a0d40311ed4f09d9ce9ed1236daeca6d7e4fef116a54af9de",
+            "startSec": 8544,
+            "endSec": 9291,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Continúan los juicios geopolíticos y las hipótesis sobre seguros, operaciones de mercado, preconocimiento y la intervención de terceros. La nota 130 de la Comisión describe operaciones inusuales investigadas y descarta que acrediten conocimiento previo. Las hipótesis de demolición se contrastan con los informes técnicos separados sobre las Torres Gemelas y WTC 7. El cierre del tramo abre el debate sobre vigilancia y Total Information Awareness, sin convertir conjeturas en relaciones del grafo."
+          },
+          {
+            "start": 4000,
+            "end": 4240,
+            "sha256": "530bd4f92d554403bf6fec1493d22baf60b16673c565076437b61ca6e0cee990",
+            "startSec": 9289,
+            "endSec": 9737,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Ramírez vincula la vigilancia antiterrorista con empresas tecnológicas y alude a Irak y a otros atentados. Los hechos legislativos y organizativos se distinguen de las hipótesis sobre agendas, orígenes y relaciones de control. La parte final expone una tesis monetaria de 2001 a 2008 y termina con la despedida. Los registros de la Reserva Federal comprueban la fecha y magnitud del recorte de septiembre y las medidas anteriores al 11-S; la investigación federal de 2008 documentó varios factores."
+          }
+        ],
+        "readbackCharacters": 244705
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 4240,
+        "reviewedRanges": [
+          [
+            0,
+            400
+          ],
+          [
+            400,
+            800
+          ],
+          [
+            800,
+            1200
+          ],
+          [
+            1200,
+            1600
+          ],
+          [
+            1600,
+            2000
+          ],
+          [
+            2000,
+            2400
+          ],
+          [
+            2400,
+            2800
+          ],
+          [
+            2800,
+            3200
+          ],
+          [
+            3200,
+            3600
+          ],
+          [
+            3600,
+            4000
+          ],
+          [
+            4000,
+            4240
+          ]
+        ],
+        "reviewedSegments": 4240,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 4240,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 15,
@@ -2622,7 +3632,7 @@
       "sourceNodesDocumented": 10,
       "sourceRelationsDocumented": 9,
       "verifiedIndependentChecks": 0,
-      "qualityNotes": "Transcripción automática completa recuperada del Doc de IDEA LAB. 22 identidades con descripción biográfica y comentarios atribuidos al episodio, no a un hablante concreto salvo identificación clara. Las acusaciones sobre chantajes, operaciones militares, corrupción y motivaciones personales se mantienen como hipótesis de los participantes, no vínculos acreditados. No se añaden nuevos acontecimientos: varios temas de Ceuta se solapan con los ya documentados en la fuente 02. Pendientes audio, minutajes, contraste externo individual y comprobación de imágenes.",
+      "qualityNotes": "Transcripción automática completa recuperada del Doc de IDEA LAB. 22 identidades con descripción biográfica y comentarios atribuidos al episodio, no a un hablante concreto salvo identificación clara. Las acusaciones sobre chantajes, operaciones militares, corrupción y motivaciones personales se mantienen como hipótesis de los participantes, no vínculos acreditados. No se añaden nuevos acontecimientos: varios temas de Ceuta se solapan con los ya documentados en la fuente 02. Pendientes audio, minutajes, contraste externo individual y comprobación de imágenes.\n05/12/2026: lectura de los 2902 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 0,
@@ -2637,10 +3647,180 @@
       "personBiographiesFirst": true,
       "timelineEventIds": [],
       "referencesExistingCeutaTimelineFromSource": 2,
-      "participantCaution": "El presentador explica que Rubén Gisbert no participa en el programa; la cita no equivale a una declaración suya.",
+      "participantCaution": "El presentador explica que Rubén Gisbert no participa en el programa; la cita no equivale a una declaración suya. Colaborador anunciado. En la apertura del vídeo, Pedro Baños aclara que Rubén Gisbert está ausente de esta edición.",
       "imageRuntimeVerified": false,
       "identityCaution": "No confundir Alberto Iturralde (analista financiero) con Pedro Iturralde (músico y saxofonista); una imagen del segundo no puede utilizarse para el primero.",
-      "lastUpdated": "2026-11-10"
+      "lastUpdated": "2026-11-10",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "e366c146edcf95194d3a853f8d95f7c25d210da224bb89a14266c48717a8f454",
+        "unit": "caption_segments",
+        "totalUnits": 2902,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 320,
+            "sha256": "9500756334ae18cb5d592f21238cfdad23fa2ec8e4fb037baaebc4a959389a7b",
+            "startSec": 22,
+            "endSec": 788,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "La apertura explica un cambio de participantes y plantea una tesis sobre Ceuta. Los interlocutores vinculan la situación con Marruecos, la OTAN, AFRICOM y proyectos de gas. Se conservan las atribuciones y se distingue cooperación anunciada de sede de un mando o participación en una operación."
+          },
+          {
+            "start": 320,
+            "end": 640,
+            "sha256": "523b4df55fe6167735b1dd6d42f0f1b57f1e7af519fae5e4dd15f3660b803457",
+            "startSec": 786,
+            "endSec": 1509,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisa el análisis del Sahel, de proyectos de gasoducto y de la rivalidad internacional, además de las proyecciones sobre Marruecos. Las comparaciones históricas, los recuentos generales y las intenciones atribuidas requieren contraste. Se identifica el cambio a comentarios sobre el Congreso y contenido de terceros."
+          },
+          {
+            "start": 640,
+            "end": 960,
+            "sha256": "97355f0ea480edce59b8e0872797033bf511acf2ca1b9db7f42b5e54f6b02a99",
+            "startSec": 1506,
+            "endSec": 2246,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se separan opiniones de los interlocutores, estimaciones procedentes de redes, declaraciones de terceros y comentarios del chat. Las acusaciones sobre gobiernos, empresas y responsables políticos, las cifras sobre llegadas y las predicciones sobre la frontera se conservan atribuidas. Se identifica la discusión sobre invitaciones al G20."
+          },
+          {
+            "start": 960,
+            "end": 1280,
+            "sha256": "50136c5d1f9fdc6e0b815ba4e604e5d8ab3cc7f87306e1aafd8f0fac64da441a",
+            "startSec": 2244,
+            "endSec": 2927,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan afirmaciones sobre dirigentes y transacciones bursátiles, los comentarios personales y la relación que el programa propone entre la integración europea y la industrialización o el paro. Se diferencian datos publicados, inferencias causales y alegaciones personales. Se identifica la transición a imágenes de Gaza."
+          },
+          {
+            "start": 1280,
+            "end": 1600,
+            "sha256": "90cca9a65bc8f87c5ffa30b7bafdc5c0e47de0cd5ac730679c7616d86f58732f",
+            "startSec": 2925,
+            "endSec": 3623,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Las valoraciones sobre Gaza, los comentarios sobre litigios y las versiones sobre el acuerdo petrolero se mantienen atribuidos. Se excluyen del paso a notas públicas las alegaciones íntimas, ataques por origen y afirmaciones de operaciones encubiertas sin documentación. Se revisan comentarios sobre topónimos y comercio de Estados Unidos con Canadá."
+          },
+          {
+            "start": 1600,
+            "end": 1920,
+            "sha256": "5ad25075e0a0b71ae6619f789fde179c7e02d77bff0db608385e3e6333bf474f",
+            "startSec": 3621,
+            "endSec": 4336,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan anuncios sobre política espacial, comparaciones industriales y relatos de incidentes en aeropuertos alemanes. Las atribuciones de autoría, la supuesta fabricación de incidentes y los datos de producción quedan como afirmaciones del programa. Los detalles operativos sobre sistemas de armas quedan fuera del material publicable."
+          },
+          {
+            "start": 1920,
+            "end": 2240,
+            "sha256": "b21a694c11b24b0b30a9fdf8e6662d514c9506c3d9fd40f57fc2d32fd6d0b9fc",
+            "startSec": 4333,
+            "endSec": 5065,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisa la evolución atribuida a la guerra en Ucrania, la defensa civil en Finlandia, las huelgas y el supuesto relevo político en Kiev. El tramo vuelve a Gaza y recoge afirmaciones de terceros sobre propuestas políticas y campañas de comunicación. Se separan hechos documentados, caracterizaciones, cifras y pronósticos."
+          },
+          {
+            "start": 2240,
+            "end": 2560,
+            "sha256": "d2253914a8f163dcb5268cf6602a2177f7e57ef7da3b82ee2699af84db43b865",
+            "startSec": 5063,
+            "endSec": 5807,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo aborda cooperación internacional y campañas de comunicación financiadas, junto con interpretaciones sobre su efecto y pronósticos de conflicto. Las referencias a redes y prensa conservan su procedencia. Se distinguen documentos contractuales de extrapolaciones sobre influencia efectiva y alegaciones personales."
+          },
+          {
+            "start": 2560,
+            "end": 2880,
+            "sha256": "4e57d6284f7d6b2f86532a632bcb2855c57a8ec86f52402b682363d669504352",
+            "startSec": 5805,
+            "endSec": 6478,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan las intervenciones finales sobre religión y gobierno, noticias de Bélgica y Alemania, el papel de terceros y los comentarios sobre vigilancia e inteligencia artificial. Se diferencian comunicaciones públicas, opiniones, inferencias y alegaciones sobre capacidades o incidentes. La noticia de última hora queda descrita por el propio presentador como no confirmada."
+          },
+          {
+            "start": 2880,
+            "end": 2902,
+            "sha256": "3deaca810e4cc01e809dfc6520309739447372224010391012e8dc49461f636b",
+            "startSec": 6476,
+            "endSec": 6536,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Despedida y referencias a los canales. Último segmento hasta 01:48:56, con cierre del texto minutado."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "e366c146edcf95194d3a853f8d95f7c25d210da224bb89a14266c48717a8f454",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 2902,
+        "reviewedRanges": [
+          [
+            0,
+            320
+          ],
+          [
+            320,
+            640
+          ],
+          [
+            640,
+            960
+          ],
+          [
+            960,
+            1280
+          ],
+          [
+            1280,
+            1600
+          ],
+          [
+            1600,
+            1920
+          ],
+          [
+            1920,
+            2240
+          ],
+          [
+            2240,
+            2560
+          ],
+          [
+            2560,
+            2880
+          ],
+          [
+            2880,
+            2902
+          ]
+        ],
+        "reviewedSegments": 2902,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 2902,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 17,
@@ -9855,7 +11035,7 @@
           "inReview": true,
           "imageAtGraphNode": "retratos_candidatos_por_persona_o_iconos",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 139679,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "structuredStatements": 33,
@@ -9873,7 +11053,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "c472b5d2e4dadd1df6bc2eaec23b8995bcbc5709221bbc18b8f980ea4de6b4bd"
         },
         "analysisCoverage": {
           "percent": 72,
@@ -9885,8 +11066,8 @@
             "entities": 13,
             "relations": 12,
             "biographies": 0,
-            "statements": 33,
-            "independentChecks": 1,
+            "statements": 37,
+            "independentChecks": 5,
             "verifiedTimelineEvents": 1,
             "captionSegments": 3972,
             "expectedEntities": 12,
@@ -9902,7 +11083,219 @@
             "cronologia": 1.3,
             "qa": 2
           },
-          "nextAction": "Ampliar biografías y normalizar identidades"
+          "nextAction": "Texto de Drive completo, 3972/3972 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "c472b5d2e4dadd1df6bc2eaec23b8995bcbc5709221bbc18b8f980ea4de6b4bd",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 3972,
+            "reviewedRanges": [
+              [
+                0,
+                320
+              ],
+              [
+                320,
+                640
+              ],
+              [
+                640,
+                960
+              ],
+              [
+                960,
+                1280
+              ],
+              [
+                1280,
+                1600
+              ],
+              [
+                1600,
+                1920
+              ],
+              [
+                1920,
+                2240
+              ],
+              [
+                2240,
+                2560
+              ],
+              [
+                2560,
+                2880
+              ],
+              [
+                2880,
+                3200
+              ],
+              [
+                3200,
+                3520
+              ],
+              [
+                3520,
+                3840
+              ],
+              [
+                3840,
+                3972
+              ]
+            ],
+            "reviewedSegments": 3972,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 3972,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "c472b5d2e4dadd1df6bc2eaec23b8995bcbc5709221bbc18b8f980ea4de6b4bd",
+          "unit": "caption_segments",
+          "totalUnits": 3972,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 320,
+              "sha256": "75c9eaad01b3116bb8ae6417dc3c927c163dc8df68e0fa2dc026651ebd9931be",
+              "startSec": 0,
+              "endSec": 812,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Prólogo y arranque: el entrevistado presenta sus declaraciones como parte de su defensa. Relata supuestos flujos financieros y un supuesto encargo de inteligencia sin documentación primaria en este tramo. Se conservan las notas preexistentes sobre primarias, magistratura y financiación como contexto; se excluyen detalles íntimos y acusaciones a terceros."
+            },
+            {
+              "start": 320,
+              "end": 640,
+              "sha256": "cbc9ee4092e63ad1323dd46398f9ee019462d8740bfbe98ab92659642136b478",
+              "startSec": 810,
+              "endSec": 1608,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se leen la pausa promocional, el relato sobre informes y coincidencia con Carvajal en prisión, las atribuciones a servicios de inteligencia y referencias a un supuesto archivo y encargos. Se distinguen conversaciones recordadas, interpretaciones y posibles actuaciones documentables; ningún dato del relato acredita por sí solo financiación, sobornos ni operaciones."
+            },
+            {
+              "start": 640,
+              "end": 960,
+              "sha256": "3ee58b68294f7c9beea686244d3bb590e0f8cd8771cd09243013af9a97f2a311",
+              "startSec": 1605,
+              "endSec": 2413,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El entrevistado entrelaza la circulación de un supuesto informe de 2014, recortes en medios y su interpretación de un accidente ferroviario con opiniones políticas. Se registra la mención del accidente como tema del episodio, sin atribuir responsabilidades a partir de esa especulación. Publicidad y reflexiones sobre prisión incluidos."
+            },
+            {
+              "start": 960,
+              "end": 1280,
+              "sha256": "0a257dc5fa65c370612c182097643076c6b835ae2e6e354a7d9010c4ff552f00",
+              "startSec": 2411,
+              "endSec": 3209,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se diferencian el relato personal sobre trato penitenciario y detención, las conjeturas sobre archivos, cuentas y procesos, y el inicio de su versión sobre una declaración en la causa de la tarjeta digital. No se asignan órdenes ni conductas personales sin expedientes o resoluciones."
+            },
+            {
+              "start": 1280,
+              "end": 1600,
+              "sha256": "fb031f97fa866eb237eb37095a5fcb8bdb5f2b181e6b33b7f5c442a8f03328de",
+              "startSec": 3207,
+              "endSec": 4027,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Continuación de la versión de parte sobre circulación de datos, actuación fiscal y judicial, sus empresas y las distintas piezas de Tándem y Kitchen. Se separan hechos procesales de hipótesis y se excluyen datos íntimos. La transcripción registra una pausa publicitaria."
+            },
+            {
+              "start": 1600,
+              "end": 1920,
+              "sha256": "0725bce57b4eb35c4f1b62c87b9d9fae1c39bbce64925e423a0e567923879d60",
+              "startSec": 4025,
+              "endSec": 4842,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El entrevistado plantea una hipotética investigación parlamentaria y ofrece su interpretación del ascenso político y su trayectoria profesional. Los comentarios sobre identidad, salud y vida privada son inferencias no verificadas y quedan fuera del grafo. No se resuelven iniciales como identificaciones."
+            },
+            {
+              "start": 1920,
+              "end": 2240,
+              "sha256": "dbbd9de7a8bf2b45ce71b6ef5bce80937dcb1c9158f0f7f2bc3952b0d777da01",
+              "startSec": 4840,
+              "endSec": 5634,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Revisadas las afirmaciones sobre vigilancia, grabaciones, inteligencia y Pegasus. La investigación judicial del programa, que requiere fuentes propias, no corroboraría por sí sola la autoría ni el contenido que se le atribuye. Ante afirmaciones no corroboradas, no se incorporan relaciones de espionaje, coerción ni actividad económica."
+            },
+            {
+              "start": 2240,
+              "end": 2560,
+              "sha256": "fe63d4e9b6c5a7aa59ebf2f0c5252090fbcbbd72a11b802e9e19dcbc48e7ade8",
+              "startSec": 5630,
+              "endSec": 6403,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se leen las versiones de la defensa relativas a dos procedimientos de naturaleza distinta, el supuesto origen de otras piezas y una absolución tratada en auditorías previas. Preservada la diferencia entre resolución de una pieza y sentido de un segundo procedimiento. Sin detalles personales ni acusaciones de autoría."
+            },
+            {
+              "start": 2560,
+              "end": 2880,
+              "sha256": "916779b38b01c722704d639ee8069ad87b51d96a58195a7f1cb553294af8e8b3",
+              "startSec": 6400,
+              "endSec": 7202,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se distinguen reflexiones del entrevistado, versiones sobre contactos y salida de Carvajal de Venezuela y conjeturas sobre actuaciones en Estados Unidos. Los datos judiciales fechados requieren comprobación propia; se excluyen patrimonio y vida privada presentados sin evidencia verificable."
+            },
+            {
+              "start": 2880,
+              "end": 3200,
+              "sha256": "1d7c19595bc58c10d062f246228fd354ed652c974ec289450994a9331a10e134",
+              "startSec": 7199,
+              "endSec": 8017,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo combina la interpretación sobre Venezuela y Cuba, recuerdos de inteligencia vinculados a los años de la Transición, comparaciones militares y una predicción sobre María Corina Machado. No se convierten pronósticos, opiniones o bravatas en hechos. Se excluyen detalles operativos especulativos."
+            },
+            {
+              "start": 3200,
+              "end": 3520,
+              "sha256": "03f1c372ebe073c0692e1aea6ccf0dd16a14523e00f29938730d7cbd126b2ffa",
+              "startSec": 8015,
+              "endSec": 8820,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Relatos sobre Almaraz, Guinea Ecuatorial y la política exterior de Estados Unidos. Se delimitan tesis del entrevistado y atribuciones que solo podrían acreditarse mediante documentos independientes. No se elevan a hechos acusaciones de sabotaje, financiación, narcotráfico o actuación judicial futura."
+            },
+            {
+              "start": 3520,
+              "end": 3840,
+              "sha256": "3a072eb6ece6ba700166136faf49f6d678533af33bb18594331a54176a0aae57",
+              "startSec": 8819,
+              "endSec": 9613,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se lee la versión del entrevistado sobre las circunstancias de la abdicación, sus relaciones con el servicio de inteligencia, archivos, causas judiciales y repercusión mediática. La fecha de la sucesión institucional es verificable por separado; las atribuciones privadas y de salud quedan excluidas."
+            },
+            {
+              "start": 3840,
+              "end": 3972,
+              "sha256": "12c32aae756f166bbc077e56edf947c934ad89e6af655b13b6c24677e6944723",
+              "startSec": 9612,
+              "endSec": 9883,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Tramo final: cierra su versión sobre un aplazamiento procesal, agradece la entrevista y presenta sus publicaciones. Leídos también promoción y despedida. Sigue pendiente cotejo de voces y audio, revisión editorial integral y verificación independiente de las afirmaciones."
+            }
+          ]
         }
       },
       {
@@ -9926,7 +11319,7 @@
           "inReview": true,
           "imageAtGraphNode": "retratos_candidatos_por_persona_o_iconos",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 76846,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "timecodedTranscriptStoredInDrive": true,
@@ -9939,7 +11332,8 @@
           "timecodedTranscriptImportedAt": "2026-11-12",
           "timecodedTranscriptContentImported": true,
           "timecodedTranscriptNotesReviewed": 12,
-          "timecodedTranscriptNotesAudioMatched": false
+          "timecodedTranscriptNotesAudioMatched": false,
+          "timecodedTranscriptSha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac"
         },
         "analysisCoverage": {
           "percent": 57,
@@ -9951,8 +11345,8 @@
             "entities": 7,
             "relations": 6,
             "biographies": 0,
-            "statements": 12,
-            "independentChecks": 1,
+            "statements": 16,
+            "independentChecks": 5,
             "verifiedTimelineEvents": 1,
             "captionSegments": 2294,
             "expectedEntities": 10,
@@ -9968,7 +11362,136 @@
             "cronologia": 1.3,
             "qa": 2
           },
-          "nextAction": "Ampliar biografías y normalizar identidades"
+          "nextAction": "Texto de Drive completo, 2294/2294 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 2294,
+            "reviewedRanges": [
+              [
+                0,
+                320
+              ],
+              [
+                320,
+                640
+              ],
+              [
+                640,
+                960
+              ],
+              [
+                960,
+                1280
+              ],
+              [
+                1280,
+                1600
+              ],
+              [
+                1600,
+                1920
+              ],
+              [
+                1920,
+                2294
+              ]
+            ],
+            "reviewedSegments": 2294,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 2294,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac",
+          "unit": "caption_segments",
+          "totalUnits": 2294,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 320,
+              "sha256": "b56056492bc70756065f093175f31f00b0ae9bd667453d4d981e179923c0b843",
+              "startSec": 0,
+              "endSec": 722,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Presentación de Pedro Baños y Juan Manuel de Prada y contextualización de la novela con el pícaro y la batalla. Se reusan los anclajes previos sobre alistamiento, operación Barbarroja y retirada. El relato combina ficción, testimonios familiares, memorias del capitán Palacios y referencias a Krasny Bor, prisioneros y el retorno en el Semíramis. Las cifras de combatientes y bajas se mantienen atribuidas cuando la entrevista no aporta documentación."
+            },
+            {
+              "start": 320,
+              "end": 640,
+              "sha256": "100fa33c3ca44110ce3b5e5b5c998450dccb56b741704e320bf68d8189f479cc",
+              "startSec": 719,
+              "endSec": 1460,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se conserva la lectura previa de las memorias y del cautiverio. De Prada atribuye a Carrero Blanco el giro de Franco y menciona un documento que no se muestra en este pasaje. El relevo de Serrano Suñer por Jordana, la Guerra Fría, el retorno de prisioneros y el Madrid de los años cincuenta sirven de marco histórico y literario. La analogía con el PSOE se conserva como interpretación del autor."
+            },
+            {
+              "start": 640,
+              "end": 960,
+              "sha256": "6607f602670a425324178f8262cfe136a947b45c2589c6b427b28c07f82a4f9c",
+              "startSec": 1456,
+              "endSec": 2247,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El diálogo interpreta el desarrollismo, la oposición al franquismo, la hegemonía partidista y la definición constitucional, junto con valoraciones morales y políticas. El «99 %» de apoyo al régimen es una expresión del invitado sin encuesta o serie identificada en la transcripción. Las analogías y las alegaciones personales de los interlocutores no sustentan continuidad probada ni culpabilidad."
+            },
+            {
+              "start": 960,
+              "end": 1280,
+              "sha256": "9b74b2069fe103eb47ccb61df19996b5e664a8d02dbc22c96c3a186073d5db9b",
+              "startSec": 2243,
+              "endSec": 3020,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Los pasajes sobre familia, derechos, aborto, educación, Trump, Milei y polarización expresan opiniones y pronósticos de los participantes. Al abordar el accidente ferroviario, los interlocutores sugieren una conexión entre liberalización y mantenimiento. El episodio no aporta una reconstrucción técnica que permita atribuir una causa."
+            },
+            {
+              "start": 1280,
+              "end": 1600,
+              "sha256": "799da2f53633daf75e5cdec7add6a5bb8f287f5603cbd205df7e21b222956a58",
+              "startSec": 3018,
+              "endSec": 3791,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El cierre de la discusión ferroviaria enlaza con una interpretación de plutocracia y afirmaciones sobre vacunas, presupuestos y Ucrania. Se distingue el alcance de la evidencia de la EMA sobre Comirnaty de la afirmación genérica del invitado. Las alusiones a estrategia estadounidense, Líbano, OTAN, Ceuta, Melilla, Maduro y Le Pen se registran como posiciones, incidentes aludidos o escenarios, según la evidencia aportada en el texto."
+            },
+            {
+              "start": 1600,
+              "end": 1920,
+              "sha256": "2f7df9bc0d410ee98aeffe7a6c1a4789e0b587d16bdb6751c1e67ec4f757fe27",
+              "startSec": 3788,
+              "endSec": 4581,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Los comentarios sobre Junta de Paz, Groenlandia, ONU, derecho internacional, identidad europea e inmigración se contextualizan como opiniones y pronósticos. El debate incluye Rusia y UE, gasto, pensiones y analogías históricas. Las descalificaciones personales o por colectivos no se incorporan como entidades, relaciones ni hechos en el grafo."
+            },
+            {
+              "start": 1920,
+              "end": 2294,
+              "sha256": "e84bdb7cab1576958c126538fef980f11c9743388e3dc57c6203324a704aedb7",
+              "startSec": 4579,
+              "endSec": 5490,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se reusan las notas previas sobre Rusia. La afirmación territorial sobre Ucrania se delimita con A/RES/ES-11/4. Las valoraciones sobre universidades y la política española, incluidas alusiones a corrupción, quedan atribuidas. Las conjeturas sobre apagón, accidente ferroviario y DANA se mantienen como tales. Para el apagón se añade el contraste de los informes técnicos sobre el 28 de abril de 2025. Se cubren las previsiones demoscópicas y la despedida hasta el último segmento."
+            }
+          ],
+          "readbackCharacters": 129967
         }
       },
       {
@@ -9992,7 +11515,7 @@
           "inReview": true,
           "imageAtGraphNode": "retratos_wikipedia_o_iconos_fallback",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 142446,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "structuredStatements": 28,
@@ -10009,7 +11532,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27"
         },
         "analysisCoverage": {
           "percent": 71,
@@ -10021,8 +11545,8 @@
             "entities": 11,
             "relations": 10,
             "biographies": 0,
-            "statements": 28,
-            "independentChecks": 1,
+            "statements": 32,
+            "independentChecks": 5,
             "verifiedTimelineEvents": 1,
             "captionSegments": 3847,
             "expectedEntities": 11,
@@ -10038,7 +11562,219 @@
             "cronologia": 1.3,
             "qa": 2
           },
-          "nextAction": "Ampliar biografías y normalizar identidades"
+          "nextAction": "Texto de Drive completo, 3847/3847 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 3847,
+            "reviewedRanges": [
+              [
+                0,
+                320
+              ],
+              [
+                320,
+                640
+              ],
+              [
+                640,
+                960
+              ],
+              [
+                960,
+                1280
+              ],
+              [
+                1280,
+                1600
+              ],
+              [
+                1600,
+                1920
+              ],
+              [
+                1920,
+                2240
+              ],
+              [
+                2240,
+                2560
+              ],
+              [
+                2560,
+                2880
+              ],
+              [
+                2880,
+                3200
+              ],
+              [
+                3200,
+                3520
+              ],
+              [
+                3520,
+                3840
+              ],
+              [
+                3840,
+                3847
+              ]
+            ],
+            "reviewedSegments": 3847,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 3847,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27",
+          "unit": "caption_segments",
+          "totalUnits": 3847,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 320,
+              "sha256": "fb82cc71563684b16bbd7aee48761aa38a8f6e567e42f8b54db89b5e4050fbe7",
+              "startSec": 0,
+              "endSec": 729,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El montaje de apertura, la promoción editorial y la entrevista cumplen funciones distintas. La defensa del golpe de julio de 1936 y la crítica a la ley de memoria son valoraciones del entrevistado. La escena atribuida al Madrid de marzo de 1939 requiere separar recuerdo, fecha y documentación de la capitulación."
+            },
+            {
+              "start": 320,
+              "end": 640,
+              "sha256": "c9e770e92a673da95aad50d23df2fed667d66609da1ef24d86e0e58d9a787b4a",
+              "startSec": 726,
+              "endSec": 1422,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo mezcla bajas de combate, víctimas de retaguardia, mortalidad indirecta y natalidad contrafactual. Distingue categorías y bases antes de comparar cifras. Se anclan las discusiones sobre Constitución de 1931, elecciones de 1933, octubre de 1934, elecciones de 1936 y asesinato de Calvo Sotelo como declaraciones atribuidas."
+            },
+            {
+              "start": 640,
+              "end": 960,
+              "sha256": "2afad4cadd17dad59d22d717a637b1722b427aab46a4683c393b5f2389acf857",
+              "startSec": 1420,
+              "endSec": 2116,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El relato interpreta la carta de Franco, las intenciones de Azaña y la actuación de Martínez Barrio, Mola y las organizaciones de la época. La lectura del golpe de 1936 y la comparación con el 23-F son tesis del invitado. La propia conversación corrige al 20 de julio la fecha de la muerte de Sanjurjo."
+            },
+            {
+              "start": 960,
+              "end": 1280,
+              "sha256": "c1d08ac39552da6bf1a1ef2e18a56e21c7fe927af528004f821b6d65ede4ae84",
+              "startSec": 2115,
+              "endSec": 2861,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "La carrera y el ascenso de Franco, el Ejército de África y la distribución de efectivos se tratan como temas ya anclados. La discusión sobre el mando único distingue deliberación y nombramiento. La cronología entre la caída de la monarquía y la violencia anticlerical requiere separar episodios."
+            },
+            {
+              "start": 1280,
+              "end": 1600,
+              "sha256": "7d46d1afa74395f21d6e85b87ee19d0e59196edb82076820eaf761703d622def",
+              "startSec": 2859,
+              "endSec": 3635,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se mantienen diferenciados la persecución religiosa, los daños patrimoniales, las cifras atribuidas, las anécdotas sin acreditación y la calificación propuesta por el entrevistado. Se identifica la discusión de la represión en ambas zonas y el asesinato de Lorca. Las explicaciones de motivos requieren respaldo independiente."
+            },
+            {
+              "start": 1600,
+              "end": 1920,
+              "sha256": "9969762cc370db4e9a4ca02cd1e73f0c77ed1bbca959e4dfd341b778de69f46d",
+              "startSec": 3633,
+              "endSec": 4354,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan los ejemplos sobre posicionamientos de intelectuales, depuraciones y exilios, distinguiendo adscripción política de desplazamiento biográfico. La conversación sobre el Guernica mezcla motivos iconográficos con una afirmación sobre el encargo y los bocetos. Se retoma el avance del Ejército de África como explicación del entrevistado."
+            },
+            {
+              "start": 1920,
+              "end": 2240,
+              "sha256": "530b984ec92f1ed134e690d80399de1f68dbeb791db673fbcb35a32f0f514ad8",
+              "startSec": 4352,
+              "endSec": 5075,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo distingue no intervención, ayuda gubernamental, opinión pública y voluntariado. Se conserva la atribución de la lectura del memorando Hossbach. Las comparaciones de ayuda exterior y de las Brigadas Internacionales manejan efectivos, estimaciones y fechas con criterios distintos."
+            },
+            {
+              "start": 2240,
+              "end": 2560,
+              "sha256": "44cfa4a3cc0b41c974bbb26a6af67e187c25a17a1b2e2ba31e85738cbec05fc8",
+              "startSec": 5072,
+              "endSec": 5806,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El relato aborda violencia contra extranjeros, la continuidad institucional republicana y las sacas de Paracuellos. Las anécdotas y los recuentos se mantienen atribuidos. Se distingue el bombardeo documentado de Gernika de las afirmaciones del entrevistado sobre legalidad, objetivos y población."
+            },
+            {
+              "start": 2560,
+              "end": 2880,
+              "sha256": "71928c30e75d2af0cde9b1dba128a2c29b538334b7df6328bf5f89eb88f97bba",
+              "startSec": 5803,
+              "endSec": 6549,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El entrevistado propone cifras de víctimas, atribuye la destrucción al bombardeo y a los incendios posteriores y ofrece una hipótesis sobre George Steer y el rearme británico. Se mantiene la diferencia entre un listado nominal, un total de víctimas y las motivaciones no demostradas. Empieza el bloque sobre financiación y reservas de oro."
+            },
+            {
+              "start": 2880,
+              "end": 3200,
+              "sha256": "76a654db635b25605fc6e02827b5d122efe77e03f18f9f73e73d76b83822282d",
+              "startSec": 6546,
+              "endSec": 7244,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisa la secuencia del traslado del oro, las tesis sobre custodia y financiación, la digresión sobre la Segunda Guerra Mundial y la evacuación a la URSS. Se separan hechos, atribuciones y analogías. Comienza el sitio del Alcázar de Toledo, con las explicaciones dadas para el desvío de las fuerzas sublevadas."
+            },
+            {
+              "start": 3200,
+              "end": 3520,
+              "sha256": "7f48fae4b2df4ca2452841e803d08ebee9778a424e68e491b3e6756ff050dab3",
+              "startSec": 7242,
+              "endSec": 7970,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo cubre Alcázar, fuerzas de orden, frente norte, Brunete, Jarama, Guadalajara y Teruel. Las fechas y sucesos quedan separados de las valoraciones sobre moral, fuerzas y carácter decisivo de cada batalla, y de las alternativas contrafactuales."
+            },
+            {
+              "start": 3520,
+              "end": 3840,
+              "sha256": "7f8a20f45e74992a8119a2b8b7ca667e9972dfe5cec12ca3778fc5e3f369c263",
+              "startSec": 7968,
+              "endSec": 8658,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan los tramos sobre Rojo, Teruel y Ebro y el supuesto escenario de una victoria republicana. Se detectan correcciones orales y errores de reconocimiento. Las respuestas rápidas sobre intervención extranjera, represión y cronología condensan las posturas del invitado y requieren el contexto de la conversación."
+            },
+            {
+              "start": 3840,
+              "end": 3847,
+              "sha256": "15ce6f3245a13fc25150a20f85c86caa5a47f081e54b2d7070cb89d33f8d06dc",
+              "startSec": 8656,
+              "endSec": 8673,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Cierre y agradecimientos. El último segmento termina en 02:24:33. El texto minutado concluye con la despedida y queda completo."
+            }
+          ]
         }
       },
       {
@@ -10062,7 +11798,7 @@
           "inReview": true,
           "imageAtGraphNode": "retratos_wikipedia_o_iconos_fallback",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 76846,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "timecodedTranscriptStoredInDrive": true,
@@ -10073,7 +11809,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e"
         },
         "analysisCoverage": {
           "percent": 30,
@@ -10085,8 +11822,8 @@
             "entities": 8,
             "relations": 7,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 8,
+            "independentChecks": 8,
             "verifiedTimelineEvents": 0,
             "captionSegments": 2182,
             "expectedEntities": 10,
@@ -10102,7 +11839,122 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 2182/2182 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 2182,
+            "reviewedRanges": [
+              [
+                0,
+                350
+              ],
+              [
+                350,
+                700
+              ],
+              [
+                700,
+                1050
+              ],
+              [
+                1050,
+                1400
+              ],
+              [
+                1400,
+                1750
+              ],
+              [
+                1750,
+                2182
+              ]
+            ],
+            "reviewedSegments": 2182,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 2182,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e",
+          "unit": "caption_segments",
+          "totalUnits": 2182,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 350,
+              "sha256": "14995f833523e4d90879b2da89ad244ad6206ac5446681cabb2fc97236e12ab5",
+              "startSec": 0,
+              "endSec": 941,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La apertura es un avance del episodio. La entrevista pasa de la presentación y la promoción de La ciudad sin luz a la novela de ficción ambientada en el París ocupado. De Prada describe una investigación con correspondencia, expedientes y hemerotecas francesas y catalanas. Sus cálculos sobre la proporción documental y juicios sobre artistas se mantienen atribuidos. La conexión ya registrada con Falange se sitúa desde 00:05:28. Entre 00:13:59 y el cierre del lote, el invitado aborda el armisticio de 1940, la resistencia y la legislación antisemita de Vichy. Distinguir la existencia de legislación persecutoria de la comparación de su rigor con la alemana."
+            },
+            {
+              "start": 350,
+              "end": 700,
+              "sha256": "1ababfad4e8ad1df64919a5f2c1b08305a7427d628117270b39dd70d113b43b8",
+              "startSec": 938,
+              "endSec": 1869,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se conservan los anclajes sobre el trato a exiliados españoles en Francia y el papel de Hitler, Stalin y la URSS en la cronología de 1941. La tesis de ausencia absoluta de resistencia hasta entonces se contrasta con un informe policial de noviembre de 1940 que recoge una manifestación en París. El relato sobre Pétain y de Gaulle se distingue de alegaciones colectivas sobre colaboración. Respecto de Picasso, separar su candidatura como caso excepcional, las anécdotas de Breker, el salvoconducto y la caja bancaria —carentes de expediente en la entrevista— y la afiliación comunista de 1944 documentada por el museo."
+            },
+            {
+              "start": 700,
+              "end": 1050,
+              "sha256": "8b596340e337843caf40157293e538a493f2edeff119b00b34277fbff1b5fb95",
+              "startSec": 1866,
+              "endSec": 2797,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se cierra la discusión sobre el peso relativo del frente oriental y Normandía. La oposición entre ambos frentes y las acusaciones de ocultamiento son interpretaciones del invitado. Le siguen la leyenda negra, carlismo, éxodo republicano, retornos y cooperación cultural en el exilio. Los motivos y cifras propuestos se registran como alegaciones o ejemplos y se conserva la nota biográfica de Marañón. La RANME sitúa su partida a París en otoño de 1936, frente al año 1937 que se dice en el episodio."
+            },
+            {
+              "start": 1050,
+              "end": 1400,
+              "sha256": "30dc9a459bde81e19f814f22e5b29e623515e1019fa10ab53ef042c6c5f794ad",
+              "startSec": 2793,
+              "endSec": 3735,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El invitado ubica en enero de 1939 una escena de Marañón y Lequerica en una estación; el nombramiento oficial de Lequerica a Francia es de 10 de marzo. Se distingue ese dato de los detalles de la escena, del acto de 1941 y de la discusión de la «tercera España», que requieren fuentes propias. Se preservan las notas sobre Franco y Serrano Súñer y se contrastan con los decretos de septiembre de 1942. Las opiniones sobre la memoria, Paracuellos, fidelidades familiares y cambios sociales se atribuyen al invitado sin derivar vínculos o intenciones."
+            },
+            {
+              "start": 1400,
+              "end": 1750,
+              "sha256": "34ca76d73609323db296b4013364d9c189bd5cef07b9024ded7851fda6ae84a7",
+              "startSec": 3733,
+              "endSec": 4650,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se revisan las opiniones sobre miedo, estigma, propaganda y memoria histórica, y la secuencia filosofía-ideología que incluye Descartes, Kant y Hegel. La interpretación que el invitado hace de la Ley de Memoria Democrática se acota con su artículo 38. Los comentarios sobre precios, clima, identidad de género y migración son valoraciones del invitado. El pasaje incluye expresiones despectivas y causalidades que no aportan evidencia específica ni requieren entradas nuevas en el grafo."
+            },
+            {
+              "start": 1750,
+              "end": 2182,
+              "sha256": "f7d4f9cd4bffdcb855d44a8ba707f108c71839908ade2189b4fb0b80438e3973",
+              "startSec": 4647,
+              "endSec": 5763,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se cubren la lectura atribuida a Tolkien, la discusión religiosa sobre Iglesia, parusía, cifras de creyentes, testimonio y pensamiento tradicional, y las alusiones a C. S. Lewis y Chesterton. Son referencias o valoraciones contextuales, con posibles errores de reconocimiento en nombres y citas. El Decreto de Unificación se fecha por su texto original. La entrevista termina con la caracterización de la novela como esperpento y picaresca, la crítica literaria y la despedida. No se repiten perfiles ni se convierten valoraciones culturales o teológicas en hitos."
+            }
+          ],
+          "readbackCharacters": 125106
         }
       },
       {
@@ -10126,7 +11978,7 @@
           "inReview": true,
           "imageAtGraphNode": "pendiente_verificacion",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 274234,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "structuredStatements": 20,
@@ -10143,7 +11995,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "3a7235f67fb267016beb38c8b8a5bf028ac57e7423323f37062174f7719fef48"
         },
         "analysisCoverage": {
           "percent": 53,
@@ -10155,8 +12008,8 @@
             "entities": 9,
             "relations": 8,
             "biographies": 0,
-            "statements": 20,
-            "independentChecks": 4,
+            "statements": 31,
+            "independentChecks": 14,
             "verifiedTimelineEvents": 4,
             "captionSegments": 7278,
             "expectedEntities": 21,
@@ -10172,7 +12025,164 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 7278/7278 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "3a7235f67fb267016beb38c8b8a5bf028ac57e7423323f37062174f7719fef48",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 7278,
+            "reviewedRanges": [
+              [
+                0,
+                800
+              ],
+              [
+                800,
+                1600
+              ],
+              [
+                1600,
+                2400
+              ],
+              [
+                2400,
+                3200
+              ],
+              [
+                3200,
+                4000
+              ],
+              [
+                4000,
+                4800
+              ],
+              [
+                4800,
+                5600
+              ],
+              [
+                5600,
+                6400
+              ],
+              [
+                6400,
+                7278
+              ]
+            ],
+            "reviewedSegments": 7278,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 7278,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "3a7235f67fb267016beb38c8b8a5bf028ac57e7423323f37062174f7719fef48",
+          "unit": "caption_segments",
+          "totalUnits": 7278,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 800,
+              "sha256": "61d23296e11d40d104d6ad8de9b6184ee393148334f2f2dbd7f6e94c17dfd922",
+              "readAt": "2026-12-05",
+              "startSec": 1,
+              "endSec": 1791,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Apertura, relato personal de recreaciones de Omaha en los aniversarios 75 y 80, contexto de entreguerras, reparaciones e inflación y lectura del ascenso de Hitler. El invitado usa la metáfora del póker para explicar cómo interpreta la política exterior alemana y la reacción ante la invasión de Polonia. Pasa por el debate del Acuerdo de Múnich, la militancia inicial, el intento de golpe de 1923, la condena y el nombramiento de 1933, la represión y los comentarios sobre Mein Kampf y un segundo manuscrito. Se preservan las fichas anteriores de Hitler, Hess y Göring y la cronología de Polonia; las anécdotas y las reconstrucciones psicológicas quedan como afirmaciones atribuidas. El registro fotográfico distingue la llegada de Chamberlain al aeródromo y su intervención posterior."
+            },
+            {
+              "start": 800,
+              "end": 1600,
+              "sha256": "33af73d0fead6aab32a5ba43720815d1df88aa1efcd3c9e0aec4a0615d3387d8",
+              "readAt": "2026-12-05",
+              "startSec": 1788,
+              "endSec": 3684,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Consolidación de la dictadura, Dachau, persecución antijudía y boicot a comercios, ley habilitante, muerte de Hindenburg, obra pública, propaganda, fines políticos de los Juegos de Berlín, purga de las SA y pogromo de noviembre de 1938. Luego se repasan el pacto germano-soviético, la invasión de Polonia, las declaraciones de guerra, Noruega, la posición de Japón y el inicio de la campaña francesa. El análisis previo cubría a Stalin, Mussolini, Goebbels, Hindenburg, Speer, Polonia y los dos hitos de 1939. Se añaden precisiones documentales sobre la persecución legal y el régimen jurídico de Danzig. Las explicaciones del invitado sobre motivaciones, popularidad y alcance de los acuerdos son atribuidas."
+            },
+            {
+              "start": 1600,
+              "end": 2400,
+              "sha256": "222a1f73cd2e2b019219de4dd20226a571b2f664839ccd3ad0e58a7a8d8a0d82",
+              "readAt": "2026-12-05",
+              "startSec": 3681,
+              "endSec": 5471,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Campaña de Francia, evacuación de Dunkerque, ocupación y colaboración, resistencia británica y ataque alemán a la URSS. Hernández plantea contrafactuales sobre Gran Bretaña y el frente oriental y atribuye peso a decisiones de mando, represión, ocupación y recursos. El ataque a la URSS y la ficha de Stalin ya estaban documentados. Sigue el debate sobre Pearl Harbor en el que el invitado descarta la tesis de la bandera falsa, la entrada estadounidense y su capacidad industrial y logística, y el contraste entre el frente del Pacífico y el peso del frente oriental. Quedan como interpretaciones y cifras aproximadas las hipótesis sobre conocimiento previo, preparación, motivaciones individuales y comparativas de producción que el texto no permite confirmar."
+            },
+            {
+              "start": 2400,
+              "end": 3200,
+              "sha256": "407de388b11d7e56444101ba1464a6bc74a235e4fa506de6c9d5ab6add81e2ce",
+              "readAt": "2026-12-05",
+              "startSec": 5469,
+              "endSec": 7360,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Compara la ofensiva soviética Bagration con el peso de Normandía y narra Dieppe, el aplazamiento meteorológico del Día D, Omaha y la campaña posterior, con incidentes de fuego amigo. Continúa por las Ardenas, el cierre en Berlín, la muerte de Hitler y Eva Braun, los rumores de fuga que el invitado descarta y el perfil de Goebbels. El texto discrepa del informe aliado sobre la luz lunar prevista para Normandía. La eficacia relativa, la moral militar, el efecto de sustancias y las anécdotas del búnker requieren atribución y contraste independiente; las fichas anteriores de Hitler, Goebbels, Rommel y Valquiria se conservan."
+            },
+            {
+              "start": 3200,
+              "end": 4000,
+              "sha256": "5685d4f4edcfc71e62d848ee857e5bdaa162a35f874d7f2820894ed7d69a08da",
+              "readAt": "2026-12-05",
+              "startSec": 7356,
+              "endSec": 9241,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Cierra el perfil de Himmler con su interés por el ocultismo, las SS, un castillo que el texto identifica de forma imprecisa y la cautela sobre su finalidad. Sigue el perfil de Göring y el de Rommel, con mitificación, logística, preguntas sobre posición ideológica y su muerte tras la represión de la conjura de 1944. Se cotejan las fichas anteriores de Himmler, Göring, Rommel, Montgomery y Stauffenberg con el episodio. Después se habla de intentos contra Hitler, Valquiria, Auschwitz y otros centros de asesinato, la persecución, los asesinatos masivos de judíos y los indicios sobre lo que sabían los responsables. Se documenta el papel de Wannsee y se corrige la generalización sobre la ausencia de las SS en el norte de África. Descripciones operativas y anécdotas sensibles se omiten de las nuevas notas."
+            },
+            {
+              "start": 4000,
+              "end": 4800,
+              "sha256": "3dc4741550e55fb940dec8eba8ea2cc53e5dab99ab39fb3a61e87cde16f2a88a",
+              "readAt": "2026-12-05",
+              "startSec": 9239,
+              "endSec": 11132,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Continúa el relato de los campos, el Batallón 101 a partir de Christopher Browning, la presión del grupo, Babyn Yar, la representación cinematográfica de Płaszów, los crímenes de Amon Göth y Martin Sommer, los experimentos médicos de Mengele y su huida. Las fechas vacilantes de condenas o recuerdos de escenas deben comprobarse en archivos; los detalles gráficos quedan fuera de las notas. Sigue con los guetos, la administración impuesta por los nazis y varios casos individuales que cuenta el invitado. La verificación documental permite corregir el topónimo de Babyn Yar y precisar su fecha, así como contextualizar la coacción en los consejos judíos y la actuación de Czerniaków."
+            },
+            {
+              "start": 4800,
+              "end": 5600,
+              "sha256": "4eb904aac7709fa75a977e521eb2f213c1ef755e24df2d4ee4ff84c4bea4fd11",
+              "readAt": "2026-12-05",
+              "startSec": 11130,
+              "endSec": 13033,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Termina el relato de delaciones bajo coacción y pasa a la astrología y el ocultismo en el entorno nazi. Hernández reconoce que dio credibilidad sin suficiente comprobación a un relato sobre la lanza de Longinos. Los casos atribuidos sobre astrólogos, Hess, Himmler y Mussolini muestran creencias o tentativas según el invitado y no validan predicciones ni métodos. Retoma protagonistas aliados con Churchill, Stalin, conferencias de Casablanca, El Cairo y Yalta, Roosevelt, Eisenhower y Patton. La ficha de Roosevelt y las menciones de Churchill y De Gaulle ya están publicadas. Se conservan las reservas sobre cantidades, motivaciones y memorias personales y no se convierten en hechos los relatos privados ni las conjeturas."
+            },
+            {
+              "start": 5600,
+              "end": 6400,
+              "sha256": "2e118830bb4e74bc04329460d93eb9ba22d094c54492f43ada162422a54ed7e7",
+              "readAt": "2026-12-05",
+              "startSec": 13029,
+              "endSec": 14946,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Termina el perfil de Patton con relatos privados y el rodaje de la película en España, ya incorporado a las fichas de Franco y Patton. La fecha transcrita para la muerte del general difiere de los documentos históricos. Después Hernández explica el uso de testimonios directos para su libro sobre el ámbito privado de Hitler y comenta su madre y escenas de la vida social, relaciones vinculadas a Ángela Raubal, Eva Braun y Maria Reiter, y relatos atribuidos a un director sobre Renate Müller y el entorno de la UFA. Introduce a Unity Mitford. Se distinguen las memorias y relatos de terceros, a veces incompatibles, de conclusiones verificadas. No se repiten ni dan por probadas anécdotas íntimas, motivos personales o circunstancias de muertes a partir del ASR."
+            },
+            {
+              "start": 6400,
+              "end": 7278,
+              "sha256": "dcaef11c33e6d9af2135845162594774c673d878d8f63cc7c4942968847a02ec",
+              "readAt": "2026-12-05",
+              "startSec": 14944,
+              "endSec": 16998,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Cierre del relato sobre Unity Mitford. Se comentan el uso atribuido de fármacos por Hitler, su método de trabajo, el registro de su conversación con Mannerheim ya localizado en el análisis previo y las valoraciones sobre su oratoria. Las hipótesis médicas retrospectivas y supuestas relaciones causales entre medicación y decisiones no se elevan a diagnóstico ni hecho. Se corrige el vínculo insinuado entre Lídice y quienes mataron a Heydrich y se registra la fecha de la represalia. El cierre incluye el legado que Hernández atribuye al nazismo y afirmaciones sobre el origen de productos de consumo. Se documenta la diferencia entre el aceite desnaturalizado asociado a la intoxicación española de 1981 y los aceites vegetales comercializados para alimentación. Se examinan además los últimos intercambios, el cierre y la despedida."
+            }
+          ],
+          "readbackCharacters": 434651
         }
       },
       {
@@ -10196,7 +12206,7 @@
           "inReview": true,
           "imageAtGraphNode": "pendiente_verificacion",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 147938,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "timecodedTranscriptStoredInDrive": true,
@@ -10207,7 +12217,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd"
         },
         "analysisCoverage": {
           "percent": 34,
@@ -10219,8 +12230,8 @@
             "entities": 8,
             "relations": 7,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 2,
+            "statements": 9,
+            "independentChecks": 11,
             "verifiedTimelineEvents": 2,
             "captionSegments": 4240,
             "expectedEntities": 13,
@@ -10236,7 +12247,192 @@
             "cronologia": 2.5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 4240/4240 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 4240,
+            "reviewedRanges": [
+              [
+                0,
+                400
+              ],
+              [
+                400,
+                800
+              ],
+              [
+                800,
+                1200
+              ],
+              [
+                1200,
+                1600
+              ],
+              [
+                1600,
+                2000
+              ],
+              [
+                2000,
+                2400
+              ],
+              [
+                2400,
+                2800
+              ],
+              [
+                2800,
+                3200
+              ],
+              [
+                3200,
+                3600
+              ],
+              [
+                3600,
+                4000
+              ],
+              [
+                4000,
+                4240
+              ]
+            ],
+            "reviewedSegments": 4240,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 4240,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd",
+          "unit": "caption_segments",
+          "totalUnits": 4240,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 400,
+              "sha256": "d525a93164eea5ecbbcbfd7ceb355e93acd72b4114c3903e0b52ba20c67f80d0",
+              "startSec": 0,
+              "endSec": 927,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La apertura fija la secuencia de los atentados y presenta a Ron DiFrancesco, superviviente de la Torre Sur. El texto automático conserva el desfase de 297 frente a las 2.977 víctimas del Memorial. El patrocinio situado entre la apertura y el inicio de la entrevista se reconoce como pausa publicitaria. DiFrancesco cuenta su llegada al trabajo, su experiencia como agente del mercado monetario y la confusión tras el primer impacto. Su referencia al atentado de 1993 es contexto vivido indirectamente y no acredita autoría compartida. Los detalles de su recuerdo se distinguen de la cronología oficial."
+            },
+            {
+              "start": 400,
+              "end": 800,
+              "sha256": "aa43fa8c09f31f278e7617b530db56bf3fdfabfb021bf993a935b0d93e11dba5",
+              "startSec": 925,
+              "endSec": 1887,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El superviviente describe la evacuación, la asistencia de quienes respondieron a la emergencia, la pérdida de conocimiento y la hospitalización. Las horas y distancias aproximadas son recuerdos del entrevistado. En los pasajes sobre la causa del derrumbe se separa su explicación espontánea de la investigación técnica del NIST. El cierre del tramo trata el esfuerzo de recuperación de la zona y los primeros pasos del regreso al trabajo."
+            },
+            {
+              "start": 800,
+              "end": 1200,
+              "sha256": "384753f774bd2da5e63367a25bc35af6c28fd757d7bccd7903cd0d435fed79f9",
+              "startSec": 1885,
+              "endSec": 2844,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "DiFrancesco relata duelo, secuelas personales y familiares, vuelta a Toronto y continuidad del negocio. La dimensión religiosa de su relato se registra como interpretación personal. Las cifras de su entorno laboral son recuerdos que no se convierten en recuento oficial. Comienza la reconstrucción histórica de Sergio Hidalgo. Se acredita la identidad del participante con la ficha editorial del propio episodio y se reserva la verificación de hechos a los informes oficiales."
+            },
+            {
+              "start": 1200,
+              "end": 1600,
+              "sha256": "5d11ae2f87e0c0f737430a2fc52e09de740142b16af08e56fc9444b26cd9cd67",
+              "startSec": 2842,
+              "endSec": 3734,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Hidalgo narra cómo diversas instituciones conocieron los hechos durante la mañana y cómo evolucionó la respuesta civil, militar y presidencial. La secuencia de impactos y la gestión de la emergencia se cotejan con los capítulos 1 y 9 de la Comisión. El relato combina una cronología histórica, valoraciones retrospectivas y anécdotas. Se conservan las entradas existentes sobre Bush y el 11-S, y se evita usar datos de conocimiento posterior para atribuir a los intervinientes certeza en tiempo real."
+            },
+            {
+              "start": 1600,
+              "end": 2000,
+              "sha256": "fb49ec1756c80d97467759827bdfbbb1a059a6dc19c85976748e78bce7cbbc05",
+              "startSec": 3733,
+              "endSec": 4698,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se contrasta el desenlace del vuelo 93 con el memorial del National Park Service y la Comisión. Los pasajes sobre cambios posteriores en aviación se resumen como reformas de seguridad. Mark Rossini inicia su testimonio sobre las alertas previas y el intercambio CIA-FBI. Su estimación sobre la posibilidad de evitar los atentados se atribuye al entrevistado, ya que el contrafactual no es un resultado de la inspección oficial."
+            },
+            {
+              "start": 2000,
+              "end": 2400,
+              "sha256": "a0e63cfc55f0c6cb12cd1ed0b4d04544f901b858a656da75152ebb201909c237",
+              "startSec": 4694,
+              "endSec": 5888,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Rossini describe su trabajo de enlace y sostiene que un informe crítico no llegó al FBI antes de los atentados. El inspector general corroboró que quedó sin enviar y documentó varias oportunidades perdidas, sin establecer la causa de ese episodio. Sus hipótesis sobre una operación de inteligencia y motivos diplomáticos requieren pruebas adicionales. Las 28 páginas pertenecen a una investigación conjunta del Congreso y fueron publicadas con tachaduras en 2016."
+            },
+            {
+              "start": 2400,
+              "end": 2800,
+              "sha256": "098f8894f7ee27e51c3ed549bc936120c66626c13cf1deeb87eaa2b98ecbffc9",
+              "startSec": 5884,
+              "endSec": 7019,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El testimonio de Rossini separa el fallo de inteligencia de las teorías de autoría interna. Sus interpretaciones sobre archivos, deberes y rivalidades quedan atribuidas. Se reutilizan las notas sobre el memorando de Phoenix, Ken Williams y Jim Bamford. La intervención de Lorenzo Ramírez comienza con el contexto del fin de la Guerra Fría y los debates de política exterior. Es un análisis del entrevistado."
+            },
+            {
+              "start": 2800,
+              "end": 3200,
+              "sha256": "96ac9d0a476186e1f2075bac3be661a4eafb1afe2aacb4c516390c1389fd07ba",
+              "startSec": 7017,
+              "endSec": 7781,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Ramírez vincula la política exterior, la crisis tecnológica y las alertas previas. La Comisión reproduce el informe presidencial de 6 de agosto de 2001; el informe identifica una amenaza y no anticipa el plan específico tal como se desarrolló. Se coteja su afirmación de que las 28 páginas siguen siendo secretas y se contextualizan su lectura del Proyecto para el Nuevo Siglo Estadounidense, el edificio 7 y el papel de la televisión. Las hipótesis de autoría o preconocimiento no se trasladan como hechos."
+            },
+            {
+              "start": 3200,
+              "end": 3600,
+              "sha256": "9451f65895ae1e6c6c2cfae3555efa18799232e4fae81918530cf10438a0457e",
+              "startSec": 7779,
+              "endSec": 8545,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El entrevistado plantea hipótesis sobre ejercicios de seguridad, derribo del vuelo 93, decisiones de gobierno y relaciones empresariales. El estudio público del vuelo documenta el impacto en Pensilvania a las 10:03 y el memorial histórico describe las circunstancias de su caída. La segunda parte trata de Irak, política exterior y poderes de vigilancia. Se distinguen las interpretaciones de Ramírez de la cronología de la ley federal del 26 de octubre de 2001. Se reusan los perfiles y atribuciones vigentes."
+            },
+            {
+              "start": 3600,
+              "end": 4000,
+              "sha256": "154078d3af1c946a0d40311ed4f09d9ce9ed1236daeca6d7e4fef116a54af9de",
+              "startSec": 8544,
+              "endSec": 9291,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Continúan los juicios geopolíticos y las hipótesis sobre seguros, operaciones de mercado, preconocimiento y la intervención de terceros. La nota 130 de la Comisión describe operaciones inusuales investigadas y descarta que acrediten conocimiento previo. Las hipótesis de demolición se contrastan con los informes técnicos separados sobre las Torres Gemelas y WTC 7. El cierre del tramo abre el debate sobre vigilancia y Total Information Awareness, sin convertir conjeturas en relaciones del grafo."
+            },
+            {
+              "start": 4000,
+              "end": 4240,
+              "sha256": "530bd4f92d554403bf6fec1493d22baf60b16673c565076437b61ca6e0cee990",
+              "startSec": 9289,
+              "endSec": 9737,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Ramírez vincula la vigilancia antiterrorista con empresas tecnológicas y alude a Irak y a otros atentados. Los hechos legislativos y organizativos se distinguen de las hipótesis sobre agendas, orígenes y relaciones de control. La parte final expone una tesis monetaria de 2001 a 2008 y termina con la despedida. Los registros de la Reserva Federal comprueban la fecha y magnitud del recorte de septiembre y las medidas anteriores al 11-S; la investigación federal de 2008 documentó varios factores."
+            }
+          ],
+          "readbackCharacters": 244705
         }
       },
       {
@@ -10316,7 +12512,7 @@
           "inReview": true,
           "imageAtGraphNode": "retratos_candidatos_o_iconos",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 99335,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "timecodedTranscriptStoredInDrive": true,
@@ -10327,7 +12523,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "e366c146edcf95194d3a853f8d95f7c25d210da224bb89a14266c48717a8f454"
         },
         "analysisCoverage": {
           "percent": 36,
@@ -10339,8 +12536,8 @@
             "entities": 10,
             "relations": 9,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 3,
+            "independentChecks": 3,
             "verifiedTimelineEvents": 0,
             "captionSegments": 2902,
             "expectedEntities": 10,
@@ -10356,7 +12553,177 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 2902/2902 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "e366c146edcf95194d3a853f8d95f7c25d210da224bb89a14266c48717a8f454",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 2902,
+            "reviewedRanges": [
+              [
+                0,
+                320
+              ],
+              [
+                320,
+                640
+              ],
+              [
+                640,
+                960
+              ],
+              [
+                960,
+                1280
+              ],
+              [
+                1280,
+                1600
+              ],
+              [
+                1600,
+                1920
+              ],
+              [
+                1920,
+                2240
+              ],
+              [
+                2240,
+                2560
+              ],
+              [
+                2560,
+                2880
+              ],
+              [
+                2880,
+                2902
+              ]
+            ],
+            "reviewedSegments": 2902,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 2902,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "e366c146edcf95194d3a853f8d95f7c25d210da224bb89a14266c48717a8f454",
+          "unit": "caption_segments",
+          "totalUnits": 2902,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 320,
+              "sha256": "9500756334ae18cb5d592f21238cfdad23fa2ec8e4fb037baaebc4a959389a7b",
+              "startSec": 22,
+              "endSec": 788,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "La apertura explica un cambio de participantes y plantea una tesis sobre Ceuta. Los interlocutores vinculan la situación con Marruecos, la OTAN, AFRICOM y proyectos de gas. Se conservan las atribuciones y se distingue cooperación anunciada de sede de un mando o participación en una operación."
+            },
+            {
+              "start": 320,
+              "end": 640,
+              "sha256": "523b4df55fe6167735b1dd6d42f0f1b57f1e7af519fae5e4dd15f3660b803457",
+              "startSec": 786,
+              "endSec": 1509,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisa el análisis del Sahel, de proyectos de gasoducto y de la rivalidad internacional, además de las proyecciones sobre Marruecos. Las comparaciones históricas, los recuentos generales y las intenciones atribuidas requieren contraste. Se identifica el cambio a comentarios sobre el Congreso y contenido de terceros."
+            },
+            {
+              "start": 640,
+              "end": 960,
+              "sha256": "97355f0ea480edce59b8e0872797033bf511acf2ca1b9db7f42b5e54f6b02a99",
+              "startSec": 1506,
+              "endSec": 2246,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se separan opiniones de los interlocutores, estimaciones procedentes de redes, declaraciones de terceros y comentarios del chat. Las acusaciones sobre gobiernos, empresas y responsables políticos, las cifras sobre llegadas y las predicciones sobre la frontera se conservan atribuidas. Se identifica la discusión sobre invitaciones al G20."
+            },
+            {
+              "start": 960,
+              "end": 1280,
+              "sha256": "50136c5d1f9fdc6e0b815ba4e604e5d8ab3cc7f87306e1aafd8f0fac64da441a",
+              "startSec": 2244,
+              "endSec": 2927,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan afirmaciones sobre dirigentes y transacciones bursátiles, los comentarios personales y la relación que el programa propone entre la integración europea y la industrialización o el paro. Se diferencian datos publicados, inferencias causales y alegaciones personales. Se identifica la transición a imágenes de Gaza."
+            },
+            {
+              "start": 1280,
+              "end": 1600,
+              "sha256": "90cca9a65bc8f87c5ffa30b7bafdc5c0e47de0cd5ac730679c7616d86f58732f",
+              "startSec": 2925,
+              "endSec": 3623,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Las valoraciones sobre Gaza, los comentarios sobre litigios y las versiones sobre el acuerdo petrolero se mantienen atribuidos. Se excluyen del paso a notas públicas las alegaciones íntimas, ataques por origen y afirmaciones de operaciones encubiertas sin documentación. Se revisan comentarios sobre topónimos y comercio de Estados Unidos con Canadá."
+            },
+            {
+              "start": 1600,
+              "end": 1920,
+              "sha256": "5ad25075e0a0b71ae6619f789fde179c7e02d77bff0db608385e3e6333bf474f",
+              "startSec": 3621,
+              "endSec": 4336,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan anuncios sobre política espacial, comparaciones industriales y relatos de incidentes en aeropuertos alemanes. Las atribuciones de autoría, la supuesta fabricación de incidentes y los datos de producción quedan como afirmaciones del programa. Los detalles operativos sobre sistemas de armas quedan fuera del material publicable."
+            },
+            {
+              "start": 1920,
+              "end": 2240,
+              "sha256": "b21a694c11b24b0b30a9fdf8e6662d514c9506c3d9fd40f57fc2d32fd6d0b9fc",
+              "startSec": 4333,
+              "endSec": 5065,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisa la evolución atribuida a la guerra en Ucrania, la defensa civil en Finlandia, las huelgas y el supuesto relevo político en Kiev. El tramo vuelve a Gaza y recoge afirmaciones de terceros sobre propuestas políticas y campañas de comunicación. Se separan hechos documentados, caracterizaciones, cifras y pronósticos."
+            },
+            {
+              "start": 2240,
+              "end": 2560,
+              "sha256": "d2253914a8f163dcb5268cf6602a2177f7e57ef7da3b82ee2699af84db43b865",
+              "startSec": 5063,
+              "endSec": 5807,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo aborda cooperación internacional y campañas de comunicación financiadas, junto con interpretaciones sobre su efecto y pronósticos de conflicto. Las referencias a redes y prensa conservan su procedencia. Se distinguen documentos contractuales de extrapolaciones sobre influencia efectiva y alegaciones personales."
+            },
+            {
+              "start": 2560,
+              "end": 2880,
+              "sha256": "4e57d6284f7d6b2f86532a632bcb2855c57a8ec86f52402b682363d669504352",
+              "startSec": 5805,
+              "endSec": 6478,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan las intervenciones finales sobre religión y gobierno, noticias de Bélgica y Alemania, el papel de terceros y los comentarios sobre vigilancia e inteligencia artificial. Se diferencian comunicaciones públicas, opiniones, inferencias y alegaciones sobre capacidades o incidentes. La noticia de última hora queda descrita por el propio presentador como no confirmada."
+            },
+            {
+              "start": 2880,
+              "end": 2902,
+              "sha256": "3deaca810e4cc01e809dfc6520309739447372224010391012e8dc49461f636b",
+              "startSec": 6476,
+              "endSec": 6536,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Despedida y referencias a los canales. Último segmento hasta 01:48:56, con cierre del texto minutado."
+            }
+          ]
         }
       },
       {
