@@ -2073,12 +2073,141 @@
         "study-f08-carvajal-declaracion-culpabilidad-2025"
       ],
       "externalReference": "https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf",
-      "qualityNotes": "Creado Doc nativo de IDEA LAB que contiene ficha, método y referencias, pero NO la transcripción íntegra del podcast. VidIQ sin créditos; Descript rechaza URL YouTube por no ser enlace de archivo audiovisual directo; NotebookLM aún no accesible. NO atribuir citas, capítulos, minutos ni supuestas conexiones directas entre Maduro, Zapatero e Iglesias sin transcripción. Resolución judicial 27/06/2022 conservada solo como contexto independiente. No marcar completado.\nControl Drive 11/11/2026: documento de 5320 caracteres, pero contiene solo ficha de seguimiento y marcador «transcripción pendiente». No es un texto ASR.\n12/11/2026: nueva lectura de subtítulos con marcas de tiempo. Se añadieron 15 anotaciones (incluidas las de personajes nuevos de F08) con enlaces al minuto. Sin cotejo del audio. Los textos antiguos del Doc son separados del TXT auténtico. No marcar cierre editorial.",
+      "qualityNotes": "Creado Doc nativo de IDEA LAB que contiene ficha, método y referencias, pero NO la transcripción íntegra del podcast. VidIQ sin créditos; Descript rechaza URL YouTube por no ser enlace de archivo audiovisual directo; NotebookLM aún no accesible. NO atribuir citas, capítulos, minutos ni supuestas conexiones directas entre Maduro, Zapatero e Iglesias sin transcripción. Resolución judicial 27/06/2022 conservada solo como contexto independiente. No marcar completado.\nControl Drive 11/11/2026: documento de 5320 caracteres, pero contiene solo ficha de seguimiento y marcador «transcripción pendiente». No es un texto ASR.\n12/11/2026: nueva lectura de subtítulos con marcas de tiempo. Se añadieron 15 anotaciones (incluidas las de personajes nuevos de F08) con enlaces al minuto. Sin cotejo del audio. Los textos antiguos del Doc son separados del TXT auténtico. No marcar cierre editorial.\n05/12/2026: 2.926/2.926 segmentos leídos directamente en Drive y reconciliados con las anotaciones anteriores. Cobertura textual 100 %. Audio, turnos y contraste integral pendientes. Se corregió el año del relevo del CESID por el CNI y se contextualizó el relato de prisión provisional.",
       "fullTranscriptReadBackDate": "2026-11-11",
       "fullTranscriptReadBackChars": 5320,
       "transcriptReviewStatus": "solo_ficha_y_plantilla_sin_transcripcion_literal",
       "timecodedTranscriptStoredInDrive": true,
-      "timecodedTranscriptReviewedNotes": 15
+      "timecodedTranscriptReviewedNotes": 15,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "9b2d017b2d1644e131f46c7b2c6d210888f9da28dce097dfb91e76885eef6433",
+        "unit": "caption_segments",
+        "totalUnits": 2926,
+        "readbackCharacters": 169673,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 395,
+            "sha256": "09a3954c9b4c4cf13c0a6a376fa8770cda81924b5048617cd098f2570876f879",
+            "startSec": 0,
+            "endSec": 960,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "Presentación, avance promocional, comparecencia y caso Dina. Se conservan atribuciones de la ficha previa y no se incorporan alegaciones íntimas ni nuevas relaciones; la pregunta sobre aparatos estatales y el anuncio patrocinado se distinguieron del testimonio."
+          },
+          {
+            "start": 395,
+            "end": 800,
+            "sha256": "ae43a0fc897096de52e85615da7653e7d9d3f69f8f728702db58e5f83dc1e45e",
+            "startSec": 958,
+            "endSec": 2011,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "Podemos, Venezuela, PISA y Hugo Carvajal. Se mantienen los contrastes ya existentes sobre investigación archivada, extradición y declaración de culpabilidad. La entrevista no acredita las reuniones, pagos ni operaciones alegados. Los pronósticos sobre Maduro quedan fechados en la conversación de 2025."
+          },
+          {
+            "start": 800,
+            "end": 1200,
+            "sha256": "3bb693be66bc79eb59c97b253fe2f535e3295c8a26baaa6372d34f5705b61a4e",
+            "startSec": 2010,
+            "endSec": 2958,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "Alegaciones sobre Zapatero, valoraciones políticas y mediáticas, y conversación sobre el libro y las filtraciones. Se preserva la fecha de la declaración y se distingue el relato sobre material supuestamente visto de los documentos comprobados. Se omiten detalles íntimos."
+          },
+          {
+            "start": 1200,
+            "end": 1620,
+            "sha256": "5ede2caad1805c2d9e3d47ff78b7133cc3f112f6c5282e3846e7a419d5452a86",
+            "startSec": 2955,
+            "endSec": 3990,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "23-F, CESID/CNI, excedencia, sindicato y vuelta a la Policía. Se conserva el contraste previo con el Congreso y se corrige la fecha normativa del relevo del CESID por el CNI. No se acredita la participación individual que narra el entrevistado ni se unifican las fechas de reincorporación."
+          },
+          {
+            "start": 1620,
+            "end": 2060,
+            "sha256": "5e8e899ca8d08c50010607c38c88e6c214c80d5605b5f4097d3f04f022aee232",
+            "startSec": 3988,
+            "endSec": 5043,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "Operación Cataluña, acusaciones patrimoniales, afirmaciones sensibles, Guinea y procedimientos judiciales. No se añaden relaciones por relatos personales. Se separan las alegaciones de defensa de lo resuelto en cada pieza. No se divulgan datos sanitarios o íntimos."
+          },
+          {
+            "start": 2060,
+            "end": 2490,
+            "sha256": "631b608c87c8e1c0f325b2fb900f1dca149741209f1aa8e37d9ef09192842671",
+            "startSec": 5040,
+            "endSec": 6105,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "Relatos sobre grabaciones, procedimiento judicial, prisión provisional y experiencias penitenciarias. La memoria de la Audiencia Nacional respalda el marco procesal general, sin certificar las acusaciones ni los relatos individuales."
+          },
+          {
+            "start": 2490,
+            "end": 2926,
+            "sha256": "00f4795f0026fb4daebe9643934df38e128920fc59bee3b1a36fdcbd18e74d97",
+            "startSec": 6104,
+            "endSec": 7095,
+            "readAt": "2026-12-05",
+            "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+            "findings": "Comunicaciones intervenidas según los interlocutores, rutinas en prisión, última palabra, compatibilidades y cierre. Se conserva la atribución, se distinguen opiniones y hechos verificables y se excluyen detalles íntimos o de terceros innecesarios. Incluye la despedida."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "9b2d017b2d1644e131f46c7b2c6d210888f9da28dce097dfb91e76885eef6433",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 2926,
+        "reviewedRanges": [
+          [
+            0,
+            395
+          ],
+          [
+            395,
+            800
+          ],
+          [
+            800,
+            1200
+          ],
+          [
+            1200,
+            1620
+          ],
+          [
+            1620,
+            2060
+          ],
+          [
+            2060,
+            2490
+          ],
+          [
+            2490,
+            2926
+          ]
+        ],
+        "reviewedSegments": 2926,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 2926,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y el contraste de acusaciones no acreditadas."
+      }
     },
     {
       "order": 9,
@@ -9164,7 +9293,7 @@
           "inReview": true,
           "imageAtGraphNode": "parcial",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 0,
           "transcriptSource": "editorial_document_only_not_a_transcript",
           "audioMatched": false,
@@ -9183,7 +9312,8 @@
           "legacyDocTranscriptContentImported": false,
           "timecodedTranscriptContentImported": true,
           "timecodedTranscriptNotesReviewed": 15,
-          "timecodedTranscriptNotesAudioMatched": false
+          "timecodedTranscriptNotesAudioMatched": false,
+          "timecodedTranscriptSha256": "9b2d017b2d1644e131f46c7b2c6d210888f9da28dce097dfb91e76885eef6433"
         },
         "sourceData": "podcast-vaquero-67-villarejo.js",
         "episodeDurationSeconds": 7093,
@@ -9212,8 +9342,8 @@
             "entities": 10,
             "relations": 9,
             "biographies": 7,
-            "statements": 15,
-            "independentChecks": 0,
+            "statements": 18,
+            "independentChecks": 2,
             "verifiedTimelineEvents": 2,
             "captionSegments": 2926,
             "expectedEntities": 10,
@@ -9229,7 +9359,136 @@
             "cronologia": 2.5,
             "qa": 2
           },
-          "nextAction": "Contrastar afirmaciones y enlazar hechos con la cronología"
+          "nextAction": "Texto completo 2.926/2.926 leído en Drive. Pendientes audio, revisión editorial integral y contraste de relatos y alegaciones.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "9b2d017b2d1644e131f46c7b2c6d210888f9da28dce097dfb91e76885eef6433",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 2926,
+            "reviewedRanges": [
+              [
+                0,
+                395
+              ],
+              [
+                395,
+                800
+              ],
+              [
+                800,
+                1200
+              ],
+              [
+                1200,
+                1620
+              ],
+              [
+                1620,
+                2060
+              ],
+              [
+                2060,
+                2490
+              ],
+              [
+                2490,
+                2926
+              ]
+            ],
+            "reviewedSegments": 2926,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 2926,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y el contraste de acusaciones no acreditadas."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "9b2d017b2d1644e131f46c7b2c6d210888f9da28dce097dfb91e76885eef6433",
+          "unit": "caption_segments",
+          "totalUnits": 2926,
+          "readbackCharacters": 169673,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 395,
+              "sha256": "09a3954c9b4c4cf13c0a6a376fa8770cda81924b5048617cd098f2570876f879",
+              "startSec": 0,
+              "endSec": 960,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "Presentación, avance promocional, comparecencia y caso Dina. Se conservan atribuciones de la ficha previa y no se incorporan alegaciones íntimas ni nuevas relaciones; la pregunta sobre aparatos estatales y el anuncio patrocinado se distinguieron del testimonio."
+            },
+            {
+              "start": 395,
+              "end": 800,
+              "sha256": "ae43a0fc897096de52e85615da7653e7d9d3f69f8f728702db58e5f83dc1e45e",
+              "startSec": 958,
+              "endSec": 2011,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "Podemos, Venezuela, PISA y Hugo Carvajal. Se mantienen los contrastes ya existentes sobre investigación archivada, extradición y declaración de culpabilidad. La entrevista no acredita las reuniones, pagos ni operaciones alegados. Los pronósticos sobre Maduro quedan fechados en la conversación de 2025."
+            },
+            {
+              "start": 800,
+              "end": 1200,
+              "sha256": "3bb693be66bc79eb59c97b253fe2f535e3295c8a26baaa6372d34f5705b61a4e",
+              "startSec": 2010,
+              "endSec": 2958,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "Alegaciones sobre Zapatero, valoraciones políticas y mediáticas, y conversación sobre el libro y las filtraciones. Se preserva la fecha de la declaración y se distingue el relato sobre material supuestamente visto de los documentos comprobados. Se omiten detalles íntimos."
+            },
+            {
+              "start": 1200,
+              "end": 1620,
+              "sha256": "5ede2caad1805c2d9e3d47ff78b7133cc3f112f6c5282e3846e7a419d5452a86",
+              "startSec": 2955,
+              "endSec": 3990,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "23-F, CESID/CNI, excedencia, sindicato y vuelta a la Policía. Se conserva el contraste previo con el Congreso y se corrige la fecha normativa del relevo del CESID por el CNI. No se acredita la participación individual que narra el entrevistado ni se unifican las fechas de reincorporación."
+            },
+            {
+              "start": 1620,
+              "end": 2060,
+              "sha256": "5e8e899ca8d08c50010607c38c88e6c214c80d5605b5f4097d3f04f022aee232",
+              "startSec": 3988,
+              "endSec": 5043,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "Operación Cataluña, acusaciones patrimoniales, afirmaciones sensibles, Guinea y procedimientos judiciales. No se añaden relaciones por relatos personales. Se separan las alegaciones de defensa de lo resuelto en cada pieza. No se divulgan datos sanitarios o íntimos."
+            },
+            {
+              "start": 2060,
+              "end": 2490,
+              "sha256": "631b608c87c8e1c0f325b2fb900f1dca149741209f1aa8e37d9ef09192842671",
+              "startSec": 5040,
+              "endSec": 6105,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "Relatos sobre grabaciones, procedimiento judicial, prisión provisional y experiencias penitenciarias. La memoria de la Audiencia Nacional respalda el marco procesal general, sin certificar las acusaciones ni los relatos individuales."
+            },
+            {
+              "start": 2490,
+              "end": 2926,
+              "sha256": "00f4795f0026fb4daebe9643934df38e128920fc59bee3b1a36fdcbd18e74d97",
+              "startSec": 6104,
+              "endSec": 7095,
+              "readAt": "2026-12-05",
+              "method": "lectura directa de los subtítulos originales de Drive y conciliación con anotaciones anteriores",
+              "findings": "Comunicaciones intervenidas según los interlocutores, rutinas en prisión, última palabra, compatibilidades y cierre. Se conserva la atribución, se distinguen opiniones y hechos verificables y se excluyen detalles íntimos o de terceros innecesarios. Incluye la despedida."
+            }
+          ]
         }
       },
       {
