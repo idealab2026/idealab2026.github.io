@@ -6,9 +6,16 @@
   <section id="estanteria"><div class="toolbar"><input id="search" type="search" class="search" placeholder="Buscar libros, autores, capítulos, conceptos…" aria-label="Buscar en la biblioteca"><select id="topic-filter" class="filter" aria-label="Filtrar por tema"><option value="">Todos los temas</option></select><a class="button" href="https://www.youtube.com/channel/UC_Z6Sw20aaDQYg49671pzzg/playlists" target="_blank" rel="noopener noreferrer">Canal de YouTube ↗</a></div><div class="section-head"><h2>La estantería</h2><span id="results" class="count">Cargando catálogo…</span></div><div id="books" class="grid"></div><p id="status" class="status hidden"></p></section>
 </div>
 <div id="reader" class="reader"><button id="back-to-grid" class="button">← Todos los libros</button><section class="book-heading"><div><span id="book-topic" class="eyebrow"></span><h1 id="book-title"></h1><p id="book-subtitle"></p></div><div class="reader-actions"><a id="amazon-book-link" class="button accent" target="_blank" rel="noopener noreferrer" aria-label="Ver ediciones de este libro en Amazon España">Ver ediciones en Amazon ↗</a><a id="playlist-link" class="button" target="_blank" rel="noopener noreferrer">Lista de YouTube ↗</a></div></section>
-<section class="visual-section"><div class="section-head"><h2>El libro de un vistazo</h2><button class="button small" id="download-book">↓ Descargar infografía</button></div><p class="sub" id="book-graphic-caption">Esquema provisional creado a partir de las descripciones del canal.</p><div class="graphic-shell" id="book-graphic"></div></section>
-<section class="visual-section hidden" id="book-evidence" aria-labelledby="book-evidence-title">
-  <div class="section-head"><h2 id="book-evidence-title">Los datos detrás de la tesis</h2><a class="button small" id="book-evidence-download" download="esto-no-existe-datos.png">↓ Descargar PNG</a></div>
+<section class="visual-section" id="book-visuals" aria-labelledby="book-graphic-title">
+  <p class="graphic-position hidden" id="book-graphic-position" role="status"></p>
+  <div class="section-head"><h2 id="book-graphic-title">El libro de un vistazo</h2><button class="button small" id="download-book" type="button">↓ Descargar infografía</button></div>
+  <p class="sub" id="book-graphic-caption">Esquema provisional creado a partir de las descripciones del canal.</p>
+  <div class="graphic-gallery" id="book-graphic-gallery">
+    <button class="graphic-arrow hidden" id="book-graphic-prev" type="button" aria-label="Infografía anterior" aria-controls="book-graphic">‹</button>
+    <div class="graphic-shell" id="book-graphic"></div>
+    <button class="graphic-arrow hidden" id="book-graphic-next" type="button" aria-label="Infografía siguiente" aria-controls="book-graphic">›</button>
+  </div>
+  <div class="hidden" id="book-evidence">
   <p class="evidence-thesis">Soto Ivars sostiene que una ley necesaria para proteger del maltrato también puede usarse para ganar ventaja en una ruptura o una disputa por la custodia. Según el autor, el recuento oficial deja fuera los casos de posible falsedad que nunca llegan a investigarse o probarse.</p>
   <dl class="evidence-figures" aria-label="Cifras de España, de 2009 a 2016">
     <div><dt><strong>1.055.912</strong> Denuncias iniciales</dt><dd>Denuncias por violencia de género registradas durante el periodo.</dd></div>
@@ -78,7 +85,7 @@
     <p>Para estimar la frecuencia real habría que examinar una muestra representativa de expedientes con criterios públicos. Una denuncia penalmente falsa y una denuncia usada para obtener ventaja en una disputa son categorías distintas. El segundo uso puede alegar un hecho real.</p>
     <p>Juan Soto Ivars, <cite>Esto no existe</cite>, Debate, 2025. <a href="https://www.penguinlibros.com/es/economia-politica-y-actualidad/456540-libro-esto-no-existe-9791387600099">Ficha de la editorial</a></p>
   </details>
-  <div class="graphic-shell"><button class="evidence-zoom" type="button" id="book-evidence-open" aria-label="Ampliar la infografía de datos"><img class="notebooklm-image" id="book-evidence-image" loading="lazy" alt="Infografía con las cifras de la Fiscalía y los casos citados por Juan Soto Ivars. El texto y las fuentes están en el desplegable anterior."></button></div>
+  </div>
 </section>
 <section class="chapter-area"><nav id="chapter-list" class="episode-list" aria-label="Índice de capítulos"></nav><article id="episode" class="episode"><p class="status">Selecciona un capítulo para acceder a su vídeo y a sus materiales.</p></article></section></div>
 </main><footer class="footer">La Biblioteca de Montecristo · Proyecto <a href="/">IDEA LAB</a> · Vídeos alojados en YouTube · Las descripciones proceden del canal. Cada infografía revisada indica su procedencia. Los esquemas provisionales se basan en las descripciones de los vídeos.</footer><script defer src="./central-infographics.js"></script><script defer src="./central-metadata.js"></script><script defer src="./app.js"></script></body></html>
