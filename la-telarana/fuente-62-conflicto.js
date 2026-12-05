@@ -5,11 +5,28 @@ window.IDEA_TELARANA_F62_REVIEW = {
     "sourceOrder": 62,
     "title": "F62 · Resumen del conflicto israelí-palestino",
     "url": "https://www.youtube.com/watch?v=tfrJxIKsh04",
-    "reviewStage": "segunda_revision_1948_1967_1987_1988_2025_cpi_cij_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Fechas y afirmaciones contrastadas; corregir inicio de la guerra de 1967 y separar grupos armados de poblaciones. Las cifras recientes no se extrapolan al presente. 17-11-2026: 18 fichas, 30 relaciones nuevas. 26/26 anclas literales del TXT NotebookLM, ocho originales y dieciocho nuevas, 0 audios y 0 minutos cotejados. Contrastados 1948, 1967, 1987, 1988–89, Gaza 2005/2007, Acuerdos de Abraham y Sudán, rehenes de 2023, guerra Irán 2025, resolución IAGS y comisión ONU de 2025. La CPI emitió órdenes, no condenas; la CIJ dictó medidas provisionales, sin sentencia de fondo hasta el corte verificado. La cifra «60.000» no se presenta como actual."
+    "methodologicalNote": "Fechas y afirmaciones contrastadas; corregir inicio de la guerra de 1967 y separar grupos armados de poblaciones. Las cifras recientes no se extrapolan al presente. 17-11-2026: 18 fichas, 30 relaciones nuevas. 26/26 anclas literales del TXT NotebookLM, ocho originales y dieciocho nuevas, 0 audios y 0 minutos cotejados. Contrastados 1948, 1967, 1987, 1988–89, Gaza 2005/2007, Acuerdos de Abraham y Sudán, rehenes de 2023, guerra Irán 2025, resolución IAGS y comisión ONU de 2025. La CPI emitió órdenes, no condenas; la CIJ dictó medidas provisionales, sin sentencia de fondo hasta el corte verificado. La cifra «60.000» no se presenta como actual.",
+    "canonicalDriveReview": {
+      "sha256": "7aefd344f7d8a912fcdbb58b76dca40e68bf2a77be5dee5629e5b2337de77890",
+      "unit": "characters",
+      "totalUnits": 16335,
+      "batches": [
+        {
+          "start": 0,
+          "end": 8400,
+          "sha256": "02a6c32ae3230061116db5d16f4e960f6a464532018aee7f25cd8407e695c18d"
+        },
+        {
+          "start": 8400,
+          "end": 16335,
+          "sha256": "1804ddd0c2ca78e4bdeec61f026a9287d95cea17b289a0cb04bb24d42d44fea8"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +38,41 @@ window.IDEA_TELARANA_F62_REVIEW = {
       "source": "https://www.youtube.com/watch?v=tfrJxIKsh04",
       "topic3d": "oriente",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f62-resumen",
+          "title": "F62 · Declaración Balfour y Mandato de Palestina",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-201057/",
+          "status": "verificacion-externa",
+          "text": "El Consejo de la Sociedad de Naciones confirmó el Mandato el 24 de julio de 1922. Su preámbulo incorporó la Declaración Balfour del 2 de noviembre de 1917, y el artículo 2 incluyó proteger los derechos civiles y religiosos de todos los habitantes de Palestina.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f62-resumen",
+          "title": "F62 · Tratado de paz de 1979 y retirada del Sinaí en 1982",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://embassies.gov.il/egypt/en/node/6405",
+          "status": "verificacion-externa",
+          "text": "El tratado de paz de 1979 previó una retirada israelí por fases. La Fuerza Multinacional y Observadores sitúa el final previsto de la retirada de la península el 25 de abril de 1982, cuando inició su misión de verificación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f62-resumen",
+          "title": "F62 · Resolución 2334 sobre asentamientos en el territorio ocupado desde 1967",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/unsc-resolution-2334-illegality-israeli-settlements/",
+          "status": "verificacion-externa",
+          "text": "El Consejo de Seguridad aprobó el 23 de diciembre de 2016 la resolución 2334. El primer párrafo operativo afirma que los asentamientos israelíes en el territorio palestino ocupado desde 1967, incluida Jerusalén Oriental, carecen de validez jurídica y constituyen una violación del derecho internacional.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f56-israel",

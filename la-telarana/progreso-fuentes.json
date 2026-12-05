@@ -8885,10 +8885,46 @@
       "sourceNodesDocumented": 27,
       "sourceRelationsDocumented": 37,
       "personsProfiled": 7,
-      "documentaryChecks": 12,
+      "documentaryChecks": 15,
       "timelineVerifiedEventsCommitted": 0,
-      "qualityNotes": "Se corrigen equivalencias no demostradas entre hicsos e israelitas y entre filisteos y palestinos modernos; Elefantina se fecha en siglo V a. C. Invitado y posible fuente matriz pendientes. 17-11-2026: se registran 27 entidades del módulo, de las cuales 6 usan los IDs canónicos F55 y solo 7 representan entidades realmente nuevas. No se importan citas ni offsets de F55 al clip F59. Estela: Merneptah fue hijo de Ramsés II, no de Ramsés I como sugiere TXT; hicsos de origen levantino no son documentalmente sinónimo de israelitas; Elefantina del siglo V a. C. no demuestra comunidad hicsa del siglo XVI a. C.; filiación entre nombre Palestina, filisteos e identidad palestina moderna no es equivalencia étnica. Analogías de mandamientos con ética egipcia o mesopotámica no prueban copia por sintaxis. Sallier I es literatura posterior. 19 anclas TXT exactas, sin identidad audiovisual de invitado ni minutajes confirmados.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "Se corrigen equivalencias no demostradas entre hicsos e israelitas y entre filisteos y palestinos modernos; Elefantina se fecha en siglo V a. C. Invitado y posible fuente matriz pendientes. 17-11-2026: se registran 27 entidades del módulo, de las cuales 6 usan los IDs canónicos F55 y solo 7 representan entidades realmente nuevas. No se importan citas ni offsets de F55 al clip F59. Estela: Merneptah fue hijo de Ramsés II, no de Ramsés I como sugiere TXT; hicsos de origen levantino no son documentalmente sinónimo de israelitas; Elefantina del siglo V a. C. no demuestra comunidad hicsa del siglo XVI a. C.; filiación entre nombre Palestina, filisteos e identidad palestina moderna no es equivalencia étnica. Analogías de mandamientos con ética egipcia o mesopotámica no prueban copia por sintaxis. Sallier I es literatura posterior. 19 anclas TXT exactas, sin identidad audiovisual de invitado ni minutajes confirmados.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (16.112 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "f7b4106646379075d1904461a2dfdb9912bce3c8d5892ecb4c9572ecd8c5c0f8",
+        "unit": "characters",
+        "totalUnits": 16112,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 8000,
+            "sha256": "ab129ee1de91c524b3a4fe7159f0e77270a0c4b3a79562e842a1737415f08028",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se preservan los contrastes previos sobre Elefantina, Avaris, los hicsos y Merneptah. Se distinguen las fases históricas y las identificaciones externas de las equiparaciones étnicas no demostradas y de la reconstrucción del Éxodo. El episodio mezcla literatura tardía, daños documentados en la momia de Seqenenra y circunstancias narradas de los reinados siguientes; la evaluación separa esos niveles de evidencia."
+          },
+          {
+            "start": 8000,
+            "end": 16000,
+            "sha256": "9818e8b7aa47f2b7c4c05597fbffc4764f21609bbbc1fcd25fe4161b4cd9278c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distinguen la posible etimología de Moisés, las hipótesis sobre formación del relato bíblico y la historia documentada de Babilonia. Se cotejan las analogías con juicios funerarios y normas mesopotámicas, que ya cuentan con notas sobre el Decálogo. La discusión de Pi-Ramsés conserva la diferencia entre el topónimo, la arqueología del delta y la identificación del faraón del Éxodo."
+          },
+          {
+            "start": 16000,
+            "end": 16112,
+            "sha256": "5838a011f0c43577ff9af3e690d1660f88ef391779a546b33369ad94a79374b7",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se completa el cierre del pasaje de Pi-Ramsés, incluidas las alusiones a la representación cinematográfica y a la hipótesis de una memoria de las guerras contra los hicsos."
+          }
+        ]
+      }
     },
     {
       "order": 60,
@@ -8925,10 +8961,38 @@
       "sourceNodesDocumented": 27,
       "sourceRelationsDocumented": 33,
       "personsProfiled": 2,
-      "documentaryChecks": 11,
+      "documentaryChecks": 14,
       "timelineVerifiedEventsCommitted": 0,
-      "qualityNotes": "Segunda revisión 17-11-2026: 27 fichas, 33 aristas, 11 anclas TXT exactas, sin audio ni minutos cotejados. AIPAC/PAC/UDP y FEC/LDA separados, heterogeneidad Pew e IHRA, caso Melissa Barrera/Spyglass 2023 y contraejemplo del Gobierno alemán 2025. Se retiran tres relaciones espurias episodio→documentos externos. Fuente matriz y medio europeo anónimo requieren corroboración.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "Segunda revisión 17-11-2026: 27 fichas, 33 aristas, 11 anclas TXT exactas, sin audio ni minutos cotejados. AIPAC/PAC/UDP y FEC/LDA separados, heterogeneidad Pew e IHRA, caso Melissa Barrera/Spyglass 2023 y contraejemplo del Gobierno alemán 2025. Se retiran tres relaciones espurias episodio→documentos externos. Fuente matriz y medio europeo anónimo requieren corroboración.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (10.523 caracteres). El fragmento de Drive termina en una frase inconclusa. Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "63a92d98adb55f044c8ddba7a4908a87ac159415c97e9406b6739ce01cda416f",
+        "unit": "characters",
+        "totalUnits": 10523,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 5500,
+            "sha256": "ebcd33d8e99f816ade191e3072601fd4a894925eef4200ec8c3bb36323952fdd",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones anteriores, medido en UTF-16.",
+            "findings": "Cabecera, pregunta del entrevistador y relato personal sobre una colaboración editorial cancelada. El medio no se identifica. Se distingue el testimonio de la hipótesis causal, la actuación de grupos de presión específicos y las generalizaciones sobre una población."
+          },
+          {
+            "start": 5500,
+            "end": 10523,
+            "sha256": "afd7f6401611c06a98be723584b096728c7978ef30e749406700f41c288e72c7",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones anteriores, medido en UTF-16.",
+            "findings": "Opiniones sobre la alianza bilateral, el Holocausto, experiencias de discriminación y la cobertura de Gaza. Se conservan los contrastes anteriores sobre financiación, diversidad de opiniones, Alemania y el caso de Melissa Barrera. El TXT de Drive termina con una frase inconclusa; no se atribuye al episodio de origen completo."
+          }
+        ]
+      }
     },
     {
       "order": 62,
@@ -8945,10 +9009,38 @@
       "sourceNodesDocumented": 33,
       "sourceRelationsDocumented": 47,
       "personsProfiled": 0,
-      "documentaryChecks": 14,
+      "documentaryChecks": 17,
       "timelineVerifiedEventsCommitted": 2,
-      "qualityNotes": "Segunda revisión F62 17-11-2026: 33 entidades y 47 relaciones, 18 entidades y 30 relaciones nuevas, 26/26 anclas TXT exactas (8 previas, 18 nuevas), sin audio/minutos verificados. Contrastes históricos: 1948, 1967, Intifada 1987, Palestina 1988/1989, desplazamientos y Gaza 2005/2007; Acuerdos de Abraham/Sudán, rehenes octubre 2023, guerra Israel–Irán junio 2025, comisión ONU 2025 e IAGS. Diferenciar CPI (órdenes, no condenas) de CIJ (medidas provisionales, sin sentencia de fondo). Cifra de 60.000 del vídeo no actualizada.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "Segunda revisión F62 17-11-2026: 33 entidades y 47 relaciones, 18 entidades y 30 relaciones nuevas, 26/26 anclas TXT exactas (8 previas, 18 nuevas), sin audio/minutos verificados. Contrastes históricos: 1948, 1967, Intifada 1987, Palestina 1988/1989, desplazamientos y Gaza 2005/2007; Acuerdos de Abraham/Sudán, rehenes octubre 2023, guerra Israel–Irán junio 2025, comisión ONU 2025 e IAGS. Diferenciar CPI (órdenes, no condenas) de CIJ (medidas provisionales, sin sentencia de fondo). Cifra de 60.000 del vídeo no actualizada.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (16.335 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "7aefd344f7d8a912fcdbb58b76dca40e68bf2a77be5dee5629e5b2337de77890",
+        "unit": "characters",
+        "totalUnits": 16335,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 8400,
+            "sha256": "02a6c32ae3230061116db5d16f4e960f6a464532018aee7f25cd8407e695c18d",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Presentación del conflicto, nacionalismos, migraciones y contexto otomano y británico. Se preservan los contrastes anteriores sobre partición, fechas de la guerra de 1947–1949, Nakba, desplazamientos judíos y guerra de 1967. Se precisan los documentos británicos y la aplicación temporal del tratado egipcio-israelí. Las cifras de población y bajas del vídeo quedan ligadas a sus fechas y atribuciones."
+          },
+          {
+            "start": 8400,
+            "end": 16335,
+            "sha256": "1804ddd0c2ca78e4bdeec61f026a9287d95cea17b289a0cb04bb24d42d44fea8",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Intifadas, OLP, Hamás, Oslo y separación de cronologías de Gaza, Acuerdos de Abraham, ataques de octubre de 2023, guerra de Gaza e intervenciones regionales, junto con valoraciones al corte del vídeo. Se conservan las comprobaciones anteriores sobre Sudán, recuentos, rehenes, 2025 y las distintas instituciones. Las conclusiones de una comisión, una orden de detención penal y las medidas provisionales de una corte se mantienen con su naturaleza y fecha respectivas. Se documenta el pasaje de los asentamientos mediante la resolución específica."
+          }
+        ]
+      }
     },
     {
       "order": 63,
@@ -8965,10 +9057,54 @@
       "sourceNodesDocumented": 38,
       "sourceRelationsDocumented": 50,
       "personsProfiled": 4,
-      "documentaryChecks": 14,
+      "documentaryChecks": 19,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "Segunda revisión 18-11-2026: 38 fichas y 50 relaciones; 29/29 anclas textuales exactas en TXT NotebookLM. Contraste documental: cronologías asiria 722, babilónica 586, Ciro 539, macabeos 167, Tito 70, Mishná c. 200, edicto 1492, emancipación francesa 1791, sionismo 1897, Ley 12/2015 y fecha límite 2019. Estimación mundial 2024: 15.736.800 judíos (core; no cifra actual). Diversidad ashkenazi/sefardí/mizrají y Beta Israel; estereotipos económicos. Dos enlaces previos atribuyendo documento externo/persona no mencionados explícitamente eliminados o reemplazados. 0 cotejo audiovisual y 0 minutajes; revisión aún abierta.",
-      "lastUpdated": "2026-11-18"
+      "qualityNotes": "Segunda revisión 18-11-2026: 38 fichas y 50 relaciones; 29/29 anclas textuales exactas en TXT NotebookLM. Contraste documental: cronologías asiria 722, babilónica 586, Ciro 539, macabeos 167, Tito 70, Mishná c. 200, edicto 1492, emancipación francesa 1791, sionismo 1897, Ley 12/2015 y fecha límite 2019. Estimación mundial 2024: 15.736.800 judíos (core; no cifra actual). Diversidad ashkenazi/sefardí/mizrají y Beta Israel; estereotipos económicos. Dos enlaces previos atribuyendo documento externo/persona no mencionados explícitamente eliminados o reemplazados. 0 cotejo audiovisual y 0 minutajes; revisión aún abierta.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (12.953 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "a13be7f4e5cf3021f504814272d412fe5c304167c211645f017612c75f653762",
+        "unit": "characters",
+        "totalUnits": 12953,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 3797,
+            "sha256": "e7598fd578fa4c53cc0c2e23e72edeffa87484d505a37c0d596f71912cf6a87c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Cabecera íntegra y apertura. Se conservan las notas sobre la identidad del Tanaj y el carácter tradicional de Abraham, Moisés, las tribus y el Éxodo. Se distingue la cronología de deportaciones asiria y babilónica de las narraciones de origen."
+          },
+          {
+            "start": 3797,
+            "end": 7762,
+            "sha256": "f5af567a708a4f71f6cc4bedadcc7d8495ec6fafab982042d20b920e43ca9e22",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se sigue la secuencia del dominio persa, el paso a la época helenística y la administración romana. Se mantiene la revisión previa de la revuelta macabea, Tito y la destrucción del Templo en 70, la diáspora preexistente y la relación entre Mishná, Guemará y Talmud. La expulsión de 1492 y la Ley 12/2015 se conservan con sus matices. Se corrige el encuadre de la expulsión inglesa y se contextualiza el judeoespañol."
+          },
+          {
+            "start": 7762,
+            "end": 11714,
+            "sha256": "0265a8e94262b70d21169481d83dea94aa8e314be50e5834441f66dabb8fb918",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se examinan comunidades en Europa, emancipación, persecución y el Holocausto. Se preserva el contraste sobre el origen anterior del sionismo y se distinguen los hitos de 1947–1949. Se trata la población judía mediante estimaciones fechadas y por definición. Las relaciones entre actividad profesional, identidades y antisemitismo se valoran como afirmaciones del narrador, con los límites ya documentados."
+          },
+          {
+            "start": 11714,
+            "end": 12953,
+            "sha256": "d9cc1ddf40a1a0be9d3e416cb25f0e0e77f0848757e6cc0b0bacc86a0dd9d844",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se lee el final de la descripción de corrientes religiosas y trayectorias comunitarias. Se preservan las notas sobre su diversidad, se descarta una clasificación exhaustiva a partir del programa y se revisa el cierre promocional íntegro."
+          }
+        ]
+      }
     },
     {
       "order": 64,
@@ -25179,7 +25315,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-17",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25192,7 +25328,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25206,11 +25342,65 @@
             "entities": 27,
             "relations": 37,
             "biographies": 7,
-            "statements": 19,
-            "independentChecks": 12,
+            "statements": 22,
+            "independentChecks": 15,
             "verifiedTimelineEvents": 0
           },
-          "nextAction": "Cotejar audio y nombre del invitado, buscar episodio original del que se extrajo el clip para evitar contar dos veces una misma fuente. Distinguir reiteradamente origen levantino/hicsos de etnias israelitas, fuente literaria de testimonio contemporáneo y origen de topónimos de identidad nacional moderna."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (16.112 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "f7b4106646379075d1904461a2dfdb9912bce3c8d5892ecb4c9572ecd8c5c0f8",
+            "totalCharacters": 16112,
+            "reviewedRanges": [
+              [
+                0,
+                8000
+              ],
+              [
+                8000,
+                16000
+              ],
+              [
+                16000,
+                16112
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "f7b4106646379075d1904461a2dfdb9912bce3c8d5892ecb4c9572ecd8c5c0f8",
+          "unit": "characters",
+          "totalUnits": 16112,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 8000,
+              "sha256": "ab129ee1de91c524b3a4fe7159f0e77270a0c4b3a79562e842a1737415f08028",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se preservan los contrastes previos sobre Elefantina, Avaris, los hicsos y Merneptah. Se distinguen las fases históricas y las identificaciones externas de las equiparaciones étnicas no demostradas y de la reconstrucción del Éxodo. El episodio mezcla literatura tardía, daños documentados en la momia de Seqenenra y circunstancias narradas de los reinados siguientes; la evaluación separa esos niveles de evidencia."
+            },
+            {
+              "start": 8000,
+              "end": 16000,
+              "sha256": "9818e8b7aa47f2b7c4c05597fbffc4764f21609bbbc1fcd25fe4161b4cd9278c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distinguen la posible etimología de Moisés, las hipótesis sobre formación del relato bíblico y la historia documentada de Babilonia. Se cotejan las analogías con juicios funerarios y normas mesopotámicas, que ya cuentan con notas sobre el Decálogo. La discusión de Pi-Ramsés conserva la diferencia entre el topónimo, la arqueología del delta y la identificación del faraón del Éxodo."
+            },
+            {
+              "start": 16000,
+              "end": 16112,
+              "sha256": "5838a011f0c43577ff9af3e690d1660f88ef391779a546b33369ad94a79374b7",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se completa el cierre del pasaje de Pi-Ramsés, incluidas las alusiones a la representación cinematográfica y a la hipótesis de una memoria de las guerras contra los hicsos."
+            }
+          ]
         }
       },
       {
@@ -25289,7 +25479,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25302,7 +25492,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": true,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false,
           "automaticYouTubeCaptionsAvailable": true
@@ -25315,14 +25505,56 @@
           "audioVerified": false,
           "transcriptIncomplete": true,
           "signals": {
-            "entities": 15,
-            "relations": 17,
+            "entities": 27,
+            "relations": 33,
             "biographies": 1,
-            "statements": 10,
-            "independentChecks": 4,
+            "statements": 13,
+            "independentChecks": 14,
             "verifiedTimelineEvents": 0
           },
-          "nextAction": "Cotejar audio y voces; revisar íntegramente episodio de origen y verificar alegaciones documentales."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (10.523 caracteres). El fragmento de Drive termina en una frase inconclusa. Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "63a92d98adb55f044c8ddba7a4908a87ac159415c97e9406b6739ce01cda416f",
+            "totalCharacters": 10523,
+            "reviewedRanges": [
+              [
+                0,
+                5500
+              ],
+              [
+                5500,
+                10523
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "63a92d98adb55f044c8ddba7a4908a87ac159415c97e9406b6739ce01cda416f",
+          "unit": "characters",
+          "totalUnits": 10523,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 5500,
+              "sha256": "ebcd33d8e99f816ade191e3072601fd4a894925eef4200ec8c3bb36323952fdd",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones anteriores, medido en UTF-16.",
+              "findings": "Cabecera, pregunta del entrevistador y relato personal sobre una colaboración editorial cancelada. El medio no se identifica. Se distingue el testimonio de la hipótesis causal, la actuación de grupos de presión específicos y las generalizaciones sobre una población."
+            },
+            {
+              "start": 5500,
+              "end": 10523,
+              "sha256": "afd7f6401611c06a98be723584b096728c7978ef30e749406700f41c288e72c7",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones anteriores, medido en UTF-16.",
+              "findings": "Opiniones sobre la alianza bilateral, el Holocausto, experiencias de discriminación y la cobertura de Gaza. Se conservan los contrastes anteriores sobre financiación, diversidad de opiniones, Alemania y el caso de Melissa Barrera. El TXT de Drive termina con una frase inconclusa; no se atribuye al episodio de origen completo."
+            }
+          ]
         }
       },
       {
@@ -25346,7 +25578,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25359,7 +25591,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25370,14 +25602,56 @@
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica_ni_audiovisual",
           "audioVerified": false,
           "signals": {
-            "entities": 15,
-            "relations": 17,
+            "entities": 33,
+            "relations": 47,
             "biographies": 0,
-            "statements": 8,
-            "independentChecks": 4,
+            "statements": 11,
+            "independentChecks": 17,
             "verifiedTimelineEvents": 2
           },
-          "nextAction": "Cotejar audio y contrastar cifras y hechos por fecha, especialmente 1948, 1967 y ataques de 2023."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (16.335 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "7aefd344f7d8a912fcdbb58b76dca40e68bf2a77be5dee5629e5b2337de77890",
+            "totalCharacters": 16335,
+            "reviewedRanges": [
+              [
+                0,
+                8400
+              ],
+              [
+                8400,
+                16335
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "7aefd344f7d8a912fcdbb58b76dca40e68bf2a77be5dee5629e5b2337de77890",
+          "unit": "characters",
+          "totalUnits": 16335,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 8400,
+              "sha256": "02a6c32ae3230061116db5d16f4e960f6a464532018aee7f25cd8407e695c18d",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Presentación del conflicto, nacionalismos, migraciones y contexto otomano y británico. Se preservan los contrastes anteriores sobre partición, fechas de la guerra de 1947–1949, Nakba, desplazamientos judíos y guerra de 1967. Se precisan los documentos británicos y la aplicación temporal del tratado egipcio-israelí. Las cifras de población y bajas del vídeo quedan ligadas a sus fechas y atribuciones."
+            },
+            {
+              "start": 8400,
+              "end": 16335,
+              "sha256": "1804ddd0c2ca78e4bdeec61f026a9287d95cea17b289a0cb04bb24d42d44fea8",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Intifadas, OLP, Hamás, Oslo y separación de cronologías de Gaza, Acuerdos de Abraham, ataques de octubre de 2023, guerra de Gaza e intervenciones regionales, junto con valoraciones al corte del vídeo. Se conservan las comprobaciones anteriores sobre Sudán, recuentos, rehenes, 2025 y las distintas instituciones. Las conclusiones de una comisión, una orden de detención penal y las medidas provisionales de una corte se mantienen con su naturaleza y fecha respectivas. Se documenta el pasaje de los asentamientos mediante la resolución específica."
+            }
+          ]
         }
       },
       {
@@ -25401,7 +25675,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25414,7 +25688,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": true,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25425,14 +25699,80 @@
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica_ni_audiovisual",
           "audioVerified": false,
           "signals": {
-            "entities": 18,
-            "relations": 19,
+            "entities": 38,
+            "relations": 50,
             "biographies": 0,
-            "statements": 9,
-            "independentChecks": 4,
+            "statements": 14,
+            "independentChecks": 19,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar audio y contrastar el relato religioso, la diversidad judía y las fechas y cifras históricas."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (12.953 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "a13be7f4e5cf3021f504814272d412fe5c304167c211645f017612c75f653762",
+            "totalCharacters": 12953,
+            "reviewedRanges": [
+              [
+                0,
+                3797
+              ],
+              [
+                3797,
+                7762
+              ],
+              [
+                7762,
+                11714
+              ],
+              [
+                11714,
+                12953
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "a13be7f4e5cf3021f504814272d412fe5c304167c211645f017612c75f653762",
+          "unit": "characters",
+          "totalUnits": 12953,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 3797,
+              "sha256": "e7598fd578fa4c53cc0c2e23e72edeffa87484d505a37c0d596f71912cf6a87c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Cabecera íntegra y apertura. Se conservan las notas sobre la identidad del Tanaj y el carácter tradicional de Abraham, Moisés, las tribus y el Éxodo. Se distingue la cronología de deportaciones asiria y babilónica de las narraciones de origen."
+            },
+            {
+              "start": 3797,
+              "end": 7762,
+              "sha256": "f5af567a708a4f71f6cc4bedadcc7d8495ec6fafab982042d20b920e43ca9e22",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se sigue la secuencia del dominio persa, el paso a la época helenística y la administración romana. Se mantiene la revisión previa de la revuelta macabea, Tito y la destrucción del Templo en 70, la diáspora preexistente y la relación entre Mishná, Guemará y Talmud. La expulsión de 1492 y la Ley 12/2015 se conservan con sus matices. Se corrige el encuadre de la expulsión inglesa y se contextualiza el judeoespañol."
+            },
+            {
+              "start": 7762,
+              "end": 11714,
+              "sha256": "0265a8e94262b70d21169481d83dea94aa8e314be50e5834441f66dabb8fb918",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se examinan comunidades en Europa, emancipación, persecución y el Holocausto. Se preserva el contraste sobre el origen anterior del sionismo y se distinguen los hitos de 1947–1949. Se trata la población judía mediante estimaciones fechadas y por definición. Las relaciones entre actividad profesional, identidades y antisemitismo se valoran como afirmaciones del narrador, con los límites ya documentados."
+            },
+            {
+              "start": 11714,
+              "end": 12953,
+              "sha256": "d9cc1ddf40a1a0be9d3e416cb25f0e0e77f0848757e6cc0b0bacc86a0dd9d844",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se lee el final de la descripción de corrientes religiosas y trayectorias comunitarias. Se preservan las notas sobre su diversidad, se descarta una clasificación exhaustiva a partir del programa y se revisa el cierre promocional íntegro."
+            }
+          ]
         }
       },
       {

@@ -5,11 +5,38 @@ window.IDEA_TELARANA_F63_REVIEW = {
     "sourceOrder": 63,
     "title": "F63 · Historia del judaísmo",
     "url": "https://www.youtube.com/watch?v=jfN3dUHdt2c",
-    "reviewStage": "segunda_revision_exilio_templo_talmud_sionismo_poblacion_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "18-11-2026: segunda revisión F63 contra TXT de NotebookLM; se fijan posiciones exactas de anclas heredadas y añadidas. Se distingue tradición religiosa (Abraham, Éxodo) de hechos histórico-arqueológicos documentables (Asiria 722, Babilonia 586, Ciro 539, revuelta macabea 167, Tito en 70, Judah ha-Nasi c. 200). Se corrigen falsa etimología de judío, confusión entre Tanaj, Mishná y Guemará, destrucción del templo, ley 12/2015/plazo 2019, origen del sionismo c. siglo XIX y población judía 2024 estimada a 15.736.800 core. La clasificación en tres grupos no es exhaustiva. USHMM contextualiza estereotipos económicos; ninguna profesión se atribuye a un pueblo entero. Se retiran aristas episódicas al congreso/herzl y a una ley no citados nominalmente, y se agrega enlace de contraste explícito. Ninguna posición de audio/minutaje verificada."
+    "methodologicalNote": "18-11-2026: segunda revisión F63 contra TXT de NotebookLM; se fijan posiciones exactas de anclas heredadas y añadidas. Se distingue tradición religiosa (Abraham, Éxodo) de hechos histórico-arqueológicos documentables (Asiria 722, Babilonia 586, Ciro 539, revuelta macabea 167, Tito en 70, Judah ha-Nasi c. 200). Se corrigen falsa etimología de judío, confusión entre Tanaj, Mishná y Guemará, destrucción del templo, ley 12/2015/plazo 2019, origen del sionismo c. siglo XIX y población judía 2024 estimada a 15.736.800 core. La clasificación en tres grupos no es exhaustiva. USHMM contextualiza estereotipos económicos; ninguna profesión se atribuye a un pueblo entero. Se retiran aristas episódicas al congreso/herzl y a una ley no citados nominalmente, y se agrega enlace de contraste explícito. Ninguna posición de audio/minutaje verificada.",
+    "canonicalDriveReview": {
+      "sha256": "a13be7f4e5cf3021f504814272d412fe5c304167c211645f017612c75f653762",
+      "unit": "characters",
+      "totalUnits": 12953,
+      "batches": [
+        {
+          "start": 0,
+          "end": 3797,
+          "sha256": "e7598fd578fa4c53cc0c2e23e72edeffa87484d505a37c0d596f71912cf6a87c"
+        },
+        {
+          "start": 3797,
+          "end": 7762,
+          "sha256": "f5af567a708a4f71f6cc4bedadcc7d8495ec6fafab982042d20b920e43ca9e22"
+        },
+        {
+          "start": 7762,
+          "end": 11714,
+          "sha256": "0265a8e94262b70d21169481d83dea94aa8e314be50e5834441f66dabb8fb918"
+        },
+        {
+          "start": 11714,
+          "end": 12953,
+          "sha256": "d9cc1ddf40a1a0be9d3e416cb25f0e0e77f0848757e6cc0b0bacc86a0dd9d844"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +48,19 @@ window.IDEA_TELARANA_F63_REVIEW = {
       "source": "https://www.youtube.com/watch?v=jfN3dUHdt2c",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f63-historia-judia",
+          "title": "F63 · El plan de partición, la declaración de independencia y la admisión en la ONU",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/record/667160",
+          "status": "verificacion-externa",
+          "text": "El 29 de noviembre de 1947, la Asamblea General adoptó la resolución 181 (II), que recomendaba la partición de Palestina y un régimen internacional para Jerusalén. Israel proclamó su independencia el 14 de mayo de 1948. Su admisión en las Naciones Unidas se aprobó el 11 de mayo de 1949 mediante la resolución 273 (III).",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f54-judaismo",
@@ -161,7 +200,19 @@ window.IDEA_TELARANA_F63_REVIEW = {
       "source": "https://www.metmuseum.org/es/perspectives/cyrus-and-the-judean-diaspora",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f63-historia-judia",
+          "title": "F63 · La expulsión de los judíos de Inglaterra en 1290",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/jews-in-england-in-1290/",
+          "status": "verificacion-externa",
+          "text": "The National Archives sitúa el edicto de expulsión de Eduardo I en 1290, durante la Edad Media. Su documentación distingue esa medida de la reanudación del asentamiento y del culto judío a partir de mediados del siglo XVII.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f57-segundo-templo",
@@ -196,7 +247,19 @@ window.IDEA_TELARANA_F63_REVIEW = {
       "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-7045",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f63-historia-judia",
+          "title": "F63 · El judeoespañol en las comunidades sefardíes",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.loc.gov/item/2024696696/",
+          "status": "verificacion-externa",
+          "text": "El ladino o judeoespañol deriva del castellano antiguo y se desarrolló en comunidades sefardíes de la diáspora. La Biblioteca del Congreso recoge su presencia, entre otros lugares, en el Mediterráneo y los Balcanes. La diáspora sefardí incorporó también lenguas de los lugares de asentamiento.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f63-ley2015",
@@ -468,6 +531,17 @@ window.IDEA_TELARANA_F63_REVIEW = {
           "text": "El vídeo alude imprecisamente a 170 a. C.; una cronología histórica sitúa el comienzo en 167 a. C.",
           "transcriptCharOffset": 4756,
           "transcriptSearch": "rebelión de Judas el macadeo hacia el 170"
+        },
+        {
+          "episodeId": "idealab-f63-historia-judia",
+          "title": "F63 · Judea entre las etapas persa, ptolemaica y seléucida",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.cambridge.org/core/books/abs/cambridge-history-of-religions-in-the-ancient-world/judaism-in-palestine-in-the-hellenisticroman-periods/EFCA00077B2C67DEED1EBD7F359E3540",
+          "status": "verificacion-externa",
+          "text": "Las conquistas de Alejandro en el siglo IV a. C. dieron paso al periodo helenístico. El tercer siglo a. C. en Judea fue principalmente ptolemaico. La región pasó después al dominio seléucida, décadas antes de la revuelta macabea.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -516,6 +590,17 @@ window.IDEA_TELARANA_F63_REVIEW = {
           "text": "F63 confunde al emperador Vespasiano con Tito, jefe militar en 70.",
           "transcriptCharOffset": 5314,
           "transcriptSearch": "vespasiano sofocó"
+        },
+        {
+          "episodeId": "idealab-f63-historia-judia",
+          "title": "F63 · El inicio de la administración romana directa en Judea",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://assets.cambridge.org/97811084/23588/excerpt/9781108423588_excerpt.pdf#page=9",
+          "status": "verificacion-externa",
+          "text": "En el año 6 d. C., tras la destitución de Arquelao, sus territorios quedaron bajo administración romana directa. La historiografía discute cuándo Judea adquirió plena autonomía como provincia respecto de Siria.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
