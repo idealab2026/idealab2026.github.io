@@ -476,7 +476,7 @@
       "who": "Periodista y presentador español de televisión y radio especializado en actualidad política y económica.",
       "portrait": {
         "lang": "es",
-        "title": "Javier Ruiz (periodista)"
+        "title": "Javier Ruiz Pérez"
       },
       "sources": {
         "9": [
