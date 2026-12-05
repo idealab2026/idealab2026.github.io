@@ -15,7 +15,7 @@ window.IDEA_TELARANA_F39_REVIEW = {
     "timecodesAvailable": false,
     "audioVerified": false,
     "reviewComplete": false,
-    "reviewStage": "primera_extraccion_temática_declaraciones_y_contrastes",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "textualEvidenceScheme": "transcriptSearch + transcriptCharOffset, NOT audio time",
     "updatedAt": "2026-11-12",
     "externalCheckSources": [
@@ -23,7 +23,119 @@ window.IDEA_TELARANA_F39_REVIEW = {
       "https://egymonuments.gov.eg/news/the-exhibition-of-the-production-of-the-excavations-of-the-french-missions-in-egypt-at-the-egyptian-museum/",
       "https://www.metmuseum.org/es/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c"
     ],
-    "methodologicalNote": "El texto recuperado por NotebookLM no tiene minutajes ni diarización comprobada. Las interpretaciones se atribuyen al episodio; los pocos vínculos acreditados externamente incorporan referencia museística o ministerial. La cobertura no es exhaustiva. No confundir mención con vínculo entre personas o instituciones."
+    "methodologicalNote": "El texto recuperado por NotebookLM no tiene minutajes ni diarización comprobada. Las interpretaciones se atribuyen al episodio; los pocos vínculos acreditados externamente incorporan referencia museística o ministerial. La cobertura no es exhaustiva. No confundir mención con vínculo entre personas o instituciones.",
+    "canonicalDriveReview": {
+      "sha256": "cc70ea2206c8aab45444ce9ec37308d0f7cd3bf35c7d2b61ff955188555181da",
+      "unit": "characters",
+      "totalUnits": 249150,
+      "batches": [
+        {
+          "start": 0,
+          "end": 12000,
+          "sha256": "9b840303c2954a289eb883b54732b56e61297ac621630127914b60e0d537bb86"
+        },
+        {
+          "start": 12000,
+          "end": 24000,
+          "sha256": "300ac78276fd3066b03a843562fd70c0a00cf20c7c62b97f5b056f1b30782ea4"
+        },
+        {
+          "start": 24000,
+          "end": 36000,
+          "sha256": "c35e3ffe42b326242f45a5e94fa0576470d584cb942b2e3006994c52fa87736a"
+        },
+        {
+          "start": 36000,
+          "end": 48000,
+          "sha256": "b8b4ddb571174a69f246b14523a7849db3fd073887da37e92bc4456be462f1fa"
+        },
+        {
+          "start": 48000,
+          "end": 60000,
+          "sha256": "6d62de4a0cbb5b137298e20da71fe59bce77cb1dc147cd5a31e566c2aec04beb"
+        },
+        {
+          "start": 60000,
+          "end": 72000,
+          "sha256": "f6a24a6328721183a8e9600c8ced75788d49ba4179c6afe16c297d87d16fe331"
+        },
+        {
+          "start": 72000,
+          "end": 84000,
+          "sha256": "e0189a4e1cb770d8b9935fe4a2f4018c362105d32bb75efbb978605cdcd8c768"
+        },
+        {
+          "start": 84000,
+          "end": 96000,
+          "sha256": "7d9e608c85264020650e06a16ca92b99903421b8d5fd4716d0ae45448a19f547"
+        },
+        {
+          "start": 96000,
+          "end": 108000,
+          "sha256": "3d23d939f048952ea1507f236bf7070f1a00a3738e76e49e3f87a735763bea09"
+        },
+        {
+          "start": 108000,
+          "end": 120000,
+          "sha256": "57eae935d46ce2947b6978d18a66aeef92edc9c3620634973ecce545cc0e2411"
+        },
+        {
+          "start": 120000,
+          "end": 132000,
+          "sha256": "695877b83dea329d83c9ef448606e88df855705ec1dfd09dd1d7b5b94b8e315b"
+        },
+        {
+          "start": 132000,
+          "end": 144000,
+          "sha256": "42a5c4b3e672f8bf718bc33ac721b30193c1f8df35b5c2959a8339cd18198a3a"
+        },
+        {
+          "start": 144000,
+          "end": 156000,
+          "sha256": "05351362f9f9af952ad26d860425da9550088c9f7e5ad884da383ab3fa608d24"
+        },
+        {
+          "start": 156000,
+          "end": 168000,
+          "sha256": "21019b34575fe25da6f5d16bcc6cae4a7779b24a5c8fa9609bf3a5cb807f6903"
+        },
+        {
+          "start": 168000,
+          "end": 180000,
+          "sha256": "f5c68742ffc297ceb620df8263b0f47089da0e7fac97406d388a4170f18945c1"
+        },
+        {
+          "start": 180000,
+          "end": 192000,
+          "sha256": "b90a7a9162d4d3f862f8c795f977baf36dcc452d7baa1124f87090068f3bec43"
+        },
+        {
+          "start": 192000,
+          "end": 204000,
+          "sha256": "41cf09a8a4285f911da24086748dac7246d84a9c7f6dd406b9564debe64b127b"
+        },
+        {
+          "start": 204000,
+          "end": 216000,
+          "sha256": "47b1da6aea3a51edd6848845a881255a57088661f8c725f13a75da22eb6c600d"
+        },
+        {
+          "start": 216000,
+          "end": 228000,
+          "sha256": "eaea68008bfa68318d688bfc14c64f8f71ba083e4aac0d1d8797ad4457d8a040"
+        },
+        {
+          "start": 228000,
+          "end": 240000,
+          "sha256": "bbb23646a621bf3ea66c2167f52cd4798f0cef3626614001d4040bcafe26cd1a"
+        },
+        {
+          "start": 240000,
+          "end": 249150,
+          "sha256": "1053d7644c6fdb1fb52a949c772573617aa8eb6e00bd7f254657f135bc6d2ad5"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -35,7 +147,19 @@ window.IDEA_TELARANA_F39_REVIEW = {
       "source": "https://www.youtube.com/watch?v=tPZ8wXGmSgA",
       "photo": "",
       "topic3d": "historia",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Alineación solar observada en Abu Simbel",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://egymonuments.gov.eg/events/the-unique-biannual-solar-alignment-phenomenon-at-the-temple-of-ramses-ii-in-abu-simbel/",
+          "status": "verificacion-externa",
+          "text": "El Ministerio egipcio documenta que la luz alcanza tres estatuas del santuario el 22 de febrero y el 22 de octubre. La observación actual discrepa un día de las fechas que da el episodio y no establece por sí sola el motivo del diseño antiguo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-tito-vivas",
@@ -154,6 +278,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 42933,
           "transcriptSearch": "Merer",
           "excerpt": "Merer, que es uno de los encargados de"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Qué fecha y qué transporte documenta Merer",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://f.hypotheses.org/wp-content/blogs.dir/2495/files/2017/03/1705_Tallet.pdf#page=16",
+          "status": "verificacion-externa",
+          "text": "La edición de Pierre Tallet data los papiros A y B en el año posterior al decimotercer recuento de Keops, que presenta como año 26. Registran el transporte de caliza de Tura hacia el complejo de Keops. El diario no fecha el final de la obra.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -202,6 +337,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 44685,
           "transcriptSearch": "obreros",
           "excerpt": "obreros y sus tumbas. Es decir, conocemos"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · El asentamiento de Heit el-Ghurab",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://aeraweb.org/projects/lost-city/",
+          "status": "verificacion-externa",
+          "text": "La excavación de AERA documenta en Guiza un asentamiento de la IV dinastía relacionado con las obras, con trabajadores, artesanos, responsables y suministros. Los restos del poblado sustentan la organización del trabajo y dejan abierta la situación jurídica de cada grupo.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -298,6 +444,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 26705,
           "transcriptSearch": "Snefru",
           "excerpt": "Snefru, y las construye en Dahshur. Ento"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · El recubrimiento de la Pirámide Roja",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://egymonuments.gov.eg/monuments/the-red-pyramid",
+          "status": "verificacion-externa",
+          "text": "El catálogo de monumentos de Egipto atribuye el nombre al color rojizo visible de sus bloques e indica que originalmente tuvo un revestimiento de caliza blanca de Tura. La contraposición cromática del episodio necesita considerar ese acabado original.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -442,6 +599,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 185835,
           "transcriptSearch": "Howard Carter",
           "excerpt": "Howard Carter, porque Carnarvon el pobre fallec"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Qué observó Carter en el pasadizo de la tumba",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.griffith.ox.ac.uk/gri/4sea1not.html",
+          "status": "verificacion-externa",
+          "text": "El diario de excavación de 1922 describe que el acceso presentaba señales de más de una fase de relleno. Ese indicio aporta contexto para entender el estado excepcional de conservación de la tumba y las entradas anteriores al hallazgo.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -538,6 +706,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 75138,
           "transcriptSearch": "Göbekli Tepe",
           "excerpt": "Göbekli Tepe como lo que puedes ver en Rapa Nui"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Cronología y función de Göbekli Tepe",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://whc.unesco.org/en/list/1572/",
+          "status": "verificacion-externa",
+          "text": "La UNESCO sitúa las estructuras monumentales entre 9600 y 8200 a. C., en el Neolítico precerámico, y las atribuye a grupos de cazadores-recolectores. Describe el uso ritual como una interpretación probable.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -562,6 +741,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 112491,
           "transcriptSearch": "Gunung Padang",
           "excerpt": "Gunung Padang, es una montaña a la que se ascie"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Retractación del artículo sobre Gunung Padang",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1002/arp.1932",
+          "status": "verificacion-externa",
+          "text": "Archaeological Prospection retiró el artículo en 2024 porque las muestras de suelo datadas por radiocarbono no estaban asociadas de manera fiable a estructuras o artefactos de origen humano. La retractación invalida el uso de esas dataciones para fechar la supuesta pirámide.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -586,6 +776,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 122884,
           "transcriptSearch": "Stonehenge",
           "excerpt": "Stonehenge. Stonehenge es el círculo mejor c"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Alineación solsticial de Stonehenge",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
+          "status": "verificacion-externa",
+          "text": "English Heritage documenta el eje de los solsticios y presenta las alineaciones lunares como objeto de estudio. Esas orientaciones son una cuestión distinta de la hipótesis de que el monumento sirviera para predecir eclipses.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -706,6 +907,17 @@ window.IDEA_TELARANA_F39_REVIEW = {
           "transcriptCharOffset": 75177,
           "transcriptSearch": "Rapa Nui",
           "excerpt": "Rapa Nui. A mí me fascina los orígenes ini"
+        },
+        {
+          "episodeId": "idealab-f39-tito-vivas-egiptologia-2026",
+          "title": "F39 · Poblamiento y contacto transpacífico de Rapa Nui",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1038/s41586-024-07881-4",
+          "status": "verificacion-externa",
+          "text": "El estudio de 15 genomas históricos identifica ascendencia polinesia y contribución indígena americana anterior al contacto europeo. El resultado respalda la existencia de contacto y no determina por sí solo la dirección exacta de cada travesía.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     }
