@@ -15,7 +15,7 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
     "transcriptDocUrl": null,
     "fullTranscriptImportedToDoc": true,
     "docCreated": true,
-    "reviewStage": "revision_parcial_cronometrada_con_testimonios_y_contexto_judicial",
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "metadataSource": "YouTube episodio original, Apple Podcasts y Metacast",
     "claimLimits": "Se recuperó un TXT con 8.451 segmentos cronometrados en Drive institucional, separado del Google Doc anterior de transcripción. Los subtítulos no incorporan diarización fiable ni están cotejados con audio. Las conclusiones judiciales deben apoyarse en sentencias originales; no se equiparan denuncias, informaciones periodísticas y condenas. Las menciones en el pódcast no acreditan vínculos operativos.",
     "fullTranscriptStoredPrivately": true,
@@ -25,7 +25,178 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
     "timestampedTranscriptSegments": 8451,
     "timestampedTranscriptLastTimestamp": "05:14:20",
     "timestampedTranscriptDriveUrl": null,
-    "timestampedTranscriptAudioVerified": false
+    "timestampedTranscriptAudioVerified": false,
+    "canonicalDriveReview": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "sha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b",
+      "unit": "caption_segments",
+      "totalUnits": 8451,
+      "readbackVerified": true,
+      "lastRead": "2026-12-05",
+      "batches": [
+        {
+          "start": 0,
+          "end": 840,
+          "sha256": "c077aa73b779bfd057c422ca351e3e6ef4076cbe1a7714d571d6accc1c9a07e5",
+          "readAt": "2026-12-05",
+          "startSec": 0,
+          "endSec": 1781,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Introducción publicitaria, valoración sobre corrupción y trasvases entre política y empresa, perfil profesional y reconstrucciones atribuidas sobre Roldán y la publicación de informaciones sobre Púnica. Se mantienen los nodos de Roldán, ABC y trayectoria de Chicote. No se dan por acreditadas las cifras, la identificación por iniciales ni las presiones empresariales solo por el relato."
+        },
+        {
+          "start": 840,
+          "end": 1680,
+          "sha256": "103c97f62dfc9a8c0d4d5b6b5ecd50c551305ab5e250fd136cdb5934d4daef48",
+          "readAt": "2026-12-05",
+          "startSec": 1778,
+          "endSec": 3582,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Discusión sobre sostenibilidad de redacciones, publicidad, algoritmos y sobreinformación. El bloque de política estadounidense recoge valoraciones y predicciones situadas al comienzo de 2025, no hechos sobre intenciones privadas ni generalizaciones estadísticas acreditadas. En Watergate, la fecha de detención que reproduce el ASR diverge de la cronología de los Archivos Nacionales de Estados Unidos."
+        },
+        {
+          "start": 1680,
+          "end": 2520,
+          "sha256": "5a9d693cb428957cac1bcca77284700a153ddb71208c1c460dc7372f2a8fa310",
+          "readAt": "2026-12-05",
+          "startSec": 3580,
+          "endSec": 5447,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Bloque de etiquetas ideológicas y diplomacia, pronósticos sobre Ucrania y Gaza y comienzo de una discusión sobre un procedimiento penal mediático. Los pronósticos y juicios políticos pertenecen al momento de la entrevista. No se convierten rumores de inteligencia, acusaciones anónimas ni detalles íntimos de versiones contrapuestas en datos del grafo."
+        },
+        {
+          "start": 2520,
+          "end": 3360,
+          "sha256": "e2057b9f867a49efc6bb96827781aca1e261a1766d053dca0dabc1cb9a3621b4",
+          "readAt": "2026-12-05",
+          "startSec": 5444,
+          "endSec": 7293,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Cierre del bloque sobre un procedimiento mediático y comienzo de Operación Delorme, trayectoria y vínculos alegados en torno a Ábalos, Koldo y Aldama, con el inicio de la reconstrucción sobre Barajas. Las acusaciones y pronósticos procesales son declaraciones fechadas de la entrevista. Se conservan las notas y contrastes vigentes, sin trasladar el estado judicial de una causa a otra ni publicar detalles íntimos o de menores."
+        },
+        {
+          "start": 3360,
+          "end": 4200,
+          "sha256": "2860dd83df43d0f6924773d8fd2a6ae7188035cb61b687f29fa09b460668d6a0",
+          "readAt": "2026-12-05",
+          "startSec": 7289,
+          "endSec": 9128,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Reconciliación de los pasajes ya anotados sobre Barajas, Aldama, Air Europa, la Universidad Complutense, el trabajo de apoyo en Presidencia y el comienzo de Manos Limpias y Ausbanc. Se mantienen atribuidas las versiones sobre conocimiento previo, propósitos del viaje, financiación y actuaciones personales. No se asigna culpabilidad, causalidad ni propiedad por asociación. La entrevista de enero de 2025 no fija la situación procesal posterior."
+        },
+        {
+          "start": 4200,
+          "end": 5040,
+          "sha256": "f0c2b97dd7d7768c6f1ab7cb9717fd5f3fe8788ed4c656898ab9aff25b6b3d0e",
+          "readAt": "2026-12-05",
+          "startSec": 9126,
+          "endSec": 11054,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Pasajes de Ausbanc y Manos Limpias, su absolución ya incorporada en el grafo y la interpretación del periodista. El tramo posterior sobre la tesis, el libro derivado y conflictos partidistas incluye relatos de investigación, réplicas y acusaciones contrapuestas. La lectura no convierte esas imputaciones ni las motivaciones sugeridas en resultados confirmados. Se conservan las notas y el hito judicial ya documentados."
+        },
+        {
+          "start": 5040,
+          "end": 5880,
+          "sha256": "1cee100c8f51f131fa22ffff35c3967f87763a349fa2febcae2afab8522042bd",
+          "readAt": "2026-12-05",
+          "startSec": 11052,
+          "endSec": 12988,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Relato del periodista sobre el correo de la Fiscalía y su reconstrucción de las conversaciones en torno al acta notarial, seguido del comienzo de Malaya y testimonios sobre urbanismo y financiación. La causa del fiscal tiene una resolución posterior ya tratada en F05. La reconstrucción y los testimonios de terceros no prueban órdenes, autorías adicionales ni propiedad."
+        },
+        {
+          "start": 5880,
+          "end": 6720,
+          "sha256": "ec4061abc404346aff17962c395dba5818a8a264adfc630212317807ba58887c",
+          "readAt": "2026-12-05",
+          "startSec": 12985,
+          "endSec": 14882,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Del cierre de Malaya y su tratamiento televisivo se pasa a la reconstrucción de Gürtel: Chicote recuerda una pista en Boadilla, la retirada del nombre de Correa de un texto para Interviú, las piezas separadas y el papel de las grabaciones de Peñas y Moreno. El grafo ya registra a Correa, los concejales y la moción de 2018. El texto automático introduce ambigüedades en cifras y nombres y el testimonio por sí mismo no acredita intermediarios, penas ni declaraciones recogidas en sumario. Watergate vuelve como ejemplo de fuentes y protección de identidad, ya anotado en el lote previo. Chicote diferencia informante ocasional y confidente, dice que nunca pagó por información y describe por qué intenta conservar prueba del contraste; son criterios y prácticas que él declara."
+        },
+        {
+          "start": 6720,
+          "end": 7560,
+          "sha256": "ca52cff597d46c34ccd40a291f0b787d9cbd9dc243c1627957f9e338ad66873d",
+          "readAt": "2026-12-05",
+          "startSec": 14879,
+          "endSec": 16793,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Chicote sigue con su criterio de protección de fuentes y relata su investigación de gastos de Álvarez-Cascos en el contexto de un juicio en curso al grabarse. El tramo central describe el trabajo de varios años con el archivo personal de Emilio Alonso Manglano para El jefe de los espías. Las anotaciones que Chicote presenta son un relato de lo anotado en agendas, no una prueba directa de cada operación financiera ni de sus motivaciones. El debate posterior sobre la monarquía y las reglas electorales contiene valoraciones de los interlocutores. La parte final introduce su viaje periodístico a Guantánamo, ya documentado en el grafo, y un relato de acceso controlado. Las estimaciones orales sobre el número de detenidos y la fecha del arrendamiento de la base se deben contrastar."
+        },
+        {
+          "start": 7560,
+          "end": 8451,
+          "sha256": "c20e2a5f7135b2817f2d0e0566871912415e8c9752423156b57f2ec956edc96b",
+          "readAt": "2026-12-05",
+          "startSec": 16790,
+          "endSec": 18860,
+          "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+          "findings": "Chicote completa el relato de su visita a Guantánamo: acceso con restricciones, celdas que pudo observar, protesta de detenidos y reacción de los responsables de prensa según su recuerdo. El invitado cuenta que entrevistó por su cuenta en España a dos antiguos detenidos para contrastar la visita guiada. Los relatos de malos tratos proceden de esas entrevistas tal como Chicote las recuerda y quedan separados de lo que presenció y de los hechos documentados independientemente. Reitera la existencia de decisiones editoriales que impidieron publicar algunas historias y critica el uso de seudónimos reconocibles en un libro sobre el oficio. Conversación cultural, despedida y promoción del programa se revisaron sin duplicar nodos. Se incorpora el contraste sobre el arrendamiento de la base, que corrige la cronología oral del tramo previo; la apertura del centro de detención en 2002 ya aparece en el grafo."
+        }
+      ],
+      "readbackCharacters": 501075
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 8451,
+      "reviewedRanges": [
+        [
+          0,
+          840
+        ],
+        [
+          840,
+          1680
+        ],
+        [
+          1680,
+          2520
+        ],
+        [
+          2520,
+          3360
+        ],
+        [
+          3360,
+          4200
+        ],
+        [
+          4200,
+          5040
+        ],
+        [
+          5040,
+          5880
+        ],
+        [
+          5880,
+          6720
+        ],
+        [
+          6720,
+          7560
+        ],
+        [
+          7560,
+          8451
+        ]
+      ],
+      "reviewedSegments": 8451,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 8451,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -64,6 +235,51 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
           "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=17801s",
           "status": "relato_autobiografico",
           "text": "Chicote cuenta que en una investigación vinculada a Guantánamo vivió un encuentro amenazante con adolescentes y un cuchillo, y que un acompañante intervino. Es un episodio autobiográfico no cotejado con atestados o testigos independientes."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · Púnica y método de contraste antes de publicar",
+          "publishedAt": "2025-01-23",
+          "timeSec": 1220,
+          "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=1220s",
+          "status": "testimonio_profesional",
+          "text": "Chicote reconstruye cómo preparó una información sobre el caso Púnica y describe el contraste con distintas fuentes y la consulta al aludido. La entrevista acredita su relato periodístico, no la identificación definitiva por iniciales, la entrega de dinero ni las presiones que atribuye."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · Fecha de las detenciones de Watergate",
+          "publishedAt": "2025-01-23",
+          "timeSec": 3140,
+          "source": "https://www.archives.gov/education/lessons/watergate-constitution/chronology.html",
+          "status": "hecho_historico_independiente",
+          "text": "Los Archivos Nacionales de Estados Unidos sitúan las detenciones en la sede del Comité Nacional Demócrata del complejo Watergate el 17 de junio de 1972. La fecha transcrita para el pasaje difiere. El texto automático aún no se ha cotejado con el audio."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · Revelación de datos reservados y resolución posterior",
+          "publishedAt": "2025-01-23",
+          "timeSec": 11226,
+          "source": "https://www.poderjudicial.es/stfls/TRIBUNAL%20SUPREMO/DOCUMENTOS%20DE%20INTER%C3%89S/Nota%20de%20prensa%20SENTENCIA%201000-2025%20.pdf#page=1",
+          "status": "contexto_judicial_independiente",
+          "text": "La entrevista presenta la investigación según la conocía el periodista en enero de 2025. La nota oficial de la Sala Penal sobre la sentencia 1000/2025 documenta la condena posterior del entonces fiscal general por revelación de datos reservados. La resolución se refiere a su conducta y no confirma las inferencias del entrevistado sobre instrucciones o participación institucional ajena."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · Cómo evalúa Chicote a sus fuentes",
+          "publishedAt": "2025-01-23",
+          "timeSec": 14412,
+          "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=14412s",
+          "status": "testimonio",
+          "text": "Chicote distingue entre un informante puntual y un confidente con quien mantiene una relación de confianza. Explica que valora la veracidad y el interés público de cada dato al margen de las motivaciones de la fuente y cuenta cómo documenta el contraste con las personas aludidas."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · El archivo de Emilio Alonso Manglano",
+          "publishedAt": "2025-01-23",
+          "timeSec": 15040,
+          "source": "https://www.apmadrid.es/apm-event/presentacion-del-libro-el-jefe-de-los-espias-de-juan-fernandez-miranda-y-javier-chicote-lerena/",
+          "status": "referencia_documental",
+          "text": "Chicote explica cómo trabajó con las agendas, cuadernos e informes del archivo personal de Emilio Alonso Manglano, director del CESID entre 1981 y 1995. La Asociación de la Prensa de Madrid identifica ese archivo como base del libro El jefe de los espías, que Chicote escribió con Juan Fernández-Miranda. El episodio transmite la lectura y la interpretación que hace Chicote de las anotaciones."
         }
       ]
     },
@@ -204,7 +420,7 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
       "name": "Centro de detención de Guantánamo",
       "kind": "Institución",
       "subtitle": "Instalación de detención estadounidense en Cuba",
-      "note": "Centro de detención establecido por Estados Unidos en su base naval de Guantánamo. La historia oficial de la Armada de Estados Unidos documenta la llegada de los primeros veinte detenidos procedentes de Afganistán el 11 de enero de 2002. Chicote relata su experiencia periodística como visitante del centro, pero todavía no se ha localizado un minutaje exacto dentro del episodio ni contrastado en detalle su testimonio.",
+      "note": "Centro de detención establecido por Estados Unidos en su base naval de Guantánamo. La historia oficial de la Armada de Estados Unidos documenta la llegada de los primeros veinte detenidos procedentes de Afganistán el 11 de enero de 2002. Chicote relata su experiencia periodística como visitante del centro. Los subtítulos sitúan los pasajes sobre la visita hacia 04:33:52 y 04:40:20. Los minutos siguen pendientes de cotejo con el audio y el relato requiere documentación independiente.",
       "photo": "",
       "source": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/us-navy-operation-enduring-freedom-2001-2002.html",
       "topic3d": "historia",
@@ -216,7 +432,7 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
           "timeSec": null,
           "source": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/u/us-navy-operation-enduring-freedom-2001-2002.html",
           "status": "hecho_historico_independiente",
-          "text": "Centro de detención establecido por Estados Unidos en su base naval de Guantánamo. La historia oficial de la Armada de Estados Unidos documenta la llegada de los primeros veinte detenidos procedentes de Afganistán el 11 de enero de 2002. Chicote relata su experiencia periodística como visitante del centro, pero todavía no se ha localizado un minutaje exacto dentro del episodio ni contrastado en detalle su testimonio."
+          "text": "Centro de detención establecido por Estados Unidos en su base naval de Guantánamo. La historia oficial de la Armada de Estados Unidos documenta la llegada de los primeros veinte detenidos procedentes de Afganistán el 11 de enero de 2002. Chicote relata su experiencia periodística como visitante del centro. Los subtítulos sitúan los pasajes sobre la visita hacia 04:33:52 y 04:40:20. Los minutos siguen pendientes de cotejo con el audio y el relato requiere documentación independiente."
         },
         {
           "episodeId": "wild-project-312-javi-chicote-2025",
@@ -235,6 +451,24 @@ window.IDEA_TELARANA_SOURCE07_PODCAST = {
           "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=16820s",
           "status": "testimonio_de_visita_atribuido",
           "text": "Chicote describe celdas individuales, colchones y el acceso que le permitió recorrer determinadas instalaciones vacías durante su visita a Guantánamo. Es una descripción de primera mano según el entrevistado y no permite generalizar a todas las celdas o periodos del centro."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · Fecha del arrendamiento de la base de Guantánamo",
+          "publishedAt": "2025-01-23",
+          "timeSec": 16558,
+          "source": "https://history.state.gov/historicaldocuments/frus1903/ch35",
+          "status": "contraste_documental",
+          "text": "Al explicar su visita, Chicote sitúa el arrendamiento de Guantánamo en tiempos de Batista. Los acuerdos de Cuba y Estados Unidos recogidos por la Oficina del Historiador del Departamento de Estado lo documentan en 1903. La apertura del centro de detención corresponde a 2002."
+        },
+        {
+          "episodeId": "wild-project-312-javi-chicote-2025",
+          "title": "Auditoría de Drive F07 · El alcance de la visita a Guantánamo",
+          "publishedAt": "2025-01-23",
+          "timeSec": 17454,
+          "source": "https://www.youtube.com/watch?v=oGIlCmHsc4g&t=17454s",
+          "status": "testimonio",
+          "text": "Chicote cuenta que las autoridades dirigieron la visita y restringieron el contacto con los detenidos. Dice que entrevistó después en España a dos personas que habían estado recluidas en la base para contrastar lo observado durante el recorrido. Los relatos de malos tratos que recoge el invitado proceden de esas entrevistas."
         }
       ]
     },

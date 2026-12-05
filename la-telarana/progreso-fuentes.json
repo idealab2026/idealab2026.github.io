@@ -2028,7 +2028,7 @@
         "study-v7-supremo-guertel-2020",
         "study-v7-supremo-ausbanc-manos-limpias-2024"
       ],
-      "qualityNotes": "La ficha tiene 19 apartados temporales y notas documentales originales, pero no el texto íntegro; está localizable externamente en Metacast. La copia completa de NotebookLM o un archivo aportado por el usuario siguen pendientes. Se han clasificado testimonios del entrevistado sin dar por probadas acusaciones. Hechos independientes: Congreso 2018, Armada de EE.UU. 2002, galardón APM 2019, Supremo Gürtel 2020 y absolución Ausbanc-Manos Limpias 2024. La fecha de la visita personal a Guantánamo no está verificada.\nControl Drive 11/11/2026: documento recuperado con 314.815 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n12/11/2026: verificado en Drive TXT temporal (501075 caracteres y 8451 segmentos hasta 05:14:20). Se incorporaron 22 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.",
+      "qualityNotes": "La ficha tiene 19 apartados temporales y notas documentales originales, pero no el texto íntegro; está localizable externamente en Metacast. La copia completa de NotebookLM o un archivo aportado por el usuario siguen pendientes. Se han clasificado testimonios del entrevistado sin dar por probadas acusaciones. Hechos independientes: Congreso 2018, Armada de EE.UU. 2002, galardón APM 2019, Supremo Gürtel 2020 y absolución Ausbanc-Manos Limpias 2024. La fecha de la visita personal a Guantánamo no está verificada.\nControl Drive 11/11/2026: documento recuperado con 314.815 caracteres ASR; falta cotejar audio, turnos y declaraciones antes de afirmar cierre.\n12/11/2026: verificado en Drive TXT temporal (501075 caracteres y 8451 segmentos hasta 05:14:20). Se incorporaron 22 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n05/12/2026: lectura de los 8451 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "rawTranscriptAvailable": true,
       "verifiedMinuteReferences": 0,
       "fullTranscriptReadBackDate": "2026-11-11",
@@ -2038,7 +2038,178 @@
       "sourceRelationsDocumented": 25,
       "timecodedTranscriptReadbackVerified": true,
       "timecodedTranscriptCharactersReadBack": 501075,
-      "timecodedTranscriptNewEditorialAnnotations": 22
+      "timecodedTranscriptNewEditorialAnnotations": 22,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b",
+        "unit": "caption_segments",
+        "totalUnits": 8451,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 840,
+            "sha256": "c077aa73b779bfd057c422ca351e3e6ef4076cbe1a7714d571d6accc1c9a07e5",
+            "readAt": "2026-12-05",
+            "startSec": 0,
+            "endSec": 1781,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Introducción publicitaria, valoración sobre corrupción y trasvases entre política y empresa, perfil profesional y reconstrucciones atribuidas sobre Roldán y la publicación de informaciones sobre Púnica. Se mantienen los nodos de Roldán, ABC y trayectoria de Chicote. No se dan por acreditadas las cifras, la identificación por iniciales ni las presiones empresariales solo por el relato."
+          },
+          {
+            "start": 840,
+            "end": 1680,
+            "sha256": "103c97f62dfc9a8c0d4d5b6b5ecd50c551305ab5e250fd136cdb5934d4daef48",
+            "readAt": "2026-12-05",
+            "startSec": 1778,
+            "endSec": 3582,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Discusión sobre sostenibilidad de redacciones, publicidad, algoritmos y sobreinformación. El bloque de política estadounidense recoge valoraciones y predicciones situadas al comienzo de 2025, no hechos sobre intenciones privadas ni generalizaciones estadísticas acreditadas. En Watergate, la fecha de detención que reproduce el ASR diverge de la cronología de los Archivos Nacionales de Estados Unidos."
+          },
+          {
+            "start": 1680,
+            "end": 2520,
+            "sha256": "5a9d693cb428957cac1bcca77284700a153ddb71208c1c460dc7372f2a8fa310",
+            "readAt": "2026-12-05",
+            "startSec": 3580,
+            "endSec": 5447,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Bloque de etiquetas ideológicas y diplomacia, pronósticos sobre Ucrania y Gaza y comienzo de una discusión sobre un procedimiento penal mediático. Los pronósticos y juicios políticos pertenecen al momento de la entrevista. No se convierten rumores de inteligencia, acusaciones anónimas ni detalles íntimos de versiones contrapuestas en datos del grafo."
+          },
+          {
+            "start": 2520,
+            "end": 3360,
+            "sha256": "e2057b9f867a49efc6bb96827781aca1e261a1766d053dca0dabc1cb9a3621b4",
+            "readAt": "2026-12-05",
+            "startSec": 5444,
+            "endSec": 7293,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Cierre del bloque sobre un procedimiento mediático y comienzo de Operación Delorme, trayectoria y vínculos alegados en torno a Ábalos, Koldo y Aldama, con el inicio de la reconstrucción sobre Barajas. Las acusaciones y pronósticos procesales son declaraciones fechadas de la entrevista. Se conservan las notas y contrastes vigentes, sin trasladar el estado judicial de una causa a otra ni publicar detalles íntimos o de menores."
+          },
+          {
+            "start": 3360,
+            "end": 4200,
+            "sha256": "2860dd83df43d0f6924773d8fd2a6ae7188035cb61b687f29fa09b460668d6a0",
+            "readAt": "2026-12-05",
+            "startSec": 7289,
+            "endSec": 9128,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Reconciliación de los pasajes ya anotados sobre Barajas, Aldama, Air Europa, la Universidad Complutense, el trabajo de apoyo en Presidencia y el comienzo de Manos Limpias y Ausbanc. Se mantienen atribuidas las versiones sobre conocimiento previo, propósitos del viaje, financiación y actuaciones personales. No se asigna culpabilidad, causalidad ni propiedad por asociación. La entrevista de enero de 2025 no fija la situación procesal posterior."
+          },
+          {
+            "start": 4200,
+            "end": 5040,
+            "sha256": "f0c2b97dd7d7768c6f1ab7cb9717fd5f3fe8788ed4c656898ab9aff25b6b3d0e",
+            "readAt": "2026-12-05",
+            "startSec": 9126,
+            "endSec": 11054,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Pasajes de Ausbanc y Manos Limpias, su absolución ya incorporada en el grafo y la interpretación del periodista. El tramo posterior sobre la tesis, el libro derivado y conflictos partidistas incluye relatos de investigación, réplicas y acusaciones contrapuestas. La lectura no convierte esas imputaciones ni las motivaciones sugeridas en resultados confirmados. Se conservan las notas y el hito judicial ya documentados."
+          },
+          {
+            "start": 5040,
+            "end": 5880,
+            "sha256": "1cee100c8f51f131fa22ffff35c3967f87763a349fa2febcae2afab8522042bd",
+            "readAt": "2026-12-05",
+            "startSec": 11052,
+            "endSec": 12988,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Relato del periodista sobre el correo de la Fiscalía y su reconstrucción de las conversaciones en torno al acta notarial, seguido del comienzo de Malaya y testimonios sobre urbanismo y financiación. La causa del fiscal tiene una resolución posterior ya tratada en F05. La reconstrucción y los testimonios de terceros no prueban órdenes, autorías adicionales ni propiedad."
+          },
+          {
+            "start": 5880,
+            "end": 6720,
+            "sha256": "ec4061abc404346aff17962c395dba5818a8a264adfc630212317807ba58887c",
+            "readAt": "2026-12-05",
+            "startSec": 12985,
+            "endSec": 14882,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Del cierre de Malaya y su tratamiento televisivo se pasa a la reconstrucción de Gürtel: Chicote recuerda una pista en Boadilla, la retirada del nombre de Correa de un texto para Interviú, las piezas separadas y el papel de las grabaciones de Peñas y Moreno. El grafo ya registra a Correa, los concejales y la moción de 2018. El texto automático introduce ambigüedades en cifras y nombres y el testimonio por sí mismo no acredita intermediarios, penas ni declaraciones recogidas en sumario. Watergate vuelve como ejemplo de fuentes y protección de identidad, ya anotado en el lote previo. Chicote diferencia informante ocasional y confidente, dice que nunca pagó por información y describe por qué intenta conservar prueba del contraste; son criterios y prácticas que él declara."
+          },
+          {
+            "start": 6720,
+            "end": 7560,
+            "sha256": "ca52cff597d46c34ccd40a291f0b787d9cbd9dc243c1627957f9e338ad66873d",
+            "readAt": "2026-12-05",
+            "startSec": 14879,
+            "endSec": 16793,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Chicote sigue con su criterio de protección de fuentes y relata su investigación de gastos de Álvarez-Cascos en el contexto de un juicio en curso al grabarse. El tramo central describe el trabajo de varios años con el archivo personal de Emilio Alonso Manglano para El jefe de los espías. Las anotaciones que Chicote presenta son un relato de lo anotado en agendas, no una prueba directa de cada operación financiera ni de sus motivaciones. El debate posterior sobre la monarquía y las reglas electorales contiene valoraciones de los interlocutores. La parte final introduce su viaje periodístico a Guantánamo, ya documentado en el grafo, y un relato de acceso controlado. Las estimaciones orales sobre el número de detenidos y la fecha del arrendamiento de la base se deben contrastar."
+          },
+          {
+            "start": 7560,
+            "end": 8451,
+            "sha256": "c20e2a5f7135b2817f2d0e0566871912415e8c9752423156b57f2ec956edc96b",
+            "readAt": "2026-12-05",
+            "startSec": 16790,
+            "endSec": 18860,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Chicote completa el relato de su visita a Guantánamo: acceso con restricciones, celdas que pudo observar, protesta de detenidos y reacción de los responsables de prensa según su recuerdo. El invitado cuenta que entrevistó por su cuenta en España a dos antiguos detenidos para contrastar la visita guiada. Los relatos de malos tratos proceden de esas entrevistas tal como Chicote las recuerda y quedan separados de lo que presenció y de los hechos documentados independientemente. Reitera la existencia de decisiones editoriales que impidieron publicar algunas historias y critica el uso de seudónimos reconocibles en un libro sobre el oficio. Conversación cultural, despedida y promoción del programa se revisaron sin duplicar nodos. Se incorpora el contraste sobre el arrendamiento de la base, que corrige la cronología oral del tramo previo; la apertura del centro de detención en 2002 ya aparece en el grafo."
+          }
+        ],
+        "readbackCharacters": 501075
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 8451,
+        "reviewedRanges": [
+          [
+            0,
+            840
+          ],
+          [
+            840,
+            1680
+          ],
+          [
+            1680,
+            2520
+          ],
+          [
+            2520,
+            3360
+          ],
+          [
+            3360,
+            4200
+          ],
+          [
+            4200,
+            5040
+          ],
+          [
+            5040,
+            5880
+          ],
+          [
+            5880,
+            6720
+          ],
+          [
+            6720,
+            7560
+          ],
+          [
+            7560,
+            8451
+          ]
+        ],
+        "reviewedSegments": 8451,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 8451,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 8,
@@ -9209,7 +9380,7 @@
           "inReview": true,
           "imageAtGraphNode": "parcial",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 314815,
           "transcriptSource": "notebooklm_automatic_text_verified_in_private_drive_20261111",
           "audioMatched": false,
@@ -9227,7 +9398,8 @@
           "timecodedTranscriptCharactersReadBack": 501075,
           "timecodedTranscriptReadbackVerified": true,
           "timecodedTranscriptNewEditorialAnnotations": 22,
-          "timecodedTranscriptLastTimestamp": "05:14:20"
+          "timecodedTranscriptLastTimestamp": "05:14:20",
+          "timecodedTranscriptSha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b"
         },
         "sourceData": "podcast-wild-312-chicote.js",
         "externalTranscriptUrl": "https://metacast.app/podcast/the-wild-project/B72Kocgq/the-wild-project-312-javi-chicote-dentro-de-la-carcel-mas-secreta-del-mundo-espias-y-corruptos/3TfF87w3",
@@ -9252,8 +9424,8 @@
             "entities": 25,
             "relations": 25,
             "biographies": 8,
-            "statements": 22,
-            "independentChecks": 0,
+            "statements": 25,
+            "independentChecks": 4,
             "verifiedTimelineEvents": 5,
             "captionSegments": 8451,
             "expectedEntities": 25,
@@ -9269,7 +9441,178 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 8451/8451 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 8451,
+            "reviewedRanges": [
+              [
+                0,
+                840
+              ],
+              [
+                840,
+                1680
+              ],
+              [
+                1680,
+                2520
+              ],
+              [
+                2520,
+                3360
+              ],
+              [
+                3360,
+                4200
+              ],
+              [
+                4200,
+                5040
+              ],
+              [
+                5040,
+                5880
+              ],
+              [
+                5880,
+                6720
+              ],
+              [
+                6720,
+                7560
+              ],
+              [
+                7560,
+                8451
+              ]
+            ],
+            "reviewedSegments": 8451,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 8451,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "322e5f3aabd716d9890d9e249e8b0075e0a36f63d8a0a0d41cff97dad3fd4c6b",
+          "unit": "caption_segments",
+          "totalUnits": 8451,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 840,
+              "sha256": "c077aa73b779bfd057c422ca351e3e6ef4076cbe1a7714d571d6accc1c9a07e5",
+              "readAt": "2026-12-05",
+              "startSec": 0,
+              "endSec": 1781,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Introducción publicitaria, valoración sobre corrupción y trasvases entre política y empresa, perfil profesional y reconstrucciones atribuidas sobre Roldán y la publicación de informaciones sobre Púnica. Se mantienen los nodos de Roldán, ABC y trayectoria de Chicote. No se dan por acreditadas las cifras, la identificación por iniciales ni las presiones empresariales solo por el relato."
+            },
+            {
+              "start": 840,
+              "end": 1680,
+              "sha256": "103c97f62dfc9a8c0d4d5b6b5ecd50c551305ab5e250fd136cdb5934d4daef48",
+              "readAt": "2026-12-05",
+              "startSec": 1778,
+              "endSec": 3582,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Discusión sobre sostenibilidad de redacciones, publicidad, algoritmos y sobreinformación. El bloque de política estadounidense recoge valoraciones y predicciones situadas al comienzo de 2025, no hechos sobre intenciones privadas ni generalizaciones estadísticas acreditadas. En Watergate, la fecha de detención que reproduce el ASR diverge de la cronología de los Archivos Nacionales de Estados Unidos."
+            },
+            {
+              "start": 1680,
+              "end": 2520,
+              "sha256": "5a9d693cb428957cac1bcca77284700a153ddb71208c1c460dc7372f2a8fa310",
+              "readAt": "2026-12-05",
+              "startSec": 3580,
+              "endSec": 5447,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Bloque de etiquetas ideológicas y diplomacia, pronósticos sobre Ucrania y Gaza y comienzo de una discusión sobre un procedimiento penal mediático. Los pronósticos y juicios políticos pertenecen al momento de la entrevista. No se convierten rumores de inteligencia, acusaciones anónimas ni detalles íntimos de versiones contrapuestas en datos del grafo."
+            },
+            {
+              "start": 2520,
+              "end": 3360,
+              "sha256": "e2057b9f867a49efc6bb96827781aca1e261a1766d053dca0dabc1cb9a3621b4",
+              "readAt": "2026-12-05",
+              "startSec": 5444,
+              "endSec": 7293,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Cierre del bloque sobre un procedimiento mediático y comienzo de Operación Delorme, trayectoria y vínculos alegados en torno a Ábalos, Koldo y Aldama, con el inicio de la reconstrucción sobre Barajas. Las acusaciones y pronósticos procesales son declaraciones fechadas de la entrevista. Se conservan las notas y contrastes vigentes, sin trasladar el estado judicial de una causa a otra ni publicar detalles íntimos o de menores."
+            },
+            {
+              "start": 3360,
+              "end": 4200,
+              "sha256": "2860dd83df43d0f6924773d8fd2a6ae7188035cb61b687f29fa09b460668d6a0",
+              "readAt": "2026-12-05",
+              "startSec": 7289,
+              "endSec": 9128,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Reconciliación de los pasajes ya anotados sobre Barajas, Aldama, Air Europa, la Universidad Complutense, el trabajo de apoyo en Presidencia y el comienzo de Manos Limpias y Ausbanc. Se mantienen atribuidas las versiones sobre conocimiento previo, propósitos del viaje, financiación y actuaciones personales. No se asigna culpabilidad, causalidad ni propiedad por asociación. La entrevista de enero de 2025 no fija la situación procesal posterior."
+            },
+            {
+              "start": 4200,
+              "end": 5040,
+              "sha256": "f0c2b97dd7d7768c6f1ab7cb9717fd5f3fe8788ed4c656898ab9aff25b6b3d0e",
+              "readAt": "2026-12-05",
+              "startSec": 9126,
+              "endSec": 11054,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Pasajes de Ausbanc y Manos Limpias, su absolución ya incorporada en el grafo y la interpretación del periodista. El tramo posterior sobre la tesis, el libro derivado y conflictos partidistas incluye relatos de investigación, réplicas y acusaciones contrapuestas. La lectura no convierte esas imputaciones ni las motivaciones sugeridas en resultados confirmados. Se conservan las notas y el hito judicial ya documentados."
+            },
+            {
+              "start": 5040,
+              "end": 5880,
+              "sha256": "1cee100c8f51f131fa22ffff35c3967f87763a349fa2febcae2afab8522042bd",
+              "readAt": "2026-12-05",
+              "startSec": 11052,
+              "endSec": 12988,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Relato del periodista sobre el correo de la Fiscalía y su reconstrucción de las conversaciones en torno al acta notarial, seguido del comienzo de Malaya y testimonios sobre urbanismo y financiación. La causa del fiscal tiene una resolución posterior ya tratada en F05. La reconstrucción y los testimonios de terceros no prueban órdenes, autorías adicionales ni propiedad."
+            },
+            {
+              "start": 5880,
+              "end": 6720,
+              "sha256": "ec4061abc404346aff17962c395dba5818a8a264adfc630212317807ba58887c",
+              "readAt": "2026-12-05",
+              "startSec": 12985,
+              "endSec": 14882,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Del cierre de Malaya y su tratamiento televisivo se pasa a la reconstrucción de Gürtel: Chicote recuerda una pista en Boadilla, la retirada del nombre de Correa de un texto para Interviú, las piezas separadas y el papel de las grabaciones de Peñas y Moreno. El grafo ya registra a Correa, los concejales y la moción de 2018. El texto automático introduce ambigüedades en cifras y nombres y el testimonio por sí mismo no acredita intermediarios, penas ni declaraciones recogidas en sumario. Watergate vuelve como ejemplo de fuentes y protección de identidad, ya anotado en el lote previo. Chicote diferencia informante ocasional y confidente, dice que nunca pagó por información y describe por qué intenta conservar prueba del contraste; son criterios y prácticas que él declara."
+            },
+            {
+              "start": 6720,
+              "end": 7560,
+              "sha256": "ca52cff597d46c34ccd40a291f0b787d9cbd9dc243c1627957f9e338ad66873d",
+              "readAt": "2026-12-05",
+              "startSec": 14879,
+              "endSec": 16793,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Chicote sigue con su criterio de protección de fuentes y relata su investigación de gastos de Álvarez-Cascos en el contexto de un juicio en curso al grabarse. El tramo central describe el trabajo de varios años con el archivo personal de Emilio Alonso Manglano para El jefe de los espías. Las anotaciones que Chicote presenta son un relato de lo anotado en agendas, no una prueba directa de cada operación financiera ni de sus motivaciones. El debate posterior sobre la monarquía y las reglas electorales contiene valoraciones de los interlocutores. La parte final introduce su viaje periodístico a Guantánamo, ya documentado en el grafo, y un relato de acceso controlado. Las estimaciones orales sobre el número de detenidos y la fecha del arrendamiento de la base se deben contrastar."
+            },
+            {
+              "start": 7560,
+              "end": 8451,
+              "sha256": "c20e2a5f7135b2817f2d0e0566871912415e8c9752423156b57f2ec956edc96b",
+              "readAt": "2026-12-05",
+              "startSec": 16790,
+              "endSec": 18860,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Chicote completa el relato de su visita a Guantánamo: acceso con restricciones, celdas que pudo observar, protesta de detenidos y reacción de los responsables de prensa según su recuerdo. El invitado cuenta que entrevistó por su cuenta en España a dos antiguos detenidos para contrastar la visita guiada. Los relatos de malos tratos proceden de esas entrevistas tal como Chicote las recuerda y quedan separados de lo que presenció y de los hechos documentados independientemente. Reitera la existencia de decisiones editoriales que impidieron publicar algunas historias y critica el uso de seudónimos reconocibles en un libro sobre el oficio. Conversación cultural, despedida y promoción del programa se revisaron sin duplicar nodos. Se incorpora el contraste sobre el arrendamiento de la base, que corrige la cronología oral del tramo previo; la apertura del centro de detención en 2002 ya aparece en el grafo."
+            }
+          ],
+          "readbackCharacters": 501075
         }
       },
       {
