@@ -62,7 +62,17 @@ for(const [id,item] of Object.entries(media)){
   item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
   /^Recorte de la edición del [0-9]{2}\/[0-9]{2}\/[0-9]{4}$/.test(item.caption||"");
- assert(commons||museum||boe,"Falta una ficha pública de procedencia y licencia: "+id);
+ const rijks=credit.origin==="https://id.rijksmuseum.nl"&&/^\/[0-9]+$/.test(credit.pathname)&&
+  item.image.startsWith("./entity-media/rijksmuseum-")&&item.license==="Public domain";
+ const articleId=credit.searchParams.get("id")||"";
+ const plos=credit.origin==="https://journals.plos.org"&&credit.pathname==="/plosone/article"&&
+  /^10\.1371\/journal\.pone\.[0-9]+$/.test(articleId)&&item.image.startsWith("./entity-media/plos-");
+ const mdpi=credit.origin==="https://www.mdpi.com"&&/^\/[0-9]{4}-[0-9X]{4}\/[0-9]+\/[0-9]+\/[0-9]+$/.test(credit.pathname)&&
+  /^\.\/entity-media\/(heritage|entropy)-/.test(item.image);
+ const nature=credit.origin==="https://www.nature.com"&&/^\/articles\/s[0-9-]+[a-z0-9]\/figures\/[0-9]+$/.test(credit.pathname)&&
+  /^\.\/entity-media\/(scientific-reports|nature)-/.test(item.image);
+ const article=(plos||mdpi||nature)&&item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ assert(commons||museum||boe||rijks||article,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
