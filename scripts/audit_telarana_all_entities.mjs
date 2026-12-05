@@ -47,6 +47,13 @@ for(const [id,review] of Object.entries(wikipediaReview)){
 }
 
 const portraitTitles=new Set(Object.values(portraits).map(spec=>normalize(spec.title)));
+const fecExcerptSources=new Map([
+ ["fec-canal-50","/pdf/644/202603129837939644/202603129837939644.pdf#page=1"],
+ ["fec-tribeca-1860","/pdf/644/202603129837939644/202603129837939644.pdf#page=1"],
+ ["fec-geosor-52m","/pdf/145/202507319779631145/202507319779631145.pdf#page=6"],
+ ["fec-policy-reform-50m","/pdf/594/202604159862294594/202604159862294594.pdf#page=6"],
+ ["fec-democracy-pac-jstreet-225m","/pdf/590/202602199834794590/202602199834794590.pdf#page=11"]
+]);
 for(const [id,item] of Object.entries(media)){
  const node=idMap.get(id);
  assert(node,"La imagen apunta a una entidad inexistente: "+id);
@@ -77,7 +84,7 @@ for(const [id,item] of Object.entries(media)){
   item.image===`./entity-media/${boePublication[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
   item.caption?.startsWith(`Recorte de la edición del ${boePublication[3]}/${boePublication[2]}/${boePublication[1]} · `);
- const historicBoe=credit.pathname.match(/^\/boe\/dias\/([0-9]{4})\/([0-9]{2})\/([0-9]{2})\/pdfs\/(A[0-9]+-[0-9]+)\.pdf$/);
+ const historicBoe=credit.pathname.match(/^\/boe\/dias\/([0-9]{4})\/([0-9]{2})\/([0-9]{2})\/pdfs\/([AT][0-9]+-[0-9]+)\.pdf$/);
  const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
   item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
@@ -148,7 +155,11 @@ for(const [id,item] of Object.entries(media)){
  const sarRetraction=credit.origin==="https://www.mdpi.com"&&credit.pathname==="/2072-4292/18/16/2679"&&
   item.image==="./entity-media/remotesensing-retractacion-2679.webp"&&
   item.author==="Filippo Biondi y Corrado Malanga"&&item.caption?.startsWith("Encabezado del aviso de retractación");
- const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction)&&
+ const barcacciaArticle=credit.pathname==="/articles/srep14484"&&item.image==="./entity-media/scientific-reports-barcaccia-14484-portada.webp";
+ const barcacciaCorrection=credit.pathname==="/articles/s41598-021-85973-1"&&item.image==="./entity-media/scientific-reports-barcaccia-correccion-85973.webp";
+ const barcaccia=credit.origin==="https://www.nature.com"&&(barcacciaArticle||barcacciaCorrection)&&
+  item.author==="Gianni Barcaccia y colaboradores"&&item.caption?.startsWith("Encabezado de");
+ const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction||barcaccia)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -177,7 +188,16 @@ for(const [id,item] of Object.entries(media)){
  const fecFiling=credit.origin==="https://docquery.fec.gov"&&credit.pathname==="/pdf/644/202603129837939644/202603129837939644.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/fec-schedule-e-202603129837939644.webp"&&
   item.author==="Federal Election Commission"&&item.caption?.startsWith("Encabezado del formulario federal");
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const fecExcerptName=item.image.match(/^\.\/entity-media\/(fec-[a-z0-9-]+)\.webp$/)?.[1];
+ const fecExcerpt=credit.origin==="https://docquery.fec.gov"&&
+  fecExcerptSources.get(fecExcerptName)===credit.pathname+credit.hash&&
+  item.author==="Federal Election Commission"&&item.caption?.startsWith("Recorte del asiento federal");
+ const eisenhowerArchive=credit.origin==="https://www.eisenhowerlibrary.gov"&&
+  credit.pathname==="/sites/default/files/research/online-documents/presidential-appointment-books/1956/april-1956.pdf"&&
+  credit.hash==="#page=28"&&item.image==="./entity-media/archivo-eisenhower-artajo-1956-p28.webp"&&
+  item.author==="Oficina del presidente de Estados Unidos / Eisenhower Presidential Library";
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive)&&
+  item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
   Boolean(item.author?.trim()&&item.caption?.trim());
