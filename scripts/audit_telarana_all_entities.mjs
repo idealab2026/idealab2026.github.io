@@ -85,7 +85,10 @@ for(const [id,item] of Object.entries(media)){
  const gao=credit.origin==="https://files.gao.gov"&&/^\/reports\/GAO-[0-9-]+\/index\.html$/.test(credit.pathname)&&
   /^\.\/entity-media\/gao-[a-z0-9-]+\.webp$/.test(item.image);
  const federal=(whiteHouse||usaid||gao)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||boe||rijks||article||eu||federal,"Falta una ficha pública de procedencia y licencia: "+id);
+ const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
+  item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
+  Boolean(item.author?.trim()&&item.caption?.trim());
+ assert(commons||museum||boe||rijks||article||eu||federal||loc,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
