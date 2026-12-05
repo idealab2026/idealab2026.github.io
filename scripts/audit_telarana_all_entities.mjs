@@ -38,6 +38,14 @@ assert(photoEnd>d,"Falta el lector de imágenes de producción");
 vm.runInContext(inner.slice(d,photoEnd),ctx,{timeout:5000});
 const media=ctx.window.IDEA_TELARANA_ENTITY_MEDIA||{};
 const portraits=ctx.window.IDEA_TELARANA_WIKIPEDIA_PORTRAITS||{};
+const wikipediaReview=ctx.window.IDEA_TELARANA_WIKIPEDIA_IMAGE_REVIEW||{};
+const wikipediaStatuses=new Set(["imagen_validada","pagina_no_encontrada","desambiguacion","redireccion_a_otro_tema","pagina_sin_miniatura_libre","archivo_no_confirmado"]);
+for(const [id,review] of Object.entries(wikipediaReview)){
+ assert(idMap.has(id)&&wikipediaStatuses.has(review.status),"Revisión de Wikipedia inválida: "+id);
+ assert(/^https:\/\/(es|en)\.wikipedia\.org\/wiki\//.test(review.page),"Falta el enlace revisado");
+ if(review.status==="imagen_validada")assert(media[id],"Falta la imagen de Wikipedia validada: "+id);
+}
+
 const portraitTitles=new Set(Object.values(portraits).map(spec=>normalize(spec.title)));
 for(const [id,item] of Object.entries(media)){
  const node=idMap.get(id);
@@ -110,8 +118,9 @@ const report=data.nodes.map(n=>{
  if(ownEdges.length&&ownEdges.length===mentions)issues.push("solo_enlaces_de_mencion");
  const priority=(sensitive.length?6:0)+(bad.length?4:0)+(sensitivePodcastNotes.length?5:0)+(vaguePodcastNotes.length?4:0)+(sensitiveNodeNote||sensitiveOneNoteArchive?3:0)+(genericNodeNote?2:0)+(!independent&&n.kind==="Persona"?3:0)+(!hasRealDescription&&n.kind==="Persona"?2:0)+(issues.includes("cargo_sensible_al_tiempo")?3:0);
  const imageStatus=media[n.id]?"archivo_con_licencia":n.photo?"imagen_registrada":
+  wikipediaReview[n.id]?"wikipedia_revisada_sin_imagen":
   portraits[n.id]||p?.portrait||(n.kind==="Persona"&&portraitTitles.has(key))?"wikipedia_pendiente_de_carga":"sin_imagen";
- return {id:n.id,name:n.name,kind:n.kind,topic:n.topic3d||"",issues,priority,imageStatus,
+ return {id:n.id,name:n.name,kind:n.kind,topic:n.topic3d||"",issues,priority,imageStatus,wikipediaImageReview:wikipediaReview[n.id]||null,
   biography:{status:independent?"con_referencia":"sin_referencia_independiente",length:String(p?.who||curated?.text||n.subtitle||"").length},
   sourceClaims:entries.length,genericClaims:bad.length,allegationTerms:sensitive.length,
   podcastNotes:notes.length,genericPodcastNotes:vaguePodcastNotes.length,sensitivePodcastNotes:sensitivePodcastNotes.length,duplicatedPodcastNotes,baseNoteVague:genericNodeNote,baseNoteSensitive:sensitiveNodeNote,archiveSensitive:sensitiveOneNoteArchive,hasOneNoteArchive:archiveHasProvenance,edges:ownEdges.length,mentions,independentlyClassifiedEdges:reliableEdges,
@@ -127,7 +136,7 @@ const summary={
  scopeLimit:"Auditoría AUTOMÁTICA estructural. No comprueba la verdad material de cada afirmación ni la correspondencia con audio.",
  totalEntities:data.nodes.length,totalLinks:data.edges.length,mentionLinks:totalMentions,otherRelationships:data.edges.length-totalMentions,
  independentlyClassifiedEdges:data.edges.filter(e=>!mention(e)&&e.claimStatus==="hecho_verificado_independiente").length,
- images:Object.fromEntries(["archivo_con_licencia","imagen_registrada","wikipedia_pendiente_de_carga","sin_imagen"].map(status=>[status,count("image",x=>x.imageStatus===status)])),
+ images:Object.fromEntries(["archivo_con_licencia","imagen_registrada","wikipedia_pendiente_de_carga","wikipedia_revisada_sin_imagen","sin_imagen"].map(status=>[status,count("image",x=>x.imageStatus===status)])),
  byKind:types,profilesInEditorialLibrary:Object.keys(lib.profiles||{}).length,
  entitiesWithGenericClaims:count("vague",x=>x.genericClaims>0),
  genericClaimStatements:report.reduce((a,x)=>a+x.genericClaims,0),

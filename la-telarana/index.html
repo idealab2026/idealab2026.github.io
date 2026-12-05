@@ -716,7 +716,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261205-entidades"></script>
+<script src="./photo-catalog.js?v=20261205-wiki-revision"></script>
 <script src="./person-biographies.js?v=20261117-f58-bios"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261110-revision0910"></script>
@@ -1151,8 +1151,9 @@ async function hydrateWikipediaPhotos(){
  var titles=window.IDEA_TELARANA_WIKIPEDIA_PORTRAITS;
  if(!titles||typeof fetch!=="function")return;
  var todo={en:[],es:[]};
- var resolved=Object.values(titles);
+ var resolved=Object.values(titles),reviewed=window.IDEA_TELARANA_WIKIPEDIA_IMAGE_REVIEW||{};
  data.nodes.forEach(function(n){
+  if(Object.prototype.hasOwnProperty.call(reviewed,n.id))return;
   var profile=personReport(n),item=titles[n.id]||(profile&&profile.portrait);
   if(!item&&n.kind==="Persona"){
    var key=normalizeEntityName(n.name);
