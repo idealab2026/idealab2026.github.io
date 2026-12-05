@@ -5540,12 +5540,98 @@
       "sourcePrimaryModule": "la-telarana/fuente-29-revision-inicial.js",
       "editorialDossierUrl": null,
       "externalASR": "https://podscan.fm/podcasts/el-canal-del-coronel/episodes/operacion-destruir-a-pedro-banos-parte-1",
-      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 87809 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.",
+      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 87809 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.\n05/12/2026. Texto de Drive completo, 1541/1541 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados. Se conserva el análisis anterior.",
       "previousEditorialNotesWithoutTimestamp": "Fuente 29 con transcripción automática externa enlazada, pero sin importación íntegra. Se revisaron 00:00–09:06 (marcadores del proveedor, no audio verificado); tres notas atribuidas a Pedro Baños. Ocho aristas documentales (dos subvenciones representadas como instrumentos distintos, control parlamentario, nombramiento BOE y estructura institucional), seis referencias editoriales. No se da por probada campaña dirigida contra Baños ni se importan a la parte 1 afirmaciones de la parte 3.",
       "timecodedTranscriptStoredInDrive": true,
       "timecodedTranscriptCharactersReadBack": 87809,
       "timecodedTranscriptReadbackVerified": true,
-      "timecodedNotesStarted": 4
+      "timecodedNotesStarted": 4,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+        "unit": "caption_segments",
+        "totalUnits": 1541,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 400,
+            "sha256": "9b7ec9fc2a0bbd96672aa71e792482826fea3e4d42a679e1731758426a222c3c",
+            "startSec": 0,
+            "endSec": 989,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La apertura anuncia una serie y el temor de Pedro Baños a que se perjudique su reputación. Se preserva la ficha previa como testimonio sobre su experiencia y pronóstico. Se identifica el episodio citado del programa de Tucker Carlson. La sección que organiza las influencias por bloques es la tesis del presentador. Las asociaciones generales que formula sobre gobiernos, grupos o instituciones no se trasladan a vínculos. La fecha y los firmantes del tratado de 1949 se contrastan con su texto público."
+          },
+          {
+            "start": 400,
+            "end": 800,
+            "sha256": "6015929f53fd29d37677931dd999a5c118047495499d74b3694158ca26e47409",
+            "startSec": 987,
+            "endSec": 1902,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El presentador desarrolla la tesis de bloques de influencia y reproduce fragmentos atribuidos a la entrevista de Carlson con Elizabeth Lane. La publicación del programa permite fijar su denominación editorial. Las imputaciones relativas a terceras personas se mantienen como citas de segunda mano. En la mención al Departamento de Seguridad Nacional y al puesto aludido se separan las candidaturas del único nombramiento comprobado por el Real Decreto 447/2018. La financiación de Integrity Initiative se conserva como dato documentado por el Parlamento británico, con el alcance limitado a las cuantías declaradas."
+          },
+          {
+            "start": 800,
+            "end": 1200,
+            "sha256": "28cb303d3e655df5da3e83b63d8df5056043b38fc8fd0607f1a0b3eea0e0b5ae",
+            "startSec": 1899,
+            "endSec": 2805,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El programa interpreta la cobertura periodística y alude a un artículo de The Objective. La fecha y autoría se pueden fijar por la edición del medio; la coincidencia temporal con la entrevista no establece coordinación ni pagos. La segunda mitad del tramo contiene experiencias narradas por Baños sobre invitaciones académicas e investigaciones que él atribuye a terceros. Se separan su relato, el artículo citado y los actos institucionales con respaldo independiente, y se evita repetir acusaciones personales."
+          },
+          {
+            "start": 1200,
+            "end": 1541,
+            "sha256": "0fdce98bf859ad6b129a43b9ed81d05ef330492763e9ad5b3bf5f78284ca703e",
+            "startSec": 2803,
+            "endSec": 3591,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se revisan la respuesta sobre su trayectoria en centros militares y académicos, la lectura de comentarios y el cierre. Los comentarios de usuarios se identifican como contenido referido sin relevancia probatoria y se excluyen de la capa pública. Se comprueba la distinción institucional entre JEMAD y EMAD. Se preservan las menciones ya publicadas, sin incorporar identificadores de usuarios o familiares ni datos accesorios sobre personas. La lectura alcanza la despedida."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 1541,
+        "reviewedRanges": [
+          [
+            0,
+            400
+          ],
+          [
+            400,
+            800
+          ],
+          [
+            800,
+            1200
+          ],
+          [
+            1200,
+            1541
+          ]
+        ],
+        "reviewedSegments": 1541,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 1541,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 30,
@@ -17356,7 +17442,7 @@
           "inReview": true,
           "imageAtGraphNode": "pendiente_verificacion",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "editorialDossierCreated": true,
           "editorialDossierUrl": null,
           "transcriptAvailableExternally": true,
@@ -17383,7 +17469,8 @@
           "timecodedTranscriptCharactersReadBack": 87809,
           "timecodedTranscriptReadbackVerified": true,
           "legacyDocTranscriptContentImported": false,
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31"
         },
         "analysisCoverage": {
           "percent": 67,
@@ -17395,8 +17482,8 @@
             "entities": 16,
             "relations": 14,
             "biographies": 0,
-            "statements": 4,
-            "independentChecks": 8,
+            "statements": 9,
+            "independentChecks": 13,
             "verifiedTimelineEvents": 5,
             "captionSegments": 1541,
             "expectedEntities": 10,
@@ -17412,7 +17499,93 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 1541/1541 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1541,
+            "reviewedRanges": [
+              [
+                0,
+                400
+              ],
+              [
+                400,
+                800
+              ],
+              [
+                800,
+                1200
+              ],
+              [
+                1200,
+                1541
+              ]
+            ],
+            "reviewedSegments": 1541,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 1541,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+          "unit": "caption_segments",
+          "totalUnits": 1541,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 400,
+              "sha256": "9b7ec9fc2a0bbd96672aa71e792482826fea3e4d42a679e1731758426a222c3c",
+              "startSec": 0,
+              "endSec": 989,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La apertura anuncia una serie y el temor de Pedro Baños a que se perjudique su reputación. Se preserva la ficha previa como testimonio sobre su experiencia y pronóstico. Se identifica el episodio citado del programa de Tucker Carlson. La sección que organiza las influencias por bloques es la tesis del presentador. Las asociaciones generales que formula sobre gobiernos, grupos o instituciones no se trasladan a vínculos. La fecha y los firmantes del tratado de 1949 se contrastan con su texto público."
+            },
+            {
+              "start": 400,
+              "end": 800,
+              "sha256": "6015929f53fd29d37677931dd999a5c118047495499d74b3694158ca26e47409",
+              "startSec": 987,
+              "endSec": 1902,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El presentador desarrolla la tesis de bloques de influencia y reproduce fragmentos atribuidos a la entrevista de Carlson con Elizabeth Lane. La publicación del programa permite fijar su denominación editorial. Las imputaciones relativas a terceras personas se mantienen como citas de segunda mano. En la mención al Departamento de Seguridad Nacional y al puesto aludido se separan las candidaturas del único nombramiento comprobado por el Real Decreto 447/2018. La financiación de Integrity Initiative se conserva como dato documentado por el Parlamento británico, con el alcance limitado a las cuantías declaradas."
+            },
+            {
+              "start": 800,
+              "end": 1200,
+              "sha256": "28cb303d3e655df5da3e83b63d8df5056043b38fc8fd0607f1a0b3eea0e0b5ae",
+              "startSec": 1899,
+              "endSec": 2805,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El programa interpreta la cobertura periodística y alude a un artículo de The Objective. La fecha y autoría se pueden fijar por la edición del medio; la coincidencia temporal con la entrevista no establece coordinación ni pagos. La segunda mitad del tramo contiene experiencias narradas por Baños sobre invitaciones académicas e investigaciones que él atribuye a terceros. Se separan su relato, el artículo citado y los actos institucionales con respaldo independiente, y se evita repetir acusaciones personales."
+            },
+            {
+              "start": 1200,
+              "end": 1541,
+              "sha256": "0fdce98bf859ad6b129a43b9ed81d05ef330492763e9ad5b3bf5f78284ca703e",
+              "startSec": 2803,
+              "endSec": 3591,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se revisan la respuesta sobre su trayectoria en centros militares y académicos, la lectura de comentarios y el cierre. Los comentarios de usuarios se identifican como contenido referido sin relevancia probatoria y se excluyen de la capa pública. Se comprueba la distinción institucional entre JEMAD y EMAD. Se preservan las menciones ya publicadas, sin incorporar identificadores de usuarios o familiares ni datos accesorios sobre personas. La lectura alcanza la despedida."
+            }
+          ]
         }
       },
       {
