@@ -213,7 +213,7 @@ jobs:
           if-no-files-found: error
       - name: Validar calidad editorial de fichas y relaciones
         run: node scripts/test_telarana_editorial_quality.mjs
-      - name: Auditar cobertura de las 71 fuentes canónicas
+      - name: Auditar cobertura de las fuentes canónicas
         run: node scripts/audit_telarana_all_sources.mjs
       - name: Validar primera revisión sin minutajes F34 (Francisco y Vaticano)
         run: node scripts/test_telarana_source34_francisco.mjs
@@ -239,7 +239,7 @@ jobs:
       - name: Conservar auditoría interna de cobertura de fuentes
         uses: actions/upload-artifact@v4
         with:
-          name: telarana-auditoria-cobertura-71-fuentes
+          name: telarana-auditoria-cobertura-fuentes
           path: audit-results/telarana-all-source-coverage.json
           if-no-files-found: error
       - name: Contrastar red financiera y referencias de la fuente 25
@@ -409,6 +409,7 @@ jobs:
           cp la-telarana/fuente-39-egiptologia-revision.js dist/la-telarana/fuente-39-egiptologia-revision.js
           cp la-telarana/fuente-50-miguel-de-lys-revision.js dist/la-telarana/fuente-50-miguel-de-lys-revision.js
           cp la-telarana/fuentes-70-74-frattini-inicial.js dist/la-telarana/fuentes-70-74-frattini-inicial.js
+          cp la-telarana/fuente-75-lorenzo-ramirez.js dist/la-telarana/fuente-75-lorenzo-ramirez.js
           cp la-telarana/photo-catalog.js dist/la-telarana/photo-catalog.js
           cp la-telarana/personas-fuentes-18-21.js dist/la-telarana/personas-fuentes-18-21.js
           cp la-telarana/personas-fuentes-09-10.js dist/la-telarana/personas-fuentes-09-10.js
@@ -484,6 +485,7 @@ jobs:
           grep -q "IDEA_TELARANA_PODCAST_150" dist/la-telarana/podcast-vaquero-150.js
           test -s dist/la-telarana/fuentes-70-74-frattini-inicial.js
           node --check dist/la-telarana/fuentes-70-74-frattini-inicial.js
+          node --check dist/la-telarana/fuente-75-lorenzo-ramirez.js
           test -s dist/la-telarana/investigacion-frattini-contexto.js
           node --check dist/la-telarana/investigacion-frattini-contexto.js
           grep -q "IDEA_TELARANA_FRATTINI_EXTERNAL" dist/la-telarana/investigacion-frattini-contexto.js

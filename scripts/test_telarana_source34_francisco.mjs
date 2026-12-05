@@ -34,7 +34,7 @@ for(const [a,b] of [["francisco","papa-francisco"],["curia","curia"],["benedicto
 }
 const tracking=JSON.parse(read("la-telarana/progreso-fuentes.json"));
 const x=tracking.sourceCatalog.entries.find(e=>e.order===34),q=tracking.inReview.find(e=>e.order===34);
-assert(tracking.total===74&&tracking.counts.uniqueSources===71&&tracking.counts.inReview===tracking.inReview.length&&tracking.counts.notStarted===tracking.total-tracking.counts.reviewedPublished-tracking.counts.inReview,"F34: contadores del inventario incorrectos");
+assert(tracking.total===tracking.sourceCatalog.entries.length&&tracking.counts.uniqueSources===tracking.total-tracking.counts.duplicateEntries&&tracking.counts.inReview===tracking.inReview.length&&tracking.counts.notStarted===tracking.total-tracking.counts.reviewedPublished-tracking.counts.inReview,"F34: contadores del inventario incorrectos");
 assert(x&&q&&x.videoId==="j_5Tj0kIj2c"&&!tracking.pendingSources.some(e=>e.order===34),"F34: sigue pendiente sin analizar o duplicada");
 assert(x.tracking.untimedTranscriptStoredInDrive&&x.tracking.untimedTranscriptReadbackVerified&&x.tracking.manualTranscriptBlankConfirmed&&!x.tracking.transcriptContentImported,
  "F34: el TXT sin tiempos y el Doc vacío no están distinguidos");
