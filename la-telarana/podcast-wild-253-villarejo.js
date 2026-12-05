@@ -62,12 +62,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 4818,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "Carrero, CIA, archivos incautados, supuesta contratación por inteligencia, CNI y operaciones internacionales; transcripción automática sin cotejo audio"
+        },
+        {
+          "startSec": 4818,
+          "endSec": 5989,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "blanqueo, captación de fuentes, fiscalización del CNI, alegaciones de poder informal, Carvajal y doctrina Botín; transcripción automática sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 4814,
-      "coveragePercent": 26.444737420347174,
-      "nextStartSec": 4818,
+      "reviewedSeconds": 5985,
+      "coveragePercent": 32.877389584706656,
+      "nextStartSec": 5989,
       "audioVerified": false,
       "checks": [
         {
@@ -199,12 +205,66 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "El epílogo del inspector general fecha la firma del informe sobre CIA-Contra-cocaína el 17/12/1997.",
           "status": "verificado_documento_institucional",
           "ref": "https://oig.justice.gov/sites/default/files/archive/special/9712/epilogue.htm"
+        },
+        {
+          "statement": "Establece obligaciones de prevención del blanqueo y financiación del terrorismo; la mera posesión de efectivo no constituye por sí misma delito. No permite determinar las causas concretas de restricciones bancarias del entrevistado.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-6737"
+        },
+        {
+          "statement": "La norma de 1968, modificada en 1978, regula materias clasificadas. Su existencia no acredita que el CNI carezca de fiscalización.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-444"
+        },
+        {
+          "statement": "Real Decreto 359/2022 acredita el nombramiento; no acredita alegaciones de parentesco, favoritismo o pertenencia a grupos informales.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-7653"
+        },
+        {
+          "statement": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular.",
+          "status": "resolucion_reproducida",
+          "ref": "https://www.iberley.es/jurisprudencia/sentencia-penal-n-1045-2007-ts-sala-penal-sec-1-rec-315-2007-17-12-2007-4221891"
+        },
+        {
+          "statement": "La Ley 11/2002, arts. 2, 11 y 12, establece control parlamentario y judicial previo en los términos legales. No demuestra suficiencia práctica de estos controles.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+        },
+        {
+          "statement": "La limitación de pagos en efectivo del art. 7 de la Ley 7/2012, en la redacción de 2021, se refiere a operaciones en que interviene un empresario o profesional; no prohíbe tener efectivo.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-13416&lang=es&p=20210710&tn=0"
+        },
+        {
+          "statement": "El País recoge confirmación empresarial del nombramiento de Sanz Roldán como asesor internacional en julio de 2020. No acredita transferencia ilícita de secretos ni pagos impropios.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/economia/2020-07-23/iberdrola-ficha-a-felix-sanz-roldan-como-asesor-del-presidente-para-temas-internacionales.html"
+        },
+        {
+          "statement": "El DOJ confirma extradición de Carvajal desde España el 19/07/2023 y cooperación de autoridades españolas; no acredita protección previa del CNI ni contactos personales alegados.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.justice.gov/es/usao-sdny/pr/ex-funcionario-venezolano-hugo-armando-carvajal-barrios-extraditado-estados-unidos"
+        },
+        {
+          "statement": "El DOJ confirma declaración de culpabilidad de Carvajal en junio de 2025, posterior al podcast. No acredita el relato sobre el CNI.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.justice.gov/usao-sdny/pr/former-venezuelan-general-pleads-guilty-narco-terrorism-weapons-and-drug-trafficking"
+        },
+        {
+          "statement": "RTVE recoge archivo de la causa fiscal de la familia Botín el 22/05/2012 tras regularización. No acredita las cantidades de patrimonio alegadas ni una operación de blanqueo vinculada a los Pujol.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20120522/audiencia-nacional-archiva-causa-contra-familia-botin-por-fraude-fiscal/530679.shtml"
         }
       ],
       "crossSourceTimelineReferences": [
         "study-f01-huelga-policia-villarejo-1980",
         "study-v1-carrero-1973",
-        "study-f01-kissinger-visita-informe-1973"
+        "study-f01-kissinger-visita-informe-1973",
+        "study-f01-botin-archivo-2012",
+        "study-f01-carvajal-extradicion-2023",
+        "study-f08-carvajal-declaracion-culpabilidad-2025",
+        "study-f02-sanz-roldan-iberdrola-2020"
       ],
       "timelineEventIds": [
         "study-twp253-boe-ingreso-1972",
@@ -218,7 +278,11 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-twp253-cia-1947",
         "study-twp253-cni-filtraciones-2023",
         "study-twp253-oig-contra",
-        "study-twp253-atf-fast-furious"
+        "study-twp253-atf-fast-furious",
+        "study-twp253-aml-2010",
+        "study-twp253-secretos-1968",
+        "study-twp253-casteleiro-2022",
+        "study-twp253-doctrina-botin"
       ],
       "updatedAt": "2026-12-05"
     }
@@ -457,6 +521,78 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "episodeId": "wild-project-253-villarejo-2024",
           "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4818,
+          "text": "Relato de restricciones bancarias personales: sin documentación bancaria o resolución judicial que permita determinar su alcance y fundamento.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4945,
+          "text": "Alegaciones sobre operaciones de inteligencia y captación de fuentes: no corroboradas individualmente.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5340,
+          "text": "Niega vínculos personales en el asunto del Pequeño Nicolás y alega montaje; pendiente contraste con resoluciones judiciales específicas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5405,
+          "text": "Atribuye control informal del CNI a un colectivo denominado Forja; no aporta prueba independiente de la estructura de control.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5637,
+          "text": "Atribuye actuaciones y declaraciones a Sanz Roldán en relación con Corinna Larsen; no se han recuperado actas de las sesiones secretas. No crear relaciones ilícitas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5702,
+          "text": "Alega irregularidades posteriores al cargo del exdirector del CNI. La asesoría empresarial no acredita esas acusaciones.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5765,
+          "text": "Alega protección institucional de Carvajal y un gobierno oculto; la extradición documentada no prueba esas hipótesis.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5868,
+          "text": "Alega operación financiera ilícita relacionada con familia Botín y Pujol; no se ha recuperado documentación de la operación concreta. No crear arista causal ni financiera probada.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · declaración atribuida",
           "publishedAt": "2024-01-04",
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
         }
@@ -1052,6 +1188,90 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado."
         }
       ]
+    },
+    {
+      "id": "twp253-aml-2010",
+      "name": "Ley 10/2010 de prevención del blanqueo de capitales",
+      "kind": "Norma",
+      "subtitle": "2010-04-28",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-6737",
+      "note": "Establece obligaciones de prevención del blanqueo y financiación del terrorismo; la mera posesión de efectivo no constituye por sí misma delito. No permite determinar las causas concretas de restricciones bancarias del entrevistado.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 4818,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-6737",
+          "text": "Establece obligaciones de prevención del blanqueo y financiación del terrorismo; la mera posesión de efectivo no constituye por sí misma delito. No permite determinar las causas concretas de restricciones bancarias del entrevistado."
+        }
+      ]
+    },
+    {
+      "id": "twp253-secretos-1968",
+      "name": "Ley 9/1968 sobre secretos oficiales",
+      "kind": "Norma",
+      "subtitle": "1968-04-05",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-444",
+      "note": "La norma de 1968, modificada en 1978, regula materias clasificadas. Su existencia no acredita que el CNI carezca de fiscalización.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 5515,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-444",
+          "text": "La norma de 1968, modificada en 1978, regula materias clasificadas. Su existencia no acredita que el CNI carezca de fiscalización."
+        }
+      ]
+    },
+    {
+      "id": "twp253-casteleiro-2022",
+      "name": "Nombramiento de Esperanza Casteleiro como directora del CNI",
+      "kind": "Acto administrativo",
+      "subtitle": "2022-05-10",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-7653",
+      "note": "Real Decreto 359/2022 acredita el nombramiento; no acredita alegaciones de parentesco, favoritismo o pertenencia a grupos informales.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 5438,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-7653",
+          "text": "Real Decreto 359/2022 acredita el nombramiento; no acredita alegaciones de parentesco, favoritismo o pertenencia a grupos informales."
+        }
+      ]
+    },
+    {
+      "id": "twp253-doctrina-botin",
+      "name": "STS 1045/2007: doctrina Botín",
+      "kind": "Resolución judicial reproducida",
+      "subtitle": "2007-12-17",
+      "source": "https://www.iberley.es/jurisprudencia/sentencia-penal-n-1045-2007-ts-sala-penal-sec-1-rec-315-2007-17-12-2007-4221891",
+      "note": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · quinto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 5962,
+          "status": "contraste_independiente",
+          "source": "https://www.iberley.es/jurisprudencia/sentencia-penal-n-1045-2007-ts-sala-penal-sec-1-rec-315-2007-17-12-2007-4221891",
+          "text": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular."
+        }
+      ]
     }
   ],
   "edges": [
@@ -1463,6 +1683,54 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "documentado",
       "note": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
       "source": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo5-0",
+      "a": "twp253-aml-2010",
+      "b": "twp253-episodio",
+      "type": "Contexto normativo",
+      "confidence": "documentado",
+      "note": "Establece obligaciones de prevención del blanqueo y financiación del terrorismo; la mera posesión de efectivo no constituye por sí misma delito. No permite determinar las causas concretas de restricciones bancarias del entrevistado.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-6737",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo5-1",
+      "a": "twp253-secretos-1968",
+      "b": "twp253-cni",
+      "type": "Marco jurídico de clasificación",
+      "confidence": "documentado",
+      "note": "La norma de 1968, modificada en 1978, regula materias clasificadas. Su existencia no acredita que el CNI carezca de fiscalización.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-444",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo5-2",
+      "a": "twp253-casteleiro-2022",
+      "b": "twp253-cni",
+      "type": "Nombramiento documentado",
+      "confidence": "documentado",
+      "note": "Real Decreto 359/2022 acredita el nombramiento; no acredita alegaciones de parentesco, favoritismo o pertenencia a grupos informales.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-7653",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo5-3",
+      "a": "twp253-doctrina-botin",
+      "b": "twp253-episodio",
+      "type": "Contraste jurídico",
+      "confidence": "documentado",
+      "note": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular.",
+      "source": "https://www.iberley.es/jurisprudencia/sentencia-penal-n-1045-2007-ts-sala-penal-sec-1-rec-315-2007-17-12-2007-4221891",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
