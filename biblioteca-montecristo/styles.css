@@ -13,23 +13,38 @@
 @media(max-width:600px){.amazon-card-link{font-size:.65rem;padding:9px 5px;margin:0 7px 8px}.image-lightbox{max-width:98vw;padding:7px}.book-open .book-info{padding:10px}}
 
 /* Navegación entre las láminas de una misma obra. */
-.graphic-position{margin:0 0 7px;color:var(--ink);font-size:.84rem;font-weight:750}
-.graphic-gallery.is-paged{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:12px}
-.graphic-arrow{position:sticky;top:15px;align-self:start;margin-top:clamp(28px,6vw,82px);height:48px;padding:0;border:1px solid var(--navy);border-radius:50%;background:var(--paper);color:var(--navy);font:500 2rem/1 Georgia,serif}
+.graphic-catalogue{margin-bottom:20px;padding:12px;background:#efe9dd;border:1px solid var(--line);border-radius:11px}
+.graphic-catalogue-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 2px 9px}
+.graphic-catalogue-head strong{font:700 1.14rem Georgia,serif}
+.graphic-position{margin:0;color:var(--ink);font-size:.82rem;font-weight:700}
+.graphic-picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.6rem),1fr));gap:7px}
+.graphic-choice{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 9px;border:1px solid #c9c1b2;border-radius:7px;background:var(--paper);color:var(--navy);text-align:left;font-size:.83rem;font-weight:700;line-height:1.2}
+.graphic-choice:hover{border-color:var(--navy)}
+.graphic-choice[aria-current="true"]{border-color:var(--navy);background:var(--navy);color:var(--paper)}
+.graphic-choice-number{flex:none;display:grid;place-items:center;min-width:1.45rem;height:1.45rem;border:1px solid currentColor;border-radius:50%;font-size:.74rem}
+.graphic-gallery.is-paged{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:12px;align-items:center}
+.book-gallery.is-paged{width:min(100%,calc(88svh + 120px));margin-inline:auto}
+.book-gallery.is-paged .graphic-shell{aspect-ratio:1800/1517;overflow:hidden}
+.book-gallery.is-paged .book-graphic-open,.book-gallery.is-paged .notebooklm-image{height:100%;max-height:none}
+.graphic-arrow{height:48px;padding:0;border:1px solid var(--navy);border-radius:50%;background:var(--paper);color:var(--navy);font:500 2rem/1 Georgia,serif}
 .graphic-arrow:hover:not([aria-disabled="true"]){background:var(--navy);color:var(--paper)}
 .graphic-arrow[aria-disabled="true"]{opacity:.42;cursor:default}
 .book-graphic-open{display:block;width:100%;border:0;padding:0;background:transparent}
 .book-graphic-open:focus-visible{outline:2px solid var(--ink);outline-offset:-3px}
 .graphic-lightbox-head{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.graphic-lightbox-head .graphic-position{margin:0}
-.image-lightbox.is-paged{width:min(98vw,1600px)}
-.image-lightbox.is-paged .graphic-lightbox-head{position:sticky;top:-14px;z-index:1;background:var(--paper);padding-block:7px}
-.image-lightbox .graphic-arrow{top:64px}
+.image-lightbox.is-paged{width:min(98vw,1240px)}
+.image-lightbox.is-paged .graphic-picker{margin-block:8px}
 .image-lightbox .graphic-gallery img{margin-inline:auto;cursor:auto}
+.image-lightbox.is-paged .graphic-gallery img{width:100%;max-height:calc(96svh - 126px);margin-top:0;object-fit:contain}
 @media(max-width:600px){
-  .graphic-gallery.is-paged{grid-template-columns:44px minmax(0,1fr) 44px;gap:4px}
+  .graphic-picker{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .graphic-choice:last-child:nth-child(odd){grid-column:1/-1}
+  .graphic-gallery.is-paged{grid-template-columns:44px minmax(0,1fr) 44px;gap:7px}
   .graphic-arrow{height:44px}
-  .image-lightbox.is-paged .graphic-lightbox-head{top:-7px}
+  .graphic-gallery.is-paged>.graphic-arrow{grid-row:2}
+  .graphic-gallery.is-paged>.graphic-arrow:last-child{grid-column:3}
+  .graphic-gallery.is-paged>.graphic-shell,.image-lightbox.is-paged .graphic-gallery img{grid-area:1/1/2/-1}
+  .image-lightbox.is-paged .graphic-gallery img{max-height:calc(96svh - 215px)}
 }
 
 /* Marca visual de la Biblioteca: mismo símbolo que su tarjeta pública y favicon. */
@@ -44,7 +59,6 @@ header .brand span{display:inline-block;white-space:nowrap}
 #book-evidence{margin-top:22px}
 .evidence-sources{margin-top:16px}
 .evidence-sources summary{cursor:pointer;font-weight:650}
-.evidence-zoom .notebooklm-image{max-height:none;max-width:1120px;margin-inline:auto}
 .evidence-thesis{max-width:82ch;line-height:1.55}
 .evidence-figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:18px 0;background:#d9c9b9;border:1px solid #d9c9b9;border-radius:12px;overflow:hidden}
 .evidence-figures>div{padding:14px 18px;background:#fffcf6}

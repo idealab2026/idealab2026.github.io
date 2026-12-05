@@ -250,7 +250,32 @@
       "revisions": {
         "libro": "./infografias/esto-no-existe/libro-34a56d5858d6.png"
       },
-      "evidence": "./infografias/esto-no-existe/datos-principales-2491be7b4f85.png"
+      "evidence": [
+        {
+          "id": "tesis",
+          "label": "Tesis y cifras",
+          "title": "Los datos detrás de la tesis",
+          "image": "./infografias/esto-no-existe/datos-tesis-1f9e8d206ed6.png"
+        },
+        {
+          "id": "contexto",
+          "label": "Datos del libro",
+          "title": "Las cifras que usa el libro",
+          "image": "./infografias/esto-no-existe/datos-contexto-d4148c1faa81.png"
+        },
+        {
+          "id": "investigacion",
+          "label": "Investigar y archivar",
+          "title": "Del indicio a la investigación",
+          "image": "./infografias/esto-no-existe/datos-investigacion-c0f6bc817d2c.png"
+        },
+        {
+          "id": "familia",
+          "label": "Custodia y familia",
+          "title": "Los efectos en la familia",
+          "image": "./infografias/esto-no-existe/datos-familia-4cce7d8dfa48.png"
+        }
+      ]
     },
     "libertad-igualdad": {
       "chapters": {
