@@ -7,6 +7,7 @@ Generated PNGs are only published after explicit local import.
 """
 from __future__ import annotations
 import argparse
+import hashlib
 import json
 import re
 import shlex
@@ -105,22 +106,30 @@ def sanitized_png(raw: bytes) -> bytes:
     return PNG_SIG + b"".join(chunks)
 
 
-def import_file(book_slug: str, video_id: str | None, source: Path, explicit_review: bool, volume: str | None = None):
-    book, chapter = find_item(book_slug, video_id)
+def import_file(book_slug: str, video_id: str | None, source: Path, explicit_review: bool,
+                volume: str | None = None, *, revision: bool = False):
+    find_item(book_slug, video_id)
     if not explicit_review:
         raise ValueError("Revisa visualmente el PNG y ejecuta de nuevo con --confirm-public. IDEA LAB es público.")
     if volume and (video_id or not re.fullmatch(r"tomo-[a-z0-9-]+", volume)):
         raise ValueError("--volume debe ser tomo-i, tomo-ii, etc., y no admite --video-id.")
+    if revision and volume:
+        raise ValueError("La revisión admite capítulos y panoramas completos.")
     data = sanitized_png(source.read_bytes())
     name = volume or video_id or "libro"
     target_dir = BASE / "infografias" / book_slug
-    target_dir.mkdir(parents=True, exist_ok=True)
-    target = target_dir / f"{name}.png"
-    target.write_bytes(data)
     index = json.loads(INDEX.read_text(encoding="utf-8"))
     row = index.setdefault("books", {}).setdefault(book_slug, {"chapters": {}})
-    rel = "./infografias/" + book_slug + "/" + name + ".png"
-    if video_id:
+    prefix = f"./infografias/{book_slug}/"
+    if revision:
+        original = row.get("chapters", {}).get(video_id) if video_id else row.get("book")
+        if original != prefix + name + ".png" or not (target_dir / f"{name}.png").is_file():
+            raise ValueError("La revisión necesita una infografía ya publicada.")
+    filename = f"{name}-{hashlib.sha256(data).hexdigest()[:12]}.png" if revision else f"{name}.png"
+    rel = prefix + filename
+    if revision:
+        row.setdefault("revisions", {})[name] = rel
+    elif video_id:
         row.setdefault("chapters", {})[video_id] = rel
     elif volume:
         items = row.setdefault("volumes", [])
@@ -133,6 +142,9 @@ def import_file(book_slug: str, video_id: str | None, source: Path, explicit_rev
             items[existing] = value
     else:
         row["book"] = rel
+    target_dir.mkdir(parents=True, exist_ok=True)
+    target = target_dir / filename
+    target.write_bytes(data)
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("PNG revisado y sin metadatos auxiliares:", target.relative_to(ROOT))
     print("Manifest actualizado:", INDEX.relative_to(ROOT))
@@ -148,11 +160,12 @@ def main():
     generate.add_argument("--notebook-id", required=True, help="ID del cuaderno privado, no se almacena.")
     generate.add_argument("--source-ids", help="IDs de las fuentes (separados por comas); obligatorio por capítulo.")
     generate.add_argument("--execute", action="store_true")
-    imp = sub.add_parser("import", help="Importar un PNG generado por NotebookLM y ya revisado")
+    imp = sub.add_parser("import", help="Importar un PNG revisado")
     imp.add_argument("--book", required=True)
     imp.add_argument("--video-id")
     imp.add_argument("--volume", help="Tomo de obra dividida: tomo-i, tomo-ii, etc.")
     imp.add_argument("--png", type=Path, required=True)
+    imp.add_argument("--revision", action="store_true", help="Publicar una edición nueva y conservar el PNG original.")
     imp.add_argument("--confirm-public", action="store_true")
     down = sub.add_parser("download", help="Descargar un artefacto concreto e importarlo tras revisión")
     down.add_argument("--book", required=True)
@@ -166,7 +179,7 @@ def main():
         if args.command == "generate":
             make_generation(args)
         elif args.command == "import":
-            import_file(args.book, args.video_id, args.png, args.confirm_public, args.volume)
+            import_file(args.book, args.video_id, args.png, args.confirm_public, args.volume, revision=args.revision)
         else:
             find_item(args.book, args.video_id)
             args.output.parent.mkdir(parents=True, exist_ok=True)

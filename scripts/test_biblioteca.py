@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Invariants of the publicly published Montecristo video catalog."""
+import hashlib
 import json
 import re
 import unittest
@@ -70,6 +71,16 @@ class BibliotecaTests(unittest.TestCase):
                 self.assertRegex(volume["id"], r"^tomo-[a-z0-9-]+$")
                 self.assertEqual(volume["image"], f"./infografias/{slug}/{volume['id']}.png")
                 paths.append((volume["id"], volume["image"]))
+            originals = dict(paths)
+            for name, image_path in block.get("revisions", {}).items():
+                self.assertIn(name, originals)
+                self.assertNotIn(name, {v["id"] for v in block.get("volumes", [])})
+                prefix = originals[name].removesuffix(".png")
+                self.assertRegex(image_path, rf"^{re.escape(prefix)}-[a-f0-9]{{12}}[.]png$")
+                file = ROOT / "biblioteca-montecristo" / image_path.removeprefix("./")
+                data = file.read_bytes()
+                self.assertTrue(data.startswith(b"\x89PNG\r\n\x1a\n"), file)
+                self.assertEqual(image_path, f"{prefix}-{hashlib.sha256(data).hexdigest()[:12]}.png")
             for name, image_path in paths:
                 expected = f"./infografias/{slug}/{name}.png"
                 self.assertEqual(image_path, expected)
