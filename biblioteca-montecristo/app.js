@@ -23,7 +23,8 @@ const editorialEpisodeGraphics = new Set([
   'MiTqjuWl_K4',
   'RefniDIVtZw', 'eR5drhReYZs', '3726DLFO6z8', 'nU_ixUGSXiI', 'fSkFp5BAbys', '1rtRtCvkmvQ',
   '8uJ1eGzivms', 'yOTYo-UyVVg', 'xtYHRWef2ew', 'B438XI8gPc0', 'PDeiGR1YPHs',
-  'sKdoht5PT1M', '8ubSGj-se0I'
+  'sKdoht5PT1M', '8ubSGj-se0I',
+  'q5bQrqF08Ro', 'HCQadmsJltc', 'V2dHYG3YhDA'
 ]);
 let books=[],book=null,episode=null,visuals={version:1,books:{}};
 function amazonUrl(b){const u=String(b.amazonUrl||'');return /^https:\/\/www\.amazon\.es\/s\?/i.test(u)?u:'https://www.amazon.es/s?i=stripbooks&k='+encodeURIComponent([b.title,b.author].filter(Boolean).join(' '))}
