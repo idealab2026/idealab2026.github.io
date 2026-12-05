@@ -16608,6 +16608,34 @@
         ],
         "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
       }
+    },
+    {
+      "id": "study-twp253-drive-burgos",
+      "y": 1970,
+      "t": "Inicio del proceso de Burgos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1970-12-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "Centro Documental de la Memoria Histórica · Ministerio de Cultura",
+          "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html"
+        },
+        "relatedTelarana": [
+          "twp253-drive-burgos"
+        ],
+        "methodologicalLimits": "Contexto histórico; no acredita participación de Villarejo."
+      }
     }
   ]
 }

@@ -413,6 +413,26 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "La Fiscalía española describe el archivo de diligencias sobre el rey emérito y los límites jurídicos de la persecución penal, entre ellos la inviolabilidad y las regularizaciones en los supuestos analizados. No constituye una sentencia absolutoria ni demuestra pagos a autoridades suizas.",
           "status": "verificado_documento_institucional",
           "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
+        },
+        {
+          "statement": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html"
+        },
+        {
+          "statement": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html"
+        },
+        {
+          "statement": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html"
+        },
+        {
+          "statement": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html"
         }
       ],
       "crossSourceTimelineReferences": [
@@ -464,9 +484,63 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-twp253-rosell-querella-apelacion-2024",
         "study-twp253-metodo3-testimonio-2014",
         "study-twp253-real-madrid-voto-2007",
-        "study-twp253-negreira-testificales-2026"
+        "study-twp253-negreira-testificales-2026",
+        "study-twp253-drive-burgos"
       ],
       "updatedAt": "2026-12-05"
+    },
+    "canonicalDriveReview": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "sha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9",
+      "unit": "caption_segments",
+      "totalUnits": 6975,
+      "readbackCharacters": 411445,
+      "readbackVerified": true,
+      "lastRead": "2026-12-05",
+      "batches": [
+        {
+          "start": 0,
+          "end": 453,
+          "sha256": "1984e31d8e3ee23de5ea7362f01dcd1c3442572f09eb47b0c3cfd1c22bb8648c",
+          "readAt": "2026-12-05",
+          "startSec": 1,
+          "endSec": 1204,
+          "method": "lectura directa de los 453 segmentos y conciliación editorial del primer tramo",
+          "findings": "Biografía, formación policial, actividad sindical, excedencia, Brigada Social, Conesa, Manzanas, proceso de Burgos, expedientes y relatos de servicio; afirmaciones de tortura y testimonios personales diferenciados. Música inicial incluida."
+        }
+      ],
+      "legacy": {
+        "temporalPercent": 52.515930564711056,
+        "nextStartSec": 9564,
+        "segmentsWithinLegacyIntervals": 3614,
+        "remainingReconciliationSegments": 3162,
+        "notCertifiedAsCanonical": true
+      }
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 6975,
+      "reviewedRanges": [
+        [
+          0,
+          453
+        ]
+      ],
+      "reviewedSegments": 453,
+      "textCoverage": 6.49,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 453,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "legacyTemporalPercent": 52.515930564711056,
+      "unresolved": "Reconciliar segmentos 453–3614 previamente analizados mediante referencia externa; contrastar expedientes individuales y relatos autobiográficos no documentados; audio pendiente."
     }
   },
   "nodes": [
@@ -1056,6 +1130,69 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "title": "F06 · octavo tramo · declaración atribuida",
           "publishedAt": "2024-01-04",
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 229,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=229s",
+          "text": "Identifica El Carpio como su lugar de origen y relata traslado a Córdoba en la adolescencia. No se ha consultado documentación biográfica primaria."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 490,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=490s",
+          "text": "Relata expedientes disciplinarios por negarse a ordenar cargas y por organizar un congreso de parapsicología en Barcelona hacia 1974; menciona a Germán de Argumosa. No se han recuperado expedientes ni programa del congreso."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 597,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=597s",
+          "text": "Afirma haber sido secretario general del Sindicato Profesional de Policía y haber participado en la primera huelga policial. Se reutilizan las referencias sindicales existentes; la denominación precisa del cargo sigue pendiente."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 695,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=695s",
+          "text": "Menciona a Melitón Manzanas y afirma haber pertenecido a la Brigada Social y trabajado con Roberto Conesa; se distingue el relato personal de la documentación histórica."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 808,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=808s",
+          "text": "Relata lesiones y muertes de compañeros en su etapa policial. No se han recuperado expedientes personales; se omiten detalles operativos de violencia."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 924,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=924s",
+          "text": "Afirma no haber presenciado ciertas formas de tortura y sugiere que la reputación represiva servía al régimen. Su experiencia alegada no desmiente la documentación histórica y las investigaciones fiscales sobre torturas."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 1081,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=1081s",
+          "text": "Relata episodios de seguridad ciudadana y estrategias personales frente al miedo; testimonios autobiográficos sin expedientes de servicio recuperados."
         }
       ],
       "topic3d": "politica",
@@ -2132,6 +2269,90 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena."
         }
       ]
+    },
+    {
+      "id": "twp253-drive-bps",
+      "name": "Brigada Político-Social",
+      "kind": "Institución histórica",
+      "subtitle": "Auditoría del TXT original",
+      "source": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html",
+      "note": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 719,
+          "status": "contraste_independiente",
+          "source": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html",
+          "text": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo."
+        }
+      ]
+    },
+    {
+      "id": "twp253-drive-conesa",
+      "name": "Roberto Conesa",
+      "kind": "Persona",
+      "subtitle": "Auditoría del TXT original",
+      "source": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html",
+      "note": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 722,
+          "status": "contraste_independiente",
+          "source": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html",
+          "text": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos."
+        }
+      ]
+    },
+    {
+      "id": "twp253-drive-burgos",
+      "name": "Proceso de Burgos (1970)",
+      "kind": "Acontecimiento histórico",
+      "subtitle": "Auditoría del TXT original",
+      "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html",
+      "note": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 738,
+          "status": "contraste_independiente",
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html",
+          "text": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal."
+        }
+      ]
+    },
+    {
+      "id": "twp253-drive-fiscalia-bps",
+      "name": "Diligencias de Fiscalía sobre torturas durante el franquismo",
+      "kind": "Documento institucional",
+      "subtitle": "Auditoría del TXT original",
+      "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html",
+      "note": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 916,
+          "status": "contraste_independiente",
+          "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html",
+          "text": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual."
+        }
+      ]
     }
   ],
   "edges": [
@@ -2822,6 +3043,94 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
+    },
+    {
+      "id": "twp253-drive-audit-edge-twp253-drive-bps",
+      "a": "twp253-drive-bps",
+      "b": "twp253-villarejo",
+      "type": "Pertenencia declarada; contexto institucional",
+      "confidence": "parcial",
+      "note": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo.",
+      "source": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 719,
+          "status": "contraste_independiente",
+          "source": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html",
+          "text": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo."
+        }
+      ]
+    },
+    {
+      "id": "twp253-drive-audit-edge-twp253-drive-conesa",
+      "a": "twp253-drive-conesa",
+      "b": "twp253-villarejo",
+      "type": "Vínculo profesional referido y contrastado por prensa",
+      "confidence": "parcial",
+      "note": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos.",
+      "source": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 722,
+          "status": "contraste_independiente",
+          "source": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html",
+          "text": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos."
+        }
+      ]
+    },
+    {
+      "id": "twp253-drive-audit-edge-twp253-drive-burgos",
+      "a": "twp253-drive-burgos",
+      "b": "twp253-episodio",
+      "type": "Contexto histórico mencionado",
+      "confidence": "documentado",
+      "note": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal.",
+      "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 738,
+          "status": "contraste_independiente",
+          "source": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html",
+          "text": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal."
+        }
+      ]
+    },
+    {
+      "id": "twp253-drive-audit-edge-twp253-drive-fiscalia-bps",
+      "a": "twp253-drive-fiscalia-bps",
+      "b": "twp253-drive-bps",
+      "type": "Contraste institucional de contexto",
+      "confidence": "documentado",
+      "note": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual.",
+      "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste",
+          "publishedAt": "2024-01-04",
+          "timeSec": 916,
+          "status": "contraste_independiente",
+          "source": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html",
+          "text": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual."
+        }
+      ]
     }
   ]
 };

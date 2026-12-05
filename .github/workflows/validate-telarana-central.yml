@@ -5,6 +5,8 @@ on:
       - 'la-telarana/source-catalog-public.js'
       - 'la-telarana/progreso-fuentes.json'
       - 'scripts/sync_telarana_public_percent.mjs'
+      - 'scripts/validate_telarana_drive_audit.mjs'
+      - 'la-telarana/AGENTS.md'
       - 'scripts/export-public-sources.mjs'
       - 'scripts/select-central-catalog.mjs'
       - 'scripts/test-export.mjs'
@@ -20,6 +22,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Validar lectura canónica de Drive y avances de La Telaraña
+        env:
+          BASE_SHA: ${{ github.event.before || github.event.pull_request.base.sha }}
+        run: node scripts/validate_telarana_drive_audit.mjs "$BASE_SHA"
       - name: Reconciliar productor y probar exportación y consumo
         run: |
           node scripts/sync_telarana_public_percent.mjs

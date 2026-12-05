@@ -1301,13 +1301,13 @@
       "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
       "captionsSource": "HappyScribe, reconocimiento automático de voz con marcas de tiempo",
       "transcriptAudioMatched": false,
-      "sourceNodesDocumented": 49,
-      "sourceRelationsDocumented": 49,
+      "sourceNodesDocumented": 53,
+      "sourceRelationsDocumented": 53,
       "biographiesContextualized": 3,
       "imagesViaWikipediaCandidate": 3,
       "imagesRuntimeVerified": 0,
-      "sourceTimelineVerifiedEventsCommitted": 33,
-      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.\n05/12/2026: quinto tramo 01:20:18–01:39:49, cuatro nodos documentales, cuatro relaciones, diez contrastes, cuatro hitos nuevos y cuatro referencias cronológicas reutilizadas (F01/F02/F08). Ocho anotaciones atribuidas. Cobertura temporal 32.88%; no cotejo audio. No se crean aristas por alegaciones de redes ocultas no acreditadas.\n05/12/2026: sexto tramo 01:39:49–01:59:32; cinco nodos de contexto documental, cinco relaciones, nueve contrastes, cuatro hitos nuevos y cinco referencias cronológicas reutilizadas. Nueve anotaciones atribuidas. Cobertura temporal 39.38%; no cotejo audio. Diarios parlamentarios consultados mediante extractos indexados; resoluciones judiciales citadas por prensa no recuperadas íntegramente.\n05/12/2026: séptimo tramo 01:59:32–02:19:07; seis nodos de contexto documental, seis relaciones, nueve contrastes, cinco hitos nuevos y dos referencias cronológicas reutilizadas. Diez anotaciones atribuidas. Cobertura temporal 45.83%; no cotejo audio. Autos de Banca Catalana y pieza inmobiliaria de Oleguer consultados por referencias periodísticas; no se crean relaciones financieras ni causales por acusaciones no acreditadas.\n05/12/2026: octavo tramo 02:19:07–02:39:24; ocho nodos documentales, ocho relaciones, diez contrastes, ocho hitos nuevos y doce anotaciones atribuidas. Cobertura temporal 52.52%; no cotejo audio. Comunicado ginebrino consultado mediante extracto indexado; autos de Rosell por referencias periodísticas; sentencia civil reproducida. No se crean aristas de culpabilidad por afirmaciones no corroboradas.",
+      "sourceTimelineVerifiedEventsCommitted": 34,
+      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.\n05/12/2026: quinto tramo 01:20:18–01:39:49, cuatro nodos documentales, cuatro relaciones, diez contrastes, cuatro hitos nuevos y cuatro referencias cronológicas reutilizadas (F01/F02/F08). Ocho anotaciones atribuidas. Cobertura temporal 32.88%; no cotejo audio. No se crean aristas por alegaciones de redes ocultas no acreditadas.\n05/12/2026: sexto tramo 01:39:49–01:59:32; cinco nodos de contexto documental, cinco relaciones, nueve contrastes, cuatro hitos nuevos y cinco referencias cronológicas reutilizadas. Nueve anotaciones atribuidas. Cobertura temporal 39.38%; no cotejo audio. Diarios parlamentarios consultados mediante extractos indexados; resoluciones judiciales citadas por prensa no recuperadas íntegramente.\n05/12/2026: séptimo tramo 01:59:32–02:19:07; seis nodos de contexto documental, seis relaciones, nueve contrastes, cinco hitos nuevos y dos referencias cronológicas reutilizadas. Diez anotaciones atribuidas. Cobertura temporal 45.83%; no cotejo audio. Autos de Banca Catalana y pieza inmobiliaria de Oleguer consultados por referencias periodísticas; no se crean relaciones financieras ni causales por acusaciones no acreditadas.\n05/12/2026: octavo tramo 02:19:07–02:39:24; ocho nodos documentales, ocho relaciones, diez contrastes, ocho hitos nuevos y doce anotaciones atribuidas. Cobertura temporal 52.52%; no cotejo audio. Comunicado ginebrino consultado mediante extracto indexado; autos de Rosell por referencias periodísticas; sentencia civil reproducida. No se crean aristas de culpabilidad por afirmaciones no corroboradas.\n05/12/2026: RECONCILIACIÓN DRIVE. Lectura directa TXT canónico 411445 caracteres, 6975 segmentos; primer rango [0,453) auditado, 6.49 %. Cobertura temporal histórica 52.52 % se conserva como registro no certificado, sin equivaler a análisis canónico. Cuatro nuevos nodos y vínculos, siete anotaciones y un hito. No cotejo audiovisual. Siguiente segmento 453.",
       "transcriptDocUrl": null,
       "transcriptIndexDocUrl": null,
       "transcriptTextFromUserImported": true,
@@ -1323,7 +1323,7 @@
       "timecodedTranscriptReadbackVerified": true,
       "timecodedTranscriptCharactersReadBack": 411445,
       "timecodedTranscriptNewEditorialAnnotations": 13,
-      "documentaryChecks": 64,
+      "documentaryChecks": 68,
       "sequentialReview": {
         "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
         "reviewedIntervals": [
@@ -1701,6 +1701,26 @@
             "statement": "La Fiscalía española describe el archivo de diligencias sobre el rey emérito y los límites jurídicos de la persecución penal, entre ellos la inviolabilidad y las regularizaciones en los supuestos analizados. No constituye una sentencia absolutoria ni demuestra pagos a autoridades suizas.",
             "status": "verificado_documento_institucional",
             "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
+          },
+          {
+            "statement": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html"
+          },
+          {
+            "statement": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html"
+          },
+          {
+            "statement": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html"
+          },
+          {
+            "statement": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html"
           }
         ],
         "crossSourceTimelineReferences": [
@@ -1752,9 +1772,63 @@
           "study-twp253-rosell-querella-apelacion-2024",
           "study-twp253-metodo3-testimonio-2014",
           "study-twp253-real-madrid-voto-2007",
-          "study-twp253-negreira-testificales-2026"
+          "study-twp253-negreira-testificales-2026",
+          "study-twp253-drive-burgos"
         ],
         "updatedAt": "2026-12-05"
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9",
+        "unit": "caption_segments",
+        "totalUnits": 6975,
+        "readbackCharacters": 411445,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 453,
+            "sha256": "1984e31d8e3ee23de5ea7362f01dcd1c3442572f09eb47b0c3cfd1c22bb8648c",
+            "readAt": "2026-12-05",
+            "startSec": 1,
+            "endSec": 1204,
+            "method": "lectura directa de los 453 segmentos y conciliación editorial del primer tramo",
+            "findings": "Biografía, formación policial, actividad sindical, excedencia, Brigada Social, Conesa, Manzanas, proceso de Burgos, expedientes y relatos de servicio; afirmaciones de tortura y testimonios personales diferenciados. Música inicial incluida."
+          }
+        ],
+        "legacy": {
+          "temporalPercent": 52.515930564711056,
+          "nextStartSec": 9564,
+          "segmentsWithinLegacyIntervals": 3614,
+          "remainingReconciliationSegments": 3162,
+          "notCertifiedAsCanonical": true
+        }
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 6975,
+        "reviewedRanges": [
+          [
+            0,
+            453
+          ]
+        ],
+        "reviewedSegments": 453,
+        "textCoverage": 6.49,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 453,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "legacyTemporalPercent": 52.515930564711056,
+        "unresolved": "Reconciliar segmentos 453–3614 previamente analizados mediante referencia externa; contrastar expedientes individuales y relatos autobiográficos no documentados; audio pendiente."
       }
     },
     {
@@ -7918,7 +7992,7 @@
           "inReview": true,
           "imageAtGraphNode": "parcial",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-04",
+          "lastUpdated": "2026-12-05",
           "docTranscriptionIndexUrl": null,
           "transcriptCharactersReadBack": 258825,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
@@ -7934,14 +8008,15 @@
           "timecodedTranscriptCharactersReadBack": 411445,
           "timecodedTranscriptReadbackVerified": true,
           "timecodedTranscriptNewEditorialAnnotations": 13,
-          "timecodedTranscriptLastTimestamp": "05:03:25"
+          "timecodedTranscriptLastTimestamp": "05:03:25",
+          "timecodedTranscriptSha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9"
         },
         "sourceData": "podcast-wild-253-villarejo.js",
         "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
         "fullTranscriptAccessibleExternally": true,
         "docTranscriptHasFullText": true,
-        "sourceNodesContextualized": 49,
-        "sourceRelationsContextualized": 49,
+        "sourceNodesContextualized": 53,
+        "sourceRelationsContextualized": 53,
         "sourceBiographiesPrepared": 3,
         "directImageCountVerified": 0,
         "imageWikipediaLookupCandidates": 3,
@@ -7962,12 +8037,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 49,
-            "relations": 49,
+            "entities": 53,
+            "relations": 53,
             "biographies": 3,
             "statements": 13,
-            "independentChecks": 64,
-            "verifiedTimelineEvents": 33,
+            "independentChecks": 68,
+            "verifiedTimelineEvents": 34,
             "captionSegments": 6975,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -7982,7 +8057,30 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Continuar desde 02:39:24; finalizar fútbol y abordar declaraciones sobre Juan Carlos I y Corinna Larsen con fuentes judiciales, sin atribuir hechos médicos o delitos no acreditados."
+          "nextAction": "Reconciliar TXT de Drive desde segmento 453; no avanzar el cursor temporal histórico hasta reconciliar todo el tramo anterior. No publicar ID ni URL privados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 6975,
+            "reviewedRanges": [
+              [
+                0,
+                453
+              ]
+            ],
+            "reviewedSegments": 453,
+            "textCoverage": 6.49,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 453,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "legacyTemporalPercent": 52.515930564711056,
+            "unresolved": "Reconciliar segmentos 453–3614 previamente analizados mediante referencia externa; contrastar expedientes individuales y relatos autobiográficos no documentados; audio pendiente."
+          }
         },
         "sequentialReview": {
           "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
@@ -8361,6 +8459,26 @@
               "statement": "La Fiscalía española describe el archivo de diligencias sobre el rey emérito y los límites jurídicos de la persecución penal, entre ellos la inviolabilidad y las regularizaciones en los supuestos analizados. No constituye una sentencia absolutoria ni demuestra pagos a autoridades suizas.",
               "status": "verificado_documento_institucional",
               "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
+            },
+            {
+              "statement": "El entrevistado se atribuye pertenencia a la Brigada Social. La Fiscalía documenta actuaciones sobre denuncias por torturas durante el franquismo en esa institución. No prueba responsabilidad individual de Villarejo.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.fiscal.es/memorias/memoria2024/FISCALIA_SITE/capitulo_III/cap_III_11_3.html"
+            },
+            {
+              "statement": "Villarejo afirma haber trabajado con Conesa. El reportaje basado en expedientes policiales aporta corroboración secundaria de su vínculo profesional. No se ha consultado personalmente el expediente completo ni se infiere responsabilidad compartida en delitos.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.eldiario.es/comunitat-valenciana/transicion-maestro-billy-nino-villarejo_1_1083478.amp.html"
+            },
+            {
+              "statement": "El Centro Documental de la Memoria Histórica documenta el proceso de diciembre de 1970. El entrevistado lo menciona como contexto; no se atribuye participación personal.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/cdmh/exposiciones-y-actividades/fragmentos-de-memoria/proceso-burgos.html"
+            },
+            {
+              "statement": "La memoria de Fiscalía documenta la apertura de diligencias en abril de 2025 por denuncias de torturas en dependencias policiales franquistas. La ausencia de observación alegada por Villarejo no permite descartar los hechos investigados. No atribuye culpabilidad individual.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.fiscal.es/memorias/memoria2026/FISCALIA_SITE/capitulo_III/cap_III_11_2.html"
             }
           ],
           "crossSourceTimelineReferences": [
@@ -8412,9 +8530,40 @@
             "study-twp253-rosell-querella-apelacion-2024",
             "study-twp253-metodo3-testimonio-2014",
             "study-twp253-real-madrid-voto-2007",
-            "study-twp253-negreira-testificales-2026"
+            "study-twp253-negreira-testificales-2026",
+            "study-twp253-drive-burgos"
           ],
           "updatedAt": "2026-12-05"
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "1ed6a84f5f25f4ea254ba05756e96445ce57e152d68a3acabf23cb95526efae9",
+          "unit": "caption_segments",
+          "totalUnits": 6975,
+          "readbackCharacters": 411445,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 453,
+              "sha256": "1984e31d8e3ee23de5ea7362f01dcd1c3442572f09eb47b0c3cfd1c22bb8648c",
+              "readAt": "2026-12-05",
+              "startSec": 1,
+              "endSec": 1204,
+              "method": "lectura directa de los 453 segmentos y conciliación editorial del primer tramo",
+              "findings": "Biografía, formación policial, actividad sindical, excedencia, Brigada Social, Conesa, Manzanas, proceso de Burgos, expedientes y relatos de servicio; afirmaciones de tortura y testimonios personales diferenciados. Música inicial incluida."
+            }
+          ],
+          "legacy": {
+            "temporalPercent": 52.515930564711056,
+            "nextStartSec": 9564,
+            "segmentsWithinLegacyIntervals": 3614,
+            "remainingReconciliationSegments": 3162,
+            "notCertifiedAsCanonical": true
+          }
         }
       },
       {
