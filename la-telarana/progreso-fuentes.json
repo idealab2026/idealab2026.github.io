@@ -7911,10 +7911,54 @@
       "sourceNodesDocumented": 15,
       "sourceRelationsDocumented": 18,
       "personsProfiled": 1,
-      "documentaryChecks": 5,
+      "documentaryChecks": 17,
       "timelineVerifiedEventsCommitted": 3,
-      "qualityNotes": "Caral tiene plataformas de piedra y tierra; Etiopía sufrió ocupación italiana. Ambas discrepancias se atribuyen al texto automático, no a una voz sin cotejo. Las fechas de UNESCO son contexto documental independiente.",
-      "lastUpdated": "2026-11-14"
+      "qualityNotes": "Caral tiene plataformas de piedra y tierra; Etiopía sufrió ocupación italiana. Ambas discrepancias se atribuyen al texto automático, no a una voz sin cotejo. Las fechas de UNESCO son contexto documental independiente.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (85.732 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "3bc0f47051819736895fea0aa71061b43e0bf765a7c93c0293f673bfc29737e8",
+        "unit": "characters",
+        "totalUnits": 85732,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 23000,
+            "sha256": "e1d15b60022770fb32e5fe984608db534e8dac53ae4ff6cbfaad44fbdca2c6a4",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Presentación del invitado, vocación y práctica profesional, distinción entre arqueología y ficción popular, anécdotas de expedición y explicación de permisos, conservación y excavación. Se preserva el nodo de método arqueológico. Los pasajes personales, promocionales o sobre atención médica se mantienen como contexto del episodio, sin publicarlos como instrucciones."
+          },
+          {
+            "start": 23000,
+            "end": 46000,
+            "sha256": "77b159e09eb9721a3d257ac97d67ae448cef62d576278e5a02e8f0252ce0da92",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Contexto de Cleopatra y la dinastía ptolemaica, relaciones con Roma, transmisión de saberes y relevo político, después mano de obra, construcción y orientaciones en Guiza. Se conserva el contraste previo sobre Pakal. Las interpretaciones sobre motivos personales de Cleopatra, la función exacta de los conductos y la correlación de Orión se mantienen atribuidas. Se añaden dos precisiones documentales de alcance."
+          },
+          {
+            "start": 46000,
+            "end": 69000,
+            "sha256": "4680f64fc2d6c3d47a992c62f796a7edcd993ddaf84ce30edca569a568cc3f89",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Comparación constructiva entre regiones, método arqueológico, usos posibles de Nazca y Cahuachi y transición a la historia de la divulgación del misterio. Se conservan las hipótesis hidráulica, astronómica y ritual y los contrastes anteriores sobre Caral y Nasca. Se precisan la fecha de la detección de radio y de la emisión de Welles, con sus alcances."
+          },
+          {
+            "start": 69000,
+            "end": 85732,
+            "sha256": "ed38e12454b6184e87f03ca770fd1b6d17fa2e717cf74e65689faf36ac5e9b28",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Cine de aventuras y misterio, preferencias monumentales, Abu Simbel y patrimonio en Sudán y Etiopía, obra escrita del invitado y relato del hallazgo de Tutankamón. Se reutilizan las notas anteriores de Lalibela, Aksum, ocupación italiana, campaña de Nubia y cobertura mediática de Tutankamón. Se precisa el caso arqueológico de Meroe sin generalizar origen, técnica ni función de monumentos de épocas diferentes."
+          }
+        ]
+      }
     },
     {
       "order": 51,
@@ -7971,10 +8015,62 @@
       "sourceNodesDocumented": 24,
       "sourceRelationsDocumented": 34,
       "personsProfiled": 6,
-      "documentaryChecks": 11,
+      "documentaryChecks": 16,
       "timelineVerifiedEventsCommitted": 2,
-      "qualityNotes": "Revisión parcial F53: 24 fichas, 34 vínculos, 6 biografías, 11 contrastes y 2 hitos, incluidos los avances de PR #347 y #349. 12 declaraciones registradas; audio, voces y minutajes sin cotejar. Hipótesis y alegaciones no equivalen a hechos.",
-      "lastUpdated": "2026-11-16"
+      "qualityNotes": "Revisión parcial F53: 24 fichas, 34 vínculos, 6 biografías, 11 contrastes y 2 hitos, incluidos los avances de PR #347 y #349. 12 declaraciones registradas; audio, voces y minutajes sin cotejar. Hipótesis y alegaciones no equivalen a hechos.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (52.911 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "cbb9eecb3d48119b60441d0f1db9075ebb4821a489336660a1a68e8f5ab5e954",
+        "unit": "characters",
+        "totalUnits": 52911,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 12000,
+            "sha256": "096010a4256b459e7ed103154357822f13c0637631dcba9007e866137d15ab6d",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se lee el marco metodológico, la comparación de formas piramidales de distintas culturas y su función funeraria egipcia. Se conserva la distinción existente entre analogía formal y una relación histórica demostrada. El invitado analiza la popularidad de la hipótesis extraterrestre como narrativa, con referencias a Erich von Däniken, cine y carrera espacial ya registradas."
+          },
+          {
+            "start": 12000,
+            "end": 24000,
+            "sha256": "607f3b3957116619dca685fdc5e67848490caddaf71a1c49ee76785e0e970160",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distinguen la licencia de las representaciones cinematográficas, las observaciones arqueológicas y los límites de la predicción histórica. Los paralelismos con Rapa Nui se tratan como interpretación y se conserva la nota previa sobre sus límites. Se revisan la memoria documental y el sesgo de preservación, así como las referencias biográficas a Pedro Páez, Ruy González de Clavijo y Howard Carter, ya contrastadas."
+          },
+          {
+            "start": 24000,
+            "end": 36000,
+            "sha256": "cad72983f6666050ae5044b70584971d34467794c70aabe5a81192a16b193f56",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se reconcilia el pasaje biográfico de Carter con el expediente de la excavación y se omiten las inferencias diagnósticas retrospectivas y otras especulaciones personales. Se conservan los contrastes previos sobre el templo de Ptah en Karnak, la estatua de Sekhmet y la cronología de Göbekli Tepe. Se distinguen las interpretaciones de espiritualidad y del orden causal del Neolítico."
+          },
+          {
+            "start": 36000,
+            "end": 48000,
+            "sha256": "6e60282269d84f989f67c074c39731e5ff91da3db55daf0fcf7fc3adf93f6973",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distingue la arqueoastronomía cultural de la muografía. El proyecto ScanPyramids aporta hallazgos físicos independientes que requieren distinguir dos estructuras y la función en estudio. Se revisan San Borondón, la Atlántida y los relatos de diluvio como tradiciones y se conserva la separación entre el Dryas reciente y cualquier origen común de los mitos."
+          },
+          {
+            "start": 48000,
+            "end": 52911,
+            "sha256": "1b088e3a20ada8f7194fbc6ff581967ec18edbb3cb71c8ff1e34b15b63c1f050",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distingue la práctica litúrgica del tabot en Etiopía del relato de traslado del Arca y de la cronología atribuida a esa tradición. El Kəbrä Nägäśt ofrece una referencia textual. Se lee el cierre sobre las humanidades como reflexión de Edward O. Wilson retomada por el invitado y se omiten atribuciones no documentadas sobre las intenciones de terceros."
+          }
+        ]
+      }
     },
     {
       "order": 54,
@@ -7991,10 +8087,118 @@
       "sourceNodesDocumented": 15,
       "sourceRelationsDocumented": 18,
       "personsProfiled": 2,
-      "documentaryChecks": 4,
+      "documentaryChecks": 9,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "Se distinguen opiniones, prácticas heterogéneas y datos limitados de la encuesta Pew; no se atribuyen rasgos económicos uniformes ni intenciones a personas o comunidades. Audio y voces pendientes.",
-      "lastUpdated": "2026-11-15"
+      "qualityNotes": "Se distinguen opiniones, prácticas heterogéneas y datos limitados de la encuesta Pew; no se atribuyen rasgos económicos uniformes ni intenciones a personas o comunidades. Audio y voces pendientes.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (101.437 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "cc7cc5c0da68e6362db4b6cd8a4fe92187eef356a190311ccd773d3cbcae5d6a",
+        "unit": "characters",
+        "totalUnits": 101437,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 9072,
+            "sha256": "56bff5f5cc1d4bcd80fecd1114fa9555b051104a35fa5dc39eab3a9dd548173b",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Cabecera íntegra y apertura. La pregunta inicial describe el entorno personal del presentador. Se reusa la limitación metodológica del estudio de Pew y se separan las lecturas religiosas de los datos económicos. Se coteja la operación tecnológica que el episodio usa como ejemplo."
+          },
+          {
+            "start": 9072,
+            "end": 17806,
+            "sha256": "2d4bdc4f3fa4e5f9692103826bcbe4e81c717cd3ed497b4bbd28f3ffdc1ec810",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Continúa el relato de casos de inversión y empresas, con mentoría y educación financiera informal. Las cifras de empresas sin documentación y las comparaciones de hábitos económicos se mantienen como testimonios, sin trasladarlos a conclusiones sobre origen o religión."
+          },
+          {
+            "start": 17806,
+            "end": 26588,
+            "sha256": "85ab4a564c0c631fe3ceee5fbea7d7073cab3cab711415ede526c0a52272242f",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se tratan el propósito de los negocios, las sociedades, las experiencias escolares y el estudio del Talmud. Se preserva la ficha previa y sus límites causales. Las comparaciones globales y la historia acerca de Corea requieren sustento independiente."
+          },
+          {
+            "start": 26588,
+            "end": 35444,
+            "sha256": "b4c9b0b3b4d59d402f5c9195d00c2ec568de9c53a3c89250bf9a08ece0e8c483",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se discuten la formación basada en preguntas, diversas experiencias familiares y un gráfico agregado de fecundidad. Se precisa el alcance de la serie OCDE. Las explicaciones que se dan sobre natalidad, género y capacidades son opiniones. El bloque patrocinado es contenido comercial."
+          },
+          {
+            "start": 35444,
+            "end": 44300,
+            "sha256": "fc8aca5ce3070b194db32da0b73e1cca6d881312ccf362d8c4dceae90f99029a",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "La entrevista distingue procedencias e identidades desde la experiencia personal, comenta prácticas empresariales y retrata Tel Aviv. Los comentarios sobre barreras de inversión y alcance de contactos no se tratan como reglas ni datos verificados."
+          },
+          {
+            "start": 44300,
+            "end": 53166,
+            "sha256": "104a07231499cff60b723eeed69d2856c5478346581cd28008b762a4f21412b3",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se explican pertenencia, corrientes, conversión y prácticas religiosas desde la perspectiva del invitado. La reforma de 1970 de la Ley del Retorno documenta el alcance jurídico citado. Las prácticas religiosas varían según las comunidades."
+          },
+          {
+            "start": 53166,
+            "end": 61999,
+            "sha256": "99291825bc8bdbe2889f3c86f8f41116f8cc6bfb3553e5c12428a120cc9bf251",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se leen los ejemplos de estudio rabínico, las descripciones de corrientes y el debate israelí sobre becas, empleo y servicio militar. La resolución judicial fechada permite distinguir la obligación legal del nivel de cumplimiento. Las opiniones sobre la población ultraortodoxa no se generalizan."
+          },
+          {
+            "start": 61999,
+            "end": 70906,
+            "sha256": "aa1bcb71e6ab1011e1d43ac0e1aab9901d3dadf2b0aa55350e86a1327bac9456",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Indumentaria, prácticas y cábala se tratan desde la experiencia atribuida. Las caracterizaciones del grupo jasídico mencionado y las generalizaciones sobre secularización o demografía no reciben peso factual."
+          },
+          {
+            "start": 70906,
+            "end": 79493,
+            "sha256": "3a1657ff574aa22d43755004852c94bd6e6afd27b05648aa19f9fbb7d7fcd039",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "El invitado cuenta que se ha encontrado con antisemitismo y negacionismo. Se conserva el encuadre previo y se documenta la base histórica para el número de víctimas judías del Holocausto. Las anécdotas, señalamientos y especulaciones colectivas carecen de base para su incorporación."
+          },
+          {
+            "start": 79493,
+            "end": 88290,
+            "sha256": "28204ab9649145712ea18c38abd486f2b34cfc81879d3994598f8ed96679b508",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Continúa la discusión sobre generalizaciones, usos lingüísticos y prácticas religiosas cotidianas. Se atribuyen el análisis semántico y las experiencias. No se trasladan alusiones a terceros ni estadísticas ajenas al objeto."
+          },
+          {
+            "start": 88290,
+            "end": 97060,
+            "sha256": "b60701dd9b1e109e76f660dc8be231ac0f21af05d76bc447993cb0d30213f53d",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se revisan la conversación sobre matrimonio, roles familiares y formación rabínica y sus límites de representatividad. Las interpretaciones espirituales y las estimaciones sin fuente permanecen atribuidas."
+          },
+          {
+            "start": 97060,
+            "end": 101437,
+            "sha256": "4d622135de1ccbc1405fd5a3b398012bfd950c42f65c15212c508a7990e04cea",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Cierre íntegro. El invitado usa una demostración como metáfora espiritual sobre abundancia e iniciativa. Se registra como enseñanza personal. Quedan incluidos el espacio y el salto de línea finales."
+          }
+        ]
+      }
     },
     {
       "order": 55,
@@ -8011,10 +8215,62 @@
       "sourceNodesDocumented": 26,
       "sourceRelationsDocumented": 34,
       "personsProfiled": 10,
-      "documentaryChecks": 13,
+      "documentaryChecks": 17,
       "timelineVerifiedEventsCommitted": 0,
-      "qualityNotes": "Se distinguen textos religiosos, debate académico y arqueología. La estela de Merneptah no demuestra el Éxodo; la ausencia de prueba no es prueba absoluta de inexistencia. Audio no cotejado. 17-11-2026: nueve anclas existentes auditadas y corregidas: coincidencia literal 9/9 contra TXT de NotebookLM privado. Nuevos contrastes: estela de Merneptah Israel en Canaán, no salida de Egipto; Beni Hasan 37 aamu y Abisha (Ministerio egipcio), no israelitas identificados; Tell el-Dab'a/Qantir son áreas y fases arqueológicas distinguibles; papiro Sallier I (copia ramésida) es ficción histórica posterior a Apofis y Seqenenra; mito natal de Sargón conservado en tablilla neoasiria tardía; crítica de fuentes de Éxodo 14 sigue debate literario. 8 biografías nuevas, 2 previamente disponibles en el mismo módulo. Audio no cotejado, sin minutos verificados.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "Se distinguen textos religiosos, debate académico y arqueología. La estela de Merneptah no demuestra el Éxodo; la ausencia de prueba no es prueba absoluta de inexistencia. Audio no cotejado. 17-11-2026: nueve anclas existentes auditadas y corregidas: coincidencia literal 9/9 contra TXT de NotebookLM privado. Nuevos contrastes: estela de Merneptah Israel en Canaán, no salida de Egipto; Beni Hasan 37 aamu y Abisha (Ministerio egipcio), no israelitas identificados; Tell el-Dab'a/Qantir son áreas y fases arqueológicas distinguibles; papiro Sallier I (copia ramésida) es ficción histórica posterior a Apofis y Seqenenra; mito natal de Sargón conservado en tablilla neoasiria tardía; crítica de fuentes de Éxodo 14 sigue debate literario. 8 biografías nuevas, 2 previamente disponibles en el mismo módulo. Audio no cotejado, sin minutos verificados.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (52.575 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "b40c48381ccc4b26d8375eb96918e2047aa5749badb2f7ca35c6bb1d087fe349",
+        "unit": "characters",
+        "totalUnits": 52575,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 10500,
+            "sha256": "9380911c16256c87192c389e0efa905e60c17420b9e99d96c4399abf23274ddf",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+            "findings": "Cabecera, motivo de la charla y representaciones cinematográficas de Moisés. Se distinguen el relato de infancia, la opresión, la huida, la zarza y las plagas de la reconstrucción histórica. El nombre del faraón queda abierto en el relato."
+          },
+          {
+            "start": 10500,
+            "end": 21000,
+            "sha256": "41b3f25843528fd94d508d9dcb2811f37d3bec923b756b874652edd9720e5bc2",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+            "findings": "Itinerario bíblico por Gosén, Sinaí y Canaán. Se retoman los contrastes anteriores sobre la estela de Merneptah, la escena de los aamu en Beni Hasan y la distinción entre Avaris y Pi-Ramsés. El vínculo entre los grupos representados y los hicsos requiere evidencia propia."
+          },
+          {
+            "start": 21000,
+            "end": 31500,
+            "sha256": "4cf7a94f7f7ef6d0f7261e32c7232a61f71b0810484873a6ef77c9d27263de7c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+            "findings": "Relato de José y paralelos propuestos con el ascenso hicso. Se distingue el nombre Yakubher de una identificación personal con el Jacob bíblico. Se conserva la cautela sobre el carácter literario del papiro Sallier I y se documenta la disputa entre gobernantes del norte y Tebas."
+          },
+          {
+            "start": 31500,
+            "end": 42000,
+            "sha256": "2ae4e70dc7638188982d6a52eca40e32d076a43ee9a838a711e7e515860d2e05",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+            "findings": "La charla propone la expulsión de los hicsos como antecedente del relato, sin vínculo demostrado. Se mantienen los contrastes sobre el nacimiento de Sargón y se corrige la identificación del personaje del papiro Westcar que recupera el colgante. Los supuestos carros submarinos se registran como alegaciones sin corroboración."
+          },
+          {
+            "start": 42000,
+            "end": 52575,
+            "sha256": "cc19ffe13cbcbf54bf8c05d193e56300aa68b0732a37f86fffd287402fba6407",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+            "findings": "Conclusiones sobre las variantes de Éxodo 14, preguntas sobre reliquias y debate sobre Akenatón y Moisés. Se distingue el acuerdo egipcio-hitita de la representación de la batalla y el estudio de la memoria cultural de una identificación histórica. Despedida sin nuevas afirmaciones documentales."
+          }
+        ]
+      }
     },
     {
       "order": 56,
@@ -22486,7 +22742,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -22499,7 +22755,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -22513,11 +22769,77 @@
             "entities": 31,
             "relations": 52,
             "biographies": 8,
-            "statements": 17,
-            "independentChecks": 12,
+            "statements": 22,
+            "independentChecks": 17,
             "verifiedTimelineEvents": 7
           },
-          "nextAction": "Cotejar audio y voces; ampliar contraste de afirmaciones sobre Nazca, ritos y acuíferos; revisar el detalle jurídico y económico de la exclusiva de Tutankamón sin atribuir motivaciones psicológicas como hechos."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (85.732 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "3bc0f47051819736895fea0aa71061b43e0bf765a7c93c0293f673bfc29737e8",
+            "totalCharacters": 85732,
+            "reviewedRanges": [
+              [
+                0,
+                23000
+              ],
+              [
+                23000,
+                46000
+              ],
+              [
+                46000,
+                69000
+              ],
+              [
+                69000,
+                85732
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "3bc0f47051819736895fea0aa71061b43e0bf765a7c93c0293f673bfc29737e8",
+          "unit": "characters",
+          "totalUnits": 85732,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 23000,
+              "sha256": "e1d15b60022770fb32e5fe984608db534e8dac53ae4ff6cbfaad44fbdca2c6a4",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Presentación del invitado, vocación y práctica profesional, distinción entre arqueología y ficción popular, anécdotas de expedición y explicación de permisos, conservación y excavación. Se preserva el nodo de método arqueológico. Los pasajes personales, promocionales o sobre atención médica se mantienen como contexto del episodio, sin publicarlos como instrucciones."
+            },
+            {
+              "start": 23000,
+              "end": 46000,
+              "sha256": "77b159e09eb9721a3d257ac97d67ae448cef62d576278e5a02e8f0252ce0da92",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Contexto de Cleopatra y la dinastía ptolemaica, relaciones con Roma, transmisión de saberes y relevo político, después mano de obra, construcción y orientaciones en Guiza. Se conserva el contraste previo sobre Pakal. Las interpretaciones sobre motivos personales de Cleopatra, la función exacta de los conductos y la correlación de Orión se mantienen atribuidas. Se añaden dos precisiones documentales de alcance."
+            },
+            {
+              "start": 46000,
+              "end": 69000,
+              "sha256": "4680f64fc2d6c3d47a992c62f796a7edcd993ddaf84ce30edca569a568cc3f89",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Comparación constructiva entre regiones, método arqueológico, usos posibles de Nazca y Cahuachi y transición a la historia de la divulgación del misterio. Se conservan las hipótesis hidráulica, astronómica y ritual y los contrastes anteriores sobre Caral y Nasca. Se precisan la fecha de la detección de radio y de la emisión de Welles, con sus alcances."
+            },
+            {
+              "start": 69000,
+              "end": 85732,
+              "sha256": "ed38e12454b6184e87f03ca770fd1b6d17fa2e717cf74e65689faf36ac5e9b28",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Cine de aventuras y misterio, preferencias monumentales, Abu Simbel y patrimonio en Sudán y Etiopía, obra escrita del invitado y relato del hallazgo de Tutankamón. Se reutilizan las notas anteriores de Lalibela, Aksum, ocupación italiana, campaña de Nubia y cobertura mediática de Tutankamón. Se precisa el caso arqueológico de Meroe sin generalizar origen, técnica ni función de monumentos de épocas diferentes."
+            }
+          ]
         }
       },
       {
@@ -22908,7 +23230,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -22921,7 +23243,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -22935,11 +23257,89 @@
             "entities": 24,
             "relations": 34,
             "biographies": 6,
-            "statements": 12,
-            "independentChecks": 11,
+            "statements": 17,
+            "independentChecks": 16,
             "verifiedTimelineEvents": 2
           },
-          "nextAction": "Cotejar audio y voces, revisar las identificaciones fonéticas y continuar el análisis. Las hipótesis y alegaciones personales requieren contraste independiente."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (52.911 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "cbb9eecb3d48119b60441d0f1db9075ebb4821a489336660a1a68e8f5ab5e954",
+            "totalCharacters": 52911,
+            "reviewedRanges": [
+              [
+                0,
+                12000
+              ],
+              [
+                12000,
+                24000
+              ],
+              [
+                24000,
+                36000
+              ],
+              [
+                36000,
+                48000
+              ],
+              [
+                48000,
+                52911
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "cbb9eecb3d48119b60441d0f1db9075ebb4821a489336660a1a68e8f5ab5e954",
+          "unit": "characters",
+          "totalUnits": 52911,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 12000,
+              "sha256": "096010a4256b459e7ed103154357822f13c0637631dcba9007e866137d15ab6d",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se lee el marco metodológico, la comparación de formas piramidales de distintas culturas y su función funeraria egipcia. Se conserva la distinción existente entre analogía formal y una relación histórica demostrada. El invitado analiza la popularidad de la hipótesis extraterrestre como narrativa, con referencias a Erich von Däniken, cine y carrera espacial ya registradas."
+            },
+            {
+              "start": 12000,
+              "end": 24000,
+              "sha256": "607f3b3957116619dca685fdc5e67848490caddaf71a1c49ee76785e0e970160",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distinguen la licencia de las representaciones cinematográficas, las observaciones arqueológicas y los límites de la predicción histórica. Los paralelismos con Rapa Nui se tratan como interpretación y se conserva la nota previa sobre sus límites. Se revisan la memoria documental y el sesgo de preservación, así como las referencias biográficas a Pedro Páez, Ruy González de Clavijo y Howard Carter, ya contrastadas."
+            },
+            {
+              "start": 24000,
+              "end": 36000,
+              "sha256": "cad72983f6666050ae5044b70584971d34467794c70aabe5a81192a16b193f56",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se reconcilia el pasaje biográfico de Carter con el expediente de la excavación y se omiten las inferencias diagnósticas retrospectivas y otras especulaciones personales. Se conservan los contrastes previos sobre el templo de Ptah en Karnak, la estatua de Sekhmet y la cronología de Göbekli Tepe. Se distinguen las interpretaciones de espiritualidad y del orden causal del Neolítico."
+            },
+            {
+              "start": 36000,
+              "end": 48000,
+              "sha256": "6e60282269d84f989f67c074c39731e5ff91da3db55daf0fcf7fc3adf93f6973",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distingue la arqueoastronomía cultural de la muografía. El proyecto ScanPyramids aporta hallazgos físicos independientes que requieren distinguir dos estructuras y la función en estudio. Se revisan San Borondón, la Atlántida y los relatos de diluvio como tradiciones y se conserva la separación entre el Dryas reciente y cualquier origen común de los mitos."
+            },
+            {
+              "start": 48000,
+              "end": 52911,
+              "sha256": "1b088e3a20ada8f7194fbc6ff581967ec18edbb3cb71c8ff1e34b15b63c1f050",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distingue la práctica litúrgica del tabot en Etiopía del relato de traslado del Arca y de la cronología atribuida a esa tradición. El Kəbrä Nägäśt ofrece una referencia textual. Se lee el cierre sobre las humanidades como reflexión de Edward O. Wilson retomada por el invitado y se omiten atribuciones no documentadas sobre las intenciones de terceros."
+            }
+          ]
         }
       },
       {
@@ -22963,7 +23363,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -22976,7 +23376,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -22990,11 +23390,173 @@
             "entities": 15,
             "relations": 18,
             "biographies": 2,
-            "statements": 9,
-            "independentChecks": 4,
+            "statements": 14,
+            "independentChecks": 9,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar audio y voces; continuar la extracción y verificar las afirmaciones comparativas de economía y prácticas, sin generalizar a una comunidad diversa."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (101.437 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "cc7cc5c0da68e6362db4b6cd8a4fe92187eef356a190311ccd773d3cbcae5d6a",
+            "totalCharacters": 101437,
+            "reviewedRanges": [
+              [
+                0,
+                9072
+              ],
+              [
+                9072,
+                17806
+              ],
+              [
+                17806,
+                26588
+              ],
+              [
+                26588,
+                35444
+              ],
+              [
+                35444,
+                44300
+              ],
+              [
+                44300,
+                53166
+              ],
+              [
+                53166,
+                61999
+              ],
+              [
+                61999,
+                70906
+              ],
+              [
+                70906,
+                79493
+              ],
+              [
+                79493,
+                88290
+              ],
+              [
+                88290,
+                97060
+              ],
+              [
+                97060,
+                101437
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "cc7cc5c0da68e6362db4b6cd8a4fe92187eef356a190311ccd773d3cbcae5d6a",
+          "unit": "characters",
+          "totalUnits": 101437,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 9072,
+              "sha256": "56bff5f5cc1d4bcd80fecd1114fa9555b051104a35fa5dc39eab3a9dd548173b",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Cabecera íntegra y apertura. La pregunta inicial describe el entorno personal del presentador. Se reusa la limitación metodológica del estudio de Pew y se separan las lecturas religiosas de los datos económicos. Se coteja la operación tecnológica que el episodio usa como ejemplo."
+            },
+            {
+              "start": 9072,
+              "end": 17806,
+              "sha256": "2d4bdc4f3fa4e5f9692103826bcbe4e81c717cd3ed497b4bbd28f3ffdc1ec810",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Continúa el relato de casos de inversión y empresas, con mentoría y educación financiera informal. Las cifras de empresas sin documentación y las comparaciones de hábitos económicos se mantienen como testimonios, sin trasladarlos a conclusiones sobre origen o religión."
+            },
+            {
+              "start": 17806,
+              "end": 26588,
+              "sha256": "85ab4a564c0c631fe3ceee5fbea7d7073cab3cab711415ede526c0a52272242f",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se tratan el propósito de los negocios, las sociedades, las experiencias escolares y el estudio del Talmud. Se preserva la ficha previa y sus límites causales. Las comparaciones globales y la historia acerca de Corea requieren sustento independiente."
+            },
+            {
+              "start": 26588,
+              "end": 35444,
+              "sha256": "b4c9b0b3b4d59d402f5c9195d00c2ec568de9c53a3c89250bf9a08ece0e8c483",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se discuten la formación basada en preguntas, diversas experiencias familiares y un gráfico agregado de fecundidad. Se precisa el alcance de la serie OCDE. Las explicaciones que se dan sobre natalidad, género y capacidades son opiniones. El bloque patrocinado es contenido comercial."
+            },
+            {
+              "start": 35444,
+              "end": 44300,
+              "sha256": "fc8aca5ce3070b194db32da0b73e1cca6d881312ccf362d8c4dceae90f99029a",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "La entrevista distingue procedencias e identidades desde la experiencia personal, comenta prácticas empresariales y retrata Tel Aviv. Los comentarios sobre barreras de inversión y alcance de contactos no se tratan como reglas ni datos verificados."
+            },
+            {
+              "start": 44300,
+              "end": 53166,
+              "sha256": "104a07231499cff60b723eeed69d2856c5478346581cd28008b762a4f21412b3",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se explican pertenencia, corrientes, conversión y prácticas religiosas desde la perspectiva del invitado. La reforma de 1970 de la Ley del Retorno documenta el alcance jurídico citado. Las prácticas religiosas varían según las comunidades."
+            },
+            {
+              "start": 53166,
+              "end": 61999,
+              "sha256": "99291825bc8bdbe2889f3c86f8f41116f8cc6bfb3553e5c12428a120cc9bf251",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se leen los ejemplos de estudio rabínico, las descripciones de corrientes y el debate israelí sobre becas, empleo y servicio militar. La resolución judicial fechada permite distinguir la obligación legal del nivel de cumplimiento. Las opiniones sobre la población ultraortodoxa no se generalizan."
+            },
+            {
+              "start": 61999,
+              "end": 70906,
+              "sha256": "aa1bcb71e6ab1011e1d43ac0e1aab9901d3dadf2b0aa55350e86a1327bac9456",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Indumentaria, prácticas y cábala se tratan desde la experiencia atribuida. Las caracterizaciones del grupo jasídico mencionado y las generalizaciones sobre secularización o demografía no reciben peso factual."
+            },
+            {
+              "start": 70906,
+              "end": 79493,
+              "sha256": "3a1657ff574aa22d43755004852c94bd6e6afd27b05648aa19f9fbb7d7fcd039",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "El invitado cuenta que se ha encontrado con antisemitismo y negacionismo. Se conserva el encuadre previo y se documenta la base histórica para el número de víctimas judías del Holocausto. Las anécdotas, señalamientos y especulaciones colectivas carecen de base para su incorporación."
+            },
+            {
+              "start": 79493,
+              "end": 88290,
+              "sha256": "28204ab9649145712ea18c38abd486f2b34cfc81879d3994598f8ed96679b508",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Continúa la discusión sobre generalizaciones, usos lingüísticos y prácticas religiosas cotidianas. Se atribuyen el análisis semántico y las experiencias. No se trasladan alusiones a terceros ni estadísticas ajenas al objeto."
+            },
+            {
+              "start": 88290,
+              "end": 97060,
+              "sha256": "b60701dd9b1e109e76f660dc8be231ac0f21af05d76bc447993cb0d30213f53d",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se revisan la conversación sobre matrimonio, roles familiares y formación rabínica y sus límites de representatividad. Las interpretaciones espirituales y las estimaciones sin fuente permanecen atribuidas."
+            },
+            {
+              "start": 97060,
+              "end": 101437,
+              "sha256": "4d622135de1ccbc1405fd5a3b398012bfd950c42f65c15212c508a7990e04cea",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Cierre íntegro. El invitado usa una demostración como metáfora espiritual sobre abundancia e iniciativa. Se registra como enseñanza personal. Quedan incluidos el espacio y el salto de línea finales."
+            }
+          ]
         }
       },
       {
@@ -23018,7 +23580,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-17",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -23031,7 +23593,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -23045,11 +23607,89 @@
             "entities": 26,
             "relations": 34,
             "biographies": 10,
-            "statements": 17,
-            "independentChecks": 13,
+            "statements": 21,
+            "independentChecks": 17,
             "verifiedTimelineEvents": 0
           },
-          "nextAction": "Cotejar audio y voces; comprobar integridad de la transcripción y ampliar análisis de cronología, epigrafía, arqueología del Sinaí y formación textual sin identificar grupos antiguos con protagonistas bíblicos sin pruebas."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (52.575 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "b40c48381ccc4b26d8375eb96918e2047aa5749badb2f7ca35c6bb1d087fe349",
+            "totalCharacters": 52575,
+            "reviewedRanges": [
+              [
+                0,
+                10500
+              ],
+              [
+                10500,
+                21000
+              ],
+              [
+                21000,
+                31500
+              ],
+              [
+                31500,
+                42000
+              ],
+              [
+                42000,
+                52575
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "b40c48381ccc4b26d8375eb96918e2047aa5749badb2f7ca35c6bb1d087fe349",
+          "unit": "characters",
+          "totalUnits": 52575,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 10500,
+              "sha256": "9380911c16256c87192c389e0efa905e60c17420b9e99d96c4399abf23274ddf",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+              "findings": "Cabecera, motivo de la charla y representaciones cinematográficas de Moisés. Se distinguen el relato de infancia, la opresión, la huida, la zarza y las plagas de la reconstrucción histórica. El nombre del faraón queda abierto en el relato."
+            },
+            {
+              "start": 10500,
+              "end": 21000,
+              "sha256": "41b3f25843528fd94d508d9dcb2811f37d3bec923b756b874652edd9720e5bc2",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+              "findings": "Itinerario bíblico por Gosén, Sinaí y Canaán. Se retoman los contrastes anteriores sobre la estela de Merneptah, la escena de los aamu en Beni Hasan y la distinción entre Avaris y Pi-Ramsés. El vínculo entre los grupos representados y los hicsos requiere evidencia propia."
+            },
+            {
+              "start": 21000,
+              "end": 31500,
+              "sha256": "4cf7a94f7f7ef6d0f7261e32c7232a61f71b0810484873a6ef77c9d27263de7c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+              "findings": "Relato de José y paralelos propuestos con el ascenso hicso. Se distingue el nombre Yakubher de una identificación personal con el Jacob bíblico. Se conserva la cautela sobre el carácter literario del papiro Sallier I y se documenta la disputa entre gobernantes del norte y Tebas."
+            },
+            {
+              "start": 31500,
+              "end": 42000,
+              "sha256": "2ae4e70dc7638188982d6a52eca40e32d076a43ee9a838a711e7e515860d2e05",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+              "findings": "La charla propone la expulsión de los hicsos como antecedente del relato, sin vínculo demostrado. Se mantienen los contrastes sobre el nacimiento de Sargón y se corrige la identificación del personaje del papiro Westcar que recupera el colgante. Los supuestos carros submarinos se registran como alegaciones sin corroboración."
+            },
+            {
+              "start": 42000,
+              "end": 52575,
+              "sha256": "cc19ffe13cbcbf54bf8c05d193e56300aa68b0732a37f86fffd287402fba6407",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa y cotejo con las anotaciones anteriores del intervalo exacto del TXT de Drive, medido en UTF-16.",
+              "findings": "Conclusiones sobre las variantes de Éxodo 14, preguntas sobre reliquias y debate sobre Akenatón y Moisés. Se distingue el acuerdo egipcio-hitita de la representación de la batalla y el estudio de la memoria cultural de una identificación histórica. Despedida sin nuevas afirmaciones documentales."
+            }
+          ]
         }
       },
       {
