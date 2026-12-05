@@ -15,3 +15,7 @@ Las láminas de «El libro de un vistazo» son síntesis editoriales de IDEA LAB
 | España tiene solución | Lámina de ensayo político que distingue el punto de partida, el diagnóstico y las propuestas del autor. | [Editorial Almuzara](https://editorialalmuzara.com/libro/espana-tiene-solucion-2026) · [Entrevista de presentación](https://cadenaser.com/castillayleon/2025/07/09/ivan-espinosa-de-los-monteros-espana-tiene-solucion-si-desterramos-las-peores-ideas-y-recuperamos-la-libertad-y-el-esfuerzo-radio-palencia/) |
 
 Las fichas generales acompañan la lectura de la obra. El índice de la biblioteca registra las láminas de cada vídeo por separado.
+
+## Ediciones ampliadas
+
+Los panoramas de Sapiens, Esto no existe, Libertad o igualdad, La ola que viene y 1984 conservan su ilustración y añaden notas cotejadas con el texto de cada obra. Los nuevos paneles explican relaciones entre los hechos, tesis o mecanismos que aparecen en la imagen. Se atribuyen los argumentos a quienes los sostienen y se distingue el marco ficticio en la novela.
