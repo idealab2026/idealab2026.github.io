@@ -52,7 +52,17 @@ const editorialEpisodeGraphics = new Set([
 ]);
 let books=[],book=null,episode=null,visuals={version:1,books:{}};
 function amazonUrl(b){const u=String(b.amazonUrl||'');return /^https:\/\/www\.amazon\.es\/s\?/i.test(u)?u:'https://www.amazon.es/s?i=stripbooks&k='+encodeURIComponent([b.title,b.author].filter(Boolean).join(' '))}
-function graphicPath(b,ch){const base=visuals.books&&visuals.books[b.slug];if(!base)return null;const p=ch?base.chapters&&base.chapters[ch.id]:base.book;return typeof p==='string'&&/^\.\/infografias\/[a-z0-9-]+\/(?:libro|[A-Za-z0-9_-]{11})\.png$/.test(p)?p:null}
+function graphicPath(b,ch){
+  const entry=visuals.books&&visuals.books[b.slug];
+  if(!entry) return null;
+  const name=ch?ch.id:'libro';
+  const base='./infografias/'+b.slug+'/'+name;
+  const path=ch?entry.chapters&&entry.chapters[name]:entry.book;
+  const revision=entry.revisions&&entry.revisions[name];
+  if(typeof revision==='string' && revision.startsWith(base+'-') &&
+     /^[a-f0-9]{12}\.png$/.test(revision.slice(base.length+1))) return revision;
+  return path===base+'.png'?path:null;
+}
 function renderGraphic(container,b,ch,download){const root=visuals.books&&visuals.books[b.slug];const valid=(p)=>typeof p==='string'&&p.startsWith('./infografias/'+b.slug+'/')&&/^[a-zA-Z0-9_-]+[.]png$/.test(p.split('/').pop());if(!ch&&root&&Array.isArray(root.volumes)&&root.volumes.length){const volumes=root.volumes.filter(v=>v&&/^tomo-[a-z0-9-]+$/.test(v.id)&&valid(v.image));if(volumes.length){container.replaceChildren();volumes.forEach(v=>{const section=el('section','volume-graphic');const head=el('div','volume-heading');head.append(el('strong','',v.label||v.id));const link=el('a','button small','↓ Descargar PNG');link.href=v.image;link.download=v.id+'-notebooklm.png';head.append(link);const img=el('img','notebooklm-image');img.src=v.image;img.alt='Infografía NotebookLM '+(v.label||v.id)+' de '+b.title;img.loading='lazy';section.append(head,img);container.append(section)});download.textContent='↓ Primer tomo PNG';download.onclick=()=>{const a=el('a');a.href=volumes[0].image;a.download=volumes[0].id+'-notebooklm.png';document.body.append(a);a.click();a.remove()};return true}}const path=graphicPath(b,ch);container.replaceChildren();if(path){const img=el('img','notebooklm-image');img.src=path;const editorial=ch?editorialEpisodeGraphics.has(ch.id):editorialBookGraphics.has(b.slug);img.alt='Infografía de '+(editorial?'IDEA LAB':'NotebookLM')+': '+(ch?ch.title:b.title);img.loading='lazy';img.addEventListener('click',()=>{const dlg=document.createElement('dialog');dlg.className='image-lightbox';const large=el('img');large.src=path;large.alt=img.alt;const close=el('button','button','Cerrar ✕');close.addEventListener('click',()=>dlg.close());dlg.append(close,large);dlg.addEventListener('close',()=>dlg.remove());document.body.append(dlg);dlg.showModal()});container.append(img);download.textContent='↓ Descargar PNG';download.onclick=()=>{const a=el('a');a.href=path;a.download=(ch?ch.id:'libro')+(editorial?'-infografia.png':'-notebooklm.png');document.body.append(a);a.click();a.remove()};return true}const svg=ch?episodeGraphic(b,ch):makeBookGraphic(b);container.append(svg);download.textContent='↓ Esquema SVG';download.onclick=()=>downloadSvg(svg,'esquema-provisional-'+b.slug+'-'+(ch?ch.id:'libro')+'.svg');return false}
 
 const svgNS='http://www.w3.org/2000/svg';
