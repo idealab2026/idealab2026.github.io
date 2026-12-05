@@ -106,7 +106,10 @@
         "bX9nITnXfYY": "./infografias/1984/bX9nITnXfYY.png",
         "C0v5yRLdFHo": "./infografias/1984/C0v5yRLdFHo.png"
       },
-      "book": "./infografias/1984/libro.png"
+      "book": "./infografias/1984/libro.png",
+      "revisions": {
+        "libro": "./infografias/1984/libro-0c366c4e42c6.png"
+      }
     },
     "espana-solucion": {
       "chapters": {
@@ -134,7 +137,10 @@
         "23T7OIwjAcE": "./infografias/la-ola-que-viene/23T7OIwjAcE.png",
         "jxyLtYfYGpc": "./infografias/la-ola-que-viene/jxyLtYfYGpc.png"
       },
-      "book": "./infografias/la-ola-que-viene/libro.png"
+      "book": "./infografias/la-ola-que-viene/libro.png",
+      "revisions": {
+        "libro": "./infografias/la-ola-que-viene/libro-e2d48efc909f.png"
+      }
     },
     "psicologia-dinero": {
       "chapters": {
@@ -191,7 +197,10 @@
         "EagnwR5EbgU": "./infografias/sapiens/EagnwR5EbgU.png",
         "tnYPdgXAeUY": "./infografias/sapiens/tnYPdgXAeUY.png"
       },
-      "book": "./infografias/sapiens/libro.png"
+      "book": "./infografias/sapiens/libro.png",
+      "revisions": {
+        "libro": "./infografias/sapiens/libro-d2eb4b46a58d.png"
+      }
     },
     "utopia": {
       "chapters": {
@@ -237,7 +246,10 @@
         "FTyjg3qwXeM": "./infografias/esto-no-existe/FTyjg3qwXeM.png",
         "jn7EXIk6l8w": "./infografias/esto-no-existe/jn7EXIk6l8w.png"
       },
-      "book": "./infografias/esto-no-existe/libro.png"
+      "book": "./infografias/esto-no-existe/libro.png",
+      "revisions": {
+        "libro": "./infografias/esto-no-existe/libro-34a56d5858d6.png"
+      }
     },
     "libertad-igualdad": {
       "chapters": {
@@ -255,7 +267,10 @@
         "8RbQvoPkoAs": "./infografias/libertad-igualdad/8RbQvoPkoAs.png",
         "m7e8w1wkh9w": "./infografias/libertad-igualdad/m7e8w1wkh9w.png"
       },
-      "book": "./infografias/libertad-igualdad/libro.png"
+      "book": "./infografias/libertad-igualdad/libro.png",
+      "revisions": {
+        "libro": "./infografias/libertad-igualdad/libro-5c09949d5530.png"
+      }
     }
   }
 }
