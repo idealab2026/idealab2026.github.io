@@ -48,8 +48,8 @@ for(const [id,item] of Object.entries(media)){
  const commons=credit.origin==="https://commons.wikimedia.org"&&credit.pathname.startsWith("/wiki/File:");
  const museum=credit.origin==="https://clevelandart.org"&&/^\/art\/[a-z0-9.]+$/.test(credit.pathname)&&item.image.startsWith("./");
  assert(commons||museum,"Falta una ficha pública de procedencia y licencia");
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?)$/i.test(item.license),"Licencia de imagen no admitida");
- if(/^CC BY/i.test(item.license))assert(item.author?.trim(),"Falta autor de la imagen de "+id);
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
   assert(bytes.subarray(0,4).toString()==="RIFF"&&bytes.subarray(8,12).toString()==="WEBP","El recurso local no es un WebP");
