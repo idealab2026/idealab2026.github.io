@@ -145,7 +145,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/bitstream/1893/30981/1/intcal20_northern_hemisphere_radiocarbon_age_calibration_curve_055_cal_kbp.pdf"&&
   page==="20"&&item.image==="./entity-media/radiocarbon-intcal20-fig4.webp"&&
   item.author==="Paula J. Reimer y colaboradores"&&item.caption?.startsWith("Figura 4 de Reimer et al. (2020)");
- const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20)&&
+ const sarRetraction=credit.origin==="https://www.mdpi.com"&&credit.pathname==="/2072-4292/18/16/2679"&&
+  item.image==="./entity-media/remotesensing-retractacion-2679.webp"&&
+  item.author==="Filippo Biondi y Corrado Malanga"&&item.caption?.startsWith("Encabezado del aviso de retractación");
+ const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -208,15 +211,19 @@ for(const [id,item] of Object.entries(media)){
  const abrahamAccords=credit.origin==="https://trumpwhitehouse.archives.gov"&&
   credit.pathname==="/wp-content/uploads/2020/09/ABRAHAM-ACCORDS-DECLARATION.pdf"&&credit.hash==="#page=1"&&
   item.image==="./entity-media/archivo-acuerdos-abraham-2020.webp";
- const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft|chronicaminorasa09momm|in\.ernet\.dli\.2015\.39829|spicilegiumsyria00cureuoft)\/page\/([1-9][0-9]*)\/mode\/1up$/);
- const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio|mommsen|polibio|cureton)-/.test(item.image)&&
+ const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft|chronicaminorasa09momm|in\.ernet\.dli\.2015\.39829|spicilegiumsyria00cureuoft|annalstacitus00magoog|history00taci)\/page\/([1-9][0-9]*)\/mode\/1up$/);
+ const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio|mommsen|polibio|cureton|tacito)-/.test(item.image)&&
   item.image.endsWith(`-${archivePage[2]}.webp`)&&item.provider.includes("Internet Archive");
  const artBible=credit.origin==="https://archive.org"&&credit.pathname==="/details/artbiblecomprisi00lond/page/n1125/mode/1up"&&
   item.image==="./entity-media/archivo-artbible-marcos-1125.webp"&&item.provider==="Internet Archive";
  const tacitus=credit.origin==="https://www.loc.gov"&&credit.pathname==="/resource/gdcebookspublic.2019452794/"&&
   credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
   item.license==="CC BY 3.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const chevalierPage=credit.pathname.match(/^\/details\/tudecritiquesur00chevgoog\/page\/(n76|n87)\/mode\/1up$/)?.[1];
+ const chevalier=credit.origin==="https://archive.org"&&chevalierPage&&
+  item.image===`./entity-media/archivo-chevalier-${chevalierPage==="n76"?"memorandum":"clemente"}-${chevalierPage}.webp`&&
+  item.author?.endsWith("edición de Ulysse Chevalier")&&item.provider.includes("Internet Archive");
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible||chevalier)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
