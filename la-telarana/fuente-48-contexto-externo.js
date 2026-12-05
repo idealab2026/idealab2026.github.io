@@ -1,15 +1,15 @@
-/* Texto alternativo de Platón; F48 PDF original NO encontrado; esta capa no computa cobertura de F48. */
+/* Contraste en otras traducciones; la auditoría del ejemplar de Gredos se registra en F48. */
 window.IDEA_TELARANA_F48_EXTERNAL = {
   "metadata": {
     "id": "contexto-f48-platon-externo",
     "sourceOrder": null,
     "relatedCatalogOrder": 48,
-    "title": "Lectura alternativa de Platón · F48 original no localizado",
+    "title": "Lectura externa de Platón · contexto complementario de F48",
     "url": "https://www.rbalibros.com/gredos/38-dialogos-vi-filebo-timeo-critias_5624",
     "reviewStage": "contexto_independiente_sin_cotejo_pdf_original",
     "reviewComplete": false,
-    "originalPdfFound": false,
-    "editionIdentityConfirmed": false,
+    "originalPdfFound": true,
+    "editionIdentityConfirmed": true,
     "verifiedAudio": false,
     "sectionReferenceSystem": "Stephanus",
     "externalTextSources": [
@@ -39,17 +39,17 @@ window.IDEA_TELARANA_F48_EXTERNAL = {
       "originalPublication": 1992,
       "translationAttribution": "M.ª Ángeles Durán (Filebo), Francisco Lisi (Timeo y Critias)",
       "url": "https://www.rbalibros.com/gredos/38-dialogos-vi-filebo-timeo-critias_5624",
-      "matchedToUserPdf": false
+      "matchedToUserPdf": true
     },
-    "methodologicalNote": "Se abrió la carpeta original de Drive F48 y se comprobó que contiene solo notas vacías; el PDF no está presente ni se pudo localizar en archivos del proyecto. Esta capa se basa exclusivamente en ediciones externas identificadas (traducción de Lamb para Filebo y de Jowett para Timeo/Critias) y en bibliografía especializada, nunca en el PDF de F48. Referencias Stephanus; los hechos narrativos no acreditan suceso arqueológico. No crear cronología histórica fechada para Atlántida."
+    "methodologicalNote": "Lectura complementaria elaborada con las traducciones de Lamb y Jowett y bibliografía especializada. Se conserva como contraste junto a la revisión del ejemplar de Gredos recuperado. Las referencias Stephanus identifican pasajes de los diálogos."
   },
   "nodes": [
     {
       "id": "f48-contexto-externo",
-      "name": "Lectura externa de Platón (F48 no cotejada)",
+      "name": "Lectura externa de Platón (contexto complementario de F48)",
       "kind": "Fuente",
       "subtitle": "Timeo, Critias y Filebo · ediciones alternativas",
-      "note": "Capa de apoyo: el PDF original titulado Platon_Dialogos_6_Filebo_Timeo_Critias.pdf no está en Drive. Se utiliza bibliografía pública y traducciones distintas. No corresponde a una lectura comprobada de F48.",
+      "note": "Esta capa reúne traducciones públicas distintas y bibliografía complementaria. La lectura del PDF recuperado se consulta en la fuente F48.",
       "source": "https://www.rbalibros.com/gredos/38-dialogos-vi-filebo-timeo-critias_5624",
       "topic3d": "historia",
       "photo": "",
@@ -62,7 +62,7 @@ window.IDEA_TELARANA_F48_EXTERNAL = {
           "sourceKind": "obra_antigua_edicion_publica_externa",
           "status": "contraste_textual_externo_no_equivale_a_fuente_f48",
           "reference": "Edición Gredos 160 (ficha editorial)",
-          "text": "La ficha editorial identifica el contenido del volumen y sus traductores; la identidad y paginación del PDF de IDEA LAB siguen sin comprobarse."
+          "text": "La ficha editorial identifica el contenido del volumen y sus traductores. El ejemplar de Gredos recuperado está reseñado en el módulo F48."
         }
       ]
     },

@@ -5,8 +5,8 @@
   "total": 74,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 67,
-    "notStarted": 4,
+    "inReview": 68,
+    "notStarted": 3,
     "pending": 71,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -10514,6 +10514,217 @@
             "readAt": "2026-12-05",
             "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
             "findings": "Se reconciliaron las referencias Stephanus del Timeo y del Critias. El primero narra la desaparición; el final conservado del segundo introduce la deliberación de Zeus y su discurso queda interrumpido. El desglose de anillos, gobierno y ritual se trata como contenido narrativo."
+          }
+        ]
+      }
+    },
+    {
+      "order": 48,
+      "videoId": null,
+      "title": "Platon_Dialogos_6_Filebo_Timeo_Critias.pdf",
+      "sourceUrl": "",
+      "status": "texto_completo_recuperado_y_contrastado",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-48-gredos.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": false,
+      "verifiedMinuteReferences": 0,
+      "transcriptAudioMatched": false,
+      "sourceNodesDocumented": 33,
+      "sourceRelationsDocumented": 36,
+      "documentaryChecks": 8,
+      "timelineVerifiedEventsCommitted": 0,
+      "qualityNotes": "Lectura completa de las 296 páginas del ejemplar de Gredos, incluidos los preliminares, las introducciones y las notas. Se cotejaron las páginas 280 y 281 de Critias. La fecha de la Atlántida pertenece al marco del relato filosófico.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "bbef21b3e3178ce456dfadc2fbfdd84a31a1db4b11616f9842b48232385a72db",
+        "unit": "characters",
+        "totalUnits": 504912,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 20062,
+            "sha256": "5cb51ccf07adbd69fa8cab6542aad7d68ce9ba57fbbf36cffff08864cfefbdba",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              1,
+              20
+            ],
+            "findings": "Colofón cotejado visualmente: Biblioteca Clásica Gredos 160, primera edición de 1992, primera reimpresión de 1997, ISBN 84-249-1475-9. El índice confirma Filebo (7), Timeo (125) y Critias (263). Durán introduce la voz de Protarco, la suficiencia de la vida mixta, los cuatro géneros y el examen de la pureza; registra variantes respecto a Burnet y bibliografía especializada."
+          },
+          {
+            "start": 20062,
+            "end": 53540,
+            "sha256": "45cd9f52d5345d151e014fe96cbe4b68c43769af3f390a8e066003564c6e7d88",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              21,
+              39
+            ],
+            "findings": "Filebo 11a–21a: Protarco recibe de Filebo la defensa del placer; Sócrates distingue el género de sus especies, aplica la misma exigencia al saber y diferencia dialéctica de erística por los géneros intermedios. Afrodita, Prometeo y Theuth son referencias míticas; las letras, los tonos, las armonías y los ritmos ilustran la división. El debate fija perfección, suficiencia y elegibilidad del bien."
+          },
+          {
+            "start": 53540,
+            "end": 83201,
+            "sha256": "463991beb44cefe5946b895e9593985b15e9cdf719062d14b2741848f0db3d1e",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              40,
+              57
+            ],
+            "findings": "Filebo 21a–31a: La memoria, la opinión y el razonamiento vuelven reconocible el gozo, y Protarco descarta las vidas aisladas en favor de la vida mixta. Límite, ilimitado, mezcla y causa ordenan los ejemplos de salud, música y estaciones. Placer y dolor admiten más y menos; el intelecto se vincula a la causa y al alma del cosmos, con Zeus como figura del argumento."
+          },
+          {
+            "start": 83201,
+            "end": 112130,
+            "sha256": "5a90bbe68e4270b0032f1a46329a1c9ee1a4f3cd88fdcf17b93141ea0baaa962",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              58,
+              76
+            ],
+            "findings": "Filebo 31a–40b: La disolución y la restauración de la armonía explican dolor y placer corporales. El estado neutro, la anticipación y el deseo sitúan sensación, memoria y reminiscencia en papeles distintos. La escena del objeto lejano y las figuras del escribano y el pintor del alma explican la formación de opiniones y placeres anticipados que pueden ser falsos."
+          },
+          {
+            "start": 112130,
+            "end": 149214,
+            "sha256": "d88d47b863cf746379bb63b8fd91c0c1c37d8e9e817ab1cdf332e3ab2b845371",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              77,
+              100
+            ],
+            "findings": "Filebo 40b–54e: Otra falsedad procede del error al comparar magnitudes de placer y dolor. Se distingue el estado neutro de la remisión y se clasifican mezclas del cuerpo, del alma y de ambos. Tragedia, comedia, envidia, lo ridículo y el precepto délfico ilustran la mezcla afectiva. Los placeres puros siguen a ciertas figuras, sonidos, olores y saberes. La génesis se distingue de la existencia y del bien como fin."
+          },
+          {
+            "start": 149214,
+            "end": 187956,
+            "sha256": "386a40235522f162ae254046418a05cc880ef6e2ca592338600bd18df0bde722",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              101,
+              124
+            ],
+            "findings": "Filebo 54e–67b: Las artes se comparan por exactitud, de las estimativas a la construcción, a la aritmética filosófica y a la dialéctica. La persuasión de Gorgias se evalúa por utilidad, frente a la verdad como criterio dialéctico. La vida admite saberes prácticos y placeres puros, necesarios o vinculados a virtud; la selección culmina en medida y oportunidad, proporción y belleza, intelecto, ciencias y opinión recta, y placeres puros."
+          },
+          {
+            "start": 187956,
+            "end": 226332,
+            "sha256": "dad6e9ead1518f7f769fd8b708e8a6ac00a88a2552e55a8dfd97f74029f53005",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              125,
+              146
+            ],
+            "findings": "Introducción de Lisi al Timeo: explica el relato probable y las limitaciones de objeto, discurso y audiencia; distingue cronología de composición y cronología dramática, con lecturas alternativas de Taylor, Cornford, Owen y Cherniss. Sitúa a Sócrates, Timeo de Lócride, Critias y Hermócrates en el marco dramático y estudia la relación discutida con la República. El esquema diferencia razón, necesidad y su mezcla en el ser humano."
+          },
+          {
+            "start": 226332,
+            "end": 267697,
+            "sha256": "d3084f96607a2d4bc27397fb3fb4d16c6c91f38123c295bfca393f51187d979b",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              147,
+              170
+            ],
+            "findings": "Lisi sigue a Burnet y coteja a Rivaud; distingue el Parisinus graecus 1807 de los códices vieneses y registra la recepción desde Jenócrates, Crantor y Aristóteles a Calcidio, Proclo y Fox Morcillo. Timeo 17a–28a presenta custodios, educación, bienes y parentesco comunes en el modelo político. Critias cuenta la transmisión interna Sais–Solón–familia de Critias, con Neith, Amasis, Apaturias y los cataclismos; la victoria y el hundimiento aparecen dentro del relato, sin fecha histórica."
+          },
+          {
+            "start": 267697,
+            "end": 306445,
+            "sha256": "d5d4f2f6456b7da66371423ca2143da7583ebf9dba6514cadb5916d98c9204df",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              171,
+              189
+            ],
+            "findings": "Timeo 28a–42c: Del ser estable y el devenir deriva la distinción entre el modelo eterno y la imagen sensible, con el relato probable como forma de exponerla. El demiurgo ensambla el cosmos vivo y su cuerpo esférico mediante proporciones; el alma reúne ser, lo mismo y lo otro, y el tiempo nace con el cosmos como imagen móvil de la eternidad. Aparecen los ciclos astrales, la genealogía divina según la tradición y la asignación narrativa de las almas a los astros."
+          },
+          {
+            "start": 306445,
+            "end": 344476,
+            "sha256": "98f562432f644d7e37cfd7cadf4744e3ccd61e4e7630ea164a9b5ff3515403c0",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              190,
+              208
+            ],
+            "findings": "Timeo 42c–54d: Las divinidades jóvenes ligan el alma al cuerpo; alimentación, sensaciones y educación alteran o restablecen sus revoluciones. Se examinan visión, sueños, reflejos, música y las causas auxiliares. La inteligencia ordena la necesidad. Se distinguen ser, devenir y receptáculo (chóra), ilustrado por el oro y el molde, y se introducen dos triángulos para la composición de los elementos."
+          },
+          {
+            "start": 344476,
+            "end": 380110,
+            "sha256": "bc6e9fbdfeb178be16eb69e39295b94c166fff271f1f7dc8b087c121a9b96fb6",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              209,
+              226
+            ],
+            "findings": "Timeo 54d–67a: Los sólidos se asignan a cuatro elementos; la quinta composición se aplica al universo. Se describen transmutaciones entre fuego, aire y agua, el régimen distinto de la tierra, el desequilibrio como causa de movimiento y las variedades de los cuatro elementos. La relatividad de arriba, abajo, pesado y liviano y la explicación del tacto, gusto y olfato pertenecen a la física antigua del diálogo."
+          },
+          {
+            "start": 380110,
+            "end": 415925,
+            "sha256": "acebb91066a9625037146ab9f103dd3c2304408e60fe07dd5ac2c9b7a329ae92",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              227,
+              244
+            ],
+            "findings": "Timeo 67a–80e: Audición y colores completan las cualidades sensibles, y se precisan las dos clases de causas. La parte mortal del alma se divide en impulsiva y apetitiva, con el corazón, el pulmón y el hígado como imágenes de su organización. El diálogo presenta anatomía, simiente y plantas, junto a la fisiología antigua de nutrición, respiración y circulación mediante la comparación con la nasa y el acueducto."
+          },
+          {
+            "start": 415925,
+            "end": 448765,
+            "sha256": "543f04462fb45a0dd9d8110a1cc0528a136153f611d2bffc5065ad5bc003c864",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              245,
+              262
+            ],
+            "findings": "Timeo 80e–92c: El crecimiento, la vejez y la muerte se explican con la teoría de los triángulos. La patología antigua atribuye alteraciones al desequilibrio de elementos, tejidos y humores; la conducta se relaciona con cuerpo y educación. La proporción de alma y cuerpo y el parentesco entre las revoluciones celestes y el intelecto preparan la conclusión. Las metamorfosis y jerarquías de sexo y especies forman parte de la cosmología antigua. El diálogo cierra con el universo visible como imagen del inteligible."
+          },
+          {
+            "start": 448765,
+            "end": 472725,
+            "sha256": "edea455e69308f705d7c4600b04f97816debf38ea731fd037306c365c7340bc2",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              263,
+              279
+            ],
+            "findings": "Introducción y Critias 106a–109d: Lisi trata la interrupción del diálogo, las comparaciones de la Atenas primordial y la monarquía atlante con la República, el Político y las Leyes, y las variantes de la transmisión manuscrita. Timeo cede la palabra; Hermócrates anima a Critias, que invoca a Mnemósine. El relato compara pintura y discurso, menciona nueve mil años dentro de su marco narrativo y atribuye a Atenea y Hefesto la organización ática."
+          },
+          {
+            "start": 472725,
+            "end": 504912,
+            "sha256": "8e9cd8eab33d6daeb5e871ab9fc209cc3b38a18d40587f061c08f7a03bb16594",
+            "readAt": "2026-12-05",
+            "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+            "pages": [
+              280,
+              296
+            ],
+            "findings": "Critias 109d–121c: las páginas 280–281 conservan los nombres de Cécrope, Erecteo, Erictonio y Erisictón, las funciones comunes de las guardianas, la propiedad común y los límites del Ática. Siguen la erosión, la Acrópolis y la transmisión de nombres; Poseidón y Clito encabezan la genealogía de diez reyes. Anillos, oricalco, canales, llanura y juramento muestran la organización insular. La obra conservada se interrumpe cuando Zeus va a dirigirse a los dioses."
           }
         ]
       }
@@ -24858,35 +25069,119 @@
         "type": "pdf",
         "duplicateOf": null,
         "importLine": 47,
-        "status": "pendiente",
+        "status": "texto_completo_recuperado_y_contrastado",
         "reviewComplete": false,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": false,
           "transcriptContentImported": false,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-05",
           "originalNotebookEntryIdentified": true,
-          "originalNotebookPreviewPageImages": 200
+          "originalNotebookPreviewPageImages": 200,
+          "originalPdfStoredInDrive": true,
+          "originalPdfSha256": "c2faf53868faaca74dbdbd5089cb8d509ac2dc12f5510e54281705b9ef16a29d",
+          "originalPdfPages": 296,
+          "originalPdfEdition": "Gredos 1992 · 1.ª reimpresión de 1997",
+          "untimedTranscriptStoredInDrive": true,
+          "untimedTranscriptOrigin": "OCR cotejado del ejemplar completo de Gredos recuperado de los documentos del propietario",
+          "untimedTranscriptCharacters": 504912,
+          "untimedTranscriptSha256": "bbef21b3e3178ce456dfadc2fbfdd84a31a1db4b11616f9842b48232385a72db",
+          "untimedTranscriptTimecodesAvailable": false,
+          "verifiedMinuteReferences": 0
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "sin_iniciar",
-          "readyForDeepReview": false,
-          "confidence": "estimacion_operativa_no_medicion_de_exhaustividad",
+          "percent": 43,
+          "state": "revision_documental_abierta",
+          "readyForDeepReview": true,
+          "confidence": "indice_editorial_heuristico_no_cobertura_semantica",
           "audioVerified": false,
-          "nextAction": "Entrada original localizada en NotebookLM. El visor ofrece 200 imágenes y no ofrece descarga del PDF; queda pendiente recuperar y cotejar el archivo completo de Gredos. El análisis externo permanece como contexto."
+          "signals": {
+            "entities": 33,
+            "relations": 36,
+            "biographies": 0,
+            "statements": 14,
+            "independentChecks": 8,
+            "verifiedTimelineEvents": 0
+          },
+          "nextAction": "Lectura completa de las 296 páginas del ejemplar de Gredos, incluidos los preliminares, las introducciones y las notas. Se cotejaron las páginas 280 y 281 de Critias. La fecha de la Atlántida pertenece al marco del relato filosófico.",
+          "textAudit": {
+            "sha256": "bbef21b3e3178ce456dfadc2fbfdd84a31a1db4b11616f9842b48232385a72db",
+            "totalCharacters": 504912,
+            "reviewedRanges": [
+              [
+                0,
+                20062
+              ],
+              [
+                20062,
+                53540
+              ],
+              [
+                53540,
+                83201
+              ],
+              [
+                83201,
+                112130
+              ],
+              [
+                112130,
+                149214
+              ],
+              [
+                149214,
+                187956
+              ],
+              [
+                187956,
+                226332
+              ],
+              [
+                226332,
+                267697
+              ],
+              [
+                267697,
+                306445
+              ],
+              [
+                306445,
+                344476
+              ],
+              [
+                344476,
+                380110
+              ],
+              [
+                380110,
+                415925
+              ],
+              [
+                415925,
+                448765
+              ],
+              [
+                448765,
+                472725
+              ],
+              [
+                472725,
+                504912
+              ]
+            ]
+          }
         },
         "supplementalResearch": {
           "candidateUrl": "https://www.scribd.com/document/642881280/Platon-Dialogos-6-Filebo-Timeo-Critias-pdf",
           "identityWithOriginalConfirmed": false,
           "fullTextRead": false,
-          "scope": "Capa suplementaria procedente de otras traducciones y estudios, no lectura ni verificación de los bytes del PDF F48 original. El original está ausente en la carpeta de Drive, y no ha sido recuperado de archivos. El porcentaje F48 sigue al 0 %. No se añaden fechas de Atlántida a la cronología.",
-          "fullOriginalPdfAvailable": false,
+          "scope": "Contexto elaborado con otras traducciones y estudios antes de recuperar el PDF. La revisión de Gredos se acredita con el módulo F48 y su auditoría.",
+          "fullOriginalPdfAvailable": true,
           "editionCandidate": {
             "publisher": "Gredos",
             "series": "Biblioteca Clásica Gredos",
@@ -24894,7 +25189,7 @@
             "year": 1992,
             "translators": "M.ª Ángeles Durán / Francisco Lisi",
             "publisherURL": "https://www.rbalibros.com/gredos/38-dialogos-vi-filebo-timeo-critias_5624",
-            "editionMatchesOriginal": false
+            "editionMatchesOriginal": true
           },
           "alternativeTexts": [
             {
@@ -24921,6 +25216,199 @@
           "externalContextEntities": 24,
           "externalContextRelations": 30,
           "lastExternalCheck": "2026-11-16"
+        },
+        "originalTranscriptSha256": "bbef21b3e3178ce456dfadc2fbfdd84a31a1db4b11616f9842b48232385a72db",
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "bbef21b3e3178ce456dfadc2fbfdd84a31a1db4b11616f9842b48232385a72db",
+          "unit": "characters",
+          "totalUnits": 504912,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 20062,
+              "sha256": "5cb51ccf07adbd69fa8cab6542aad7d68ce9ba57fbbf36cffff08864cfefbdba",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                1,
+                20
+              ],
+              "findings": "Colofón cotejado visualmente: Biblioteca Clásica Gredos 160, primera edición de 1992, primera reimpresión de 1997, ISBN 84-249-1475-9. El índice confirma Filebo (7), Timeo (125) y Critias (263). Durán introduce la voz de Protarco, la suficiencia de la vida mixta, los cuatro géneros y el examen de la pureza; registra variantes respecto a Burnet y bibliografía especializada."
+            },
+            {
+              "start": 20062,
+              "end": 53540,
+              "sha256": "45cd9f52d5345d151e014fe96cbe4b68c43769af3f390a8e066003564c6e7d88",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                21,
+                39
+              ],
+              "findings": "Filebo 11a–21a: Protarco recibe de Filebo la defensa del placer; Sócrates distingue el género de sus especies, aplica la misma exigencia al saber y diferencia dialéctica de erística por los géneros intermedios. Afrodita, Prometeo y Theuth son referencias míticas; las letras, los tonos, las armonías y los ritmos ilustran la división. El debate fija perfección, suficiencia y elegibilidad del bien."
+            },
+            {
+              "start": 53540,
+              "end": 83201,
+              "sha256": "463991beb44cefe5946b895e9593985b15e9cdf719062d14b2741848f0db3d1e",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                40,
+                57
+              ],
+              "findings": "Filebo 21a–31a: La memoria, la opinión y el razonamiento vuelven reconocible el gozo, y Protarco descarta las vidas aisladas en favor de la vida mixta. Límite, ilimitado, mezcla y causa ordenan los ejemplos de salud, música y estaciones. Placer y dolor admiten más y menos; el intelecto se vincula a la causa y al alma del cosmos, con Zeus como figura del argumento."
+            },
+            {
+              "start": 83201,
+              "end": 112130,
+              "sha256": "5a90bbe68e4270b0032f1a46329a1c9ee1a4f3cd88fdcf17b93141ea0baaa962",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                58,
+                76
+              ],
+              "findings": "Filebo 31a–40b: La disolución y la restauración de la armonía explican dolor y placer corporales. El estado neutro, la anticipación y el deseo sitúan sensación, memoria y reminiscencia en papeles distintos. La escena del objeto lejano y las figuras del escribano y el pintor del alma explican la formación de opiniones y placeres anticipados que pueden ser falsos."
+            },
+            {
+              "start": 112130,
+              "end": 149214,
+              "sha256": "d88d47b863cf746379bb63b8fd91c0c1c37d8e9e817ab1cdf332e3ab2b845371",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                77,
+                100
+              ],
+              "findings": "Filebo 40b–54e: Otra falsedad procede del error al comparar magnitudes de placer y dolor. Se distingue el estado neutro de la remisión y se clasifican mezclas del cuerpo, del alma y de ambos. Tragedia, comedia, envidia, lo ridículo y el precepto délfico ilustran la mezcla afectiva. Los placeres puros siguen a ciertas figuras, sonidos, olores y saberes. La génesis se distingue de la existencia y del bien como fin."
+            },
+            {
+              "start": 149214,
+              "end": 187956,
+              "sha256": "386a40235522f162ae254046418a05cc880ef6e2ca592338600bd18df0bde722",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                101,
+                124
+              ],
+              "findings": "Filebo 54e–67b: Las artes se comparan por exactitud, de las estimativas a la construcción, a la aritmética filosófica y a la dialéctica. La persuasión de Gorgias se evalúa por utilidad, frente a la verdad como criterio dialéctico. La vida admite saberes prácticos y placeres puros, necesarios o vinculados a virtud; la selección culmina en medida y oportunidad, proporción y belleza, intelecto, ciencias y opinión recta, y placeres puros."
+            },
+            {
+              "start": 187956,
+              "end": 226332,
+              "sha256": "dad6e9ead1518f7f769fd8b708e8a6ac00a88a2552e55a8dfd97f74029f53005",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                125,
+                146
+              ],
+              "findings": "Introducción de Lisi al Timeo: explica el relato probable y las limitaciones de objeto, discurso y audiencia; distingue cronología de composición y cronología dramática, con lecturas alternativas de Taylor, Cornford, Owen y Cherniss. Sitúa a Sócrates, Timeo de Lócride, Critias y Hermócrates en el marco dramático y estudia la relación discutida con la República. El esquema diferencia razón, necesidad y su mezcla en el ser humano."
+            },
+            {
+              "start": 226332,
+              "end": 267697,
+              "sha256": "d3084f96607a2d4bc27397fb3fb4d16c6c91f38123c295bfca393f51187d979b",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                147,
+                170
+              ],
+              "findings": "Lisi sigue a Burnet y coteja a Rivaud; distingue el Parisinus graecus 1807 de los códices vieneses y registra la recepción desde Jenócrates, Crantor y Aristóteles a Calcidio, Proclo y Fox Morcillo. Timeo 17a–28a presenta custodios, educación, bienes y parentesco comunes en el modelo político. Critias cuenta la transmisión interna Sais–Solón–familia de Critias, con Neith, Amasis, Apaturias y los cataclismos; la victoria y el hundimiento aparecen dentro del relato, sin fecha histórica."
+            },
+            {
+              "start": 267697,
+              "end": 306445,
+              "sha256": "d5d4f2f6456b7da66371423ca2143da7583ebf9dba6514cadb5916d98c9204df",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                171,
+                189
+              ],
+              "findings": "Timeo 28a–42c: Del ser estable y el devenir deriva la distinción entre el modelo eterno y la imagen sensible, con el relato probable como forma de exponerla. El demiurgo ensambla el cosmos vivo y su cuerpo esférico mediante proporciones; el alma reúne ser, lo mismo y lo otro, y el tiempo nace con el cosmos como imagen móvil de la eternidad. Aparecen los ciclos astrales, la genealogía divina según la tradición y la asignación narrativa de las almas a los astros."
+            },
+            {
+              "start": 306445,
+              "end": 344476,
+              "sha256": "98f562432f644d7e37cfd7cadf4744e3ccd61e4e7630ea164a9b5ff3515403c0",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                190,
+                208
+              ],
+              "findings": "Timeo 42c–54d: Las divinidades jóvenes ligan el alma al cuerpo; alimentación, sensaciones y educación alteran o restablecen sus revoluciones. Se examinan visión, sueños, reflejos, música y las causas auxiliares. La inteligencia ordena la necesidad. Se distinguen ser, devenir y receptáculo (chóra), ilustrado por el oro y el molde, y se introducen dos triángulos para la composición de los elementos."
+            },
+            {
+              "start": 344476,
+              "end": 380110,
+              "sha256": "bc6e9fbdfeb178be16eb69e39295b94c166fff271f1f7dc8b087c121a9b96fb6",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                209,
+                226
+              ],
+              "findings": "Timeo 54d–67a: Los sólidos se asignan a cuatro elementos; la quinta composición se aplica al universo. Se describen transmutaciones entre fuego, aire y agua, el régimen distinto de la tierra, el desequilibrio como causa de movimiento y las variedades de los cuatro elementos. La relatividad de arriba, abajo, pesado y liviano y la explicación del tacto, gusto y olfato pertenecen a la física antigua del diálogo."
+            },
+            {
+              "start": 380110,
+              "end": 415925,
+              "sha256": "acebb91066a9625037146ab9f103dd3c2304408e60fe07dd5ac2c9b7a329ae92",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                227,
+                244
+              ],
+              "findings": "Timeo 67a–80e: Audición y colores completan las cualidades sensibles, y se precisan las dos clases de causas. La parte mortal del alma se divide en impulsiva y apetitiva, con el corazón, el pulmón y el hígado como imágenes de su organización. El diálogo presenta anatomía, simiente y plantas, junto a la fisiología antigua de nutrición, respiración y circulación mediante la comparación con la nasa y el acueducto."
+            },
+            {
+              "start": 415925,
+              "end": 448765,
+              "sha256": "543f04462fb45a0dd9d8110a1cc0528a136153f611d2bffc5065ad5bc003c864",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                245,
+                262
+              ],
+              "findings": "Timeo 80e–92c: El crecimiento, la vejez y la muerte se explican con la teoría de los triángulos. La patología antigua atribuye alteraciones al desequilibrio de elementos, tejidos y humores; la conducta se relaciona con cuerpo y educación. La proporción de alma y cuerpo y el parentesco entre las revoluciones celestes y el intelecto preparan la conclusión. Las metamorfosis y jerarquías de sexo y especies forman parte de la cosmología antigua. El diálogo cierra con el universo visible como imagen del inteligible."
+            },
+            {
+              "start": 448765,
+              "end": 472725,
+              "sha256": "edea455e69308f705d7c4600b04f97816debf38ea731fd037306c365c7340bc2",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                263,
+                279
+              ],
+              "findings": "Introducción y Critias 106a–109d: Lisi trata la interrupción del diálogo, las comparaciones de la Atenas primordial y la monarquía atlante con la República, el Político y las Leyes, y las variantes de la transmisión manuscrita. Timeo cede la palabra; Hermócrates anima a Critias, que invoca a Mnemósine. El relato compara pintura y discurso, menciona nueve mil años dentro de su marco narrativo y atribuye a Atenea y Hefesto la organización ática."
+            },
+            {
+              "start": 472725,
+              "end": 504912,
+              "sha256": "8e9cd8eab33d6daeb5e871ab9fc209cc3b38a18d40587f061c08f7a03bb16594",
+              "readAt": "2026-12-05",
+              "method": "Lectura de las páginas del PDF institucional con apoyo de su OCR en Drive y cotejo del facsímil.",
+              "pages": [
+                280,
+                296
+              ],
+              "findings": "Critias 109d–121c: las páginas 280–281 conservan los nombres de Cécrope, Erecteo, Erictonio y Erisictón, las funciones comunes de las guardianas, la propiedad común y los límites del Ática. Siguen la erosión, la Acrópolis y la transmisión de nombres; Poseidón y Clito encabezan la genealogía de diez reyes. Anillos, oricalco, canales, llanura y juramento muestran la organización insular. La obra conservada se interrumpe cuando Zeus va a dirigirse a los dioses."
+            }
+          ]
         }
       },
       {

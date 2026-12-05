@@ -1447,23 +1447,23 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Documento PDF",
     "sourceUrl": null,
-    "percent": 0,
+    "percent": 43,
     "percentInherited": false,
     "creator": "Platón · autor de la obra original",
     "participants": [],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 85,
+      "targetStatements": 145,
+      "targetReferences": 49,
+      "textCoverage": 100,
+      "textBasis": "characters",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
-      "originalUnavailable": true
+      "recordedStatements": 14,
+      "recordedChecks": 8,
+      "originalUnavailable": false
     }
   },
   {
