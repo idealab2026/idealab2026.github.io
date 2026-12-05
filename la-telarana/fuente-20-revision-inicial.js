@@ -179,10 +179,10 @@ window.IDEA_TELARANA_F20_REVIEW = {
           "episodeId": "idealab-f20-source",
           "title": "F20 · Cómo describe Ramírez el contraste de información",
           "publishedAt": "",
-          "timeSec": 7289,
-          "source": "https://www.youtube.com/watch?v=meEH-MaGn24",
+          "timeSec": null,
+          "source": "https://www.youtube.com/watch?v=meEH-MaGn24&t=7289s",
           "status": "relato",
-          "text": "En el cierre, Ramírez propone buscar las fuentes y volver al dato concreto. Explica que aplica esa exigencia tanto a mensajes institucionales como a interpretaciones alternativas.",
+          "text": "En el cierre, Ramírez propone buscar las fuentes y volver al dato concreto. Explica que aplica esa exigencia tanto a mensajes institucionales como a interpretaciones alternativas. Pasaje de los subtítulos en 02:01:29. Cotejo de audio pendiente.",
           "audioVerified": false,
           "minuteVerified": false
         }
