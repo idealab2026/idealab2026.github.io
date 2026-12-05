@@ -160,8 +160,7 @@ function bookEvidenceGraphics(slug,evidence){
   ).map(page=>({
     path:page.image,title:page.title,label:page.label,
     alt:page.title+' · Esto no existe, de Juan Soto Ivars',
-    filename:page.id==='principales'?'esto-no-existe-datos.png':'esto-no-existe-'+page.id+'.png',
-    evidence:true
+    filename:page.id==='principales'?'esto-no-existe-datos.png':'esto-no-existe-'+page.id+'.png'
   }));
 }
 function bookGraphics(b){
@@ -315,7 +314,7 @@ function renderBookInfographic(b,page=0,items=bookGraphics(b)){
   $('book-graphic-catalogue').classList.toggle('hidden',!multiple);
   $('book-graphic-total').textContent=multiple?items.length+' infografías':'';
   position.textContent=multiple?formatGraphicPosition(page,items.length):'';
-  $('book-evidence').classList.toggle('hidden',!active?.evidence);
+  caption.classList.toggle('hidden',!!active&&!active.credit);
 
   const select=next=>{
     const section=$('book-visuals');
@@ -346,13 +345,7 @@ function renderBookInfographic(b,page=0,items=bookGraphics(b)){
     wrap.querySelector('button').focus({preventScroll:true});
   });
   wrap.replaceChildren(open);
-  if(active.evidence){
-    const sources=el('a','','Cifras, casos y fuentes ↓');
-    sources.href='#book-evidence';
-    caption.replaceChildren(sources);
-  }else{
-    caption.textContent=active.credit+' Haz clic para ampliar.';
-  }
+  caption.textContent=active.credit?active.credit+' Haz clic para ampliar.':'';
   download.textContent='↓ Descargar PNG';
   download.onclick=()=>downloadGraphic(active.path,active.filename);
 }
