@@ -136,8 +136,14 @@ for(const [id,item] of Object.entries(media)){
  const abrahamAccords=credit.origin==="https://trumpwhitehouse.archives.gov"&&
   credit.pathname==="/wp-content/uploads/2020/09/ABRAHAM-ACCORDS-DECLARATION.pdf"&&credit.hash==="#page=1"&&
   item.image==="./entity-media/archivo-acuerdos-abraham-2020.webp";
- const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||openCollection||boe||boeExtract||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
+ const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft)\/page\/([1-9][0-9]*)\/mode\/1up$/);
+ const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio)-/.test(item.image)&&
+  item.image.endsWith(`-${archivePage[2]}.webp`)&&item.provider.includes("Internet Archive");
+ const tacitus=credit.origin==="https://www.loc.gov"&&credit.pathname==="/resource/gdcebookspublic.2019452794/"&&
+  credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
+  item.license==="CC BY 3.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ assert(commons||museum||openCollection||boe||boeExtract||borme||rijks||article||eu||federal||loc||historical||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
