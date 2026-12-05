@@ -15,7 +15,7 @@ window.IDEA_TELARANA_F34_REVIEW = {
     "transcriptAudioMatched": false,
     "verifiedMinuteReferences": 0,
     "speakerDiarizationVerified": false,
-    "reviewStage": "segunda_revision_entidades_curia_y_boston_con_contrastes_primarios",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "reviewDate": "2026-11-13",
     "crossSourceRefs": [
       70,
@@ -26,7 +26,69 @@ window.IDEA_TELARANA_F34_REVIEW = {
     "provisionalOralIdentifications": [
       "f34-geoghan"
     ],
-    "nextEditorialPass": "Cotejar audio de nombres propios y revisar otros bloques del TXT antes de considerar cerrada F34"
+    "nextEditorialPass": "Cotejar audio de nombres propios y revisar otros bloques del TXT antes de considerar cerrada F34",
+    "canonicalDriveReview": {
+      "sha256": "9e4dcdb3945f7e8ddd7fc06b417290c8ef71fc628e3e725e923c91bc13ed7e7e",
+      "unit": "characters",
+      "totalUnits": 135278,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13500,
+          "sha256": "f3ef5e53de55e6c2f572be4accbdca26d8eb304828376c2bbf4741929f950c3b"
+        },
+        {
+          "start": 13500,
+          "end": 27000,
+          "sha256": "24ba1e307b5ac3d3d0430088dd66c9e02422ec62bfb262041b81e782919189cf"
+        },
+        {
+          "start": 27000,
+          "end": 40500,
+          "sha256": "72acee27a0f3222f1abb7c59923760f3579ea912252cb87877f11db93e0e4825"
+        },
+        {
+          "start": 40500,
+          "end": 54000,
+          "sha256": "d54a4ea4aac136a347b1fda5739682909f69acd353a4f712b8c8b627a380b197"
+        },
+        {
+          "start": 54000,
+          "end": 67500,
+          "sha256": "bc10e798abf9473f2b678f72286d1619690d71c4a3a0ac8909daa5e2ccd67f18"
+        },
+        {
+          "start": 67500,
+          "end": 81000,
+          "sha256": "959a7430cb4aab22d5d5904787ae72e48d1eaa0141ec0ccf7dd1e3b3d37a73d9"
+        },
+        {
+          "start": 81000,
+          "end": 94500,
+          "sha256": "561a3485b576e3527414173ff34c9ac19cab875875bd9fef830be1956623913f"
+        },
+        {
+          "start": 94500,
+          "end": 108000,
+          "sha256": "4a92ccdc7af8f6e837ff8efa07f8323be4407eb0d22db698027f6c35b2eb7d03"
+        },
+        {
+          "start": 108000,
+          "end": 121500,
+          "sha256": "1c8ff7a13fe2d22b114632ae765463557e74abdd27001a9008421884fa5b2f4b"
+        },
+        {
+          "start": 121500,
+          "end": 135000,
+          "sha256": "465e22078134d543d185906e740ef7cd98e81fdf3c5659b5c8cc25405287cb35"
+        },
+        {
+          "start": 135000,
+          "end": 135278,
+          "sha256": "e18d7769cbf4df144f04809bf90dd71460a4798b7e0035793541a107729450dc"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -49,6 +111,28 @@ window.IDEA_TELARANA_F34_REVIEW = {
           "source": "https://www.youtube.com/watch?v=j_5Tj0kIj2c",
           "status": "mencion_atribuida_sin_cotejo_audio",
           "text": "Frattini sostiene que las reformas de Francisco fueron insuficientes; denuncia una presunta sustracción de informes de la comisión económica sin documentación primaria verificada; también aborda el caso chileno y los nombramientos de mujeres. Todo procede de TXT automático sin diarización ni minutajes."
+        },
+        {
+          "episodeId": "idealab-f34-frattini-francisco",
+          "title": "F34 · La mayoría requerida en el cónclave",
+          "publishedAt": "2013-02-22",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20130222_normas-nonnullas.html",
+          "status": "verificacion-externa",
+          "text": "El invitado plantea que tras un quinto día bastaría la mayoría simple. La norma 75 de Normas nonnullas mantiene el mínimo de dos tercios de los cardenales presentes y votantes incluso en la fase final, cuando solo pueden ser elegidos los dos candidatos más votados en el escrutinio precedente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f34-frattini-francisco",
+          "title": "F34 · Elección de León XIV",
+          "publishedAt": "2025-05-08",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/leo-xiv/es/biography/documents/biografia_leone-xiv.html",
+          "status": "verificacion-externa",
+          "text": "La entrevista recoge pronósticos para la sucesión de Francisco. El cónclave comenzó el 7 de mayo de 2025 y eligió el 8 de mayo al cardenal Robert Francis Prevost, que tomó el nombre de León XIV.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -95,6 +179,28 @@ window.IDEA_TELARANA_F34_REVIEW = {
           "source": "https://www.youtube.com/watch?v=j_5Tj0kIj2c",
           "status": "mencion_atribuida_sin_cotejo_audio",
           "text": "Frattini describe un pontificado austero pero sostiene que las reformas de Curia y finanzas fueron insuficientes. Es una evaluación discutible; hay actos reformadores oficialmente publicados."
+        },
+        {
+          "episodeId": "idealab-f34-frattini-francisco",
+          "title": "F34 · La nota 351 de Amoris laetitia",
+          "publishedAt": "2016-03-19",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html",
+          "status": "verificacion-externa",
+          "text": "En la entrevista se identifica como nota 157 un pasaje sobre la ayuda sacramental. La referencia oficial es el párrafo 305 y la nota 351 de Amoris laetitia, que contempla la ayuda de los sacramentos en determinados casos y en el marco de un discernimiento pastoral.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f34-frattini-francisco",
+          "title": "F34 · Bautismo de hijos de parejas del mismo sexo",
+          "publishedAt": "2023-10-31",
+          "timeSec": null,
+          "source": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_20231031-documento-mons-negri.pdf#page=3",
+          "status": "verificacion-externa",
+          "text": "Ante la afirmación de una prohibición general, la cuarta respuesta del Dicasterio para la Doctrina de la Fe a José Negri aplica el criterio de que exista una esperanza fundada de que el menor será educado en la religión católica.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -118,6 +224,17 @@ window.IDEA_TELARANA_F34_REVIEW = {
           "source": "https://www.youtube.com/watch?v=j_5Tj0kIj2c",
           "status": "mencion_atribuida_sin_cotejo_audio",
           "text": "La fuente considera que las iniciativas de reforma vaticana comenzaron antes de Francisco. La continuidad institucional no invalida las normas de 2013 o 2022 dictadas en el pontificado posterior."
+        },
+        {
+          "episodeId": "idealab-f34-frattini-francisco",
+          "title": "F34 · Lugar del fallecimiento de Benedicto XVI",
+          "publishedAt": "2022-12-31",
+          "timeSec": null,
+          "source": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2022/12/31/0962/02037.html",
+          "status": "verificacion-externa",
+          "text": "El director de la Sala de Prensa de la Santa Sede comunicó que Benedicto XVI falleció el 31 de diciembre de 2022 en el monasterio Mater Ecclesiae del Vaticano. En el episodio se sitúa su muerte en una clínica.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
