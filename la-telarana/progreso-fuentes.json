@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "scope": "Registro interno de 74 entradas, 71 fuentes distintas y tres duplicaciones de referencias. Cinco aportaciones manuales F70–F74 (Eric Frattini) tienen transcripciones completas en Google Docs con marcas temporales, leídas de vuelta, pero sin cotejo audiovisual. La web no publica esta tabla ni el texto completo de los documentos.",
   "total": 74,
   "counts": {
@@ -1301,13 +1301,13 @@
       "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
       "captionsSource": "HappyScribe, reconocimiento automático de voz con marcas de tiempo",
       "transcriptAudioMatched": false,
-      "sourceNodesDocumented": 21,
-      "sourceRelationsDocumented": 21,
+      "sourceNodesDocumented": 26,
+      "sourceRelationsDocumented": 26,
       "biographiesContextualized": 3,
       "imagesViaWikipediaCandidate": 3,
       "imagesRuntimeVerified": 0,
-      "sourceTimelineVerifiedEventsCommitted": 8,
-      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.",
+      "sourceTimelineVerifiedEventsCommitted": 12,
+      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.",
       "transcriptDocUrl": null,
       "transcriptIndexDocUrl": null,
       "transcriptTextFromUserImported": true,
@@ -1323,7 +1323,7 @@
       "timecodedTranscriptReadbackVerified": true,
       "timecodedTranscriptCharactersReadBack": 411445,
       "timecodedTranscriptNewEditorialAnnotations": 13,
-      "documentaryChecks": 18,
+      "documentaryChecks": 26,
       "sequentialReview": {
         "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
         "reviewedIntervals": [
@@ -1344,12 +1344,18 @@
             "endSec": 3607,
             "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
             "scope": "actividad sindical, excedencia, GAL, financiación y comienzo de hipótesis sobre Carrero Blanco; texto automático sin cotejo audio"
+          },
+          {
+            "startSec": 3607,
+            "endSec": 4818,
+            "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+            "scope": "Carrero, CIA, archivos incautados, supuesta contratación por inteligencia, CNI y operaciones internacionales; transcripción automática sin cotejo audio"
           }
         ],
         "durationSec": 18204,
-        "reviewedSeconds": 3603,
-        "coveragePercent": 19.792353328938695,
-        "nextStartSec": 3607,
+        "reviewedSeconds": 4814,
+        "coveragePercent": 26.444737420347174,
+        "nextStartSec": 4818,
         "audioVerified": false,
         "checks": [
           {
@@ -1441,11 +1447,52 @@
             "statement": "La STC 68/2001 documenta la condena de José Barrionuevo por malversación y detención ilegal en la causa Marey; no prueba participación de Villarejo.",
             "status": "verificado_documento_institucional",
             "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6813"
+          },
+          {
+            "statement": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/"
+          },
+          {
+            "statement": "La ley define funciones y sujeción al ordenamiento jurídico del CNI; no proporciona porcentajes de personal operativo ni confirma la contratación privada alegada.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+          },
+          {
+            "statement": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml"
+          },
+          {
+            "statement": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm"
+          },
+          {
+            "statement": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters"
+          },
+          {
+            "statement": "El telegrama de 22/12/1973 confirma reunión de Kissinger con Carrero el 19/12 y salida de Madrid ese día. No acredita que se adelantara deliberadamente el viaje ni complicidad en el atentado. Se reutiliza hito F01.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195"
+          },
+          {
+            "statement": "El memorando FRUS 197, sin fecha, pide actualizar el estudio de política hacia España por la muerte de Carrero y la política española sobre bases durante la guerra de octubre de 1973. No acredita uso clandestino concreto ni nexo causal con el atentado.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d197"
+          },
+          {
+            "statement": "El epílogo del inspector general fecha la firma del informe sobre CIA-Contra-cocaína el 17/12/1997.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://oig.justice.gov/sites/default/files/archive/special/9712/epilogue.htm"
           }
         ],
         "crossSourceTimelineReferences": [
           "study-f01-huelga-policia-villarejo-1980",
-          "study-v1-carrero-1973"
+          "study-v1-carrero-1973",
+          "study-f01-kissinger-visita-informe-1973"
         ],
         "timelineEventIds": [
           "study-twp253-boe-ingreso-1972",
@@ -1455,9 +1502,13 @@
           "study-twp253-ley55-1978",
           "study-twp253-rtve-1981",
           "study-twp253-marey-sentencia-1998",
-          "study-twp253-frus-memo-1973"
+          "study-twp253-frus-memo-1973",
+          "study-twp253-cia-1947",
+          "study-twp253-cni-filtraciones-2023",
+          "study-twp253-oig-contra",
+          "study-twp253-atf-fast-furious"
         ],
-        "updatedAt": "2026-12-04"
+        "updatedAt": "2026-12-05"
       }
     },
     {
@@ -7643,8 +7694,8 @@
         "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
         "fullTranscriptAccessibleExternally": true,
         "docTranscriptHasFullText": true,
-        "sourceNodesContextualized": 21,
-        "sourceRelationsContextualized": 21,
+        "sourceNodesContextualized": 26,
+        "sourceRelationsContextualized": 26,
         "sourceBiographiesPrepared": 3,
         "directImageCountVerified": 0,
         "imageWikipediaLookupCandidates": 3,
@@ -7665,12 +7716,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 21,
-            "relations": 21,
+            "entities": 26,
+            "relations": 26,
             "biographies": 3,
             "statements": 13,
-            "independentChecks": 18,
-            "verifiedTimelineEvents": 8,
+            "independentChecks": 26,
+            "verifiedTimelineEvents": 12,
             "captionSegments": 6975,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -7685,7 +7736,7 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Continuar desde 01:00:07; contrastar hipótesis sobre Carrero Blanco mediante archivos históricos sin crear aristas causales no acreditadas."
+          "nextAction": "Continuar desde 01:20:18; contrastar normativa de blanqueo y contexto institucional sin convertir alegaciones personales en hechos."
         },
         "sequentialReview": {
           "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
@@ -7707,12 +7758,18 @@
               "endSec": 3607,
               "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
               "scope": "actividad sindical, excedencia, GAL, financiación y comienzo de hipótesis sobre Carrero Blanco; texto automático sin cotejo audio"
+            },
+            {
+              "startSec": 3607,
+              "endSec": 4818,
+              "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+              "scope": "Carrero, CIA, archivos incautados, supuesta contratación por inteligencia, CNI y operaciones internacionales; transcripción automática sin cotejo audio"
             }
           ],
           "durationSec": 18204,
-          "reviewedSeconds": 3603,
-          "coveragePercent": 19.792353328938695,
-          "nextStartSec": 3607,
+          "reviewedSeconds": 4814,
+          "coveragePercent": 26.444737420347174,
+          "nextStartSec": 4818,
           "audioVerified": false,
           "checks": [
             {
@@ -7804,11 +7861,52 @@
               "statement": "La STC 68/2001 documenta la condena de José Barrionuevo por malversación y detención ilegal en la causa Marey; no prueba participación de Villarejo.",
               "status": "verificado_documento_institucional",
               "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6813"
+            },
+            {
+              "statement": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/"
+            },
+            {
+              "statement": "La ley define funciones y sujeción al ordenamiento jurídico del CNI; no proporciona porcentajes de personal operativo ni confirma la contratación privada alegada.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+            },
+            {
+              "statement": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml"
+            },
+            {
+              "statement": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm"
+            },
+            {
+              "statement": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters"
+            },
+            {
+              "statement": "El telegrama de 22/12/1973 confirma reunión de Kissinger con Carrero el 19/12 y salida de Madrid ese día. No acredita que se adelantara deliberadamente el viaje ni complicidad en el atentado. Se reutiliza hito F01.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195"
+            },
+            {
+              "statement": "El memorando FRUS 197, sin fecha, pide actualizar el estudio de política hacia España por la muerte de Carrero y la política española sobre bases durante la guerra de octubre de 1973. No acredita uso clandestino concreto ni nexo causal con el atentado.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d197"
+            },
+            {
+              "statement": "El epílogo del inspector general fecha la firma del informe sobre CIA-Contra-cocaína el 17/12/1997.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://oig.justice.gov/sites/default/files/archive/special/9712/epilogue.htm"
             }
           ],
           "crossSourceTimelineReferences": [
             "study-f01-huelga-policia-villarejo-1980",
-            "study-v1-carrero-1973"
+            "study-v1-carrero-1973",
+            "study-f01-kissinger-visita-informe-1973"
           ],
           "timelineEventIds": [
             "study-twp253-boe-ingreso-1972",
@@ -7818,9 +7916,13 @@
             "study-twp253-ley55-1978",
             "study-twp253-rtve-1981",
             "study-twp253-marey-sentencia-1998",
-            "study-twp253-frus-memo-1973"
+            "study-twp253-frus-memo-1973",
+            "study-twp253-cia-1947",
+            "study-twp253-cni-filtraciones-2023",
+            "study-twp253-oig-contra",
+            "study-twp253-atf-fast-furious"
           ],
-          "updatedAt": "2026-12-04"
+          "updatedAt": "2026-12-05"
         }
       },
       {
