@@ -6,14 +6,129 @@ window.IDEA_TELARANA_F28_REVIEW = {
     "sourceOrder": 28,
     "url": "https://www.youtube.com/watch?v=fzHC3z8S3oM",
     "editorialUrl": "https://www.inversionracional.com/lorenzo-ramirez-abril-2026/",
-    "reviewStage": "transcripcion_cronometrada_recuperada_revision_editorial_en_curso",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "transcriptAvailable": true,
     "audioVerified": false,
     "verifiedMinuteReferences": 0,
     "methodologicalNote": "Se ha recuperado un TXT de subtítulos con marcas de tiempo en el Drive institucional privado (4491 segmentos hasta 02:21:26). Los subtítulos no están cotejados con el audio y su recepción no convierte afirmaciones de la entrevista en hechos probados. Permanecen vigentes las cautelas de procedencia y las verificaciones externas ya documentadas.",
     "transcriptSegments": 4491,
     "transcriptLastTimestamp": "02:21:26",
-    "fullTranscriptPreservedInDrive": true
+    "fullTranscriptPreservedInDrive": true,
+    "canonicalDriveReview": {
+      "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+      "unit": "caption_segments",
+      "totalUnits": 4491,
+      "batches": [
+        {
+          "start": 0,
+          "end": 450,
+          "sha256": "a1e1501ef9c7eaccd06285bdb59b262663ee2a0cb6a54f4a5d75f5e1902e1e0b"
+        },
+        {
+          "start": 450,
+          "end": 900,
+          "sha256": "06fa714e75a5f503600ecdcbf8826e7edc87a227099cba48961be0773f3cecc7"
+        },
+        {
+          "start": 900,
+          "end": 1350,
+          "sha256": "0a7fe0ccb6c3d5ae52cdd368b288ecc7bf2f683b49b8360dc647d2afeb15ff16"
+        },
+        {
+          "start": 1350,
+          "end": 1800,
+          "sha256": "6bd0c1016b072ffb1d294bfdedd1b9f06031e2bba7b55aa88d08e9691257e2c3"
+        },
+        {
+          "start": 1800,
+          "end": 2250,
+          "sha256": "5e086d0baa75db9c4cf61604d58ad15ebbdd1bb143c643fe51f1ae442106fd50"
+        },
+        {
+          "start": 2250,
+          "end": 2700,
+          "sha256": "8e1b40795428f1db682b2522525980598d467cf8c6a2c14f27795fae0fe0fc0f"
+        },
+        {
+          "start": 2700,
+          "end": 3150,
+          "sha256": "f262ef7224483df2a7d4ae64ada0d9d73f5695f3069e8a3b95a45737f697c94f"
+        },
+        {
+          "start": 3150,
+          "end": 3600,
+          "sha256": "c6633be16d41dd05efa3459bef54ba2c86b0597fd6203ba9c2dc88b27429c2de"
+        },
+        {
+          "start": 3600,
+          "end": 4050,
+          "sha256": "3d2ab3a016958710da41ebe4ca43a8ee4a0cafdb7ba6f9c7bae0c35e3eeaa247"
+        },
+        {
+          "start": 4050,
+          "end": 4491,
+          "sha256": "f98454417b42e4c4b8c11aa0dd105d740ae3b122814c65f52ceb40099acba246"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 4491,
+      "reviewedRanges": [
+        [
+          0,
+          450
+        ],
+        [
+          450,
+          900
+        ],
+        [
+          900,
+          1350
+        ],
+        [
+          1350,
+          1800
+        ],
+        [
+          1800,
+          2250
+        ],
+        [
+          2250,
+          2700
+        ],
+        [
+          2700,
+          3150
+        ],
+        [
+          3150,
+          3600
+        ],
+        [
+          3600,
+          4050
+        ],
+        [
+          4050,
+          4491
+        ]
+      ],
+      "reviewedSegments": 4491,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 4491,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -27,7 +142,19 @@ window.IDEA_TELARANA_F28_REVIEW = {
       "topic3d": "global",
       "x": 8600,
       "y": 3600,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f28-trump-poder-revision-inicial",
+          "title": "F28 · Piloto europeo de verificación de edad",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://digital-strategy.ec.europa.eu/en/news/commission-makes-available-age-verification-blueprint",
+          "status": "verificacion-externa",
+          "text": "La Comisión Europea publicó el primer prototipo de verificación de edad el 14 de julio de 2025, como apoyo a la protección de menores prevista en el Reglamento de Servicios Digitales. El anuncio identifica a España entre los participantes iniciales y describe la compatibilidad con la futura cartera europea de identidad digital. Pasaje de los subtítulos en 02:11:58. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f25-lorenzo",
@@ -75,6 +202,17 @@ window.IDEA_TELARANA_F28_REVIEW = {
           "timeSec": 897,
           "status": "interpretacion_atribuida",
           "text": "El programa comenta apoyos empresariales y donaciones a Donald Trump, citando a Elon Musk y George Soros por contraste. La transcripción no constituye un registro oficial de aportaciones políticas."
+        },
+        {
+          "episodeId": "idealab-f28-trump-poder-revision-inicial",
+          "title": "F28 · Alcance de la sentencia sobre los aranceles IEEPA",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf",
+          "status": "verificacion-externa",
+          "text": "El Tribunal Supremo de Estados Unidos resolvió el 20 de febrero de 2026 que la ley IEEPA no autoriza al presidente a imponer aranceles. El fallo se refiere a esa base legal. La cuantía y el destinatario de eventuales devoluciones requieren consultar los expedientes correspondientes. Pasaje de los subtítulos en 01:03:27. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -138,7 +276,19 @@ window.IDEA_TELARANA_F28_REVIEW = {
       "topic3d": "global",
       "x": 9040,
       "y": 3790,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f28-trump-poder-revision-inicial",
+          "title": "F28 · Norma federal sobre stablecoins de pago",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+          "status": "verificacion-externa",
+          "text": "La GENIUS Act, aprobada el 18 de julio de 2025, regula las stablecoins de pago y sus emisores autorizados. La ley define una categoría de activo digital y fija requisitos de reservas. La comparación con una moneda digital de banco central es una interpretación del invitado. Pasaje de los subtítulos en 01:11:20. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f28-protect-ohio-values",
