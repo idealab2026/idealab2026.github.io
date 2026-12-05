@@ -55,6 +55,11 @@ for(const [id,item] of Object.entries(media)){
  const credit=new URL(item.source);
  const commons=credit.origin==="https://commons.wikimedia.org"&&credit.pathname.startsWith("/wiki/File:");
  const museum=credit.origin==="https://clevelandart.org"&&/^\/art\/[a-z0-9.]+$/.test(credit.pathname)&&item.image.startsWith("./");
+ const metId=credit.pathname.match(/^\/art\/collection\/search\/([0-9]+)$/)?.[1];
+ const met=credit.origin==="https://www.metmuseum.org"&&metId&&item.image.startsWith("./entity-media/met-")&&item.image.endsWith("-"+metId+".webp");
+ const ngaId=credit.pathname.match(/^\/artworks\/([0-9]+)-[a-z0-9-]+$/)?.[1];
+ const nga=credit.origin==="https://www.nga.gov"&&ngaId&&item.image.startsWith("./entity-media/nga-")&&item.image.endsWith("-"+ngaId+".webp");
+ const openCollection=(met||nga)&&item.license==="CC0 1.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const boeId=credit.searchParams.get("id")||"";
  const boe=credit.origin==="https://www.boe.es"&&credit.pathname==="/buscar/doc.php"&&
   /^BOE-[ATB]-[0-9]{4}-[0-9]+$/.test(boeId)&&
@@ -109,7 +114,7 @@ for(const [id,item] of Object.entries(media)){
  const treaty=credit.origin==="https://liberatedafricans.org"&&credit.pathname==="/databases/source_details_AL.php"&&
   credit.searchParams.get("ObjectID")==="23"&&item.image==="./entity-media/archivo-tratado-hispanobritanico-1817.webp";
  const historical=(historicalPlate||lucian||misson||upham||treaty)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||boe||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
