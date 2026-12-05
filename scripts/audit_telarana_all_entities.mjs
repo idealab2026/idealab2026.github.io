@@ -98,6 +98,9 @@ for(const [id,item] of Object.entries(media)){
   /^10\.1371\/journal\.pone\.[0-9]+$/.test(articleId)&&item.image.startsWith("./entity-media/plos-");
  const mdpi=credit.origin==="https://www.mdpi.com"&&/^\/[0-9]{4}-[0-9X]{4}\/[0-9]+\/[0-9]+\/[0-9]+$/.test(credit.pathname)&&
   /^\.\/entity-media\/(heritage|entropy|information)-/.test(item.image);
+ const retractedSar=credit.origin==="https://www.mdpi.com"&&credit.pathname==="/2072-4292/14/20/5231"&&
+  item.image==="./entity-media/remotesensing-biondi-malanga-05231-f4.webp"&&
+  item.author==="Filippo Biondi y Corrado Malanga"&&item.caption?.includes("retractó en 2026");
  const nature=credit.origin==="https://www.nature.com"&&/^\/articles\/s[0-9-]+[a-z0-9]\/figures\/[0-9]+$/.test(credit.pathname)&&
   /^\.\/entity-media\/(scientific-reports|nature)-/.test(item.image);
  const springerFigure=credit.pathname.match(/^\/article\/10\.1007\/(s[0-9-]+)\/figures\/([1-9][0-9]*)$/);
@@ -110,7 +113,7 @@ for(const [id,item] of Object.entries(media)){
   /^\.\/entity-media\/frontiers-[a-z0-9-]+\.webp$/.test(item.image);
  const textileMicrograph=credit.origin==="https://doi.org"&&credit.pathname==="/10.1051/shsconf/20151500010"&&
   item.image==="./entity-media/shsconf-shamir-00010-f2.webp"&&item.author==="Orit Shamir";
- const article=(plos||mdpi||nature||springer||whiteSands||frontiers||textileMicrograph)&&
+ const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -163,8 +166,8 @@ for(const [id,item] of Object.entries(media)){
  const abrahamAccords=credit.origin==="https://trumpwhitehouse.archives.gov"&&
   credit.pathname==="/wp-content/uploads/2020/09/ABRAHAM-ACCORDS-DECLARATION.pdf"&&credit.hash==="#page=1"&&
   item.image==="./entity-media/archivo-acuerdos-abraham-2020.webp";
- const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft)\/page\/([1-9][0-9]*)\/mode\/1up$/);
- const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio)-/.test(item.image)&&
+ const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft|chronicaminorasa09momm)\/page\/([1-9][0-9]*)\/mode\/1up$/);
+ const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio|mommsen)-/.test(item.image)&&
   item.image.endsWith(`-${archivePage[2]}.webp`)&&item.provider.includes("Internet Archive");
  const tacitus=credit.origin==="https://www.loc.gov"&&credit.pathname==="/resource/gdcebookspublic.2019452794/"&&
   credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
