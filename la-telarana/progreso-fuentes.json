@@ -5488,12 +5488,112 @@
       "verifiedIndependentChecks": 4,
       "sourceTimelineVerifiedEventsCommitted": 2,
       "sourcePrimaryModule": "la-telarana/fuente-27-revision-inicial.js",
-      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 243186 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.",
+      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 243186 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.\n05/12/2026. Texto de Drive completo, 4073/4073 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados. Se conserva el análisis anterior.",
       "previousEditorialNotesWithoutTimestamp": "Revisión inicial basada en descripción oficial de YouTube y documentos primarios independientes. NO se han obtenido la transcripción ni los minutajes del audio. No se han atribuido citas ni delitos; las menciones del índice no prueban vínculos causales.",
       "timecodedTranscriptStoredInDrive": true,
       "timecodedTranscriptCharactersReadBack": 243186,
       "timecodedTranscriptReadbackVerified": true,
-      "timecodedNotesStarted": 2
+      "timecodedNotesStarted": 2,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+        "unit": "caption_segments",
+        "totalUnits": 4073,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 800,
+            "sha256": "898cde2f01dbefaf4dd5972c129fb4f04102392ab47e043874ad8c33ba4bc096",
+            "readAt": "2026-12-05",
+            "startSec": 0,
+            "endSec": 1571,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Apertura, experiencias que atribuye a la autocensura mediática, criterios de lectura crítica y distinción personal entre globalización y globalismo. Formula hipótesis sobre instituciones internacionales, clima y respuesta sanitaria y vincula la concentración tecnológica a su idea del poder. Se preserva el alcance documental previo de Bilderberg y las alusiones editoriales. Se cotejan la cronología del Council on Foreign Relations y la evaluación científica del calentamiento. En el caso Lagarde, el contraste del expediente judicial informa de la calificación exacta y la fecha ya cotejada en F23. Las declaraciones sobre orígenes, intereses y control de empresas quedan atribuidas."
+          },
+          {
+            "start": 800,
+            "end": 1600,
+            "sha256": "73f5398b4749f1110aaace093e3c9f889b31145b01e78a8b181cac781abf5856",
+            "readAt": "2026-12-05",
+            "startSec": 1568,
+            "endSec": 3158,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Alegaciones sobre plataformas tecnológicas, inteligencia, Davos y empresarios, y opiniones sobre China, política monetaria y dólar. Se anotan la estructura jurídica de Vanguard y el mandato específico de la Fed de Nueva York en 2020. Se conserva el contraste previo de la asesoría de BlackRock a Ucrania. Las atribuciones sobre el origen de Facebook y la influencia individual en las reuniones se mantienen como afirmaciones de la conversación."
+          },
+          {
+            "start": 1600,
+            "end": 2400,
+            "sha256": "1d5e517869ded45c32e67ab2a48b828ff02ad0554c4c6f82a563c040e36c7369",
+            "readAt": "2026-12-05",
+            "startSec": 3156,
+            "endSec": 4765,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Discusión sobre Bilderberg, FMI, corporaciones, energía, China, el dólar y la creación monetaria. El pasaje sitúa el fin de la convertibilidad del dólar en 1970 y formula predicciones sobre bitcoin y monedas digitales. Se anota la fecha documentada, la aprobación regulatoria de productos bursátiles y el alcance del diseño del euro digital. Las hipótesis sobre intenciones de los gobiernos, coordinación empresarial y decisiones bélicas se conservan atribuidas a la conversación."
+          },
+          {
+            "start": 2400,
+            "end": 3200,
+            "sha256": "d48280c9079077e3284c517defa2ff781dee92c4cf8a9fb93b7ba914a0d4eaaa",
+            "readAt": "2026-12-05",
+            "startSec": 4762,
+            "endSec": 6323,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Interpretaciones sobre los bancos españoles, relaciones corporativas, Nord Stream, energía y Eurasia. Los pasajes sobre fortunas privadas y salud y sobre servicios de inteligencia quedan como alegaciones u opiniones atribuidas, sin extraer relaciones como hechos. Se distingue el alcance del estudio de RAND de los efectos de una decisión política, y la inmovilización de reservas del uso de ingresos extraordinarios."
+          },
+          {
+            "start": 3200,
+            "end": 4073,
+            "sha256": "6a6572b91c3e23497480a23637fa6b10555b64c5792544eb11ebf3506fa8531f",
+            "readAt": "2026-12-05",
+            "startSec": 6321,
+            "endSec": 8077,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Cierre sobre rutas comerciales, África y Asia, abastecimiento de gas peninsular y el accionariado de Medgaz. Las recomendaciones bibliográficas y valoraciones sobre política monetaria, empresas y periodismo son opiniones atribuidas. El anuncio de un libro sobre el 11-M se contextualiza con la resolución judicial, sin incorporar hipótesis sobre autoría como hechos."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 4073,
+        "reviewedRanges": [
+          [
+            0,
+            800
+          ],
+          [
+            800,
+            1600
+          ],
+          [
+            1600,
+            2400
+          ],
+          [
+            2400,
+            3200
+          ],
+          [
+            3200,
+            4073
+          ]
+        ],
+        "reviewedSegments": 4073,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 4073,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 28,
@@ -17474,7 +17574,7 @@
           "inReview": true,
           "imageAtGraphNode": "pendiente_verificacion",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "externalDocumentsVerified": 4,
           "audioVerified": false,
           "verifiedMinuteReferences": 0,
@@ -17490,7 +17590,8 @@
           "timecodedTranscriptCharactersReadBack": 243186,
           "timecodedTranscriptReadbackVerified": true,
           "legacyDocTranscriptContentImported": false,
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a"
         },
         "analysisCoverage": {
           "percent": 45,
@@ -17502,8 +17603,8 @@
             "entities": 8,
             "relations": 8,
             "biographies": 0,
-            "statements": 2,
-            "independentChecks": 4,
+            "statements": 14,
+            "independentChecks": 16,
             "verifiedTimelineEvents": 2,
             "captionSegments": 4073,
             "expectedEntities": 12,
@@ -17519,7 +17620,107 @@
             "cronologia": 2.5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 4073/4073 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 4073,
+            "reviewedRanges": [
+              [
+                0,
+                800
+              ],
+              [
+                800,
+                1600
+              ],
+              [
+                1600,
+                2400
+              ],
+              [
+                2400,
+                3200
+              ],
+              [
+                3200,
+                4073
+              ]
+            ],
+            "reviewedSegments": 4073,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 4073,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+          "unit": "caption_segments",
+          "totalUnits": 4073,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 800,
+              "sha256": "898cde2f01dbefaf4dd5972c129fb4f04102392ab47e043874ad8c33ba4bc096",
+              "readAt": "2026-12-05",
+              "startSec": 0,
+              "endSec": 1571,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Apertura, experiencias que atribuye a la autocensura mediática, criterios de lectura crítica y distinción personal entre globalización y globalismo. Formula hipótesis sobre instituciones internacionales, clima y respuesta sanitaria y vincula la concentración tecnológica a su idea del poder. Se preserva el alcance documental previo de Bilderberg y las alusiones editoriales. Se cotejan la cronología del Council on Foreign Relations y la evaluación científica del calentamiento. En el caso Lagarde, el contraste del expediente judicial informa de la calificación exacta y la fecha ya cotejada en F23. Las declaraciones sobre orígenes, intereses y control de empresas quedan atribuidas."
+            },
+            {
+              "start": 800,
+              "end": 1600,
+              "sha256": "73f5398b4749f1110aaace093e3c9f889b31145b01e78a8b181cac781abf5856",
+              "readAt": "2026-12-05",
+              "startSec": 1568,
+              "endSec": 3158,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Alegaciones sobre plataformas tecnológicas, inteligencia, Davos y empresarios, y opiniones sobre China, política monetaria y dólar. Se anotan la estructura jurídica de Vanguard y el mandato específico de la Fed de Nueva York en 2020. Se conserva el contraste previo de la asesoría de BlackRock a Ucrania. Las atribuciones sobre el origen de Facebook y la influencia individual en las reuniones se mantienen como afirmaciones de la conversación."
+            },
+            {
+              "start": 1600,
+              "end": 2400,
+              "sha256": "1d5e517869ded45c32e67ab2a48b828ff02ad0554c4c6f82a563c040e36c7369",
+              "readAt": "2026-12-05",
+              "startSec": 3156,
+              "endSec": 4765,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Discusión sobre Bilderberg, FMI, corporaciones, energía, China, el dólar y la creación monetaria. El pasaje sitúa el fin de la convertibilidad del dólar en 1970 y formula predicciones sobre bitcoin y monedas digitales. Se anota la fecha documentada, la aprobación regulatoria de productos bursátiles y el alcance del diseño del euro digital. Las hipótesis sobre intenciones de los gobiernos, coordinación empresarial y decisiones bélicas se conservan atribuidas a la conversación."
+            },
+            {
+              "start": 2400,
+              "end": 3200,
+              "sha256": "d48280c9079077e3284c517defa2ff781dee92c4cf8a9fb93b7ba914a0d4eaaa",
+              "readAt": "2026-12-05",
+              "startSec": 4762,
+              "endSec": 6323,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Interpretaciones sobre los bancos españoles, relaciones corporativas, Nord Stream, energía y Eurasia. Los pasajes sobre fortunas privadas y salud y sobre servicios de inteligencia quedan como alegaciones u opiniones atribuidas, sin extraer relaciones como hechos. Se distingue el alcance del estudio de RAND de los efectos de una decisión política, y la inmovilización de reservas del uso de ingresos extraordinarios."
+            },
+            {
+              "start": 3200,
+              "end": 4073,
+              "sha256": "6a6572b91c3e23497480a23637fa6b10555b64c5792544eb11ebf3506fa8531f",
+              "readAt": "2026-12-05",
+              "startSec": 6321,
+              "endSec": 8077,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Cierre sobre rutas comerciales, África y Asia, abastecimiento de gas peninsular y el accionariado de Medgaz. Las recomendaciones bibliográficas y valoraciones sobre política monetaria, empresas y periodismo son opiniones atribuidas. El anuncio de un libro sobre el 11-M se contextualiza con la resolución judicial, sin incorporar hipótesis sobre autoría como hechos."
+            }
+          ]
         }
       },
       {

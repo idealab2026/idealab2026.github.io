@@ -6,7 +6,7 @@ window.IDEA_TELARANA_F27_REVIEW = {
     "sourceOrder": 27,
     "url": "https://www.youtube.com/watch?v=OLoP_-zSKwQ",
     "publishedAt": "2024-02-06",
-    "reviewStage": "transcripcion_cronometrada_recuperada_revision_editorial_en_curso",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "transcriptAvailable": true,
     "transcriptStoredPrivately": false,
     "audioVerified": false,
@@ -14,7 +14,77 @@ window.IDEA_TELARANA_F27_REVIEW = {
     "methodologicalNote": "Se ha recuperado un TXT de subtítulos con marcas de tiempo en el Drive institucional privado (4073 segmentos hasta 02:14:37). Los subtítulos no están cotejados con el audio y su recepción no convierte afirmaciones de la entrevista en hechos probados. Permanecen vigentes las cautelas de procedencia y las verificaciones externas ya documentadas.",
     "transcriptSegments": 4073,
     "transcriptLastTimestamp": "02:14:37",
-    "fullTranscriptPreservedInDrive": true
+    "fullTranscriptPreservedInDrive": true,
+    "canonicalDriveReview": {
+      "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+      "unit": "caption_segments",
+      "totalUnits": 4073,
+      "batches": [
+        {
+          "start": 0,
+          "end": 800,
+          "sha256": "898cde2f01dbefaf4dd5972c129fb4f04102392ab47e043874ad8c33ba4bc096"
+        },
+        {
+          "start": 800,
+          "end": 1600,
+          "sha256": "73f5398b4749f1110aaace093e3c9f889b31145b01e78a8b181cac781abf5856"
+        },
+        {
+          "start": 1600,
+          "end": 2400,
+          "sha256": "1d5e517869ded45c32e67ab2a48b828ff02ad0554c4c6f82a563c040e36c7369"
+        },
+        {
+          "start": 2400,
+          "end": 3200,
+          "sha256": "d48280c9079077e3284c517defa2ff781dee92c4cf8a9fb93b7ba914a0d4eaaa"
+        },
+        {
+          "start": 3200,
+          "end": 4073,
+          "sha256": "6a6572b91c3e23497480a23637fa6b10555b64c5792544eb11ebf3506fa8531f"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 4073,
+      "reviewedRanges": [
+        [
+          0,
+          800
+        ],
+        [
+          800,
+          1600
+        ],
+        [
+          1600,
+          2400
+        ],
+        [
+          2400,
+          3200
+        ],
+        [
+          3200,
+          4073
+        ]
+      ],
+      "reviewedSegments": 4073,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 4073,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -22,7 +92,7 @@ window.IDEA_TELARANA_F27_REVIEW = {
       "name": "Podcast · Fuente 27 · Organizaciones de poder",
       "kind": "Fuente",
       "subtitle": "Inversión Racional · 06/02/2024",
-      "note": "Fuente 27: transcripción automática con códigos de tiempo recuperada en Drive institucional; falta cotejo del audio y análisis exhaustivo de menciones, identidades y relaciones. Entrevista publicada por Inversión Racional Podcast. La descripción identifica como participantes a Luis Miguel Ortiz y Lorenzo Ramírez, y contiene capítulos sobre poder, BlackRock, Bilderberg, política monetaria y tecnología. No se ha recuperado transcripción completa ni cotejado el audio.",
+      "note": "Fuente 27: transcripción automática con códigos de tiempo recuperada en Drive institucional; falta cotejo del audio y análisis exhaustivo de menciones, identidades y relaciones. Entrevista publicada por Inversión Racional Podcast. La descripción identifica como participantes a Luis Miguel Ortiz y Lorenzo Ramírez, y contiene capítulos sobre poder, BlackRock, Bilderberg, política monetaria y tecnología. El TXT original está revisado íntegramente. El cotejo de audio sigue pendiente.",
       "source": "https://www.youtube.com/watch?v=OLoP_-zSKwQ",
       "topic3d": "global",
       "photo": "",
@@ -37,6 +107,138 @@ window.IDEA_TELARANA_F27_REVIEW = {
           "timeSec": 1388,
           "status": "opinion_atribuida",
           "text": "El programa menciona a Bill Gates, George Soros y Larry Fink en un argumento sobre poder global y construcción social. Agrupar nombres en el discurso no demuestra una organización común ni acuerdos entre ellos."
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Fundación del Council on Foreign Relations",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.cfr.org/celebrating-a-century/timeline/",
+          "status": "verificacion-externa",
+          "text": "El pasaje agrupa la creación de varias organizaciones en los años setenta. La cronología del Council on Foreign Relations sitúa su fundación en 1921. Pasaje de los subtítulos en 00:13:02. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Atribución científica del calentamiento global",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/",
+          "status": "verificacion-externa",
+          "text": "El informe de síntesis del IPCC de 2023 atribuye de forma inequívoca el calentamiento global a las actividades humanas, principalmente a las emisiones de gases de efecto invernadero. El debate del episodio se conserva como posición del entrevistado. Pasaje de los subtítulos en 00:16:23. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Alcance de la sentencia en el caso Tapie",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.courdecassation.fr/files/files/D%C3%A9cisions_CJR/Arret_du_19_decembre_2016.pdf",
+          "status": "verificacion-externa",
+          "text": "La sentencia de 19 de diciembre de 2016 declaró a Christine Lagarde culpable de negligencia por la falta de recurso contra el laudo y acordó dispensarla de pena. La resolución distingue su conducta del desvío de fondos cometido por terceros. Pasaje de los subtítulos en 00:19:45. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Estructura de propiedad de Vanguard",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html",
+          "status": "verificacion-externa",
+          "text": "En este pasaje se presenta a Vanguard y BlackRock como una misma compañía. La documentación corporativa atribuye la propiedad de Vanguard a sus fondos miembros en Estados Unidos, propiedad a su vez de los partícipes. Las participaciones gestionadas en nombre de clientes requieren distinguir el gestor, el fondo y el inversor. Pasaje de los subtítulos en 00:36:35. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Mandato de BlackRock en un programa específico de la Fed de Nueva York",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.newyorkfed.org/markets/secondary-market-corporate-credit-facility",
+          "status": "verificacion-externa",
+          "text": "La Fed de Nueva York documenta la contratación de BlackRock Financial Markets Advisory el 24 de marzo de 2020 para gestionar inversiones de la Secondary Market Corporate Credit Facility. El alcance del encargo corresponde a esa facilidad de crédito corporativo. Pasaje de los subtítulos en 00:40:32. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Suspensión de la convertibilidad del dólar en oro",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://history.state.gov/historicaldocuments/frus1969-76v03/summary",
+          "status": "verificacion-externa",
+          "text": "El pasaje sitúa la decisión en 1970. El registro del Departamento de Estado fecha el anuncio de Nixon el 15 de agosto de 1971, dentro de la Nueva Política Económica estadounidense. Pasaje de los subtítulos en 01:02:30. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Autorización de productos bursátiles sobre bitcoin al contado",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.sec.gov/files/rules/sro/nysearca/2024/34-99306.pdf",
+          "status": "verificacion-externa",
+          "text": "La SEC aprobó el 10 de enero de 2024 los cambios reglamentarios para listar y negociar participaciones de productos sobre bitcoin al contado. El expediente documenta esa autorización. Las opiniones sobre las intenciones del regulador y el efecto inmediato sobre el precio corresponden a los interlocutores. Pasaje de los subtítulos en 01:07:15. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Diseño del euro digital y pagos condicionales",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.ecb.europa.eu/euro/digital_euro/how-it-works/html/index.en.html",
+          "status": "verificacion-externa",
+          "text": "Ante la afirmación general sobre caducidad y destinos obligatorios de las monedas digitales, el diseño del BCE para el euro digital conserva la libertad de uso y permite que el usuario autorice pagos condicionales. La comparación se refiere al proyecto del Eurosistema. Pasaje de los subtítulos en 01:12:00. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Naturaleza del informe RAND sobre Rusia de 2019",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.rand.org/pubs/research_reports/RR3063.html",
+          "status": "verificacion-externa",
+          "text": "Extending Russia evalúa opciones de política estadounidense y sus costes, beneficios y riesgos. La existencia de ese informe permite identificar la lectura invocada en el episodio. Para documentar la adopción de una medida concreta se necesita la decisión pública correspondiente. Pasaje de los subtítulos en 01:25:00. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Inmovilización de activos del Banco Central de Rusia",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/",
+          "status": "verificacion-externa",
+          "text": "En febrero de 2022 la UE prohibió transacciones vinculadas a la gestión de reservas y activos del Banco Central de Rusia. En mayo de 2024 el Consejo modificó el marco aplicable a los ingresos extraordinarios generados por la inmovilización. Cada medida tiene un objeto jurídico distinto. Pasaje de los subtítulos en 01:40:13. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Participación de Naturgy y BlackRock en Medgaz",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.medgaz.com/medgaz-se-compromete-a-estudiar-la-adaptacion-de-sus-instalaciones-al-transporte-combinado-de-gas-natural-e-hidrogeno/",
+          "status": "verificacion-externa",
+          "text": "En su comunicación de noviembre de 2022, Medgaz identifica a Sonatrach como titular del 51 % y a Medina Partnership del 49 %. La ficha de socios indica que Naturgy y BlackRock participan a partes iguales en Medina Partnership. Pasaje de los subtítulos en 01:51:00. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f27-organizaciones-poder-revision-preliminar",
+          "title": "F27 · Resolución judicial sobre los atentados del 11-M",
+          "publishedAt": "2024-02-06",
+          "timeSec": null,
+          "source": "https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/AN%20Penal%2024%20enero%202018.pdf#page=12",
+          "status": "verificacion-externa",
+          "text": "Al final del episodio se anuncia un libro con hipótesis sobre el 11-M. La referencia jurisdiccional para el fallo en casación sobre los atentados es la STS 503/2008, de 17 de julio, identificada en la documentación judicial posterior. Pasaje de los subtítulos en 02:11:30. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
