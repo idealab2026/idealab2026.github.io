@@ -6490,7 +6490,189 @@
       "verifiedIndependentChecks": 29,
       "sourceTimelineVerifiedEventsCommitted": 13,
       "sourcePrimaryModule": "la-telarana/fuente-50-miguel-de-lys-revision.js",
-      "qualityNotes": "12/11/2026: análisis inicial de texto NotebookLM sin marcas temporales. Se añadieron 27 fichas de tema/actor y 32 vínculos, de los cuales la mayoría son MENCIONES EDITORIALES, no relaciones entre actores probadas. 26 anotaciones textuales localizadas por frase y posición aproximada del archivo privado. 1 fuentes de contraste independientes y un acontecimiento histórico documentado. NO existe minutaje fiable ni cotejo audiovisual. Revisión exhaustiva pendiente. 16-11-2026: 12 nodos y 27 relaciones nuevas sobre Gjermundbu, Leif (sagas), Terranova/1021 (Nature), Salem/Corey, Inquisición medieval/Edad Moderna y patentes de corso. Nuevos 12 pasajes con anclas textuales y notas de procedencia; ninguna atribución vocal ni minuto verificado. Se suma un acontecimiento arqueológico fechado 1021. 16-11-2026: tercera revisión temática F50, 17 nuevas entidades y 43 relaciones, 17 anclas textuales literales y sin minutos. Corregidos Alesia/Vercingétorix, Incitatus/consulado, Nerón/incendio y bloqueo Charleston/diagnóstico especulativo, y distinguidos quilla/tablón. Contrastes en AERA, Ministerio egipcio, César, Tácito, Universidad Queensland, North Carolina DNCR y fuentes navales. Nuevos tres eventos documentados: Alesia -52, incendio de 64 y bloqueo de 1718. 16-11-2026: cuarto análisis documental, +27 nodos/+62 relaciones y cuatro biografías. Estudio arqueogenético 2025 descarta cráneo de Arsínoe, Plutarco sobre Cleopatra, Accio/fin ptolemaico, Mesalina tercera esposa (no primera), Elagábalo en fuentes hostiles, Calígula/Coliseo cronológicamente imposible, flotas estimadas y amnistía de Zheng Yi Sao en 1810, Libertalia literaria. Cinco nuevos hitos históricos y bibliográficos, sin audio cotejado. 17/11/2026: quinta revisión. +26 entidades y +58 relaciones con 26 anclas textuales; Salem (Parris, Tituba, primas Betty/Abigail, ritual de pastel con orina de niñas para un perro y tribunal civil, no religioso), Teutoburgo (9 d. C., campañas hasta 16, incertidumbre arqueológica Kalkriese), Waterloo (18/06/1815, evidencia militar y falta de causalidad probada de hemorroides), Vlad III (real, recuentos de empalamientos cuestionados, conde de Stoker ficticio). +4 biografías; +3 hitos históricos. Se evita datar como historia cualquier supuesto evento vampírico o diagnóstico privado."
+      "qualityNotes": "12/11/2026: análisis inicial de texto NotebookLM sin marcas temporales. Se añadieron 27 fichas de tema/actor y 32 vínculos, de los cuales la mayoría son MENCIONES EDITORIALES, no relaciones entre actores probadas. 26 anotaciones textuales localizadas por frase y posición aproximada del archivo privado. 1 fuentes de contraste independientes y un acontecimiento histórico documentado. NO existe minutaje fiable ni cotejo audiovisual. Revisión exhaustiva pendiente. 16-11-2026: 12 nodos y 27 relaciones nuevas sobre Gjermundbu, Leif (sagas), Terranova/1021 (Nature), Salem/Corey, Inquisición medieval/Edad Moderna y patentes de corso. Nuevos 12 pasajes con anclas textuales y notas de procedencia; ninguna atribución vocal ni minuto verificado. Se suma un acontecimiento arqueológico fechado 1021. 16-11-2026: tercera revisión temática F50, 17 nuevas entidades y 43 relaciones, 17 anclas textuales literales y sin minutos. Corregidos Alesia/Vercingétorix, Incitatus/consulado, Nerón/incendio y bloqueo Charleston/diagnóstico especulativo, y distinguidos quilla/tablón. Contrastes en AERA, Ministerio egipcio, César, Tácito, Universidad Queensland, North Carolina DNCR y fuentes navales. Nuevos tres eventos documentados: Alesia -52, incendio de 64 y bloqueo de 1718. 16-11-2026: cuarto análisis documental, +27 nodos/+62 relaciones y cuatro biografías. Estudio arqueogenético 2025 descarta cráneo de Arsínoe, Plutarco sobre Cleopatra, Accio/fin ptolemaico, Mesalina tercera esposa (no primera), Elagábalo en fuentes hostiles, Calígula/Coliseo cronológicamente imposible, flotas estimadas y amnistía de Zheng Yi Sao en 1810, Libertalia literaria. Cinco nuevos hitos históricos y bibliográficos, sin audio cotejado. 17/11/2026: quinta revisión. +26 entidades y +58 relaciones con 26 anclas textuales; Salem (Parris, Tituba, primas Betty/Abigail, ritual de pastel con orina de niñas para un perro y tribunal civil, no religioso), Teutoburgo (9 d. C., campañas hasta 16, incertidumbre arqueológica Kalkriese), Waterloo (18/06/1815, evidencia militar y falta de causalidad probada de hemorroides), Vlad III (real, recuentos de empalamientos cuestionados, conde de Stoker ficticio). +4 biografías; +3 hitos históricos. Se evita datar como historia cualquier supuesto evento vampírico o diagnóstico privado.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (251.787 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "b5236bc8ccaa08fbc4181a3c408cbd53a1afead81f5c304196a00e41ed55b111",
+        "unit": "characters",
+        "totalUnits": 251787,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 12000,
+            "sha256": "6ecaed3e56bff4c598f39f55d32eae6138831aa78da95d35443ad8cd250eacfc",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "La apertura anuncia los mitos históricos que cubrirá el episodio; la Atlántida de Murcia y los extraterrestres aparecen como bromas, no como hallazgos. Se reconoce la descripción pública que el invitado hace de su actividad de divulgación y de su formación. Sus opiniones cinematográficas y recuerdos de apertura no se transforman en hechos históricos."
+          },
+          {
+            "start": 12000,
+            "end": 24000,
+            "sha256": "d90feb65478027eebd87a9d423efde14726ed1917581b4855fb2993eeab4c33a",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se contrasta la cronología de Djoser y Keops con las simplificaciones de la narración. Se distinguen las estimaciones de trabajadores y las condiciones laborales de los restos que documentan organización y oficios. Se identifican la primera huelga documentada, las listas de ausencias, los papiros de Herculano y el paleocauce del Nilo. La fecha dada para el documento de ausencias requiere corrección independiente."
+          },
+          {
+            "start": 24000,
+            "end": 36000,
+            "sha256": "633ec60460d03534419f6e957150fdbc059d4b1283b3a4dacf9d2ee55f559c42",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distingue el contexto funerario egipcio de la ficción sobre trampas y tesoros. Se evita inferir la naturaleza exacta de cavidades y anomalías descritas sin excavación. Se identifica la diferencia entre Textos de las Pirámides, Textos de los Sarcófagos y Libro de los Muertos, y entre un corpus antiguo y su denominación académica moderna."
+          },
+          {
+            "start": 36000,
+            "end": 48000,
+            "sha256": "8cc6d43abab871fc0bcdeb8d77f852fb6b029273ec73cbccf2e57f75c252a906",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisa la periodización de Egipto y la transición ptolemaica a Roma. Se separan las fuentes sobre Cleopatra de su recepción cinematográfica y de anécdotas no corroboradas. Se identifica el salto del Egipto tardío a la historia institucional romana y se distingue la fundación tradicional de Roma de las fechas que estructuran su historia política."
+          },
+          {
+            "start": 48000,
+            "end": 60000,
+            "sha256": "b409ac4a16f423d0a10bdfdf5921cbb1dabadc147d66c60ede9f425bdb654791",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se concilian con el análisis previo Julio César, Alesia y Augusto. Se distingue la narración antigua de las últimas palabras de César y de Craso del hecho documentado de sus muertes. Las clasificaciones de emperadores, su autoridad y la sucesión adoptiva se tratan como contexto institucional. Se identifica a Carataco como referencia a los Anales de Tácito."
+          },
+          {
+            "start": 60000,
+            "end": 72000,
+            "sha256": "fb6265a6c13a2ac1407ce68952d2b09470d346d18e78425758d870609d4cd5ba",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se preservan los contrastes registrados de Teutoburgo, Incitatus y el incendio bajo Nerón. Se evita extraer como hechos los retratos hostiles, la psicología atribuida o las alegaciones íntimas sobre emperadores. Se distingue el inicio del Coliseo bajo los Flavios de los espectáculos anteriores y de conjeturas sobre capacidades, multitudes y representaciones de ficción."
+          },
+          {
+            "start": 72000,
+            "end": 84000,
+            "sha256": "9ee72477bc1dbc9ab9aff2a1e4b49290ccc6de0420ae3748c8f8c15e448c254d",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distingue el anfiteatro histórico de sus adaptaciones cinematográficas y se separan estimaciones de público, instrumentos y tasas de mortalidad. La obra de Gérôme se examina como recepción del siglo XIX; la pintura y su influencia visual tienen evidencia distinta del significado original de los gestos en la arena."
+          },
+          {
+            "start": 84000,
+            "end": 96000,
+            "sha256": "11a2f587ce167be11e5b8558c021757cbe87afb8b5a695a90d48eb23c27c31d0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se registra la cautela sobre proyectar categorías contemporáneas sobre Grecia, Roma y las lecturas de Safo, Aquiles y Patroclo. No se repiten conjeturas ni detalles incidentales del pasaje. Se distingue el registro material de Pompeya de recuentos generales y anécdotas reales. Se reconoce la recepción literaria de la Atlántida y se mantiene aparte de cualquier verificación arqueológica."
+          },
+          {
+            "start": 96000,
+            "end": 108000,
+            "sha256": "dfc658f6cfed20975b4590235262b7177a033895176bb58c8ddd5eb3a670aa29",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan la Atlántida y Lemuria como ideas de procedencias distintas. Las localizaciones propuestas y su vínculo con catástrofes concretas quedan como hipótesis o tradiciones. En el bloque vikingo se distinguen runas, sagas tardías, relatos externos y ficción. Se identifica a Ibn Fadlán como fuente primaria cuyo itinerario debe cotejarse."
+          },
+          {
+            "start": 108000,
+            "end": 120000,
+            "sha256": "2bd56051c0f87d53300f50a9994617bdba41a8092ada64e1a014a9ac2295b564",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan desplazamientos y asentamientos del mundo nórdico, las fuentes sobre incursiones y la atribución de prácticas culturales, con cautela respecto a los relatos tardíos. Se conserva el contraste publicado sobre el casco de Gjermundbu. La tumba Bj.581 de Birka permite verificar un resultado de ADN y diferenciarlo de una generalización sobre los roles de género."
+          },
+          {
+            "start": 120000,
+            "end": 132000,
+            "sha256": "2ff5c9f79e7771376346701c8118b3f32d826b72e56196601e98f20f31ace9de",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se conserva el hito de 1021 y se distingue la datación de Terranova de las biografías transmitidas por las sagas. La cristianización se trata como proceso regional de distinta cronología. La conversación pasa a las inquisiciones, el catarismo y la Reforma. Se distinguen las instituciones publicadas de las generalizaciones sobre persecuciones y se identifica el origen de la coprincipado de Andorra como contraste separado."
+          },
+          {
+            "start": 132000,
+            "end": 144000,
+            "sha256": "c80af0ac6adf4849529797006dd4831fe684a00be3bf75173909a049e1c47bf7",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se conservan los contrastes sobre inquisiciones y Salem, y se distingue la actuación de tribunales reales y eclesiásticos de generalizaciones nacionales y mitos sobre instrumentos. Se identifica el Malleus maleficarum como una obra polémica de finales del siglo XV. Se registra la transición a la figura histórica de Vlad III y al folclore vampírico."
+          },
+          {
+            "start": 144000,
+            "end": 156000,
+            "sha256": "391921d70416b6382642331a90aa40dcfce0adbca06f5907c4d23541c64370e5",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se concilia la trayectoria de Vlad III y su relación con el Drácula literario con el estudio ya publicado. Se mantienen aparte las anécdotas tardías, las afirmaciones no corroboradas y los detalles de violencia. Se revisan prácticas de higiene, la anécdota del rey francés y el preámbulo a la peste histórica. Se distinguen variaciones regionales y los límites metodológicos de ejemplos individuales."
+          },
+          {
+            "start": 156000,
+            "end": 168000,
+            "sha256": "8c02f22e48cb7d1966797ba25973cd9042d00e2bb134044d5a5de8b3dcae9b02",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se identifica la afirmación de que la peste negra no llegó a Escandinavia como objeto de un contraste histórico geográfico. Se omiten los detalles de presuntas conductas operativas y las explicaciones causales no documentadas. Se revisan códices, transmisión de textos, técnica, color arquitectónico y relaciones feudales antes del bloque de Japón. Se distingue cada ejemplo de una conclusión general sobre todo el milenio."
+          },
+          {
+            "start": 168000,
+            "end": 180000,
+            "sha256": "8c08c68bf64bfffb7096959ccb94338219f78ed302940ed00187422439f9b2eb",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se identifican Hagakure, la evolución del bushidō, las reformas Meiji y la batalla de Shiroyama como cuestiones distintas. Se distinguen las interpretaciones de cultura popular y la cronología institucional. Se conserva el marco histórico de la Segunda Guerra Mundial en el Pacífico y se omiten los procedimientos de violencia o autolesión. El cierre del tramo pasa a la piratería como tema histórico y literario."
+          },
+          {
+            "start": 180000,
+            "end": 192000,
+            "sha256": "09c40f31c15ff1d448ab1d59728b4dc9bef3d7800c49bdeba3553469ee5d9a65",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distingue el corso autorizado de la piratería en relación con el análisis previo y se replantea la atribución de la obra de Captain Charles Johnson como cuestión editorial discutida. Se identifican los tópicos del imaginario literario y cinematográfico y el desajuste de fecha de La isla del tesoro. Se distingue el caso de Zheng Yi Sao de las cifras y biografías no corroboradas."
+          },
+          {
+            "start": 192000,
+            "end": 204000,
+            "sha256": "62f7c0ac41bcec34a573922beb8d740f77cb928204478b7a4873995b0122009c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se conserva el contraste previo sobre la crisis judicial de Salem, incluida la diferencia entre condenas, muertes y leyendas posteriores. Se declinan las hipótesis diagnósticas retrospectivas. La conversación entra en la película sobre Napoleón. Se distingue recepción cinematográfica, información contemporánea al episodio y datos históricos contrastables."
+          },
+          {
+            "start": 204000,
+            "end": 216000,
+            "sha256": "da8bcc6924813715ec9944e086bfae635750a632d3736ee8aed10d5342cf9689",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan la campaña de Egipto, el Consulado, la coronación, el derecho civil y la restauración de la esclavitud como asuntos históricos distintos de motivaciones personales. Se conserva el contraste publicado sobre Waterloo y se distingue la cronología de las abdicaciones de las explicaciones médicas especulativas y de la reconstrucción dramática."
+          },
+          {
+            "start": 216000,
+            "end": 228000,
+            "sha256": "e3bd73e8ae9ded116cfd3f241696c2c6da606eb5f1f3165808e0b11664107944",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distinguen el exilio final de Napoleón, las tradiciones sensacionalistas acerca de Rasputín y la evidencia documental o judicial. No se repiten hipótesis clínicas ni detalles de violencia. Se identifican como verificables la cronología de los hallazgos de restos Romanov y la identificación genética, con cautela respecto a los nombres concretos de las dos hermanas propuestas."
+          },
+          {
+            "start": 228000,
+            "end": 240000,
+            "sha256": "264fc987bfec4780fc109e1b09a31d150356ef6131b2ee78f3fe15e26027450e",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se distingue la revolución rusa y el debate sobre su representación audiovisual de las lecturas sobre industrialización o legitimidad de los regímenes. El intercambio sobre la Revolución francesa se atribuye como crítica de un videojuego. Se lee el paso a agradecimientos, regalos y anécdotas. Las referencias privadas y el consumo de productos descritos en el cierre no se incorporan al registro histórico."
+          },
+          {
+            "start": 240000,
+            "end": 251787,
+            "sha256": "945110544ef4fa4b3c833e309c35a6d97a5b6e329959212e1bfb9384a85dd0f3",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Se lee completa la conversación informal de cierre sobre Suecia, su clima, costumbres y trabajo; recuerdos familiares y afirmaciones sociales o de salud quedan fuera de las notas públicas. La despedida vuelve a la divulgación histórica y a planes mencionados en el episodio. Se registra la cobertura hasta el final del archivo."
+          }
+        ]
+      },
+      "lastUpdated": "2026-12-05",
+      "documentaryChecks": 44
     },
     {
       "order": 69,
@@ -7975,10 +8157,150 @@
       "sourceNodesDocumented": 24,
       "sourceRelationsDocumented": 30,
       "personsProfiled": 1,
-      "documentaryChecks": 12,
+      "documentaryChecks": 18,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "No convertir hipótesis de localización en descubrimiento acreditado. El estudio independiente de Tartessos no verifica la Atlántida; F48/F49 originales siguen pendientes. Segunda revisión 17-11-2026: Hawara (prospección VLF-EM 2010, no miles de cámaras confirmadas); Beatrice/sarcófago Menkaure perdido en 1838 según investigación archivística Nielsen 2024, pecio no identificado; estudio del nivel relativo del mar de Cádiz no permite datar supuestos muros sumergidos a partir de 20 m de profundidad; Younger Dryas climático distinguido de hipótesis de impacto controvertida Holliday 2023 y réplica 2024. Diez anclas textuales literales nuevas; sin diarización, audio ni minutos cotejados.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "No convertir hipótesis de localización en descubrimiento acreditado. El estudio independiente de Tartessos no verifica la Atlántida; F48/F49 originales siguen pendientes. Segunda revisión 17-11-2026: Hawara (prospección VLF-EM 2010, no miles de cámaras confirmadas); Beatrice/sarcófago Menkaure perdido en 1838 según investigación archivística Nielsen 2024, pecio no identificado; estudio del nivel relativo del mar de Cádiz no permite datar supuestos muros sumergidos a partir de 20 m de profundidad; Younger Dryas climático distinguido de hipótesis de impacto controvertida Holliday 2023 y réplica 2024. Diez anclas textuales literales nuevas; sin diarización, audio ni minutos cotejados.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (136.195 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "68a62a24b65b2df1ee2cfc92533e3355adcaed680d9dba202970088829774959",
+        "unit": "characters",
+        "totalUnits": 136195,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 9041,
+            "sha256": "1241a4730b03215943ed02ae028d4163980bc27823dd35431966297fa0ad46d1",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Cabecera íntegra, patrocinio y presentación. El invitado describe su formación, su trabajo audiovisual y su interés por la arqueología. Los detalles personales quedan fuera de las notas. Se preserva la presentación previa de la hipótesis del episodio."
+          },
+          {
+            "start": 9041,
+            "end": 17946,
+            "sha256": "14153ead29fff000017cedf35b3c80877c523bd366244b4cee7115d2fa2ceedb",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Presentación del complejo de Hawara, tradiciones sobre la estructura y testimonios del equipo. Se reusa la publicación geofísica de 2010. Las anomalías y el relato clásico no permiten confirmar la planta, la cifra de salas ni las hipótesis sobre una segunda esfinge."
+          },
+          {
+            "start": 17946,
+            "end": 27281,
+            "sha256": "6d4e88dccd3418191881755aacfd5cf837125ab999f906d09d62ad77ee1d8ce0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "El invitado plantea dataciones y funciones alternativas de los monumentos egipcios, civilizaciones anteriores y una explicación del Dryas Reciente. Se conserva el contraste científico previo y se distinguen hipótesis y opiniones de datos arqueológicos o climáticos."
+          },
+          {
+            "start": 27281,
+            "end": 36260,
+            "sha256": "52d77aa0f081d7a6a593fb8b38a39a6eb0f1d4668c4f32a35ab16472700c8c2b",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se leen las hipótesis sobre funciones de las pirámides y rutas mediterráneas. Se identifica el estudio del paleocauce Ahramat y se limita a su evidencia sobre el paisaje fluvial. Las analogías y las atribuciones de una ciudad a una civilización siguen siendo afirmaciones del programa."
+          },
+          {
+            "start": 36260,
+            "end": 45198,
+            "sha256": "2ddc92e2b3696aadccd7baa04ae85741634afdc39ef877c1fdf9135cc1be05bd",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se contrasta la atribución de la Gran Pirámide mediante el diario de Merer. Se conserva el expediente histórico del Beatrice, que distingue fechas documentadas, noticia del extravío e identificación del pecio. Las conjeturas sobre tecnología y otras atribuciones permanecen pendientes."
+          },
+          {
+            "start": 45198,
+            "end": 54115,
+            "sha256": "5ec023ceed08e4077d21cea25b66b42cbea46357492368e0feb46d3bfaa4b921",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se analiza la secuencia de identificación de pecios descrita por el invitado. El archivo naval permite contrastar la historia del Bonhomme Richard y el estado de las prospecciones documentadas, sin confirmar el candidato del programa. La detección remota y la opinión visual no bastan para identificar arqueológicamente un sitio."
+          },
+          {
+            "start": 54115,
+            "end": 62920,
+            "sha256": "f6de394418c2139b4cfff2e9e0da7cffcc954a8554fe12e42f8fc6c20e040dc1",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se contrasta el periodo de recuperación y conservación de las dos naves de Nemi. Las supuestas localizaciones y los relatos sobre objetos enterrados, Alarico y el rey Juan se mantienen como narraciones, tradiciones o afirmaciones sin corroboración."
+          },
+          {
+            "start": 62920,
+            "end": 71736,
+            "sha256": "7f1d5b2969c55b8f7de2be8c4fe2a4f4ee300361908574d9fcb3df1c7c0816eb",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se distinguen las experiencias de trabajo sumergido y el inicio de la exposición sobre la Atlántida. Se preserva el cotejo anterior con Timeo y Critias: la narración platónica es evidencia textual del relato. Las afirmaciones sobre la trayectoria del equipo son atribuidas."
+          },
+          {
+            "start": 71736,
+            "end": 80895,
+            "sha256": "98f5cd4192d913ca89c843a2bdfac3fd8e82ab644685a4d2c87e16b7e7ddf2ff",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se documenta el uso tradicional e histórico de los corrales de pesca. Las irregularidades en el subsuelo y las medidas alegadas requieren datos independientes y contexto estratigráfico. Se reusa el contraste previo sobre cambios relativos del nivel del mar en la bahía de Cádiz."
+          },
+          {
+            "start": 80895,
+            "end": 89697,
+            "sha256": "63ea7daf9799cf0f1f5635d568996bcba2d8773299ea7d855c115cce91d34fe0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se revisan la reconstrucción audiovisual y las interpretaciones sobre un asentamiento, el paleopaisaje y Tartessos. La semejanza con descripciones literarias y las analogías con asentamientos modernos se mantienen como argumentos del invitado."
+          },
+          {
+            "start": 89697,
+            "end": 98748,
+            "sha256": "e5b381c8d38bd76255aee509ee13afe9d86aae0af1c37f835b91e70c9157a862",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se examinan conjeturas sobre la tecnología y el cataclismo, y se conservan las publicaciones previas sobre el Dryas Reciente. Se contrasta la alusión al asteroide y el año 2032 con observaciones posteriores de la NASA, con identificación probable por la fecha."
+          },
+          {
+            "start": 98748,
+            "end": 107694,
+            "sha256": "b2680032879b36752a0de16bc81611818e2be5738dcb6b1d4dd02b9ffabc33c6",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se distinguen las interpretaciones sobre seres legendarios, longevidad e iconografía de la evidencia arqueológica. El estado de producción y la supuesta aceptación por especialistas son el relato del invitado y no validación independiente."
+          },
+          {
+            "start": 107694,
+            "end": 116481,
+            "sha256": "0e289af1e24b4e87abbd59972163f8dd66100922758f8cd849fa1cefb3d88ea6",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se revisan el debate sobre verificación por terceros, hipótesis descartadas por los interlocutores y tratamiento museístico del patrimonio. Se excluyen acusaciones personales de los contrastes públicos. La identificación arqueológica permanece por acreditar de manera independiente."
+          },
+          {
+            "start": 116481,
+            "end": 125207,
+            "sha256": "f34f1a7ff21b5e3cbac3243796b5eb078d3afd664d64b3ed96e18b956cd29160",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Debate sobre custodia, permisos, financiación y posibles ampliaciones. El equipo describe planes y relaciones de trabajo. Estas declaraciones se registran como planes y testimonios y no se usan como prueba de permisos, apoyos o actuaciones ya realizadas."
+          },
+          {
+            "start": 125207,
+            "end": 133879,
+            "sha256": "38b9826321f06cda983ba9e7ea75aaaa8948678e1972604c32304f66d63e326e",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Cierre cultural e impresiones del presentador. Se leen las referencias a navegación antigua, imágenes de cuevas, festivales y trayectoria audiovisual. Las anécdotas y los aplausos no aportan confirmación arqueológica."
+          },
+          {
+            "start": 133879,
+            "end": 136195,
+            "sha256": "5fe5fea4792fe9563682478e89b5dc4daa6b4be623b74e6f8210920f9a591905",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se verifica íntegramente la despedida, los agradecimientos y el cierre exacto del archivo."
+          }
+        ]
+      }
     },
     {
       "order": 52,
@@ -7995,10 +8317,150 @@
       "sourceNodesDocumented": 118,
       "sourceRelationsDocumented": 134,
       "personsProfiled": 1,
-      "documentaryChecks": 61,
+      "documentaryChecks": 80,
       "timelineVerifiedEventsCommitted": 13,
-      "qualityNotes": "Transcripción larga sin voces verificadas. La esclavitud por deudas en Atenas requiere contexto temporal e historiográfico; las anécdotas sobre emperadores no se dan por probadas. Contraste externo de Nerón y Domus Aurea, seis nodos y ocho relaciones. Sin atribuciones nuevas al audio. Primera auditoría de lectura y extracción con hash coincidente: tramo 7488–9610. Tres notas originales nuevas, sin minuto ni audio. Tramo 2 leído y extraído con hash coincidente; distinción entre leyenda, texto literario y evidencia material. Tramo 3 revisado con SHA-256 coincidente; distinción entre arqueología, tradición y discrepancias del ASR. Tramo 4 con SHA-256 coincidente; tradición de monarquía y República, discrepancias textuales pendientes de audio. Dos hitos epigráficos F52 conciliados con Línea de la Historia: discurso de Claudio (48) y atribución de poderes a Vespasiano (69), con fuente museística y límites de datación. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo. Tramo 8 [72988,83870) leído con SHA-256 coincidente; 12 anclas textuales. Ocho contrastes temáticos con fuentes externas (Cambridge, Oxford, UNESCO, Wiley, Polibio, museo y cronología académica): Pirro, Cartago, primera guerra y paz, financiación naval, Amílcar/Asdrúbal, Sagunto, Empúries y cronología de Aníbal. Consulta de fichas/extractos, sin cotejo audiovisual ni prueba de cifras militares. Cuatro nuevos hitos específicos; no duplicar períodos generales ya existentes.",
-      "lastUpdated": "2026-11-29"
+      "qualityNotes": "Transcripción larga sin voces verificadas. La esclavitud por deudas en Atenas requiere contexto temporal e historiográfico; las anécdotas sobre emperadores no se dan por probadas. Contraste externo de Nerón y Domus Aurea, seis nodos y ocho relaciones. Sin atribuciones nuevas al audio. Primera auditoría de lectura y extracción con hash coincidente: tramo 7488–9610. Tres notas originales nuevas, sin minuto ni audio. Tramo 2 leído y extraído con hash coincidente; distinción entre leyenda, texto literario y evidencia material. Tramo 3 revisado con SHA-256 coincidente; distinción entre arqueología, tradición y discrepancias del ASR. Tramo 4 con SHA-256 coincidente; tradición de monarquía y República, discrepancias textuales pendientes de audio. Dos hitos epigráficos F52 conciliados con Línea de la Historia: discurso de Claudio (48) y atribución de poderes a Vespasiano (69), con fuente museística y límites de datación. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo. Tramo 8 [72988,83870) leído con SHA-256 coincidente; 12 anclas textuales. Ocho contrastes temáticos con fuentes externas (Cambridge, Oxford, UNESCO, Wiley, Polibio, museo y cronología académica): Pirro, Cartago, primera guerra y paz, financiación naval, Amílcar/Asdrúbal, Sagunto, Empúries y cronología de Aníbal. Consulta de fichas/extractos, sin cotejo audiovisual ni prueba de cifras militares. Cuatro nuevos hitos específicos; no duplicar períodos generales ya existentes.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (235.957 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "48b40fc65451c5e0862485772f929e65d97158022905656c28a176555a0687b1",
+        "unit": "characters",
+        "totalUnits": 235957,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 7488,
+            "sha256": "691d19b20f468fa46c543f92c83e27fd3c2da011c553803005af8447f113c4d3",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Cabecera, patrocinio, presentación y resumen de monarquía, república, principado y continuidad imperial oriental. Se mantienen los nodos anteriores de la tradición fundacional, Lapis Niger y lex de imperio Vespasiani. Se recoge 753 a. C. como cronología tradicional y la división por periodos como convención historiográfica."
+          },
+          {
+            "start": 7488,
+            "end": 9610,
+            "sha256": "a1ba302728b2bd22fa000798612a36d32a7bd332195e795ffd3d6ca2c96d178f",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Primer rango editorial anterior, cotejado directamente con el original de igual huella íntegra. Continúa la periodización, el formato de la entrevista y la trayectoria divulgativa del invitado. Se conserva la ficha de los participantes y la distinción entre continuidad del Imperio y periodización."
+          },
+          {
+            "start": 9610,
+            "end": 19704,
+            "sha256": "7177b2c14fdb7bc72a6407669d1625482e9626b700177273741d645b68b82324",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Segundo rango editorial anterior, cotejado con el original. Tras la introducción al formato comienzan las tradiciones de fundación, las sabinas, Tarpeya, Tito Tacio y la figura de Quirino. Se conservan las variantes anotadas de Livio, Plutarco y Propercio y el contraste entre relatos fundacionales y excavaciones del Palatino."
+          },
+          {
+            "start": 19704,
+            "end": 28932,
+            "sha256": "af1217d73fc6648cf5bfa4bfddbdc0737a3e222287543258f6fea4de2d1865dd",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Tercer rango editorial previo, cotejado con Drive: antecedentes de asentamiento, necrópolis del Foro, influencia etrusca, Sant’Omobono, Cloaca Máxima, Tarpeya y duelos legendarios. Se conservan las notas de la Eneida, Lars Porsena, Horacios y Curiacios y Marco Valerio Corvo como tradiciones de distinta evidencia."
+          },
+          {
+            "start": 28932,
+            "end": 42091,
+            "sha256": "3965d56a6a5126910f0e911f5baf7a804aedd51ff33c003c3f8fdeab945a8444",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Cuarto rango editorial anterior, cotejado con Drive: tradiciones de Servio Tulio y Mastarna, Tulia y Tarquinio, historias de Lucrecia y Bruto, y transición republicana. Se conservan el testimonio de la Tabla de Lyon, las variantes de Livio y las fichas de consulado, plebe y tribunado."
+          },
+          {
+            "start": 42091,
+            "end": 50643,
+            "sha256": "1d9040db23884d84a188fcab2565938c4e513a73cf201ac3ff28ac530a951e09",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Quinto rango editorial anterior, cotejado con Drive: Regilo y Vindicio, relato de los hijos de Bruto, magistraturas y organización política y censitaria. Se conservan las fichas anteriores de cargos, voto por centurias y conflicto de órdenes, con cautela respecto a analogías modernas."
+          },
+          {
+            "start": 50643,
+            "end": 61972,
+            "sha256": "d6caef184e2e167719b3979a1de0a8b8acc44f6f6b36ae4a87bb69d4c45ab073",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Sexto rango anterior cotejado: conflictos vecinos, Porsena, Veyes, Alia y saqueo galo, Camilo y Juno Regina. Se mantienen los contrastes previos entre Livio y Polibio y las reservas respecto a diálogos, números y reconstrucción patriótica. El cierre enlaza con la tradición del nombre secreto."
+          },
+          {
+            "start": 61972,
+            "end": 72988,
+            "sha256": "1bb654d0bcdf1d3681c484a4ec2c72df9832180a21999361673996196c1d73d7",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Séptimo rango anterior cotejado: religión cívica, Manlio Capitolino y deudas, revuelta de Sucro y represión romana. Quedan preservadas las referencias antiguas y osteoarqueológicas, junto con la separación entre tradiciones, práctica jurídica y explicaciones clínicas modernas."
+          },
+          {
+            "start": 72988,
+            "end": 83870,
+            "sha256": "e22caa1adf3a3a980c6171993bee3097900a92fc8b9dd4f4a71d67c36e36508a",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Octavo rango anterior cotejado: Pirro, Cartago, guerras púnicas, campañas de Aníbal, Empúries y Cannas. Se preservan las fuentes y cautelas previas, especialmente la situación de Cartago, la distinta evidencia para cifras y la localización cronológica de las campañas."
+          },
+          {
+            "start": 83870,
+            "end": 108000,
+            "sha256": "21f9c0697df17894e31505b61b627c6929c1babe3ef1d54db1093265091a263b",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Nuevos tramos tras el cursor anterior. Campañas finales de Escipión y Aníbal, Zama y destrucción de Cartago, retorno al relato de Virginia y el decemvirato, transmisión de las XII Tablas, formas diversas de trabajo esclavo e inicio de los juegos gladiatorios. Se distingue historia militar, composición literaria y transmisión jurídica. La violencia y las relaciones no se desarrollan en detalle."
+          },
+          {
+            "start": 108000,
+            "end": 132000,
+            "sha256": "3509e747784860e2aa7507e2237bdf1598931e0cf449728f83860c7092f83471",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Organización de espectáculos, gladiadoras, debates sobre gestos de clemencia, naumaquias y subsuelo del Coliseo, inscripciones y afición, Cómodo y vuelta a la República con Espurio Melio. Se mantienen los nodos anteriores de anfiteatro y juegos y se añaden artefactos, fuente clásica y una precisión cronológica."
+          },
+          {
+            "start": 132000,
+            "end": 156000,
+            "sha256": "7ef16aefbb0eecd156d5b0b93a00b0ced7f5d6bab1dd187ef3d8e43e98d56530",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Conflicto de órdenes y lectura de la tradición política, después Mario, Sila y Sertorio en Hispania. Se documentan Osca e Itálica y el texto entra en la carrera temprana de Julio César. La anécdota de la cierva y la intencionalidad de los dirigentes quedan atribuidas a sus tradiciones."
+          },
+          {
+            "start": 156000,
+            "end": 180000,
+            "sha256": "f38ce82e31d0d7a028197f8ed16a56c1389a62d69af436af70e867f32415b3d2",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Carrera de César, alianza con Pompeyo y Craso, Galias, ruptura republicana y guerra civil. La narración pasa de Farsalia y la muerte de Pompeyo al encuentro con Cleopatra. Se distingue la reconstrucción literaria y cinematográfica de testimonios antiguos y se anotan dos variantes de las fuentes."
+          },
+          {
+            "start": 180000,
+            "end": 204000,
+            "sha256": "ac46b2ed2fb14883b3564f78ae0b76181d494ebb61778529418f41511ee53af9",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Final de César, conflicto por su sucesión y protagonismo de Marco Antonio, Actium y paso de Octavio al principado. El tramo termina al comienzo del relato de Calígula y reutiliza el contraste de la lex de imperio Vespasiani. Se documentan el contexto arqueológico, el testimonio de adopción y la procedencia de los relieves del arco de Constantino."
+          },
+          {
+            "start": 204000,
+            "end": 228000,
+            "sha256": "4562697fd5d6c9b846649aa8262804ac46cb64d014367e8845095712c7f2523d",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Representaciones de Calígula y Nerón, papel de la guardia pretoriana, crisis de sucesión flavia y preferencias del entrevistado. Luego Adriano, Panteón y sucesión de Pertinax y Didio Juliano. Se preserva el análisis del incendio de Roma en Tácito y Suetonio. Se distinguen las interpretaciones de fuentes antiguas y los testimonios arqueológicos."
+          },
+          {
+            "start": 228000,
+            "end": 235957,
+            "sha256": "54a605397fccce9c4f3dbc75a8a432cc632d5efda92a4833f7a8650d25d28e2a",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Fin de la anécdota de Mecio Fufecio, referencias editoriales y discusión de supersticiones romanas, tablillas de maldición y digresión de Livio sobre Alejandro. Se conserva el carácter literario de las comparaciones de épocas y se cierra con la despedida del episodio."
+          }
+        ]
+      }
     },
     {
       "order": 53,
@@ -8287,10 +8749,86 @@
       "sourceNodesDocumented": 16,
       "sourceRelationsDocumented": 20,
       "personsProfiled": 0,
-      "documentaryChecks": 5,
+      "documentaryChecks": 13,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "Se reconoce diversidad de comunidades y derechos de autodeterminación; se contrastan antisemitismo, diversidad religiosa, 1947, 1948 y 1967. No se imputan actos de gobiernos o grupos a pueblos. Audio no cotejado.",
-      "lastUpdated": "2026-11-15"
+      "qualityNotes": "Se reconoce diversidad de comunidades y derechos de autodeterminación; se contrastan antisemitismo, diversidad religiosa, 1947, 1948 y 1967. No se imputan actos de gobiernos o grupos a pueblos. Audio no cotejado.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (89.321 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "eed2c5f83e55fa02e7100f42e09dd4e14ed9189a91a380745133b53694960869",
+        "unit": "characters",
+        "totalUnits": 89321,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 11200,
+            "sha256": "b13d19c7bfbc51fbdddfe933249eaaefaf6401b17839fc0e86530c9707de498e",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Cabecera, planteamiento de la identidad y advertencia del narrador sobre discursos de odio. Se distinguen variación genómica, etiquetas sociales, lengua y pertenencia política. Las afirmaciones sobre uniformidad de tradiciones se mantienen atribuidas."
+          },
+          {
+            "start": 11200,
+            "end": 22400,
+            "sha256": "696ec143e99a60697fa5748ba8f7829beb322a07d011cba90072e55960ba3de4",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Se revisan las generalizaciones sobre grupos y el argumento geopolítico. Las opiniones sobre identidad nacional y derechos históricos se distinguen de los marcos jurídicos, y las atribuciones de intenciones a gobiernos quedan como interpretación del narrador."
+          },
+          {
+            "start": 22400,
+            "end": 33600,
+            "sha256": "44b50934274c913699711bde5530aeadcac48bc706500738980b141adbf3b3aa",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Relatos abrahámicos, Jacob, José y el Éxodo. Se distingue el origen literario y religioso del relato de la cronología histórica, y se evita usar los paralelos con los hicsos como prueba del itinerario bíblico. Se conserva la explicación ya documentada del uso de antisemitismo."
+          },
+          {
+            "start": 33600,
+            "end": 44800,
+            "sha256": "ec4d7a0ac346c813e544830bce42d72f1d9b2abda13b304ef473cb2e646f8cd7",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Asentamientos de la Edad del Hierro, filisteos, separación de Israel y Judá, conquistas asiria y babilónica y comienzo del periodo persa. Se distinguen cronologías debatidas, tradiciones bíblicas y arqueología, sin derivar identidades actuales de una clasificación lingüística o de poblaciones antiguas."
+          },
+          {
+            "start": 44800,
+            "end": 56000,
+            "sha256": "150e185030e1e78627bb78fc4b862092897e1a07bed8a76caa4a2283e0b599e4",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Del dominio helenístico a las guerras judeorromanas. Se distingue la destrucción del Segundo Templo en el año 70 de la colonia de Adriano y de las restricciones tras la revuelta de Bar Kojba. Los porcentajes de población antigua y la afirmación de que se saló la ciudad quedan sin corroboración."
+          },
+          {
+            "start": 56000,
+            "end": 67200,
+            "sha256": "68fcaece292011e22deabca4fed28b24ae4a0c92e3944e587b423a769726916e",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Cambios en la denominación de Palestina, expansión islámica, cruzadas y periodo otomano. Se distinguen la historia del topónimo, la administración y la diversidad cambiante de comunidades. Las descripciones uniformes de siglos de convivencia quedan como caracterización del narrador."
+          },
+          {
+            "start": 67200,
+            "end": 78400,
+            "sha256": "09258674acfa6a6195bd1e0f54303c3e488a6c44ff06f14a7027765fb3619d4d",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Estimaciones demográficas de 1914, crisis del Imperio otomano y nacionalismos de finales del siglo XIX y comienzos del XX. Se añade la evidencia archivística de la prensa árabe de Jaffa anterior al Mandato. Se conserva el contraste previo sobre el Holocausto y se separan censos, estimaciones e interpretaciones."
+          },
+          {
+            "start": 78400,
+            "end": 89321,
+            "sha256": "f4f988c3cc11368c4b98674b84a7a18d10abfc54eba374e685238085ce6507d1",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+            "findings": "Mandato, guerras de 1948 y 1967, desplazamiento y reconocimientos de Palestina. Se conservan las notas anteriores y se distinguen proclamación, estatuto de observador, reconocimiento bilateral, actores políticos y medidas provisionales de la CIJ. Cierre del episodio centrado en el sufrimiento civil."
+          }
+        ]
+      }
     },
     {
       "order": 57,
@@ -23019,7 +23557,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-17",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -23032,7 +23570,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "untimedTranscriptEditorialAnalysisStarted": true,
           "untimedTranscriptNotesReviewed": 108
         },
@@ -23048,14 +23586,284 @@
             "entities": 109,
             "relations": 222,
             "biographies": 20,
-            "statements": 108,
-            "independentChecks": 29,
+            "statements": 123,
+            "independentChecks": 44,
             "verifiedTimelineEvents": 13,
             "textCharacters": 251787,
             "hasTimecodes": false
           },
-          "nextAction": "Revisar otros tramos de la transcripción (Japón, mundo medieval y guerras napoleónicas) y cotejar el audio y sus interlocutores. Mantener la diferencia entre hecho, alegación, interpretación y mito y exigir referencias externas para fechas.",
-          "percentCapUntilVerified": 49
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (251.787 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "percentCapUntilVerified": 49,
+          "textAudit": {
+            "sha256": "b5236bc8ccaa08fbc4181a3c408cbd53a1afead81f5c304196a00e41ed55b111",
+            "totalCharacters": 251787,
+            "reviewedRanges": [
+              [
+                0,
+                12000
+              ],
+              [
+                12000,
+                24000
+              ],
+              [
+                24000,
+                36000
+              ],
+              [
+                36000,
+                48000
+              ],
+              [
+                48000,
+                60000
+              ],
+              [
+                60000,
+                72000
+              ],
+              [
+                72000,
+                84000
+              ],
+              [
+                84000,
+                96000
+              ],
+              [
+                96000,
+                108000
+              ],
+              [
+                108000,
+                120000
+              ],
+              [
+                120000,
+                132000
+              ],
+              [
+                132000,
+                144000
+              ],
+              [
+                144000,
+                156000
+              ],
+              [
+                156000,
+                168000
+              ],
+              [
+                168000,
+                180000
+              ],
+              [
+                180000,
+                192000
+              ],
+              [
+                192000,
+                204000
+              ],
+              [
+                204000,
+                216000
+              ],
+              [
+                216000,
+                228000
+              ],
+              [
+                228000,
+                240000
+              ],
+              [
+                240000,
+                251787
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "b5236bc8ccaa08fbc4181a3c408cbd53a1afead81f5c304196a00e41ed55b111",
+          "unit": "characters",
+          "totalUnits": 251787,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 12000,
+              "sha256": "6ecaed3e56bff4c598f39f55d32eae6138831aa78da95d35443ad8cd250eacfc",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "La apertura anuncia los mitos históricos que cubrirá el episodio; la Atlántida de Murcia y los extraterrestres aparecen como bromas, no como hallazgos. Se reconoce la descripción pública que el invitado hace de su actividad de divulgación y de su formación. Sus opiniones cinematográficas y recuerdos de apertura no se transforman en hechos históricos."
+            },
+            {
+              "start": 12000,
+              "end": 24000,
+              "sha256": "d90feb65478027eebd87a9d423efde14726ed1917581b4855fb2993eeab4c33a",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se contrasta la cronología de Djoser y Keops con las simplificaciones de la narración. Se distinguen las estimaciones de trabajadores y las condiciones laborales de los restos que documentan organización y oficios. Se identifican la primera huelga documentada, las listas de ausencias, los papiros de Herculano y el paleocauce del Nilo. La fecha dada para el documento de ausencias requiere corrección independiente."
+            },
+            {
+              "start": 24000,
+              "end": 36000,
+              "sha256": "633ec60460d03534419f6e957150fdbc059d4b1283b3a4dacf9d2ee55f559c42",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distingue el contexto funerario egipcio de la ficción sobre trampas y tesoros. Se evita inferir la naturaleza exacta de cavidades y anomalías descritas sin excavación. Se identifica la diferencia entre Textos de las Pirámides, Textos de los Sarcófagos y Libro de los Muertos, y entre un corpus antiguo y su denominación académica moderna."
+            },
+            {
+              "start": 36000,
+              "end": 48000,
+              "sha256": "8cc6d43abab871fc0bcdeb8d77f852fb6b029273ec73cbccf2e57f75c252a906",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisa la periodización de Egipto y la transición ptolemaica a Roma. Se separan las fuentes sobre Cleopatra de su recepción cinematográfica y de anécdotas no corroboradas. Se identifica el salto del Egipto tardío a la historia institucional romana y se distingue la fundación tradicional de Roma de las fechas que estructuran su historia política."
+            },
+            {
+              "start": 48000,
+              "end": 60000,
+              "sha256": "b409ac4a16f423d0a10bdfdf5921cbb1dabadc147d66c60ede9f425bdb654791",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se concilian con el análisis previo Julio César, Alesia y Augusto. Se distingue la narración antigua de las últimas palabras de César y de Craso del hecho documentado de sus muertes. Las clasificaciones de emperadores, su autoridad y la sucesión adoptiva se tratan como contexto institucional. Se identifica a Carataco como referencia a los Anales de Tácito."
+            },
+            {
+              "start": 60000,
+              "end": 72000,
+              "sha256": "fb6265a6c13a2ac1407ce68952d2b09470d346d18e78425758d870609d4cd5ba",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se preservan los contrastes registrados de Teutoburgo, Incitatus y el incendio bajo Nerón. Se evita extraer como hechos los retratos hostiles, la psicología atribuida o las alegaciones íntimas sobre emperadores. Se distingue el inicio del Coliseo bajo los Flavios de los espectáculos anteriores y de conjeturas sobre capacidades, multitudes y representaciones de ficción."
+            },
+            {
+              "start": 72000,
+              "end": 84000,
+              "sha256": "9ee72477bc1dbc9ab9aff2a1e4b49290ccc6de0420ae3748c8f8c15e448c254d",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distingue el anfiteatro histórico de sus adaptaciones cinematográficas y se separan estimaciones de público, instrumentos y tasas de mortalidad. La obra de Gérôme se examina como recepción del siglo XIX; la pintura y su influencia visual tienen evidencia distinta del significado original de los gestos en la arena."
+            },
+            {
+              "start": 84000,
+              "end": 96000,
+              "sha256": "11a2f587ce167be11e5b8558c021757cbe87afb8b5a695a90d48eb23c27c31d0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se registra la cautela sobre proyectar categorías contemporáneas sobre Grecia, Roma y las lecturas de Safo, Aquiles y Patroclo. No se repiten conjeturas ni detalles incidentales del pasaje. Se distingue el registro material de Pompeya de recuentos generales y anécdotas reales. Se reconoce la recepción literaria de la Atlántida y se mantiene aparte de cualquier verificación arqueológica."
+            },
+            {
+              "start": 96000,
+              "end": 108000,
+              "sha256": "dfc658f6cfed20975b4590235262b7177a033895176bb58c8ddd5eb3a670aa29",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan la Atlántida y Lemuria como ideas de procedencias distintas. Las localizaciones propuestas y su vínculo con catástrofes concretas quedan como hipótesis o tradiciones. En el bloque vikingo se distinguen runas, sagas tardías, relatos externos y ficción. Se identifica a Ibn Fadlán como fuente primaria cuyo itinerario debe cotejarse."
+            },
+            {
+              "start": 108000,
+              "end": 120000,
+              "sha256": "2bd56051c0f87d53300f50a9994617bdba41a8092ada64e1a014a9ac2295b564",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan desplazamientos y asentamientos del mundo nórdico, las fuentes sobre incursiones y la atribución de prácticas culturales, con cautela respecto a los relatos tardíos. Se conserva el contraste publicado sobre el casco de Gjermundbu. La tumba Bj.581 de Birka permite verificar un resultado de ADN y diferenciarlo de una generalización sobre los roles de género."
+            },
+            {
+              "start": 120000,
+              "end": 132000,
+              "sha256": "2ff5c9f79e7771376346701c8118b3f32d826b72e56196601e98f20f31ace9de",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se conserva el hito de 1021 y se distingue la datación de Terranova de las biografías transmitidas por las sagas. La cristianización se trata como proceso regional de distinta cronología. La conversación pasa a las inquisiciones, el catarismo y la Reforma. Se distinguen las instituciones publicadas de las generalizaciones sobre persecuciones y se identifica el origen de la coprincipado de Andorra como contraste separado."
+            },
+            {
+              "start": 132000,
+              "end": 144000,
+              "sha256": "c80af0ac6adf4849529797006dd4831fe684a00be3bf75173909a049e1c47bf7",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se conservan los contrastes sobre inquisiciones y Salem, y se distingue la actuación de tribunales reales y eclesiásticos de generalizaciones nacionales y mitos sobre instrumentos. Se identifica el Malleus maleficarum como una obra polémica de finales del siglo XV. Se registra la transición a la figura histórica de Vlad III y al folclore vampírico."
+            },
+            {
+              "start": 144000,
+              "end": 156000,
+              "sha256": "391921d70416b6382642331a90aa40dcfce0adbca06f5907c4d23541c64370e5",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se concilia la trayectoria de Vlad III y su relación con el Drácula literario con el estudio ya publicado. Se mantienen aparte las anécdotas tardías, las afirmaciones no corroboradas y los detalles de violencia. Se revisan prácticas de higiene, la anécdota del rey francés y el preámbulo a la peste histórica. Se distinguen variaciones regionales y los límites metodológicos de ejemplos individuales."
+            },
+            {
+              "start": 156000,
+              "end": 168000,
+              "sha256": "8c02f22e48cb7d1966797ba25973cd9042d00e2bb134044d5a5de8b3dcae9b02",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se identifica la afirmación de que la peste negra no llegó a Escandinavia como objeto de un contraste histórico geográfico. Se omiten los detalles de presuntas conductas operativas y las explicaciones causales no documentadas. Se revisan códices, transmisión de textos, técnica, color arquitectónico y relaciones feudales antes del bloque de Japón. Se distingue cada ejemplo de una conclusión general sobre todo el milenio."
+            },
+            {
+              "start": 168000,
+              "end": 180000,
+              "sha256": "8c08c68bf64bfffb7096959ccb94338219f78ed302940ed00187422439f9b2eb",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se identifican Hagakure, la evolución del bushidō, las reformas Meiji y la batalla de Shiroyama como cuestiones distintas. Se distinguen las interpretaciones de cultura popular y la cronología institucional. Se conserva el marco histórico de la Segunda Guerra Mundial en el Pacífico y se omiten los procedimientos de violencia o autolesión. El cierre del tramo pasa a la piratería como tema histórico y literario."
+            },
+            {
+              "start": 180000,
+              "end": 192000,
+              "sha256": "09c40f31c15ff1d448ab1d59728b4dc9bef3d7800c49bdeba3553469ee5d9a65",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distingue el corso autorizado de la piratería en relación con el análisis previo y se replantea la atribución de la obra de Captain Charles Johnson como cuestión editorial discutida. Se identifican los tópicos del imaginario literario y cinematográfico y el desajuste de fecha de La isla del tesoro. Se distingue el caso de Zheng Yi Sao de las cifras y biografías no corroboradas."
+            },
+            {
+              "start": 192000,
+              "end": 204000,
+              "sha256": "62f7c0ac41bcec34a573922beb8d740f77cb928204478b7a4873995b0122009c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se conserva el contraste previo sobre la crisis judicial de Salem, incluida la diferencia entre condenas, muertes y leyendas posteriores. Se declinan las hipótesis diagnósticas retrospectivas. La conversación entra en la película sobre Napoleón. Se distingue recepción cinematográfica, información contemporánea al episodio y datos históricos contrastables."
+            },
+            {
+              "start": 204000,
+              "end": 216000,
+              "sha256": "da8bcc6924813715ec9944e086bfae635750a632d3736ee8aed10d5342cf9689",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan la campaña de Egipto, el Consulado, la coronación, el derecho civil y la restauración de la esclavitud como asuntos históricos distintos de motivaciones personales. Se conserva el contraste publicado sobre Waterloo y se distingue la cronología de las abdicaciones de las explicaciones médicas especulativas y de la reconstrucción dramática."
+            },
+            {
+              "start": 216000,
+              "end": 228000,
+              "sha256": "e3bd73e8ae9ded116cfd3f241696c2c6da606eb5f1f3165808e0b11664107944",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distinguen el exilio final de Napoleón, las tradiciones sensacionalistas acerca de Rasputín y la evidencia documental o judicial. No se repiten hipótesis clínicas ni detalles de violencia. Se identifican como verificables la cronología de los hallazgos de restos Romanov y la identificación genética, con cautela respecto a los nombres concretos de las dos hermanas propuestas."
+            },
+            {
+              "start": 228000,
+              "end": 240000,
+              "sha256": "264fc987bfec4780fc109e1b09a31d150356ef6131b2ee78f3fe15e26027450e",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se distingue la revolución rusa y el debate sobre su representación audiovisual de las lecturas sobre industrialización o legitimidad de los regímenes. El intercambio sobre la Revolución francesa se atribuye como crítica de un videojuego. Se lee el paso a agradecimientos, regalos y anécdotas. Las referencias privadas y el consumo de productos descritos en el cierre no se incorporan al registro histórico."
+            },
+            {
+              "start": 240000,
+              "end": 251787,
+              "sha256": "945110544ef4fa4b3c833e309c35a6d97a5b6e329959212e1bfb9384a85dd0f3",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Se lee completa la conversación informal de cierre sobre Suecia, su clima, costumbres y trabajo; recuerdos familiares y afirmaciones sociales o de salud quedan fuera de las notas públicas. La despedida vuelve a la divulgación histórica y a planes mencionados en el episodio. Se registra la cobertura hasta el final del archivo."
+            }
+          ]
         }
       },
       {
@@ -23079,7 +23887,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-17",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -23092,7 +23900,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -23106,11 +23914,221 @@
             "entities": 24,
             "relations": 30,
             "biographies": 1,
-            "statements": 17,
-            "independentChecks": 12,
+            "statements": 23,
+            "independentChecks": 18,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar entrevistas con audio y voces; obtener publicación revisada y datos brutos georreferenciados de la prospección subacuática; datar muestras y controlar hipótesis de cataclismos y supuestos hallazgos, sin convertir anomalías en hechos."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (136.195 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "68a62a24b65b2df1ee2cfc92533e3355adcaed680d9dba202970088829774959",
+            "totalCharacters": 136195,
+            "reviewedRanges": [
+              [
+                0,
+                9041
+              ],
+              [
+                9041,
+                17946
+              ],
+              [
+                17946,
+                27281
+              ],
+              [
+                27281,
+                36260
+              ],
+              [
+                36260,
+                45198
+              ],
+              [
+                45198,
+                54115
+              ],
+              [
+                54115,
+                62920
+              ],
+              [
+                62920,
+                71736
+              ],
+              [
+                71736,
+                80895
+              ],
+              [
+                80895,
+                89697
+              ],
+              [
+                89697,
+                98748
+              ],
+              [
+                98748,
+                107694
+              ],
+              [
+                107694,
+                116481
+              ],
+              [
+                116481,
+                125207
+              ],
+              [
+                125207,
+                133879
+              ],
+              [
+                133879,
+                136195
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "68a62a24b65b2df1ee2cfc92533e3355adcaed680d9dba202970088829774959",
+          "unit": "characters",
+          "totalUnits": 136195,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 9041,
+              "sha256": "1241a4730b03215943ed02ae028d4163980bc27823dd35431966297fa0ad46d1",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Cabecera íntegra, patrocinio y presentación. El invitado describe su formación, su trabajo audiovisual y su interés por la arqueología. Los detalles personales quedan fuera de las notas. Se preserva la presentación previa de la hipótesis del episodio."
+            },
+            {
+              "start": 9041,
+              "end": 17946,
+              "sha256": "14153ead29fff000017cedf35b3c80877c523bd366244b4cee7115d2fa2ceedb",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Presentación del complejo de Hawara, tradiciones sobre la estructura y testimonios del equipo. Se reusa la publicación geofísica de 2010. Las anomalías y el relato clásico no permiten confirmar la planta, la cifra de salas ni las hipótesis sobre una segunda esfinge."
+            },
+            {
+              "start": 17946,
+              "end": 27281,
+              "sha256": "6d4e88dccd3418191881755aacfd5cf837125ab999f906d09d62ad77ee1d8ce0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "El invitado plantea dataciones y funciones alternativas de los monumentos egipcios, civilizaciones anteriores y una explicación del Dryas Reciente. Se conserva el contraste científico previo y se distinguen hipótesis y opiniones de datos arqueológicos o climáticos."
+            },
+            {
+              "start": 27281,
+              "end": 36260,
+              "sha256": "52d77aa0f081d7a6a593fb8b38a39a6eb0f1d4668c4f32a35ab16472700c8c2b",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se leen las hipótesis sobre funciones de las pirámides y rutas mediterráneas. Se identifica el estudio del paleocauce Ahramat y se limita a su evidencia sobre el paisaje fluvial. Las analogías y las atribuciones de una ciudad a una civilización siguen siendo afirmaciones del programa."
+            },
+            {
+              "start": 36260,
+              "end": 45198,
+              "sha256": "2ddc92e2b3696aadccd7baa04ae85741634afdc39ef877c1fdf9135cc1be05bd",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se contrasta la atribución de la Gran Pirámide mediante el diario de Merer. Se conserva el expediente histórico del Beatrice, que distingue fechas documentadas, noticia del extravío e identificación del pecio. Las conjeturas sobre tecnología y otras atribuciones permanecen pendientes."
+            },
+            {
+              "start": 45198,
+              "end": 54115,
+              "sha256": "5ec023ceed08e4077d21cea25b66b42cbea46357492368e0feb46d3bfaa4b921",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se analiza la secuencia de identificación de pecios descrita por el invitado. El archivo naval permite contrastar la historia del Bonhomme Richard y el estado de las prospecciones documentadas, sin confirmar el candidato del programa. La detección remota y la opinión visual no bastan para identificar arqueológicamente un sitio."
+            },
+            {
+              "start": 54115,
+              "end": 62920,
+              "sha256": "f6de394418c2139b4cfff2e9e0da7cffcc954a8554fe12e42f8fc6c20e040dc1",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se contrasta el periodo de recuperación y conservación de las dos naves de Nemi. Las supuestas localizaciones y los relatos sobre objetos enterrados, Alarico y el rey Juan se mantienen como narraciones, tradiciones o afirmaciones sin corroboración."
+            },
+            {
+              "start": 62920,
+              "end": 71736,
+              "sha256": "7f1d5b2969c55b8f7de2be8c4fe2a4f4ee300361908574d9fcb3df1c7c0816eb",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se distinguen las experiencias de trabajo sumergido y el inicio de la exposición sobre la Atlántida. Se preserva el cotejo anterior con Timeo y Critias: la narración platónica es evidencia textual del relato. Las afirmaciones sobre la trayectoria del equipo son atribuidas."
+            },
+            {
+              "start": 71736,
+              "end": 80895,
+              "sha256": "98f5cd4192d913ca89c843a2bdfac3fd8e82ab644685a4d2c87e16b7e7ddf2ff",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se documenta el uso tradicional e histórico de los corrales de pesca. Las irregularidades en el subsuelo y las medidas alegadas requieren datos independientes y contexto estratigráfico. Se reusa el contraste previo sobre cambios relativos del nivel del mar en la bahía de Cádiz."
+            },
+            {
+              "start": 80895,
+              "end": 89697,
+              "sha256": "63ea7daf9799cf0f1f5635d568996bcba2d8773299ea7d855c115cce91d34fe0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se revisan la reconstrucción audiovisual y las interpretaciones sobre un asentamiento, el paleopaisaje y Tartessos. La semejanza con descripciones literarias y las analogías con asentamientos modernos se mantienen como argumentos del invitado."
+            },
+            {
+              "start": 89697,
+              "end": 98748,
+              "sha256": "e5b381c8d38bd76255aee509ee13afe9d86aae0af1c37f835b91e70c9157a862",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se examinan conjeturas sobre la tecnología y el cataclismo, y se conservan las publicaciones previas sobre el Dryas Reciente. Se contrasta la alusión al asteroide y el año 2032 con observaciones posteriores de la NASA, con identificación probable por la fecha."
+            },
+            {
+              "start": 98748,
+              "end": 107694,
+              "sha256": "b2680032879b36752a0de16bc81611818e2be5738dcb6b1d4dd02b9ffabc33c6",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se distinguen las interpretaciones sobre seres legendarios, longevidad e iconografía de la evidencia arqueológica. El estado de producción y la supuesta aceptación por especialistas son el relato del invitado y no validación independiente."
+            },
+            {
+              "start": 107694,
+              "end": 116481,
+              "sha256": "0e289af1e24b4e87abbd59972163f8dd66100922758f8cd849fa1cefb3d88ea6",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se revisan el debate sobre verificación por terceros, hipótesis descartadas por los interlocutores y tratamiento museístico del patrimonio. Se excluyen acusaciones personales de los contrastes públicos. La identificación arqueológica permanece por acreditar de manera independiente."
+            },
+            {
+              "start": 116481,
+              "end": 125207,
+              "sha256": "f34f1a7ff21b5e3cbac3243796b5eb078d3afd664d64b3ed96e18b956cd29160",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Debate sobre custodia, permisos, financiación y posibles ampliaciones. El equipo describe planes y relaciones de trabajo. Estas declaraciones se registran como planes y testimonios y no se usan como prueba de permisos, apoyos o actuaciones ya realizadas."
+            },
+            {
+              "start": 125207,
+              "end": 133879,
+              "sha256": "38b9826321f06cda983ba9e7ea75aaaa8948678e1972604c32304f66d63e326e",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Cierre cultural e impresiones del presentador. Se leen las referencias a navegación antigua, imágenes de cuevas, festivales y trayectoria audiovisual. Las anécdotas y los aplausos no aportan confirmación arqueológica."
+            },
+            {
+              "start": 133879,
+              "end": 136195,
+              "sha256": "5fe5fea4792fe9563682478e89b5dc4daa6b4be623b74e6f8210920f9a591905",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se verifica íntegramente la despedida, los agradecimientos y el cierre exacto del archivo."
+            }
+          ]
         }
       },
       {
@@ -23134,7 +24152,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-14",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -23147,7 +24165,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -23161,15 +24179,19 @@
             "entities": 118,
             "relations": 134,
             "biographies": 1,
-            "statements": 90,
-            "independentChecks": 61,
+            "statements": 109,
+            "independentChecks": 80,
             "verifiedTimelineEvents": 13
           },
-          "nextAction": "Cotejar audio y hablantes; continuar revisión de la conversación y contrastar anécdotas y detalles sociales con fuentes históricas. Contraste externo de Tácito, Suetonio y arqueología de las residencias imperiales incorporado 27-11-2026; no cotejo del audio. Continuar revisión por tramos del TXT; tramo 7488–9610 leído y extraído, 0,9 % de cobertura de texto registrada. No equivale a verificar todas sus afirmaciones. Revisado tramo 9610–19704; continuar en 19704. Contrastes literarios y arqueológicos, sin verificación audiovisual. Tramo 19704–28932 leído y extraído; continuar en 28932. Dos discrepancias textuales pendientes de cotejo audiovisual. Tramo 28932–42091 leído y extraído; continuar en 42091. Pendientes audio, población y evidencia de conjura.  Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Continuar en 50643. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Continuar en 61972. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo. Continuar en 72988. Tramo 8 [72988,83870) leído con SHA-256 coincidente; 12 anclas textuales. Ocho contrastes temáticos con fuentes externas (Cambridge, Oxford, UNESCO, Wiley, Polibio, museo y cronología académica): Pirro, Cartago, primera guerra y paz, financiación naval, Amílcar/Asdrúbal, Sagunto, Empúries y cronología de Aníbal. Consulta de fichas/extractos, sin cotejo audiovisual ni prueba de cifras militares. Cuatro nuevos hitos específicos; no duplicar períodos generales ya existentes. Continuar en 83870.",
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (235.957 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
           "textAudit": {
             "sha256": "48b40fc65451c5e0862485772f929e65d97158022905656c28a176555a0687b1",
             "totalCharacters": 235957,
             "reviewedRanges": [
+              [
+                0,
+                7488
+              ],
               [
                 7488,
                 9610
@@ -23201,12 +24223,177 @@
               [
                 72988,
                 83870
+              ],
+              [
+                83870,
+                108000
+              ],
+              [
+                108000,
+                132000
+              ],
+              [
+                132000,
+                156000
+              ],
+              [
+                156000,
+                180000
+              ],
+              [
+                180000,
+                204000
+              ],
+              [
+                204000,
+                228000
+              ],
+              [
+                228000,
+                235957
               ]
-            ],
-            "method": "lectura_y_extraccion_editorial_sin_cotejo_audio",
-            "offsetUnit": "utf16",
-            "lastReviewed": "2026-11-29"
+            ]
           }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "48b40fc65451c5e0862485772f929e65d97158022905656c28a176555a0687b1",
+          "unit": "characters",
+          "totalUnits": 235957,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 7488,
+              "sha256": "691d19b20f468fa46c543f92c83e27fd3c2da011c553803005af8447f113c4d3",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Cabecera, patrocinio, presentación y resumen de monarquía, república, principado y continuidad imperial oriental. Se mantienen los nodos anteriores de la tradición fundacional, Lapis Niger y lex de imperio Vespasiani. Se recoge 753 a. C. como cronología tradicional y la división por periodos como convención historiográfica."
+            },
+            {
+              "start": 7488,
+              "end": 9610,
+              "sha256": "a1ba302728b2bd22fa000798612a36d32a7bd332195e795ffd3d6ca2c96d178f",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Primer rango editorial anterior, cotejado directamente con el original de igual huella íntegra. Continúa la periodización, el formato de la entrevista y la trayectoria divulgativa del invitado. Se conserva la ficha de los participantes y la distinción entre continuidad del Imperio y periodización."
+            },
+            {
+              "start": 9610,
+              "end": 19704,
+              "sha256": "7177b2c14fdb7bc72a6407669d1625482e9626b700177273741d645b68b82324",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Segundo rango editorial anterior, cotejado con el original. Tras la introducción al formato comienzan las tradiciones de fundación, las sabinas, Tarpeya, Tito Tacio y la figura de Quirino. Se conservan las variantes anotadas de Livio, Plutarco y Propercio y el contraste entre relatos fundacionales y excavaciones del Palatino."
+            },
+            {
+              "start": 19704,
+              "end": 28932,
+              "sha256": "af1217d73fc6648cf5bfa4bfddbdc0737a3e222287543258f6fea4de2d1865dd",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Tercer rango editorial previo, cotejado con Drive: antecedentes de asentamiento, necrópolis del Foro, influencia etrusca, Sant’Omobono, Cloaca Máxima, Tarpeya y duelos legendarios. Se conservan las notas de la Eneida, Lars Porsena, Horacios y Curiacios y Marco Valerio Corvo como tradiciones de distinta evidencia."
+            },
+            {
+              "start": 28932,
+              "end": 42091,
+              "sha256": "3965d56a6a5126910f0e911f5baf7a804aedd51ff33c003c3f8fdeab945a8444",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Cuarto rango editorial anterior, cotejado con Drive: tradiciones de Servio Tulio y Mastarna, Tulia y Tarquinio, historias de Lucrecia y Bruto, y transición republicana. Se conservan el testimonio de la Tabla de Lyon, las variantes de Livio y las fichas de consulado, plebe y tribunado."
+            },
+            {
+              "start": 42091,
+              "end": 50643,
+              "sha256": "1d9040db23884d84a188fcab2565938c4e513a73cf201ac3ff28ac530a951e09",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Quinto rango editorial anterior, cotejado con Drive: Regilo y Vindicio, relato de los hijos de Bruto, magistraturas y organización política y censitaria. Se conservan las fichas anteriores de cargos, voto por centurias y conflicto de órdenes, con cautela respecto a analogías modernas."
+            },
+            {
+              "start": 50643,
+              "end": 61972,
+              "sha256": "d6caef184e2e167719b3979a1de0a8b8acc44f6f6b36ae4a87bb69d4c45ab073",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Sexto rango anterior cotejado: conflictos vecinos, Porsena, Veyes, Alia y saqueo galo, Camilo y Juno Regina. Se mantienen los contrastes previos entre Livio y Polibio y las reservas respecto a diálogos, números y reconstrucción patriótica. El cierre enlaza con la tradición del nombre secreto."
+            },
+            {
+              "start": 61972,
+              "end": 72988,
+              "sha256": "1bb654d0bcdf1d3681c484a4ec2c72df9832180a21999361673996196c1d73d7",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Séptimo rango anterior cotejado: religión cívica, Manlio Capitolino y deudas, revuelta de Sucro y represión romana. Quedan preservadas las referencias antiguas y osteoarqueológicas, junto con la separación entre tradiciones, práctica jurídica y explicaciones clínicas modernas."
+            },
+            {
+              "start": 72988,
+              "end": 83870,
+              "sha256": "e22caa1adf3a3a980c6171993bee3097900a92fc8b9dd4f4a71d67c36e36508a",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Octavo rango anterior cotejado: Pirro, Cartago, guerras púnicas, campañas de Aníbal, Empúries y Cannas. Se preservan las fuentes y cautelas previas, especialmente la situación de Cartago, la distinta evidencia para cifras y la localización cronológica de las campañas."
+            },
+            {
+              "start": 83870,
+              "end": 108000,
+              "sha256": "21f9c0697df17894e31505b61b627c6929c1babe3ef1d54db1093265091a263b",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Nuevos tramos tras el cursor anterior. Campañas finales de Escipión y Aníbal, Zama y destrucción de Cartago, retorno al relato de Virginia y el decemvirato, transmisión de las XII Tablas, formas diversas de trabajo esclavo e inicio de los juegos gladiatorios. Se distingue historia militar, composición literaria y transmisión jurídica. La violencia y las relaciones no se desarrollan en detalle."
+            },
+            {
+              "start": 108000,
+              "end": 132000,
+              "sha256": "3509e747784860e2aa7507e2237bdf1598931e0cf449728f83860c7092f83471",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Organización de espectáculos, gladiadoras, debates sobre gestos de clemencia, naumaquias y subsuelo del Coliseo, inscripciones y afición, Cómodo y vuelta a la República con Espurio Melio. Se mantienen los nodos anteriores de anfiteatro y juegos y se añaden artefactos, fuente clásica y una precisión cronológica."
+            },
+            {
+              "start": 132000,
+              "end": 156000,
+              "sha256": "7ef16aefbb0eecd156d5b0b93a00b0ced7f5d6bab1dd187ef3d8e43e98d56530",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Conflicto de órdenes y lectura de la tradición política, después Mario, Sila y Sertorio en Hispania. Se documentan Osca e Itálica y el texto entra en la carrera temprana de Julio César. La anécdota de la cierva y la intencionalidad de los dirigentes quedan atribuidas a sus tradiciones."
+            },
+            {
+              "start": 156000,
+              "end": 180000,
+              "sha256": "f38ce82e31d0d7a028197f8ed16a56c1389a62d69af436af70e867f32415b3d2",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Carrera de César, alianza con Pompeyo y Craso, Galias, ruptura republicana y guerra civil. La narración pasa de Farsalia y la muerte de Pompeyo al encuentro con Cleopatra. Se distingue la reconstrucción literaria y cinematográfica de testimonios antiguos y se anotan dos variantes de las fuentes."
+            },
+            {
+              "start": 180000,
+              "end": 204000,
+              "sha256": "ac46b2ed2fb14883b3564f78ae0b76181d494ebb61778529418f41511ee53af9",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Final de César, conflicto por su sucesión y protagonismo de Marco Antonio, Actium y paso de Octavio al principado. El tramo termina al comienzo del relato de Calígula y reutiliza el contraste de la lex de imperio Vespasiani. Se documentan el contexto arqueológico, el testimonio de adopción y la procedencia de los relieves del arco de Constantino."
+            },
+            {
+              "start": 204000,
+              "end": 228000,
+              "sha256": "4562697fd5d6c9b846649aa8262804ac46cb64d014367e8845095712c7f2523d",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Representaciones de Calígula y Nerón, papel de la guardia pretoriana, crisis de sucesión flavia y preferencias del entrevistado. Luego Adriano, Panteón y sucesión de Pertinax y Didio Juliano. Se preserva el análisis del incendio de Roma en Tácito y Suetonio. Se distinguen las interpretaciones de fuentes antiguas y los testimonios arqueológicos."
+            },
+            {
+              "start": 228000,
+              "end": 235957,
+              "sha256": "54a605397fccce9c4f3dbc75a8a432cc632d5efda92a4833f7a8650d25d28e2a",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Fin de la anécdota de Mecio Fufecio, referencias editoriales y discusión de supersticiones romanas, tablillas de maldición y digresión de Livio sobre Alejandro. Se conserva el carácter literario de las comparaciones de épocas y se cierra con la despedida del episodio."
+            }
+          ]
         }
       },
       {
@@ -23713,7 +24900,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -23726,7 +24913,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -23740,11 +24927,125 @@
             "entities": 16,
             "relations": 20,
             "biographies": 0,
-            "statements": 9,
-            "independentChecks": 5,
+            "statements": 17,
+            "independentChecks": 13,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar audio y ampliar la revisión de afirmaciones históricas; distinguir pueblos, identidades, gobiernos y grupos armados, y no extrapolar cifras sin periodo y fuente."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (89.321 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "eed2c5f83e55fa02e7100f42e09dd4e14ed9189a91a380745133b53694960869",
+            "totalCharacters": 89321,
+            "reviewedRanges": [
+              [
+                0,
+                11200
+              ],
+              [
+                11200,
+                22400
+              ],
+              [
+                22400,
+                33600
+              ],
+              [
+                33600,
+                44800
+              ],
+              [
+                44800,
+                56000
+              ],
+              [
+                56000,
+                67200
+              ],
+              [
+                67200,
+                78400
+              ],
+              [
+                78400,
+                89321
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "eed2c5f83e55fa02e7100f42e09dd4e14ed9189a91a380745133b53694960869",
+          "unit": "characters",
+          "totalUnits": 89321,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 11200,
+              "sha256": "b13d19c7bfbc51fbdddfe933249eaaefaf6401b17839fc0e86530c9707de498e",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Cabecera, planteamiento de la identidad y advertencia del narrador sobre discursos de odio. Se distinguen variación genómica, etiquetas sociales, lengua y pertenencia política. Las afirmaciones sobre uniformidad de tradiciones se mantienen atribuidas."
+            },
+            {
+              "start": 11200,
+              "end": 22400,
+              "sha256": "696ec143e99a60697fa5748ba8f7829beb322a07d011cba90072e55960ba3de4",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Se revisan las generalizaciones sobre grupos y el argumento geopolítico. Las opiniones sobre identidad nacional y derechos históricos se distinguen de los marcos jurídicos, y las atribuciones de intenciones a gobiernos quedan como interpretación del narrador."
+            },
+            {
+              "start": 22400,
+              "end": 33600,
+              "sha256": "44b50934274c913699711bde5530aeadcac48bc706500738980b141adbf3b3aa",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Relatos abrahámicos, Jacob, José y el Éxodo. Se distingue el origen literario y religioso del relato de la cronología histórica, y se evita usar los paralelos con los hicsos como prueba del itinerario bíblico. Se conserva la explicación ya documentada del uso de antisemitismo."
+            },
+            {
+              "start": 33600,
+              "end": 44800,
+              "sha256": "ec4d7a0ac346c813e544830bce42d72f1d9b2abda13b304ef473cb2e646f8cd7",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Asentamientos de la Edad del Hierro, filisteos, separación de Israel y Judá, conquistas asiria y babilónica y comienzo del periodo persa. Se distinguen cronologías debatidas, tradiciones bíblicas y arqueología, sin derivar identidades actuales de una clasificación lingüística o de poblaciones antiguas."
+            },
+            {
+              "start": 44800,
+              "end": 56000,
+              "sha256": "150e185030e1e78627bb78fc4b862092897e1a07bed8a76caa4a2283e0b599e4",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Del dominio helenístico a las guerras judeorromanas. Se distingue la destrucción del Segundo Templo en el año 70 de la colonia de Adriano y de las restricciones tras la revuelta de Bar Kojba. Los porcentajes de población antigua y la afirmación de que se saló la ciudad quedan sin corroboración."
+            },
+            {
+              "start": 56000,
+              "end": 67200,
+              "sha256": "68fcaece292011e22deabca4fed28b24ae4a0c92e3944e587b423a769726916e",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Cambios en la denominación de Palestina, expansión islámica, cruzadas y periodo otomano. Se distinguen la historia del topónimo, la administración y la diversidad cambiante de comunidades. Las descripciones uniformes de siglos de convivencia quedan como caracterización del narrador."
+            },
+            {
+              "start": 67200,
+              "end": 78400,
+              "sha256": "09258674acfa6a6195bd1e0f54303c3e488a6c44ff06f14a7027765fb3619d4d",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Estimaciones demográficas de 1914, crisis del Imperio otomano y nacionalismos de finales del siglo XIX y comienzos del XX. Se añade la evidencia archivística de la prensa árabe de Jaffa anterior al Mandato. Se conserva el contraste previo sobre el Holocausto y se separan censos, estimaciones e interpretaciones."
+            },
+            {
+              "start": 78400,
+              "end": 89321,
+              "sha256": "f4f988c3cc11368c4b98674b84a7a18d10abfc54eba374e685238085ce6507d1",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las notas anteriores, medido en UTF-16.",
+              "findings": "Mandato, guerras de 1948 y 1967, desplazamiento y reconocimientos de Palestina. Se conservan las notas anteriores y se distinguen proclamación, estatuto de observador, reconocimiento bilateral, actores políticos y medidas provisionales de la CIJ. Cierre del episodio centrado en el sufrimiento civil."
+            }
+          ]
         }
       },
       {
