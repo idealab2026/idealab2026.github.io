@@ -71,7 +71,23 @@
       "book": "./infografias/espana-solucion/libro.png"
     },
     "la-ola-que-viene": {
-      "chapters": {},
+      "chapters": {
+        "Mcx1aX_xZ8s": "./infografias/la-ola-que-viene/Mcx1aX_xZ8s.png",
+        "qqJgP3bsBzo": "./infografias/la-ola-que-viene/qqJgP3bsBzo.png",
+        "MTZNjShrrfk": "./infografias/la-ola-que-viene/MTZNjShrrfk.png",
+        "AA-oFBdweKA": "./infografias/la-ola-que-viene/AA-oFBdweKA.png",
+        "-TKfZ_6izeE": "./infografias/la-ola-que-viene/-TKfZ_6izeE.png",
+        "OlGWnalF1dk": "./infografias/la-ola-que-viene/OlGWnalF1dk.png",
+        "G6EuuX3NPD4": "./infografias/la-ola-que-viene/G6EuuX3NPD4.png",
+        "InZ1s9rGzvc": "./infografias/la-ola-que-viene/InZ1s9rGzvc.png",
+        "XhBNnugYrJs": "./infografias/la-ola-que-viene/XhBNnugYrJs.png",
+        "4XnmPgEvQf4": "./infografias/la-ola-que-viene/4XnmPgEvQf4.png",
+        "Rghd1Jcmaxo": "./infografias/la-ola-que-viene/Rghd1Jcmaxo.png",
+        "hMzBJCm6y6U": "./infografias/la-ola-que-viene/hMzBJCm6y6U.png",
+        "Or20NY846m4": "./infografias/la-ola-que-viene/Or20NY846m4.png",
+        "23T7OIwjAcE": "./infografias/la-ola-que-viene/23T7OIwjAcE.png",
+        "jxyLtYfYGpc": "./infografias/la-ola-que-viene/jxyLtYfYGpc.png"
+      },
       "book": "./infografias/la-ola-que-viene/libro.png"
     },
     "psicologia-dinero": {
