@@ -63,7 +63,11 @@
       "book": "./infografias/1984/libro.png"
     },
     "espana-solucion": {
-      "chapters": {},
+      "chapters": {
+        "HCQadmsJltc": "./infografias/espana-solucion/HCQadmsJltc.png",
+        "V2dHYG3YhDA": "./infografias/espana-solucion/V2dHYG3YhDA.png",
+        "q5bQrqF08Ro": "./infografias/espana-solucion/q5bQrqF08Ro.png"
+      },
       "book": "./infografias/espana-solucion/libro.png"
     },
     "la-ola-que-viene": {
