@@ -29,8 +29,8 @@ const videos=["rLGs5AXE5iQ","WPW8yHSduFA","z-0I92HGceY","KxrKZU9T_6I","82W2taMMs
 const expectedNodes=[105,28,30,130,28],expectedEdges=[181,36,38,191,35],
       expectedMarkers=[777,1006,1483,840,1019];
 const expectedDocumentaryNotes=[12,9,5,5,5];
-assert(reg.total===74&&reg.counts.uniqueSources===71&&reg.counts.inReview===reg.inReview.length,
-  "El inventario 74/71 está desincronizado");
+assert(reg.total===reg.sourceCatalog.entries.length&&reg.counts.uniqueSources===reg.total-reg.counts.duplicateEntries&&reg.counts.inReview===reg.inReview.length,
+  "El inventario está desincronizado");
 assert(!source.includes("docs.google.com/document/d/"),
   "Los documentos privados no deben entrar al bundle de La Telaraña");
 assert(html.includes('src="./fuentes-70-74-frattini-inicial.js'),

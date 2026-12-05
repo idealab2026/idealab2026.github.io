@@ -1,16 +1,16 @@
 {
   "version": 2,
   "updatedAt": "2026-12-05",
-  "scope": "Registro interno de 74 entradas, 71 fuentes distintas y tres duplicaciones de referencias. Cinco aportaciones manuales F70–F74 (Eric Frattini) tienen transcripciones completas en Google Docs con marcas temporales, leídas de vuelta, pero sin cotejo audiovisual. La web no publica esta tabla ni el texto completo de los documentos.",
-  "total": 74,
+  "scope": "Registro interno de 75 entradas, 72 fuentes distintas y tres duplicaciones de referencias. Cinco aportaciones manuales F70–F74 (Eric Frattini) tienen transcripciones completas en Google Docs con marcas temporales, leídas de vuelta, pero sin cotejo audiovisual. La web no publica esta tabla ni el texto completo de los documentos.",
+  "total": 75,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 68,
+    "inReview": 69,
     "notStarted": 3,
-    "pending": 71,
+    "pending": 72,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 71
+    "uniqueSources": 72
   },
   "reviewed": [
     {
@@ -10728,15 +10728,43 @@
           }
         ]
       }
+    },
+    {
+      "order": 75,
+      "videoId": "MDoOxMDOJDc",
+      "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+      "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+      "status": "texto_completo_con_contrastes_audio_pendiente",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-75-lorenzo-ramirez.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": false,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Adrià Solà Pastor",
+        "Lorenzo Ramírez"
+      ],
+      "sourceNodesDocumented": 124,
+      "sourceRelationsDocumented": 132,
+      "documentaryChecks": 12,
+      "sourceTimelineVerifiedEventsCommitted": 3,
+      "timelineEventIds": [
+        "study-f75-banco-popular-resolucion-2017",
+        "study-f75-reserva-federal-blackrock-2020",
+        "study-f75-acuerdo-iran-arabia-saudita-2023"
+      ],
+      "lastUpdated": "2026-12-05",
+      "qualityNotes": "1.362/1.362 segmentos del TXT de YouTube reabierto en Drive. Minutajes automáticos y turnos pendientes de cotejo en audio. Las menciones y las hipótesis no acreditan relaciones sustantivas."
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 552,
+    "committedVerifiedEvents": 555,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 419,
+    "fromSourceInReview": 422,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11410,6 +11438,11 @@
         "study-vf150-mashal-1997",
         "study-vf150-yassin-2004",
         "study-vf150-rantisi-2004"
+      ],
+      "75": [
+        "study-f75-banco-popular-resolucion-2017",
+        "study-f75-reserva-federal-blackrock-2020",
+        "study-f75-acuerdo-iran-arabia-saudita-2023"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",
@@ -11525,8 +11558,8 @@
     "exclusionNote": "Otros 18 cuadernos Cultura (279 entradas) no se incorporan automáticamente a La Telaraña; son en su mayoría libros y materiales de proyectos distintos.",
     "duplicateRecords": 3,
     "uniqueNotebookSources": 64,
-    "extraVideos": 7,
-    "uniqueTotalIncludingExtras": 71,
+    "extraVideos": 8,
+    "uniqueTotalIncludingExtras": 72,
     "allTitlesRecovered": true,
     "entriesWithoutOriginalURL": 3,
     "metadataSource": "TSV de NotebookLM adjuntado por el usuario el 09/11/2026, validado 67/67",
@@ -30228,6 +30261,286 @@
             "textualTimestampMarkers": 1019
           }
         }
+      },
+      {
+        "order": 75,
+        "notebook": null,
+        "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "originalUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "videoId": "MDoOxMDOJDc",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "texto_completo_con_contrastes_audio_pendiente",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 10274,
+        "episodePublishedDate": "2026-11-26",
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-05",
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptFormat": "TXT_with_timestamped_caption_segments",
+          "timecodedTranscriptSource": "youtube_auto_captions_es",
+          "timecodedTranscriptSegments": 1362,
+          "timecodedTranscriptBytes": 211209,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 207742,
+          "timecodedTranscriptSha256": "f1b61cffd9a6004eef3970861fbc4f0db120dd47dba7e43e1e9015abc3a3e32c",
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptImportedAt": "2026-12-05"
+        },
+        "analysisCoverage": {
+          "percent": 79,
+          "state": "texto_integro_con_audio_y_qa_pendientes",
+          "readyForDeepReview": false,
+          "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
+          "audioVerified": false,
+          "signals": {
+            "entities": 124,
+            "relations": 132,
+            "biographies": 0,
+            "statements": 28,
+            "independentChecks": 12,
+            "verifiedTimelineEvents": 3,
+            "captionSegments": 1362
+          },
+          "nextAction": "Cotejar audio y revisar los contrastes pendientes. Lectura textual íntegra y contrastes documentales publicados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "f1b61cffd9a6004eef3970861fbc4f0db120dd47dba7e43e1e9015abc3a3e32c",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1362,
+            "reviewedRanges": [
+              [
+                0,
+                95
+              ],
+              [
+                95,
+                195
+              ],
+              [
+                195,
+                295
+              ],
+              [
+                295,
+                395
+              ],
+              [
+                395,
+                495
+              ],
+              [
+                495,
+                590
+              ],
+              [
+                590,
+                685
+              ],
+              [
+                685,
+                785
+              ],
+              [
+                785,
+                885
+              ],
+              [
+                885,
+                985
+              ],
+              [
+                985,
+                1085
+              ],
+              [
+                1085,
+                1185
+              ],
+              [
+                1185,
+                1280
+              ],
+              [
+                1280,
+                1362
+              ]
+            ],
+            "reviewedSegments": 1362,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 1362,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Cotejo de subtítulos con audio, revisión editorial integral y alegaciones señaladas que requieren documentos específicos."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "f1b61cffd9a6004eef3970861fbc4f0db120dd47dba7e43e1e9015abc3a3e32c",
+          "unit": "caption_segments",
+          "totalUnits": 1362,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 95,
+              "sha256": "91e88aab079ba3392bcd5d01ed3e0bd3af2125634c8e7a6164bcb92b76bb4d71",
+              "startSec": 0,
+              "endSec": 737,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Presentación y avance, llamada a suscribirse, conversación desde 3:01. Carta a los Efesios, tentación de Jesús, Leviatán, Nietzsche, Antonio Herrero. Marco confesional y tesis sobre poder público-corporativo, emergencias e incentivos. China y representación política como interpretaciones. Referencia deformada a Madeleine Albright e Irak, sin adoptar la cifra transcrita."
+            },
+            {
+              "start": 95,
+              "end": 195,
+              "sha256": "31239244db9fb8b2f5aa9ccddbfbc0e08b27b41b8c9056a963500f3f8baed559",
+              "startSec": 737,
+              "endSec": 1503,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Marco moral y anuncio identificado de Revolut Business (13:14–14:51). FMI, BCE, Comisión Europea, Rato, Strauss-Kahn, Lagarde, Von der Leyen, Draghi. Macron/Rothschild, Merz/BlackRock, Starmer/Truss/Sunak, Meloni, Sánchez, Trump. Separar cargos, fechas y condenas de las generalizaciones. Plus Ultra, Ábalos/Koldo, Zapatero/Felipe González, UCO y PSOE: preguntas, impresiones y teorías de motivación; evitar enlaces afirmativos sin expediente."
+            },
+            {
+              "start": 195,
+              "end": 295,
+              "sha256": "fb173c91569a9c5503c4e0722873c46a9dbe045102b4d82bda206f3633ac0960",
+              "startSec": 1503,
+              "endSec": 2269,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Feijóo y conjeturas sobre Pedro Sánchez y OTAN; Transición, 15-M, Podemos, Ciudadanos, Albert Rivera, Pablo Iglesias, Open Society, Soros, Bilderberg, Vox. Ministerio del Interior y dosieres como relato personal. Cumbre de Guadalupe, Carter, Giscard d’Estaing, Jomeini, Comisión Trilateral, CFR, FMI, Hoover/FBI. Comprobar cronología con archivos; separar la tesis de que se decidió instalar al régimen de los documentos de la reunión. Atribución oral errónea o ambigua de Confesiones de un sicario económico."
+            },
+            {
+              "start": 295,
+              "end": 395,
+              "sha256": "cd915591bef15a1b9c9403a5e2f6b6363599dd66a77953ef9372355ca6b86c83",
+              "startSec": 2269,
+              "endSec": 3023,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Hayek, ventana de Overton, Tocqueville, Gene Sharp y Huntington. Distinguir las aportaciones de Sharp sobre no violencia y el concepto soft power de Joseph Nye. Cámaras de eco; cambio climático, mitigación y adaptación; escenarios del petróleo; 11-S, era Bush, referencia a Wesley Clark, operación mediática sobre la pandemia según el invitado, pases COVID, flujos migratorios, ICE, biometría en frontera. Las hipótesis de diseño deliberado quedan como tales."
+            },
+            {
+              "start": 395,
+              "end": 495,
+              "sha256": "63d92207b4e090262d26a154be99a181dad5e414cfe774d286a9f9cc08118346",
+              "startSec": 3023,
+              "endSec": 3798,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "CBDC, euro digital y cartera de identidad digital; dinero y patrón oro, actividad de bancos centrales desde 2008. Llamada a suscribirse. Distinción entre uso de tecnología y fiscalización, método documental y sesgo de confirmación, testimonio sobre su actividad periodística y vuelta con César Vidal. Documento de una administración autonómica supuestamente compuesto para la maqueta de un periódico, sin inferir su autoría ni identificar la administración."
+            },
+            {
+              "start": 495,
+              "end": 590,
+              "sha256": "58d83d50417460a389b958c9cecb3b4bf8188887b9e9595b1ec46d33d47fcb88",
+              "startSec": 3798,
+              "endSec": 4531,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Publicidad, titulares y amenazas como testimonios, El Mundo y El director de David Jiménez. Financial Times, The Wall Street Journal, Bloomberg como medios consultados, y consulta de perspectivas nacionales distintas. Meloni, Netanyahu, Trump, Orbán, G7/G20. Monetaria, migración y empleo, deuda y rescates, Bernanke y bonos. Distinguir base monetaria de M2 y la aseveración sobre dólares emitidos en 2020 de las series oficiales."
+            },
+            {
+              "start": 590,
+              "end": 685,
+              "sha256": "b38a33af95351f9cb3a975fc4af098dc075133025bda1e5b728fcf4b234bd558",
+              "startSec": 4531,
+              "endSec": 5249,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Fed, BlackRock y JPMorgan en programas durante la pandemia, Ucrania y Gaza como ejemplos de reconstrucción, Nvidia y DeepSeek, Genesis Mission frente a Stargate, Palantir y La república tecnológica. Bukele, Milei, Banco Popular, litigio europeo, argumentos de Huerta de Soto, Venezuela, Sáhara y Marcha Verde, Hassan II y Juan Carlos I, atribución de los mundiales y motivos supuestos. Distinguir en la Transición las fechas de Kissinger/Reagan, cargos y posterioridad y buscar documentación diplomática."
+            },
+            {
+              "start": 685,
+              "end": 785,
+              "sha256": "a78f4dcd1f659dbc2eaf948ee0f63652a8776d4b2234caa049a435d21d7178be",
+              "startSec": 5249,
+              "endSec": 5989,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Valoraciones del invitado sobre Milei, Caputo y Bukele. Dinámica de citas con Orwell y Balzac, preguntas rápidas y un corte de subtítulos. La conversación vuelve a empleo, migración y deuda en España y a la diferencia que el invitado formula entre causar o tolerar inseguridad."
+            },
+            {
+              "start": 785,
+              "end": 885,
+              "sha256": "4b22d804d6fae90b54d6956771fe201138a0f8aca0e115e8402698b09fc135e5",
+              "startSec": 5989,
+              "endSec": 6734,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Política migratoria y servicios, empleo anterior en Expansión y experiencia de ahorro e hipoteca. Graham, Buffett, Dalio, gasto de capital en IA, SpaceX y salidas a bolsa como previsiones. Palantir, Thiel, In-Q-Tel, Vance, PayPal, Meta y legislación tras el 11-S. Distinguir inversión inicial, constitución jurídica y tesis de control político."
+            },
+            {
+              "start": 885,
+              "end": 985,
+              "sha256": "3097cf6ad9e632e41671f42740b9fdc0635c7b839d12b71b78b8ec1fa1321991",
+              "startSec": 6734,
+              "endSec": 7493,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Contratos y datos públicos según el relato; atribución de usos bélicos y de acceso a datos a Palantir; Anthropic, OpenAI, Dario Amodei y Sam Altman, Alex Karp, fondos BlackRock/Vanguard/State Street. Distinguir gestión de activos y control corporativo. Johnny Vedmore, Bentham, Shoshana Zuboff, Curtis Yarvin, La república tecnológica. Movilización pacífica y uso de agua y energía para centros de datos; acusaciones sobre informes de seguridad y datos sanitarios sin corroborar."
+            },
+            {
+              "start": 985,
+              "end": 1085,
+              "sha256": "90af2b74e19c2cb862f608e1d92fa3112f7cde7acaa98de79809a4deccd72147",
+              "startSec": 7493,
+              "endSec": 8225,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Gran Reinicio/WEF y el programa de César Vidal; Schwab y tesis de fundación, pandemia, comunicación y rumores sobre jubileo. Trabajo y miedos del periodista. Presenta el 11-M y su hipótesis sobre Gladio, sectores de inteligencia y terceros países, así como su salida de medios que defendían la atribución a ETA. El registro judicial es independiente de las hipótesis no acreditadas."
+            },
+            {
+              "start": 1085,
+              "end": 1185,
+              "sha256": "9ba1d71ac5f386ca14b36fc2748b7be26b1402d5d4d4bcef84e17221a6196e09",
+              "startSec": 8225,
+              "endSec": 8979,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "11-M (sumario, Leganés, alegación de encubrimiento y reacciones), 11-S, 7-J, Siria y OPAQ como vías de contraste por caso. Debate sobre 7 de octubre, Hamás, Gobierno de Israel, Qatar, Haaretz, festival Nova, alegaciones sobre inacción, fuego amigo y distintas responsabilidades; distinguir investigaciones y demandas de las afirmaciones causales, evitar generalizaciones colectivas."
+            },
+            {
+              "start": 1185,
+              "end": 1280,
+              "sha256": "5b97bc1d300d0b0558ead9648adfb5eaaf7aa4377e2685dc4e85ce6bea2f3747",
+              "startSec": 8979,
+              "endSec": 9685,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Continúa 7 de octubre, advertencias y relatos de prensa; valoración sobre Gaza, Líbano, Netanyahu y la Knéset. Historia y papel de Hezbolá, Irán y Siria, Golán, Consejo de Seguridad, relaciones China-Irán y Ruta de la Seda, oro, dólar y dilema de Triffin. Vuelta a visión teológica y cartas mencionadas por el invitado. El ensayo geopolítico y los relatos personales no equivalen a expedientes ni a pruebas estadísticas."
+            },
+            {
+              "start": 1280,
+              "end": 1362,
+              "sha256": "032fedf73e858a6d56822e1e74555af4269751a03bd911380150c9e5a5248c4a",
+              "startSec": 9685,
+              "endSec": 10274,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
+              "findings": "Ben-Gvir, Pete Hegseth, religión institucional, Nietzsche y libre albedrío. Rectificación del invitado sobre su previsión de invasión, tesis de reparto pactado, Maidán/Donbás, Victoria Nuland, Putin, Nixon/Kissinger/Mao/Brézhnev, OTAN, Estonia y Alaska, previsiones de guerra y Ártico. Contrastar la cronología de 2014/2022 con documentos internacionales; distinguir interpretaciones y predicciones. Despedida, regalo y frase elegida en una conversación previa."
+            }
+          ]
+        }
       }
     ]
   },
@@ -30793,7 +31106,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 28,
+    "captionFilesWithTimecodes": 29,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

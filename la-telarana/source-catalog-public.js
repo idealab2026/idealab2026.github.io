@@ -1,4 +1,4 @@
-/* Catálogo público F01–F74: no incluye transcripciones, documentos privados ni URL internas; porcentaje editorial aproximado. */
+/* Catálogo público F01–F75: no incluye transcripciones, documentos privados ni URL internas; porcentaje editorial aproximado. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2148,6 +2148,40 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "recordedStatements": 15,
       "recordedChecks": 24,
       "originalUnavailable": false
+    }
+  },
+  {
+    "order": 75,
+    "title": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+    "percent": 79,
+    "percentInherited": false,
+    "creator": "Adrià Solà Pastor",
+    "participants": [
+      "Adrià Solà Pastor",
+      "Lorenzo Ramírez"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 10,
+      "targetStatements": 12,
+      "targetReferences": 5,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 28,
+      "recordedChecks": 12,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 1362,
+        "totalSegments": 1362,
+        "complete": false
+      }
     }
   }
 ];

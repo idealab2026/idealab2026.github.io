@@ -16,7 +16,7 @@ const start=at+prefix.length;
 const rows=JSON.parse(src.slice(start).trim().replace(/;\s*$/,""));
 const internal=new Map(registry.sourceCatalog.entries.map(x=>[x.order,x]));
 const publicByOrder=new Map(rows.map(x=>[x.order,x]));
-assert(rows.length===74 && internal.size===74 && publicByOrder.size===74,"Inventario de fuentes desincronizado");
+assert(rows.length===registry.total && internal.size===rows.length && publicByOrder.size===rows.length,"Inventario de fuentes desincronizado");
 function progressV2(parent,registry){
  const s=parent.analysisCoverage?.signals||{},t=parent.tracking||{};
  const chars=Number(t.untimedTranscriptCharacters||t.transcriptCharactersReadBack||0);
@@ -92,7 +92,7 @@ for(const row of rows){
 }
 if(check){
  assert.equal(mismatches.length,0,"Desfase entre porcentajes publicados y registro: "+JSON.stringify(mismatches));
- console.log("OK: 74 entradas, porcentajes públicos sincronizados con inventario");
+ console.log("OK: "+rows.length+" entradas, porcentajes públicos sincronizados con inventario");
 }else{
  if(mismatches.length)fs.writeFileSync(catalogPath,src.slice(0,start)+JSON.stringify(rows,null,2)+";\n");
  console.log("Sync: "+mismatches.length+" indicadores actualizados (sin datos privados): "+mismatches.map(x=>"F"+x.order+" "+x.from+"→"+x.to).join(", "));

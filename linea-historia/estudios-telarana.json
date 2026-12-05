@@ -1421,6 +1421,13 @@
             "type": "acusacion_controvertida_atribuida_no_documental",
             "limits": "La hipótesis de Villarejo sobre una participación de servicios de inteligencia extranjeros en el 11-M no está avalada por los documentos oficiales de este acontecimiento. El enlace identifica la existencia de la acusación, nunca una prueba de autoría."
           }
+        ],
+        "otherSourceMentions": [
+          {
+            "sourceOrder": 75,
+            "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc&t=7871s",
+            "note": "F75 vuelve sobre el 11-M y expone la hipótesis del invitado. La atribución de responsabilidades se contrasta con las resoluciones judiciales."
+          }
         ]
       }
     },
@@ -2476,7 +2483,14 @@
           "f30-ukraine"
         ],
         "temporalRelationToSource": "posterior_al_episodio",
-        "methodologicalLimits": "Hecho documentado externamente y clasificado por cronología relativa a la emisión del 17/02/2022. No atribuir al invitado afirmaciones, previsiones o conocimiento de información posterior sin transcripción íntegra y audio cotejado."
+        "methodologicalLimits": "Hecho documentado externamente y clasificado por cronología relativa a la emisión del 17/02/2022. No atribuir al invitado afirmaciones, previsiones o conocimiento de información posterior sin transcripción íntegra y audio cotejado.",
+        "otherSourceMentions": [
+          {
+            "sourceOrder": 75,
+            "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc&t=9850s",
+            "note": "Ramírez recuerda su previsión inicial y expone una interpretación del conflicto. Esta mención contextualiza su revisión sin modificar el hito documentado."
+          }
+        ]
       }
     },
     {
@@ -2769,6 +2783,11 @@
             "sourceOrder": 73,
             "sourceUrl": "https://www.youtube.com/watch?v=KxrKZU9T_6I&t=4078s",
             "note": "F73 lo atribuye en parte a un fallo del Shin Bet. Se conserva como interpretación del entrevistado, no dictamen judicial."
+          },
+          {
+            "sourceOrder": 75,
+            "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc&t=8560s",
+            "note": "F75 discute los ataques y la respuesta institucional. Las hipótesis sobre conocimiento previo se distinguen de los hechos documentados."
           }
         ]
       }
@@ -16642,6 +16661,98 @@
             "note": "Edición de 4 de diciembre de 1970 con información datada en Burgos el día 3."
           }
         ]
+      }
+    },
+    {
+      "id": "study-f75-banco-popular-resolucion-2017",
+      "y": 2017.4301369863015,
+      "t": "La Junta Única de Resolución adopta el dispositivo para Banco Popular",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contexto documental",
+      "d": "La Junta Única de Resolución adoptó el dispositivo para Banco Popular Español después de que el BCE evaluara el 6 de junio que la entidad era inviable o probablemente inviable. Se aplicó la venta del negocio a Banco Santander.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2017-06-07",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Junta Única de Resolución · decisión sobre Banco Popular",
+          "url": "https://www.srb.europa.eu/en/node/315"
+        },
+        "relatedTelarana": [
+          "f75-episodio"
+        ],
+        "methodologicalLimits": "La documentación establece la decisión y su fecha. La interpretación de un experimento institucional pertenece al invitado."
+      }
+    },
+    {
+      "id": "study-f75-reserva-federal-blackrock-2020",
+      "y": 2020.2267759562842,
+      "t": "La Reserva Federal de Nueva York contrata a BlackRock para la facilidad de crédito corporativo secundario",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contexto documental",
+      "d": "La Reserva Federal de Nueva York contrató a BlackRock Financial Markets Advisory como gestor en el programa de compras de deuda corporativa en el mercado secundario, establecido durante la crisis provocada por la pandemia.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2020-03-24",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Reserva Federal de Nueva York · Secondary Market Corporate Credit Facility",
+          "url": "https://www.newyorkfed.org/markets/secondary-market-corporate-credit-facility"
+        },
+        "relatedTelarana": [
+          "f75-episodio"
+        ],
+        "methodologicalLimits": "La documentación acredita el contrato de un programa concreto. Las imputaciones de beneficio indebido de la entrevista requieren pruebas separadas."
+      }
+    },
+    {
+      "id": "study-f75-acuerdo-iran-arabia-saudita-2023",
+      "y": 2023.186301369863,
+      "t": "Irán y Arabia Saudí anuncian el restablecimiento de relaciones diplomáticas",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F75 · contexto documental",
+      "d": "Irán y Arabia Saudí anunciaron en Pekín el acuerdo para restablecer relaciones diplomáticas y reabrir sus embajadas. El comunicado recoge el papel de China como anfitriona de las conversaciones.",
+      "g": [
+        "Asia"
+      ],
+      "p": [
+        "CHN",
+        "IRN",
+        "SAU"
+      ],
+      "investigation": {
+        "sourceOrder": 75,
+        "sourceTitle": "El Mundo Que Conocías Se Acabó: La Conversación Más Cruda Sobre El Poder Y El Dinero Que Escucharás",
+        "sourceUrl": "https://www.youtube.com/watch?v=MDoOxMDOJDc",
+        "status": "hecho_documentado",
+        "date": "2023-03-10",
+        "datePrecision": "día",
+        "confirmedBy": {
+          "label": "Comunicado trilateral de China, Arabia Saudí e Irán",
+          "url": "https://www.mfa.gov.cn/eng./zy/gb/202405/t20240531_11367487.html"
+        },
+        "relatedTelarana": [
+          "f75-episodio"
+        ],
+        "methodologicalLimits": "El comunicado acredita el acuerdo diplomático. La comparación del invitado con sucesos posteriores es una interpretación geopolítica."
       }
     }
   ]
