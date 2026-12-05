@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -15907,6 +15907,118 @@
           "twp253-frus-memo-1973"
         ],
         "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-cia-1947",
+      "y": 1947,
+      "t": "National Security Act de 1947 y creación de la CIA",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1947-07-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1947-07-26 · Norma y contexto institucional",
+          "url": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/"
+        },
+        "relatedTelarana": [
+          "twp253-cia-1947"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-cni-filtraciones-2023",
+      "y": 2023,
+      "t": "Investigación judicial por presunta filtración de información del CNI a EE. UU.",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-12-04",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2023-12-04 · Actuación judicial referida por prensa",
+          "url": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml"
+        },
+        "relatedTelarana": [
+          "twp253-cni-filtraciones-2023"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-oig-contra",
+      "y": 1997,
+      "t": "Informe del inspector general del DOJ sobre la controversia CIA-Contra-cocaína",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1997-12-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1997-12-17 · Informe de supervisión institucional",
+          "url": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm"
+        },
+        "relatedTelarana": [
+          "twp253-oig-contra"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-atf-fast-furious",
+      "y": 2012,
+      "t": "Comparecencia del inspector general sobre Fast and Furious",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2012-09-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2012-09-20 · Documento de control parlamentario",
+          "url": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters"
+        },
+        "relatedTelarana": [
+          "twp253-atf-fast-furious"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de alegaciones personales del entrevistado."
       }
     }
   ]
