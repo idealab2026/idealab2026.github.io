@@ -15,3 +15,7 @@ Las once láminas editoriales de IDEA LAB acompañan al Libro I y a los diez epi
 | [II.8 · La cuestión militar](https://www.youtube.com/watch?v=xtYHRWef2ew) | Tensión entre el rechazo a la gloria militar y el recurso a mercenarios. |
 | [II.9 · Las religiones](https://www.youtube.com/watch?v=B438XI8gPc0) | La diversidad de cultos y el lugar de Mitra en el relato, el límite de la persuasión y las restricciones para ocupar cargos. |
 | [II.10 · La conclusión](https://www.youtube.com/watch?v=PDeiGR1YPHs) | La defensa de los bienes comunes por Hitlodeo y las reservas que conserva el narrador. |
+
+## Edición ampliada
+
+Las once fichas y el panorama general incorporan una lectura cotejada con el texto de la obra. Los grabados conservan su composición. Las notas desarrollan el argumento de Hitlodeo y las reservas del personaje de Moro. Explican cómo se organizan el trabajo y el reparto, quién sostiene los comedores, qué se exige a los viajeros, cómo se sufraga la guerra y hasta dónde llega la tolerancia religiosa.
