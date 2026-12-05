@@ -16384,6 +16384,230 @@
         ],
         "methodologicalLimits": "Contexto documental; no acredita el conjunto de acusaciones del entrevistado."
       }
+    },
+    {
+      "id": "study-twp253-lucum-ingreso-2008",
+      "y": 2008,
+      "t": "Ingreso de 100 millones de dólares en la cuenta de Lucum",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2008-08-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2008-08-08 · Hecho documentado por Fiscalía",
+          "url": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+        },
+        "relatedTelarana": [
+          "twp253-lucum-ingreso-2008"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-ginebra-archivo-2021",
+      "y": 2021,
+      "t": "Comunicación del archivo parcial de las diligencias de Ginebra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-12-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2021-12-13 · Actuación fiscal documentada",
+          "url": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+        },
+        "relatedTelarana": [
+          "twp253-ginebra-archivo-2021"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-rosell-absolucion-2019",
+      "y": 2019,
+      "t": "Confirmación en apelación de la absolución de Sandro Rosell",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2019-07-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2019-07-03 · Resolución judicial referida por prensa",
+          "url": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml"
+        },
+        "relatedTelarana": [
+          "twp253-rosell-absolucion-2019"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-rosell-querella-archivo-2023",
+      "y": 2023,
+      "t": "Archivo de la querella de Rosell contra Villarejo y otros agentes",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-11-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2023-11-28 · Actuación judicial referida por prensa",
+          "url": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/"
+        },
+        "relatedTelarana": [
+          "twp253-rosell-querella-archivo-2023"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-rosell-querella-apelacion-2024",
+      "y": 2024,
+      "t": "Confirmación del archivo de la querella de Rosell",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-03-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2024-03-05 · Actuación judicial referida por prensa",
+          "url": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html"
+        },
+        "relatedTelarana": [
+          "twp253-rosell-querella-apelacion-2024"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-metodo3-testimonio-2014",
+      "y": 2014,
+      "t": "Declaración judicial del exdirector de Método 3 sobre encargos de información",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2014-11-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2014-11-10 · Declaración judicial referida por prensa",
+          "url": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml"
+        },
+        "relatedTelarana": [
+          "twp253-metodo3-testimonio-2014"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-real-madrid-voto-2007",
+      "y": 2007,
+      "t": "Sentencia civil sobre el voto por correo del Real Madrid en 2006",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2007-02-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2007-02-01 · Resolución judicial reproducida",
+          "url": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331"
+        },
+        "relatedTelarana": [
+          "twp253-real-madrid-voto-2007"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
+    },
+    {
+      "id": "study-twp253-negreira-testificales-2026",
+      "y": 2026,
+      "t": "Últimas declaraciones testificales conocidas en la instrucción del caso Negreira",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-11-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2026-11-13 · Actualización procesal referida por prensa",
+          "url": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/"
+        },
+        "relatedTelarana": [
+          "twp253-negreira-testificales-2026"
+        ],
+        "methodologicalLimits": "Contexto documental; se distinguen hechos, declaraciones, archivos y alegaciones no acreditadas."
+      }
     }
   ]
 }
