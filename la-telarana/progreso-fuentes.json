@@ -6687,7 +6687,7 @@
       "sourceRelationsDocumented": 161,
       "imageRuntimeVerified": false,
       "timelineVerifiedEventsCommitted": 7,
-      "qualityNotes": "Quinta revisión 18-11-2026: 116 entidades y 163 relaciones. +5 hitos históricos comprobados F69 (total 7); Hermanos 1979–84, Moisés 1984–85, Salomón 1991 y récord 747; Litani 1978, Paz para Galilea 1982, retirada ONU 2000. Cifra de 1500 pasajeras/os no atribuible con certeza al audio; agua como hipótesis. 1 nota HispantTV sin texto localizable; 0 audio/minutos comprobados.\n18/11 sexta revisión cruzada: 2 aristas de F69 retiradas (no identificación de autor judicial y rumor sobre particular), con contexto preservado en nodos. Las 39 relaciones independientes verificadas no cambian; un testimonio sobre ejecución por Mossad no es confirmación oficial de unidad. Relación judicial y DGST se vinculan en F73 por su nombre común, sin atribuir ataque a Gobierno español.",
+      "qualityNotes": "Revisión íntegra del TXT original de Drive, sin minutaje verificable. Audio y revisión editorial integral pendientes. Quinta revisión 18-11-2026: 116 entidades y 163 relaciones. +5 hitos históricos comprobados F69 (total 7); Hermanos 1979–84, Moisés 1984–85, Salomón 1991 y récord 747; Litani 1978, Paz para Galilea 1982, retirada ONU 2000. Cifra de 1500 pasajeras/os no atribuible con certeza al audio; agua como hipótesis. 1 nota HispantTV sin texto localizable; 0 audio/minutos comprobados.\n18/11 sexta revisión cruzada: 2 aristas de F69 retiradas (no identificación de autor judicial y rumor sobre particular), con contexto preservado en nodos. Las 39 relaciones independientes verificadas no cambian; un testimonio sobre ejecución por Mossad no es confirmación oficial de unidad. Relación judicial y DGST se vinculan en F73 por su nombre común, sin atribuir ataque a Gobierno español.",
       "sourcePrimaryModule": "la-telarana/podcast-vaquero-150.js",
       "transcriptDocUrl": null,
       "untimedTranscriptDriveId": null,
@@ -6709,8 +6709,100 @@
         "study-f69-salomon-1991",
         "study-f69-retirada-libano-2000"
       ],
-      "lastUpdated": "2026-11-18",
-      "documentaryChecks": 14
+      "lastUpdated": "2026-12-05",
+      "documentaryChecks": 14,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "2e1f648f769aabdbb941d8d29ac54c3ef88ef7ce10aac812cd285d3b5043eb1f",
+        "unit": "characters",
+        "totalUnits": 99744,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 10000,
+            "sha256": "6c39acfa8ea16197e14ebdd10511baf3b0e631478ff075fa83e42fe61a498997",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Cabecera, presentación de la entrevista y contexto institucional del Mossad. Se conservan las fechas documentadas de 1949 y 1951, el expediente Tobianski y la separación de las evacuaciones etíopes y sus cifras. Anclas previas coincidentes en el original: 28."
+          },
+          {
+            "start": 10000,
+            "end": 20000,
+            "sha256": "a962e3b599de1ec73fae6e6aef74abfc2b15e9e802204265755a329d6cb36f63",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Historia de posguerra en Europa y América, menciones a Eichmann, Cukurs, Mengele y Skorzeny, la lista enviada por autoridades británicas y las atribuciones del invitado sobre redes de refugio. Anclas previas coincidentes en el original: 18."
+          },
+          {
+            "start": 20000,
+            "end": 30000,
+            "sha256": "9277afe42c05a746050161fc2592c93fb7458f9ec8c0d3cfe60e2d07df82bb06",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Se retienen las referencias documentales de Lillehammer y Meshaal, distinguiendo resultado judicial, papel diplomático de Jordania y afirmaciones del invitado. Publicidad intercalada e inicio del relato de corresponsalía. Anclas previas coincidentes en el original: 10."
+          },
+          {
+            "start": 30000,
+            "end": 40000,
+            "sha256": "58c6350e5b625323f674ac6a261eafc95b56cc0f457893d13a98199fe3e45594",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Recuerdos y observaciones de la corresponsalía en Israel y Gaza, acreditaciones de prensa, juicios sobre la Autoridad Palestina y debate humanitario. Las vivencias, cifras y acusaciones se mantienen atribuidas. Anclas previas coincidentes en el original: 8."
+          },
+          {
+            "start": 40000,
+            "end": 50000,
+            "sha256": "a85759db1b6faa571b44e4ba82e91797863c9c13ca2c5a9d66c1538e87d50275",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Camp David, los parámetros Clinton y Taba siguen diferenciados. Se conservan el contraste jordano y la separación temporal entre las intervenciones de 1978 y 1982 y la retirada israelí de 2000. Anclas previas coincidentes en el original: 10."
+          },
+          {
+            "start": 50000,
+            "end": 60000,
+            "sha256": "8c3e1214bf718b6ff39b777fd2720fc7484fa9b43b70d6a1cb4d61f5cbaa59ce",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Descripción del Líbano y de Beirut, sus comunidades e instituciones, valoraciones políticas y recuerdos del entrevistado. Se distingue lo vivido de las generalizaciones y de las atribuciones sobre actores duros. Anclas previas coincidentes en el original: 2."
+          },
+          {
+            "start": 60000,
+            "end": 70000,
+            "sha256": "3b6ea8626fffbfb3d7e67369a99d2effafe9d25ca8cc9cbc76be83a8ec60fabb",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Debate sobre responsabilidades estatales y el programa nuclear iraní. El contexto histórico queda separado de las atribuciones de autoría y del relato técnico del invitado. Anclas previas coincidentes en el original: 3."
+          },
+          {
+            "start": 70000,
+            "end": 80000,
+            "sha256": "3773544a9dc3d5d74012ef333ef3cb249c65665b042b50f970467f43a0d1bbf1",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Debate sobre Irán, Gaza y perspectivas regionales. Se conservan las distinciones previas entre la sucesión oficial de directores y las prioridades, cifras y predicciones atribuidas oralmente. Anclas previas coincidentes en el original: 10."
+          },
+          {
+            "start": 80000,
+            "end": 90000,
+            "sha256": "4e10d33653e0d2bdddcf09f3e1e69cc4063496864a6d37e101d3e420f6533bb0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Consideraciones sobre Irán y cooperación internacional. Las previsiones, los relatos de operaciones y las atribuciones sin documentos independientes conservan su condición testimonial. Anclas previas coincidentes en el original: 8."
+          },
+          {
+            "start": 90000,
+            "end": 99744,
+            "sha256": "22b936272a38480128ca61a3fa7e102d51a2363832f1aa1262f646d699bff941",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+            "findings": "Cierre sobre España, Marruecos, Sáhara y Pegasus. Se conservan las distinciones entre documentación judicial, proyecciones políticas y rumores sobre personas. Cierre del episodio. Anclas previas coincidentes en el original: 8."
+          }
+        ]
+      }
     },
     {
       "order": 70,
@@ -7026,8 +7118,169 @@
         "study-f72-presentacion-archivo-nuclear-iran-2018",
         "study-f72-dispositivos-libano-septiembre-2024"
       ],
-      "qualityNotes": "Texto íntegro en Google Doc validado por lectura de vuelta. Capítulos y marcas temporales detectadas automáticamente; NO verificadas contra audio. Fichas iniciales con quién es cada entidad y qué dice Frattini; separar citas, hipótesis y documentos oficiales. Sin cierre editorial, cotejo de voces ni QA visual.\n13/11/2026: F72 ampliada con Kidón, sayanim, Natanz, Hizbulá y explosiones de dispositivos. 14 nodos, 16 relaciones, 16 notas de subtítulos, 3 relaciones respaldadas por Knéset, CRS y ONU; 2018 archivo iraní ya documentado como hito propio. 2 acontecimientos de F72 (2018 y 2024), y 2 referencias cruzadas a hechos F69/F24 sin duplicación. La alegación sobre conocimiento previo del 7/10 y la lista de 5 estados en Stuxnet siguen no acreditadas. Los «sayanim» se registran como afirmación de la fuente, NO atributo de la población judía.\n18/11 QA de reconciliación: 4 contrastes editoriales consultados, pero solo 3 aristas del módulo califican como relaciones verificadas independientemente. Se corrige el contador estructural a 3 sin añadir evidencia ficticia.\n18/11/2026 tercera pasada: +2 entidades ENISA y software Siemens; +2 aristas documentales técnicas sobre WinCC/STEP 7 y Stuxnet. No se establece autoría estatal, cinco países participantes ni responsabilidades personales. Audio 0 minutos cotejados.\n18/11 cuarta revisión: fuente de evidencia humanitaria del ataque de buscapersonas reemplazada por el Alto Comisionado ONU 18/09/2024; se distingue de declaración oficial política israelí reportada por Reuters en F73. Sin cotejo de audio.\n18/11 quinta revisión documental: +4 nodos (Netanyahu, OIEA y documentos de 2015/2018) y +4 aristas documentales. El discurso israelí del 30/04/2018 acredita la presentación, no la autenticidad íntegra ni una operación atribuible formalmente al Mossad. GOV/2015/68 (OIEA) identifica actividades relevantes para un dispositivo nuclear antes de 2003 y no encontró indicios creíbles posteriores a 2009 según los datos de 2015. El comunicado OIEA de 01/05/2018 reiteró aquella evaluación sin pronunciarse públicamente sobre todo el archivo. Ningún minuto de F72 cotejado con audio.\n19/11 sexta revisión: +2 nodos (Yossi Cohen y entrevista Channel 12 de junio 2021) y +4 vínculos: cargo histórico documentado y 3 declaraciones de antiguo portavoz sobre la extracción del archivo en enero 2018. La entrevista no valida cada detalle de infiltración; no confirma autoría de sabotaje de Natanz 2021. Sin cotejo audiovisual F72.\n19/11 séptima revisión: +4 entidades (incendio julio 2020, corte eléctrico abril 2021, informe OIEA GOV/2021/28 y noticia israelí de fuentes anónimas) y +6 aristas. Cuatro aristas registran incidentes reportados por AP y actividad técnica observada en el informe del OIEA, dos son atribuciones NO verificadas del Mossad difundidas por fuentes anónimas. Las observaciones OIEA en Natanz el 24/05/2021 descartan formular una paralización completa de nueve meses como hecho, sin excluir daños o retrasos parciales. 0 minutos cotejados con audio; no se cambia el porcentaje.\n19/11 octava revisión: +4 nodos (entrevista Le Point 10/06/2026, Mohammad Javad Zarif, artículo Iran International 14/01/2025 y denuncia sin lugar ni fecha) y +6 aristas de TESTIMONIOS publicados. Cohen reconoce explícitamente en 2026 haber aprobado el sabotaje de Natanz 2021; no confundir con su insinuación televisiva de 2021, ni inferir de la declaración la destrucción total. Zarif habló de explosivos detectados sin identificar lugar/fecha: no es prueba de que relatara el mismo equipo. Distinguir en métricas declaraciones atribuidas de hechos técnicos verificados; 0 audio cotejado.",
-      "lastUpdated": "2026-11-19"
+      "qualityNotes": "Revisión íntegra del cuerpo de la transcripción original de Drive. Las marcas temporales pertenecen al documento. Audio y revisión editorial integral pendientes. Texto íntegro en Google Doc validado por lectura de vuelta. Capítulos y marcas temporales detectadas automáticamente; NO verificadas contra audio. Fichas iniciales con quién es cada entidad y qué dice Frattini; separar citas, hipótesis y documentos oficiales. Sin cierre editorial, cotejo de voces ni QA visual.\n13/11/2026: F72 ampliada con Kidón, sayanim, Natanz, Hizbulá y explosiones de dispositivos. 14 nodos, 16 relaciones, 16 notas de subtítulos, 3 relaciones respaldadas por Knéset, CRS y ONU; 2018 archivo iraní ya documentado como hito propio. 2 acontecimientos de F72 (2018 y 2024), y 2 referencias cruzadas a hechos F69/F24 sin duplicación. La alegación sobre conocimiento previo del 7/10 y la lista de 5 estados en Stuxnet siguen no acreditadas. Los «sayanim» se registran como afirmación de la fuente, NO atributo de la población judía.\n18/11 QA de reconciliación: 4 contrastes editoriales consultados, pero solo 3 aristas del módulo califican como relaciones verificadas independientemente. Se corrige el contador estructural a 3 sin añadir evidencia ficticia.\n18/11/2026 tercera pasada: +2 entidades ENISA y software Siemens; +2 aristas documentales técnicas sobre WinCC/STEP 7 y Stuxnet. No se establece autoría estatal, cinco países participantes ni responsabilidades personales. Audio 0 minutos cotejados.\n18/11 cuarta revisión: fuente de evidencia humanitaria del ataque de buscapersonas reemplazada por el Alto Comisionado ONU 18/09/2024; se distingue de declaración oficial política israelí reportada por Reuters en F73. Sin cotejo de audio.\n18/11 quinta revisión documental: +4 nodos (Netanyahu, OIEA y documentos de 2015/2018) y +4 aristas documentales. El discurso israelí del 30/04/2018 acredita la presentación, no la autenticidad íntegra ni una operación atribuible formalmente al Mossad. GOV/2015/68 (OIEA) identifica actividades relevantes para un dispositivo nuclear antes de 2003 y no encontró indicios creíbles posteriores a 2009 según los datos de 2015. El comunicado OIEA de 01/05/2018 reiteró aquella evaluación sin pronunciarse públicamente sobre todo el archivo. Ningún minuto de F72 cotejado con audio.\n19/11 sexta revisión: +2 nodos (Yossi Cohen y entrevista Channel 12 de junio 2021) y +4 vínculos: cargo histórico documentado y 3 declaraciones de antiguo portavoz sobre la extracción del archivo en enero 2018. La entrevista no valida cada detalle de infiltración; no confirma autoría de sabotaje de Natanz 2021. Sin cotejo audiovisual F72.\n19/11 séptima revisión: +4 entidades (incendio julio 2020, corte eléctrico abril 2021, informe OIEA GOV/2021/28 y noticia israelí de fuentes anónimas) y +6 aristas. Cuatro aristas registran incidentes reportados por AP y actividad técnica observada en el informe del OIEA, dos son atribuciones NO verificadas del Mossad difundidas por fuentes anónimas. Las observaciones OIEA en Natanz el 24/05/2021 descartan formular una paralización completa de nueve meses como hecho, sin excluir daños o retrasos parciales. 0 minutos cotejados con audio; no se cambia el porcentaje.\n19/11 octava revisión: +4 nodos (entrevista Le Point 10/06/2026, Mohammad Javad Zarif, artículo Iran International 14/01/2025 y denuncia sin lugar ni fecha) y +6 aristas de TESTIMONIOS publicados. Cohen reconoce explícitamente en 2026 haber aprobado el sabotaje de Natanz 2021; no confundir con su insinuación televisiva de 2021, ni inferir de la declaración la destrucción total. Zarif habló de explosivos detectados sin identificar lugar/fecha: no es prueba de que relatara el mismo equipo. Distinguir en métricas declaraciones atribuidas de hechos técnicos verificados; 0 audio cotejado.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "152f601086728e193ab1bab9215273abb43c69c9334d437de9ecffd271babfcd",
+        "unit": "characters",
+        "totalUnits": 217030,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 12587,
+            "sha256": "3c1e815b500990cf98963df083b864b9df96cd665c42bdff61e32a5ec2ce3dbd",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Presentación del libro, la trayectoria de Eric Frattini y el origen de su interés en el Mossad. Se mantienen diferenciados el perfil periodístico, los recuerdos de la investigación y las atribuciones a terceros."
+          },
+          {
+            "start": 12587,
+            "end": 26828,
+            "sha256": "2343f29e58fa99267b6bac82289b10445ae829d6b654276c009341968d98b278",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Testimonio del invitado sobre la vida civil, el servicio militar y la seguridad cotidiana en Israel. Las proporciones y generalizaciones de la conversación se mantienen atribuidas. Se prepara la distinción institucional entre inteligencia exterior, interior y militar."
+          },
+          {
+            "start": 26828,
+            "end": 38815,
+            "sha256": "4adbc40f303c3c9af6825caba32d80cb216e3a0d277feae47fe154c4bd0dab50",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "El episodio distingue Mossad, Shin Bet y Aman. La discusión sobre autorizaciones, acuerdos internacionales y cooperación de España y Marruecos reúne afirmaciones de distinto alcance. Se conserva la separación entre competencias públicas y descripciones sin documentos accesibles."
+          },
+          {
+            "start": 38815,
+            "end": 51215,
+            "sha256": "7ae0ac6901129440787cd3388e7287257ad4f8aa34b27dc3e451ecc033f32108",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Frattini relata su trabajo como corresponsal, sus experiencias en Beirut y Jerusalén y la cobertura de conflictos y víctimas civiles. El testimonio se distingue de las cifras y causalidades atribuidas. El artículo 79 del Protocolo I aporta el marco de protección de periodistas."
+          },
+          {
+            "start": 51215,
+            "end": 63814,
+            "sha256": "5ee86055ba801c21a9e8d39a76b84535d232a7978578e9dfd381ac21948823e7",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "El invitado describe supuestas categorías de personal y colaboradores. Se preserva el análisis de F69 y F72 sobre la falta de corroboración independiente para las cifras y las afirmaciones sobre comunidades. Se evita generalizar por nacionalidad o religión."
+          },
+          {
+            "start": 63814,
+            "end": 75649,
+            "sha256": "471cb835ccf0ca937d0556427cf168a460a04465ba224588ff9e11279983c984",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Sobre las explosiones en Líbano de 2024 se conserva el contraste previo con Naciones Unidas y se distingue el daño documentado de las hipótesis de autoría. El pasaje posterior sobre Irán mezcla interpretación, cronología y previsiones del entrevistado."
+          },
+          {
+            "start": 75649,
+            "end": 84983,
+            "sha256": "1e3560e702b34ede02768a58a1b09e2cea7df208cc4659333d49e1875da41f16",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se revisa el tratamiento de la Unidad 8200 y de Stuxnet. Se mantiene la diferencia entre caracterización pública del incidente y atribuciones sobre mandos, autorías o colaboración estatal. El cotejo previo de F69 y F72 sigue vigente."
+          },
+          {
+            "start": 84983,
+            "end": 97013,
+            "sha256": "ae7dbe7f5c1e3ff3465db16811184e26c8c161e181c9b54380c8d68b93d35089",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se reconcilia el caso Eichmann con la entidad y los contrastes anteriores. La resolución 138 del Consejo de Seguridad documenta un plano adicional, la controversia sobre soberanía y la reclamación argentina. Los relatos sobre reclutamiento siguen como atribuciones."
+          },
+          {
+            "start": 97013,
+            "end": 110989,
+            "sha256": "024aa208bf459d23b17e67339cc0c53066212bfd23624b9d7bdf0a4f4b228f28",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se conserva la presentación pública de 2018 sobre el archivo iraní y la distinción entre el anuncio gubernamental y las evaluaciones del OIEA de 2015 y 2018. El texto incluye juicios sobre disuasión que se mantienen atribuidos."
+          },
+          {
+            "start": 110989,
+            "end": 125596,
+            "sha256": "70991f81ff6b20376f523a37429366cf192a98d4c5d3d483d96717738b9d80b1",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "La conversación relata presuntas decisiones gubernamentales y compara la relación Israel–Irán antes y después del cambio de régimen. Se añade un antecedente archivístico estadounidense que documenta cómo se evaluaba la relación durante el reinado del sah."
+          },
+          {
+            "start": 125596,
+            "end": 138499,
+            "sha256": "74977112e0de960d8af641f7ae58e1187583f388d1e8ca4702daf7e5df74439e",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se conservan los contrastes ya existentes sobre Irán, Natanz y declaraciones de anteriores responsables. Las afirmaciones de cooperación entre servicios o de responsabilidad individual conservan su atribución cuando el documento público disponible no permite confirmarlas."
+          },
+          {
+            "start": 138499,
+            "end": 152632,
+            "sha256": "42558d7de33fed6fc283cccf9ae7e495a22b34414e69376f718fe12040e5efae",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se revisan episodios históricos atribuidos al Mossad, el caso Eli Cohen y el contexto regional. Se remite a F69 para episodios ya documentados y se mantienen diferenciados los relatos de autoría, cronología y motivaciones."
+          },
+          {
+            "start": 152632,
+            "end": 166500,
+            "sha256": "b29af0d80db98163c991888c96429c4ef348a2fd9f24cab0f1663b7aecff2c52",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "La conversación incluye una evacuación histórica de refugiados y la discusión sobre los hechos del 7 de octubre de 2023. Se mantiene la separación entre testimonios, sucesos documentados y afirmaciones de conocimiento previo que requieren corroboración."
+          },
+          {
+            "start": 166500,
+            "end": 177224,
+            "sha256": "75aa8f7388e2cd99b01060789752153f9de2e905375a15747d574df227886486",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se contrastan los límites de las conclusiones sobre el 7 de octubre con las revisiones públicas ya incorporadas en F73. Las atribuciones de complicidad o conocimiento individual siguen abiertas. La descripción de Nili permanece atribuida al invitado."
+          },
+          {
+            "start": 177224,
+            "end": 187500,
+            "sha256": "87bae5dee7ce409325d420378426a6895bd97ad38da34dab73ab9085122fc998",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Los recuerdos sobre Líbano y las interpretaciones sobre Irán y otros Estados se distinguen de los documentos históricos. Se separan las valoraciones de la conversación de las obligaciones y competencias formales."
+          },
+          {
+            "start": 187500,
+            "end": 197278,
+            "sha256": "afa76f0d297c431575bfca6506a705721113c9bd516780caec019ab4dafc2037",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se revisan afirmaciones sobre Siria, Jordania, Líbano y Gaza. El acta de Naciones Unidas permite fechar el nombramiento del presidente de transición sirio. Las caracterizaciones políticas del entrevistado se mantienen atribuidas."
+          },
+          {
+            "start": 197278,
+            "end": 205500,
+            "sha256": "5eafe380ae98faa41b72a0a2f09116d3a5467697e817fae71e1e1820ef5b0463",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "En el tramo sobre España y Marruecos se distingue el marco legal del CNI de las afirmaciones del invitado sobre actuaciones concretas. Se añade el control judicial previsto por la Ley Orgánica 2/2002."
+          },
+          {
+            "start": 205500,
+            "end": 217030,
+            "sha256": "2b867b548961d90dcbfa238a8f575a8d080605176c6f1ef6dd1374dda39deba0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+            "findings": "Se revisan la parte final sobre el CNI, las reflexiones políticas y el cierre. Los juicios de valor se conservan atribuidos y las marcas temporales corresponden exclusivamente al documento."
+          }
+        ],
+        "document": {
+          "sha256": "7bd8fddd127d31cb0442911bdf9307b990ef4ff39b759d3433fcab251326f732",
+          "totalCharacters": 217722,
+          "textualTimestampMarkers": 1483
+        }
+      }
     },
     {
       "order": 73,
@@ -27831,7 +28084,7 @@
           "inReview": true,
           "imageAtGraphNode": "parcial",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-13",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -27886,7 +28139,145 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Cotejar audio del segmento de Boeing 747 y la identificación de voces/nombres; HispantTV no figura en TXT; distinguir 1.500 evacuados de viajeros de un solo vuelo."
+          "nextAction": "Revisión íntegra del TXT original de Drive, sin minutaje verificable. Audio y revisión editorial integral pendientes. Cotejar audio del segmento de Boeing 747 y la identificación de voces/nombres; HispantTV no figura en TXT; distinguir 1.500 evacuados de viajeros de un solo vuelo.",
+          "textAudit": {
+            "sha256": "2e1f648f769aabdbb941d8d29ac54c3ef88ef7ce10aac812cd285d3b5043eb1f",
+            "totalCharacters": 99744,
+            "reviewedRanges": [
+              [
+                0,
+                10000
+              ],
+              [
+                10000,
+                20000
+              ],
+              [
+                20000,
+                30000
+              ],
+              [
+                30000,
+                40000
+              ],
+              [
+                40000,
+                50000
+              ],
+              [
+                50000,
+                60000
+              ],
+              [
+                60000,
+                70000
+              ],
+              [
+                70000,
+                80000
+              ],
+              [
+                80000,
+                90000
+              ],
+              [
+                90000,
+                99744
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "2e1f648f769aabdbb941d8d29ac54c3ef88ef7ce10aac812cd285d3b5043eb1f",
+          "unit": "characters",
+          "totalUnits": 99744,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 10000,
+              "sha256": "6c39acfa8ea16197e14ebdd10511baf3b0e631478ff075fa83e42fe61a498997",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Cabecera, presentación de la entrevista y contexto institucional del Mossad. Se conservan las fechas documentadas de 1949 y 1951, el expediente Tobianski y la separación de las evacuaciones etíopes y sus cifras. Anclas previas coincidentes en el original: 28."
+            },
+            {
+              "start": 10000,
+              "end": 20000,
+              "sha256": "a962e3b599de1ec73fae6e6aef74abfc2b15e9e802204265755a329d6cb36f63",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Historia de posguerra en Europa y América, menciones a Eichmann, Cukurs, Mengele y Skorzeny, la lista enviada por autoridades británicas y las atribuciones del invitado sobre redes de refugio. Anclas previas coincidentes en el original: 18."
+            },
+            {
+              "start": 20000,
+              "end": 30000,
+              "sha256": "9277afe42c05a746050161fc2592c93fb7458f9ec8c0d3cfe60e2d07df82bb06",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Se retienen las referencias documentales de Lillehammer y Meshaal, distinguiendo resultado judicial, papel diplomático de Jordania y afirmaciones del invitado. Publicidad intercalada e inicio del relato de corresponsalía. Anclas previas coincidentes en el original: 10."
+            },
+            {
+              "start": 30000,
+              "end": 40000,
+              "sha256": "58c6350e5b625323f674ac6a261eafc95b56cc0f457893d13a98199fe3e45594",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Recuerdos y observaciones de la corresponsalía en Israel y Gaza, acreditaciones de prensa, juicios sobre la Autoridad Palestina y debate humanitario. Las vivencias, cifras y acusaciones se mantienen atribuidas. Anclas previas coincidentes en el original: 8."
+            },
+            {
+              "start": 40000,
+              "end": 50000,
+              "sha256": "a85759db1b6faa571b44e4ba82e91797863c9c13ca2c5a9d66c1538e87d50275",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Camp David, los parámetros Clinton y Taba siguen diferenciados. Se conservan el contraste jordano y la separación temporal entre las intervenciones de 1978 y 1982 y la retirada israelí de 2000. Anclas previas coincidentes en el original: 10."
+            },
+            {
+              "start": 50000,
+              "end": 60000,
+              "sha256": "8c3e1214bf718b6ff39b777fd2720fc7484fa9b43b70d6a1cb4d61f5cbaa59ce",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Descripción del Líbano y de Beirut, sus comunidades e instituciones, valoraciones políticas y recuerdos del entrevistado. Se distingue lo vivido de las generalizaciones y de las atribuciones sobre actores duros. Anclas previas coincidentes en el original: 2."
+            },
+            {
+              "start": 60000,
+              "end": 70000,
+              "sha256": "3b6ea8626fffbfb3d7e67369a99d2effafe9d25ca8cc9cbc76be83a8ec60fabb",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Debate sobre responsabilidades estatales y el programa nuclear iraní. El contexto histórico queda separado de las atribuciones de autoría y del relato técnico del invitado. Anclas previas coincidentes en el original: 3."
+            },
+            {
+              "start": 70000,
+              "end": 80000,
+              "sha256": "3773544a9dc3d5d74012ef333ef3cb249c65665b042b50f970467f43a0d1bbf1",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Debate sobre Irán, Gaza y perspectivas regionales. Se conservan las distinciones previas entre la sucesión oficial de directores y las prioridades, cifras y predicciones atribuidas oralmente. Anclas previas coincidentes en el original: 10."
+            },
+            {
+              "start": 80000,
+              "end": 90000,
+              "sha256": "4e10d33653e0d2bdddcf09f3e1e69cc4063496864a6d37e101d3e420f6533bb0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Consideraciones sobre Irán y cooperación internacional. Las previsiones, los relatos de operaciones y las atribuciones sin documentos independientes conservan su condición testimonial. Anclas previas coincidentes en el original: 8."
+            },
+            {
+              "start": 90000,
+              "end": 99744,
+              "sha256": "22b936272a38480128ca61a3fa7e102d51a2363832f1aa1262f646d699bff941",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT original institucional de Drive y cotejo de anclas literales con el análisis previo.",
+              "findings": "Cierre sobre España, Marruecos, Sáhara y Pegasus. Se conservan las distinciones entre documentación judicial, proyecciones políticas y rumores sobre personas. Cierre del episodio. Anclas previas coincidentes en el original: 8."
+            }
+          ]
         }
       },
       {
@@ -28349,7 +28740,7 @@
           "inReview": true,
           "imageAtGraphNode": "primera_capa_sin_qa_fotos",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-13",
+          "lastUpdated": "2026-12-05",
           "manualTranscriptTemplateCreated": true,
           "manualTranscriptPending": false,
           "transcriptCharactersReadBack": 217030,
@@ -28389,7 +28780,247 @@
             "manualTimestampMarkers": 1483,
             "chapters": 29
           },
-          "nextAction": "Cotejar audio de Stuxnet, captación, caso Eichmann y 7/10; comprobar documentación primaria de participantes en operaciones y claims sobre conocimiento previo, sin generalizar comunidades."
+          "nextAction": "Revisión íntegra del cuerpo de la transcripción original de Drive. Las marcas temporales pertenecen al documento. Audio y revisión editorial integral pendientes. Cotejar audio de Stuxnet, captación, caso Eichmann y 7/10; comprobar documentación primaria de participantes en operaciones y claims sobre conocimiento previo, sin generalizar comunidades.",
+          "textAudit": {
+            "sha256": "152f601086728e193ab1bab9215273abb43c69c9334d437de9ecffd271babfcd",
+            "totalCharacters": 217030,
+            "reviewedRanges": [
+              [
+                0,
+                12587
+              ],
+              [
+                12587,
+                26828
+              ],
+              [
+                26828,
+                38815
+              ],
+              [
+                38815,
+                51215
+              ],
+              [
+                51215,
+                63814
+              ],
+              [
+                63814,
+                75649
+              ],
+              [
+                75649,
+                84983
+              ],
+              [
+                84983,
+                97013
+              ],
+              [
+                97013,
+                110989
+              ],
+              [
+                110989,
+                125596
+              ],
+              [
+                125596,
+                138499
+              ],
+              [
+                138499,
+                152632
+              ],
+              [
+                152632,
+                166500
+              ],
+              [
+                166500,
+                177224
+              ],
+              [
+                177224,
+                187500
+              ],
+              [
+                187500,
+                197278
+              ],
+              [
+                197278,
+                205500
+              ],
+              [
+                205500,
+                217030
+              ]
+            ]
+          }
+        },
+        "originalTranscriptSha256": "152f601086728e193ab1bab9215273abb43c69c9334d437de9ecffd271babfcd",
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "152f601086728e193ab1bab9215273abb43c69c9334d437de9ecffd271babfcd",
+          "unit": "characters",
+          "totalUnits": 217030,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 12587,
+              "sha256": "3c1e815b500990cf98963df083b864b9df96cd665c42bdff61e32a5ec2ce3dbd",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Presentación del libro, la trayectoria de Eric Frattini y el origen de su interés en el Mossad. Se mantienen diferenciados el perfil periodístico, los recuerdos de la investigación y las atribuciones a terceros."
+            },
+            {
+              "start": 12587,
+              "end": 26828,
+              "sha256": "2343f29e58fa99267b6bac82289b10445ae829d6b654276c009341968d98b278",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Testimonio del invitado sobre la vida civil, el servicio militar y la seguridad cotidiana en Israel. Las proporciones y generalizaciones de la conversación se mantienen atribuidas. Se prepara la distinción institucional entre inteligencia exterior, interior y militar."
+            },
+            {
+              "start": 26828,
+              "end": 38815,
+              "sha256": "4adbc40f303c3c9af6825caba32d80cb216e3a0d277feae47fe154c4bd0dab50",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "El episodio distingue Mossad, Shin Bet y Aman. La discusión sobre autorizaciones, acuerdos internacionales y cooperación de España y Marruecos reúne afirmaciones de distinto alcance. Se conserva la separación entre competencias públicas y descripciones sin documentos accesibles."
+            },
+            {
+              "start": 38815,
+              "end": 51215,
+              "sha256": "7ae0ac6901129440787cd3388e7287257ad4f8aa34b27dc3e451ecc033f32108",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Frattini relata su trabajo como corresponsal, sus experiencias en Beirut y Jerusalén y la cobertura de conflictos y víctimas civiles. El testimonio se distingue de las cifras y causalidades atribuidas. El artículo 79 del Protocolo I aporta el marco de protección de periodistas."
+            },
+            {
+              "start": 51215,
+              "end": 63814,
+              "sha256": "5ee86055ba801c21a9e8d39a76b84535d232a7978578e9dfd381ac21948823e7",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "El invitado describe supuestas categorías de personal y colaboradores. Se preserva el análisis de F69 y F72 sobre la falta de corroboración independiente para las cifras y las afirmaciones sobre comunidades. Se evita generalizar por nacionalidad o religión."
+            },
+            {
+              "start": 63814,
+              "end": 75649,
+              "sha256": "471cb835ccf0ca937d0556427cf168a460a04465ba224588ff9e11279983c984",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Sobre las explosiones en Líbano de 2024 se conserva el contraste previo con Naciones Unidas y se distingue el daño documentado de las hipótesis de autoría. El pasaje posterior sobre Irán mezcla interpretación, cronología y previsiones del entrevistado."
+            },
+            {
+              "start": 75649,
+              "end": 84983,
+              "sha256": "1e3560e702b34ede02768a58a1b09e2cea7df208cc4659333d49e1875da41f16",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se revisa el tratamiento de la Unidad 8200 y de Stuxnet. Se mantiene la diferencia entre caracterización pública del incidente y atribuciones sobre mandos, autorías o colaboración estatal. El cotejo previo de F69 y F72 sigue vigente."
+            },
+            {
+              "start": 84983,
+              "end": 97013,
+              "sha256": "ae7dbe7f5c1e3ff3465db16811184e26c8c161e181c9b54380c8d68b93d35089",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se reconcilia el caso Eichmann con la entidad y los contrastes anteriores. La resolución 138 del Consejo de Seguridad documenta un plano adicional, la controversia sobre soberanía y la reclamación argentina. Los relatos sobre reclutamiento siguen como atribuciones."
+            },
+            {
+              "start": 97013,
+              "end": 110989,
+              "sha256": "024aa208bf459d23b17e67339cc0c53066212bfd23624b9d7bdf0a4f4b228f28",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se conserva la presentación pública de 2018 sobre el archivo iraní y la distinción entre el anuncio gubernamental y las evaluaciones del OIEA de 2015 y 2018. El texto incluye juicios sobre disuasión que se mantienen atribuidos."
+            },
+            {
+              "start": 110989,
+              "end": 125596,
+              "sha256": "70991f81ff6b20376f523a37429366cf192a98d4c5d3d483d96717738b9d80b1",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "La conversación relata presuntas decisiones gubernamentales y compara la relación Israel–Irán antes y después del cambio de régimen. Se añade un antecedente archivístico estadounidense que documenta cómo se evaluaba la relación durante el reinado del sah."
+            },
+            {
+              "start": 125596,
+              "end": 138499,
+              "sha256": "74977112e0de960d8af641f7ae58e1187583f388d1e8ca4702daf7e5df74439e",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se conservan los contrastes ya existentes sobre Irán, Natanz y declaraciones de anteriores responsables. Las afirmaciones de cooperación entre servicios o de responsabilidad individual conservan su atribución cuando el documento público disponible no permite confirmarlas."
+            },
+            {
+              "start": 138499,
+              "end": 152632,
+              "sha256": "42558d7de33fed6fc283cccf9ae7e495a22b34414e69376f718fe12040e5efae",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se revisan episodios históricos atribuidos al Mossad, el caso Eli Cohen y el contexto regional. Se remite a F69 para episodios ya documentados y se mantienen diferenciados los relatos de autoría, cronología y motivaciones."
+            },
+            {
+              "start": 152632,
+              "end": 166500,
+              "sha256": "b29af0d80db98163c991888c96429c4ef348a2fd9f24cab0f1663b7aecff2c52",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "La conversación incluye una evacuación histórica de refugiados y la discusión sobre los hechos del 7 de octubre de 2023. Se mantiene la separación entre testimonios, sucesos documentados y afirmaciones de conocimiento previo que requieren corroboración."
+            },
+            {
+              "start": 166500,
+              "end": 177224,
+              "sha256": "75aa8f7388e2cd99b01060789752153f9de2e905375a15747d574df227886486",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se contrastan los límites de las conclusiones sobre el 7 de octubre con las revisiones públicas ya incorporadas en F73. Las atribuciones de complicidad o conocimiento individual siguen abiertas. La descripción de Nili permanece atribuida al invitado."
+            },
+            {
+              "start": 177224,
+              "end": 187500,
+              "sha256": "87bae5dee7ce409325d420378426a6895bd97ad38da34dab73ab9085122fc998",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Los recuerdos sobre Líbano y las interpretaciones sobre Irán y otros Estados se distinguen de los documentos históricos. Se separan las valoraciones de la conversación de las obligaciones y competencias formales."
+            },
+            {
+              "start": 187500,
+              "end": 197278,
+              "sha256": "afa76f0d297c431575bfca6506a705721113c9bd516780caec019ab4dafc2037",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se revisan afirmaciones sobre Siria, Jordania, Líbano y Gaza. El acta de Naciones Unidas permite fechar el nombramiento del presidente de transición sirio. Las caracterizaciones políticas del entrevistado se mantienen atribuidas."
+            },
+            {
+              "start": 197278,
+              "end": 205500,
+              "sha256": "5eafe380ae98faa41b72a0a2f09116d3a5467697e817fae71e1e1820ef5b0463",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "En el tramo sobre España y Marruecos se distingue el marco legal del CNI de las afirmaciones del invitado sobre actuaciones concretas. Se añade el control judicial previsto por la Ley Orgánica 2/2002."
+            },
+            {
+              "start": 205500,
+              "end": 217030,
+              "sha256": "2b867b548961d90dcbfa238a8f575a8d080605176c6f1ef6dd1374dda39deba0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del Google Doc original mediante Docs API y cotejo con las anotaciones anteriores",
+              "findings": "Se revisan la parte final sobre el CNI, las reflexiones políticas y el cierre. Los juicios de valor se conservan atribuidos y las marcas temporales corresponden exclusivamente al documento."
+            }
+          ],
+          "document": {
+            "sha256": "7bd8fddd127d31cb0442911bdf9307b990ef4ff39b759d3433fcab251326f732",
+            "totalCharacters": 217722,
+            "textualTimestampMarkers": 1483
+          }
         }
       },
       {
