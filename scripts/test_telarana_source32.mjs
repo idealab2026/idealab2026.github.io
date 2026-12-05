@@ -18,7 +18,7 @@ assert.equal(entry.analysisCoverage.percent,21);
 assert.equal(entry.analysisCoverage.signals.biographies,6);
 assert.equal(entry.analysisCoverage.signals.entities,18);
 assert.equal(entry.analysisCoverage.signals.relations,25);
-assert.equal(entry.analysisCoverage.signals.independentChecks,3);
+assert.equal(entry.analysisCoverage.signals.independentChecks,9,'F32 conserva los tres contrastes previos e incorpora seis de la auditoría de Drive');
 assert.equal(entry.analysisCoverage.signals.documentaryChecks,7);
 assert.equal(entry.analysisCoverage.signals.verifiedTimelineEvents,5);
 assert.equal(entry.tracking.verifiedMinuteReferences,0);
