@@ -34,10 +34,33 @@ test('does not wait indefinitely when the central service stalls',async()=>{
   const fetcher = async url => url === './infografias/index.json' ? bytes(local) : new Promise(()=>{});
   assert.equal((await select(fetcher,webcrypto.subtle,10)).origin,'producer_fallback');
 });
-if (process.env.BIBLIOTECA_PUBLIC_PROBE === '1') test('selects the deployed central index against the deployed producer', async () => {
-  const actualFetch = (url, options) => fetch(
-    url === './infografias/index.json' ? manifest.canonical_source : url,
-    options,
-  );
-  assert.equal((await select(actualFetch, webcrypto.subtle, 15000)).origin, 'central_verified');
+if (process.env.BIBLIOTECA_PUBLIC_PROBE === '1') test('verifies the published snapshot and keeps the producer during synchronization', async () => {
+  const centralBase = 'https://idealab2026.github.io/idealab-data/v1/biblioteca/infographics/';
+  const request = url => fetch(url, { signal: AbortSignal.timeout(15000) });
+  const [producerResponse, manifestResponse] = await Promise.all([
+    request(manifest.canonical_source),
+    request(centralBase + 'manifest.json'),
+  ]);
+  assert.ok(producerResponse.ok, 'The public producer index is unavailable');
+  assert.ok(manifestResponse.ok, 'The central manifest is unavailable');
+  const publishedManifest = await manifestResponse.json();
+  assert.match(publishedManifest.sha256, /^[a-f0-9]{64}$/);
+  assert.equal(publishedManifest.snapshot, `snapshots/${publishedManifest.sha256}.json`);
+
+  const snapshotResponse = await request(centralBase + publishedManifest.snapshot);
+  assert.ok(snapshotResponse.ok, 'The published snapshot is unavailable');
+  const snapshot = Buffer.from(await snapshotResponse.arrayBuffer());
+  const producer = Buffer.from(await producerResponse.arrayBuffer());
+  const fromPublishedFiles = localBytes => async url => {
+    if (url === './infografias/index.json') return bytes(localBytes);
+    if (url === centralBase + 'manifest.json') return { ok: true, json: async () => publishedManifest };
+    assert.equal(url, centralBase + publishedManifest.snapshot);
+    return bytes(snapshot);
+  };
+
+  const verified = await select(fromPublishedFiles(snapshot), webcrypto.subtle);
+  assert.equal(verified.origin, 'central_verified', 'The deployed snapshot must pass its own manifest');
+  const reader = await select(fromPublishedFiles(producer), webcrypto.subtle);
+  assert.equal(reader.origin, producer.equals(snapshot) ? 'central_verified' : 'producer_fallback');
+  assert.deepEqual(reader.index, JSON.parse(producer.toString('utf8')));
 });

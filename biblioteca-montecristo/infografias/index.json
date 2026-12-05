@@ -55,7 +55,40 @@
         "KRle8cwdesE": "./infografias/conde-montecristo/KRle8cwdesE.png",
         "kR4NFU3o0BI": "./infografias/conde-montecristo/kR4NFU3o0BI.png",
         "MiTqjuWl_K4": "./infografias/conde-montecristo/MiTqjuWl_K4.png"
-      }
+      },
+      "book": "./infografias/conde-montecristo/libro.png"
+    },
+    "1984": {
+      "chapters": {},
+      "book": "./infografias/1984/libro.png"
+    },
+    "espana-solucion": {
+      "chapters": {},
+      "book": "./infografias/espana-solucion/libro.png"
+    },
+    "la-ola-que-viene": {
+      "chapters": {},
+      "book": "./infografias/la-ola-que-viene/libro.png"
+    },
+    "psicologia-dinero": {
+      "chapters": {},
+      "book": "./infografias/psicologia-dinero/libro.png"
+    },
+    "sapiens": {
+      "chapters": {},
+      "book": "./infografias/sapiens/libro.png"
+    },
+    "utopia": {
+      "chapters": {},
+      "book": "./infografias/utopia/libro.png"
+    },
+    "esto-no-existe": {
+      "chapters": {},
+      "book": "./infografias/esto-no-existe/libro.png"
+    },
+    "libertad-igualdad": {
+      "chapters": {},
+      "book": "./infografias/libertad-igualdad/libro.png"
     }
   }
 }
