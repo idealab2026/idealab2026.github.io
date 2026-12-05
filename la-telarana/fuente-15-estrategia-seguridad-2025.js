@@ -15,44 +15,24 @@ window.IDEA_TELARANA_F15_PRIMARY = {
     "reviewStage": "documento_oficial_leido_y_contextualizado_revision_documental_inicial",
     "methodologicalNote": "Los objetivos y juicios de la Administración son posicionamientos oficiales; no hechos demostrados ni resultados acreditados por sí mismos.",
     "canonicalDriveReview": {
-      "version": 1,
-      "source": "IDEA_LAB_DRIVE_CANONICAL",
-      "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "sha256": "fbdaadc9fe9a42677e6a3e6e577a443bca603c92ea57f0a21107d775db3c29b4",
       "unit": "characters",
       "totalUnits": 67320,
-      "readbackVerified": true,
-      "lastRead": "2026-12-05",
       "batches": [
         {
           "start": 0,
           "end": 11585,
-          "firstPhysicalPage": 1,
-          "lastPhysicalPage": 8,
-          "sha256": "bac889ee26133e95bdc2f997b284ce212b5941561d159191373d5f5c95cac4df",
-          "readAt": "2026-12-05",
-          "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
-          "findings": "Portada de noviembre de 2025, carta presidencial de dos páginas recuperada mediante OCR y cotejo visual, índice, diagnóstico político de decisiones posteriores a la Guerra Fría y objetivos declarados en la sección II. El prólogo atribuye resultados al Ejecutivo; su firma y contenido se documentan como declaraciones institucionales y no certifican los resultados. El bloque de objetivos incluye control fronterizo, resiliencia, defensa y disuasión, fortalezas industriales y tecnológicas, seguridad energética y poder blando. La estrategia trata estos elementos como objetivos y argumentos de la Administración."
+          "sha256": "bac889ee26133e95bdc2f997b284ce212b5941561d159191373d5f5c95cac4df"
         },
         {
           "start": 11585,
           "end": 38984,
-          "firstPhysicalPage": 9,
-          "lastPhysicalPage": 21,
-          "sha256": "5e3f974471d564a075f3a984769f4093d768d24ac9bf7c11578f704e27056d23",
-          "readAt": "2026-12-05",
-          "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
-          "findings": "Cierra la sección de intereses exteriores con cinco objetivos regionales y los estándares tecnológicos. El inventario de medios incluye instituciones, economía, moneda, ciencia, alianzas y política doméstica. Los principios incluyen la selección de intereses, soberanía, contención, preferencia por la no intervención y equilibrio de poder. Las prioridades incluyen migración, libertades, reparto del esfuerzo aliado y seguridad económica. Entra en el capítulo hemisférico, donde el Ejecutivo presenta su propia reformulación de la doctrina Monroe, la ampliación de socios, la diplomacia comercial y el acceso a recursos. Afirmaciones sobre desempeño, riesgos o efectos permanecen atribuidas a la estrategia."
+          "sha256": "5e3f974471d564a075f3a984769f4093d768d24ac9bf7c11578f704e27056d23"
         },
         {
           "start": 38984,
           "end": 67320,
-          "firstPhysicalPage": 22,
-          "lastPhysicalPage": 33,
-          "sha256": "9c97524be17331d49f6b5dddfd0624b749c07c0a053c631e2807176c268118dd",
-          "readAt": "2026-12-05",
-          "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
-          "findings": "Cierre hemisférico sobre financiación e inversión, y capítulos de Asia, Europa, Oriente Medio y África. Se revisan los planteamientos de reequilibrio económico con China, cooperación regional y posición declarada sobre Taiwán. Respecto de Europa, se cotejan las fichas anteriores de Europa, OTAN y Rusia con el texto sobre responsabilidades aliadas, estabilidad y negociación en Ucrania. El documento presenta Oriente Medio también como ámbito de inversión y acuerdos regionales, y propone en África el paso de un modelo centrado en ayuda a otro centrado en comercio e inversión. Las previsiones, balances económicos y valoraciones políticas son formulaciones fechadas del Ejecutivo. Se distingue asimismo la fecha de cubierta, la del mensaje presidencial ya registrado y la del trámite parlamentario."
+          "sha256": "9c97524be17331d49f6b5dddfd0624b749c07c0a053c631e2807176c268118dd"
         }
       ]
     },
