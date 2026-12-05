@@ -43,7 +43,12 @@ const editorialEpisodeGraphics = new Set([
   '-924WXL0a0g', 'w884RpCNgEY', '1m37kO6NQjE', 'InkGu4xPxRw', 'nJbZdyJN5Pw',
   'aM-M0psJXHI', '6TGKgjFSl-0', 'RV3CUavdSac', 'yQGw-zlT-zk', 'WCO4X1q1WsM',
   'jxB9htjWne4', '7B8MJv7M-ng', 'V5xX485pGYM', '6d-8GIX4dns', 'bX9nITnXfYY',
-  'C0v5yRLdFHo'
+  'C0v5yRLdFHo',
+  'pqwVmf6Kx68', 'iUV8XKk0tw4', 'Scp8d5ShN-I', 'QuFEpPV0Zi4', 'hK6hve_17QU',
+  'rnyFO2kvNbc', 'ESsq6T-ZG-U', 'jBCXbLTEdJg', 'mz4NffU6YUA', '5HjCg8p-GY8',
+  '-I01e4_8RMY', 'JQUETH_KRIE', 'jiU_jmMqg_k', 'hrYb5_MKAog', 'CCr7m32p3nU',
+  'zawirbJ8HNg', 'm4kh-dbLIH0', 'kxCoBODo-0E', 'iBE-TXhbAeg', 'EagnwR5EbgU',
+  'tnYPdgXAeUY'
 ]);
 let books=[],book=null,episode=null,visuals={version:1,books:{}};
 function amazonUrl(b){const u=String(b.amazonUrl||'');return /^https:\/\/www\.amazon\.es\/s\?/i.test(u)?u:'https://www.amazon.es/s?i=stripbooks&k='+encodeURIComponent([b.title,b.author].filter(Boolean).join(' '))}
