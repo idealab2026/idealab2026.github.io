@@ -99,8 +99,17 @@ for(const [id,item] of Object.entries(media)){
  const congressExtract=congressProceedings&&page&&
   item.image===`./entity-media/congreso-dscd-${congressProceedings[1]}-ci-${congressProceedings[2]}-p${page}.webp`&&
   item.caption?.startsWith("Recorte de la edición oficial del ");
- const congress=credit.origin==="https://www.congreso.es"&&(congressPhoto||congressExtract)&&
+ const congressStill=credit.origin==="https://static.congreso.es"&&
+  credit.pathname==="/audiovisual/video/leg12/361/12_000361_004/cortes/12_000361_004_0_17205_604521.mp4"&&
+  credit.hash==="#t=6"&&item.image==="./entity-media/congreso-barcenas-2017.webp"&&
+  item.caption?.startsWith("Fotograma del 26/06/2017. ");
+ const congress=(credit.origin==="https://www.congreso.es"&&(congressPhoto||congressExtract)||congressStill)&&
   item.license==="Reutilización con atribución"&&item.author==="Congreso de los Diputados";
+ const norwayReport=credit.origin==="https://www.regjeringen.no"&&
+  credit.pathname==="/contentassets/dfe61a56c81946989cabf12f673e276d/no/pdfa/nou200020000006000dddpdfa.pdf"&&
+  ["1","5"].includes(page)&&item.image===`./entity-media/archivo-noruega-nou-2000-6-p${page}.webp`&&
+  item.license==="Public domain"&&item.author==="Comisión de investigación de Lillehammer"&&
+  item.caption?.includes("NOU 2000:6");
  const borme=credit.origin==="https://www.boe.es"&&credit.pathname==="/diario_borme/txt.php"&&
   /^BORME-A-[0-9]{4}-[0-9]+-[0-9]+$/.test(boeId)&&
   item.image==="./entity-media/"+boeId.toLowerCase()+".webp"&&
@@ -201,7 +210,7 @@ for(const [id,item] of Object.entries(media)){
   credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
   item.license==="CC BY 3.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
