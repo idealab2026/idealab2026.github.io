@@ -121,7 +121,19 @@
       "book": "./infografias/utopia/libro.png"
     },
     "esto-no-existe": {
-      "chapters": {},
+      "chapters": {
+        "nFPjCk-8FLc": "./infografias/esto-no-existe/nFPjCk-8FLc.png",
+        "HUmkbmHaPp8": "./infografias/esto-no-existe/HUmkbmHaPp8.png",
+        "CX08-Tnla0E": "./infografias/esto-no-existe/CX08-Tnla0E.png",
+        "QiP44TaS2r8": "./infografias/esto-no-existe/QiP44TaS2r8.png",
+        "sKnSvy5UwqQ": "./infografias/esto-no-existe/sKnSvy5UwqQ.png",
+        "ktCMNMZBZmI": "./infografias/esto-no-existe/ktCMNMZBZmI.png",
+        "6xBfC2iPXmw": "./infografias/esto-no-existe/6xBfC2iPXmw.png",
+        "jdLgGCYRwT8": "./infografias/esto-no-existe/jdLgGCYRwT8.png",
+        "d_c3SSgwMNo": "./infografias/esto-no-existe/d_c3SSgwMNo.png",
+        "FTyjg3qwXeM": "./infografias/esto-no-existe/FTyjg3qwXeM.png",
+        "jn7EXIk6l8w": "./infografias/esto-no-existe/jn7EXIk6l8w.png"
+      },
       "book": "./infografias/esto-no-existe/libro.png"
     },
     "libertad-igualdad": {
