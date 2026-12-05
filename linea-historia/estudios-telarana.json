@@ -16244,6 +16244,146 @@
         ],
         "methodologicalLimits": "Se documenta el acto, publicación o declaración; no se acreditan las imputaciones personales del entrevistado."
       }
+    },
+    {
+      "id": "study-twp253-operacion-cataluna-comision-2024",
+      "y": 2024,
+      "t": "Constitución de la comisión de investigación sobre Operación Cataluña",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-02-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2024-02-28 · Actuación parlamentaria",
+          "url": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "twp253-operacion-cataluna-comision-2024"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-elecciones-2011",
+      "y": 2011,
+      "t": "Elecciones generales de 20 de noviembre de 2011",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2011-11-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2011-11-20 · Resultado electoral oficial",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391"
+        },
+        "relatedTelarana": [
+          "twp253-elecciones-2011"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-banca-catalana-1986",
+      "y": 1986,
+      "t": "Decisión de no procesar a Jordi Pujol en Banca Catalana",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1986-11-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1986-11-21 · Actuación judicial referida por prensa",
+          "url": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html"
+        },
+        "relatedTelarana": [
+          "twp253-banca-catalana-1986"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-elecciones-catalunya-2012",
+      "y": 2012,
+      "t": "Elecciones al Parlament de Catalunya de noviembre de 2012",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2012-11-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2012-11-25 · Resultado electoral institucional",
+          "url": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601"
+        },
+        "relatedTelarana": [
+          "twp253-elecciones-catalunya-2012"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de acusaciones del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-oleguer-archivo-2023",
+      "y": 2023,
+      "t": "Sobreseimiento provisional de la pieza inmobiliaria de Oleguer Pujol",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-07-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2023-07-13 · Actuación judicial referida por prensa",
+          "url": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml"
+        },
+        "relatedTelarana": [
+          "twp253-oleguer-archivo-2023"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita el conjunto de acusaciones del entrevistado."
+      }
     }
   ]
 }
