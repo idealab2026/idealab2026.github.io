@@ -13,127 +13,66 @@ window.IDEA_TELARANA_F14_REVIEW = {
     "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "methodologicalNote": "Evitar dar por acreditadas opiniones, acusaciones, juicios de intencionalidad y cronologías sin fuente primaria independiente.",
     "canonicalDriveReview": {
-      "version": 1,
-      "source": "IDEA_LAB_DRIVE_CANONICAL",
-      "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "sha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd",
       "unit": "caption_segments",
       "totalUnits": 4240,
-      "readbackVerified": true,
-      "lastRead": "2026-12-05",
       "batches": [
         {
           "start": 0,
           "end": 400,
-          "sha256": "d525a93164eea5ecbbcbfd7ceb355e93acd72b4114c3903e0b52ba20c67f80d0",
-          "startSec": 0,
-          "endSec": 927,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "La apertura fija la secuencia de los atentados y presenta a Ron DiFrancesco, superviviente de la Torre Sur. El texto automático conserva el desfase de 297 frente a las 2.977 víctimas del Memorial. El patrocinio situado entre la apertura y el inicio de la entrevista se reconoce como pausa publicitaria. DiFrancesco cuenta su llegada al trabajo, su experiencia como agente del mercado monetario y la confusión tras el primer impacto. Su referencia al atentado de 1993 es contexto vivido indirectamente y no acredita autoría compartida. Los detalles de su recuerdo se distinguen de la cronología oficial."
+          "sha256": "d525a93164eea5ecbbcbfd7ceb355e93acd72b4114c3903e0b52ba20c67f80d0"
         },
         {
           "start": 400,
           "end": 800,
-          "sha256": "aa43fa8c09f31f278e7617b530db56bf3fdfabfb021bf993a935b0d93e11dba5",
-          "startSec": 925,
-          "endSec": 1887,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "El superviviente describe la evacuación, la asistencia de quienes respondieron a la emergencia, la pérdida de conocimiento y la hospitalización. Las horas y distancias aproximadas son recuerdos del entrevistado. En los pasajes sobre la causa del derrumbe se separa su explicación espontánea de la investigación técnica del NIST. El cierre del tramo trata el esfuerzo de recuperación de la zona y los primeros pasos del regreso al trabajo."
+          "sha256": "aa43fa8c09f31f278e7617b530db56bf3fdfabfb021bf993a935b0d93e11dba5"
         },
         {
           "start": 800,
           "end": 1200,
-          "sha256": "384753f774bd2da5e63367a25bc35af6c28fd757d7bccd7903cd0d435fed79f9",
-          "startSec": 1885,
-          "endSec": 2844,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "DiFrancesco relata duelo, secuelas personales y familiares, vuelta a Toronto y continuidad del negocio. La dimensión religiosa de su relato se registra como interpretación personal. Las cifras de su entorno laboral son recuerdos que no se convierten en recuento oficial. Comienza la reconstrucción histórica de Sergio Hidalgo. Se acredita la identidad del participante con la ficha editorial del propio episodio y se reserva la verificación de hechos a los informes oficiales."
+          "sha256": "384753f774bd2da5e63367a25bc35af6c28fd757d7bccd7903cd0d435fed79f9"
         },
         {
           "start": 1200,
           "end": 1600,
-          "sha256": "5d11ae2f87e0c0f737430a2fc52e09de740142b16af08e56fc9444b26cd9cd67",
-          "startSec": 2842,
-          "endSec": 3734,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Hidalgo narra cómo diversas instituciones conocieron los hechos durante la mañana y cómo evolucionó la respuesta civil, militar y presidencial. La secuencia de impactos y la gestión de la emergencia se cotejan con los capítulos 1 y 9 de la Comisión. El relato combina una cronología histórica, valoraciones retrospectivas y anécdotas. Se conservan las entradas existentes sobre Bush y el 11-S, y se evita usar datos de conocimiento posterior para atribuir a los intervinientes certeza en tiempo real."
+          "sha256": "5d11ae2f87e0c0f737430a2fc52e09de740142b16af08e56fc9444b26cd9cd67"
         },
         {
           "start": 1600,
           "end": 2000,
-          "sha256": "fb49ec1756c80d97467759827bdfbbb1a059a6dc19c85976748e78bce7cbbc05",
-          "startSec": 3733,
-          "endSec": 4698,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se contrasta el desenlace del vuelo 93 con el memorial del National Park Service y la Comisión. Los pasajes sobre cambios posteriores en aviación se resumen como reformas de seguridad. Mark Rossini inicia su testimonio sobre las alertas previas y el intercambio CIA-FBI. Su estimación sobre la posibilidad de evitar los atentados se atribuye al entrevistado, ya que el contrafactual no es un resultado de la inspección oficial."
+          "sha256": "fb49ec1756c80d97467759827bdfbbb1a059a6dc19c85976748e78bce7cbbc05"
         },
         {
           "start": 2000,
           "end": 2400,
-          "sha256": "a0e63cfc55f0c6cb12cd1ed0b4d04544f901b858a656da75152ebb201909c237",
-          "startSec": 4694,
-          "endSec": 5888,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Rossini describe su trabajo de enlace y sostiene que un informe crítico no llegó al FBI antes de los atentados. El inspector general corroboró que quedó sin enviar y documentó varias oportunidades perdidas, sin establecer la causa de ese episodio. Sus hipótesis sobre una operación de inteligencia y motivos diplomáticos requieren pruebas adicionales. Las 28 páginas pertenecen a una investigación conjunta del Congreso y fueron publicadas con tachaduras en 2016."
+          "sha256": "a0e63cfc55f0c6cb12cd1ed0b4d04544f901b858a656da75152ebb201909c237"
         },
         {
           "start": 2400,
           "end": 2800,
-          "sha256": "098f8894f7ee27e51c3ed549bc936120c66626c13cf1deeb87eaa2b98ecbffc9",
-          "startSec": 5884,
-          "endSec": 7019,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "El testimonio de Rossini separa el fallo de inteligencia de las teorías de autoría interna. Sus interpretaciones sobre archivos, deberes y rivalidades quedan atribuidas. Se reutilizan las notas sobre el memorando de Phoenix, Ken Williams y Jim Bamford. La intervención de Lorenzo Ramírez comienza con el contexto del fin de la Guerra Fría y los debates de política exterior. Es un análisis del entrevistado."
+          "sha256": "098f8894f7ee27e51c3ed549bc936120c66626c13cf1deeb87eaa2b98ecbffc9"
         },
         {
           "start": 2800,
           "end": 3200,
-          "sha256": "96ac9d0a476186e1f2075bac3be661a4eafb1afe2aacb4c516390c1389fd07ba",
-          "startSec": 7017,
-          "endSec": 7781,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Ramírez vincula la política exterior, la crisis tecnológica y las alertas previas. La Comisión reproduce el informe presidencial de 6 de agosto de 2001; el informe identifica una amenaza y no anticipa el plan específico tal como se desarrolló. Se coteja su afirmación de que las 28 páginas siguen siendo secretas y se contextualizan su lectura del Proyecto para el Nuevo Siglo Estadounidense, el edificio 7 y el papel de la televisión. Las hipótesis de autoría o preconocimiento no se trasladan como hechos."
+          "sha256": "96ac9d0a476186e1f2075bac3be661a4eafb1afe2aacb4c516390c1389fd07ba"
         },
         {
           "start": 3200,
           "end": 3600,
-          "sha256": "9451f65895ae1e6c6c2cfae3555efa18799232e4fae81918530cf10438a0457e",
-          "startSec": 7779,
-          "endSec": 8545,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "El entrevistado plantea hipótesis sobre ejercicios de seguridad, derribo del vuelo 93, decisiones de gobierno y relaciones empresariales. El estudio público del vuelo documenta el impacto en Pensilvania a las 10:03 y el memorial histórico describe las circunstancias de su caída. La segunda parte trata de Irak, política exterior y poderes de vigilancia. Se distinguen las interpretaciones de Ramírez de la cronología de la ley federal del 26 de octubre de 2001. Se reusan los perfiles y atribuciones vigentes."
+          "sha256": "9451f65895ae1e6c6c2cfae3555efa18799232e4fae81918530cf10438a0457e"
         },
         {
           "start": 3600,
           "end": 4000,
-          "sha256": "154078d3af1c946a0d40311ed4f09d9ce9ed1236daeca6d7e4fef116a54af9de",
-          "startSec": 8544,
-          "endSec": 9291,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Continúan los juicios geopolíticos y las hipótesis sobre seguros, operaciones de mercado, preconocimiento y la intervención de terceros. La nota 130 de la Comisión describe operaciones inusuales investigadas y descarta que acrediten conocimiento previo. Las hipótesis de demolición se contrastan con los informes técnicos separados sobre las Torres Gemelas y WTC 7. El cierre del tramo abre el debate sobre vigilancia y Total Information Awareness, sin convertir conjeturas en relaciones del grafo."
+          "sha256": "154078d3af1c946a0d40311ed4f09d9ce9ed1236daeca6d7e4fef116a54af9de"
         },
         {
           "start": 4000,
           "end": 4240,
-          "sha256": "530bd4f92d554403bf6fec1493d22baf60b16673c565076437b61ca6e0cee990",
-          "startSec": 9289,
-          "endSec": 9737,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Ramírez vincula la vigilancia antiterrorista con empresas tecnológicas y alude a Irak y a otros atentados. Los hechos legislativos y organizativos se distinguen de las hipótesis sobre agendas, orígenes y relaciones de control. La parte final expone una tesis monetaria de 2001 a 2008 y termina con la despedida. Los registros de la Reserva Federal comprueban la fecha y magnitud del recorte de septiembre y las medidas anteriores al 11-S; la investigación federal de 2008 documentó varios factores."
+          "sha256": "530bd4f92d554403bf6fec1493d22baf60b16673c565076437b61ca6e0cee990"
         }
-      ],
-      "readbackCharacters": 244705
+      ]
     },
     "strictAudit": {
       "version": 1,
