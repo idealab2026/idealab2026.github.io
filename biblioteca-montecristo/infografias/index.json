@@ -79,7 +79,19 @@
       "book": "./infografias/sapiens/libro.png"
     },
     "utopia": {
-      "chapters": {},
+      "chapters": {
+        "RefniDIVtZw": "./infografias/utopia/RefniDIVtZw.png",
+        "eR5drhReYZs": "./infografias/utopia/eR5drhReYZs.png",
+        "3726DLFO6z8": "./infografias/utopia/3726DLFO6z8.png",
+        "nU_ixUGSXiI": "./infografias/utopia/nU_ixUGSXiI.png",
+        "fSkFp5BAbys": "./infografias/utopia/fSkFp5BAbys.png",
+        "1rtRtCvkmvQ": "./infografias/utopia/1rtRtCvkmvQ.png",
+        "8uJ1eGzivms": "./infografias/utopia/8uJ1eGzivms.png",
+        "yOTYo-UyVVg": "./infografias/utopia/yOTYo-UyVVg.png",
+        "xtYHRWef2ew": "./infografias/utopia/xtYHRWef2ew.png",
+        "B438XI8gPc0": "./infografias/utopia/B438XI8gPc0.png",
+        "PDeiGR1YPHs": "./infografias/utopia/PDeiGR1YPHs.png"
+      },
       "book": "./infografias/utopia/libro.png"
     },
     "esto-no-existe": {

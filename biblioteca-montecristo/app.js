@@ -19,7 +19,11 @@ const editorialBookGraphics = new Set([
   'conde-montecristo', 'sapiens', 'esto-no-existe', 'libertad-igualdad', 'utopia',
   'la-ola-que-viene', 'psicologia-dinero', '1984', 'espana-solucion'
 ]);
-const editorialEpisodeGraphics = new Set(['MiTqjuWl_K4']);
+const editorialEpisodeGraphics = new Set([
+  'MiTqjuWl_K4',
+  'RefniDIVtZw', 'eR5drhReYZs', '3726DLFO6z8', 'nU_ixUGSXiI', 'fSkFp5BAbys', '1rtRtCvkmvQ',
+  '8uJ1eGzivms', 'yOTYo-UyVVg', 'xtYHRWef2ew', 'B438XI8gPc0', 'PDeiGR1YPHs'
+]);
 let books=[],book=null,episode=null,visuals={version:1,books:{}};
 function amazonUrl(b){const u=String(b.amazonUrl||'');return /^https:\/\/www\.amazon\.es\/s\?/i.test(u)?u:'https://www.amazon.es/s?i=stripbooks&k='+encodeURIComponent([b.title,b.author].filter(Boolean).join(' '))}
 function graphicPath(b,ch){const base=visuals.books&&visuals.books[b.slug];if(!base)return null;const p=ch?base.chapters&&base.chapters[ch.id]:base.book;return typeof p==='string'&&/^\.\/infografias\/[a-z0-9-]+\/(?:libro|[A-Za-z0-9_-]{11})\.png$/.test(p)?p:null}
