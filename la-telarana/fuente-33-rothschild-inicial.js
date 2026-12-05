@@ -6,11 +6,38 @@ window.IDEA_TELARANA_F33_REVIEW =
     "sourceOrder": 33,
     "title": "F33 · Historia de la familia Rothschild",
     "url": "https://www.youtube.com/watch?v=PAnnvSUtFys",
-    "reviewStage": "tercera_revision_documental_desambiguacion_oppenheimer_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Las grafías y voces de la transcripción automática requieren cotejo del audio. Las cinco hijas se identifican por el archivo familiar, no por nombres pronunciados individualmente en el vídeo. Un estudio independiente distingue 19 embarazos y diez descendientes supervivientes. El archivo Rothschild es una fuente vinculada, y la leyenda de Waterloo se trata críticamente; no se atribuyen conspiraciones como hechos. PR nueva: discrepancia cronológica entre Samuel Oppenheimer (†1703) y aprendizaje de Mayer (1757); Jacob Wolf Oppenheimer identificado por archivo familiar. No se imputa literalidad a voz sin escucha. Se evita expresamente representar la confusión de nombre como relación personal entre Samuel y Jacob Wolf: ambas identidades se separan en fichas, sin inventar parentesco."
+    "methodologicalNote": "Las grafías y voces de la transcripción automática requieren cotejo del audio. Las cinco hijas se identifican por el archivo familiar, no por nombres pronunciados individualmente en el vídeo. Un estudio independiente distingue 19 embarazos y diez descendientes supervivientes. El archivo Rothschild es una fuente vinculada, y la leyenda de Waterloo se trata críticamente; no se atribuyen conspiraciones como hechos. PR nueva: discrepancia cronológica entre Samuel Oppenheimer (†1703) y aprendizaje de Mayer (1757); Jacob Wolf Oppenheimer identificado por archivo familiar. No se imputa literalidad a voz sin escucha. Se evita expresamente representar la confusión de nombre como relación personal entre Samuel y Jacob Wolf: ambas identidades se separan en fichas, sin inventar parentesco.",
+    "canonicalDriveReview": {
+      "sha256": "3a9ce6214a74544fae84e6d498cfb2ce27a08f4114a6ebe1b358557840348b44",
+      "unit": "characters",
+      "totalUnits": 24879,
+      "batches": [
+        {
+          "start": 0,
+          "end": 10200,
+          "sha256": "8ad1cfacb8522085c4c20472d88ecaaf16376a6e5a5b22e68e923aed8371a747"
+        },
+        {
+          "start": 10200,
+          "end": 15100,
+          "sha256": "d09b08dda462fd17433b942dd4f2e72527d8723c0e41a32229ad814da2ab7959"
+        },
+        {
+          "start": 15100,
+          "end": 19900,
+          "sha256": "f50651ff9201cb9039dbcc09b7c9285b1e8e44f79581179bbe673c13277875c0"
+        },
+        {
+          "start": 19900,
+          "end": 24879,
+          "sha256": "333b2b67c94fcd09bbc990389df71637544e34fdb1e9f479274bb47701d80f59"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -18,11 +45,67 @@ window.IDEA_TELARANA_F33_REVIEW =
       "name": "F33 · Historia de la familia Rothschild",
       "kind": "Fuente",
       "subtitle": "Vídeo de divulgación histórica",
-      "note": "Vídeo cuya transcripción automática recuperada no tiene minutajes fiables ni cotejo de audio. La revisión es parcial; su relato y sus cifras se contrastan por separado.",
+      "note": "Vídeo cuya transcripción automática recuperada no tiene minutajes fiables ni cotejo de audio. El TXT original de Drive está revisado íntegramente. Los hechos y las cifras conservan el alcance de sus contrastes documentales.",
       "source": "https://www.youtube.com/watch?v=PAnnvSUtFys",
       "topic3d": "finanzas",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f33-rothschild",
+          "title": "F33 · Población histórica de la Judengasse de Fráncfort",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.juedischesmuseum.de/en/museum/history-of-the-jewish-museum-frankfurt",
+          "status": "verificacion-externa",
+          "text": "El Museo Judío de Fráncfort sitúa el establecimiento de la Judengasse en 1462 y cifra su población histórica en hasta unas 3.000 personas. El relato menciona unas 5.000 personas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f33-rothschild",
+          "title": "F33 · De la actividad textil de Nathan Rothschild a la banca en Londres",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.rothschildarchive.org/business/n_m_rothschild_and_sons_london/the_london_house_n_m_rothschild_sons",
+          "status": "verificacion-externa",
+          "text": "El archivo familiar sitúa la llegada de Nathan a Gran Bretaña en 1798, su establecimiento en Manchester en 1799 y la instalación de su firma en New Court, Londres, en 1809.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f33-rothschild",
+          "title": "F33 · Financiación del ferrocarril del norte de Austria",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.rothschildarchive.org/materials/ar_2007_2008_complete_with_cover.pdf#page=4",
+          "status": "verificacion-externa",
+          "text": "La memoria del archivo familiar identifica a Salomon von Rothschild como financiador del Kaiser Ferdinands Nordbahn y conserva una litografía de la prueba de 1837. Es un caso identificable dentro del recorrido del vídeo sobre inversiones ferroviarias.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f33-rothschild",
+          "title": "F33 · Persecución y confiscación de bienes en Viena desde 1938",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.lexikon-provenienzforschung.org/en/rothschild-louis-nathaniel",
+          "status": "verificacion-externa",
+          "text": "El léxico austriaco de investigación de procedencia documenta la confiscación de bienes de Louis Rothschild tras la anexión nazi de Austria y la transferencia de su colección al depósito central de Viena en 1938. Una recomendación oficial de 2018 permite seguir la procedencia de una de las piezas y su expediente de restitución.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f33-rothschild",
+          "title": "F33 · Reorganización empresarial de 2003 y acuerdo entre dos grupos en 2018",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.rothschildandco.com/en-gb/about-us/",
+          "status": "verificacion-externa",
+          "text": "La historia corporativa fecha en 2003 la integración de los negocios francés y británico de Rothschild & Co. Su informe de 2018 trata a Edmond de Rothschild y Rothschild & Co como dos grupos y registra la disolución de sus participaciones cruzadas en agosto de ese año. Los activos de clientes bajo gestión y el patrimonio de los propietarios responden a métricas diferentes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f33-mayer",
