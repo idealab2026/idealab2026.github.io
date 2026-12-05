@@ -1301,13 +1301,13 @@
       "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
       "captionsSource": "HappyScribe, reconocimiento automático de voz con marcas de tiempo",
       "transcriptAudioMatched": false,
-      "sourceNodesDocumented": 35,
-      "sourceRelationsDocumented": 35,
+      "sourceNodesDocumented": 41,
+      "sourceRelationsDocumented": 41,
       "biographiesContextualized": 3,
       "imagesViaWikipediaCandidate": 3,
       "imagesRuntimeVerified": 0,
-      "sourceTimelineVerifiedEventsCommitted": 20,
-      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.\n05/12/2026: quinto tramo 01:20:18–01:39:49, cuatro nodos documentales, cuatro relaciones, diez contrastes, cuatro hitos nuevos y cuatro referencias cronológicas reutilizadas (F01/F02/F08). Ocho anotaciones atribuidas. Cobertura temporal 32.88%; no cotejo audio. No se crean aristas por alegaciones de redes ocultas no acreditadas.\n05/12/2026: sexto tramo 01:39:49–01:59:32; cinco nodos de contexto documental, cinco relaciones, nueve contrastes, cuatro hitos nuevos y cinco referencias cronológicas reutilizadas. Nueve anotaciones atribuidas. Cobertura temporal 39.38%; no cotejo audio. Diarios parlamentarios consultados mediante extractos indexados; resoluciones judiciales citadas por prensa no recuperadas íntegramente.",
+      "sourceTimelineVerifiedEventsCommitted": 25,
+      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.\n05/12/2026: quinto tramo 01:20:18–01:39:49, cuatro nodos documentales, cuatro relaciones, diez contrastes, cuatro hitos nuevos y cuatro referencias cronológicas reutilizadas (F01/F02/F08). Ocho anotaciones atribuidas. Cobertura temporal 32.88%; no cotejo audio. No se crean aristas por alegaciones de redes ocultas no acreditadas.\n05/12/2026: sexto tramo 01:39:49–01:59:32; cinco nodos de contexto documental, cinco relaciones, nueve contrastes, cuatro hitos nuevos y cinco referencias cronológicas reutilizadas. Nueve anotaciones atribuidas. Cobertura temporal 39.38%; no cotejo audio. Diarios parlamentarios consultados mediante extractos indexados; resoluciones judiciales citadas por prensa no recuperadas íntegramente.\n05/12/2026: séptimo tramo 01:59:32–02:19:07; seis nodos de contexto documental, seis relaciones, nueve contrastes, cinco hitos nuevos y dos referencias cronológicas reutilizadas. Diez anotaciones atribuidas. Cobertura temporal 45.83%; no cotejo audio. Autos de Banca Catalana y pieza inmobiliaria de Oleguer consultados por referencias periodísticas; no se crean relaciones financieras ni causales por acusaciones no acreditadas.",
       "transcriptDocUrl": null,
       "transcriptIndexDocUrl": null,
       "transcriptTextFromUserImported": true,
@@ -1323,7 +1323,7 @@
       "timecodedTranscriptReadbackVerified": true,
       "timecodedTranscriptCharactersReadBack": 411445,
       "timecodedTranscriptNewEditorialAnnotations": 13,
-      "documentaryChecks": 45,
+      "documentaryChecks": 54,
       "sequentialReview": {
         "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
         "reviewedIntervals": [
@@ -1362,12 +1362,18 @@
             "endSec": 7172,
             "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
             "scope": "Fiscalía, Kitchen, Gürtel, Bárcenas, Rajoy y comienzo del asunto Pequeño Nicolás; transcripción automática sin cotejo audio"
+          },
+          {
+            "startSec": 7172,
+            "endSec": 8347,
+            "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+            "scope": "final asunto Pequeño Nicolás, Operación Cataluña, Banca Catalana, elecciones 2011/2012, entorno Pujol, alegaciones sobre estructuras fiduciarias; transcripción automática consultada sin cotejo audio"
           }
         ],
         "durationSec": 18204,
-        "reviewedSeconds": 7168,
-        "coveragePercent": 39.37596132718084,
-        "nextStartSec": 7172,
+        "reviewedSeconds": 8343,
+        "coveragePercent": 45.83058668424522,
+        "nextStartSec": 8347,
         "audioVerified": false,
         "checks": [
           {
@@ -1594,6 +1600,51 @@
             "statement": "El País informa el 12/01/2023 de la absolución por la grabación de una reunión policial y del CNI del 20/10/2014; la falta de prueba de intervención no equivale a acreditar una conspiración contra los absueltos.",
             "status": "contraste_prensa_con_limites",
             "ref": "https://elpais.com/espana/2023-01-12/villarejo-absuelto-de-grabar-una-conversacion-del-cni-sobre-el-pequeno-nicolas.html"
+          },
+          {
+            "statement": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal"
+          },
+          {
+            "statement": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391"
+          },
+          {
+            "statement": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html"
+          },
+          {
+            "statement": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601"
+          },
+          {
+            "statement": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml"
+          },
+          {
+            "statement": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
+          },
+          {
+            "statement": "El archivo del Parlament confirma 62 escaños de CiU en la IX legislatura y 50 en la X. No aporta evidencia causal de la pérdida de escaños.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/"
+          },
+          {
+            "statement": "La hemeroteca de 2/12/1986 informa de la decisión del fiscal general Javier Moscoso de no recurrir el auto sobre Pujol. No prueba destituciones ni represalias contra los fiscales.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://elpais.com/diario/1986/12/02/espana/533862002_850215.html"
+          },
+          {
+            "statement": "El Diario de Sesiones del 24/03/2025 recoge preguntas sobre la captación de confidentes y la negativa de Cospedal a haber encargado la operación en los términos planteados. Se trata de preguntas y declaraciones, no hechos judicialmente probados.",
+            "status": "declaracion_documentada",
+            "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
           }
         ],
         "crossSourceTimelineReferences": [
@@ -1608,7 +1659,9 @@
           "study-v7-supremo-guertel-2020",
           "study-f01-kitchen-vista-cerrada-2026",
           "study-f01-guertel-repatriacion-2021",
-          "study-f01-cospedal-rechazo-nueva-imputacion-2026"
+          "study-f01-cospedal-rechazo-nueva-imputacion-2026",
+          "study-f01-martin-blas-congreso-2024",
+          "study-twp253-nicolas-absolucion-firme-2023"
         ],
         "timelineEventIds": [
           "study-twp253-boe-ingreso-1972",
@@ -1630,7 +1683,12 @@
           "study-twp253-kitchen-declaracion-villarejo-2021",
           "study-twp253-kitchen-declaracion-rajoy-2021",
           "study-twp253-guertel-repatriacion-2022",
-          "study-twp253-nicolas-absolucion-firme-2023"
+          "study-twp253-nicolas-absolucion-firme-2023",
+          "study-twp253-operacion-cataluna-comision-2024",
+          "study-twp253-elecciones-2011",
+          "study-twp253-banca-catalana-1986",
+          "study-twp253-elecciones-catalunya-2012",
+          "study-twp253-oleguer-archivo-2023"
         ],
         "updatedAt": "2026-12-05"
       }
@@ -7818,8 +7876,8 @@
         "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
         "fullTranscriptAccessibleExternally": true,
         "docTranscriptHasFullText": true,
-        "sourceNodesContextualized": 35,
-        "sourceRelationsContextualized": 35,
+        "sourceNodesContextualized": 41,
+        "sourceRelationsContextualized": 41,
         "sourceBiographiesPrepared": 3,
         "directImageCountVerified": 0,
         "imageWikipediaLookupCandidates": 3,
@@ -7840,12 +7898,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 35,
-            "relations": 35,
+            "entities": 41,
+            "relations": 41,
             "biographies": 3,
             "statements": 13,
-            "independentChecks": 45,
-            "verifiedTimelineEvents": 20,
+            "independentChecks": 54,
+            "verifiedTimelineEvents": 25,
             "captionSegments": 6975,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -7860,7 +7918,7 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Continuar desde 01:59:32; finalizar asunto Pequeño Nicolás y revisar Operación Cataluña, cronología electoral y Banca Catalana."
+          "nextAction": "Continuar desde 02:19:07; contrastar declaraciones sobre Juan Carlos I, fiduciarios y archivos suizos, sin atribuir fondos compartidos no acreditados."
         },
         "sequentialReview": {
           "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
@@ -7900,12 +7958,18 @@
               "endSec": 7172,
               "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
               "scope": "Fiscalía, Kitchen, Gürtel, Bárcenas, Rajoy y comienzo del asunto Pequeño Nicolás; transcripción automática sin cotejo audio"
+            },
+            {
+              "startSec": 7172,
+              "endSec": 8347,
+              "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+              "scope": "final asunto Pequeño Nicolás, Operación Cataluña, Banca Catalana, elecciones 2011/2012, entorno Pujol, alegaciones sobre estructuras fiduciarias; transcripción automática consultada sin cotejo audio"
             }
           ],
           "durationSec": 18204,
-          "reviewedSeconds": 7168,
-          "coveragePercent": 39.37596132718084,
-          "nextStartSec": 7172,
+          "reviewedSeconds": 8343,
+          "coveragePercent": 45.83058668424522,
+          "nextStartSec": 8347,
           "audioVerified": false,
           "checks": [
             {
@@ -8132,6 +8196,51 @@
               "statement": "El País informa el 12/01/2023 de la absolución por la grabación de una reunión policial y del CNI del 20/10/2014; la falta de prueba de intervención no equivale a acreditar una conspiración contra los absueltos.",
               "status": "contraste_prensa_con_limites",
               "ref": "https://elpais.com/espana/2023-01-12/villarejo-absuelto-de-grabar-una-conversacion-del-cni-sobre-el-pequeno-nicolas.html"
+            },
+            {
+              "statement": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal"
+            },
+            {
+              "statement": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391"
+            },
+            {
+              "statement": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html"
+            },
+            {
+              "statement": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601"
+            },
+            {
+              "statement": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml"
+            },
+            {
+              "statement": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
+            },
+            {
+              "statement": "El archivo del Parlament confirma 62 escaños de CiU en la IX legislatura y 50 en la X. No aporta evidencia causal de la pérdida de escaños.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/"
+            },
+            {
+              "statement": "La hemeroteca de 2/12/1986 informa de la decisión del fiscal general Javier Moscoso de no recurrir el auto sobre Pujol. No prueba destituciones ni represalias contra los fiscales.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://elpais.com/diario/1986/12/02/espana/533862002_850215.html"
+            },
+            {
+              "statement": "El Diario de Sesiones del 24/03/2025 recoge preguntas sobre la captación de confidentes y la negativa de Cospedal a haber encargado la operación en los términos planteados. Se trata de preguntas y declaraciones, no hechos judicialmente probados.",
+              "status": "declaracion_documentada",
+              "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
             }
           ],
           "crossSourceTimelineReferences": [
@@ -8146,7 +8255,9 @@
             "study-v7-supremo-guertel-2020",
             "study-f01-kitchen-vista-cerrada-2026",
             "study-f01-guertel-repatriacion-2021",
-            "study-f01-cospedal-rechazo-nueva-imputacion-2026"
+            "study-f01-cospedal-rechazo-nueva-imputacion-2026",
+            "study-f01-martin-blas-congreso-2024",
+            "study-twp253-nicolas-absolucion-firme-2023"
           ],
           "timelineEventIds": [
             "study-twp253-boe-ingreso-1972",
@@ -8168,7 +8279,12 @@
             "study-twp253-kitchen-declaracion-villarejo-2021",
             "study-twp253-kitchen-declaracion-rajoy-2021",
             "study-twp253-guertel-repatriacion-2022",
-            "study-twp253-nicolas-absolucion-firme-2023"
+            "study-twp253-nicolas-absolucion-firme-2023",
+            "study-twp253-operacion-cataluna-comision-2024",
+            "study-twp253-elecciones-2011",
+            "study-twp253-banca-catalana-1986",
+            "study-twp253-elecciones-catalunya-2012",
+            "study-twp253-oleguer-archivo-2023"
           ],
           "updatedAt": "2026-12-05"
         }
