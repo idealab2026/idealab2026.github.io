@@ -59,7 +59,34 @@
       "book": "./infografias/conde-montecristo/libro.png"
     },
     "1984": {
-      "chapters": {},
+      "chapters": {
+        "eYDJs5AEsyw": "./infografias/1984/eYDJs5AEsyw.png",
+        "F13bdJQU_wY": "./infografias/1984/F13bdJQU_wY.png",
+        "VeNxlxUbWw8": "./infografias/1984/VeNxlxUbWw8.png",
+        "TY4jX9Mm2gM": "./infografias/1984/TY4jX9Mm2gM.png",
+        "049puh0OU-s": "./infografias/1984/049puh0OU-s.png",
+        "IN20-dpMlHM": "./infografias/1984/IN20-dpMlHM.png",
+        "i47Rk-HSmJA": "./infografias/1984/i47Rk-HSmJA.png",
+        "H-UsLEHgzOU": "./infografias/1984/H-UsLEHgzOU.png",
+        "T2QcHXCWIcY": "./infografias/1984/T2QcHXCWIcY.png",
+        "twUGI6G4Pk8": "./infografias/1984/twUGI6G4Pk8.png",
+        "-924WXL0a0g": "./infografias/1984/-924WXL0a0g.png",
+        "w884RpCNgEY": "./infografias/1984/w884RpCNgEY.png",
+        "1m37kO6NQjE": "./infografias/1984/1m37kO6NQjE.png",
+        "InkGu4xPxRw": "./infografias/1984/InkGu4xPxRw.png",
+        "nJbZdyJN5Pw": "./infografias/1984/nJbZdyJN5Pw.png",
+        "aM-M0psJXHI": "./infografias/1984/aM-M0psJXHI.png",
+        "6TGKgjFSl-0": "./infografias/1984/6TGKgjFSl-0.png",
+        "RV3CUavdSac": "./infografias/1984/RV3CUavdSac.png",
+        "yQGw-zlT-zk": "./infografias/1984/yQGw-zlT-zk.png",
+        "WCO4X1q1WsM": "./infografias/1984/WCO4X1q1WsM.png",
+        "jxB9htjWne4": "./infografias/1984/jxB9htjWne4.png",
+        "7B8MJv7M-ng": "./infografias/1984/7B8MJv7M-ng.png",
+        "V5xX485pGYM": "./infografias/1984/V5xX485pGYM.png",
+        "6d-8GIX4dns": "./infografias/1984/6d-8GIX4dns.png",
+        "bX9nITnXfYY": "./infografias/1984/bX9nITnXfYY.png",
+        "C0v5yRLdFHo": "./infografias/1984/C0v5yRLdFHo.png"
+      },
       "book": "./infografias/1984/libro.png"
     },
     "espana-solucion": {
