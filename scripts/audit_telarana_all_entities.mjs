@@ -108,7 +108,10 @@ for(const [id,item] of Object.entries(media)){
  const frontiers=credit.origin==="https://www.frontiersin.org"&&
   /^\/journals\/marine-science\/articles\/10\.3389\/fmars\.[0-9]{4}\.[0-9]+\/full$/.test(credit.pathname)&&
   /^\.\/entity-media\/frontiers-[a-z0-9-]+\.webp$/.test(item.image);
- const article=(plos||mdpi||nature||springer||whiteSands||frontiers)&&item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const textileMicrograph=credit.origin==="https://doi.org"&&credit.pathname==="/10.1051/shsconf/20151500010"&&
+  item.image==="./entity-media/shsconf-shamir-00010-f2.webp"&&item.author==="Orit Shamir";
+ const article=(plos||mdpi||nature||springer||whiteSands||frontiers||textileMicrograph)&&
+  item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
   /^CELEX:[35][0-9]{4}(R|IP)[0-9]{4}$/.test(celex)&&
