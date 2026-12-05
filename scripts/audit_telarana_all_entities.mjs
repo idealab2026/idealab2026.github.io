@@ -106,7 +106,9 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/archivo-capitan-misson-1728.webp";
  const upham=credit.origin==="https://archive.org"&&credit.pathname==="/details/cihm_34248/page/n102/mode/1up"&&
   item.image==="./entity-media/archivo-witch-cake-upham-1867.webp";
- const historical=(historicalPlate||lucian||misson||upham)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const treaty=credit.origin==="https://liberatedafricans.org"&&credit.pathname==="/databases/source_details_AL.php"&&
+  credit.searchParams.get("ObjectID")==="23"&&item.image==="./entity-media/archivo-tratado-hispanobritanico-1817.webp";
+ const historical=(historicalPlate||lucian||misson||upham||treaty)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  assert(commons||museum||boe||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
