@@ -55,7 +55,14 @@ for(const [id,item] of Object.entries(media)){
  const credit=new URL(item.source);
  const commons=credit.origin==="https://commons.wikimedia.org"&&credit.pathname.startsWith("/wiki/File:");
  const museum=credit.origin==="https://clevelandart.org"&&/^\/art\/[a-z0-9.]+$/.test(credit.pathname)&&item.image.startsWith("./");
- assert(commons||museum,"Falta una ficha pública de procedencia y licencia");
+ const boeId=credit.searchParams.get("id")||"";
+ const boe=credit.origin==="https://www.boe.es"&&credit.pathname==="/buscar/doc.php"&&
+  /^BOE-[ATB]-[0-9]{4}-[0-9]+$/.test(boeId)&&
+  item.image==="./entity-media/"+boeId.toLowerCase()+".webp"&&
+  item.license==="Reutilización con atribución"&&
+  item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
+  /^Recorte de la edición del [0-9]{2}\/[0-9]{2}\/[0-9]{4}$/.test(item.caption||"");
+ assert(commons||museum||boe,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
