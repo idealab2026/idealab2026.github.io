@@ -144,7 +144,29 @@
       "book": "./infografias/psicologia-dinero/libro.png"
     },
     "sapiens": {
-      "chapters": {},
+      "chapters": {
+        "pqwVmf6Kx68": "./infografias/sapiens/pqwVmf6Kx68.png",
+        "iUV8XKk0tw4": "./infografias/sapiens/iUV8XKk0tw4.png",
+        "Scp8d5ShN-I": "./infografias/sapiens/Scp8d5ShN-I.png",
+        "QuFEpPV0Zi4": "./infografias/sapiens/QuFEpPV0Zi4.png",
+        "hK6hve_17QU": "./infografias/sapiens/hK6hve_17QU.png",
+        "rnyFO2kvNbc": "./infografias/sapiens/rnyFO2kvNbc.png",
+        "ESsq6T-ZG-U": "./infografias/sapiens/ESsq6T-ZG-U.png",
+        "jBCXbLTEdJg": "./infografias/sapiens/jBCXbLTEdJg.png",
+        "mz4NffU6YUA": "./infografias/sapiens/mz4NffU6YUA.png",
+        "5HjCg8p-GY8": "./infografias/sapiens/5HjCg8p-GY8.png",
+        "-I01e4_8RMY": "./infografias/sapiens/-I01e4_8RMY.png",
+        "JQUETH_KRIE": "./infografias/sapiens/JQUETH_KRIE.png",
+        "jiU_jmMqg_k": "./infografias/sapiens/jiU_jmMqg_k.png",
+        "hrYb5_MKAog": "./infografias/sapiens/hrYb5_MKAog.png",
+        "CCr7m32p3nU": "./infografias/sapiens/CCr7m32p3nU.png",
+        "zawirbJ8HNg": "./infografias/sapiens/zawirbJ8HNg.png",
+        "m4kh-dbLIH0": "./infografias/sapiens/m4kh-dbLIH0.png",
+        "kxCoBODo-0E": "./infografias/sapiens/kxCoBODo-0E.png",
+        "iBE-TXhbAeg": "./infografias/sapiens/iBE-TXhbAeg.png",
+        "EagnwR5EbgU": "./infografias/sapiens/EagnwR5EbgU.png",
+        "tnYPdgXAeUY": "./infografias/sapiens/tnYPdgXAeUY.png"
+      },
       "book": "./infografias/sapiens/libro.png"
     },
     "utopia": {
