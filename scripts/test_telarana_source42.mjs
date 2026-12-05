@@ -45,6 +45,6 @@ assert(qumranNotes.every(n=>n.timeSec===null&&n.audioVerified===false));
 for(const term of ['Kunran','famosos manuscritos','esenios','los icarios eran celotas','Jesús como revolucionario era un celote'])assert(qumranNotes.some(n=>n.transcriptSearch===term&&Number.isInteger(n.transcriptCharOffset)),term);
 const tracker=JSON.parse(read('la-telarana/progreso-fuentes.json')).sourceCatalog.entries.find(e=>e.order===42);
 assert.equal(tracker.analysisCoverage.signals.entities,39);assert.equal(tracker.analysisCoverage.signals.relations,55);
-assert.equal(tracker.analysisCoverage.percent,20);assert.equal(tracker.analysisCoverage.signals.independentChecks,24);assert.equal(tracker.analysisCoverage.signals.biographies,9);
+assert.equal(tracker.analysisCoverage.percent,20);assert.equal(tracker.analysisCoverage.signals.independentChecks,33);assert.equal(tracker.analysisCoverage.signals.biographies,9);
 assert(read('la-telarana/index.html').includes('fuente-42-jesus-arqueologia.js'));assert(read('.github/workflows/pages.yml').includes('cp la-telarana/fuente-42-jesus-arqueologia.js'));
 console.log('OK: F42 distingue arqueología contextual, tradiciones y estudios de muestras');

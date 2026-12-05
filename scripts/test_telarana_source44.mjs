@@ -13,7 +13,7 @@ for(const id of ["f44-glad-20261127-0","f44-glad-20261127-1","f44-glad-20261127-
 assert(f.edges.every(e=>ids.has(e.a)&&ids.has(e.b)&&e.a!==e.b));
 assert(!f.metadata.audioVerified&&!f.metadata.timecodesAvailable&&!f.metadata.reviewComplete);
 const notes=f.nodes.flatMap(n=>n.podcastNotes);
-assert.equal(notes.length,23);assert(notes.every(n=>n.timeSec===null));
+assert.equal(notes.length,28);assert(notes.every(n=>n.timeSec===null));
 assert(f.nodes.find(n=>n.id==='f44-romulo').note.includes('tradicionales'));
 assert(ctx.window.IDEA_TELARANA_BIOGRAPHIES.curated['f44-marco-aurelio'].text.includes('no autentica'));
 for(const id of ['f44-breno','f44-marco-furio-camilo','f44-saqueo-galo','f44-tito-livio','f44-anibal','f44-cannas','f44-tiberio-graco','f44-numancia','f44-diocles','f44-trajano','f44-vespasiano','f52-tito','f44-domiciano','f44-hipogeo'])assert(ids.has(id),'Falta ficha '+id);
@@ -28,6 +28,6 @@ const tracker=JSON.parse(read('la-telarana/progreso-fuentes.json')).sourceCatalo
 assert.equal(tracker.analysisCoverage.signals.entities,f.nodes.length);assert.equal(tracker.analysisCoverage.signals.relations,f.edges.length);
 assert.equal(tracker.analysisCoverage.signals.biographies,7);assert(tracker.analysisCoverage.signals.independentChecks>=14);
 assert.equal(tracker.analysisCoverage.percent,20);
-assert(read('la-telarana/index.html').includes('fuente-44-roma.js?v=20261116-1'));
+assert(read('la-telarana/index.html').includes('fuente-44-roma.js?v=20261205-f44-texto118303'));
 assert(read('.github/workflows/pages.yml').includes('cp la-telarana/fuente-44-roma.js'));
 console.log('OK: F44, integridad de entidades y relaciones, 7 biografías; tradición y evidencia separadas, audio sin verificar');

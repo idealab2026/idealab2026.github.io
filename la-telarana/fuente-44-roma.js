@@ -5,11 +5,88 @@ window.IDEA_TELARANA_F44_REVIEW = {
     "sourceOrder": 44,
     "title": "F44 · Historia del Imperio romano",
     "url": "https://www.youtube.com/watch?v=Hxt6RX-6uVk",
-    "reviewStage": "segunda_revision_subtitulos_roma_contrastes_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Conversación larga con transcripción automática sin minutajes ni voces cotejadas. Se distingue tradición fundacional, testimonio antiguo, análisis histórico y opinión. 16-11-2026: ampliados saqueo galo y Camilo (tradición de Livio), Cannas (cifras antiguas divergentes), acuerdo de Numancia (137 a. C.), Diocles (inscripción), extensión con Trajano y fases de obra del Coliseo; 6 contrastes bibliográficos independientes. El texto F44 sigue sin audio, minutos ni voces verificados. Contraste externo 27-11-2026: artículo HTML PLOS ONE (resumen y métodos), exposición del Coliseo y reseña BMCR; no atribuidos al audio. Sin auditoría estadística de datos brutos ni incremento de cobertura textual."
+    "methodologicalNote": "Conversación larga con transcripción automática sin minutajes ni voces cotejadas. Se distingue tradición fundacional, testimonio antiguo, análisis histórico y opinión. 16-11-2026: ampliados saqueo galo y Camilo (tradición de Livio), Cannas (cifras antiguas divergentes), acuerdo de Numancia (137 a. C.), Diocles (inscripción), extensión con Trajano y fases de obra del Coliseo; 6 contrastes bibliográficos independientes. El texto F44 sigue sin audio, minutos ni voces verificados. Contraste externo 27-11-2026: artículo HTML PLOS ONE (resumen y métodos), exposición del Coliseo y reseña BMCR; no atribuidos al audio. Sin auditoría estadística de datos brutos ni incremento de cobertura textual.",
+    "canonicalDriveReview": {
+      "sha256": "a69923e9b111b25c820b98a5ec90622dbf8c3fea7c0e196a444d2aec7c75573d",
+      "unit": "characters",
+      "totalUnits": 118303,
+      "batches": [
+        {
+          "start": 0,
+          "end": 9167,
+          "sha256": "c2c1f79b1d1046dbe76fcc76c7323057be032d3c1d0d6420e2a56395926e0a30"
+        },
+        {
+          "start": 9167,
+          "end": 18289,
+          "sha256": "b94a31a264745fe738ee5490c22bc52403ae16db315c985b67d1c71bbbf257ac"
+        },
+        {
+          "start": 18289,
+          "end": 27597,
+          "sha256": "1ed11d55e481c814df7af8a72c0339ba50fd3092774f70572e8f31de2e4d8c8f"
+        },
+        {
+          "start": 27597,
+          "end": 36494,
+          "sha256": "52492e44f6a325d3e88353b540fae9c2edd839322d1715f5752ab671532f4919"
+        },
+        {
+          "start": 36494,
+          "end": 45577,
+          "sha256": "83e55db6b0c023a5fb922a871f220be3b3dfc826763952fa9974e9b64ec29d4a"
+        },
+        {
+          "start": 45577,
+          "end": 54596,
+          "sha256": "55154557e36d85bb00b014a28cc7641c1e0dbf65bf2d845687bb00db9d79f5ec"
+        },
+        {
+          "start": 54596,
+          "end": 63644,
+          "sha256": "1965f4892127ca5fecc16d51a4cc81750ff5760803f9963ad6668f79b8bce4b0"
+        },
+        {
+          "start": 63644,
+          "end": 72814,
+          "sha256": "d4ea0cd6763fc1b33f4521184b3fe2894ded1347d271344e0734e8855307bb81"
+        },
+        {
+          "start": 72814,
+          "end": 81948,
+          "sha256": "e21d0f160123f5b7baea719fc6a7c5f409e1ba8de3cd53cd541826af7d74ee59"
+        },
+        {
+          "start": 81948,
+          "end": 90833,
+          "sha256": "f05708fe2d06d0b61ebd3b8f1cec9f20319f78470fd7c95177c296c2b5a1e264"
+        },
+        {
+          "start": 90833,
+          "end": 99948,
+          "sha256": "e7386f7aa2c2c1dd3ecca0648d6eb8396e5669ad0623f6425f8304d8206cfaa6"
+        },
+        {
+          "start": 99948,
+          "end": 108903,
+          "sha256": "a61f4160184f1bca83260a76b01a566a062833d94bf878a64a2ff76c62effc25"
+        },
+        {
+          "start": 108903,
+          "end": 117728,
+          "sha256": "5578847e7db0103ec0b1ea689ea59bd4cc7955410eca979f0eceea63d672c258"
+        },
+        {
+          "start": 117728,
+          "end": 118303,
+          "sha256": "8cfd180783d69cfe852be4bc13a3ee8ab41a321f2c09e62856d5bcc435d8c885"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -40,6 +117,17 @@ window.IDEA_TELARANA_F44_REVIEW = {
           "timeSec": null,
           "status": "relato_de_la_conversacion_sin_audio",
           "text": "La conversación señala que César narró sus campañas de las Galias y que la fuente debe leerse críticamente por proceder del protagonista; se trata de una paráfrasis sin voz ni audio cotejados."
+        },
+        {
+          "episodeId": "idealab-f44-historia-roma",
+          "title": "F44 · El primer consulado de César y el comienzo de la guerra de las Galias",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/Introduction%2A.html",
+          "status": "verificacion-externa",
+          "text": "Julio César ejerció su primer consulado en 59 a. C. El libro I de sus Comentarios sobre la guerra de las Galias sitúa en 58 a. C. la migración de los helvecios, a quienes distingue de los eduos. La interpretación de ese conflicto en el texto antiguo procede del propio César.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -154,7 +242,30 @@ window.IDEA_TELARANA_F44_REVIEW = {
       "source": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f44-historia-roma",
+          "title": "F44 · Las Lupercales y las Saturnales en el calendario romano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://academic.oup.com/edited-volume/61673/chapter/549651851",
+          "status": "verificacion-externa",
+          "text": "Las Lupercales se celebraban el 15 de febrero. La festividad romana que comenzaba el 17 de diciembre en el calendario juliano eran las Saturnales. Son dos celebraciones distintas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f44-historia-roma",
+          "title": "F44 · El año 476 en Occidente y el 1453 en Constantinopla",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.metmuseum.org/de/essays/the-roman-empire-27-b-c-393-a-d",
+          "status": "verificacion-externa",
+          "text": "En 476, Odoacro depuso a Rómulo Augústulo en Italia. Esa fecha se usa convencionalmente para el final del Imperio romano de Occidente. El Imperio romano de Oriente conservó Constantinopla hasta la toma otomana de la ciudad en 1453.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f44-republica-romana",
@@ -184,6 +295,28 @@ window.IDEA_TELARANA_F44_REVIEW = {
           "timeSec": null,
           "status": "relato_de_la_conversacion_sin_audio",
           "text": "El texto cuestiona que todos los combates acabaran en muerte. Un estudio del Metropolitan Museum coincide en que esa imagen simplifica los espectáculos."
+        },
+        {
+          "episodeId": "idealab-f44-historia-roma",
+          "title": "F44 · El fresco del tumulto en el anfiteatro de Pompeya",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://museoarcheologiconapoli.it/wp-content/uploads/2022/05/9.-Rissa-allanfiteatro.pdf",
+          "status": "verificacion-externa",
+          "text": "El Museo Arqueológico Nacional de Nápoles identifica el fresco con un tumulto entre pompeyanos y nucerinos en el anfiteatro de Pompeya en 59 d. C., recogido por Tácito en Anales 14.17. El TXT menciona Capua al describir la imagen.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f44-historia-roma",
+          "title": "F44 · El saludo a Claudio en el lago Fucino",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius%2A.html#21",
+          "status": "verificacion-externa",
+          "text": "Suetonio recoge el saludo de los participantes dirigidos a Claudio durante una naumaquia en el lago Fucino (Claudio 21.6). El pasaje documenta ese episodio concreto y no ofrece base para tratar el saludo como una costumbre habitual de los gladiadores.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },

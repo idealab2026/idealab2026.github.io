@@ -5,11 +5,33 @@ window.IDEA_TELARANA_F40_REVIEW = {
     "sourceOrder": 40,
     "title": "F40 · El Antiguo Egipto en 13 minutos",
     "url": "https://www.youtube.com/watch?v=6a_gIpv_XD4",
-    "reviewStage": "primera_revision_textual_documental_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Transcripción automática sin minutajes, integridad ni audio cotejados. Resumen divulgativo con dataciones convencionales y simplificaciones; se separan sus afirmaciones del contraste. La grafía «a Tom» debe cotejarse con el audio antes de atribuir un error literal."
+    "methodologicalNote": "Transcripción automática sin minutajes, integridad ni audio cotejados. Resumen divulgativo con dataciones convencionales y simplificaciones; se separan sus afirmaciones del contraste. La grafía «a Tom» debe cotejarse con el audio antes de atribuir un error literal.",
+    "canonicalDriveReview": {
+      "sha256": "cd491d21c6003b281a0242056115ed5626ed4e22086201a3c47affa3b8555368",
+      "unit": "characters",
+      "totalUnits": 13530,
+      "batches": [
+        {
+          "start": 0,
+          "end": 4600,
+          "sha256": "cfa63f9efa0356d3411e49bcf6d1950e94aa78a9825edf341caa18ea573d1d56"
+        },
+        {
+          "start": 4600,
+          "end": 9100,
+          "sha256": "0f7c0d8f2a864591a16bee7262a7359dbc240e8ca44ec9c8a25432b20284301b"
+        },
+        {
+          "start": 9100,
+          "end": 13530,
+          "sha256": "d8fb233070e2992bab58fb6199e152d45e077882020cc7393a058d9d11b5034c"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +43,30 @@ window.IDEA_TELARANA_F40_REVIEW = {
       "source": "https://www.youtube.com/watch?v=6a_gIpv_XD4",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f40-egipto-academia",
+          "title": "F40 · Movilidad de población en Avaris antes de la dinastía hicsa",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1371/journal.pone.0235414",
+          "status": "verificacion-externa",
+          "text": "Un estudio de isótopos de estroncio en 75 individuos de Tell el-Dab’a identificó población procedente de fuera del delta antes y durante la dinastía hicsa. Los autores consideran que la pauta respalda un ascenso de grupos asentados con anterioridad y matiza el relato de una invasión externa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f40-egipto-academia",
+          "title": "F40 · Diario de Merer y transporte de caliza para la pirámide de Keops",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.ifao.egnet.net/recherche/manifestations/ma1160/",
+          "status": "verificacion-externa",
+          "text": "Los papiros de Uadi el-Jarf recogen las misiones dirigidas por Merer para transportar caliza de Tura a la pirámide de Keops durante su construcción. Documentan la logística del material. La técnica exacta de elevación requiere otras evidencias.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f40-academia-play",
