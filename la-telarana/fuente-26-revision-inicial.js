@@ -6,7 +6,7 @@ window.IDEA_TELARANA_F26_REVIEW = {
     "sourceOrder": 26,
     "url": "https://www.youtube.com/watch?v=FVSBeP6L8lw",
     "publishedAt": "2026-06-11",
-    "reviewStage": "lectura_cronometrada_parcial_y_contrastes_primarios_sin_cotejo_de_audio",
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "transcriptAvailable": true,
     "transcriptStoredPrivately": true,
     "audioVerified": false,
@@ -16,7 +16,86 @@ window.IDEA_TELARANA_F26_REVIEW = {
     "transcriptLastTimestamp": "01:11:08",
     "fullTranscriptPreservedInDrive": true,
     "transcriptCharactersReadBack": 134558,
-    "subtitleEvidenceAnchors": 18
+    "subtitleEvidenceAnchors": 18,
+    "canonicalDriveReview": {
+      "sha256": "c8794cfd84219a23694f29f5ce2cc41327260ce6fb71c63ba2d2879b4f6b2621",
+      "unit": "caption_segments",
+      "totalUnits": 2289,
+      "batches": [
+        {
+          "start": 0,
+          "end": 400,
+          "sha256": "4ffd2a775fc2698f31d462d61738712ecfa26333e8c1bee3660e30e541909c98"
+        },
+        {
+          "start": 400,
+          "end": 800,
+          "sha256": "0744db3beea3db9a7cba3ef48b6c6ec9f565e49c2665053a7bf7842e5bf965fd"
+        },
+        {
+          "start": 800,
+          "end": 1200,
+          "sha256": "1577e339fbf2b0066b99f34d3e4167707bd9b668cebba5e0114e6848994b86e0"
+        },
+        {
+          "start": 1200,
+          "end": 1600,
+          "sha256": "67b3e13e67b2d7d5b7af76d53abd546a17a7b8fe01fcb346fef1ccee5f07a6f4"
+        },
+        {
+          "start": 1600,
+          "end": 2000,
+          "sha256": "3b1653e1b2b1dbdf86e8b8ccffb6d6f2ecbeff11d640a65c93bd7eb2cc629093"
+        },
+        {
+          "start": 2000,
+          "end": 2289,
+          "sha256": "fb5fe4693bb91240ba52b163d713bd576c685372b340bd59e3cf1c4e5d27cae5"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "c8794cfd84219a23694f29f5ce2cc41327260ce6fb71c63ba2d2879b4f6b2621",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 2289,
+      "reviewedRanges": [
+        [
+          0,
+          400
+        ],
+        [
+          400,
+          800
+        ],
+        [
+          800,
+          1200
+        ],
+        [
+          1200,
+          1600
+        ],
+        [
+          1600,
+          2000
+        ],
+        [
+          2000,
+          2289
+        ]
+      ],
+      "reviewedSegments": 2289,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 2289,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -57,6 +136,61 @@ window.IDEA_TELARANA_F26_REVIEW = {
           "timeSec": 341,
           "status": "interpretacion_atribuida",
           "text": "Los interlocutores advierten de posibles sesgos en la información ofrecida por sistemas de IA y comparan su uso con buscadores tradicionales. Es una preocupación expresada en el programa, sin mediciones o experimentos aportados en este pasaje."
+        },
+        {
+          "episodeId": "idealab-f26-mdt-72-revision-preliminar",
+          "title": "F26 · La referencia bibliográfica a Kevin Warwick",
+          "publishedAt": "2026-06-11",
+          "timeSec": null,
+          "source": "https://www.press.uillinois.edu/books/?id=p072154",
+          "status": "verificacion-externa",
+          "text": "El diálogo cita a Kevin Warwick mientras discute una posible brecha tecnológica. University of Illinois Press identifica su libro como I, Cyborg. I, Robot corresponde a Isaac Asimov. El título del subtítulo automático queda pendiente de cotejo con el audio. Pasaje de los subtítulos en 00:07:19. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f26-mdt-72-revision-preliminar",
+          "title": "F26 · Actuaciones judiciales en el caso Epstein",
+          "publishedAt": "2026-06-11",
+          "timeSec": null,
+          "source": "https://www.justice.gov/usao-sdny/united-states-v-ghislaine-maxwell",
+          "status": "verificacion-externa",
+          "text": "La entrevista afirma que no hubo procesamientos. El expediente federal United States v. Ghislaine Maxwell recoge los cargos de julio de 2020, la condena de diciembre de 2021 y la sentencia de junio de 2022. Estos hechos se ciñen al procedimiento documentado. Pasaje de los subtítulos en 00:46:56. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f26-mdt-72-revision-preliminar",
+          "title": "F26 · Resolución de Banco Popular en 2017",
+          "publishedAt": "2026-06-11",
+          "timeSec": null,
+          "source": "https://www.srb.europa.eu/en/node/315",
+          "status": "verificacion-externa",
+          "text": "La entrevista caracteriza la intervención sobre Banco Popular como un experimento. La Junta Única de Resolución documenta que el BCE declaró que el banco estaba en graves dificultades o probablemente iba a estarlo el 6 de junio de 2017 y que la JUR transfirió sus acciones e instrumentos de capital al Santander el día 7. Pasaje de los subtítulos en 01:03:14. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f26-mdt-72-revision-preliminar",
+          "title": "F26 · Alcance de las medidas bancarias de emergencia en Canadá",
+          "publishedAt": "2026-06-11",
+          "timeSec": null,
+          "source": "https://www.canada.ca/en/services/policing/emergencies/public-order.html",
+          "status": "verificacion-externa",
+          "text": "El invitado menciona congelaciones de cuentas durante las protestas. La orden económica de emergencia de 2022 facultaba a entidades financieras a suspender productos de personas o empresas vinculadas a los bloqueos descritos. El Gobierno revocó la declaración de emergencia el 23 de febrero de 2022. Pasaje de los subtítulos en 01:07:39. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f26-mdt-72-revision-preliminar",
+          "title": "F26 · Autoría de Empire of AI",
+          "publishedAt": "2026-06-11",
+          "timeSec": null,
+          "source": "https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/9780593657508/",
+          "status": "verificacion-externa",
+          "text": "La recomendación final alude a Empire of AI. Penguin Press identifica a Karen Hao como autora y fecha la publicación original en mayo de 2025. El título normaliza un reconocimiento fonético del subtítulo. Pasaje de los subtítulos en 01:09:07. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -147,7 +281,19 @@ window.IDEA_TELARANA_F26_REVIEW = {
       "photo": "",
       "x": 9850,
       "y": 3000,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f26-mdt-72-revision-preliminar",
+          "title": "F26 · Qué acredita la prueba de edad de la Comisión Europea",
+          "publishedAt": "2026-06-11",
+          "timeSec": null,
+          "source": "https://digital-strategy.ec.europa.eu/en/news/commission-urges-member-states-rollout-eu-age-verification-app",
+          "status": "verificacion-externa",
+          "text": "El invitado interpreta los controles de edad como una vía para exigir identificación nominal al navegar. La propuesta técnica publicitada por la Comisión en abril de 2026 permite comprobar el umbral de edad sin revelar identidad ni edad exacta al servicio. Las condiciones de cada aplicación requieren su propio examen. Pasaje de los subtítulos en 00:30:35. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f26-palantir",
