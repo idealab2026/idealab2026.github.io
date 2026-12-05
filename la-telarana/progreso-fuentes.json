@@ -4158,7 +4158,7 @@
       "sourceNodesDocumented": 10,
       "sourceRelationsDocumented": 9,
       "verifiedIndependentChecks": 3,
-      "qualityNotes": "Documento íntegro ASR de 96.983 caracteres consultado en Drive. 23 biografías y notas impersonales por fuente. Cuatro invitados confirmados también en página oficial de Inversión Racional. Peter Thiel es candidato fonético por la mención a Palantir, no cita audiovisual confirmada. China-OMC ya registrada y corroborada por OMC; Capitolio 2021 contrastado con Inspector General USCP. No se duplican eventos ni se vinculan personas de la mesa entre sí solo por intervenir. Pendiente identificación de turnos, audio, minutajes y QA visual.\nCapa de fichas personales completada: 23 declaraciones con tema, declarante, condición probatoria y texto atribuido. 23 anclas literales confirmadas en documento ASR institucional. 0 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones.",
+      "qualityNotes": "Documento íntegro ASR de 96.983 caracteres consultado en Drive. 23 biografías y notas impersonales por fuente. Cuatro invitados confirmados también en página oficial de Inversión Racional. Peter Thiel es candidato fonético por la mención a Palantir, no cita audiovisual confirmada. China-OMC ya registrada y corroborada por OMC; Capitolio 2021 contrastado con Inspector General USCP. No se duplican eventos ni se vinculan personas de la mesa entre sí solo por intervenir. Pendiente identificación de turnos, audio, minutajes y QA visual.\nCapa de fichas personales completada: 23 declaraciones con tema, declarante, condición probatoria y texto atribuido. 23 anclas literales confirmadas en documento ASR institucional. 0 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones.\n05/12/2026: lectura de los 2590 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 2,
@@ -4209,6 +4209,135 @@
         "documentaryClaimsVerifiedIndependently": false,
         "date": "2026-11-10",
         "notes": "Capa de fichas personales completada: 23 declaraciones con tema, declarante, condición probatoria y texto atribuido. 23 anclas literales confirmadas en documento ASR institucional. 0 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones."
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+        "unit": "caption_segments",
+        "totalUnits": 2590,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 400,
+            "sha256": "e3693eadbfe116a625971beda2acb3328a640c265b0f483913fd9c236fd7e8a8",
+            "startSec": 0,
+            "endSec": 826,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La apertura y presentación del evento de Inversión Racional identifican a los cuatro ponentes ya perfilados. Las intervenciones iniciales analizan el grado de influencia de gobiernos, grandes empresas e instituciones supranacionales. El ingreso de China en la OMC se ubica en la sección sobre el efecto del comercio, la tecnología y la competencia entre bloques. Se conserva el hito publicado y se separa su fecha de la tesis de la mesa sobre la influencia de Wall Street."
+          },
+          {
+            "start": 400,
+            "end": 800,
+            "sha256": "a3a143bb1882a6b09f02b04ec54ab1afefb3ff0fa80a65f9c1f970fe0c21c8c1",
+            "startSec": 823,
+            "endSec": 1680,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se exponen distintos conceptos de multipolaridad y cesión de competencias. La analogía atribuida a Pedro Baños se mantiene como marco retórico. Los pasajes sobre efecto Cantillon, gestoras y banca aluden a roles institucionales y a intenciones, que requieren pruebas distintas. Se contrasta el ejemplo sobre crédito corporativo de 2020 con el mandato público a BlackRock. Se evita registrar acusaciones sobre control de instituciones españolas sin documentación. Después del anuncio publicitario, el debate compara democracia y autoritarismo."
+          },
+          {
+            "start": 800,
+            "end": 1200,
+            "sha256": "aa5e092ea721673fd79f140e7eebc9a78fc165c26e33ce10275da48b7fc50edb",
+            "startSec": 1677,
+            "endSec": 2546,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La discusión de la estabilidad democrática, el desarrollo de China, los paralelismos históricos y un sondeo informal se registra como valoración. Ese sondeo de seguidores no acredita representatividad nacional. Se reusan las fichas sobre Trump, Biden y Harris, así como el hito del asalto al Capitolio. Los motivos de los votantes, las caracterizaciones personales y las hipótesis sobre quién tomaba decisiones quedan como opiniones; el resultado electoral se contrasta con el recuento institucional."
+          },
+          {
+            "start": 1200,
+            "end": 1600,
+            "sha256": "9271a66f6ee1e6725e33aa1ed12e81ad0f432c12d9d541536736bd995e2136b8",
+            "startSec": 2544,
+            "endSec": 3386,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se revisan negociación, aranceles, política energética y nombramientos. Se conserva la identificación fonética de Peter Thiel como candidato pendiente de audio, con la relación corporativa ya documentada separada de alegaciones sobre contratos o conflictos. El debate incluye órdenes ejecutivas, la industria eléctrica, política española y el cierre nuclear alemán. Se contrasta la cronología de 2011 y 2023 sin crear un juicio causal sobre los gobiernos implicados."
+          },
+          {
+            "start": 1600,
+            "end": 2000,
+            "sha256": "4b849b35fe464a37deae44047a5ed82f51515a00559ead7275405c1a16a12921",
+            "startSec": 3384,
+            "endSec": 4257,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El diálogo contrapone almacenamiento y renovables con hidrocarburos, regasificación e interconexiones. Se acota la magnitud a las siete plantas españolas registradas en 2024 y se mantienen como escenarios las previsiones de inversión o competencia regional. Se discuten la rivalidad chino-estadounidense, Taiwán y los acuerdos económicos en África. Se precisa el alcance de la continuidad arancelaria y se mantienen como interpretaciones las analogías históricas, las lecturas sobre alianzas y la identificación fonética de Gláziev."
+          },
+          {
+            "start": 2000,
+            "end": 2400,
+            "sha256": "9553541bfaf09120367ab99d7097cced53456d8b299af06a39decaf1c2ffe223",
+            "startSec": 4255,
+            "endSec": 5071,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El lote contiene referencias a Brzezinski, Carter, Reagan, RAND, OTAN, reservas oficiales y una posible alternativa monetaria en los BRICS. Se conservan las notas y el carácter hipotético del escenario de deuda europeo; la mención a Haig sigue pendiente de audio. Tras la pausa promocional se discuten vehículos eléctricos, chips, Países Bajos y restricciones comerciales. Se documenta el reglamento europeo vigente al grabarse la mesa y se atribuyen los pronósticos sobre sus efectos."
+          },
+          {
+            "start": 2400,
+            "end": 2590,
+            "sha256": "48933f47690ae59acaccd98a68f6cadd3fb34eb217d31fa9f41399cbc7e34455",
+            "startSec": 5069,
+            "endSec": 5496,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La conclusión recorre demografía de China, dependencias comerciales y escenarios sobre Taiwán. Los escenarios se mantienen en el marco temporal de la grabación. Se incluye el cierre sobre información, libertad de expresión y la despedida hasta el último segmento. No se añaden identidades o relaciones redundantes. Las acusaciones personales y varias atribuciones fonéticas permanecen en la clasificación anterior."
+          }
+        ],
+        "readbackCharacters": 154230
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 2590,
+        "reviewedRanges": [
+          [
+            0,
+            400
+          ],
+          [
+            400,
+            800
+          ],
+          [
+            800,
+            1200
+          ],
+          [
+            1200,
+            1600
+          ],
+          [
+            1600,
+            2000
+          ],
+          [
+            2000,
+            2400
+          ],
+          [
+            2400,
+            2590
+          ]
+        ],
+        "reviewedSegments": 2590,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 2590,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
       }
     },
     {
@@ -14003,7 +14132,7 @@
           "inReview": true,
           "imageAtGraphNode": "retratos_candidatos_o_iconos",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 96983,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "structuredStatements": 23,
@@ -14021,7 +14150,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774"
         },
         "analysisCoverage": {
           "percent": 78,
@@ -14033,8 +14163,8 @@
             "entities": 10,
             "relations": 9,
             "biographies": 0,
-            "statements": 23,
-            "independentChecks": 3,
+            "statements": 30,
+            "independentChecks": 10,
             "verifiedTimelineEvents": 2,
             "captionSegments": 2590,
             "expectedEntities": 10,
@@ -14050,7 +14180,136 @@
             "cronologia": 2.5,
             "qa": 2
           },
-          "nextAction": "Ampliar biografías y normalizar identidades"
+          "nextAction": "Texto de Drive completo, 2590/2590 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 2590,
+            "reviewedRanges": [
+              [
+                0,
+                400
+              ],
+              [
+                400,
+                800
+              ],
+              [
+                800,
+                1200
+              ],
+              [
+                1200,
+                1600
+              ],
+              [
+                1600,
+                2000
+              ],
+              [
+                2000,
+                2400
+              ],
+              [
+                2400,
+                2590
+              ]
+            ],
+            "reviewedSegments": 2590,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 2590,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+          "unit": "caption_segments",
+          "totalUnits": 2590,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 400,
+              "sha256": "e3693eadbfe116a625971beda2acb3328a640c265b0f483913fd9c236fd7e8a8",
+              "startSec": 0,
+              "endSec": 826,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La apertura y presentación del evento de Inversión Racional identifican a los cuatro ponentes ya perfilados. Las intervenciones iniciales analizan el grado de influencia de gobiernos, grandes empresas e instituciones supranacionales. El ingreso de China en la OMC se ubica en la sección sobre el efecto del comercio, la tecnología y la competencia entre bloques. Se conserva el hito publicado y se separa su fecha de la tesis de la mesa sobre la influencia de Wall Street."
+            },
+            {
+              "start": 400,
+              "end": 800,
+              "sha256": "a3a143bb1882a6b09f02b04ec54ab1afefb3ff0fa80a65f9c1f970fe0c21c8c1",
+              "startSec": 823,
+              "endSec": 1680,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se exponen distintos conceptos de multipolaridad y cesión de competencias. La analogía atribuida a Pedro Baños se mantiene como marco retórico. Los pasajes sobre efecto Cantillon, gestoras y banca aluden a roles institucionales y a intenciones, que requieren pruebas distintas. Se contrasta el ejemplo sobre crédito corporativo de 2020 con el mandato público a BlackRock. Se evita registrar acusaciones sobre control de instituciones españolas sin documentación. Después del anuncio publicitario, el debate compara democracia y autoritarismo."
+            },
+            {
+              "start": 800,
+              "end": 1200,
+              "sha256": "aa5e092ea721673fd79f140e7eebc9a78fc165c26e33ce10275da48b7fc50edb",
+              "startSec": 1677,
+              "endSec": 2546,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La discusión de la estabilidad democrática, el desarrollo de China, los paralelismos históricos y un sondeo informal se registra como valoración. Ese sondeo de seguidores no acredita representatividad nacional. Se reusan las fichas sobre Trump, Biden y Harris, así como el hito del asalto al Capitolio. Los motivos de los votantes, las caracterizaciones personales y las hipótesis sobre quién tomaba decisiones quedan como opiniones; el resultado electoral se contrasta con el recuento institucional."
+            },
+            {
+              "start": 1200,
+              "end": 1600,
+              "sha256": "9271a66f6ee1e6725e33aa1ed12e81ad0f432c12d9d541536736bd995e2136b8",
+              "startSec": 2544,
+              "endSec": 3386,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se revisan negociación, aranceles, política energética y nombramientos. Se conserva la identificación fonética de Peter Thiel como candidato pendiente de audio, con la relación corporativa ya documentada separada de alegaciones sobre contratos o conflictos. El debate incluye órdenes ejecutivas, la industria eléctrica, política española y el cierre nuclear alemán. Se contrasta la cronología de 2011 y 2023 sin crear un juicio causal sobre los gobiernos implicados."
+            },
+            {
+              "start": 1600,
+              "end": 2000,
+              "sha256": "4b849b35fe464a37deae44047a5ed82f51515a00559ead7275405c1a16a12921",
+              "startSec": 3384,
+              "endSec": 4257,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El diálogo contrapone almacenamiento y renovables con hidrocarburos, regasificación e interconexiones. Se acota la magnitud a las siete plantas españolas registradas en 2024 y se mantienen como escenarios las previsiones de inversión o competencia regional. Se discuten la rivalidad chino-estadounidense, Taiwán y los acuerdos económicos en África. Se precisa el alcance de la continuidad arancelaria y se mantienen como interpretaciones las analogías históricas, las lecturas sobre alianzas y la identificación fonética de Gláziev."
+            },
+            {
+              "start": 2000,
+              "end": 2400,
+              "sha256": "9553541bfaf09120367ab99d7097cced53456d8b299af06a39decaf1c2ffe223",
+              "startSec": 4255,
+              "endSec": 5071,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El lote contiene referencias a Brzezinski, Carter, Reagan, RAND, OTAN, reservas oficiales y una posible alternativa monetaria en los BRICS. Se conservan las notas y el carácter hipotético del escenario de deuda europeo; la mención a Haig sigue pendiente de audio. Tras la pausa promocional se discuten vehículos eléctricos, chips, Países Bajos y restricciones comerciales. Se documenta el reglamento europeo vigente al grabarse la mesa y se atribuyen los pronósticos sobre sus efectos."
+            },
+            {
+              "start": 2400,
+              "end": 2590,
+              "sha256": "48933f47690ae59acaccd98a68f6cadd3fb34eb217d31fa9f41399cbc7e34455",
+              "startSec": 5069,
+              "endSec": 5496,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La conclusión recorre demografía de China, dependencias comerciales y escenarios sobre Taiwán. Los escenarios se mantienen en el marco temporal de la grabación. Se incluye el cierre sobre información, libertad de expresión y la despedida hasta el último segmento. No se añaden identidades o relaciones redundantes. Las acusaciones personales y varias atribuciones fonéticas permanecen en la clasificación anterior."
+            }
+          ],
+          "readbackCharacters": 154230
         }
       },
       {
