@@ -9,6 +9,10 @@ on:
       - 'scripts/test_telarana_source06.mjs'
       - 'scripts/test_telarana_source07.mjs'
       - 'scripts/test_telarana_source08.mjs'
+      - 'scripts/test_historia_busqueda.mjs'
+      - 'scripts/test_historia_eje_mensual.mjs'
+      - 'linea-historia/index.html'
+      - 'linea-historia/timeline-v4.js'
       - 'la-telarana/progreso-fuentes.json'
       - 'scripts/sync_telarana_public_percent.mjs'
       - 'scripts/validate_telarana_drive_audit.mjs'
@@ -45,6 +49,10 @@ jobs:
           node scripts/test_telarana_source06.mjs
           node scripts/test_telarana_source07.mjs
           node scripts/test_telarana_source08.mjs
+      - name: Verificar búsqueda y eje mensual de la cronología
+        run: |
+          node scripts/test_historia_busqueda.mjs
+          node scripts/test_historia_eje_mensual.mjs
       - name: Comprobar la distribución central real frente al productor publicado
         run: |
           node --input-type=module <<'NODE'
