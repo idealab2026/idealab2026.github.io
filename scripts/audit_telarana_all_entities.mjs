@@ -244,7 +244,11 @@ for(const [id,item] of Object.entries(media)){
   item.image===`./entity-media/archivo-chevalier-${chevalierPage==="n76"?"memorandum":"clemente"}-${chevalierPage}.webp`&&
   item.author?.endsWith("edición de Ulysse Chevalier")&&item.provider.includes("Internet Archive");
  const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible||chevalier)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport,"Falta una ficha pública de procedencia y licencia: "+id);
+ const ukCourt=credit.origin==="https://www.judiciary.uk"&&
+  credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
+  credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
+  item.license==="OGL 3"&&item.author==="Courts and Tribunals Judiciary / Crown copyright";
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
