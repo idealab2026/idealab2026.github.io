@@ -26,6 +26,9 @@ const editorialEpisodeGraphics = new Set([
   'sKdoht5PT1M', '8ubSGj-se0I',
   'IP7VOfqQMjI', 'U29Vm8qqw5w', 'U0gIuQnmcDk', 'wF_AKG-Y_l0',
   'EfKQsTUvq-A', 'LNyd5Z7qEY4', 'FXKYupoTZj8', 'kRteUiI4PPE',
+  '5ymJv5y77jE', 'u-oAjqzugZU', '3I_S1krb95A', 'NSfdJlabFRg',
+  'HuR4qqn-3xs', 'SG6yNM53Nu8', 'YXI1Rl4A-5Q', '9_Mg3E420Vw',
+  'fmxZaCzcyL8', 'rwnG_ITlvtc', 'rix-sH2byxE',
   'q5bQrqF08Ro', 'HCQadmsJltc', 'V2dHYG3YhDA'
 ]);
 let books=[],book=null,episode=null,visuals={version:1,books:{}};
