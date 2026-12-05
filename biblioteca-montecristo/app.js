@@ -20,7 +20,7 @@ const editorialBookGraphics = new Set([
   'la-ola-que-viene', 'psicologia-dinero', '1984', 'espana-solucion'
 ]);
 const editorialEpisodeGraphics = new Set([
-  'MiTqjuWl_K4',
+  'MiTqjuWl_K4', 'zuldEQ8KKxE', 'M2N-pgtVofM', 'GYt4BSQxYh4', 'KQ4cw1KRLF4',
   'RefniDIVtZw', 'eR5drhReYZs', '3726DLFO6z8', 'nU_ixUGSXiI', 'fSkFp5BAbys', '1rtRtCvkmvQ',
   '8uJ1eGzivms', 'yOTYo-UyVVg', 'xtYHRWef2ew', 'B438XI8gPc0', 'PDeiGR1YPHs',
   'sKdoht5PT1M', '8ubSGj-se0I',
@@ -120,11 +120,15 @@ area.append(visual);
 renderEpisodeInfographic(visual,ch);
 if(!graphicPath(book,ch)) void refreshInfographics();
 }
+const expandedNotebookGraphics = new Set([
+  'KRle8cwdesE', 'JDBc-CWyqYY', '5xfWXkQMgzI', 'wiDqdxhIaDo', 'kR4NFU3o0BI', '1JSxcCbVXTM',
+  'cGDxQh68e_k', 'oVMG6QzBK64', 'NGOviNtX1WU', '0tBaF1xSn_k', '0kIC9eByrOs'
+]);
 function renderEpisodeInfographic(visual,ch){
 visual.replaceChildren();const line=el('div','section-head');line.style.marginTop='24px';line.append(el('h3','','Infografía del capítulo'));const dl=el('button','button small','↓ Descargar infografía');dl.type='button';line.append(dl);const shell=el('div','graphic-shell');const published=renderGraphic(shell,book,ch,dl);
-const credit=editorialEpisodeGraphics.has(ch.id)
-  ? 'Infografía editorial de IDEA LAB, revisada para este episodio.'
-  : 'Infografía elaborada con las fuentes de NotebookLM y revisada antes de publicarse.';
+let credit='Infografía elaborada con las fuentes de NotebookLM y revisada antes de publicarse.';
+if(editorialEpisodeGraphics.has(ch.id)) credit='Infografía editorial de IDEA LAB, revisada para este episodio.';
+if(expandedNotebookGraphics.has(ch.id)) credit='Ilustración de NotebookLM con lectura ampliada de IDEA LAB.';
 visual.append(line,el('p','sub',published?credit+' Haz clic para ampliar.':'Esquema provisional derivado de la descripción del vídeo; pendiente de infografía basada en las fuentes del capítulo.'),shell);
 }
 let infographicsRefresh;
