@@ -137,7 +137,21 @@
       "book": "./infografias/esto-no-existe/libro.png"
     },
     "libertad-igualdad": {
-      "chapters": {},
+      "chapters": {
+        "2q6jw6dmhMM": "./infografias/libertad-igualdad/2q6jw6dmhMM.png",
+        "u7xxgc6ZdRE": "./infografias/libertad-igualdad/u7xxgc6ZdRE.png",
+        "mDPLdefj4mE": "./infografias/libertad-igualdad/mDPLdefj4mE.png",
+        "xYkBGj7UqbE": "./infografias/libertad-igualdad/xYkBGj7UqbE.png",
+        "GlTinKILoac": "./infografias/libertad-igualdad/GlTinKILoac.png",
+        "X0rNjGFpcoY": "./infografias/libertad-igualdad/X0rNjGFpcoY.png",
+        "11vEBrk24Do": "./infografias/libertad-igualdad/11vEBrk24Do.png",
+        "1I7k-ceaW1E": "./infografias/libertad-igualdad/1I7k-ceaW1E.png",
+        "Ke0IJC42o_Q": "./infografias/libertad-igualdad/Ke0IJC42o_Q.png",
+        "LgoIEEDzJ44": "./infografias/libertad-igualdad/LgoIEEDzJ44.png",
+        "dM5lCZoqDhU": "./infografias/libertad-igualdad/dM5lCZoqDhU.png",
+        "8RbQvoPkoAs": "./infografias/libertad-igualdad/8RbQvoPkoAs.png",
+        "m7e8w1wkh9w": "./infografias/libertad-igualdad/m7e8w1wkh9w.png"
+      },
       "book": "./infografias/libertad-igualdad/libro.png"
     }
   }
