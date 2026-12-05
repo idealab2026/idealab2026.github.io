@@ -17,87 +17,46 @@ window.IDEA_TELARANA_F10_REVIEW = {
     "timecodedTranscriptLastTimestamp": "01:31:30",
     "timecodedTranscriptDriveUrl": null,
     "canonicalDriveReview": {
-      "version": 1,
-      "source": "IDEA_LAB_DRIVE_CANONICAL",
-      "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "sha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac",
       "unit": "caption_segments",
       "totalUnits": 2294,
-      "readbackVerified": true,
-      "lastRead": "2026-12-05",
       "batches": [
         {
           "start": 0,
           "end": 320,
-          "sha256": "b56056492bc70756065f093175f31f00b0ae9bd667453d4d981e179923c0b843",
-          "startSec": 0,
-          "endSec": 722,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Presentación de Pedro Baños y Juan Manuel de Prada y contextualización de la novela con el pícaro y la batalla. Se reusan los anclajes previos sobre alistamiento, operación Barbarroja y retirada. El relato combina ficción, testimonios familiares, memorias del capitán Palacios y referencias a Krasny Bor, prisioneros y el retorno en el Semíramis. Las cifras de combatientes y bajas se mantienen atribuidas cuando la entrevista no aporta documentación."
+          "sha256": "b56056492bc70756065f093175f31f00b0ae9bd667453d4d981e179923c0b843"
         },
         {
           "start": 320,
           "end": 640,
-          "sha256": "100fa33c3ca44110ce3b5e5b5c998450dccb56b741704e320bf68d8189f479cc",
-          "startSec": 719,
-          "endSec": 1460,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se conserva la lectura previa de las memorias y del cautiverio. De Prada atribuye a Carrero Blanco el giro de Franco y menciona un documento que no se muestra en este pasaje. El relevo de Serrano Suñer por Jordana, la Guerra Fría, el retorno de prisioneros y el Madrid de los años cincuenta sirven de marco histórico y literario. La analogía con el PSOE se conserva como interpretación del autor."
+          "sha256": "100fa33c3ca44110ce3b5e5b5c998450dccb56b741704e320bf68d8189f479cc"
         },
         {
           "start": 640,
           "end": 960,
-          "sha256": "6607f602670a425324178f8262cfe136a947b45c2589c6b427b28c07f82a4f9c",
-          "startSec": 1456,
-          "endSec": 2247,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "El diálogo interpreta el desarrollismo, la oposición al franquismo, la hegemonía partidista y la definición constitucional, junto con valoraciones morales y políticas. El «99 %» de apoyo al régimen es una expresión del invitado sin encuesta o serie identificada en la transcripción. Las analogías y las alegaciones personales de los interlocutores no sustentan continuidad probada ni culpabilidad."
+          "sha256": "6607f602670a425324178f8262cfe136a947b45c2589c6b427b28c07f82a4f9c"
         },
         {
           "start": 960,
           "end": 1280,
-          "sha256": "9b74b2069fe103eb47ccb61df19996b5e664a8d02dbc22c96c3a186073d5db9b",
-          "startSec": 2243,
-          "endSec": 3020,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Los pasajes sobre familia, derechos, aborto, educación, Trump, Milei y polarización expresan opiniones y pronósticos de los participantes. Al abordar el accidente ferroviario, los interlocutores sugieren una conexión entre liberalización y mantenimiento. El episodio no aporta una reconstrucción técnica que permita atribuir una causa."
+          "sha256": "9b74b2069fe103eb47ccb61df19996b5e664a8d02dbc22c96c3a186073d5db9b"
         },
         {
           "start": 1280,
           "end": 1600,
-          "sha256": "799da2f53633daf75e5cdec7add6a5bb8f287f5603cbd205df7e21b222956a58",
-          "startSec": 3018,
-          "endSec": 3791,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "El cierre de la discusión ferroviaria enlaza con una interpretación de plutocracia y afirmaciones sobre vacunas, presupuestos y Ucrania. Se distingue el alcance de la evidencia de la EMA sobre Comirnaty de la afirmación genérica del invitado. Las alusiones a estrategia estadounidense, Líbano, OTAN, Ceuta, Melilla, Maduro y Le Pen se registran como posiciones, incidentes aludidos o escenarios, según la evidencia aportada en el texto."
+          "sha256": "799da2f53633daf75e5cdec7add6a5bb8f287f5603cbd205df7e21b222956a58"
         },
         {
           "start": 1600,
           "end": 1920,
-          "sha256": "2f7df9bc0d410ee98aeffe7a6c1a4789e0b587d16bdb6751c1e67ec4f757fe27",
-          "startSec": 3788,
-          "endSec": 4581,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Los comentarios sobre Junta de Paz, Groenlandia, ONU, derecho internacional, identidad europea e inmigración se contextualizan como opiniones y pronósticos. El debate incluye Rusia y UE, gasto, pensiones y analogías históricas. Las descalificaciones personales o por colectivos no se incorporan como entidades, relaciones ni hechos en el grafo."
+          "sha256": "2f7df9bc0d410ee98aeffe7a6c1a4789e0b587d16bdb6751c1e67ec4f757fe27"
         },
         {
           "start": 1920,
           "end": 2294,
-          "sha256": "e84bdb7cab1576958c126538fef980f11c9743388e3dc57c6203324a704aedb7",
-          "startSec": 4579,
-          "endSec": 5490,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se reusan las notas previas sobre Rusia. La afirmación territorial sobre Ucrania se delimita con A/RES/ES-11/4. Las valoraciones sobre universidades y la política española, incluidas alusiones a corrupción, quedan atribuidas. Las conjeturas sobre apagón, accidente ferroviario y DANA se mantienen como tales. Para el apagón se añade el contraste de los informes técnicos sobre el 28 de abril de 2025. Se cubren las previsiones demoscópicas y la despedida hasta el último segmento."
+          "sha256": "e84bdb7cab1576958c126538fef980f11c9743388e3dc57c6203324a704aedb7"
         }
-      ],
-      "readbackCharacters": 129967
+      ]
     },
     "strictAudit": {
       "version": 1,
