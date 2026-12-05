@@ -3,11 +3,11 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
   "metadata": {
     "id": "candidato-f49-celtiberia",
     "sourceOrder": 49,
-    "title": "Artículo candidato a F49 · identidad sin confirmar",
+    "title": "Artículo homónimo de Celtiberia · contexto externo",
     "url": "https://www.celtiberia.net/es/biblioteca/?id=3063",
     "reviewStage": "segunda_revision_articulo_candidato_contrastes_sin_identidad",
     "reviewComplete": false,
-    "methodologicalNote": "Coincidencia de título sin prueba de identidad. Texto antiguo contrastado en traducción alternativa, no en el PDF original F48. No se convierte el mito en hecho arqueológico. Segunda revisión 16-11-2026: lectura directa del artículo completo de Javier Torres, Celtiberia (4-01-2008), y cotejo de sus afirmaciones con Critias 119d-120a, Timeo 20d-26e, Oxford Classical Dictionary (pelasgos), lexicografía griega (pélagos), NASA (ascenso posglacial) y análisis académico del carácter literario del mito. El artículo carece de confirmación como original F49, que mantiene 0 %. No se convierte deshielo, etimología, ritual ni relatos de navegación en evidencia de civilización atlante.",
+    "methodologicalNote": "Artículo homónimo, contrastado por separado. Texto antiguo contrastado en traducción alternativa, no en el PDF original F48. No se convierte el mito en hecho arqueológico. Segunda revisión 16-11-2026: lectura directa del artículo completo de Javier Torres, Celtiberia (4-01-2008), y cotejo de sus afirmaciones con Critias 119d-120a, Timeo 20d-26e, Oxford Classical Dictionary (pelasgos), lexicografía griega (pélagos), NASA (ascenso posglacial) y análisis académico del carácter literario del mito. La entrada F49 de NotebookLM es una conversación diferente de este artículo. No se convierte deshielo, etimología, ritual ni relatos de navegación en evidencia de civilización atlante.",
     "identityWithOriginalConfirmed": false,
     "externalCandidate": true,
     "publishedAt": "2008-01-04"
@@ -17,8 +17,8 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "id": "f49-candidato",
       "name": "Artículo candidato · Platón y el mito de la Atlántida",
       "kind": "Fuente",
-      "subtitle": "Celtiberia · identidad con F49 sin confirmar",
-      "note": "Artículo homónimo de Javier Torres publicado el 4-01-2008 bajo Leyendas en Celtiberia. La entrada F49 del catálogo IDEA LAB no dispone de URL original, autor ni archivo; por tanto, no sabemos si coincide con este artículo. La pieza separa la leyenda de la historia pero mezcla reconstrucción del texto de Platón con especulaciones sobre Edad de Piedra, diluvios y pelasgos.",
+      "subtitle": "Celtiberia · artículo independiente de F49",
+      "note": "Artículo homónimo de Javier Torres publicado el 4-01-2008 bajo Leyendas en Celtiberia. La entrada original de F49 recuperada de NotebookLM es una conversación con Gemini. La pieza separa la leyenda de la historia pero mezcla reconstrucción del texto de Platón con especulaciones sobre Edad de Piedra, diluvios y pelasgos.",
       "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
       "topic3d": "historia",
       "photo": "",
@@ -29,7 +29,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "name": "Javier Torres · autor del artículo de Celtiberia",
       "kind": "Persona",
       "subtitle": "Autor identificado por la página",
-      "note": "La página identifica así al autor del artículo candidato. No se ha vinculado este nombre a otras personas homónimas ni confirmado que fuera el autor de la F49 original.",
+      "note": "La página identifica así al autor del artículo candidato. Se conserva su autoría como dato del artículo de Celtiberia.",
       "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
       "topic3d": "historia",
       "photo": "",
@@ -47,7 +47,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo candidato a F49 · identidad sin confirmar",
+          "title": "Artículo homónimo de Celtiberia · contexto externo",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "fuente-externa",
@@ -67,11 +67,11 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo candidato a F49 · identidad sin confirmar",
+          "title": "Artículo homónimo de Celtiberia · contexto externo",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "fuente-externa",
-          "text": "El artículo trata la Atlántida como leyenda; el título coincide con F49, pero no se ha identificado el recurso original."
+          "text": "El artículo trata la Atlántida como leyenda y comparte título con la conversación original de F49."
         }
       ]
     },
@@ -87,7 +87,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo candidato a F49 · identidad sin confirmar",
+          "title": "Artículo homónimo de Celtiberia · contexto externo",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "fuente-externa",
@@ -107,11 +107,11 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo candidato a F49 · identidad sin confirmar",
+          "title": "Artículo homónimo de Celtiberia · contexto externo",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "fuente-externa",
-          "text": "El diálogo describe en el relato a Poseidón, descendientes, reyes y un ritual con toros. No se ha demostrado la identidad del artículo candidato con F49."
+          "text": "El diálogo describe en el relato a Poseidón, descendientes, reyes y un ritual con toros. El artículo y la conversación de F49 se conservan como fuentes distintas."
         }
       ]
     },
@@ -182,7 +182,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo Celtiberia (2008), candidato F49 sin identidad demostrada",
+          "title": "Artículo Celtiberia (2008), contexto externo a F49",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "interpretacion_articulo_candidato_no_fuente_original",
@@ -266,7 +266,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo Celtiberia (2008), candidato F49 sin identidad demostrada",
+          "title": "Artículo Celtiberia (2008), contexto externo a F49",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "interpretacion_articulo_candidato_no_fuente_original",
@@ -287,7 +287,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo Celtiberia (2008), candidato F49 sin identidad demostrada",
+          "title": "Artículo Celtiberia (2008), contexto externo a F49",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "interpretacion_articulo_candidato_no_fuente_original",
@@ -308,7 +308,7 @@ window.IDEA_TELARANA_F49_CANDIDATE = {
       "podcastNotes": [
         {
           "episodeId": "candidato-f49-celtiberia",
-          "title": "Artículo Celtiberia (2008), candidato F49 sin identidad demostrada",
+          "title": "Artículo Celtiberia (2008), contexto externo a F49",
           "source": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "timeSec": null,
           "status": "interpretacion_articulo_candidato_no_fuente_original",

@@ -5,8 +5,8 @@
   "total": 74,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 66,
-    "notStarted": 5,
+    "inReview": 67,
+    "notStarted": 4,
     "pending": 71,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -10443,6 +10443,77 @@
             "readAt": "2026-12-05",
             "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
             "findings": "Cierre sobre apócrifos, recepción de la cronología de la era común y difusión del cristianismo. Se conserva el papel que atribuye el entrevistado a Pablo y se distingue la tradición sobre Tomás de los hechos documentados. El cierre promocional se ha incluido en la lectura."
+          }
+        ]
+      }
+    },
+    {
+      "order": 49,
+      "videoId": null,
+      "title": "Platón y el Mito de la Atlántida",
+      "sourceUrl": "",
+      "status": "texto_completo_recuperado_y_contrastado",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-49-notebooklm.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": false,
+      "verifiedMinuteReferences": 0,
+      "transcriptAudioMatched": false,
+      "sourceNodesDocumented": 12,
+      "sourceRelationsDocumented": 15,
+      "documentaryChecks": 8,
+      "timelineVerifiedEventsCommitted": 0,
+      "qualityNotes": "Conversación de preguntas y respuestas generadas por Gemini, guardada como fuente de NotebookLM. Lectura íntegra del texto recuperado y contrastes con los diálogos de Platón y bibliografía académica. Los pasajes sobre la Atlántida se registran como parte de un relato filosófico.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "7c927c6032364b8367da705789529c237fc497cc45a644e8a2ef6a2c76d0261b",
+        "unit": "characters",
+        "totalUnits": 12554,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 2014,
+            "sha256": "2272ce60791bb1f7d347781b2c38e73a22fd1da78e147bafe54d17f5dcfdb28d",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+            "findings": "Presentación del relato atlante. Timeo 20d–26e enmarca la transmisión relatada y 25c–d sitúa el cataclismo. Critias describe el régimen y la isla y se interrumpe antes del discurso de Zeus. Se distingue la interpretación política del relato de una constatación histórica."
+          },
+          {
+            "start": 2014,
+            "end": 4930,
+            "sha256": "fc2dc1c98eab02331f5a781fff8a28b9a068c9b38b560322091e31af7fa59e75",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+            "findings": "Inventario orientativo de diálogos y cartas. La agrupación cronológica es una hipótesis editorial y las fechas propuestas son aproximadas. El listado de la respuesta es selectivo y la autenticidad de la Carta VII y de otras obras queda discutida."
+          },
+          {
+            "start": 4930,
+            "end": 7771,
+            "sha256": "e7c1e8a2811cfa1c2522cce8f083f23b27ec3ce2bd9a23b688a3927731c2d84f",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+            "findings": "Clasificación orientativa de títulos de diálogos, entre nombres propios, títulos temáticos y personajes definidos por su función. Los títulos no identifican siempre al interlocutor principal y los casos del Sofista, el Político y la Apología ilustran distintos usos."
+          },
+          {
+            "start": 7771,
+            "end": 10280,
+            "sha256": "010eea8ad3accebdba246aed10d2451b92ffa52898693b446c1f3d153853b6e7",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+            "findings": "Se localizaron las imágenes del sol y la línea en República VI, y la caverna en República VII. La respuesta remite asimismo a Fedón 74a–79d, Banquete 210a–212a y Fedro 247c–249d como pasajes que desarrollan el tema de las Formas de maneras distintas."
+          },
+          {
+            "start": 10280,
+            "end": 12554,
+            "sha256": "acc3cd6e0e70c83f602fab43dc03eb188e36d6d14c705339e553fc50ef0c25db",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+            "findings": "Se reconciliaron las referencias Stephanus del Timeo y del Critias. El primero narra la desaparición; el final conservado del segundo introduce la deliberación de Zeus y su discurso queda interrumpido. El desglose de anillos, gobierno y ritual se trata como contenido narrativo."
           }
         ]
       }
@@ -24798,7 +24869,9 @@
           "inReview": false,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16"
+          "lastUpdated": "2026-12-05",
+          "originalNotebookEntryIdentified": true,
+          "originalNotebookPreviewPageImages": 200
         },
         "analysisCoverage": {
           "percent": 0,
@@ -24806,7 +24879,7 @@
           "readyForDeepReview": false,
           "confidence": "estimacion_operativa_no_medicion_de_exhaustividad",
           "audioVerified": false,
-          "nextAction": "Aportar el PDF original exacto, cotejar edición e integridad y revisar Filebo, Timeo y Critias por páginas; contrastar después la traducción con los pasajes Stephanus ya señalados. No atribuir al original ninguna lectura externa."
+          "nextAction": "Entrada original localizada en NotebookLM. El visor ofrece 200 imágenes y no ofrece descarga del PDF; queda pendiente recuperar y cotejar el archivo completo de Gredos. El análisis externo permanece como contexto."
         },
         "supplementalResearch": {
           "candidateUrl": "https://www.scribd.com/document/642881280/Platon-Dialogos-6-Filebo-Timeo-Critias-pdf",
@@ -24857,35 +24930,76 @@
         "sourceUrl": "",
         "originalUrl": "",
         "videoId": null,
-        "type": "unknown",
+        "type": "document",
         "duplicateOf": null,
         "importLine": 48,
-        "status": "pendiente",
+        "status": "texto_completo_recuperado_y_contrastado",
         "reviewComplete": false,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": false,
           "transcriptContentImported": false,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16"
+          "lastUpdated": "2026-12-05",
+          "untimedTranscriptStoredInDrive": true,
+          "untimedTranscriptOrigin": "Copia textual de la entrada original de NotebookLM",
+          "untimedTranscriptCharacters": 12554,
+          "untimedTranscriptSha256": "7c927c6032364b8367da705789529c237fc497cc45a644e8a2ef6a2c76d0261b",
+          "untimedTranscriptAudioVerified": false,
+          "untimedTranscriptTimecodesAvailable": false,
+          "verifiedMinuteReferences": 0
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "sin_iniciar",
-          "readyForDeepReview": false,
-          "confidence": "estimacion_operativa_no_medicion_de_exhaustividad",
+          "percent": 24,
+          "state": "revision_documental_abierta",
+          "readyForDeepReview": true,
+          "confidence": "indice_editorial_heuristico_no_cobertura_semantica",
           "audioVerified": false,
-          "nextAction": "Identificar documento o URL exacta de F49. Si coincide con Celtiberia, verificar la identidad y proceder a una revisión canónica; mientras, no computar el artículo candidato como fuente original ni fechar Atlántida en la cronología."
+          "signals": {
+            "entities": 12,
+            "relations": 15,
+            "biographies": 0,
+            "statements": 5,
+            "independentChecks": 8,
+            "verifiedTimelineEvents": 0
+          },
+          "nextAction": "Conversación de preguntas y respuestas generadas por Gemini, guardada como fuente de NotebookLM. Lectura íntegra del texto recuperado y contrastes con los diálogos de Platón y bibliografía académica. Los pasajes sobre la Atlántida se registran como parte de un relato filosófico.",
+          "textAudit": {
+            "sha256": "7c927c6032364b8367da705789529c237fc497cc45a644e8a2ef6a2c76d0261b",
+            "totalCharacters": 12554,
+            "reviewedRanges": [
+              [
+                0,
+                2014
+              ],
+              [
+                2014,
+                4930
+              ],
+              [
+                4930,
+                7771
+              ],
+              [
+                7771,
+                10280
+              ],
+              [
+                10280,
+                12554
+              ]
+            ]
+          }
         },
         "supplementalResearch": {
           "candidateUrl": "https://www.celtiberia.net/es/biblioteca/?id=3063",
           "candidateAuthor": "Javier Torres (según la página)",
           "identityWithOriginalConfirmed": false,
-          "scope": "Se leyó el artículo homónimo íntegro y se contrastaron afirmaciones específicas; no se ha recuperado ni identificado la F49 original (sin URL, archivo o autor), por lo que el porcentaje de F49 permanece 0 %, la revisión continúa pendiente y este módulo sigue como fuente suplementaria independiente.",
+          "scope": "Artículo homónimo de Celtiberia, revisado como contexto independiente. La entrada original de F49 recuperada de NotebookLM es una conversación con Gemini.",
           "entitiesInCandidateModule": 19,
           "relationsInCandidateModule": 32,
           "independentTextualChecks": 6,
@@ -24929,6 +25043,60 @@
               "text": "L'Antiquité Classique 1982",
               "conclusion": "Interpretación filosófica fundamentada, no identificación arqueológica",
               "url": "https://www.persee.fr/doc/antiq_0770-2817_1982_num_51_1_2060"
+            }
+          ],
+          "identityWithOriginalExcluded": true
+        },
+        "originalTranscriptSha256": "7c927c6032364b8367da705789529c237fc497cc45a644e8a2ef6a2c76d0261b",
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "7c927c6032364b8367da705789529c237fc497cc45a644e8a2ef6a2c76d0261b",
+          "unit": "characters",
+          "totalUnits": 12554,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 2014,
+              "sha256": "2272ce60791bb1f7d347781b2c38e73a22fd1da78e147bafe54d17f5dcfdb28d",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+              "findings": "Presentación del relato atlante. Timeo 20d–26e enmarca la transmisión relatada y 25c–d sitúa el cataclismo. Critias describe el régimen y la isla y se interrumpe antes del discurso de Zeus. Se distingue la interpretación política del relato de una constatación histórica."
+            },
+            {
+              "start": 2014,
+              "end": 4930,
+              "sha256": "fc2dc1c98eab02331f5a781fff8a28b9a068c9b38b560322091e31af7fa59e75",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+              "findings": "Inventario orientativo de diálogos y cartas. La agrupación cronológica es una hipótesis editorial y las fechas propuestas son aproximadas. El listado de la respuesta es selectivo y la autenticidad de la Carta VII y de otras obras queda discutida."
+            },
+            {
+              "start": 4930,
+              "end": 7771,
+              "sha256": "e7c1e8a2811cfa1c2522cce8f083f23b27ec3ce2bd9a23b688a3927731c2d84f",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+              "findings": "Clasificación orientativa de títulos de diálogos, entre nombres propios, títulos temáticos y personajes definidos por su función. Los títulos no identifican siempre al interlocutor principal y los casos del Sofista, el Político y la Apología ilustran distintos usos."
+            },
+            {
+              "start": 7771,
+              "end": 10280,
+              "sha256": "010eea8ad3accebdba246aed10d2451b92ffa52898693b446c1f3d153853b6e7",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+              "findings": "Se localizaron las imágenes del sol y la línea en República VI, y la caverna en República VII. La respuesta remite asimismo a Fedón 74a–79d, Banquete 210a–212a y Fedro 247c–249d como pasajes que desarrollan el tema de las Formas de maneras distintas."
+            },
+            {
+              "start": 10280,
+              "end": 12554,
+              "sha256": "acc3cd6e0e70c83f602fab43dc03eb188e36d6d14c705339e553fc50ef0c25db",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del TXT de Drive y cotejo con el cuerpo íntegro que presenta NotebookLM",
+              "findings": "Se reconciliaron las referencias Stephanus del Timeo y del Critias. El primero narra la desaparición; el final conservado del segundo introduce la deliberación de Zeus y su discurso queda interrumpido. El desglose de anillos, gobierno y ritual se trata como contenido narrativo."
             }
           ]
         }
