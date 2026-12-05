@@ -72,7 +72,20 @@ for(const [id,item] of Object.entries(media)){
  const nature=credit.origin==="https://www.nature.com"&&/^\/articles\/s[0-9-]+[a-z0-9]\/figures\/[0-9]+$/.test(credit.pathname)&&
   /^\.\/entity-media\/(scientific-reports|nature)-/.test(item.image);
  const article=(plos||mdpi||nature)&&item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||boe||rijks||article,"Falta una ficha pública de procedencia y licencia: "+id);
+ const celex=credit.searchParams.get("uri")||"";
+ const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
+  /^CELEX:[35][0-9]{4}(R|IP)[0-9]{4}$/.test(celex)&&
+  item.image==="./entity-media/eur-lex-"+celex.slice(6).toLowerCase()+".webp"&&
+  item.license==="Reutilización con atribución"&&item.author==="Unión Europea"&&Boolean(item.caption?.trim());
+ const whiteHouse=credit.origin==="https://www.whitehouse.gov"&&
+  credit.pathname==="/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"&&
+  item.image==="./entity-media/casa-blanca-nss-2025.webp";
+ const usaid=credit.origin==="https://oig.usaid.gov"&&/^\/node\/[0-9]+$/.test(credit.pathname)&&
+  /^\.\/entity-media\/usaid-oig-[0-9a-z-]+\.webp$/.test(item.image);
+ const gao=credit.origin==="https://files.gao.gov"&&/^\/reports\/GAO-[0-9-]+\/index\.html$/.test(credit.pathname)&&
+  /^\.\/entity-media\/gao-[a-z0-9-]+\.webp$/.test(item.image);
+ const federal=(whiteHouse||usaid||gao)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ assert(commons||museum||boe||rijks||article||eu||federal,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
