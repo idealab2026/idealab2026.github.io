@@ -31,6 +31,6 @@ const s=JSON.parse(read('la-telarana/progreso-fuentes.json')).sourceCatalog.entr
 assert.equal(s.analysisCoverage.signals.entities,f.nodes.length);assert.equal(s.analysisCoverage.signals.relations,f.edges.length);
 assert.equal(s.analysisCoverage.signals.biographies,8);assert.equal(s.analysisCoverage.signals.verifiedTimelineEvents,3);
 assert.equal(s.analysisCoverage.percent,20);assert.equal(s.analysisCoverage.state,'tercera_revision_parcial');
-assert(read('la-telarana/index.html').includes('fuente-45-piramides.js?v=20261117-snefru3'));
+assert(read('la-telarana/index.html').includes('fuente-45-piramides.js?v=20261205-f45-texto172600'));
 assert(read('.github/workflows/pages.yml').includes('cp la-telarana/fuente-45-piramides.js'));
 console.log('OK: F45, integridad de nodos y relaciones; Snefru/seked/Imhotep contrastados; audio no verificado');
