@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
 const specs=[
- {order:39,file:"la-telarana/fuente-39-egiptologia-revision.js",key:"IDEA_TELARANA_F39_REVIEW",nodes:29,edges:33,notes:28,video:"tPZ8wXGmSgA",event:"study-f39-descubrimiento-tumba-tutankamon-1922",score:29},
- {order:50,file:"la-telarana/fuente-50-miguel-de-lys-revision.js",key:"IDEA_TELARANA_F50_REVIEW",nodes:109,edges:222,notes:108,video:"H841XyN9B_4",event:"study-f50-juicios-salem-1692",score:27}
+ {order:39,file:"la-telarana/fuente-39-egiptologia-revision.js",key:"IDEA_TELARANA_F39_REVIEW",nodes:29,edges:33,notes:28,contrasts:9,video:"tPZ8wXGmSgA",event:"study-f39-descubrimiento-tumba-tutankamon-1922",score:29},
+ {order:50,file:"la-telarana/fuente-50-miguel-de-lys-revision.js",key:"IDEA_TELARANA_F50_REVIEW",nodes:109,edges:222,notes:108,contrasts:15,video:"H841XyN9B_4",event:"study-f50-juicios-salem-1692",score:27}
 ];
 const ctx={window:{}};
 const html=fs.readFileSync("la-telarana/index.html","utf8");
@@ -29,15 +29,13 @@ for(const s of specs){
  }
  const notes=obj.nodes.flatMap(n=>n.podcastNotes||[]);
  assert(notes.every(n=>n.timeSec===null),"Nota sin tiempo se ha convertido en un minutaje ficticio");
- const contrasts=s.order===39 ? notes.filter(n=>n.status==="verificacion-externa") : [];
+ const contrasts=notes.filter(n=>n.status==="verificacion-externa");
  const attributed=notes.filter(n=>!contrasts.includes(n));
  assert.equal(attributed.length,s.notes,"Notas fuente F"+s.order+" perdidas");
- if(s.order===39){
-  assert.equal(contrasts.length,9,"F39: faltan contrastes de la revisión de Drive");
-  for(const n of contrasts){
-   assert(n.audioVerified===false&&n.minuteVerified===false);
-   assert(new URL(n.source).protocol==="https:"&&n.source!==`https://www.youtube.com/watch?v=${s.video}`);
-  }
+ assert.equal(contrasts.length,s.contrasts,"F"+s.order+": faltan contrastes de la revisión de Drive");
+ for(const n of contrasts){
+  assert(n.audioVerified===false&&n.minuteVerified===false);
+  assert(new URL(n.source).protocol==="https:"&&n.source!==`https://www.youtube.com/watch?v=${s.video}`);
  }
  for(const n of attributed){
   assert(n.source===`https://www.youtube.com/watch?v=${s.video}`,"Nota sin enlace original");
@@ -109,4 +107,4 @@ for(const id of ["f50-samuel-parris","f50-tituba","f50-arminio","f50-vlad-iii"])
 for(const id of ["study-f50-teutoburgo-varus-9","study-f50-oyer-terminer-salem-1692","study-f50-waterloo-1815"]) { const event=events.find(e=>e.id===id);assert(event&&event.investigation.sourceOrder===50&&event.investigation.status==="hecho_documentado","Falta hito "+id);assert(event.investigation.relatedTelarana.every(id=>f50.nodes.some(n=>n.id===id)),"Hito con IDs incorrectos "+id); }
 assert(html.includes("fuente-50-miguel-de-lys-revision.js?v=20261117-review5"));
 assert(/person-biographies\.js\?v=[^"\s]+/.test(html), "Las biografías deben cargarse con versión de caché no vacía");
-console.log("OK F39 F50: 138 fichas, 255 enlaces, 136 notas textuales y 9 contrastes sin minutajes, con 13 hitos F50 documentados.");
+console.log("OK F39 F50: 138 fichas, 255 enlaces, 136 notas textuales y 24 contrastes sin minutajes, con 13 hitos F50 documentados.");
