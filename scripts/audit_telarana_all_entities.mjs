@@ -103,7 +103,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/audiovisual/video/leg12/361/12_000361_004/cortes/12_000361_004_0_17205_604521.mp4"&&
   credit.hash==="#t=6"&&item.image==="./entity-media/congreso-barcenas-2017.webp"&&
   item.caption?.startsWith("Fotograma del 26/06/2017. ");
- const congress=(credit.origin==="https://www.congreso.es"&&(congressPhoto||congressExtract)||congressStill)&&
+ const congressStraperlo=credit.pathname==="/docu/PHist/docs/07repu/apendice_7_al_249.pdf"&&
+  page==="1"&&item.image==="./entity-media/congreso-straperlo-1935-p1.webp"&&
+  item.caption?.startsWith("Recorte de la edición oficial del 25/10/1935. ");
+ const congress=(credit.origin==="https://www.congreso.es"&&(congressPhoto||congressExtract||congressStraperlo)||congressStill)&&
   item.license==="Reutilización con atribución"&&item.author==="Congreso de los Diputados";
  const norwayReport=credit.origin==="https://www.regjeringen.no"&&
   credit.pathname==="/contentassets/dfe61a56c81946989cabf12f673e276d/no/pdfa/nou200020000006000dddpdfa.pdf"&&
@@ -138,7 +141,11 @@ for(const [id,item] of Object.entries(media)){
   /^\.\/entity-media\/frontiers-[a-z0-9-]+\.webp$/.test(item.image);
  const textileMicrograph=credit.origin==="https://doi.org"&&credit.pathname==="/10.1051/shsconf/20151500010"&&
   item.image==="./entity-media/shsconf-shamir-00010-f2.webp"&&item.author==="Orit Shamir";
- const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph)&&
+ const intCal20=credit.origin==="https://storre.stir.ac.uk"&&
+  credit.pathname==="/bitstream/1893/30981/1/intcal20_northern_hemisphere_radiocarbon_age_calibration_curve_055_cal_kbp.pdf"&&
+  page==="20"&&item.image==="./entity-media/radiocarbon-intcal20-fig4.webp"&&
+  item.author==="Paula J. Reimer y colaboradores"&&item.caption?.startsWith("Figura 4 de Reimer et al. (2020)");
+ const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
