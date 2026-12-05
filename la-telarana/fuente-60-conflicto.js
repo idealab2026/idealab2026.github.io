@@ -5,11 +5,73 @@ window.IDEA_TELARANA_F60_REVIEW = {
     "sourceOrder": 60,
     "title": "F60 · Historia del conflicto israelí-palestino",
     "url": "https://www.youtube.com/watch?v=DvcxNoF2MCU",
-    "reviewStage": "segunda_revision_1948_belen_olp_promesas_lenguas_gaza_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Se distinguen poblaciones, actores políticos, documentos y opiniones; experiencias personales y contrafactuales no son hechos generales. Audio no cotejado. 17-11-2026: revisión de F60 con fuentes externas contrastadas. Se matiza mito de órdenes generales de salida en 1948 (Morris/Cambridge), declive cristiano de Belén (PCPSR), OLP original 1964 art. 24, Huséin-McMahon 1915–16/Sykes-Picot 1916/Balfour 1917, administración egipcia de Gaza frente a unión jordana de 1950 y régimen lingüístico israelí de 2018. Doce fichas y 18 enlaces añadidos. Citas TXT exactas, 0 audios/tiempos verificados; los documentos externos no se adjudican a entrevistados."
+    "methodologicalNote": "Se distinguen poblaciones, actores políticos, documentos y opiniones; experiencias personales y contrafactuales no son hechos generales. Audio no cotejado. 17-11-2026: revisión de F60 con fuentes externas contrastadas. Se matiza mito de órdenes generales de salida en 1948 (Morris/Cambridge), declive cristiano de Belén (PCPSR), OLP original 1964 art. 24, Huséin-McMahon 1915–16/Sykes-Picot 1916/Balfour 1917, administración egipcia de Gaza frente a unión jordana de 1950 y régimen lingüístico israelí de 2018. Doce fichas y 18 enlaces añadidos. Citas TXT exactas, 0 audios/tiempos verificados; los documentos externos no se adjudican a entrevistados.",
+    "canonicalDriveReview": {
+      "sha256": "9b7c661ea48f3af0df3cba4cf3b8d53ce6daceec1c3709b0be696a9f0cd48d48",
+      "unit": "characters",
+      "totalUnits": 116068,
+      "batches": [
+        {
+          "start": 0,
+          "end": 11000,
+          "sha256": "1c04d504e62ef2d8b773701f7947a761adc9beb4bfe84228293d294ea130f0bb"
+        },
+        {
+          "start": 11000,
+          "end": 21900,
+          "sha256": "10f9db7392cd0af4b9dab150990fb4f5157b89d2e8912ad68bb68f902b0d72c9"
+        },
+        {
+          "start": 21900,
+          "end": 32900,
+          "sha256": "1105b95ff75bfa6247cc760765354b705ebd6238a13b3fcf4a238438a1dd8326"
+        },
+        {
+          "start": 32900,
+          "end": 44400,
+          "sha256": "73d4409897aaeca3a65de757ce4960b082c018098d218ab56e20961d084c1a50"
+        },
+        {
+          "start": 44400,
+          "end": 56000,
+          "sha256": "7ae3f8e560fb152d21aab36c5cc046e131d80efa308268252cd9f15b75fd49f9"
+        },
+        {
+          "start": 56000,
+          "end": 66800,
+          "sha256": "321de79e7c6dec12e91916cba5c070c4a859e6884719e3b31c9c49e0bcd80a17"
+        },
+        {
+          "start": 66800,
+          "end": 77800,
+          "sha256": "954f193b46279d9d72d37e09b13008fab246993a13df5d302cd0b56da4feb2e6"
+        },
+        {
+          "start": 77800,
+          "end": 89500,
+          "sha256": "3211793adfd8185792feff3a9129d6bd383a510514f1a41f6e7b6b2f084113a0"
+        },
+        {
+          "start": 89500,
+          "end": 100600,
+          "sha256": "6275ac4b49bdc923fdc83194c4105917f03e0f8be28b673caab04fb53fd90368"
+        },
+        {
+          "start": 100600,
+          "end": 108400,
+          "sha256": "e344b118b581849e704dc6c1f85e9fae7f997d8fad5759e4e815864521415aa6"
+        },
+        {
+          "start": 108400,
+          "end": 116068,
+          "sha256": "a0bc8ca030c691357b1e80b068bb6c61d08376c4656c53193825b22d37f748c5"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +83,162 @@ window.IDEA_TELARANA_F60_REVIEW = {
       "source": "https://www.youtube.com/watch?v=DvcxNoF2MCU",
       "topic3d": "oriente",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Septiembre Negro y traslado de la OLP al Líbano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://ecommons.cornell.edu/bitstream/1813/113100/1/9781501766305.pdf#page=61",
+          "status": "verificacion-externa",
+          "text": "Los enfrentamientos de Septiembre Negro comenzaron en 1970. En 1971 la OLP trasladó su base de operaciones de Jordania al Líbano. El orden de estos hechos permite distinguirlos del inicio de la guerra civil libanesa en 1975.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Gobierno otomano y genocidio armenio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+          "status": "verificacion-externa",
+          "text": "El Museo Conmemorativo del Holocausto de Estados Unidos documenta el genocidio armenio de 1915–1916 durante la Primera Guerra Mundial y atribuye la política de persecución y deportación al gobierno otomano controlado por el Comité de Unión y Progreso.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Fecha de los ataques de Hebrón",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-206576/",
+          "status": "verificacion-externa",
+          "text": "El informe del Mandato para 1929 y las actas de la Comisión Permanente de Mandatos sitúan los ataques contra la población judía de Hebrón en agosto de 1929. El pasaje de la transcripción les atribuye 1923.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Autoridad que estableció la partición de la India británica",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30?view=extent",
+          "status": "verificacion-externa",
+          "text": "La Ley de Independencia de la India de 1947, aprobada por el Parlamento británico, dispuso la creación de los dominios de India y Pakistán desde el 15 de agosto de 1947. La entrevista atribuye la partición a Naciones Unidas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Resolución de partición y proclamación de Israel",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/record/4074302/files/A_752-EN.pdf#page=1",
+          "status": "verificacion-externa",
+          "text": "La Asamblea General aprobó la resolución de partición el 29 de noviembre de 1947. La proclamación de independencia de Israel tuvo lugar el 14 de mayo de 1948, según la comunicación del Gobierno provisional recogida en el documento A/752.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Retirada israelí y desmantelamiento de asentamientos en Gaza en 2005",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-207432/",
+          "status": "verificacion-externa",
+          "text": "Bajo el gobierno de Ariel Sharón, Israel ejecutó en 2005 un plan de retirada y evacuación de asentamientos en Gaza y en el norte de Cisjordania. El informe de 2005 de Naciones Unidas identifica 21 asentamientos en Gaza y sitúa la retirada de las últimas tropas de Gaza el 12 de septiembre.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Situación procesal en el juicio por corrupción de Benjamin Netanyahu",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.timesofisrael.com/liveblog_entry/court-agrees-to-prosecutors-request-to-pause-netanyahu-trial-hearings-for-a-week/",
+          "status": "verificacion-externa",
+          "text": "El Tribunal de Distrito de Jerusalén suspendió las vistas durante una semana el 29 de noviembre de 2026, a petición de la fiscalía, tras formular recomendaciones sobre los cargos. El trámite deja pendiente el resultado del juicio. La previsión del entrevistado sobre una pena de cárcel es una opinión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Informe de la comisión de la ONU sobre el 7 de octubre de 2023",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/",
+          "status": "verificacion-externa",
+          "text": "En el informe A/HRC/56/26, la comisión internacional de investigación del Consejo de Derechos Humanos atribuyó a integrantes del brazo armado de Hamás y de otros grupos armados palestinos ataques deliberados contra civiles y toma de rehenes el 7 de octubre de 2023. Se trata de hallazgos de una comisión de investigación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Conferencia de Paz de Madrid de 1991",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://unispal.un.org/pdfs/F952A47244AA95DA852560EF0068E15F.pdf#page=2",
+          "status": "verificacion-externa",
+          "text": "La Conferencia de Madrid se inauguró el 30 de octubre de 1991. Las actas identifican a Isaac Shamir como primer ministro de Israel y orador en la sesión inicial. El pasaje atribuye ese papel a Menájem Beguin y sitúa la reunión en 1992.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Elecciones legislativas de 2006 y control de Gaza en 2007",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/wp-content/uploads/2019/06/A.HRC_.40.CPR_.2.pdf#page=45",
+          "status": "verificacion-externa",
+          "text": "Hamás obtuvo la mayoría en las elecciones legislativas palestinas de enero de 2006. En junio de 2007 tomó el control de Gaza tras el enfrentamiento con Fatah. El informe de Naciones Unidas documenta ambos hechos por separado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Primer mandato de Benjamin Netanyahu",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://main.knesset.gov.il/en/apps/mk/mk-print/90",
+          "status": "verificacion-externa",
+          "text": "La ficha parlamentaria de Netanyahu sitúa su primera elección como primer ministro en 1996. En 1993 asumió la presidencia del Likud y pasó a liderar la oposición.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Sentencia de Maruán Barguti y garantías del proceso",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://archive.ipu.org/hr-e/175/Pal02.htm",
+          "status": "verificacion-externa",
+          "text": "El Tribunal de Distrito de Tel Aviv declaró culpable a Maruán Barguti el 20 de mayo de 2004 y lo sentenció el 6 de junio a cinco cadenas perpetuas y dos penas de veinte años. La Unión Interparlamentaria registró la sentencia y las objeciones de su observador sobre las garantías del proceso.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Ataque en Doha y mediación de Catar",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/security-council-press-statement-11sep25/",
+          "status": "verificacion-externa",
+          "text": "El ataque israelí en Doha ocurrió el 9 de septiembre de 2025. El 11 de septiembre, los miembros del Consejo de Seguridad condenaron los ataques y señalaron el papel clave de Catar como mediador.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f60-israel-palestina",
+          "title": "F60 · Establecimiento de relaciones diplomáticas entre España e Israel",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://exteriores.gob.es/es/ServiciosAlCiudadano/PublicacionesOficiales/Encuentro_embajadores_Israel_2015.pdf#page=35",
+          "status": "verificacion-externa",
+          "text": "España e Israel establecieron relaciones diplomáticas el 17 de enero de 1986 mediante un canje de notas en La Haya, según el Ministerio de Asuntos Exteriores español.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f57-alberto-garin",
