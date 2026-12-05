@@ -29,7 +29,32 @@ test("mantiene el productor cuando hay diferencia o fuente central dañada",asyn
  assert.equal((await adapter.select(source,mocked({body:Buffer.from("{}")}),webcrypto.subtle)).origin,"producer_fallback");
  assert.equal((await adapter.select(source,mocked({meta:null}),webcrypto.subtle)).origin,"producer_fallback");
 });
-test("contrasta las fuentes públicas reales",{skip:process.env.BIBLIOTECA_PUBLIC_PROBE!=="1"},async()=>{
- const result=await adapter.select(source,(url,opts)=>fetch(new URL(url,"https://idealab2026.github.io/biblioteca-montecristo/"),opts),webcrypto.subtle);
- assert.equal(result.origin,"central_verified");
+test("contrasta las fuentes públicas reales durante la sincronización",{
+ skip:process.env.BIBLIOTECA_PUBLIC_PROBE!=="1"
+},async()=>{
+ const base="https://idealab2026.github.io/idealab-data/v1/biblioteca/catalog-metadata/";
+ const request=url=>fetch(url,{cache:"no-store",signal:AbortSignal.timeout(15000)});
+ const [producerResponse,manifestResponse]=await Promise.all([
+  request(manifest.canonical_source),
+  request(base+"manifest.json")
+ ]);
+ assert.ok(producerResponse.ok);
+ assert.ok(manifestResponse.ok);
+ const [producer,publishedManifest]=await Promise.all([producerResponse.json(),manifestResponse.json()]);
+ assert.match(publishedManifest.sha256,/^[a-f0-9]{64}$/);
+ assert.equal(publishedManifest.snapshot,`snapshots/${publishedManifest.sha256}.json`);
+ const snapshotResponse=await request(base+publishedManifest.snapshot);
+ assert.ok(snapshotResponse.ok);
+ const publishedBytes=Buffer.from(await snapshotResponse.arrayBuffer());
+ const publishedSnapshot=JSON.parse(publishedBytes);
+ const fromPublished=mocked({body:publishedBytes,meta:publishedManifest});
+
+ const central=await adapter.select({...producer,books:publishedSnapshot.books},fromPublished,webcrypto.subtle);
+ assert.equal(central.origin,"central_verified");
+ for(const catalog of [producer,source]){
+  const match=JSON.stringify(adapter.project(catalog))===JSON.stringify(publishedSnapshot);
+  const result=await adapter.select(catalog,fromPublished,webcrypto.subtle);
+  assert.equal(result.origin,match?"central_verified":"producer_fallback");
+  assert.deepEqual(result.catalog,catalog);
+ }
 });
