@@ -73,12 +73,24 @@ class BibliotecaTests(unittest.TestCase):
                 paths.append((volume["id"], volume["image"]))
             if "evidence" in block:
                 self.assertEqual(slug, "esto-no-existe")
-                prefix = f"./infografias/{slug}/datos-principales"
-                image_path = block["evidence"]
-                file = ROOT / "biblioteca-montecristo" / image_path.removeprefix("./")
-                data = file.read_bytes()
-                self.assertTrue(data.startswith(b"\x89PNG\r\n\x1a\n"), file)
-                self.assertEqual(image_path, f"{prefix}-{hashlib.sha256(data).hexdigest()[:12]}.png")
+                evidence = block["evidence"]
+                pages = evidence if isinstance(evidence, list) else [{"id": "principales", "image": evidence}]
+                self.assertTrue(pages)
+                self.assertEqual(len({page["id"] for page in pages}), len(pages))
+                overview = block.get("revisions", {}).get("libro", block["book"])
+                overview_bytes = (ROOT / "biblioteca-montecristo" / overview.removeprefix("./")).read_bytes()
+                for page in pages:
+                    self.assertRegex(page["id"], r"^[a-z0-9-]+$")
+                    prefix = f"./infografias/{slug}/datos-{page['id']}"
+                    image_path = page["image"]
+                    file = ROOT / "biblioteca-montecristo" / image_path.removeprefix("./")
+                    data = file.read_bytes()
+                    self.assertTrue(data.startswith(b"\x89PNG\r\n\x1a\n"), file)
+                    self.assertEqual(image_path, f"{prefix}-{hashlib.sha256(data).hexdigest()[:12]}.png")
+                    if isinstance(evidence, list):
+                        self.assertTrue(page["label"].strip())
+                        self.assertTrue(page["title"].strip())
+                        self.assertEqual(data[16:24], overview_bytes[16:24], image_path)
             originals = dict(paths)
             for name, image_path in block.get("revisions", {}).items():
                 self.assertIn(name, originals)
@@ -120,7 +132,8 @@ class BibliotecaTests(unittest.TestCase):
         css = (ROOT / "biblioteca-montecristo" / "styles.css").read_text(encoding="utf-8")
         self.assertIn('id="infographic-count"', page)
         self.assertIn('infografías publicadas', page)
-        self.assertIn("Object.values(visuals.books||{})", app)
+        self.assertIn("Object.entries(visuals.books||{})", app)
+        self.assertIn("bookEvidenceGraphics(slug,block.evidence).length", app)
         self.assertIn("Object.keys(block.chapters||{}).length", app)
         self.assertIn("'infographic-count').textContent=imageCount", app)
         self.assertIn(".hero-stat+.hero-stat", css)

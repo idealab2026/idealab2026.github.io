@@ -7,10 +7,13 @@
 </div>
 <div id="reader" class="reader"><button id="back-to-grid" class="button">← Todos los libros</button><section class="book-heading"><div><span id="book-topic" class="eyebrow"></span><h1 id="book-title"></h1><p id="book-subtitle"></p></div><div class="reader-actions"><a id="amazon-book-link" class="button accent" target="_blank" rel="noopener noreferrer" aria-label="Ver ediciones de este libro en Amazon España">Ver ediciones en Amazon ↗</a><a id="playlist-link" class="button" target="_blank" rel="noopener noreferrer">Lista de YouTube ↗</a></div></section>
 <section class="visual-section" id="book-visuals" aria-labelledby="book-graphic-title">
-  <p class="graphic-position hidden" id="book-graphic-position" role="status"></p>
+  <div class="graphic-catalogue hidden" id="book-graphic-catalogue">
+    <div class="graphic-catalogue-head"><strong id="book-graphic-total"></strong><p class="graphic-position" id="book-graphic-position" role="status"></p></div>
+    <nav class="graphic-picker" id="book-graphic-picker" aria-label="Elegir infografía del libro"></nav>
+  </div>
   <div class="section-head"><h2 id="book-graphic-title">El libro de un vistazo</h2><button class="button small" id="download-book" type="button">↓ Descargar infografía</button></div>
   <p class="sub" id="book-graphic-caption">Esquema provisional creado a partir de las descripciones del canal.</p>
-  <div class="graphic-gallery" id="book-graphic-gallery">
+  <div class="graphic-gallery book-gallery" id="book-graphic-gallery">
     <button class="graphic-arrow hidden" id="book-graphic-prev" type="button" aria-label="Infografía anterior" aria-controls="book-graphic">‹</button>
     <div class="graphic-shell" id="book-graphic"></div>
     <button class="graphic-arrow hidden" id="book-graphic-next" type="button" aria-label="Infografía siguiente" aria-controls="book-graphic">›</button>

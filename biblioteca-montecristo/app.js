@@ -84,6 +84,26 @@ function bindGraphicArrows(gallery,previous,next,page,total,select){
     move(event.key==='ArrowLeft'?-1:1);
   }:null;
 }
+function bindGraphicPicker(picker,items,page,select){
+  const multiple=items.length>1;
+  picker.classList.toggle('hidden',!multiple);
+  if(!multiple)return;
+  if(picker.children.length!==items.length){
+    picker.replaceChildren(...items.map(()=>{
+      const button=el('button','graphic-choice');
+      button.type='button';
+      button.append(el('span','graphic-choice-number'),el('span'));
+      return button;
+    }));
+  }
+  items.forEach((item,index)=>{
+    const button=picker.children[index];
+    button.firstElementChild.textContent=index+1;
+    button.lastElementChild.textContent=item.label||item.title;
+    button.setAttribute('aria-current',String(index===page));
+    button.onclick=()=>select(index);
+  });
+}
 function openInfographic(items,firstPage=0,onPageChange){
   const dialog=el('dialog','image-lightbox');
   const close=el('button','button','Cerrar ✕');
@@ -91,6 +111,8 @@ function openInfographic(items,firstPage=0,onPageChange){
   const multiple=items.length>1;
   const title=el('p','graphic-position');
   const head=el('div','graphic-lightbox-head');
+  const picker=el('nav','graphic-picker');
+  picker.setAttribute('aria-label','Elegir infografía ampliada');
   const gallery=el('div','graphic-gallery');
   const previous=el('button','graphic-arrow','‹');
   const next=el('button','graphic-arrow','›');
@@ -110,10 +132,11 @@ function openInfographic(items,firstPage=0,onPageChange){
     dialog.setAttribute('aria-label',active.title||'Infografía ampliada');
     if(multiple)title.textContent=formatGraphicPosition(page,items.length);
     bindGraphicArrows(gallery,previous,next,page,items.length,show);
+    bindGraphicPicker(picker,items,page,show);
     dialog.scrollTop=0;
   };
   dialog.classList.toggle('is-paged',multiple);
-  dialog.append(head,gallery);
+  dialog.append(head,picker,gallery);
   close.addEventListener('click',()=>dialog.close());
   dialog.addEventListener('close',()=>{
     dialog.remove();
@@ -124,10 +147,22 @@ function openInfographic(items,firstPage=0,onPageChange){
   dialog.showModal();
   close.focus();
 }
-function bookEvidencePath(b){
-  if(b.slug!=='esto-no-existe')return null;
-  const path=visuals.books?.[b.slug]?.evidence;
-  return typeof path==='string' && /^\.\/infografias\/esto-no-existe\/datos-principales-[a-f0-9]{12}\.png$/.test(path)?path:null;
+function bookEvidenceGraphics(slug,evidence){
+  if(slug!=='esto-no-existe')return [];
+  const pages=Array.isArray(evidence)?evidence:[{
+    id:'principales',image:evidence,label:'Cifras y casos',title:'Los datos detrás de la tesis'
+  }];
+  const prefix='./infografias/'+slug+'/datos-';
+  return pages.filter(page=>page && typeof page.id==='string' && /^[a-z0-9-]+$/.test(page.id) &&
+    typeof page.title==='string' && typeof page.label==='string' &&
+    typeof page.image==='string' && page.image.startsWith(prefix+page.id+'-') &&
+    /^[a-f0-9]{12}\.png$/.test(page.image.slice(prefix.length+page.id.length+1))
+  ).map(page=>({
+    path:page.image,title:page.title,label:page.label,
+    alt:page.title+' · Esto no existe, de Juan Soto Ivars',
+    filename:page.id==='principales'?'esto-no-existe-datos.png':'esto-no-existe-'+page.id+'.png',
+    evidence:true
+  }));
 }
 function bookGraphics(b){
   const entry=visuals.books[b.slug];
@@ -140,7 +175,7 @@ function bookGraphics(b){
   const path=graphicPath(b,null);
   const editorial=editorialBookGraphics.has(b.slug);
   const overview=path?[{
-    path,title:'El libro de un vistazo',
+    path,title:'El libro de un vistazo',label:'Panorama',
     alt:'Infografía de '+(editorial?'IDEA LAB':'NotebookLM')+': '+b.title,
     filename:editorial?'libro-infografia.png':'libro-notebooklm.png',
     credit:editorial?'Panorama editorial de IDEA LAB, revisado antes de su publicación.':'Infografía de NotebookLM generada a partir de las fuentes del libro, revisada antes de su publicación.'
@@ -149,12 +184,7 @@ function bookGraphics(b){
     path:v.image,title:v.label||v.id,alt:'Infografía de '+b.title+' · '+(v.label||v.id),
     filename:v.id+'-notebooklm.png',credit:'Infografía de NotebookLM generada a partir de las fuentes del libro.'
   })):overview;
-  const evidence=bookEvidencePath(b);
-  if(evidence)items.push({
-    path:evidence,title:'Los datos detrás de la tesis',
-    alt:'Infografía con las cifras de la Fiscalía y los casos citados por Juan Soto Ivars',
-    filename:'esto-no-existe-datos.png',evidence:true
-  });
+  items.push(...bookEvidenceGraphics(b.slug,entry?.evidence));
   return items;
 }
 function downloadGraphic(path,filename){
@@ -282,7 +312,8 @@ function renderBookInfographic(b,page=0,items=bookGraphics(b)){
   const position=$('book-graphic-position');
   const gallery=$('book-graphic-gallery');
   $('book-graphic-title').textContent=active?.title||'El libro de un vistazo';
-  position.classList.toggle('hidden',!multiple);
+  $('book-graphic-catalogue').classList.toggle('hidden',!multiple);
+  $('book-graphic-total').textContent=multiple?items.length+' infografías':'';
   position.textContent=multiple?formatGraphicPosition(page,items.length):'';
   $('book-evidence').classList.toggle('hidden',!active?.evidence);
 
@@ -292,6 +323,7 @@ function renderBookInfographic(b,page=0,items=bookGraphics(b)){
     if(section.getBoundingClientRect().top<0)section.scrollIntoView({block:'start'});
   };
   bindGraphicArrows(gallery,$('book-graphic-prev'),$('book-graphic-next'),page,items.length,select);
+  bindGraphicPicker($('book-graphic-picker'),items,page,select);
 
   if(!active){
     const svg=makeBookGraphic(b);
@@ -304,7 +336,6 @@ function renderBookInfographic(b,page=0,items=bookGraphics(b)){
   const open=el('button','book-graphic-open');
   open.type='button';
   open.setAttribute('aria-label','Ampliar la infografía: '+active.title);
-  open.classList.toggle('evidence-zoom',!!active.evidence);
   const img=el('img','notebooklm-image');
   img.src=active.path;
   img.alt=active.alt;
@@ -373,7 +404,7 @@ function refreshInfographics(verifyCentral=false){
       const previousBookItems=book && bookGraphics(book);
       const previousEpisodePath=episode && graphicPath(book,episode);
       visuals=index;
-      const imageCount=Object.values(visuals.books||{}).reduce((sum,block)=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+(typeof block.evidence==='string'?1:0)+(Array.isArray(block.volumes)?block.volumes.length:0),0);
+      const imageCount=Object.entries(visuals.books||{}).reduce((sum,[slug,block])=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+bookEvidenceGraphics(slug,block.evidence).length+(Array.isArray(block.volumes)?block.volumes.length:0),0);
       $('infographic-count').textContent=imageCount;
       if(book){
         const items=bookGraphics(book);
