@@ -10,14 +10,84 @@ window.IDEA_TELARANA_F20_REVIEW = {
     "transcriptStoredPrivately": true,
     "transcriptAudioMatched": false,
     "verifiedMinuteReferences": 0,
-    "reviewStage": "tercera_revision_identidad_digital_contraste_reglamento_2024_1183",
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "methodologicalNote": "Se incorporan 11 pasajes localizables por inicio de subtítulo; el ASR no está cotejado con audio y contiene nombres mal transcritos. Las afirmaciones sobre supuesto control encubierto de compañías no están probadas por la entrevista. Dos relaciones acotadas se acreditan con referencias externas de CIA y SEC.",
     "timecodedTranscriptAvailable": true,
     "timecodedTranscriptSegments": 4005,
     "timecodedTranscriptLastTimestamp": "02:10:45",
     "timecodedNotesIndexed": 16,
     "reviewNote": "16 anclas ASR indexadas, audio sin cotejar. Reglamento UE 2024/1183 verificable, con voluntariedad y garantías antirrastreo; no valida ni descarta todos los riesgos futuros alegados por entrevistado.",
-    "independentDocumentaryRelations": 5
+    "independentDocumentaryRelations": 5,
+    "canonicalDriveReview": {
+      "sha256": "9ab8c237e94bbc025ff00eb5761c9a3c4fa1603a9d9c33f224012f624f2d3f1b",
+      "unit": "caption_segments",
+      "totalUnits": 4005,
+      "batches": [
+        {
+          "start": 0,
+          "end": 800,
+          "sha256": "c6dcf1eb28638b382fafa977bf04c09a9b611e1bda741a031bbcd214c3b675b2"
+        },
+        {
+          "start": 800,
+          "end": 1600,
+          "sha256": "3196899c3790214de282f45ada13ed0a710a26000d9e4825db56bc189a5084ef"
+        },
+        {
+          "start": 1600,
+          "end": 2400,
+          "sha256": "668eaeec5f370355090a4042dd7c7d2aff3d98e8ea47bb2b97613063a237b14e"
+        },
+        {
+          "start": 2400,
+          "end": 3200,
+          "sha256": "abe1f414aa5c9676b5a366444919e410ccfc3a2fbeab08409df6d76e19d36340"
+        },
+        {
+          "start": 3200,
+          "end": 4005,
+          "sha256": "0670d874774f8befe63f8b1e960e74ec1276dbd0caf92dac3bf27e812c109315"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "9ab8c237e94bbc025ff00eb5761c9a3c4fa1603a9d9c33f224012f624f2d3f1b",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 4005,
+      "reviewedRanges": [
+        [
+          0,
+          800
+        ],
+        [
+          800,
+          1600
+        ],
+        [
+          1600,
+          2400
+        ],
+        [
+          2400,
+          3200
+        ],
+        [
+          3200,
+          4005
+        ]
+      ],
+      "reviewedSegments": 4005,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 4005,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -49,6 +119,72 @@ window.IDEA_TELARANA_F20_REVIEW = {
           "source": "https://www.youtube.com/watch?v=meEH-MaGn24&t=3673s",
           "status": "declaracion_atribuida_subtitulos_sin_cotejo_audio",
           "text": "En ≈01:01:13 la fuente califica el proyecto de identidad digital como control centralizado de datos sanitarios y biográficos. El Reglamento 2024/1183 contiene obligaciones de privacidad; la eficacia o el riesgo de abuso de futuros sistemas debe evaluarse separadamente con pruebas."
+        },
+        {
+          "episodeId": "idealab-f20-source",
+          "title": "F20 · El complejo militar-industrial en el discurso de Eisenhower",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address",
+          "status": "verificacion-externa",
+          "text": "Los Archivos Nacionales de Estados Unidos documentan que Eisenhower advirtió sobre la influencia del complejo militar-industrial el 17 de enero de 1961. Ramírez utiliza esa advertencia como punto de partida para su propia interpretación del papel de las empresas tecnológicas. Pasaje de los subtítulos en 00:10:25. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f20-source",
+          "title": "F20 · Dos acuerdos de Intel en 2025",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000061/intc_courtesy-pdfa.pdf",
+          "status": "verificacion-externa",
+          "text": "Los registros de Intel sitúan el acuerdo con el Departamento de Comercio de Estados Unidos el 22 de agosto de 2025, con cierre el día 27. El acuerdo con NVIDIA se firmó el 15 de septiembre y se anunció el día 18, varias semanas después. Las fechas permiten distinguir las dos operaciones. Pasaje de los subtítulos en 00:51:59. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f20-source",
+          "title": "F20 · Vigencia del certificado COVID digital de la UE",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/safe-covid-19-vaccines-europeans/eu-digital-covid-certificate_es",
+          "status": "verificacion-externa",
+          "text": "La Comisión Europea documenta que la regulación del certificado COVID digital de la UE se aplicó del 1 de julio de 2021 al 30 de junio de 2023. Su finalidad declarada era facilitar la libre circulación durante la pandemia. Pasaje de los subtítulos en 00:59:21. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f20-source",
+          "title": "F20 · Pagos condicionales y dinero programable en el proyecto de euro digital",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A52023PC0369",
+          "status": "verificacion-externa",
+          "text": "El artículo 24 de la propuesta de la Comisión prevé facilitar pagos condicionales y excluye que las unidades de euro digital tengan condiciones intrínsecas de gasto o caducidad. La afirmación del episodio sobre caducidad no corresponde al diseño de esa propuesta. Pasaje de los subtítulos en 01:08:32. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f20-source",
+          "title": "F20 · Ámbito de la normativa europea sobre publicidad política",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/eli/reg/2024/900/oj?locale=es",
+          "status": "verificacion-externa",
+          "text": "La persona anfitriona cuenta que la plataforma pregunta si el vídeo contiene publicidad electoral. El Reglamento (UE) 2024/900 regula la transparencia y la segmentación de la publicidad política. Deja fuera las opiniones personales y, en general, el contenido sujeto a responsabilidad editorial, con la excepción de la remuneración específica por terceros que prevé la norma. Pasaje de los subtítulos en 01:42:57. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f20-source",
+          "title": "F20 · Cómo describe Ramírez el contraste de información",
+          "publishedAt": "",
+          "timeSec": 7289,
+          "source": "https://www.youtube.com/watch?v=meEH-MaGn24",
+          "status": "relato",
+          "text": "En el cierre, Ramírez propone buscar las fuentes y volver al dato concreto. Explica que aplica esa exigencia tanto a mensajes institucionales como a interpretaciones alternativas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
