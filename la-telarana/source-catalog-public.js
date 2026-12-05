@@ -571,7 +571,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 11,
       "targetStatements": 22,
       "targetReferences": 8,
-      "textCoverage": 2,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": {
         "total": 36,
@@ -579,11 +579,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
         "ambiguous": 0,
         "missing": 0
       },
-      "closed": true,
+      "closed": false,
       "audioVerified": false,
-      "recordedStatements": 36,
-      "recordedChecks": 0,
-      "originalUnavailable": false
+      "recordedStatements": 38,
+      "recordedChecks": 2,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 3578,
+        "totalSegments": 3578,
+        "complete": false
+      }
     }
   },
   {
