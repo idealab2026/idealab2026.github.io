@@ -93,8 +93,8 @@ function valid(d){
 }
 function validStudy(d){
  var info=d&&d.investigation||{};
- return !!(valid(d)&&/^study-(?:v\d+|vf\d+|f\d+)-[a-z0-9-]+$/.test(d.id||"")&&
-  info.status==="hecho_documentado"&&((/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(info.date||"")&&info.datePrecision!=="año_ac")||
+ return !!(valid(d)&&/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(d.id||"")&&
+  (info.status==="hecho_documentado"||(info.status==="hecho_documentado_por_prensa"&&info.sourceOrder===6))&&((/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(info.date||"")&&info.datePrecision!=="año_ac")||
    (info.datePrecision==="año_ac"&&/^[1-9]\d{0,3} a\. C\.$/.test(info.date||"")&&Number.parseInt(info.date,10)===-Number(d.y)))&&
   info.confirmedBy&&String(info.confirmedBy.url||"").startsWith("https://")&&
   String(info.sourceUrl||"").startsWith("https://")&&Array.isArray(info.relatedTelarana));
@@ -859,7 +859,7 @@ function showStudyNote(d){
  root.replaceChildren();
  root.append(el("div",studyDate(info.date,info.datePrecision),"note-date"));
  appendCountriesInNote(root,d);
- root.append(el("div","Hecho documentado con contraste externo","research-evidence"));
+ root.append(el("div",info.status==="hecho_documentado_por_prensa"?"Hecho referido por prensa · documento original pendiente":"Hecho documentado con contraste externo","research-evidence"));
  root.append(el("h3","Qué ocurrió","wiki-section-title"));
  root.append(el("p",d.d||"Sin descripción documental.","source-note"));
  root.append(el("h3","Fuente de contraste","wiki-section-title"));
