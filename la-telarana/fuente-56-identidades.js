@@ -5,11 +5,58 @@ window.IDEA_TELARANA_F56_REVIEW = {
     "sourceOrder": 56,
     "title": "F56 · Identidades judía y palestina",
     "url": "https://www.youtube.com/watch?v=mZkKtNLVEqA",
-    "reviewStage": "primera_revision_documental_parcial_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Se distinguen grupos diversos, gobiernos, movimientos e instituciones. Se contrastan afirmaciones y se identifica el marco temporal; el audio y los turnos no están cotejados."
+    "methodologicalNote": "Se distinguen grupos diversos, gobiernos, movimientos e instituciones. Se contrastan afirmaciones y se identifica el marco temporal; el audio y los turnos no están cotejados.",
+    "canonicalDriveReview": {
+      "sha256": "eed2c5f83e55fa02e7100f42e09dd4e14ed9189a91a380745133b53694960869",
+      "unit": "characters",
+      "totalUnits": 89321,
+      "batches": [
+        {
+          "start": 0,
+          "end": 11200,
+          "sha256": "b13d19c7bfbc51fbdddfe933249eaaefaf6401b17839fc0e86530c9707de498e"
+        },
+        {
+          "start": 11200,
+          "end": 22400,
+          "sha256": "696ec143e99a60697fa5748ba8f7829beb322a07d011cba90072e55960ba3de4"
+        },
+        {
+          "start": 22400,
+          "end": 33600,
+          "sha256": "44b50934274c913699711bde5530aeadcac48bc706500738980b141adbf3b3aa"
+        },
+        {
+          "start": 33600,
+          "end": 44800,
+          "sha256": "ec4d7a0ac346c813e544830bce42d72f1d9b2abda13b304ef473cb2e646f8cd7"
+        },
+        {
+          "start": 44800,
+          "end": 56000,
+          "sha256": "150e185030e1e78627bb78fc4b862092897e1a07bed8a76caa4a2283e0b599e4"
+        },
+        {
+          "start": 56000,
+          "end": 67200,
+          "sha256": "68fcaece292011e22deabca4fed28b24ae4a0c92e3944e587b423a769726916e"
+        },
+        {
+          "start": 67200,
+          "end": 78400,
+          "sha256": "09258674acfa6a6195bd1e0f54303c3e488a6c44ff06f14a7027765fb3619d4d"
+        },
+        {
+          "start": 78400,
+          "end": 89321,
+          "sha256": "f4f988c3cc11368c4b98674b84a7a18d10abfc54eba374e685238085ce6507d1"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -42,6 +89,17 @@ window.IDEA_TELARANA_F56_REVIEW = {
           "text": "El vídeo aborda la identidad judía y sus raíces históricas. No debe inferirse una posición política homogénea de todas las personas judías.",
           "transcriptCharOffset": 5500,
           "transcriptSearch": "identidad"
+        },
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Jerusalén tras 70 y la colonia de Aelia Capitolina",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.cambridge.org/core/books/archaeology-of-the-holy-land/aelia-capitolina-hadrianic-jerusalem-135-to-ca-300-ce/05246FF68BBC47061F8F81F7BAADD4D8",
+          "status": "verificacion-externa",
+          "text": "La destrucción del Segundo Templo se produjo en el año 70. La refundación de Jerusalén como Aelia Capitolina corresponde al reinado de Adriano. La prohibición de residencia judía en la colonia y sus alrededores se sitúa tras la revuelta de Bar Kojba en el siglo II, en una fase distinta.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -64,6 +122,17 @@ window.IDEA_TELARANA_F56_REVIEW = {
           "text": "La charla cuestiona la antigüedad de la identidad nacional palestina y reconoce vínculos de población con la región. Las identidades evolucionan; eso no invalida la existencia ni los derechos del pueblo palestino.",
           "transcriptCharOffset": 77500,
           "transcriptSearch": "pueblo palestino también"
+        },
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · El periódico Filastin durante el periodo otomano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nli.org.il/en/newspapers/falastin/1914/",
+          "status": "verificacion-externa",
+          "text": "El archivo de prensa de la Biblioteca Nacional de Israel documenta que el periódico árabe Filastin empezó a publicarse en 1911, antes del Mandato británico. Sus editores se presentaban inicialmente como prensa otomana constitucional. Sus ejemplares permiten estudiar la formación histórica de identidades y debates locales sin fijar una fecha única de origen.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -76,7 +145,19 @@ window.IDEA_TELARANA_F56_REVIEW = {
       "source": "https://www.un.org/unispal/history/",
       "topic3d": "oriente",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Alcance de la orden de la CIJ del 26 de enero de 2024",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/document/application-of-the-convention-on-the-prevention-and-punishment-of-the-crime-of-genocide-in-the-gaza-strip-south-africa-v-israel-the-court-indicates-provisional-measures-icj-press-release-26jan2024/",
+          "status": "verificacion-externa",
+          "text": "La Corte Internacional de Justicia dictó medidas provisionales en el asunto Sudáfrica contra Israel, en aplicación de la Convención sobre el Genocidio. El documento de enero de 2024 se refiere a medidas destinadas a proteger derechos durante el procedimiento y deja la decisión sobre el fondo para otra fase.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f56-palestina",
@@ -87,7 +168,41 @@ window.IDEA_TELARANA_F56_REVIEW = {
       "source": "https://www.un.org/unispal/history/",
       "topic3d": "oriente",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Proclamación de Palestina en 1988",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/record/53922/",
+          "status": "verificacion-externa",
+          "text": "La Asamblea General de la ONU tomó nota, en la resolución 43/177 de diciembre de 1988, de la proclamación del Estado de Palestina por el Consejo Nacional Palestino el 15 de noviembre de ese año. El documento distingue esa proclamación del régimen de participación en la organización.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Competencia nacional para reconocer a un Estado",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.europarl.europa.eu/doceo/document/E-10-2024-001358-ASW_EN.pdf#page=1",
+          "status": "verificacion-externa",
+          "text": "Frente a la interpretación del tratado de Lisboa que aparece en el TXT, la Comisión Europea indicó en septiembre de 2024 que el reconocimiento de Estados es competencia de los Estados miembros. La coordinación exterior de la Unión y la decisión bilateral de reconocimiento son planos distintos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Reconocimiento francés del 22 de septiembre de 2025",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.elysee.fr/front/pdf/elysee-module-25223-fr.pdf#page=3",
+          "status": "verificacion-externa",
+          "text": "El anuncio que el episodio presenta como futuro se formalizó el 22 de septiembre de 2025. En Naciones Unidas, Francia declaró el reconocimiento del Estado de Palestina y expresó su posición contraria a la participación de Hamás en la gobernanza palestina.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f56-mandato",
@@ -197,7 +312,19 @@ window.IDEA_TELARANA_F56_REVIEW = {
       "source": "https://www.un.org/unispal/document/auto-insert-185393/",
       "topic3d": "oriente",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Estatuto de Estado observador en Naciones Unidas",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://mandates.un.org/mandate/A/RES/67/19",
+          "status": "verificacion-externa",
+          "text": "La Asamblea General otorgó a Palestina la condición de Estado observador no miembro el 29 de noviembre de 2012. La resolución distingue ese estatuto de la admisión como miembro pleno y preserva el papel de la OLP como representante del pueblo palestino.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f56-guerra1948",
@@ -273,6 +400,17 @@ window.IDEA_TELARANA_F56_REVIEW = {
           "text": "El texto generaliza que todas las personas de varios países árabes son musulmanas. Las estimaciones de Pew registran diversidad religiosa; pertenencia nacional, lengua y religión no son equivalentes.",
           "transcriptCharOffset": 77300,
           "transcriptSearch": "todos son musulmanes"
+        },
+        {
+          "episodeId": "idealab-f56-identidades",
+          "title": "F56 · Alcance de la similitud genómica humana",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation",
+          "status": "verificacion-externa",
+          "text": "La cifra del 99,9 % citada en la charla se aproxima a una comparación de diferencias de un solo nucleótido. El NHGRI documenta que la estimación cambia al incluir inserciones, deleciones y variantes estructurales. La comparación de secuencias no permite inferir la identidad religiosa, cultural o política de las personas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
