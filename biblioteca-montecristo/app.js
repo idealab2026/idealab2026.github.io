@@ -101,22 +101,78 @@ function showLanding(){book=null;episode=null;$('reader').classList.remove('acti
 function searchResults(){let q=norm($('search').value.trim()),t=$('topic-filter').value;return books.filter(b=>(!t||b.topic===t)&&(!q||norm([b.title,b.author,b.topic,...b.chapters.map(c=>c.title+' '+c.description)].join(' ')).includes(q)))}
 function renderCards(){let arr=searchResults();$('results').textContent=arr.length+' obras · '+arr.reduce((n,b)=>n+b.chapters.length,0)+' vídeos';const grid=$('books');grid.replaceChildren();arr.forEach((b)=>{const card=el('div','book'),bt=el('button','book-open');bt.type='button';const c=el('div','cover');c.append(el('span','series','BIBLIOTECA DE MONTECRISTO'),el('div','cover-title',b.title),el('span','cover-author',b.author||'Autor no indicado'));const info=el('div','book-info');info.append(el('strong','',b.title),el('span','meta',b.author||''),el('span','pill',b.chapters.length+' VÍDEOS · '+b.topic));bt.append(c,info);bt.addEventListener('click',()=>showBook(b));const shop=el('a','amazon-card-link','Ver ediciones en Amazon ↗');shop.href=amazonUrl(b);shop.target='_blank';shop.rel='noopener noreferrer';shop.setAttribute('aria-label','Ver ediciones de '+b.title+' en Amazon España');card.append(bt,shop);grid.append(card)});$('status').classList.toggle('hidden',!!arr.length);if(!arr.length)$('status').textContent='No hay libros que coincidan con la búsqueda.'}
 function videoThumb(ch){const id=ch.id;return 'https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/hqdefault.jpg'}
-function showBook(b){book=b;episode=null;$('landing').classList.add('hidden');$('reader').classList.add('active');$('book-title').textContent=b.title;$('book-topic').textContent=b.topic;$('book-subtitle').textContent=(b.author||'')+' · '+b.chapters.length+' vídeos documentados';const p=$('playlist-link');p.classList.toggle('hidden',!b.playlist);if(b.playlist)p.href=b.playlist;const amazon=$('amazon-book-link');amazon.href=amazonUrl(b);const wrap=$('book-graphic');const hasGraphic=renderGraphic(wrap,b,null,$('download-book'));
+function renderBookInfographic(b){
+const wrap=$('book-graphic');const hasGraphic=renderGraphic(wrap,b,null,$('download-book'));
 const bookCredit=editorialBookGraphics.has(b.slug)
   ? 'Panorama editorial de IDEA LAB, revisado antes de su publicación.'
   : 'Infografía de NotebookLM generada a partir de las fuentes del libro, revisada antes de su publicación.';
 $('book-graphic-caption').textContent=hasGraphic
   ? bookCredit+' Haz clic para ampliarla.'
   : 'Esquema provisional creado a partir de las descripciones del canal.';
+}
+function showBook(b){book=b;episode=null;$('landing').classList.add('hidden');$('reader').classList.add('active');$('book-title').textContent=b.title;$('book-topic').textContent=b.topic;$('book-subtitle').textContent=(b.author||'')+' · '+b.chapters.length+' vídeos documentados';const p=$('playlist-link');p.classList.toggle('hidden',!b.playlist);if(b.playlist)p.href=b.playlist;const amazon=$('amazon-book-link');amazon.href=amazonUrl(b);renderBookInfographic(b);
 const nav=$('chapter-list');nav.replaceChildren(el('h2','', 'Vídeos del canal · '+b.chapters.length));if(b.slug==='conde-montecristo'){nav.append(el('p','meta','La numeración corresponde a los capítulos del libro, no a la posición en YouTube.'));const audit=montecristoCatalogAudit(b);if(audit)nav.append(el('p','meta',audit))}let chs=sortChapters(b);chs.forEach((ch,i)=>{let btn=el('button','episode-row'),num=el('span','episode-n',youtubeChapterLabel(b,ch,i)),col=el('span');col.append(el('strong','',shortTitle(ch.title,105)));col.append(el('small','',ch.date?new Date(ch.date).toLocaleDateString('es-ES',{day:'2-digit',month:'short',year:'numeric'}):'Ver capítulo'));btn.append(num,col);btn.addEventListener('click',()=>showEpisode(ch));btn.dataset.episode=ch.id;nav.append(btn)});if(chs.length)showEpisode(chs[0]);window.scrollTo({top:0,behavior:'smooth'})}
 function showEpisode(ch){episode=ch;document.querySelectorAll('.episode-row').forEach(b=>{let active=b.dataset.episode===ch.id;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'true':'false')});const area=$('episode');area.replaceChildren();area.append(el('span','eyebrow','VÍDEO ORIGINAL DEL CANAL · '+(book.slug==='conde-montecristo'?'CAPÍTULO(S) '+youtubeChapterLabel(book,ch,book.chapters.indexOf(ch)):'EPISODIO')),el('h2','',ch.title));const video=el('div','video-box'),thumbnail=el('img');thumbnail.src=videoThumb(ch);thumbnail.alt='Miniatura del vídeo';thumbnail.loading='lazy';const play=el('button','play');play.type='button';play.setAttribute('aria-label','Reproducir el vídeo de YouTube');play.append(el('span','','▶'));play.addEventListener('click',()=>{const fr=el('iframe');fr.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(ch.id)+'?autoplay=1';fr.title=ch.title;fr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';fr.allowFullscreen=true;fr.referrerPolicy='strict-origin-when-cross-origin';video.replaceChildren(fr)});video.append(thumbnail,play);area.append(video);
 const bar=el('div','episode-toolbar');const meta=el('span','meta',ch.date?new Date(ch.date).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}):'Vídeo del canal');const link=el('a','button small','Abrir en YouTube ↗');link.href=ch.url;link.target='_blank';link.rel='noopener noreferrer';bar.append(meta,link);area.append(bar);
 area.append(el('span','eyebrow','DESCRIPCIÓN ORIGINAL'));const desc=el('div','description',ch.description||'Este vídeo no tiene descripción publicada en los metadatos consultados.');area.append(desc);if((ch.description||'').length>520){const more=el('button','text-expand','Leer descripción completa');more.addEventListener('click',()=>{desc.classList.toggle('expanded');more.textContent=desc.classList.contains('expanded')?'Mostrar menos':'Leer descripción completa'});area.append(more)}
-const visual=el('div','chapter-visual');const line=el('div','section-head');line.style.marginTop='24px';line.append(el('h3','','Infografía del capítulo'));const dl=el('button','button small','↓ Descargar infografía');dl.type='button';line.append(dl);const shell=el('div','graphic-shell');const published=renderGraphic(shell,book,ch,dl);
+const visual=el('div','chapter-visual');
+area.append(visual);
+renderEpisodeInfographic(visual,ch);
+if(!graphicPath(book,ch)) void refreshInfographics();
+}
+function renderEpisodeInfographic(visual,ch){
+visual.replaceChildren();const line=el('div','section-head');line.style.marginTop='24px';line.append(el('h3','','Infografía del capítulo'));const dl=el('button','button small','↓ Descargar infografía');dl.type='button';line.append(dl);const shell=el('div','graphic-shell');const published=renderGraphic(shell,book,ch,dl);
 const credit=editorialEpisodeGraphics.has(ch.id)
   ? 'Infografía editorial de IDEA LAB, revisada para este episodio.'
   : 'Infografía elaborada con las fuentes de NotebookLM y revisada antes de publicarse.';
-visual.append(line,el('p','sub',published?credit+' Haz clic para ampliar.':'Esquema provisional derivado de la descripción del vídeo; pendiente de infografía basada en las fuentes del capítulo.'),shell);area.append(visual)}
-async function start(){try{const res=await fetch('./catalogo.json',{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);let data=await res.json();if(window.IdeaLabLibraryMetadata){const chosen=await window.IdeaLabLibraryMetadata.select(data,fetch.bind(window),window.crypto&&window.crypto.subtle);data=chosen.catalog;document.documentElement.dataset.libraryMetadataOrigin=chosen.origin}else{document.documentElement.dataset.libraryMetadataOrigin='producer_fallback'}if(!Array.isArray(data.books))throw Error('Formato del catálogo no válido');books=data.books.filter(b=>b&&b.title&&Array.isArray(b.chapters)).map(b=>({...b,chapters:b.chapters.filter(c=>c&&c.id&&c.title)}));try{let v;if(window.IdeaLabInfographics){const chosen=await window.IdeaLabInfographics.select(fetch.bind(window),window.crypto&&window.crypto.subtle);v=chosen.index;document.documentElement.dataset.infographicsOrigin=chosen.origin}else{const vr=await fetch('./infografias/index.json',{cache:'no-store'});if(vr.ok)v=await vr.json();document.documentElement.dataset.infographicsOrigin='producer_fallback'}if(v&&v.version===1&&typeof v.books==='object')visuals=v}catch(e){console.warn('Infografías publicadas no disponibles:',e)}const imageCount=Object.values(visuals.books||{}).reduce((sum,block)=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+(Array.isArray(block.volumes)?block.volumes.length:0),0);$('book-count').textContent=books.length;$('video-count').textContent=books.reduce((n,b)=>n+b.chapters.length,0);$('infographic-count').textContent=imageCount;let topics=[...new Set(books.map(b=>b.topic))].sort((a,b)=>a.localeCompare(b,'es'));topics.forEach(t=>{let op=el('option','',t);op.value=t;$('topic-filter').append(op)});renderCards();const params=new URLSearchParams(location.search);const slug=params.get('libro');if(slug){const match=books.find(b=>b.slug===slug);if(match)showBook(match)}}catch(err){$('status').textContent='No se pudo cargar el catálogo público. Vuelve a intentar abrir la página en unos instantes.';$('status').classList.remove('hidden');$('results').textContent='Catálogo no disponible';console.error('Biblioteca:',err)}}
-$('search').addEventListener('input',renderCards);$('topic-filter').addEventListener('change',renderCards);$('back-to-grid').addEventListener('click',showLanding);start();
+visual.append(line,el('p','sub',published?credit+' Haz clic para ampliar.':'Esquema provisional derivado de la descripción del vídeo; pendiente de infografía basada en las fuentes del capítulo.'),shell);
+}
+let infographicsRefresh;
+let lastInfographicsCheck=0;
+function refreshInfographics(verifyCentral=false){
+  if(infographicsRefresh) return infographicsRefresh;
+  if(!verifyCentral && Date.now()-lastInfographicsCheck<15000) return Promise.resolve();
+  infographicsRefresh=(async()=>{
+    try{
+      let index,origin='producer_fallback';
+      if(verifyCentral && window.IdeaLabInfographics){
+        const selected=await window.IdeaLabInfographics.select(fetch.bind(window),window.crypto&&window.crypto.subtle);
+        ({index,origin}=selected);
+      }else{
+        const response=await fetch('./infografias/index.json',{cache:'no-store'});
+        if(!response.ok) throw Error('HTTP '+response.status);
+        index=await response.json();
+        if(JSON.stringify(index)===JSON.stringify(visuals)){
+          origin=document.documentElement.dataset.infographicsOrigin || origin;
+        }
+      }
+      if(!index || index.version!==1 || !index.books || typeof index.books!=='object' || Array.isArray(index.books)){
+        throw Error('Índice de infografías no válido');
+      }
+      lastInfographicsCheck=Date.now();
+      document.documentElement.dataset.infographicsOrigin=origin;
+      const previousBookPath=book && graphicPath(book,null);
+      const previousEpisodePath=episode && graphicPath(book,episode);
+      visuals=index;
+      const imageCount=Object.values(visuals.books||{}).reduce((sum,block)=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+(Array.isArray(block.volumes)?block.volumes.length:0),0);
+      $('infographic-count').textContent=imageCount;
+      if(book && previousBookPath!==graphicPath(book,null)) renderBookInfographic(book);
+      if(episode && previousEpisodePath!==graphicPath(book,episode)){
+        renderEpisodeInfographic(document.querySelector('#episode .chapter-visual'),episode);
+      }
+    }catch(error){
+      console.warn('Infografías publicadas no disponibles:',error);
+    }
+  })().finally(()=>{infographicsRefresh=undefined});
+  return infographicsRefresh;
+}
+async function start(){try{const res=await fetch('./catalogo.json',{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);let data=await res.json();if(window.IdeaLabLibraryMetadata){const chosen=await window.IdeaLabLibraryMetadata.select(data,fetch.bind(window),window.crypto&&window.crypto.subtle);data=chosen.catalog;document.documentElement.dataset.libraryMetadataOrigin=chosen.origin}else{document.documentElement.dataset.libraryMetadataOrigin='producer_fallback'}if(!Array.isArray(data.books))throw Error('Formato del catálogo no válido');books=data.books.filter(b=>b&&b.title&&Array.isArray(b.chapters)).map(b=>({...b,chapters:b.chapters.filter(c=>c&&c.id&&c.title)}));await refreshInfographics(true);$('book-count').textContent=books.length;$('video-count').textContent=books.reduce((n,b)=>n+b.chapters.length,0);let topics=[...new Set(books.map(b=>b.topic))].sort((a,b)=>a.localeCompare(b,'es'));topics.forEach(t=>{let op=el('option','',t);op.value=t;$('topic-filter').append(op)});renderCards();const params=new URLSearchParams(location.search);const slug=params.get('libro');if(slug){const match=books.find(b=>b.slug===slug);if(match)showBook(match)}}catch(err){$('status').textContent='No se pudo cargar el catálogo público. Vuelve a intentar abrir la página en unos instantes.';$('status').classList.remove('hidden');$('results').textContent='Catálogo no disponible';console.error('Biblioteca:',err)}}
+$('search').addEventListener('input',renderCards);$('topic-filter').addEventListener('change',renderCards);$('back-to-grid').addEventListener('click',showLanding);
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible' && books.length) void refreshInfographics();
+});
+window.addEventListener('pageshow',event=>{
+  if(event.persisted && books.length) void refreshInfographics();
+});
+start();
 })();
