@@ -5,11 +5,88 @@ window.IDEA_TELARANA_F42_REVIEW = {
     "sourceOrder": 42,
     "title": "F42 · Jesús histórico y arqueología · Tito Vivas",
     "url": "https://www.youtube.com/watch?v=ANZlHZ3SjKk",
-    "reviewStage": "quinta_revision_qumran_esenios_sicarios_zelotes_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Entrevista con texto automático sin minutajes, integridad ni voces cotejadas. Se distinguen testimonios literarios, contexto arqueológico, hipótesis históricas y creencias religiosas. Los resultados sobre una muestra de tela no prueban por sí solos hechos biográficos de Jesús. 16-11-2026: cotejo del TXT de NotebookLM (F42, 160477 caracteres; sin minutajes) con Museo de Israel, COJS, análisis arqueométrico JAS 2004, topografía Betesda (New Testament Studies 2025) y arqueología de Siloé. Se distingue objeto material, autenticidad de inscripción, identificación personal, relato evangélico y hechos arqueológicos; no se acreditan milagros ni voces/minutos. 17-11-2026: contrastes sobre Masada ~73/74 y Bar Kojba 132–135/136, cambio de nombre administrativo a Syria Palaestina tras esta última (Oxford), relato de Josefo vs evidencia de asedio (Cambridge/Princeton); el calcáneo de Yehohanan en 1968 (Museo de Israel) no identifica procedimientos universales ni prueba la muerte de Jesús; barca de Ginosar de 1986 (Yigal Allon Centre) no fue demostrablemente propiedad de Jesús. Se distinguen frases literales, fuente externa y cronologías. Sin audio, minutos ni voces cotejados. 17-11-2026: auditoría de offsets contra TXT original, 18 referencias que eran aproximadas se han corregido a posiciones literales exactas (carácter y término verificados); no se han generado minutajes ni identidades de voz. 17-11-2026: lectura literal de viviendas del siglo I y Séforis en F42. Ken Dark, Antiquaries Journal (2012), documentó vivienda tempranorromana en el convento Hermanas de Nazaret, pero él mismo descartó poder demostrar que Jesús viviera allí (artículo 2020). En Séforis el silencio evangélico no prueba ausencia física y las fases religiosas urbanas posteriores no se extrapolan al siglo I. Audio y voz sin cotejo. 17-11-2026: revisión literal de «Kunran», «famosos manuscritos», «esenios», «los icarios eran celotas», «Jesús como revolucionario era un celote». Contraste Oxford Research (arqueología de Qumrán/cronología manuscritos), Museo de Israel, James C. VanderKam y estudios Harvard Theological Review/Oxford sobre distinción sicarios-zelotes. Los manuscritos no mencionan a Jesús ni prueban filiación; el parentesco entre facciones es disputado. Los vínculos de pertenencia personal NO se crean. Sin audio ni minutajes cotejados."
+    "methodologicalNote": "Entrevista con texto automático sin minutajes, integridad ni voces cotejadas. Se distinguen testimonios literarios, contexto arqueológico, hipótesis históricas y creencias religiosas. Los resultados sobre una muestra de tela no prueban por sí solos hechos biográficos de Jesús. 16-11-2026: cotejo del TXT de NotebookLM (F42, 160477 caracteres; sin minutajes) con Museo de Israel, COJS, análisis arqueométrico JAS 2004, topografía Betesda (New Testament Studies 2025) y arqueología de Siloé. Se distingue objeto material, autenticidad de inscripción, identificación personal, relato evangélico y hechos arqueológicos; no se acreditan milagros ni voces/minutos. 17-11-2026: contrastes sobre Masada ~73/74 y Bar Kojba 132–135/136, cambio de nombre administrativo a Syria Palaestina tras esta última (Oxford), relato de Josefo vs evidencia de asedio (Cambridge/Princeton); el calcáneo de Yehohanan en 1968 (Museo de Israel) no identifica procedimientos universales ni prueba la muerte de Jesús; barca de Ginosar de 1986 (Yigal Allon Centre) no fue demostrablemente propiedad de Jesús. Se distinguen frases literales, fuente externa y cronologías. Sin audio, minutos ni voces cotejados. 17-11-2026: auditoría de offsets contra TXT original, 18 referencias que eran aproximadas se han corregido a posiciones literales exactas (carácter y término verificados); no se han generado minutajes ni identidades de voz. 17-11-2026: lectura literal de viviendas del siglo I y Séforis en F42. Ken Dark, Antiquaries Journal (2012), documentó vivienda tempranorromana en el convento Hermanas de Nazaret, pero él mismo descartó poder demostrar que Jesús viviera allí (artículo 2020). En Séforis el silencio evangélico no prueba ausencia física y las fases religiosas urbanas posteriores no se extrapolan al siglo I. Audio y voz sin cotejo. 17-11-2026: revisión literal de «Kunran», «famosos manuscritos», «esenios», «los icarios eran celotas», «Jesús como revolucionario era un celote». Contraste Oxford Research (arqueología de Qumrán/cronología manuscritos), Museo de Israel, James C. VanderKam y estudios Harvard Theological Review/Oxford sobre distinción sicarios-zelotes. Los manuscritos no mencionan a Jesús ni prueban filiación; el parentesco entre facciones es disputado. Los vínculos de pertenencia personal NO se crean. Sin audio ni minutajes cotejados.",
+    "canonicalDriveReview": {
+      "sha256": "c2b3c30e97fa1708730c0d403834c07f82090729f95ea2d049e1fd4efcda7997",
+      "unit": "characters",
+      "totalUnits": 160477,
+      "batches": [
+        {
+          "start": 0,
+          "end": 12000,
+          "sha256": "645b3ff3e9789ef934b74fb910fb6f6a56faf43bf043d5fa76ee71080c4435d1"
+        },
+        {
+          "start": 12000,
+          "end": 24000,
+          "sha256": "52b2e7fc6e4c27e047e768da2352f9bbbb2e211fedd61f1e0aa8d1b63b4baa7b"
+        },
+        {
+          "start": 24000,
+          "end": 36000,
+          "sha256": "cbf8fb30378ab516a2fb3cdee8908ad14d75ceb186b8fbea53ae7e4b0b962815"
+        },
+        {
+          "start": 36000,
+          "end": 48000,
+          "sha256": "d185e362598835ace5bcb2abc441c73e9ce5778278c4849ce2726be888e32f4f"
+        },
+        {
+          "start": 48000,
+          "end": 60000,
+          "sha256": "b246f3e4e8ea66f8924bf63d5ed0d60c49de8f0e0689692257cc88dfe0fbf667"
+        },
+        {
+          "start": 60000,
+          "end": 72000,
+          "sha256": "44bd584019bd96d76e406bac1c02a3b539ad80bd8c87b1b0ffdadb3b3411a5a4"
+        },
+        {
+          "start": 72000,
+          "end": 84000,
+          "sha256": "e1e34f03bf4419066a609aa0343b472d5093ca49775d1eb684f0340293077f11"
+        },
+        {
+          "start": 84000,
+          "end": 96000,
+          "sha256": "a7d656e17294c7d6f9754053704ace3f360a2ef1e077fb2353b100e62c4a96d8"
+        },
+        {
+          "start": 96000,
+          "end": 108000,
+          "sha256": "d1cf1b0002760c77d2177ccd38f4fac4094ca9ccad2f99cbff6f46c7be1d546e"
+        },
+        {
+          "start": 108000,
+          "end": 120000,
+          "sha256": "d6050ad09c654a85f378b97caf9c5002e44a15854f8d484395366d4718f2b73f"
+        },
+        {
+          "start": 120000,
+          "end": 132000,
+          "sha256": "0c73f54cd5d2262ea65f2d7046a12fa86cde487181d2bbe29f1d605c45eddff0"
+        },
+        {
+          "start": 132000,
+          "end": 144000,
+          "sha256": "6cc25e835b463c5ce625c8885aa0f0021ff5145fd0c89339db538ff0651b86cc"
+        },
+        {
+          "start": 144000,
+          "end": 156000,
+          "sha256": "ac78c53b2550c5f63869a95239c9766c2de9dc45d152cab406eee9e4556740f7"
+        },
+        {
+          "start": 156000,
+          "end": 160477,
+          "sha256": "2686c377f13a2a9f8402726e485892da076b9decb26c5b7ef0acfba6728d143c"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +98,41 @@ window.IDEA_TELARANA_F42_REVIEW = {
       "source": "https://www.youtube.com/watch?v=ANZlHZ3SjKk",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · La Decápolis en el marco romano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.diva-portal.org/smash/get/diva2%3A1615400/FULLTEXT01.pdf#page=159",
+          "status": "verificacion-externa",
+          "text": "El episodio presenta la Decápolis como un espacio ajeno a la jurisdicción de Roma. Sus ciudades tuvieron autonomía cívica bajo predominio romano y se vinculan a la provincia de Siria. El estatuto del conjunto de ciudades como unidad administrativa sigue discutido.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · La columna aramea de Cafarnaúm",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.posenlibrary.com/entry/aramaic-inscription-column-capernaum-central-galilee",
+          "status": "verificacion-externa",
+          "text": "La inscripción citada menciona a Ḥalfu, hijo de Zebida y nieto de Yohanan. El catálogo la fecha en los siglos IV o V. Su fecha y contenido impiden identificar al donante con la familia de los discípulos por parecido de nombres.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · Cronología de la peregrinación a Santiago",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://whc.unesco.org/en/list/669",
+          "status": "verificacion-externa",
+          "text": "Las rutas septentrionales de Santiago se vinculan al hallazgo tradicional de una tumba en el siglo IX. La UNESCO señala que el Camino Francés ganó preeminencia en el XI. Esa cronología antecede a la pérdida de los últimos enclaves cruzados en Tierra Santa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-tito-vivas",
@@ -81,6 +192,17 @@ window.IDEA_TELARANA_F42_REVIEW = {
           "audioVerified": false,
           "status": "contraste_bibliografico_externo_no_cita_audio",
           "text": "Una revisión médica identifica hipótesis alternativas sobre el mecanismo de muerte por crucifixión y límites para inferir la causa exacta en una persona del siglo I."
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · La tradición de bautismo en Al-Maghtas",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://whc.unesco.org/en/list/1446",
+          "status": "verificacion-externa",
+          "text": "La UNESCO sitúa el yacimiento de Al-Maghtas en la ribera oriental del Jordán y describe la tradición que asocia el lugar al bautismo de Jesús. Los restos de iglesias, piscinas y otras instalaciones atestiguan la conmemoración desde la época bizantina.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -185,7 +307,19 @@ window.IDEA_TELARANA_F42_REVIEW = {
       "source": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-jesus/sources-and-methods/8352D5DBDB2FD77E23DF011F1D10ECC4",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · El término griego de Lucas 2,7",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1017/S0028688509990282",
+          "status": "verificacion-externa",
+          "text": "El original de Lucas 2,7 emplea katáluma. Stephen C. Carlson documenta traducciones desde «posada» hasta «cuarto de huéspedes» y defiende el sentido general de alojamiento. El análisis del vocabulario aclara el relato sin resolver dónde nació Jesús.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f42-sepulcro",
@@ -285,6 +419,28 @@ window.IDEA_TELARANA_F42_REVIEW = {
           "text": "En la entrevista se relaciona el Grial con relatos medievales y se discuten posibles identificaciones; la narración debe distinguirse de la prueba de autenticidad de una pieza concreta. Localización orientativa en el texto privado: carácter 91550, buscar «Grial». La voz y la literalidad requieren cotejo de audio.",
           "transcriptCharOffset": 91550,
           "transcriptSearch": "Grial"
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · Del Grial literario al cáliz cristiano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://cdn.essentiels.bnf.fr/uploads/media/attachment/20221123152517000000_fiche_1.pdf#page=4",
+          "status": "verificacion-externa",
+          "text": "En el relato de Chrétien de Troyes el Grial aparece como un objeto llevado en procesión. La Bibliothèque nationale de France atribuye a Robert de Boron la elaboración cristiana que lo vincula con el cáliz. Esta tradición literaria tiene una historia separada de la procedencia arqueológica de las reliquias.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · La tumba atribuida a Arturo en Glastonbury",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://archive.reading.ac.uk/news-events/2015/November/pr656144.html",
+          "status": "verificacion-externa",
+          "text": "La revisión arqueológica dirigida por Roberta Gilchrist identificó en el punto atribuido a la tumba de Arturo una fosa con materiales de los siglos XI a XV. Los hallazgos documentan el lugar medieval y dejan sin verificar su identificación con Arturo y Ginebra.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -307,6 +463,17 @@ window.IDEA_TELARANA_F42_REVIEW = {
           "text": "La transcripción recoge la interpretación de que Pablo tuvo un papel decisivo en la formación del cristianismo; afirmar que una sola persona lo inventó es una interpretación debatible. Localización orientativa en el texto privado: carácter 115376, buscar «Pablo de Tarso». La voz y la literalidad requieren cotejo de audio.",
           "transcriptCharOffset": 115376,
           "transcriptSearch": "Pablo de Tarso"
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · Pablo de Tarso y las primeras comunidades",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1093/oso/9780198264606.003.0001",
+          "status": "verificacion-externa",
+          "text": "Las cartas auténticas de Pablo constituyen la primera documentación directa conservada de comunidades cristianas. La síntesis de J. A. Ziesler distingue esa prioridad documental de la existencia anterior del movimiento en Palestina y del papel de Pablo en su expansión.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -349,6 +516,17 @@ window.IDEA_TELARANA_F42_REVIEW = {
           "timeSec": null,
           "status": "contraste_documental",
           "text": "El manual de Cambridge explica que el pasaje de Antigüedades 18.63–64 presenta problemas de transmisión y posible intervención de copistas cristianos."
+        },
+        {
+          "episodeId": "idealab-f42-jesus-arqueologia",
+          "title": "F42 · Honi en el relato de Flavio Josefo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.attalus.org/translate/aj_14a.html",
+          "status": "verificacion-externa",
+          "text": "En Antigüedades judías 14.22–24, Josefo cuenta la muerte de Onías, identificado con Honi, durante el conflicto entre Hircano y Aristóbulo. El relato vincula el episodio a su negativa a maldecir a un bando y no lo describe como una condena formal por herejía.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
