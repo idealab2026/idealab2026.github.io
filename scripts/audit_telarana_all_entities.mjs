@@ -98,7 +98,14 @@ for(const [id,item] of Object.entries(media)){
   /^\.\/entity-media\/usaid-oig-[0-9a-z-]+\.webp$/.test(item.image);
  const gao=credit.origin==="https://files.gao.gov"&&/^\/reports\/GAO-[0-9-]+\/index\.html$/.test(credit.pathname)&&
   /^\.\/entity-media\/gao-[a-z0-9-]+\.webp$/.test(item.image);
- const federal=(whiteHouse||usaid||gao)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const govStatute=credit.pathname.match(/^\/content\/pkg\/STATUTE-([0-9]+)\/pdf\/STATUTE-\1-Pg([0-9]+)\.pdf$/);
+ const govRegister=credit.pathname.match(/^\/content\/pkg\/FR-([0-9]{4}-[0-9]{2}-[0-9]{2})\/pdf\/FR-\1\.pdf$/);
+ const govPresidential=credit.pathname.match(/^\/content\/pkg\/DCPD-([0-9]+)\/pdf\/DCPD-\1\.pdf$/);
+ const govFile=govStatute?`statut-${govStatute[1]}-p${govStatute[2]}`:
+  govRegister?`fr-${govRegister[1]}`:govPresidential?`dcpd-${govPresidential[1]}`:"";
+ const govinfo=credit.origin==="https://www.govinfo.gov"&&govFile&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
+  item.image===`./entity-media/govinfo-${govFile}.webp`;
+ const federal=(whiteHouse||usaid||gao||govinfo)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
   Boolean(item.author?.trim()&&item.caption?.trim());
@@ -113,7 +120,9 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/archivo-witch-cake-upham-1867.webp";
  const treaty=credit.origin==="https://liberatedafricans.org"&&credit.pathname==="/databases/source_details_AL.php"&&
   credit.searchParams.get("ObjectID")==="23"&&item.image==="./entity-media/archivo-tratado-hispanobritanico-1817.webp";
- const historical=(historicalPlate||lucian||misson||upham||treaty)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const lausanne=credit.origin==="https://treaties.un.org"&&credit.pathname==="/doc/publication/unts/lon/volume%2028/v28.pdf"&&
+  credit.hash==="#page=12"&&item.image==="./entity-media/archivo-lausana-1924.webp";
+ const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  assert(commons||museum||openCollection||boe||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
