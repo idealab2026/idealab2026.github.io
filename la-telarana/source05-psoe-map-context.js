@@ -6570,7 +6570,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "name": "Comunicación policial sobre ampliación de investigación de Belate",
       "kind": "Documento",
       "subtitle": "27/07/2026 · Europa Press",
-      "note": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito.",
+      "note": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito. La comunicación no establece el resultado judicial del examen anunciado.",
       "source": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html",
       "photo": "",
       "topic3d": "politica",
@@ -6581,7 +6581,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://www.europapress.es/nacional/noticia-guardia-civil-informa-juez-caso-koldo-ampliara-investigacion-obras-belate-20260727190459.html",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito."
+          "text": "Europa Press refiere oficio policial que anuncia ampliar el examen de la licitación; oficio no consultado. No acredita delito. La comunicación no establece el resultado judicial del examen anunciado."
         }
       ]
     },
@@ -6806,7 +6806,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "name": "Dimisión de presidente y consejero delegado de Plus Ultra",
       "kind": "Documento",
       "subtitle": "15/07/2026 · comunicado referido el 25/07",
-      "note": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad.",
+      "note": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad. La información periodística no sustituye al expediente judicial ni acredita la situación procesal posterior.",
       "source": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
       "photo": "",
       "topic3d": "politica",
@@ -6817,7 +6817,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://amp.rtve.es/noticias/20260725/dimiten-presidente-consejero-delegado-plus-ultra/17168839.shtml",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad."
+          "text": "RTVE informa de la dimisión de Julio Martínez Sola y Roberto Roselli, ambos investigados. Dimisión no implica culpabilidad. La información periodística no sustituye al expediente judicial ni acredita la situación procesal posterior."
         }
       ]
     },
@@ -7074,7 +7074,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "name": "Ampliación de capital de Villafuel",
       "kind": "Documento",
       "subtitle": "01/03/2021 · BORME 97610",
-      "note": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude.",
+      "note": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude. Se trata de un asiento mercantil, sin conclusión sobre eventuales conductas penales.",
       "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es",
       "photo": "",
       "topic3d": "politica",
@@ -7085,7 +7085,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2021-40-28&lang=es",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude."
+          "text": "Asiento de 22/02/2021: ampliación por 580.000 euros hasta 595.000. Capital inscrito no acredita procedencia de fondos ni importe de fraude. Se trata de un asiento mercantil, sin conclusión sobre eventuales conductas penales."
         }
       ]
     },
@@ -7094,7 +7094,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "name": "Cambio de administrador de Villafuel",
       "kind": "Documento",
       "subtitle": "21/01/2025 · BORME 28376",
-      "note": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal.",
+      "note": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal. La inscripción acredita el cambio societario, no los hechos investigados ni su resultado.",
       "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
       "photo": "",
       "topic3d": "politica",
@@ -7105,7 +7105,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2025-13-28",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal."
+          "text": "Asiento de 14/01/2025: cese de Pedro Antonio Marín Alba y nombramiento de María Luisa Rivas Ruiz-Capillas. No determina responsabilidad penal. La inscripción acredita el cambio societario, no los hechos investigados ni su resultado."
         }
       ]
     },
@@ -7154,7 +7154,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "name": "Orden de búsqueda y detención referida en mayo de 2025",
       "kind": "Documento",
       "subtitle": "15/05/2025 · Heraldo",
-      "note": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual.",
+      "note": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual. La información periodística no equivale a una condena ni confirma actuaciones posteriores.",
       "source": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html",
       "photo": "",
       "topic3d": "politica",
@@ -7165,7 +7165,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/05/15/testaferro-aldama-hidrocarburos-fraude-iva-jaime-salmeron-villafuel-1823369.html",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual."
+          "text": "Heraldo informa de orden de búsqueda y detención en la investigación. No se ha leído el auto ni comprobado su vigencia actual. La información periodística no equivale a una condena ni confirma actuaciones posteriores."
         }
       ]
     },
@@ -7675,7 +7675,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "kind": "Documento contable",
       "subtitle": "30/06/2026 · notas 13 y 19",
       "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24",
-      "note": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva.",
+      "note": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva. Son cifras del corte contable y no un cálculo de recuperación final para los acreedores.",
       "photo": "",
       "topic3d": "politica",
       "podcastNotes": [
@@ -7685,7 +7685,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://www.cnmv.es/webservices/verdocumento/ver?e=3z38wbGlIuB4uiuKwku62J6Mz4UPsr1%2BCCBadl3UZx%2F1xVx9TYwe6nqlQTLZolJy#page=24",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva."
+          "text": "Saldo contable 147,615 M€: principal 138,464 e intereses devengados 9,151. Al 31/12/2025 total 142,956 M€. No equivale a pérdida pública definitiva. Son cifras del corte contable y no un cálculo de recuperación final para los acreedores."
         }
       ]
     },
@@ -7755,7 +7755,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "kind": "Actuación regulatoria",
       "subtitle": "06/11/2026 · CNMV registro 3412",
       "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
-      "note": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "note": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación. El registro regulatorio recoge el acuerdo del 6 de noviembre de 2026 y no determina responsabilidad penal.",
       "photo": "",
       "topic3d": "politica",
       "podcastNotes": [
@@ -7765,7 +7765,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación."
+          "text": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación. El registro regulatorio recoge el acuerdo del 6 de noviembre de 2026 y no determina responsabilidad penal."
         }
       ]
     },
@@ -7795,7 +7795,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "kind": "Comunicación periodística",
       "subtitle": "04/12/2026 · fuentes sindicales",
       "source": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
-      "note": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte.",
+      "note": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte. El hecho se refiere a la previsión comunicada en esa fecha, no a una declaración judicial posterior.",
       "photo": "",
       "topic3d": "politica",
       "podcastNotes": [
@@ -7805,7 +7805,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
           "source": "https://cincodias.elpais.com/companias/2026-12-04/plus-ultra-aplaza-su-entrada-en-concurso-mientras-los-sindicatos-le-exigen-que-reinicie-el-ajuste-de-empleo.html",
           "timeSec": null,
           "status": "verificacion-externa",
-          "text": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte."
+          "text": "Cinco Días y Europa Press refieren aplazamiento de la solicitud prevista para hoy. No consta declaración judicial de concurso a la fecha de corte. El hecho se refiere a la previsión comunicada en esa fecha, no a una declaración judicial posterior."
         }
       ]
     }
@@ -11321,7 +11321,7 @@ window.IDEA_TELARANA_SOURCE05_EDITORIAL = {
       "b": "f05-tr-liquidacion-2026",
       "type": "Actuación regulatoria posterior",
       "confidence": "documentado",
-      "note": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "note": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación. La exclusión no establece responsabilidad penal ni cuantifica pérdida para los acreedores.",
       "source": "https://www.cnmv.es/portal/informacion-privilegiada/resultado-ip?nif=A-48011555",
       "episodeId": "web-psoe-map-2026-source05",
       "claimStatus": "contexto_documental",
