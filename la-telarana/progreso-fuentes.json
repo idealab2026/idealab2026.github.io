@@ -284,7 +284,178 @@
         "documentaryClaimsVerifiedIndependently": false,
         "date": "2026-11-10",
         "notes": "Capa de fichas personales completada: 36 declaraciones con tema, declarante, condición probatoria y texto atribuido. 36 anclas literales confirmadas en documento ASR institucional. 0 fichas antiguas aún sin ancla guardada. Identificaciones fonéticas inciertas señaladas. Sin cotejo de audio/minutos ni validación externa de acusaciones."
-      }
+      },
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+        "unit": "caption_segments",
+        "totalUnits": 3578,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 360,
+            "sha256": "8f12895ea23490c004538952b1625cce0eb3a514bc891b9e0a559c15cd0ae667",
+            "startSec": 0,
+            "endSec": 676,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan la presentación del invitado y sus tesis sobre China y Estados Unidos. Los interlocutores pasan al expediente y distinguen parcialmente material publicado, rumores e interpretaciones sobre el motivo de la divulgación. Los recuentos se contrastan atendiendo a fecha, unidad y organismo."
+          },
+          {
+            "start": 360,
+            "end": 720,
+            "sha256": "dc9970c53523dbae94fc6241375e3beaad42179c9c99ff03aadc9027520f3f70",
+            "startSec": 674,
+            "endSec": 1365,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan las explicaciones sobre elecciones de mitad de mandato, bloques de poder y la participación parlamentaria en el proceso de publicación. La entrevista formula imputaciones de pertenencia a servicios y redes sin acreditarlas. Las alegaciones y nombres de terceros quedan fuera de las notas."
+          },
+          {
+            "start": 720,
+            "end": 1080,
+            "sha256": "794e81c9bf512a8215b70e087e36e1abd35e44772045de9c7ad6dd085e54eea6",
+            "startSec": 1363,
+            "endSec": 2076,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo desarrolla hipótesis sobre el alcance del expediente, relaciones empresariales y respuesta de los medios. Se diferencian comunicaciones y menciones de prueba de conducta, y opiniones de hechos verificables. El texto automático contiene variantes fonéticas que no se convierten en identificaciones nuevas."
+          },
+          {
+            "start": 1080,
+            "end": 1440,
+            "sha256": "8bade7782aac5cb3aaa74024cc8dfbc476e4e989c6b545f1695e02fe4a149f2b",
+            "startSec": 2075,
+            "endSec": 2763,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "La discusión cambia a política exterior de Estados Unidos, Israel e Irán, y plantea hipótesis sobre conflictos, negociaciones e intenciones de dirigentes. Se separan hechos fechables, opiniones, pronósticos y afirmaciones de terceros. Los detalles operativos e imputaciones graves no se reproducen."
+          },
+          {
+            "start": 1440,
+            "end": 1800,
+            "sha256": "daa486a2b69f287032b242ecf26b36626cc9f914c58607131edb16d858a6cde8",
+            "startSec": 2762,
+            "endSec": 3429,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan las interpretaciones sobre negociaciones con Irán, mercados de hidrocarburos y los efectos hipotéticos de sanciones y rutas comerciales. El final identifica la referencia a la expiración del tratado bilateral de reducción de armas estratégicas, separada de pronósticos sobre seguridad."
+          },
+          {
+            "start": 1800,
+            "end": 2160,
+            "sha256": "fe55eade77634a7692964a2ece1a2bae24a544331078c528cfe5eeb058a18d8d",
+            "startSec": 3427,
+            "endSec": 4123,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El bloque vuelve a la política española, Marruecos y las posiciones en Davos. Se distinguen intervenciones y anuncios públicos, la interpretación de mensajes privados y las atribuciones sobre un nuevo orden institucional. La reconstrucción de Gaza se trata como propuesta presentada y no como prueba de causalidades alegadas."
+          },
+          {
+            "start": 2160,
+            "end": 2520,
+            "sha256": "2beae9a5a2bbca8cffb04191a7189b9bf69981203d51412036a9bc0657c80cc2",
+            "startSec": 4121,
+            "endSec": 4787,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan las interpretaciones sobre comercio, deuda y negociaciones sobre Ucrania. El acuerdo de defensa de Groenlandia de 1951 se reconoce como referencia documental. Se separa su alcance jurídico de las afirmaciones sobre soberanía y de los comentarios sobre negociaciones posteriores."
+          },
+          {
+            "start": 2520,
+            "end": 2880,
+            "sha256": "099837aafde905e3700ff0c0b48b7f3f93c673dac9c873d03c1701575be043dd",
+            "startSec": 4785,
+            "endSec": 5470,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Los interlocutores interpretan correspondencia y vínculos tecnológicos, y pasan a debate sobre plataformas y anuncios de regulación en España. La existencia de mensajes, sociedades o contratos se distingue de las inferencias sobre coordinación, intención o responsabilidad. Se identifican problemas del audio automático sin asignar nombres nuevos."
+          },
+          {
+            "start": 2880,
+            "end": 3240,
+            "sha256": "2b16b827a72280c71680dde4f820c12e0228aedeaf3cde5cbd6d29b89ba68029",
+            "startSec": 5468,
+            "endSec": 6140,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan centros de datos, demanda eléctrica y opiniones sobre redes sociales. Se separan cifras y proyectos de escenarios, incluidas las hipótesis sobre racionamiento, regulación y mercados. La discusión vuelve a la tesis del programa sobre la relación entre élites industriales y tecnológicas."
+          },
+          {
+            "start": 3240,
+            "end": 3578,
+            "sha256": "4b65de823a238522d9194ea45561098ecaa9d75187edf694c4441334e0443285",
+            "startSec": 6138,
+            "endSec": 6769,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan afirmaciones sobre divisas digitales, derivados y Bitcoin, conservando el carácter atribuido de hipótesis de mercado y coordinación. Se identifica la despedida e invitación a consultar fuentes. El último segmento termina en 01:52:49."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 3578,
+        "reviewedRanges": [
+          [
+            0,
+            360
+          ],
+          [
+            360,
+            720
+          ],
+          [
+            720,
+            1080
+          ],
+          [
+            1080,
+            1440
+          ],
+          [
+            1440,
+            1800
+          ],
+          [
+            1800,
+            2160
+          ],
+          [
+            2160,
+            2520
+          ],
+          [
+            2520,
+            2880
+          ],
+          [
+            2880,
+            3240
+          ],
+          [
+            3240,
+            3578
+          ]
+        ],
+        "reviewedSegments": 3578,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 3578,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      },
+      "qualityNotes": "\n05/12/2026: lectura de los 3578 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral."
     },
     {
       "order": 21,
@@ -13061,7 +13232,7 @@
           "inReview": false,
           "imageAtGraphNode": "parcial",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 129774,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "structuredStatements": 36,
@@ -13092,8 +13263,8 @@
             "entities": 21,
             "relations": 20,
             "biographies": 36,
-            "statements": 36,
-            "independentChecks": 0,
+            "statements": 38,
+            "independentChecks": 2,
             "verifiedTimelineEvents": 3,
             "captionSegments": 3578,
             "expectedEntities": 11,
@@ -13109,7 +13280,7 @@
             "cronologia": 3.8,
             "qa": 5
           },
-          "nextAction": "Mantenimiento: cotejo de audio y comprobación de fuentes primarias Auditoría 27-11-2026: primeras secciones leídas; anclas históricas localizadas en subtítulos. No equivalen a revisión integral ni verificación de las afirmaciones.",
+          "nextAction": "Texto de Drive completo, 3578/3578 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
           "timedTextAudit": {
             "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
             "totalSegments": 3578,
@@ -13638,7 +13809,177 @@
             ],
             "method": "coincidencia_literal_normalizada_en_subtitulos_no_cotejados; no valida el significado completo de la declaracion ni identidad de voz",
             "date": "2026-11-27"
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 3578,
+            "reviewedRanges": [
+              [
+                0,
+                360
+              ],
+              [
+                360,
+                720
+              ],
+              [
+                720,
+                1080
+              ],
+              [
+                1080,
+                1440
+              ],
+              [
+                1440,
+                1800
+              ],
+              [
+                1800,
+                2160
+              ],
+              [
+                2160,
+                2520
+              ],
+              [
+                2520,
+                2880
+              ],
+              [
+                2880,
+                3240
+              ],
+              [
+                3240,
+                3578
+              ]
+            ],
+            "reviewedSegments": 3578,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 3578,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
           }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+          "unit": "caption_segments",
+          "totalUnits": 3578,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 360,
+              "sha256": "8f12895ea23490c004538952b1625cce0eb3a514bc891b9e0a559c15cd0ae667",
+              "startSec": 0,
+              "endSec": 676,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan la presentación del invitado y sus tesis sobre China y Estados Unidos. Los interlocutores pasan al expediente y distinguen parcialmente material publicado, rumores e interpretaciones sobre el motivo de la divulgación. Los recuentos se contrastan atendiendo a fecha, unidad y organismo."
+            },
+            {
+              "start": 360,
+              "end": 720,
+              "sha256": "dc9970c53523dbae94fc6241375e3beaad42179c9c99ff03aadc9027520f3f70",
+              "startSec": 674,
+              "endSec": 1365,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan las explicaciones sobre elecciones de mitad de mandato, bloques de poder y la participación parlamentaria en el proceso de publicación. La entrevista formula imputaciones de pertenencia a servicios y redes sin acreditarlas. Las alegaciones y nombres de terceros quedan fuera de las notas."
+            },
+            {
+              "start": 720,
+              "end": 1080,
+              "sha256": "794e81c9bf512a8215b70e087e36e1abd35e44772045de9c7ad6dd085e54eea6",
+              "startSec": 1363,
+              "endSec": 2076,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo desarrolla hipótesis sobre el alcance del expediente, relaciones empresariales y respuesta de los medios. Se diferencian comunicaciones y menciones de prueba de conducta, y opiniones de hechos verificables. El texto automático contiene variantes fonéticas que no se convierten en identificaciones nuevas."
+            },
+            {
+              "start": 1080,
+              "end": 1440,
+              "sha256": "8bade7782aac5cb3aaa74024cc8dfbc476e4e989c6b545f1695e02fe4a149f2b",
+              "startSec": 2075,
+              "endSec": 2763,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "La discusión cambia a política exterior de Estados Unidos, Israel e Irán, y plantea hipótesis sobre conflictos, negociaciones e intenciones de dirigentes. Se separan hechos fechables, opiniones, pronósticos y afirmaciones de terceros. Los detalles operativos e imputaciones graves no se reproducen."
+            },
+            {
+              "start": 1440,
+              "end": 1800,
+              "sha256": "daa486a2b69f287032b242ecf26b36626cc9f914c58607131edb16d858a6cde8",
+              "startSec": 2762,
+              "endSec": 3429,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan las interpretaciones sobre negociaciones con Irán, mercados de hidrocarburos y los efectos hipotéticos de sanciones y rutas comerciales. El final identifica la referencia a la expiración del tratado bilateral de reducción de armas estratégicas, separada de pronósticos sobre seguridad."
+            },
+            {
+              "start": 1800,
+              "end": 2160,
+              "sha256": "fe55eade77634a7692964a2ece1a2bae24a544331078c528cfe5eeb058a18d8d",
+              "startSec": 3427,
+              "endSec": 4123,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El bloque vuelve a la política española, Marruecos y las posiciones en Davos. Se distinguen intervenciones y anuncios públicos, la interpretación de mensajes privados y las atribuciones sobre un nuevo orden institucional. La reconstrucción de Gaza se trata como propuesta presentada y no como prueba de causalidades alegadas."
+            },
+            {
+              "start": 2160,
+              "end": 2520,
+              "sha256": "2beae9a5a2bbca8cffb04191a7189b9bf69981203d51412036a9bc0657c80cc2",
+              "startSec": 4121,
+              "endSec": 4787,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan las interpretaciones sobre comercio, deuda y negociaciones sobre Ucrania. El acuerdo de defensa de Groenlandia de 1951 se reconoce como referencia documental. Se separa su alcance jurídico de las afirmaciones sobre soberanía y de los comentarios sobre negociaciones posteriores."
+            },
+            {
+              "start": 2520,
+              "end": 2880,
+              "sha256": "099837aafde905e3700ff0c0b48b7f3f93c673dac9c873d03c1701575be043dd",
+              "startSec": 4785,
+              "endSec": 5470,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Los interlocutores interpretan correspondencia y vínculos tecnológicos, y pasan a debate sobre plataformas y anuncios de regulación en España. La existencia de mensajes, sociedades o contratos se distingue de las inferencias sobre coordinación, intención o responsabilidad. Se identifican problemas del audio automático sin asignar nombres nuevos."
+            },
+            {
+              "start": 2880,
+              "end": 3240,
+              "sha256": "2b16b827a72280c71680dde4f820c12e0228aedeaf3cde5cbd6d29b89ba68029",
+              "startSec": 5468,
+              "endSec": 6140,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan centros de datos, demanda eléctrica y opiniones sobre redes sociales. Se separan cifras y proyectos de escenarios, incluidas las hipótesis sobre racionamiento, regulación y mercados. La discusión vuelve a la tesis del programa sobre la relación entre élites industriales y tecnológicas."
+            },
+            {
+              "start": 3240,
+              "end": 3578,
+              "sha256": "4b65de823a238522d9194ea45561098ecaa9d75187edf694c4441334e0443285",
+              "startSec": 6138,
+              "endSec": 6769,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan afirmaciones sobre divisas digitales, derivados y Bitcoin, conservando el carácter atribuido de hipótesis de mercado y coordinación. Se identifica la despedida e invitación a consultar fuentes. El último segmento termina en 01:52:49."
+            }
+          ]
         }
       },
       {

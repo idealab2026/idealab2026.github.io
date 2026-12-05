@@ -5,7 +5,7 @@ window.IDEA_TELARANA_SOURCE18_EDITORIAL = {
     "title": "EPSTEIN, EEUU, Israel y élites occidentales | Lorenzo Ramírez",
     "url": "https://www.youtube.com/watch?v=MljyjDGTxkk",
     "publishedAt": "2026-02-08",
-    "reviewStage": "revision_documental_con_minutajes_y_contrastes_independientes_20261112",
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "transcriptAvailable": true,
     "sourceOrder": 18,
     "methodologicalNote": "Revisión incremental de subtítulos con minutajes automáticos, sin cotejo directo del audio. Separar declaraciones del programa, documentación histórica independiente, hipótesis y alegaciones. No deducir vínculos de poder de meras menciones. Se han añadido precisiones con fuentes oficiales sobre euro digital y Lagarde cuando procede.",
@@ -16,7 +16,122 @@ window.IDEA_TELARANA_SOURCE18_EDITORIAL = {
     "transcriptTimestampedSegments": 3578,
     "transcriptLastTimestamp": "01:52:49",
     "timecodeAccuracy": "subtitle_segment_start_not_audio_verified",
-    "timecodedSource": "IDEA LAB institutional Drive / 01_TRANSCRIPCIONES_CON_MARCAS_DE_TIEMPO_SIN_COTEJO_AUDIO"
+    "timecodedSource": "IDEA LAB institutional Drive / 01_TRANSCRIPCIONES_CON_MARCAS_DE_TIEMPO_SIN_COTEJO_AUDIO",
+    "canonicalDriveReview": {
+      "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+      "unit": "caption_segments",
+      "totalUnits": 3578,
+      "batches": [
+        {
+          "start": 0,
+          "end": 360,
+          "sha256": "8f12895ea23490c004538952b1625cce0eb3a514bc891b9e0a559c15cd0ae667"
+        },
+        {
+          "start": 360,
+          "end": 720,
+          "sha256": "dc9970c53523dbae94fc6241375e3beaad42179c9c99ff03aadc9027520f3f70"
+        },
+        {
+          "start": 720,
+          "end": 1080,
+          "sha256": "794e81c9bf512a8215b70e087e36e1abd35e44772045de9c7ad6dd085e54eea6"
+        },
+        {
+          "start": 1080,
+          "end": 1440,
+          "sha256": "8bade7782aac5cb3aaa74024cc8dfbc476e4e989c6b545f1695e02fe4a149f2b"
+        },
+        {
+          "start": 1440,
+          "end": 1800,
+          "sha256": "daa486a2b69f287032b242ecf26b36626cc9f914c58607131edb16d858a6cde8"
+        },
+        {
+          "start": 1800,
+          "end": 2160,
+          "sha256": "fe55eade77634a7692964a2ece1a2bae24a544331078c528cfe5eeb058a18d8d"
+        },
+        {
+          "start": 2160,
+          "end": 2520,
+          "sha256": "2beae9a5a2bbca8cffb04191a7189b9bf69981203d51412036a9bc0657c80cc2"
+        },
+        {
+          "start": 2520,
+          "end": 2880,
+          "sha256": "099837aafde905e3700ff0c0b48b7f3f93c673dac9c873d03c1701575be043dd"
+        },
+        {
+          "start": 2880,
+          "end": 3240,
+          "sha256": "2b16b827a72280c71680dde4f820c12e0228aedeaf3cde5cbd6d29b89ba68029"
+        },
+        {
+          "start": 3240,
+          "end": 3578,
+          "sha256": "4b65de823a238522d9194ea45561098ecaa9d75187edf694c4441334e0443285"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 3578,
+      "reviewedRanges": [
+        [
+          0,
+          360
+        ],
+        [
+          360,
+          720
+        ],
+        [
+          720,
+          1080
+        ],
+        [
+          1080,
+          1440
+        ],
+        [
+          1440,
+          1800
+        ],
+        [
+          1800,
+          2160
+        ],
+        [
+          2160,
+          2520
+        ],
+        [
+          2520,
+          2880
+        ],
+        [
+          2880,
+          3240
+        ],
+        [
+          3240,
+          3578
+        ]
+      ],
+      "reviewedSegments": 3578,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 3578,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -30,7 +145,30 @@ window.IDEA_TELARANA_SOURCE18_EDITORIAL = {
       "x": 5500,
       "y": 1800,
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f18-epstein-lorenzo",
+          "title": "F18 · Expiración del tratado New START",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/sg/en/content/sg/statements/2026-02-05/statement-the-secretary-general-the-occasion-of-the-expiration-of-the-treaty-measures-for-the-further-reduction-and-limitation-of-strategic-offensive-arms-%28new-start%29",
+          "status": "verificacion-externa",
+          "text": "Naciones Unidas fecha la expiración de New START el 5 de febrero de 2026. Era el tratado bilateral de Estados Unidos y Rusia para limitar y reducir armas estratégicas. En la entrevista, la situación de seguridad posterior se analiza como una valoración. Pasaje de los subtítulos en 00:56:46. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f18-epstein-lorenzo",
+          "title": "F18 · Soberanía en el acuerdo de defensa de Groenlandia de 1951",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%2094/v94.pdf#page=47",
+          "status": "verificacion-externa",
+          "text": "El artículo II del acuerdo de defensa de 1951 permite a Estados Unidos establecer u operar zonas de defensa acordadas por ambos Gobiernos. El texto preserva expresamente la soberanía del Reino de Dinamarca sobre esas zonas. Pasaje de los subtítulos en 01:15:23. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f18-gisbert",
