@@ -716,13 +716,13 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261110-search-centre-3"></script>
+<script src="./photo-catalog.js?v=20261205-entidades"></script>
 <script src="./person-biographies.js?v=20261117-f58-bios"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-11-12.js?v=20261110-revision1112-1"></script>
 <script src="./personas-fuentes-13.js?v=20261110-revision13-1"></script>
-<script src="./personas-fuentes-14.js?v=20261110-revision14-1"></script>
+<script src="./personas-fuentes-14.js?v=20261205-imagenes"></script>
 <script src="./personas-fuentes-16.js?v=20261110-revision16-1"></script>
 <script src="./personas-fuentes-17.js?v=20261110-revision17-1"></script>
 <script src="./personas-fuentes-19.js?v=20261110-revision19-1"></script>
@@ -1131,11 +1131,21 @@ function load(){
  showLoadAudit();
 }
 function safePhoto(s){return typeof s==="string"&&(/^(https?:\/\/)/i.test(s)||/^data:image\/(jpeg|png|webp);base64,/i.test(s))?s:""}
-function displayPhoto(n){return safePhoto(n&&n.photo)||photoLookup.get(n&&n.id)||""}
-function wikipediaPhotoPage(n){return photoPages.get(n&&n.id)||""}
+function entityImage(n){
+ var catalog=window.IDEA_TELARANA_ENTITY_MEDIA;
+ return catalog&&n&&Object.prototype.hasOwnProperty.call(catalog,n.id)?catalog[n.id]:null;
+}
+function displayPhoto(n){
+ var media=entityImage(n),url=media&&media.image;
+ if(isCommonsImage(url)||/^\.\/entity-media\/[a-z0-9-]+\.webp$/.test(url||""))return url;
+ return safePhoto(n&&n.photo)||photoLookup.get(n&&n.id)||"";
+}
 function isCommonsImage(url){
- try{var u=new URL(url);return u.protocol==="https:"&&u.hostname==="upload.wikimedia.org"&&u.pathname.indexOf("/wikipedia/commons/")===0}
- catch(e){return false}
+ try{
+  var u=new URL(url);
+  return u.protocol==="https:"&&["upload.wikimedia.org","thumb.wikimedia.org"].includes(u.hostname)&&
+   !u.username&&!u.password&&!u.port&&u.pathname.startsWith("/wikipedia/commons/");
+ }catch(e){return false}
 }
 async function hydrateWikipediaPhotos(){
  var titles=window.IDEA_TELARANA_WIKIPEDIA_PORTRAITS;
@@ -1153,7 +1163,7 @@ async function hydrateWikipediaPhotos(){
   todo[item.lang].push({id:n.id,title:item.title});
  });
  async function getBatch(lang,batch){
-  var q=new URLSearchParams({action:"query",format:"json",origin:"*",redirects:"1",prop:"pageimages",piprop:"thumbnail",pithumbsize:"260",titles:batch.map(function(b){return b.title}).join("|")});
+  var q=new URLSearchParams({action:"query",format:"json",origin:"*",redirects:"1",prop:"pageimages",piprop:"thumbnail",pilicense:"free",pithumbsize:"260",titles:batch.map(function(b){return b.title}).join("|")});
   try{
    var res=await fetch("https://"+lang+".wikipedia.org/w/api.php?"+q.toString(),{credentials:"omit",mode:"cors"});
    if(!res.ok)throw Error("MediaWiki "+res.status);
@@ -1327,7 +1337,7 @@ function renderGraph(q){
  });
  refreshEdgeFocus();
 }
-function renderGallery(q){var gallery=$("gallery");gallery.replaceChildren();var list=shownData.nodes.filter(function(n){return !q||(n.name+" "+(n.note||"")).toLocaleLowerCase("es").includes(q)});list.forEach(function(n){var card=N("button",null,"gallery-card");var photo=displayPhoto(n);if(photo){var im=N("img");im.src=photo;im.alt="Retrato de "+n.name;im.loading="lazy";im.onerror=function(){im.remove();card.prepend(N("div",iconForEntity(n),"ph"))};card.append(im)}else card.append(N("div",iconForEntity(n),"ph"));card.append(N("strong",n.name));card.append(N("small",n.subtitle||n.kind||""));card.addEventListener("click",function(){selection={kind:"node",id:n.id};inspect();render()});gallery.append(card)})}
+function renderGallery(q){var gallery=$("gallery");gallery.replaceChildren();var list=shownData.nodes.filter(function(n){return !q||(n.name+" "+(n.note||"")).toLocaleLowerCase("es").includes(q)});list.forEach(function(n){var card=N("button",null,"gallery-card");var photo=displayPhoto(n);if(photo){var im=N("img");im.src=photo;im.alt=n.name;im.loading="lazy";im.onerror=function(){im.remove();card.prepend(N("div",iconForEntity(n),"ph"))};card.append(im)}else card.append(N("div",iconForEntity(n),"ph"));card.append(N("strong",n.name));card.append(N("small",n.subtitle||n.kind||""));card.addEventListener("click",function(){selection={kind:"node",id:n.id};inspect();render()});gallery.append(card)})}
 function youtubeTimeLabel(sec){
  sec=Math.max(0,Math.floor(Number(sec)||0));
  var hh=Math.floor(sec/3600),mm=Math.floor((sec%3600)/60),ss=sec%60;
@@ -1727,7 +1737,12 @@ function inspect(){$("inspector-drawer-close").hidden=!selection;syncInspectorDr
 var obj=selection.kind==="node"?getNode(selection.id):data.edges.find(function(x){return x.id===selection.id});if(!obj){selection=null;inspect();return;}
 if(selection.kind==="node"){var image=displayPhoto(obj);if(!image){var fallback=N("div",iconForEntity(obj),"icon-fallback portrait");fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));p.append(fallback)}if(image){var img=N("img",null,"portrait");img.src=image;img.alt=obj.name;
 img.onerror=function(){var replacement=N("div",iconForEntity(obj),"icon-fallback portrait");replacement.setAttribute("role","img");replacement.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));img.replaceWith(replacement)};
-p.append(img);var wikipediaPage=wikipediaPhotoPage(obj);if(wikipediaPage){var credit=N("a","Fotografía y licencia: Wikimedia Commons / Wikipedia", "photo-credit");credit.href=wikipediaPage;credit.target="_blank";credit.rel="noopener noreferrer";p.append(credit)}}p.append(N("h2",obj.name));p.append(N("span",obj.kind||"Entidad","badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{if(obj.archiveNote){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note){p.append(N("p",obj.note))}showPodcastNotes(p,obj.podcastNotes)}if(obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
+p.append(img);
+var media=entityImage(obj),legacyPage=photoPages.get(obj.id);
+if(media||legacyPage){
+ var credit=N("a",media?[media.caption||"Imagen",media.author,media.license,media.provider||"Wikimedia Commons"].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons", "photo-credit");
+ credit.href=media?media.source:legacyPage;credit.target="_blank";credit.rel="noopener noreferrer";p.append(credit);
+}}p.append(N("h2",obj.name));p.append(N("span",obj.kind||"Entidad","badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{if(obj.archiveNote){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note){p.append(N("p",obj.note))}showPodcastNotes(p,obj.podcastNotes)}if(obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
 else{p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
 // Solo lectura: no existen acciones de editar o eliminar.

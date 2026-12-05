@@ -267,10 +267,6 @@ const extra={
     },
     "Kenneth Williams": {
       "who": "Agente del FBI estadounidense asociado al memorando de Phoenix de julio de 2001 sobre alumnos de aviación y posibles conexiones extremistas.",
-      "portrait": {
-        "lang": "en",
-        "title": "Kenneth Williams"
-      },
       "sources": {
         "14": [
           {
