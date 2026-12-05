@@ -16020,6 +16020,118 @@
         ],
         "methodologicalLimits": "Contexto documental; no acredita el conjunto de alegaciones personales del entrevistado."
       }
+    },
+    {
+      "id": "study-twp253-aml-2010",
+      "y": 2010,
+      "t": "Ley 10/2010 de prevención del blanqueo de capitales",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "Establece obligaciones de prevención del blanqueo y financiación del terrorismo; la mera posesión de efectivo no constituye por sí misma delito. No permite determinar las causas concretas de restricciones bancarias del entrevistado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2010-04-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2010-04-28 · Norma",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-6737"
+        },
+        "relatedTelarana": [
+          "twp253-aml-2010"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-secretos-1968",
+      "y": 1968,
+      "t": "Ley 9/1968 sobre secretos oficiales",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La norma de 1968, modificada en 1978, regula materias clasificadas. Su existencia no acredita que el CNI carezca de fiscalización.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1968-04-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "1968-04-05 · Norma",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1968-444"
+        },
+        "relatedTelarana": [
+          "twp253-secretos-1968"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-casteleiro-2022",
+      "y": 2022,
+      "t": "Nombramiento de Esperanza Casteleiro como directora del CNI",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "Real Decreto 359/2022 acredita el nombramiento; no acredita alegaciones de parentesco, favoritismo o pertenencia a grupos informales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2022-05-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2022-05-10 · Acto administrativo",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-7653"
+        },
+        "relatedTelarana": [
+          "twp253-casteleiro-2022"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-doctrina-botin",
+      "y": 2007,
+      "t": "STS 1045/2007: doctrina Botín",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2007-12-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2007-12-17 · Resolución judicial reproducida",
+          "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-n-1045-2007-ts-sala-penal-sec-1-rec-315-2007-17-12-2007-4221891"
+        },
+        "relatedTelarana": [
+          "twp253-doctrina-botin"
+        ],
+        "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
+      }
     }
   ]
 }
