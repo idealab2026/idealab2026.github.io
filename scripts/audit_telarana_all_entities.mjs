@@ -11,7 +11,7 @@ const html=fs.readFileSync(base+"index.html","utf8");
 const refs=[...html.matchAll(/<script\s+src="\.\/([^"?]+\.js)(?:\?[^"]*)?"/g)].map(m=>m[1]);
 const ignored=new Set(["photo-catalog.js","person-biographies.js","layout-seed-v2.js","graph-3d.js"]);
 const ctx=vm.createContext({
- window:{},data:{nodes:[],edges:[]},demo:false,seedError:false,
+ window:{},data:{nodes:[],edges:[]},demo:false,seedError:false,URL,photoLookup:new Map(),
  document:{getElementById:()=>null},
  safePhoto:s=>typeof s==="string"&&/^https?:\/\//.test(s)?s:"",
  console
@@ -21,6 +21,7 @@ for(const name of refs.filter(x=>!ignored.has(x))){
  vm.runInContext(fs.readFileSync(path,"utf8"),ctx,{filename:path,timeout:7000});
 }
 vm.runInContext(fs.readFileSync(base+"person-biographies.js","utf8"),ctx,{timeout:5000});
+vm.runInContext(fs.readFileSync(base+"photo-catalog.js","utf8"),ctx,{timeout:5000});
 const inner=html.slice(html.lastIndexOf("<script>")+8,html.lastIndexOf("</script>"));
 const a=inner.indexOf("function sanitizePodcastNotes(value){"),b=inner.indexOf("function mergeStudy(v){",a);
 const c=inner.indexOf("var loadAudit=[]"),d=inner.indexOf("function safePhoto(",c);
@@ -32,6 +33,33 @@ const data=ctx.data,lib=ctx.window.IDEA_TELARANA_PERSON_SOURCE_REPORTS||{profile
 const normalize=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("es").replace(/[^a-z0-9]+/g," ").trim();
 const profileMap=new Map(Object.entries(lib.profiles||{}).map(([key,v])=>[normalize(key),v]));
 const idMap=new Map(data.nodes.map(n=>[n.id,n]));
+const photoEnd=inner.indexOf("async function hydrateWikipediaPhotos()",d);
+assert(photoEnd>d,"Falta el lector de imágenes de producción");
+vm.runInContext(inner.slice(d,photoEnd),ctx,{timeout:5000});
+const media=ctx.window.IDEA_TELARANA_ENTITY_MEDIA||{};
+const portraits=ctx.window.IDEA_TELARANA_WIKIPEDIA_PORTRAITS||{};
+const portraitTitles=new Set(Object.values(portraits).map(spec=>normalize(spec.title)));
+for(const [id,item] of Object.entries(media)){
+ const node=idMap.get(id);
+ assert(node,"La imagen apunta a una entidad inexistente: "+id);
+ assert(!["Persona anonimizada","Afirmación de entrevista","Alegación no verificada"].includes(node.kind), "Imagen improcedente en "+id);
+ assert.equal(ctx.displayPhoto(node),item.image,"El lector de producción rechaza la imagen de "+id);
+ const credit=new URL(item.source);
+ const commons=credit.origin==="https://commons.wikimedia.org"&&credit.pathname.startsWith("/wiki/File:");
+ const museum=credit.origin==="https://clevelandart.org"&&/^\/art\/[a-z0-9.]+$/.test(credit.pathname)&&item.image.startsWith("./");
+ assert(commons||museum,"Falta una ficha pública de procedencia y licencia");
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
+ if(item.image.startsWith("./")){
+  const bytes=fs.readFileSync(base+item.image);
+  assert(bytes.subarray(0,4).toString()==="RIFF"&&bytes.subarray(8,12).toString()==="WEBP","El recurso local no es un WebP");
+ }
+}
+assert(media["f39-piramide-romboidal"]?.source.includes("Giza"),"Falta la imagen de la pirámide romboidal");
+assert.equal(media["f39-piramide-romboidal"].image,media["f45-piramide-acodada"]?.image,"Los dos nombres de Dahshur deben compartir fotografía");
+assert(ctx.isCommonsImage("https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/example.png/500px-example.png"));
+assert(!ctx.isCommonsImage("https://thumb.wikimedia.org.example.com/wikipedia/commons/a.png"));
+
 function mention(e){
  const st=String(e.claimStatus||"").toLowerCase(),tp=String(e.type||"").toLowerCase();
  if(st.startsWith("mencion_")||/^menci[oó]n (de |en |a )/.test(tp)||/^citado (en|por) la fuente/.test(tp))return true;
@@ -81,7 +109,9 @@ const report=data.nodes.map(n=>{
  if((names.get(key)||[]).length>1)issues.push("nombre_duplicado");
  if(ownEdges.length&&ownEdges.length===mentions)issues.push("solo_enlaces_de_mencion");
  const priority=(sensitive.length?6:0)+(bad.length?4:0)+(sensitivePodcastNotes.length?5:0)+(vaguePodcastNotes.length?4:0)+(sensitiveNodeNote||sensitiveOneNoteArchive?3:0)+(genericNodeNote?2:0)+(!independent&&n.kind==="Persona"?3:0)+(!hasRealDescription&&n.kind==="Persona"?2:0)+(issues.includes("cargo_sensible_al_tiempo")?3:0);
- return {id:n.id,name:n.name,kind:n.kind,topic:n.topic3d||"",issues,priority,
+ const imageStatus=media[n.id]?"archivo_con_licencia":n.photo?"imagen_registrada":
+  portraits[n.id]||p?.portrait||(n.kind==="Persona"&&portraitTitles.has(key))?"wikipedia_pendiente_de_carga":"sin_imagen";
+ return {id:n.id,name:n.name,kind:n.kind,topic:n.topic3d||"",issues,priority,imageStatus,
   biography:{status:independent?"con_referencia":"sin_referencia_independiente",length:String(p?.who||curated?.text||n.subtitle||"").length},
   sourceClaims:entries.length,genericClaims:bad.length,allegationTerms:sensitive.length,
   podcastNotes:notes.length,genericPodcastNotes:vaguePodcastNotes.length,sensitivePodcastNotes:sensitivePodcastNotes.length,duplicatedPodcastNotes,baseNoteVague:genericNodeNote,baseNoteSensitive:sensitiveNodeNote,archiveSensitive:sensitiveOneNoteArchive,hasOneNoteArchive:archiveHasProvenance,edges:ownEdges.length,mentions,independentlyClassifiedEdges:reliableEdges,
@@ -97,6 +127,7 @@ const summary={
  scopeLimit:"Auditoría AUTOMÁTICA estructural. No comprueba la verdad material de cada afirmación ni la correspondencia con audio.",
  totalEntities:data.nodes.length,totalLinks:data.edges.length,mentionLinks:totalMentions,otherRelationships:data.edges.length-totalMentions,
  independentlyClassifiedEdges:data.edges.filter(e=>!mention(e)&&e.claimStatus==="hecho_verificado_independiente").length,
+ images:Object.fromEntries(["archivo_con_licencia","imagen_registrada","wikipedia_pendiente_de_carga","sin_imagen"].map(status=>[status,count("image",x=>x.imageStatus===status)])),
  byKind:types,profilesInEditorialLibrary:Object.keys(lib.profiles||{}).length,
  entitiesWithGenericClaims:count("vague",x=>x.genericClaims>0),
  genericClaimStatements:report.reduce((a,x)=>a+x.genericClaims,0),

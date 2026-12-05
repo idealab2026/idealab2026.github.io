@@ -57,8 +57,12 @@ const pn=d.edges.find(e=>e.id==="twp253-edge-nico-topic");
 assert(pn&&pn.confidence==="documentado"&&pn.type.includes("mencionada"),"Do not invent a personal relationship with Nicolas");
 for(const id of ["twp253-jordi-wild","twp253-pequeno-nicolas","twp253-jordi-pujol"]){
  assert(bs.curated[id]?.text.length>240 && bs.curated[id]?.source?.startsWith("https://"),"Missing biographical context "+id);
+}
+for(const id of ["twp253-jordi-wild","twp253-jordi-pujol"]){
  assert(imgs[id]?.lang==="es","Missing photo lookup identity "+id);
 }
+assert.equal(imgs["twp253-pequeno-nicolas"],undefined,
+ "La búsqueda por el apodo conduce a un título homónimo y no debe aportar una imagen");
 const row=progress.sourceCatalog.entries.find(s=>s.order===6);
 assert.equal(row.status,"en_revision");
 assert.equal(row.tracking.docTranscriptionCreated,true);
