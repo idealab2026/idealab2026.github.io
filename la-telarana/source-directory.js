@@ -7,7 +7,7 @@ function rowsFor(sources,search,type,sort){
  var query=norm(search),shown=(sources||[]).filter(function(s){
   if(!s||s.extra)return false;
   if(type&&type!=="todas"&&s.type!==type)return false;
-  return !query||norm(["F"+String(s.order).padStart(2,"0"),s.title,s.type,s.creator,(s.participants||[]).join(" ")].join(" ")).includes(query);
+  return !query||norm(["F"+String(s.order).padStart(2,"0"),s.title,s.type,s.creator,(s.participants||[]).join(" "),(s.entities||[]).join(" ")].join(" ")).includes(query);
  });
  return shown.slice().sort(function(a,b){
   if(sort==="percent-desc"||sort==="percent-asc"){
@@ -25,6 +25,35 @@ function el(tag,cls,value){
  if(value!==undefined&&value!==null)item.textContent=String(value);
  return item;
 }
+function renderEntities(source){
+ var cell=el("td","sources-entities"),names=source.entities||[];
+ if(!names.length){
+  cell.appendChild(el("span","sources-unknown","Sin entidades registradas"));
+  return cell;
+ }
+ var preview=el("ul","sources-entity-list"),limit=3;
+ names.slice(0,limit).forEach(function(name){preview.appendChild(el("li",null,name))});
+ cell.appendChild(preview);
+ if(names.length>limit){
+  var details=el("details","sources-entity-details");
+  var more=names.length-limit,sourceId="F"+String(source.order).padStart(2,"0");
+  var summary=el("summary");
+  function labelDisclosure(){
+   summary.textContent=details.open?"Ocultar lista":"Ver "+more+" más";
+   var action=details.open?"Ocultar entidades de ":"Ver "+more+" "+(more===1?"entidad más de ":"entidades más de ");
+   summary.setAttribute("aria-label",action+sourceId);
+  }
+  details.open=false;
+  labelDisclosure();
+  details.addEventListener("toggle",labelDisclosure);
+  var remaining=el("ul","sources-entity-list");
+  names.slice(limit).forEach(function(name){remaining.appendChild(el("li",null,name))});
+  details.appendChild(summary);
+  details.appendChild(remaining);
+  cell.appendChild(details);
+ }
+ return cell;
+}
 function mount(opts){
  var engine=opts.engine,details=opts.details,body=opts.body,search=opts.search,type=opts.type,
      sort=opts.sort,count=opts.count;
@@ -36,7 +65,7 @@ function mount(opts){
   count.textContent=visible.length+" de "+all.length+" entradas del catálogo · "+measured.length+" de "+unique.length+" fuentes únicas con cobertura medida · "+complete.length+" al 100 % · "+(unique.length-measured.length)+" sin medir";
   body.replaceChildren();
   if(!visible.length){var tr=el("tr"),td=el("td","sources-none","No hay fuentes que cumplan esos filtros.");
-   td.colSpan=7;tr.appendChild(td);body.appendChild(tr);return}
+   td.colSpan=8;tr.appendChild(td);body.appendChild(tr);return}
   visible.forEach(function(s){
    var tr=el("tr");
    if(s.duplicateOf)tr.className="sources-is-duplicate";
@@ -70,6 +99,7 @@ function mount(opts){
    tr.appendChild(el("td","sources-creator",s.creator||"Por identificar"));
    tr.appendChild(el("td","sources-participants",(s.participants||[]).length?s.participants.join(" · "):
     /podcast|entrevista/i.test(s.type||"")?"Intervinientes por verificar":"—"));
+   tr.appendChild(renderEntities(s));
    var linkCell=el("td");
    if(s.sourceUrl){
     var anchor=el("a","sources-open-link","Abrir ↗");

@@ -48,7 +48,7 @@ function createTracker(sourceCatalog){
    sourceUrl:/^https?:\/\//i.test(s.sourceUrl||"")?s.sourceUrl:null,
    type:String(s.type||"Tipo por determinar"),creator:s.creator||null,
    participants:Array.isArray(s.participants)?s.participants.filter(function(p){return typeof p==="string"&&p.trim()}):[]}});
- var membership=new Map(),labels=new Map(),sourceMeta=new Map();
+ var membership=new Map(),labels=new Map(),sourceMeta=new Map(),graphNodes=new Map();
  function section(key){
   if(!membership.has(key))membership.set(key,{nodes:new Set(),edges:new Set(),claims:new Set(),references:new Set()});
   return membership.get(key);
@@ -85,6 +85,7 @@ function createTracker(sourceCatalog){
   }
   var nodeById=new Map(afterNodes.map(function(n){return[n.id,n]})),
       nodeByName=new Map();
+  graphNodes=nodeById;
   afterNodes.forEach(function(n){if(!nodeByName.has(norm(n.name)))nodeByName.set(norm(n.name),n)});
   var beforeNodes=new Set(beforeNodeIds||[]),beforeEdges=new Set(beforeEdgeIds||[]);
   afterNodes.forEach(function(n){if(!beforeNodes.has(n.id))part.nodes.add(n.id)});
@@ -123,9 +124,17 @@ function createTracker(sourceCatalog){
    var progress=scoreProgress(s.progressV2,{nodes:canonical?canonical.nodes.size:0,edges:canonical?canonical.edges.size:0,claims:canonical?canonical.claims.size:0,references:canonical?canonical.references.size:0});
    var meta=sourceMeta.get(s.id)||{creator:null,participants:[]};
    var people=Array.from(new Set(s.participants.concat(meta.participants)));
+   var entities=new Set();
+   if(canonical)canonical.nodes.forEach(function(id){
+    var node=graphNodes.get(id);
+    if(!node||!node.name)return;
+    if(entityType(node)==="Fuente"&&sameOriginal(node.source,s.sourceUrl))return;
+    entities.add(node.name);
+   });
    return {id:s.id,order:s.order,title:s.title,duplicateOf:s.duplicateOf,nodes:count,edges:relations,
     available:count>0||relations>0,extra:false,percent:s.percent,progress:progress,editorialScore:progress?progress.score:s.percent,percentInherited:s.percentInherited,
-    sourceUrl:s.sourceUrl,type:s.type,creator:s.creator||meta.creator||null,participants:people};
+    sourceUrl:s.sourceUrl,type:s.type,creator:s.creator||meta.creator||null,participants:people,
+    entities:Array.from(entities).sort(function(a,b){return a.localeCompare(b,"es")})};
   });
   membership.forEach(function(p,id){
    if(id.startsWith("f")&&/^f\d+$/.test(id))return;
