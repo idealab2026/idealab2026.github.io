@@ -28,9 +28,18 @@ for(const s of specs){
    assert(edge.confidence==="hipotesis","Mención de entrevista contabilizada como relación causal acreditada");
  }
  const notes=obj.nodes.flatMap(n=>n.podcastNotes||[]);
- assert.equal(notes.length,s.notes,"Notas fuente F"+s.order+" perdidas");
- for(const n of notes){
-  assert(n.timeSec===null,"Nota sin tiempo se ha convertido en un minutaje ficticio");
+ assert(notes.every(n=>n.timeSec===null),"Nota sin tiempo se ha convertido en un minutaje ficticio");
+ const contrasts=s.order===39 ? notes.filter(n=>n.status==="verificacion-externa") : [];
+ const attributed=notes.filter(n=>!contrasts.includes(n));
+ assert.equal(attributed.length,s.notes,"Notas fuente F"+s.order+" perdidas");
+ if(s.order===39){
+  assert.equal(contrasts.length,9,"F39: faltan contrastes de la revisión de Drive");
+  for(const n of contrasts){
+   assert(n.audioVerified===false&&n.minuteVerified===false);
+   assert(new URL(n.source).protocol==="https:"&&n.source!==`https://www.youtube.com/watch?v=${s.video}`);
+  }
+ }
+ for(const n of attributed){
   assert(n.source===`https://www.youtube.com/watch?v=${s.video}`,"Nota sin enlace original");
   assert(/carácter aproximado \d+/.test(n.text),"No se conserva ancla por posición textual");
   assert(n.text.length>180,"Descripción breve o incompleta en "+n.title);
@@ -100,4 +109,4 @@ for(const id of ["f50-samuel-parris","f50-tituba","f50-arminio","f50-vlad-iii"])
 for(const id of ["study-f50-teutoburgo-varus-9","study-f50-oyer-terminer-salem-1692","study-f50-waterloo-1815"]) { const event=events.find(e=>e.id===id);assert(event&&event.investigation.sourceOrder===50&&event.investigation.status==="hecho_documentado","Falta hito "+id);assert(event.investigation.relatedTelarana.every(id=>f50.nodes.some(n=>n.id===id)),"Hito con IDs incorrectos "+id); }
 assert(html.includes("fuente-50-miguel-de-lys-revision.js?v=20261117-review5"));
 assert(/person-biographies\.js\?v=[^"\s]+/.test(html), "Las biografías deben cargarse con versión de caché no vacía");
-console.log("OK F39 F50: 138 fichas, 255 enlaces, 136 notas textuales sin minutajes y 13 hitos F50 documentados.");
+console.log("OK F39 F50: 138 fichas, 255 enlaces, 136 notas textuales y 9 contrastes sin minutajes, con 13 hitos F50 documentados.");
