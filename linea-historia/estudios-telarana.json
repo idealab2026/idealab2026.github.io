@@ -16132,6 +16132,118 @@
         ],
         "methodologicalLimits": "Contexto documental; no acredita las alegaciones personales del entrevistado."
       }
+    },
+    {
+      "id": "study-twp253-kitchen-declaracion-villarejo-2021",
+      "y": 2021,
+      "t": "Comparecencia de Villarejo sobre Kitchen (Congreso)",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El extracto indexado del Diario de Sesiones recoge su afirmación de contacto directo con Rajoy sobre Kitchen. Acredita la existencia del testimonio, no la realidad del contacto. No se pudo recuperar el texto completo del Diario en esta revisión.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-05-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2021-05-27 · Declaración parlamentaria",
+          "url": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "twp253-kitchen-declaracion-villarejo-2021"
+        ],
+        "methodologicalLimits": "Se documenta el acto, publicación o declaración; no se acreditan las imputaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-kitchen-declaracion-rajoy-2021",
+      "y": 2021,
+      "t": "Comparecencia de Rajoy sobre Kitchen (Congreso)",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "El extracto indexado del Diario de Sesiones recoge la negación de Rajoy de haber hablado o enviado mensajes a Villarejo. Contradice el testimonio de este; no resuelve por sí solo la discrepancia. Texto completo no recuperado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2021-12-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2021-12-13 · Declaración parlamentaria",
+          "url": "https://www.congreso.es/en/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-14-CI-27.CODI.%29&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "twp253-kitchen-declaracion-rajoy-2021"
+        ],
+        "methodologicalLimits": "Se documenta el acto, publicación o declaración; no se acreditan las imputaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-guertel-repatriacion-2022",
+      "y": 2022,
+      "t": "Inicio de la repatriación de 43 millones de euros de Gürtel",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "La memoria de la Fiscalía sitúa en esa fecha el inicio de la devolución de fondos de varios condenados en la pieza Época I, en ejecución de sentencia. No atribuir todo el importe a Bárcenas ni confundirlo con la orden de repatriación de 2021.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2022-02-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2022-02-14 · Memoria de la Fiscalía",
+          "url": "https://www.fiscal.es/memorias/memoria2022/FISCALIA_SITE/capitulo_II/cap_II_6_5.html"
+        },
+        "relatedTelarana": [
+          "twp253-guertel-repatriacion-2022"
+        ],
+        "methodologicalLimits": "Se documenta el acto, publicación o declaración; no se acreditan las imputaciones personales del entrevistado."
+      }
+    },
+    {
+      "id": "study-twp253-nicolas-absolucion-firme-2023",
+      "y": 2023,
+      "t": "Comunicación periodística de la firmeza de la absolución por la grabación al CNI",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 06 · contraste independiente",
+      "d": "Se informa de la firmeza de la absolución de Villarejo, Gemma Alcalá y Carlos Mier por falta de prueba suficiente sobre su intervención en la grabación y difusión. La fecha es la publicación de la noticia; la firmeza se declaró a finales de febrero. No acredita fabricación de pruebas ni vínculo laboral de Gómez Iglesias con el CNI.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-04-14",
+        "datePrecision": "día",
+        "status": "hecho_documentado_por_prensa",
+        "sourceOrder": 6,
+        "sourceType": "youtube",
+        "sourceTitle": "The Wild Project #253 ft Comisario Villarejo",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxvXXVrkRb4",
+        "confirmedBy": {
+          "label": "2023-04-14 · Resolución judicial referida por prensa",
+          "url": "https://www.eldiario.es/politica/justicia-declara-firme-absolucion-villarejo-caso-grabacion-cni_1_10112382.html"
+        },
+        "relatedTelarana": [
+          "twp253-nicolas-absolucion-firme-2023"
+        ],
+        "methodologicalLimits": "Se documenta el acto, publicación o declaración; no se acreditan las imputaciones personales del entrevistado."
+      }
     }
   ]
 }
