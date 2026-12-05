@@ -440,6 +440,9 @@ jobs:
           cp la-telarana/source-directory.js dist/la-telarana/source-directory.js
           cp la-telarana/rankings.js dist/la-telarana/rankings.js
           cp biblioteca-montecristo/app.js biblioteca-montecristo/central-infographics.js biblioteca-montecristo/central-metadata.js biblioteca-montecristo/styles.css biblioteca-montecristo/catalogo.json dist/biblioteca-montecristo/
+          biblioteca_app_version="$(sha256sum dist/biblioteca-montecristo/app.js | cut -c1-12)"
+          sed "s|src=\"[.]/app[.]js\"|src=\"./app.js?v=${biblioteca_app_version}\"|" \
+            biblioteca-montecristo/index.html > dist/biblioteca-montecristo/index.html
           cp -R biblioteca-montecristo/infografias dist/biblioteca-montecristo/
           test -f dist/biblioteca-montecristo/app.js
           test -f dist/biblioteca-montecristo/central-infographics.js
