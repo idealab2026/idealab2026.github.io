@@ -34,10 +34,10 @@ test('does not wait indefinitely when the central service stalls',async()=>{
   const fetcher = async url => url === './infografias/index.json' ? bytes(local) : new Promise(()=>{});
   assert.equal((await select(fetcher,webcrypto.subtle,10)).origin,'producer_fallback');
 });
-if (process.env.BIBLIOTECA_PUBLIC_PROBE === '1') test('selects the deployed central index against the producer file',async()=>{
-  const fs = require('node:fs');
-  const path = require('node:path');
-  const raw = fs.readFileSync(path.join(__dirname, '../biblioteca-montecristo/infografias/index.json'));
-  const actualFetch = async (url, options) => url === './infografias/index.json' ? bytes(raw) : fetch(url, options);
+if (process.env.BIBLIOTECA_PUBLIC_PROBE === '1') test('selects the deployed central index against the deployed producer', async () => {
+  const actualFetch = (url, options) => fetch(
+    url === './infografias/index.json' ? manifest.canonical_source : url,
+    options,
+  );
   assert.equal((await select(actualFetch, webcrypto.subtle, 15000)).origin, 'central_verified');
 });
