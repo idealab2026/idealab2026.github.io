@@ -4,11 +4,98 @@ window.IDEA_TELARANA_F52_REVIEW = {
     "sourceOrder": 52,
     "title": "F52 · Historia y vida en la Roma antigua",
     "url": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
-    "reviewStage": "primera_revision_documental_parcial_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo. Tramo 8 [72988,83870) leído con SHA-256 coincidente; 12 anclas textuales. Ocho contrastes temáticos con fuentes externas (Cambridge, Oxford, UNESCO, Wiley, Polibio, museo y cronología académica): Pirro, Cartago, primera guerra y paz, financiación naval, Amílcar/Asdrúbal, Sagunto, Empúries y cronología de Aníbal. Consulta de fichas/extractos, sin cotejo audiovisual ni prueba de cifras militares. Cuatro nuevos hitos específicos; no duplicar períodos generales ya existentes."
+    "methodologicalNote": "Conversación larga sin audio, turnos ni integridad cotejados. Se separan anécdotas de fuentes antiguas, condiciones sociales y hechos institucionales contrastados. Contraste externo 27-11-2026: Tácito, Suetonio y documentación del Parque Arqueológico del Coliseo; las fuentes antiguas son posteriores y no se presume independencia. No se atribuyen los contrastes al audio ni se altera la cobertura textual. 27-11-2026: revisión de extracción del tramo 7488–9610 (offsets UTF-16, intervalo semiabierto) del TXT identificado por hash; periodización de Roma, indicio epigráfico arcaico y ley de Vespasiano. La revisión de extracción no acredita todas las afirmaciones del tramo ni coteja audio. Contexto externo distinguido. Revisión de extracción 27-11-2026: intervalo UTF-16 [9610,19704), presentación del invitado y relato fundacional de Tarpeya, sabinas, Palatino, Tito Tacio y Quirino. Se cotejan extractos indexados de fuentes antiguas, bibliografía filológica y fichas arqueológicas; varias páginas no permitieron consulta íntegra. No se atribuye voz ni minutaje; no se da historicidad por demostrada. Revisión de extracción 27-11-2026: intervalo UTF-16 [19704,28932), poblamiento arcaico, Porsena, tradición épica, Sant’Omobono, obras hidráulicas y ejemplos literarios. Dos discrepancias del TXT registradas sin atribuir error al hablante. Contrastados extractos y fichas académicas; sin audio, sin inferir historicidad de episodios ni frecuencia de duelos. Revisión de extracción 27-11-2026: intervalo UTF-16 [28932,42091), monarquía tardía, elección regia, transición republicana, secesión y magistraturas. Contrastes epigráficos y literarios, tres discrepancias del TXT, hipótesis de conjura y demografía no acreditadas. Sin cotejo de audio. Los enlaces documentan atribuciones textuales, no historicidad de las leyendas. Tramo 5 [42091,50643) leído con SHA-256 coincidente; 13 anclas textuales y contrastes de Regilo/Cumas, conjura de Bruto, magistraturas, dictadura y representación censitaria. Reforma de 367 a. C. como contexto historiográfico, no cita literal. Sin audio cotejado ni atribución de voces. Tramo 6 [50643,61972) leído con SHA-256 coincidente; 14 anclas textuales. Siete contrastes temáticos: Veyes, cronología gala, versiones Livio/Polibio, rescate, culto de Juno, tratado de Porsena y nombre ritual. Consulta de extractos y fichas académicas, no todas las obras completas; sin audio. Dos hitos nuevos con fechas convencionales. Tramo 7 [61972,72988) leído con SHA-256 coincidente; 13 anclas textuales. Nueve contrastes temáticos: lectisternio, nexum, Manlio, reforma Poetelia, Sucro, pena cullei, vestales, régimen jurídico de crucifixión y evidencia arqueológica/médica. Fuentes consultadas mediante fichas, extractos y referencias académicas; no todas las obras completas. Sin audio. Tres nuevos hitos, uno como contexto arqueológico externo. Tramo 8 [72988,83870) leído con SHA-256 coincidente; 12 anclas textuales. Ocho contrastes temáticos con fuentes externas (Cambridge, Oxford, UNESCO, Wiley, Polibio, museo y cronología académica): Pirro, Cartago, primera guerra y paz, financiación naval, Amílcar/Asdrúbal, Sagunto, Empúries y cronología de Aníbal. Consulta de fichas/extractos, sin cotejo audiovisual ni prueba de cifras militares. Cuatro nuevos hitos específicos; no duplicar períodos generales ya existentes.",
+    "canonicalDriveReview": {
+      "sha256": "48b40fc65451c5e0862485772f929e65d97158022905656c28a176555a0687b1",
+      "unit": "characters",
+      "totalUnits": 235957,
+      "batches": [
+        {
+          "start": 0,
+          "end": 7488,
+          "sha256": "691d19b20f468fa46c543f92c83e27fd3c2da011c553803005af8447f113c4d3"
+        },
+        {
+          "start": 7488,
+          "end": 9610,
+          "sha256": "a1ba302728b2bd22fa000798612a36d32a7bd332195e795ffd3d6ca2c96d178f"
+        },
+        {
+          "start": 9610,
+          "end": 19704,
+          "sha256": "7177b2c14fdb7bc72a6407669d1625482e9626b700177273741d645b68b82324"
+        },
+        {
+          "start": 19704,
+          "end": 28932,
+          "sha256": "af1217d73fc6648cf5bfa4bfddbdc0737a3e222287543258f6fea4de2d1865dd"
+        },
+        {
+          "start": 28932,
+          "end": 42091,
+          "sha256": "3965d56a6a5126910f0e911f5baf7a804aedd51ff33c003c3f8fdeab945a8444"
+        },
+        {
+          "start": 42091,
+          "end": 50643,
+          "sha256": "1d9040db23884d84a188fcab2565938c4e513a73cf201ac3ff28ac530a951e09"
+        },
+        {
+          "start": 50643,
+          "end": 61972,
+          "sha256": "d6caef184e2e167719b3979a1de0a8b8acc44f6f6b36ae4a87bb69d4c45ab073"
+        },
+        {
+          "start": 61972,
+          "end": 72988,
+          "sha256": "1bb654d0bcdf1d3681c484a4ec2c72df9832180a21999361673996196c1d73d7"
+        },
+        {
+          "start": 72988,
+          "end": 83870,
+          "sha256": "e22caa1adf3a3a980c6171993bee3097900a92fc8b9dd4f4a71d67c36e36508a"
+        },
+        {
+          "start": 83870,
+          "end": 108000,
+          "sha256": "21f9c0697df17894e31505b61b627c6929c1babe3ef1d54db1093265091a263b"
+        },
+        {
+          "start": 108000,
+          "end": 132000,
+          "sha256": "3509e747784860e2aa7507e2237bdf1598931e0cf449728f83860c7092f83471"
+        },
+        {
+          "start": 132000,
+          "end": 156000,
+          "sha256": "7ef16aefbb0eecd156d5b0b93a00b0ced7f5d6bab1dd187ef3d8e43e98d56530"
+        },
+        {
+          "start": 156000,
+          "end": 180000,
+          "sha256": "f38ce82e31d0d7a028197f8ed16a56c1389a62d69af436af70e867f32415b3d2"
+        },
+        {
+          "start": 180000,
+          "end": 204000,
+          "sha256": "ac46b2ed2fb14883b3564f78ae0b76181d494ebb61778529418f41511ee53af9"
+        },
+        {
+          "start": 204000,
+          "end": 228000,
+          "sha256": "4562697fd5d6c9b846649aa8262804ac46cb64d014367e8845095712c7f2523d"
+        },
+        {
+          "start": 228000,
+          "end": 235957,
+          "sha256": "54a605397fccce9c4f3dbc75a8a432cc632d5efda92a4833f7a8650d25d28e2a"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -20,7 +107,217 @@ window.IDEA_TELARANA_F52_REVIEW = {
       "source": "https://www.youtube.com/watch?v=vh7fQnbLAmA",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · La entrevista entre Escipión y Aníbal en el relato de Polibio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html#5",
+          "status": "verificacion-externa",
+          "text": "Polibio, Historias XV, 5–9, relata un encuentro entre Aníbal y Escipión antes de la batalla de Zama, con un intérprete y un intercambio de propuestas. El texto acredita la existencia de esa tradición literaria. Los discursos son la versión transmitida por Polibio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Virginia y la caída del decemvirato en Tito Livio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://classics.andrewgadsden.com/library/livy/ab-urbe-condita/3",
+          "status": "verificacion-externa",
+          "text": "El libro III de Ab urbe condita vincula la historia de Virginia con la crisis final del decemvirato. Sus episodios y diálogos se conservan como relato de Livio, escrito siglos después de los hechos que sitúa en la primera República.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Transmisión fragmentaria de las XII Tablas",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://dcc.dickinson.edu/apuleius-apologia/intro/scholarly-perspectives/roman-law",
+          "status": "verificacion-externa",
+          "text": "La compilación legal se sitúa hacia 450 a. C. Los originales se han perdido y la reconstrucción depende de pasajes citados por autores posteriores. Cicerón recuerda en De legibus II, 59 que los escolares aprendían su texto.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Relieve de las gladiadoras Amazon y Achillia",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://artsandculture.google.com/asset/marble-relief-with-female-gladiators/oQGiI3PcNzYi9A?hl=en",
+          "status": "verificacion-externa",
+          "text": "El British Museum cataloga el relieve de mármol de Halicarnaso 1847,0424.19 con dos mujeres combatientes identificadas por sus nombres. Es un testimonio material individual y su inscripción alude a su dispensa tras la actuación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Cronología del año de los cuatro emperadores",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.metmuseum.org/fr/toah/ht/05/eust.html",
+          "status": "verificacion-externa",
+          "text": "La cronología del Metropolitan Museum sitúa el año de los cuatro emperadores en 69 d. C. La crisis empezó tras la muerte de Nerón en 68, cuando Galba ya accedió al poder.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Fresco de la riña en el anfiteatro de Pompeya",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://museoarcheologiconapoli.it/wp-content/uploads/2022/05/9.-Rissa-allanfiteatro.pdf#page=1",
+          "status": "verificacion-externa",
+          "text": "El Museo Arqueológico Nacional de Nápoles conserva el fresco de la riña de 59 d. C. entre pompeyanos y vecinos de Nuceria. La guía del parque indica que el Senado dispuso el cierre durante diez años y que la medida se levantó antes de ese plazo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Cómodo en el anfiteatro según Casio Dion",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/73%2A.html#19",
+          "status": "verificacion-externa",
+          "text": "Casio Dion, Historia romana LXXIII, 19–20, relata actuaciones públicas de Cómodo y distingue sus combates de exhibición de los enfrentamientos regulares. El autor se presenta como asistente y su valoración de Cómodo requiere el contexto de la fuente senatorial.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Osca en la Vida de Sertorio de Plutarco",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Sertorius%2A.html#14",
+          "status": "verificacion-externa",
+          "text": "Plutarco sitúa en Osca la educación griega y romana de hijos de grupos dirigentes hispanos bajo Sertorio. El biógrafo interpreta la enseñanza también como una forma de retener rehenes. La localización en Osca y esa lectura corresponden a su relato.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Fundación y ampliación de Itálica",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.juntadeandalucia.es/boja/2001/21/40",
+          "status": "verificacion-externa",
+          "text": "La delimitación arqueológica de la Junta de Andalucía distingue el núcleo inicial, asociado a Publio Cornelio Escipión hacia 206–204 a. C., de la ampliación urbana de época de Adriano. El núcleo antiguo se encuentra en gran parte bajo el casco urbano de Santiponce.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · La frase del Rubicón en la tradición de Plutarco",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey%2A.html#60",
+          "status": "verificacion-externa",
+          "text": "En Vida de Pompeyo 60, Plutarco afirma que César pronunció en griego la frase sobre echar el dado antes del cruce. La forma que ha llegado pertenece a la tradición biográfica posterior.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · El encuentro de Cleopatra y César en la versión de Plutarco",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar%2A.html#49",
+          "status": "verificacion-externa",
+          "text": "En Vida de César 49, Plutarco cuenta que Apolodoro llevó a Cleopatra al palacio dentro de un saco de ropa de cama. La descripción concreta identifica la versión literaria que popularmente se representa con una alfombra.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Curia de Pompeyo y asesinato de Julio César",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://turismoroma.it/en/places/sacred-area-largo-di-torre-argentina",
+          "status": "verificacion-externa",
+          "text": "La documentación municipal identifica tras los templos B y C del Largo di Torre Argentina los restos de la Curia de Pompeyo. En ella sitúa el asesinato de Julio César el 15 de marzo de 44 a. C.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Adopción testamentaria de Octavio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius%2A.html#83",
+          "status": "verificacion-externa",
+          "text": "En Vida de Julio César 83, Suetonio identifica a Cayo Octavio como nieto de una hermana de César, beneficiario de tres cuartas partes de su patrimonio y adoptado por disposición de su último testamento.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Material romano reutilizado en el arco de Constantino",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://colosseo.it/en/restauri/the-maintenance-of-the-arch-of-constantine/",
+          "status": "verificacion-externa",
+          "text": "El Parque Arqueológico del Coliseo identifica relieves romanos de época de Trajano, Adriano y Marco Aurelio incorporados como material reutilizado, junto con relieves de la época de Constantino. La dedicatoria del Senado se vincula al triunfo sobre Majencio y al décimo año de su reinado, en 315.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Incitatus y la anécdota del consulado",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://hpi.uq.edu.au/node/2286",
+          "status": "verificacion-externa",
+          "text": "Los testimonios de Suetonio y Casio Dion atribuyen a Calígula una intención respecto a Incitatus. La discusión historiográfica gira en torno al sentido del relato y a su transmisión. La formulación conservada se refiere a un posible nombramiento.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Reconstrucción del Panteón en época de Adriano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://direzionemuseiroma.cultura.gov.it/pantheon/",
+          "status": "verificacion-externa",
+          "text": "La dirección de los museos nacionales de Roma distingue el edificio de época de Agripa y el Panteón conservado, cuya forma actual sitúa en los primeros años del reinado de Adriano.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Acceso al poder de Didio Juliano en 193",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://penelope.uchicago.edu/thayer/e/roman/texts/cassius_dio/74%2A.html",
+          "status": "verificacion-externa",
+          "text": "Casio Dion relata la puja ante los pretorianos tras la muerte de Pertinax. Su cronología atribuye 87 días de reinado a Pertinax, y la ficha de De Imperatoribus Romanis sitúa en 66 días el de Didio Juliano.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · Tablillas de maldición de la Britania romana",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.romanbaths.co.uk/roman-curse-tablets",
+          "status": "verificacion-externa",
+          "text": "Los baños romanos de Bath conservan peticiones grabadas en pequeñas láminas metálicas procedentes del santuario. Constituyen evidencia material de una práctica local. Los contextos de depósito y las fórmulas dependen de cada conjunto.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f52-roma",
+          "title": "F52 · El escenario hipotético de Alejandro y Roma en Livio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://classics.andrewgadsden.com/library/livy/ab-urbe-condita/9",
+          "status": "verificacion-externa",
+          "text": "En Ab urbe condita IX, 17–19, Livio interrumpe el relato para imaginar una guerra entre Alejandro Magno y Roma. La digresión documenta un ejercicio retórico del historiador.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f52-iban-martin",
