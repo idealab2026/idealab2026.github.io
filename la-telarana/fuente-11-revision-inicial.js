@@ -13,144 +13,74 @@ window.IDEA_TELARANA_F11_REVIEW = {
     "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "methodologicalNote": "Evitar dar por acreditadas opiniones, acusaciones, juicios de intencionalidad y cronologías sin fuente primaria independiente.",
     "canonicalDriveReview": {
-      "version": 1,
-      "source": "IDEA_LAB_DRIVE_CANONICAL",
-      "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "sha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27",
       "unit": "caption_segments",
       "totalUnits": 3847,
-      "readbackVerified": true,
-      "lastRead": "2026-12-05",
       "batches": [
         {
           "start": 0,
           "end": 320,
-          "sha256": "fb82cc71563684b16bbd7aee48761aa38a8f6e567e42f8b54db89b5e4050fbe7",
-          "startSec": 0,
-          "endSec": 729,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El montaje de apertura, la promoción editorial y la entrevista cumplen funciones distintas. La defensa del golpe de julio de 1936 y la crítica a la ley de memoria son valoraciones del entrevistado. La escena atribuida al Madrid de marzo de 1939 requiere separar recuerdo, fecha y documentación de la capitulación."
+          "sha256": "fb82cc71563684b16bbd7aee48761aa38a8f6e567e42f8b54db89b5e4050fbe7"
         },
         {
           "start": 320,
           "end": 640,
-          "sha256": "c9e770e92a673da95aad50d23df2fed667d66609da1ef24d86e0e58d9a787b4a",
-          "startSec": 726,
-          "endSec": 1422,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El tramo mezcla bajas de combate, víctimas de retaguardia, mortalidad indirecta y natalidad contrafactual. Distingue categorías y bases antes de comparar cifras. Se anclan las discusiones sobre Constitución de 1931, elecciones de 1933, octubre de 1934, elecciones de 1936 y asesinato de Calvo Sotelo como declaraciones atribuidas."
+          "sha256": "c9e770e92a673da95aad50d23df2fed667d66609da1ef24d86e0e58d9a787b4a"
         },
         {
           "start": 640,
           "end": 960,
-          "sha256": "2afad4cadd17dad59d22d717a637b1722b427aab46a4683c393b5f2389acf857",
-          "startSec": 1420,
-          "endSec": 2116,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El relato interpreta la carta de Franco, las intenciones de Azaña y la actuación de Martínez Barrio, Mola y las organizaciones de la época. La lectura del golpe de 1936 y la comparación con el 23-F son tesis del invitado. La propia conversación corrige al 20 de julio la fecha de la muerte de Sanjurjo."
+          "sha256": "2afad4cadd17dad59d22d717a637b1722b427aab46a4683c393b5f2389acf857"
         },
         {
           "start": 960,
           "end": 1280,
-          "sha256": "c1d08ac39552da6bf1a1ef2e18a56e21c7fe927af528004f821b6d65ede4ae84",
-          "startSec": 2115,
-          "endSec": 2861,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "La carrera y el ascenso de Franco, el Ejército de África y la distribución de efectivos se tratan como temas ya anclados. La discusión sobre el mando único distingue deliberación y nombramiento. La cronología entre la caída de la monarquía y la violencia anticlerical requiere separar episodios."
+          "sha256": "c1d08ac39552da6bf1a1ef2e18a56e21c7fe927af528004f821b6d65ede4ae84"
         },
         {
           "start": 1280,
           "end": 1600,
-          "sha256": "7d46d1afa74395f21d6e85b87ee19d0e59196edb82076820eaf761703d622def",
-          "startSec": 2859,
-          "endSec": 3635,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "Se mantienen diferenciados la persecución religiosa, los daños patrimoniales, las cifras atribuidas, las anécdotas sin acreditación y la calificación propuesta por el entrevistado. Se identifica la discusión de la represión en ambas zonas y el asesinato de Lorca. Las explicaciones de motivos requieren respaldo independiente."
+          "sha256": "7d46d1afa74395f21d6e85b87ee19d0e59196edb82076820eaf761703d622def"
         },
         {
           "start": 1600,
           "end": 1920,
-          "sha256": "9969762cc370db4e9a4ca02cd1e73f0c77ed1bbca959e4dfd341b778de69f46d",
-          "startSec": 3633,
-          "endSec": 4354,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "Se revisan los ejemplos sobre posicionamientos de intelectuales, depuraciones y exilios, distinguiendo adscripción política de desplazamiento biográfico. La conversación sobre el Guernica mezcla motivos iconográficos con una afirmación sobre el encargo y los bocetos. Se retoma el avance del Ejército de África como explicación del entrevistado."
+          "sha256": "9969762cc370db4e9a4ca02cd1e73f0c77ed1bbca959e4dfd341b778de69f46d"
         },
         {
           "start": 1920,
           "end": 2240,
-          "sha256": "530b984ec92f1ed134e690d80399de1f68dbeb791db673fbcb35a32f0f514ad8",
-          "startSec": 4352,
-          "endSec": 5075,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El tramo distingue no intervención, ayuda gubernamental, opinión pública y voluntariado. Se conserva la atribución de la lectura del memorando Hossbach. Las comparaciones de ayuda exterior y de las Brigadas Internacionales manejan efectivos, estimaciones y fechas con criterios distintos."
+          "sha256": "530b984ec92f1ed134e690d80399de1f68dbeb791db673fbcb35a32f0f514ad8"
         },
         {
           "start": 2240,
           "end": 2560,
-          "sha256": "44cfa4a3cc0b41c974bbb26a6af67e187c25a17a1b2e2ba31e85738cbec05fc8",
-          "startSec": 5072,
-          "endSec": 5806,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El relato aborda violencia contra extranjeros, la continuidad institucional republicana y las sacas de Paracuellos. Las anécdotas y los recuentos se mantienen atribuidos. Se distingue el bombardeo documentado de Gernika de las afirmaciones del entrevistado sobre legalidad, objetivos y población."
+          "sha256": "44cfa4a3cc0b41c974bbb26a6af67e187c25a17a1b2e2ba31e85738cbec05fc8"
         },
         {
           "start": 2560,
           "end": 2880,
-          "sha256": "71928c30e75d2af0cde9b1dba128a2c29b538334b7df6328bf5f89eb88f97bba",
-          "startSec": 5803,
-          "endSec": 6549,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El entrevistado propone cifras de víctimas, atribuye la destrucción al bombardeo y a los incendios posteriores y ofrece una hipótesis sobre George Steer y el rearme británico. Se mantiene la diferencia entre un listado nominal, un total de víctimas y las motivaciones no demostradas. Empieza el bloque sobre financiación y reservas de oro."
+          "sha256": "71928c30e75d2af0cde9b1dba128a2c29b538334b7df6328bf5f89eb88f97bba"
         },
         {
           "start": 2880,
           "end": 3200,
-          "sha256": "76a654db635b25605fc6e02827b5d122efe77e03f18f9f73e73d76b83822282d",
-          "startSec": 6546,
-          "endSec": 7244,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "Se revisa la secuencia del traslado del oro, las tesis sobre custodia y financiación, la digresión sobre la Segunda Guerra Mundial y la evacuación a la URSS. Se separan hechos, atribuciones y analogías. Comienza el sitio del Alcázar de Toledo, con las explicaciones dadas para el desvío de las fuerzas sublevadas."
+          "sha256": "76a654db635b25605fc6e02827b5d122efe77e03f18f9f73e73d76b83822282d"
         },
         {
           "start": 3200,
           "end": 3520,
-          "sha256": "7f48fae4b2df4ca2452841e803d08ebee9778a424e68e491b3e6756ff050dab3",
-          "startSec": 7242,
-          "endSec": 7970,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "El tramo cubre Alcázar, fuerzas de orden, frente norte, Brunete, Jarama, Guadalajara y Teruel. Las fechas y sucesos quedan separados de las valoraciones sobre moral, fuerzas y carácter decisivo de cada batalla, y de las alternativas contrafactuales."
+          "sha256": "7f48fae4b2df4ca2452841e803d08ebee9778a424e68e491b3e6756ff050dab3"
         },
         {
           "start": 3520,
           "end": 3840,
-          "sha256": "7f8a20f45e74992a8119a2b8b7ca667e9972dfe5cec12ca3778fc5e3f369c263",
-          "startSec": 7968,
-          "endSec": 8658,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "Se revisan los tramos sobre Rojo, Teruel y Ebro y el supuesto escenario de una victoria republicana. Se detectan correcciones orales y errores de reconocimiento. Las respuestas rápidas sobre intervención extranjera, represión y cronología condensan las posturas del invitado y requieren el contexto de la conversación."
+          "sha256": "7f8a20f45e74992a8119a2b8b7ca667e9972dfe5cec12ca3778fc5e3f369c263"
         },
         {
           "start": 3840,
           "end": 3847,
-          "sha256": "15ce6f3245a13fc25150a20f85c86caa5a47f081e54b2d7070cb89d33f8d06dc",
-          "startSec": 8656,
-          "endSec": 8673,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
-          "findings": "Cierre y agradecimientos. El último segmento termina en 02:24:33. El texto minutado concluye con la despedida y queda completo."
+          "sha256": "15ce6f3245a13fc25150a20f85c86caa5a47f081e54b2d7070cb89d33f8d06dc"
         }
       ]
     },
