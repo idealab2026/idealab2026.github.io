@@ -509,13 +509,23 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 1204,
           "method": "lectura directa de los 453 segmentos y conciliación editorial del primer tramo",
           "findings": "Biografía, formación policial, actividad sindical, excedencia, Brigada Social, Conesa, Manzanas, proceso de Burgos, expedientes y relatos de servicio; afirmaciones de tortura y testimonios personales diferenciados. Música inicial incluida."
+        },
+        {
+          "start": 453,
+          "end": 905,
+          "sha256": "9e21181797c76911f6666969132baad7c852acbea78c5e1da725f3d280c46895",
+          "readAt": "2026-12-05",
+          "startSec": 1205,
+          "endSec": 2395,
+          "method": "lectura directa de 452 segmentos del TXT original y conciliación editorial con anotaciones previas",
+          "findings": "Relatos autobiográficos sobre tiroteos, viaje con Al Kassar, captación de fuentes, empresas, seguridad y destinos policiales; se mantienen sin corroborar los detalles personales. Se conservan los contrastes existentes, sin añadir relaciones personales no probadas."
         }
       ],
       "legacy": {
         "temporalPercent": 52.515930564711056,
         "nextStartSec": 9564,
         "segmentsWithinLegacyIntervals": 3614,
-        "remainingReconciliationSegments": 3162,
+        "remainingReconciliationSegments": 2709,
         "notCertifiedAsCanonical": true
       }
     },
@@ -529,18 +539,22 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         [
           0,
           453
+        ],
+        [
+          453,
+          905
         ]
       ],
-      "reviewedSegments": 453,
-      "textCoverage": 6.49,
+      "reviewedSegments": 905,
+      "textCoverage": 12.97,
       "lastReviewed": "2026-12-05",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 453,
+      "nextSegment": 905,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
       "legacyTemporalPercent": 52.515930564711056,
-      "unresolved": "Reconciliar segmentos 453–3614 previamente analizados mediante referencia externa; contrastar expedientes individuales y relatos autobiográficos no documentados; audio pendiente."
+      "unresolved": "Reconciliar segmentos 905–3613 previamente analizados mediante referencia externa; contrastar expedientes individuales, destinos y relatos autobiográficos; cotejo audiovisual y editorial integral pendientes."
     }
   },
   "nodes": [
@@ -1193,6 +1207,33 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=1081s",
           "text": "Relata episodios de seguridad ciudadana y estrategias personales frente al miedo; testimonios autobiográficos sin expedientes de servicio recuperados."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 1312,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=1312s",
+          "text": "El entrevistado narra enfrentamientos armados y la lesión de un compañero; no se han consultado expedientes de servicio que confirmen su participación ni los detalles del relato."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 1647,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=1647s",
+          "text": "Describe la captación de fuentes y afirma haber usado identidades ficticias para obtener información. Es su descripción de su propia actividad; no se han recuperado expedientes que permitan verificar operaciones concretas."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 2088,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=2088s",
+          "text": "Relata que, tras una discusión con un responsable de seguridad, fue destinado a una comisaría y atribuye después otros cambios de destino a conflictos con sus superiores. No se ha revisado su expediente de personal ni se ha corroborado esa causalidad."
         }
       ],
       "topic3d": "politica",
