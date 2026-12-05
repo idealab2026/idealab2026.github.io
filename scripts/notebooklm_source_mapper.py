@@ -20,7 +20,7 @@ from notebooklm_bridge import (CONFIG_PATH, VALID_ID, ROOT, command,
 from notebooklm_infografias import find_item
 
 TITLE_RE = re.compile(
-    r"\b(?:capitulo|cap(?:itulo)?)\s*[:.#\-\s]*"
+    r"\bcap(?:itulos?)?\s*[:.#\-\s]*"
     r"(\d{1,3})(?!\d)(?:\s*(?:a|al|[-–])\s*(\d{1,3})(?!\d))?", re.IGNORECASE)
 
 

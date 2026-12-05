@@ -20,9 +20,9 @@ def clean(text):
 
 def chapter_no(title):
     s = clean(title)
-    m = re.search(r"(?:capitulo|cap)\s*[:.\- ]*\s*(\d+)", s)
+    m = re.search(r"\bcap(?:itulos?)?\s*[:.\- ]*\s*(\d+)", s)
     if not m:
-        m = re.search(r"(?:capitulo|cap)\s*[:.\- ]*\s*(i{1,4}|iv|v?i{1,3}|ix|x)\b", s)
+        m = re.search(r"\bcap(?:itulos?)?\s*[:.\- ]*\s*(i{1,4}|iv|v?i{1,3}|ix|x)\b", s)
         if m:
             return {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10}.get(m.group(1), 999)
     return int(m.group(1)) if m else None
