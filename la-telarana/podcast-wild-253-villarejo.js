@@ -80,12 +80,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 8347,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "final asunto Pequeño Nicolás, Operación Cataluña, Banca Catalana, elecciones 2011/2012, entorno Pujol, alegaciones sobre estructuras fiduciarias; transcripción automática consultada sin cotejo audio"
+        },
+        {
+          "startSec": 8347,
+          "endSec": 9564,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "banca suiza, cierre de diligencias, entorno de Rosell/Laporta, Método 3 y fútbol; transcripción automática consultada sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 8343,
-      "coveragePercent": 45.83058668424522,
-      "nextStartSec": 8347,
+      "reviewedSeconds": 9560,
+      "coveragePercent": 52.515930564711056,
+      "nextStartSec": 9564,
       "audioVerified": false,
       "checks": [
         {
@@ -357,6 +363,56 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "El Diario de Sesiones del 24/03/2025 recoge preguntas sobre la captación de confidentes y la negativa de Cospedal a haber encargado la operación en los términos planteados. Se trata de preguntas y declaraciones, no hechos judicialmente probados.",
           "status": "declaracion_documentada",
           "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        {
+          "statement": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+        },
+        {
+          "statement": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+        },
+        {
+          "statement": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml"
+        },
+        {
+          "statement": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/"
+        },
+        {
+          "statement": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html"
+        },
+        {
+          "statement": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml"
+        },
+        {
+          "statement": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación.",
+          "status": "resolucion_reproducida",
+          "ref": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331"
+        },
+        {
+          "statement": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/"
+        },
+        {
+          "statement": "El País identifica a Arturo Fasana como gestor y a Dante Canonica como abogado y director de Lucum en la investigación suiza. Se documentan funciones fiduciarias, no delitos de blanqueo probados ni la supuesta cuenta común Soleado con Pujol.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/espana/2021-12-13/la-fiscalia-suiza-cierra-la-investigacion-sobre-los-100-millones-que-juan-carlos-i-recibio-de-arabia-saudi.html"
+        },
+        {
+          "statement": "La Fiscalía española describe el archivo de diligencias sobre el rey emérito y los límites jurídicos de la persecución penal, entre ellos la inviolabilidad y las regularizaciones en los supuestos analizados. No constituye una sentencia absolutoria ni demuestra pagos a autoridades suizas.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
         }
       ],
       "crossSourceTimelineReferences": [
@@ -400,7 +456,15 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-twp253-elecciones-2011",
         "study-twp253-banca-catalana-1986",
         "study-twp253-elecciones-catalunya-2012",
-        "study-twp253-oleguer-archivo-2023"
+        "study-twp253-oleguer-archivo-2023",
+        "study-twp253-lucum-ingreso-2008",
+        "study-twp253-ginebra-archivo-2021",
+        "study-twp253-rosell-absolucion-2019",
+        "study-twp253-rosell-querella-archivo-2023",
+        "study-twp253-rosell-querella-apelacion-2024",
+        "study-twp253-metodo3-testimonio-2014",
+        "study-twp253-real-madrid-voto-2007",
+        "study-twp253-negreira-testificales-2026"
       ],
       "updatedAt": "2026-12-05"
     }
@@ -882,6 +946,114 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "episodeId": "wild-project-253-villarejo-2024",
           "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8347,
+          "text": "Afirma visitas frecuentes de Fasana a España y traslados a Zarzuela; no se han recuperado registros de desplazamientos o agendas. No se acredita la frecuencia ni la relación con fondos Pujol.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8480,
+          "text": "Atribuye al CNI una finalidad de protección del monarca en perjuicio de sus investigaciones; no acredita esa cadena de mando.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8537,
+          "text": "Sostiene que hubo un pago encubierto al Gobierno suizo para cerrar diligencias; ninguna fuente consultada lo corrobora.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8600,
+          "text": "Relata la elaboración de diarios durante su prisión preventiva. No se han recuperado ni examinado esos diarios.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8723,
+          "text": "Atribuye al entorno de Laporta información sobre Rosell y distingue sus averiguaciones de 2012-2014 de la prisión preventiva de 2017. No se han recuperado las notas originales ni se acredita la participación de terceros en su encarcelamiento.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8980,
+          "text": "Alega investigaciones privadas de Método 3 vinculadas al entorno del club. Los testimonios publicados corroboran encargos específicos, no todas las atribuciones personales.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 9026,
+          "text": "Afirma no haber mantenido una conversación con Laporta. Se registra como declaración del entrevistado, no como prueba de ausencia de contacto.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 9060,
+          "text": "Alega gasto global de varios millones de euros y comisiones en investigaciones privadas del Barcelona. No se han recuperado cuentas o facturas completas que acrediten cifras y destino.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 9208,
+          "text": "Atribuye usos políticos del club y vínculos fiduciarios de su entorno; no se han acreditado las relaciones financieras alegadas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 9283,
+          "text": "Relata una investigación de seguros relacionada con un vehículo robado a Cruyff; no se ha recuperado expediente.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 9385,
+          "text": "Alega irregularidades electorales y pagos en el Real Madrid. La sentencia civil localizada no acredita la responsabilidad penal personal alegada.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 9511,
+          "text": "Afirma haber detectado pagos vinculados a familiares de árbitros. No se han recuperado los informes citados y no se crean relaciones de corrupción probada.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · declaración atribuida",
           "publishedAt": "2024-01-04",
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
         }
@@ -1792,6 +1964,174 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas."
         }
       ]
+    },
+    {
+      "id": "twp253-lucum-ingreso-2008",
+      "name": "Ingreso de 100 millones de dólares en la cuenta de Lucum",
+      "kind": "Hecho documentado por Fiscalía",
+      "subtitle": "2008-08-08",
+      "source": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse",
+      "note": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8347,
+          "status": "verificado_documento_institucional",
+          "source": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse",
+          "text": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela."
+        }
+      ]
+    },
+    {
+      "id": "twp253-ginebra-archivo-2021",
+      "name": "Comunicación del archivo parcial de las diligencias de Ginebra",
+      "kind": "Actuación fiscal documentada",
+      "subtitle": "2021-12-13",
+      "source": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse",
+      "note": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8537,
+          "status": "verificado_documento_institucional",
+          "source": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse",
+          "text": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios."
+        }
+      ]
+    },
+    {
+      "id": "twp253-rosell-absolucion-2019",
+      "name": "Confirmación en apelación de la absolución de Sandro Rosell",
+      "kind": "Resolución judicial referida por prensa",
+      "subtitle": "2019-07-03",
+      "source": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml",
+      "note": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8848,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml",
+          "text": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración."
+        }
+      ]
+    },
+    {
+      "id": "twp253-rosell-querella-archivo-2023",
+      "name": "Archivo de la querella de Rosell contra Villarejo y otros agentes",
+      "kind": "Actuación judicial referida por prensa",
+      "subtitle": "2023-11-28",
+      "source": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/",
+      "note": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8759,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/",
+          "text": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro."
+        }
+      ]
+    },
+    {
+      "id": "twp253-rosell-querella-apelacion-2024",
+      "name": "Confirmación del archivo de la querella de Rosell",
+      "kind": "Actuación judicial referida por prensa",
+      "subtitle": "2024-03-05",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html",
+      "note": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8759,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html",
+          "text": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado."
+        }
+      ]
+    },
+    {
+      "id": "twp253-metodo3-testimonio-2014",
+      "name": "Declaración judicial del exdirector de Método 3 sobre encargos de información",
+      "kind": "Declaración judicial referida por prensa",
+      "subtitle": "2014-11-10",
+      "source": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml",
+      "note": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8980,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml",
+          "text": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto."
+        }
+      ]
+    },
+    {
+      "id": "twp253-real-madrid-voto-2007",
+      "name": "Sentencia civil sobre el voto por correo del Real Madrid en 2006",
+      "kind": "Resolución judicial reproducida",
+      "subtitle": "2007-02-01",
+      "source": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331",
+      "note": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 9415,
+          "status": "resolucion_reproducida",
+          "source": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331",
+          "text": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación."
+        }
+      ]
+    },
+    {
+      "id": "twp253-negreira-testificales-2026",
+      "name": "Últimas declaraciones testificales conocidas en la instrucción del caso Negreira",
+      "kind": "Actualización procesal referida por prensa",
+      "subtitle": "2026-11-13",
+      "source": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/",
+      "note": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · octavo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 9368,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/",
+          "text": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena."
+        }
+      ]
     }
   ],
   "edges": [
@@ -2383,6 +2723,102 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "documentado",
       "note": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas.",
       "source": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-0",
+      "a": "twp253-lucum-ingreso-2008",
+      "b": "twp253-lucum-memoria-fiscalia",
+      "type": "Hecho financiero documentado",
+      "confidence": "documentado",
+      "note": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela.",
+      "source": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-1",
+      "a": "twp253-ginebra-archivo-2021",
+      "b": "twp253-lucum-ingreso-2008",
+      "type": "Resultado de investigación financiera",
+      "confidence": "documentado",
+      "note": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios.",
+      "source": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-2",
+      "a": "twp253-rosell-absolucion-2019",
+      "b": "twp253-episodio",
+      "type": "Contraste procesal",
+      "confidence": "parcial",
+      "note": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración.",
+      "source": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-3",
+      "a": "twp253-rosell-querella-archivo-2023",
+      "b": "twp253-operacion-cataluna",
+      "type": "Resultado procesal",
+      "confidence": "parcial",
+      "note": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro.",
+      "source": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-4",
+      "a": "twp253-rosell-querella-apelacion-2024",
+      "b": "twp253-rosell-querella-archivo-2023",
+      "type": "Confirmación en apelación",
+      "confidence": "parcial",
+      "note": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-5",
+      "a": "twp253-metodo3-testimonio-2014",
+      "b": "twp253-episodio",
+      "type": "Testimonio judicial referido",
+      "confidence": "parcial",
+      "note": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto.",
+      "source": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-6",
+      "a": "twp253-real-madrid-voto-2007",
+      "b": "twp253-episodio",
+      "type": "Contexto judicial electoral",
+      "confidence": "documentado",
+      "note": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación.",
+      "source": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo8-7",
+      "a": "twp253-negreira-testificales-2026",
+      "b": "twp253-episodio",
+      "type": "Contexto procesal posterior",
+      "confidence": "parcial",
+      "note": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena.",
+      "source": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
