@@ -85,6 +85,22 @@ for(const [id,item] of Object.entries(media)){
  const senate=credit.origin==="https://www.senado.es"&&senateRecord&&page&&
   item.image===`./entity-media/senado-ds-c-${senateRecord[1]}-${senateRecord[2]}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Senado de España";
+ const congressPhotoId=credit.searchParams.get("_fotonoticias_fotonId");
+ const congressPhotoFile={
+  4314:"mocion-congreso-2023",
+  4822:"francisco-martinez-congreso-2024",
+  4874:"marcelino-martin-blas-congreso-2024",
+  4937:"villarejo-congreso-2024"
+ }[congressPhotoId];
+ const congressPhoto=/^\/(es|en|ca|gl)\/fotonoticias$/.test(credit.pathname)&&congressPhotoFile&&
+  credit.searchParams.get("_fotonoticias_mvcPath")==="detalle"&&
+  item.image===`./entity-media/${congressPhotoFile}.webp`&&/Fotonoticia del [0-9]{2}\/[0-9]{2}\/[0-9]{4}\./.test(item.caption||"");
+ const congressProceedings=credit.pathname.match(/^\/public_oficiales\/L([0-9]+)\/CONG\/DS\/CI\/DSCD-\1-CI-([0-9]+)\.PDF$/);
+ const congressExtract=congressProceedings&&page&&
+  item.image===`./entity-media/congreso-dscd-${congressProceedings[1]}-ci-${congressProceedings[2]}-p${page}.webp`&&
+  item.caption?.startsWith("Recorte de la edición oficial del ");
+ const congress=credit.origin==="https://www.congreso.es"&&(congressPhoto||congressExtract)&&
+  item.license==="Reutilización con atribución"&&item.author==="Congreso de los Diputados";
  const borme=credit.origin==="https://www.boe.es"&&credit.pathname==="/diario_borme/txt.php"&&
   /^BORME-A-[0-9]{4}-[0-9]+-[0-9]+$/.test(boeId)&&
   item.image==="./entity-media/"+boeId.toLowerCase()+".webp"&&
@@ -185,7 +201,7 @@ for(const [id,item] of Object.entries(media)){
   credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
   item.license==="CC BY 3.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
