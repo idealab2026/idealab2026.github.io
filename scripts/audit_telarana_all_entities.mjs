@@ -67,6 +67,10 @@ for(const [id,item] of Object.entries(media)){
   item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
   /^Recorte de la edición del [0-9]{2}\/[0-9]{2}\/[0-9]{4}$/.test(item.caption||"");
+ const consolidatedBoe=credit.pathname.match(/^\/buscar\/pdf\/([0-9]{4})\/(BOE-A-\1-[0-9]+)-consolidado\.pdf$/)?.[2];
+ const boeExtract=credit.origin==="https://www.boe.es"&&consolidatedBoe&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
+  item.image===`./entity-media/${consolidatedBoe.toLowerCase()}.webp`&&item.license==="Reutilización con atribución"&&
+  item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&item.caption?.startsWith("Recorte del texto consolidado · ");
  const borme=credit.origin==="https://www.boe.es"&&credit.pathname==="/diario_borme/txt.php"&&
   /^BORME-A-[0-9]{4}-[0-9]+-[0-9]+$/.test(boeId)&&
   item.image==="./entity-media/"+boeId.toLowerCase()+".webp"&&
@@ -122,8 +126,18 @@ for(const [id,item] of Object.entries(media)){
   credit.searchParams.get("ObjectID")==="23"&&item.image==="./entity-media/archivo-tratado-hispanobritanico-1817.webp";
  const lausanne=credit.origin==="https://treaties.un.org"&&credit.pathname==="/doc/publication/unts/lon/volume%2028/v28.pdf"&&
   credit.hash==="#page=12"&&item.image==="./entity-media/archivo-lausana-1924.webp";
- const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||openCollection||boe||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
+ const unRecord=credit.pathname.match(/^\/record\/([1-9][0-9]+)$/)?.[1];
+ const unDocument=credit.origin==="https://digitallibrary.un.org"&&unRecord&&item.image===`./entity-media/onu-${unRecord}.webp`&&
+  item.author==="Naciones Unidas"&&item.caption?.startsWith("Recorte de la edición oficial en español. ");
+ const riDecision=credit.pathname.match(/^\/Decisions\/([0-9]{2}-[0-9]+)\.pdf$/)?.[1];
+ const riId=riDecision||(credit.pathname==="/Opinions/13-135%2C%20136%2C%20137.pdf"&&"13-135-136-137");
+ const riJudiciary=credit.origin==="https://www.courts.ri.gov"&&riId&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
+  item.image===`./entity-media/archivo-ri-${riId}.webp`&&item.provider==="Rhode Island Judiciary";
+ const abrahamAccords=credit.origin==="https://trumpwhitehouse.archives.gov"&&
+  credit.pathname==="/wp-content/uploads/2020/09/ABRAHAM-ACCORDS-DECLARATION.pdf"&&credit.hash==="#page=1"&&
+  item.image==="./entity-media/archivo-acuerdos-abraham-2020.webp";
+ const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ assert(commons||museum||openCollection||boe||boeExtract||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
