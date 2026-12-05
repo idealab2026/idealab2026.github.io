@@ -3606,7 +3606,7 @@
       "reviewComplete": false,
       "transcriptRequired": false,
       "docTranscriptCreated": false,
-      "rawTranscriptAvailable": false,
+      "rawTranscriptAvailable": true,
       "pagesReviewed": 33,
       "issuer": "The White House",
       "documentCoverDate": "2025-11",
@@ -3618,7 +3618,62 @@
         "study-f15-nss-transmision-congreso-2025"
       ],
       "institutionalClaimsNotAssumedTrue": true,
-      "qualityNotes": "Documento oficial de 33 páginas recuperado en el sitio del emisor, con título y fecha concordantes con entrada NotebookLM. No se ha cotejado el binario importado originalmente. El documento expone políticas y posiciones de la Administración; estas no prueban resultados ni efectos. El hito histórico se limita a la remisión al Congreso."
+      "qualityNotes": "Documento oficial de 33 páginas recuperado en el sitio del emisor, con título y fecha concordantes con entrada NotebookLM. No se ha cotejado el binario importado originalmente. El documento expone políticas y posiciones de la Administración; estas no prueban resultados ni efectos. El hito histórico se limita a la remisión al Congreso.\nLectura íntegra de 33 de 33 páginas físicas del PDF oficial archivado en Drive, con cotejo visual del OCR del prólogo en las páginas 2 y 3. Revisión editorial y comprobación de identidad con el binario importado en NotebookLM pendientes. La carta presidencial está fechada el 2 de diciembre. El Congreso registró la presentación y la remisión al comité el 4 de diciembre.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "fbdaadc9fe9a42677e6a3e6e577a443bca603c92ea57f0a21107d775db3c29b4",
+        "unit": "characters",
+        "totalUnits": 67320,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 11585,
+            "firstPhysicalPage": 1,
+            "lastPhysicalPage": 8,
+            "sha256": "bac889ee26133e95bdc2f997b284ce212b5941561d159191373d5f5c95cac4df",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Portada de noviembre de 2025, carta presidencial de dos páginas recuperada mediante OCR y cotejo visual, índice, diagnóstico político de decisiones posteriores a la Guerra Fría y objetivos declarados en la sección II. El prólogo atribuye resultados al Ejecutivo; su firma y contenido se documentan como declaraciones institucionales y no certifican los resultados. El bloque de objetivos incluye control fronterizo, resiliencia, defensa y disuasión, fortalezas industriales y tecnológicas, seguridad energética y poder blando. La estrategia trata estos elementos como objetivos y argumentos de la Administración."
+          },
+          {
+            "start": 11585,
+            "end": 38984,
+            "firstPhysicalPage": 9,
+            "lastPhysicalPage": 21,
+            "sha256": "5e3f974471d564a075f3a984769f4093d768d24ac9bf7c11578f704e27056d23",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Cierra la sección de intereses exteriores con cinco objetivos regionales y los estándares tecnológicos. El inventario de medios incluye instituciones, economía, moneda, ciencia, alianzas y política doméstica. Los principios incluyen la selección de intereses, soberanía, contención, preferencia por la no intervención y equilibrio de poder. Las prioridades incluyen migración, libertades, reparto del esfuerzo aliado y seguridad económica. Entra en el capítulo hemisférico, donde el Ejecutivo presenta su propia reformulación de la doctrina Monroe, la ampliación de socios, la diplomacia comercial y el acceso a recursos. Afirmaciones sobre desempeño, riesgos o efectos permanecen atribuidas a la estrategia."
+          },
+          {
+            "start": 38984,
+            "end": 67320,
+            "firstPhysicalPage": 22,
+            "lastPhysicalPage": 33,
+            "sha256": "9c97524be17331d49f6b5dddfd0624b749c07c0a053c631e2807176c268118dd",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Cierre hemisférico sobre financiación e inversión, y capítulos de Asia, Europa, Oriente Medio y África. Se revisan los planteamientos de reequilibrio económico con China, cooperación regional y posición declarada sobre Taiwán. Respecto de Europa, se cotejan las fichas anteriores de Europa, OTAN y Rusia con el texto sobre responsabilidades aliadas, estabilidad y negociación en Ucrania. El documento presenta Oriente Medio también como ámbito de inversión y acuerdos regionales, y propone en África el paso de un modelo centrado en ayuda a otro centrado en comercio e inversión. Las previsiones, balances económicos y valoraciones políticas son formulaciones fechadas del Ejecutivo. Se distingue asimismo la fecha de cubierta, la del mensaje presidencial ya registrado y la del trámite parlamentario."
+          }
+        ]
+      },
+      "documentTextReview": {
+        "pdfSha256": "df82a9913ce702b91a4599539d96fcb2378c0231de401d30ea71182bf356f161",
+        "pdfBytes": 512469,
+        "reviewedPages": 33,
+        "totalPages": 33,
+        "ocrVisuallyVerifiedPages": [
+          2,
+          3
+        ],
+        "audioApplicable": false,
+        "fullEditorialQA": false
+      },
+      "congressRecordedDate": "2025-12-04"
     },
     {
       "order": 16,
@@ -12456,7 +12511,9 @@
           "inReview": true,
           "imageAtGraphNode": "no_corresponde_pdf",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-10"
+          "lastUpdated": "2026-12-05",
+          "untimedTranscriptSha256": "fbdaadc9fe9a42677e6a3e6e577a443bca603c92ea57f0a21107d775db3c29b4",
+          "untimedTranscriptCharacters": 67320
         },
         "transcriptRequired": false,
         "officialDocumentUrlRecovered": true,
@@ -12471,8 +12528,8 @@
             "entities": 8,
             "relations": 7,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
+            "statements": 5,
+            "independentChecks": 2,
             "verifiedTimelineEvents": 1,
             "captionSegments": 0,
             "expectedEntities": 12,
@@ -12488,7 +12545,79 @@
             "cronologia": 1.3,
             "qa": 2
           },
-          "nextAction": "Revisar documentación primaria y extraer datos contrastables"
+          "nextAction": "Lectura íntegra de 33 de 33 páginas físicas del PDF oficial archivado en Drive, con cotejo visual del OCR del prólogo en las páginas 2 y 3. Revisión editorial y comprobación de identidad con el binario importado en NotebookLM pendientes.",
+          "textAudit": {
+            "sha256": "fbdaadc9fe9a42677e6a3e6e577a443bca603c92ea57f0a21107d775db3c29b4",
+            "totalCharacters": 67320,
+            "reviewedRanges": [
+              [
+                0,
+                11585
+              ],
+              [
+                11585,
+                38984
+              ],
+              [
+                38984,
+                67320
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "fbdaadc9fe9a42677e6a3e6e577a443bca603c92ea57f0a21107d775db3c29b4",
+          "unit": "characters",
+          "totalUnits": 67320,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 11585,
+              "firstPhysicalPage": 1,
+              "lastPhysicalPage": 8,
+              "sha256": "bac889ee26133e95bdc2f997b284ce212b5941561d159191373d5f5c95cac4df",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Portada de noviembre de 2025, carta presidencial de dos páginas recuperada mediante OCR y cotejo visual, índice, diagnóstico político de decisiones posteriores a la Guerra Fría y objetivos declarados en la sección II. El prólogo atribuye resultados al Ejecutivo; su firma y contenido se documentan como declaraciones institucionales y no certifican los resultados. El bloque de objetivos incluye control fronterizo, resiliencia, defensa y disuasión, fortalezas industriales y tecnológicas, seguridad energética y poder blando. La estrategia trata estos elementos como objetivos y argumentos de la Administración."
+            },
+            {
+              "start": 11585,
+              "end": 38984,
+              "firstPhysicalPage": 9,
+              "lastPhysicalPage": 21,
+              "sha256": "5e3f974471d564a075f3a984769f4093d768d24ac9bf7c11578f704e27056d23",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Cierra la sección de intereses exteriores con cinco objetivos regionales y los estándares tecnológicos. El inventario de medios incluye instituciones, economía, moneda, ciencia, alianzas y política doméstica. Los principios incluyen la selección de intereses, soberanía, contención, preferencia por la no intervención y equilibrio de poder. Las prioridades incluyen migración, libertades, reparto del esfuerzo aliado y seguridad económica. Entra en el capítulo hemisférico, donde el Ejecutivo presenta su propia reformulación de la doctrina Monroe, la ampliación de socios, la diplomacia comercial y el acceso a recursos. Afirmaciones sobre desempeño, riesgos o efectos permanecen atribuidas a la estrategia."
+            },
+            {
+              "start": 38984,
+              "end": 67320,
+              "firstPhysicalPage": 22,
+              "lastPhysicalPage": 33,
+              "sha256": "9c97524be17331d49f6b5dddfd0624b749c07c0a053c631e2807176c268118dd",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial de páginas del texto íntegro recuperado de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Cierre hemisférico sobre financiación e inversión, y capítulos de Asia, Europa, Oriente Medio y África. Se revisan los planteamientos de reequilibrio económico con China, cooperación regional y posición declarada sobre Taiwán. Respecto de Europa, se cotejan las fichas anteriores de Europa, OTAN y Rusia con el texto sobre responsabilidades aliadas, estabilidad y negociación en Ucrania. El documento presenta Oriente Medio también como ámbito de inversión y acuerdos regionales, y propone en África el paso de un modelo centrado en ayuda a otro centrado en comercio e inversión. Las previsiones, balances económicos y valoraciones políticas son formulaciones fechadas del Ejecutivo. Se distingue asimismo la fecha de cubierta, la del mensaje presidencial ya registrado y la del trámite parlamentario."
+            }
+          ]
+        },
+        "documentTextReview": {
+          "pdfSha256": "df82a9913ce702b91a4599539d96fcb2378c0231de401d30ea71182bf356f161",
+          "pdfBytes": 512469,
+          "reviewedPages": 33,
+          "totalPages": 33,
+          "ocrVisuallyVerifiedPages": [
+            2,
+            3
+          ],
+          "audioApplicable": false,
+          "fullEditorialQA": false
         }
       },
       {

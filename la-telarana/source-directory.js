@@ -47,19 +47,21 @@ function mount(opts){
    tr.appendChild(name);
    var coverage=el("td","sources-coverage");
    var webText=s.type==="Artículo o web"&&s.progress?.textBasis==="characters";
+   var pdfText=s.type==="Documento PDF"&&s.progress?.textBasis==="characters";
    if(score(s)!==null){
-    var strong=el("strong",null,score(s)+(webText?" % de texto web revisado":" % analizado"));coverage.appendChild(strong);
+    var strong=el("strong",null,score(s)+(webText?" % de texto web revisado":pdfText?" % de texto del PDF revisado":" % analizado"));coverage.appendChild(strong);
     var bar=el("div","sources-progress-bar"),fill=el("span");
     fill.style.width=Math.min(100,Math.max(0,score(s)))+"%";bar.appendChild(fill);coverage.appendChild(bar);
    }else coverage.appendChild(el("strong","sources-unknown","Sin medir"));
    if(s.progress){
      var p=s.progress,b=p.parts;
      if(webText)coverage.appendChild(el("small",null,p.closed?"Web archivada · revisión editorial cerrada":"Web archivada · contraste pendiente"));
+     else if(pdfText)coverage.appendChild(el("small",null,p.closed?"PDF archivado · revisión editorial cerrada":"PDF archivado · revisión editorial pendiente"));
      else coverage.appendChild(el("small",null,p.originalUnavailable?"Original no localizado":"Texto: "+(p.textCoverage===null?"sin medir":p.textCoverage+" %"+(p.textBasis==="caption_segments"?" de segmentos":""))+(p.closed?" · cierre editorial":"")));
      if(p.strictAudit)coverage.appendChild(el("small",null,p.strictAudit.reviewedSegments+"/"+p.strictAudit.totalSegments+" segmentos · "+(p.strictAudit.complete?"cierre integral":p.strictAudit.reviewedSegments===p.strictAudit.totalSegments?"texto completo · audio/QA pendientes":"auditoría secuencial en curso")));
      if(p.anchorRecovery)coverage.appendChild(el("small",null,"Anclas únicas: "+p.anchorRecovery.unique+"/"+p.anchorRecovery.total+(p.anchorRecovery.ambiguous?" · "+p.anchorRecovery.ambiguous+" ambiguas":"")));
      coverage.appendChild(el("small",null,p.nodes+" ent. · "+p.edges+" vínc."));
-     coverage.title="Texto "+(b.text===null?"sin medir":b.text.toFixed(1))+"/30 · Entidades y relaciones "+b.extraction.toFixed(1)+"/20 · Declaraciones "+b.statements.toFixed(1)+"/20 ("+p.claims+" registradas) · Documentación "+b.documents.toFixed(1)+"/20 ("+p.references+" enlaces externos distintos; "+p.recordedChecks+" contrastes registrados) · QA "+b.qa+"/10."+(webText?"":" Audio "+(p.audioVerified?"verificado":"sin cotejo"));
+     coverage.title="Texto "+(b.text===null?"sin medir":b.text.toFixed(1))+"/30 · Entidades y relaciones "+b.extraction.toFixed(1)+"/20 · Declaraciones "+b.statements.toFixed(1)+"/20 ("+p.claims+" registradas) · Documentación "+b.documents.toFixed(1)+"/20 ("+p.references+" enlaces externos distintos; "+p.recordedChecks+" contrastes registrados) · QA "+b.qa+"/10."+(webText||pdfText?"":" Audio "+(p.audioVerified?"verificado":"sin cotejo"));
     }
    if(s.percentInherited)coverage.appendChild(el("small",null,"Heredado de F"+String(s.duplicateOf).padStart(2,"0")));
 

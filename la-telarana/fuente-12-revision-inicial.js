@@ -13,77 +13,41 @@ window.IDEA_TELARANA_F12_REVIEW = {
     "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "methodologicalNote": "Evitar dar por acreditadas opiniones, acusaciones, juicios de intencionalidad y cronologías sin fuente primaria independiente.",
     "canonicalDriveReview": {
-      "version": 1,
-      "source": "IDEA_LAB_DRIVE_CANONICAL",
-      "hashBasis": "texto_UTF8_devuelto_por_Drive",
       "sha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e",
       "unit": "caption_segments",
       "totalUnits": 2182,
-      "readbackVerified": true,
-      "lastRead": "2026-12-05",
       "batches": [
         {
           "start": 0,
           "end": 350,
-          "sha256": "14995f833523e4d90879b2da89ad244ad6206ac5446681cabb2fc97236e12ab5",
-          "startSec": 0,
-          "endSec": 941,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "La apertura es un avance del episodio. La entrevista pasa de la presentación y la promoción de La ciudad sin luz a la novela de ficción ambientada en el París ocupado. De Prada describe una investigación con correspondencia, expedientes y hemerotecas francesas y catalanas. Sus cálculos sobre la proporción documental y juicios sobre artistas se mantienen atribuidos. La conexión ya registrada con Falange se sitúa desde 00:05:28. Entre 00:13:59 y el cierre del lote, el invitado aborda el armisticio de 1940, la resistencia y la legislación antisemita de Vichy. Distinguir la existencia de legislación persecutoria de la comparación de su rigor con la alemana."
+          "sha256": "14995f833523e4d90879b2da89ad244ad6206ac5446681cabb2fc97236e12ab5"
         },
         {
           "start": 350,
           "end": 700,
-          "sha256": "1ababfad4e8ad1df64919a5f2c1b08305a7427d628117270b39dd70d113b43b8",
-          "startSec": 938,
-          "endSec": 1869,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se conservan los anclajes sobre el trato a exiliados españoles en Francia y el papel de Hitler, Stalin y la URSS en la cronología de 1941. La tesis de ausencia absoluta de resistencia hasta entonces se contrasta con un informe policial de noviembre de 1940 que recoge una manifestación en París. El relato sobre Pétain y de Gaulle se distingue de alegaciones colectivas sobre colaboración. Respecto de Picasso, separar su candidatura como caso excepcional, las anécdotas de Breker, el salvoconducto y la caja bancaria —carentes de expediente en la entrevista— y la afiliación comunista de 1944 documentada por el museo."
+          "sha256": "1ababfad4e8ad1df64919a5f2c1b08305a7427d628117270b39dd70d113b43b8"
         },
         {
           "start": 700,
           "end": 1050,
-          "sha256": "8b596340e337843caf40157293e538a493f2edeff119b00b34277fbff1b5fb95",
-          "startSec": 1866,
-          "endSec": 2797,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se cierra la discusión sobre el peso relativo del frente oriental y Normandía. La oposición entre ambos frentes y las acusaciones de ocultamiento son interpretaciones del invitado. Le siguen la leyenda negra, carlismo, éxodo republicano, retornos y cooperación cultural en el exilio. Los motivos y cifras propuestos se registran como alegaciones o ejemplos y se conserva la nota biográfica de Marañón. La RANME sitúa su partida a París en otoño de 1936, frente al año 1937 que se dice en el episodio."
+          "sha256": "8b596340e337843caf40157293e538a493f2edeff119b00b34277fbff1b5fb95"
         },
         {
           "start": 1050,
           "end": 1400,
-          "sha256": "30dc9a459bde81e19f814f22e5b29e623515e1019fa10ab53ef042c6c5f794ad",
-          "startSec": 2793,
-          "endSec": 3735,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "El invitado ubica en enero de 1939 una escena de Marañón y Lequerica en una estación; el nombramiento oficial de Lequerica a Francia es de 10 de marzo. Se distingue ese dato de los detalles de la escena, del acto de 1941 y de la discusión de la «tercera España», que requieren fuentes propias. Se preservan las notas sobre Franco y Serrano Súñer y se contrastan con los decretos de septiembre de 1942. Las opiniones sobre la memoria, Paracuellos, fidelidades familiares y cambios sociales se atribuyen al invitado sin derivar vínculos o intenciones."
+          "sha256": "30dc9a459bde81e19f814f22e5b29e623515e1019fa10ab53ef042c6c5f794ad"
         },
         {
           "start": 1400,
           "end": 1750,
-          "sha256": "34ca76d73609323db296b4013364d9c189bd5cef07b9024ded7851fda6ae84a7",
-          "startSec": 3733,
-          "endSec": 4650,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se revisan las opiniones sobre miedo, estigma, propaganda y memoria histórica, y la secuencia filosofía-ideología que incluye Descartes, Kant y Hegel. La interpretación que el invitado hace de la Ley de Memoria Democrática se acota con su artículo 38. Los comentarios sobre precios, clima, identidad de género y migración son valoraciones del invitado. El pasaje incluye expresiones despectivas y causalidades que no aportan evidencia específica ni requieren entradas nuevas en el grafo."
+          "sha256": "34ca76d73609323db296b4013364d9c189bd5cef07b9024ded7851fda6ae84a7"
         },
         {
           "start": 1750,
           "end": 2182,
-          "sha256": "f7d4f9cd4bffdcb855d44a8ba707f108c71839908ade2189b4fb0b80438e3973",
-          "startSec": 4647,
-          "endSec": 5763,
-          "readAt": "2026-12-05",
-          "method": "Lectura directa de los segmentos del TXT original de Drive y cotejo con las anotaciones existentes.",
-          "findings": "Se cubren la lectura atribuida a Tolkien, la discusión religiosa sobre Iglesia, parusía, cifras de creyentes, testimonio y pensamiento tradicional, y las alusiones a C. S. Lewis y Chesterton. Son referencias o valoraciones contextuales, con posibles errores de reconocimiento en nombres y citas. El Decreto de Unificación se fecha por su texto original. La entrevista termina con la caracterización de la novela como esperpento y picaresca, la crítica literaria y la despedida. No se repiten perfiles ni se convierten valoraciones culturales o teológicas en hitos."
+          "sha256": "f7d4f9cd4bffdcb855d44a8ba707f108c71839908ade2189b4fb0b80438e3973"
         }
-      ],
-      "readbackCharacters": 125106
+      ]
     },
     "strictAudit": {
       "version": 1,

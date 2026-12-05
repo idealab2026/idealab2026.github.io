@@ -3355,10 +3355,10 @@
     {
       "id": "study-f15-nss-transmision-congreso-2025",
       "y": 2025.9178082191781,
-      "t": "Trump remite al Congreso la Estrategia de Seguridad Nacional de 2025",
+      "t": "Mensaje presidencial de remisión de la Estrategia de Seguridad Nacional de 2025",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 15 · comunicación presidencial",
-      "d": "El 2 de diciembre de 2025, Donald Trump remitió al Congreso estadounidense el documento de Estrategia de Seguridad Nacional correspondiente a su Administración. El documento tiene fecha de portada de noviembre de 2025 y define prioridades oficiales hacia el hemisferio occidental, Asia, Europa, Oriente Medio y África. Se registra el acto de transmisión como hecho, no las afirmaciones de éxito ni los pronósticos geopolíticos contenidos en el texto.",
+      "d": "El mensaje presidencial de remisión de la Estrategia de Seguridad Nacional al Congreso está fechado el 2 de diciembre de 2025. El Congressional Record registra su presentación en la Cámara y su remisión al Comité de Servicios Armados el 4 de diciembre. La portada del documento está fechada en noviembre de 2025.",
       "g": [
         "América"
       ],
@@ -3371,14 +3371,14 @@
         "sourceTitle": "2025 National Security Strategy · Casa Blanca",
         "sourceUrl": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
         "confirmedBy": {
-          "label": "American Presidency Project · Mensaje al Congreso · 2 de diciembre de 2025",
-          "url": "https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-the-national-security-strategy-the-united-states-0"
+          "label": "Congressional Record · sesión del 4 de diciembre de 2025 · mensaje fechado el día 2",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2025-12-04/pdf/CREC-2025-12-04.pdf#page=9"
         },
         "relatedTelarana": [
           "f15-nss-document",
           "f15-trump"
         ],
-        "methodologicalLimits": "Se acredita la publicación/transmisión del documento, no la veracidad de todas sus afirmaciones políticas ni la identidad binaria con la copia original cargada en NotebookLM."
+        "methodologicalLimits": "Se acredita la fecha del mensaje presidencial y su tramitación en la Cámara. Las afirmaciones políticas y las previsiones pertenecen a la Administración. La identidad binaria con la copia original de NotebookLM sigue pendiente."
       }
     },
     {
