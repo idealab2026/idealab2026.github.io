@@ -3606,7 +3606,7 @@
       "reviewComplete": false,
       "transcriptRequired": false,
       "docTranscriptCreated": false,
-      "rawTranscriptAvailable": true,
+      "rawTranscriptAvailable": false,
       "pagesReviewed": 33,
       "issuer": "The White House",
       "documentCoverDate": "2025-11",
@@ -3671,7 +3671,8 @@
           3
         ],
         "audioApplicable": false,
-        "fullEditorialQA": false
+        "fullEditorialQA": false,
+        "textArchivedInDrive": true
       },
       "congressRecordedDate": "2025-12-04"
     },
@@ -12617,7 +12618,8 @@
             3
           ],
           "audioApplicable": false,
-          "fullEditorialQA": false
+          "fullEditorialQA": false,
+          "textArchivedInDrive": true
         }
       },
       {
