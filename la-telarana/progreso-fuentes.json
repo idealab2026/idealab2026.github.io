@@ -8845,10 +8845,110 @@
       "sourceNodesDocumented": 17,
       "sourceRelationsDocumented": 20,
       "personsProfiled": 1,
-      "documentaryChecks": 5,
+      "documentaryChecks": 14,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "Se distinguen tradiciones religiosas y hechos contrastados; se evitan generalizaciones sobre persecución y economía. Decreto de 1492 fechado por el documento. Audio no cotejado.",
-      "lastUpdated": "2026-11-15"
+      "qualityNotes": "Se distinguen tradiciones religiosas y hechos contrastados; se evitan generalizaciones sobre persecución y economía. Decreto de 1492 fechado por el documento. Audio no cotejado.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (129.129 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "9cb89ef6d1bf13412bfbe116df83c031dde41ef0a4797d9a25c4046b775644be",
+        "unit": "characters",
+        "totalUnits": 129129,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 12000,
+            "sha256": "9a6454179daedb6e423ace6c8338157f957495a3ae7b44e6ff1fa3755fa15be0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Presentación de diversidad interna, prácticas y calendario. La analogía cultural del entrevistado queda atribuida como tal. Se conserva la distinción con religión y etnicidad, y la advertencia frente a generalizaciones económicas. Se registran apertura y corte publicitario como parte textual sin añadirlos al módulo."
+          },
+          {
+            "start": 12000,
+            "end": 24000,
+            "sha256": "31dbe215cc89d32bd33730fea8714408e4e844f1a0347c8a8300f3d163dd2d42",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Tradiciones patriarcales y mosaicas, samaritanos, interpretación del vocabulario antiguo y uso historiográfico de la Biblia. Se preserva la separación entre tradición, arqueología e hipótesis; la difusión histórica del término Palestina y la acuñación provincial requieren distinción."
+          },
+          {
+            "start": 24000,
+            "end": 36000,
+            "sha256": "a3bf5558fc24614289a37ae312302e6fd7c0405ecd0cd5c1393bbee3aa5b4a5c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Migraciones antiguas, Egipto y tradiciones mesopotámica y mosaica. La relación propuesta de los hicsos, el éxodo, Akenatón y la cronología de Abraham se mantienen como hipótesis de la entrevista, sin elevarlas a hechos. Se distingue analogía narrativa con los relatos mesopotámicos de identificación de personas históricas."
+          },
+          {
+            "start": 36000,
+            "end": 48000,
+            "sha256": "b2502df07cb78602c1e9a5e76deaf480f380917f13f8aec610f84e172185aa0c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Reinos de Israel y Judá, época helenística, reino cliente de Herodes, el Segundo Templo, primera guerra judeorromana y revuelta de Bar Kojba. Se conserva el contraste previo sobre diásporas anteriores a Roma; se separan destrucción del Templo en 70 y revuelta del siglo II. Lectura incluye analogías contemporáneas sin convertirlas en relaciones históricas."
+          },
+          {
+            "start": 48000,
+            "end": 60000,
+            "sha256": "5be8beeef6a3909c3cfa45c7b50588d66281618cf9ac42f6ebed17da92a18c96",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Diáspora tardoantigua, separación gradual de comunidades judías y cristianas, sitio de Dura Europos, persecuciones medievales y coexistencia bajo distintos regímenes islámicos. Se precisa la localización arqueológica y la fecha de la expulsión inglesa y se conservan las cautelas frente a generalizaciones."
+          },
+          {
+            "start": 60000,
+            "end": 72000,
+            "sha256": "2dddf9d745f863e239f8dff6c0aaf6ed73b6fe2ccf25e38920242cd8dc264054",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Migraciones transatlánticas de los siglos XIX y XX, alyot, visitas de Montefiore y desarrollo del sionismo político. Se atribuyen al entrevistado sus analogías nacionalistas y sus hipótesis sobre causalidad. Se preserva el contraste previo de Herzl y se diferencian los viajes de Montefiore, el barrio construido y el expediente Dreyfus."
+          },
+          {
+            "start": 72000,
+            "end": 84000,
+            "sha256": "fa5113fb74dcd61dd3669313e31cfe2b42c285c5e01adc16f0003315ab3a4aaf",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Discusión de migraciones otomano-americanas, antisemitismo religioso y racial, crédito y propaganda nazi. Se mantiene la crítica del estereotipo económico. El entrevistado declara que sus porcentajes de ejemplo son hipotéticos; no se tabulan como datos. Se preserva la distinción entre explicaciones del entrevistado y evidencia."
+          },
+          {
+            "start": 84000,
+            "end": 96000,
+            "sha256": "3068895aba8b2a2694d5316dc1cc6c8f5ef5c1b4c304d7543e88ee6ff8c5c8db",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Propaganda de la Alemania nazi, interpretaciones contemporáneas del entrevistado, transición al conflicto israelí-palestino y compromisos británicos en la Primera Guerra Mundial. Se prepara el contraste de la correspondencia Husein-McMahon con la cronología diplomática, sin resolver la disputa territorial mediante inferencias rígidas."
+          },
+          {
+            "start": 96000,
+            "end": 108000,
+            "sha256": "c7881bbdb10adcb63f8c59511ab1c36d099b28564d29444e0a92aeb46f5c3068",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Declaración Balfour, correspondencia de guerra, Mandato, violencia intercomunitaria y propuesta de partición. Se distinguen fecha, destinatario y texto de Balfour del Acuerdo Sykes-Picot, y la recomendación de 1947 de la declaración israelí de 1948. Las interpretaciones sobre responsabilidades se mantienen atribuidas."
+          },
+          {
+            "start": 108000,
+            "end": 120000,
+            "sha256": "41ec04f0a61728fc513db169ce44f6c18dcf9f9eee280bbd40368f0663eb5227",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Guerra de 1948, desplazamiento y población refugiada, administración de Cisjordania y Gaza, 1967 y retirada de Gaza. Se comprueba quién delimitó las fronteras de India y Pakistán y se precisan las fechas de 2005, 2006 y 2007. Las estimaciones, comparaciones políticas y afirmaciones cambiantes sobre ayuda humanitaria se dejan fuera del registro factual sin un marco verificable."
+          },
+          {
+            "start": 120000,
+            "end": 129129,
+            "sha256": "b42d02e7960040fdec1064ceec0f0edf3f89301b6d29087f19f0c0d79d44f6c6",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Cierre sobre el conflicto contemporáneo, escenarios de negociación, reconciliación europea y nacionalismos, rematado con una comparación entre Castilla y León. Las previsiones, los juicios políticos y las comparaciones de la entrevista se mantienen como opiniones. Se distingue la cronología medieval documentada de su uso argumentativo en el cierre."
+          }
+        ]
+      }
     },
     {
       "order": 58,
@@ -8865,10 +8965,54 @@
       "sourceNodesDocumented": 25,
       "sourceRelationsDocumented": 31,
       "personsProfiled": 4,
-      "documentaryChecks": 10,
+      "documentaryChecks": 13,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "Mateo 2, tradiciones coptas y patrimonio UNESCO se diferencian. El reconocimiento de las fiestas no verifica el viaje antiguo. Presentador y audio pendientes. Segunda revisión 17-11-2026: Mateo 2 y Lucas 2 comparados, aplicación tipológica de Oseas 11:1; santuario judío de Onías real pero emplazamiento discutido y ninguna visita personal documentada; monacato Wadi al-Natrun desarrollado siglos después; Ministerio egipcio, Iglesia copta y UNESCO 2022 se usan como testimonios de tradición/patrimonio, no como demostración del viaje. Dos offsets corregidos de nueve; 14 anclas literales exactas; se retiraron dos enlaces erróneos episodio→UNESCO/fiestas porque ninguno aparece en TXT. 3 biografías nuevas, una previa disponible. Sin verificación audiovisual.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "Mateo 2, tradiciones coptas y patrimonio UNESCO se diferencian. El reconocimiento de las fiestas no verifica el viaje antiguo. Presentador y audio pendientes. Segunda revisión 17-11-2026: Mateo 2 y Lucas 2 comparados, aplicación tipológica de Oseas 11:1; santuario judío de Onías real pero emplazamiento discutido y ninguna visita personal documentada; monacato Wadi al-Natrun desarrollado siglos después; Ministerio egipcio, Iglesia copta y UNESCO 2022 se usan como testimonios de tradición/patrimonio, no como demostración del viaje. Dos offsets corregidos de nueve; 14 anclas literales exactas; se retiraron dos enlaces erróneos episodio→UNESCO/fiestas porque ninguno aparece en TXT. 3 biografías nuevas, una previa disponible. Sin verificación audiovisual.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (38.132 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "0eca8445e6b2595409c84c404acb3c92ef1828b266411feba0982cfb37f63440",
+        "unit": "characters",
+        "totalUnits": 38132,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 10000,
+            "sha256": "06d89e3572f0ab1161d199f7261692719fea0be632262f46fc8f86c44cbabd12",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Cabecera del archivo, presentación de la charla y lectura de Mateo 2:13–23. Se conserva el contraste previo con Lucas y la lectura de la huida, la matanza y el retorno como relato atribuido a Mateo. Distinción entre la cita de Oseas y la reelaboración de Jeremías. El comentario sobre representaciones pictóricas del viaje y paralelos con Moisés ilustra la recepción cultural y la lectura literaria."
+          },
+          {
+            "start": 10000,
+            "end": 19500,
+            "sha256": "31bc2286d5ebdaf24732330766a574f356f136bcee9a0788cafb1ffbc68a67f0",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Continúa el paralelo literario con Moisés y el análisis de la documentación disponible. Se mantiene la distinción existente entre interpretación del evangelio, tradición copta y evidencia histórica sobre el viaje. La charla recorre Rafa, Al-Arish, Al-Farma, Bubastis, Mostorod, Bilbeis y Samanud. El recipiente y el pozo se presentan como elementos de la tradición devocional."
+          },
+          {
+            "start": 19500,
+            "end": 29200,
+            "sha256": "099b9da413f70b08adaefc3d99e8a6c248cc730deb654ccbd2b3424d378ce1ec",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "El recorrido narrado pasa por Saja, los monasterios de Uadi al Natrún, Matariya, el Viejo Cairo y Maadi. Se conservan las entradas ya publicadas de Matariya, el santuario de Onías y la iglesia de Abu Serga. La huella, las apariciones y las reliquias se registran como tradiciones atribuidas. El recorrido distingue los edificios e itinerarios documentables de los sucesos religiosos narrados."
+          },
+          {
+            "start": 29200,
+            "end": 38132,
+            "sha256": "045931a4eb0e354948948411b4dbe69de9a2cccd89b24ba5f4dbdbd68b5e6afa",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "El cierre sigue la ruta por el Egipto Medio hasta Al Muharraq y vuelve a la narración de Mateo sobre el retorno. Distingue la variante etíope presentada por el locutor, la tradición copta y la interpretación histórica expresa del locutor. La ruta ministerial incorpora Gebel el Teir, Al Muharraq y Dronka. La invitación comercial y el anuncio de la siguiente charla también se han leído y carecen de efectos sobre el grafo histórico."
+          }
+        ]
+      }
     },
     {
       "order": 59,
@@ -8941,10 +9085,110 @@
       "sourceNodesDocumented": 29,
       "sourceRelationsDocumented": 38,
       "personsProfiled": 0,
-      "documentaryChecks": 12,
+      "documentaryChecks": 26,
       "timelineVerifiedEventsCommitted": 1,
-      "qualityNotes": "Revisión documental 17-11-2026: 29 nodos y 38 relaciones, 16/16 anclas literales TXT, sin audio/minutajes comprobados. Contrastes sobre órdenes generales de huida en 1948, cristianos de Belén y causas migratorias, carta OLP de 1964, secuencia de promesas británicas 1915–17, estatutos diferenciados de Gaza/Cisjordania y ley lingüística israelí de 2018. 12 fichas nuevas, dos IDs reaprovechados de F62. Fuentes externas separadas de testimonios del episodio.",
-      "lastUpdated": "2026-11-17"
+      "qualityNotes": "Revisión documental 17-11-2026: 29 nodos y 38 relaciones, 16/16 anclas literales TXT, sin audio/minutajes comprobados. Contrastes sobre órdenes generales de huida en 1948, cristianos de Belén y causas migratorias, carta OLP de 1964, secuencia de promesas británicas 1915–17, estatutos diferenciados de Gaza/Cisjordania y ley lingüística israelí de 2018. 12 fichas nuevas, dos IDs reaprovechados de F62. Fuentes externas separadas de testimonios del episodio.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (116.068 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "9b7c661ea48f3af0df3cba4cf3b8d53ce6daceec1c3709b0be696a9f0cd48d48",
+        "unit": "characters",
+        "totalUnits": 116068,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 11000,
+            "sha256": "1c04d504e62ef2d8b773701f7947a761adc9beb4bfe84228293d294ea130f0bb",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "El original abre con un montaje de declaraciones y la conversación de Roberto Vaquero con Alberto Garín. El invitado relata su estancia en Jerusalén y experiencias en la Ciudad Vieja. Su lectura sobre Belén se mantiene como afirmación atribuida y ya contrastada con la encuesta del PCPSR. Reconciliada la secuencia de la resolución de partición, la guerra de 1947–1949, el control egipcio de Gaza y el jordano de Cisjordania. Los contrafactuales militares y las tesis sobre una intención compartida se mantienen fuera del registro factual. Identificados como actores el rey Abdalá, la Legión Árabe, los gobiernos vecinos y la OLP. Se coteja el paso de la OLP de Jordania al Líbano y se separa su cronología de la explicación del entrevistado sobre las causas de la guerra civil libanesa."
+          },
+          {
+            "start": 11000,
+            "end": 21900,
+            "sha256": "10f9db7392cd0af4b9dab150990fb4f5157b89d2e8912ad68bb68f902b0d72c9",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Los interlocutores discuten presencia judía histórica, identidades en el mundo romano, estimaciones demográficas de Jerusalén y migraciones de finales del siglo XIX. Se registran como interpretaciones y estimaciones las mayorías demográficas, la fecha de su cambio y la supuesta uniformidad en las compraventas. Aparecen las primeras aliyot, Moses Montefiore y las migraciones a América. La mención a la filantropía, la evolución de la población y la atribución de mejoras económicas son afirmaciones distintas. La pausa comercial se incluye en el rango leído."
+          },
+          {
+            "start": 21900,
+            "end": 32900,
+            "sha256": "1105b95ff75bfa6247cc760765354b705ebd6238a13b3fcf4a238438a1dd8326",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Convivencia otomana, Jóvenes Turcos y genocidio armenio se atribuyen a instituciones y actores identificados. El paralelismo propuesto por Garín sobre distintos episodios de violencia queda tratado como interpretación, sin proyectar responsabilidad sobre poblaciones. Se detectan confusiones cronológicas en la mención a 1918 y en la fecha del episodio de Hebrón. El informe del Mandato y las actas de la Sociedad de Naciones sitúan el episodio de Hebrón en agosto de 1929. Continúa una discusión lingüística y de identidad. La afirmación sobre el estatus del hebreo y del árabe se remite al contraste ya publicado sobre la ley básica de 2018."
+          },
+          {
+            "start": 32900,
+            "end": 44400,
+            "sha256": "73d4409897aaeca3a65de757ce4960b082c018098d218ab56e20961d084c1a50",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Los compromisos británicos y la resolución de 1947 se reconcilian con los contrastes vigentes de Balfour, Huséin–McMahon, Sykes-Picot, Nakba y la secuencia del Mandato. Se proponen paralelos entre Palestina, las fronteras polaco-alemanas y la partición de la India. Se distingue cada marco jurídico y se trata como interpretación del entrevistado su analogía sobre los desplazamientos. Se mantienen atribuidas las cifras aproximadas, las generalizaciones sobre países receptores y las opiniones sobre la hipótesis de dos Estados y los asentamientos."
+          },
+          {
+            "start": 44400,
+            "end": 56000,
+            "sha256": "7ae3f8e560fb152d21aab36c5cc046e131d80efa308268252cd9f15b75fd49f9",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Los interlocutores discuten los orígenes de varias fronteras contemporáneas, los derechos de residentes y descendientes y escenarios hipotéticos de restitución. Los juicios sobre la supuesta artificialidad de Estados quedan atribuidos. Se identifica una discordancia puntual sobre la fecha de proclamación de Israel. La nota añade referencia primaria al dato de 1948 que ya figuraba en el módulo. La mención de una familia como ejemplo se mantiene en calidad de anécdota. Las comparaciones partidistas y las alusiones a limpiezas étnicas no constituyen una determinación judicial."
+          },
+          {
+            "start": 56000,
+            "end": 66800,
+            "sha256": "321de79e7c6dec12e91916cba5c070c4a859e6884719e3b31c9c49e0bcd80a17",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Comparaciones políticas con Irán y discusión sobre Hamás, posibles garantías internacionales y propuestas de retirada de asentamientos. Se conservan como propuestas y opiniones las soluciones planteadas por los interlocutores. Se cotejan la referencia a la retirada del Sinaí y la concreción del desmantelamiento de asentamientos de Gaza bajo el gobierno de Ariel Sharón. Se distinguen las fechas y regímenes de ambas decisiones. La alusión al juicio por corrupción de Benjamin Netanyahu se separa de la predicción del entrevistado. Las impresiones sobre dirigentes, corrientes religiosas y acceso a Jericó se conservan atribuidas. El contraste publicado de Oslo 1993 y Gaza–Jericó 1994 se mantiene."
+          },
+          {
+            "start": 66800,
+            "end": 77800,
+            "sha256": "954f193b46279d9d72d37e09b13008fab246993a13df5d302cd0b56da4feb2e6",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "El tramo mezcla anécdotas de controles militares, la historia de grupos armados y reacciones a los ataques del 7 de octubre de 2023. Se contrasta el informe de la comisión de investigación. Las aseveraciones individuales se mantienen atribuidas en el expediente. Se detecta un cruce de fecha y protagonista en la referencia a la Conferencia de Madrid. La intervención de Isaac Shamir en 1991 queda cotejada con el acta de Naciones Unidas. Se distinguen la posición favorable a dos Estados, que comparten los interlocutores, y las opiniones sobre actores actuales. Se registra por separado la cronología de la retirada de Gaza, las elecciones de 2006 y el control de Gaza en 2007."
+          },
+          {
+            "start": 77800,
+            "end": 89500,
+            "sha256": "3211793adfd8185792feff3a9129d6bd383a510514f1a41f6e7b6b2f084113a0",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Se leen las comparaciones de posguerra y la discusión sobre distintas explicaciones del ascenso de Hamás. Las alegaciones sobre financiación y las hipótesis de intenciones se mantienen diferenciadas y atribuidas. Se coteja el primer mandato de Netanyahu y se distinguen los asesinatos políticos históricos citados de las inferencias sobre motivaciones actuales. Se separan las posiciones individuales de las de las poblaciones. Maruán Barguti aparece como posible interlocutor según Garín. El resultado judicial israelí de 2004 se documenta mediante la Unión Interparlamentaria, que también recoge objeciones sobre las garantías del proceso."
+          },
+          {
+            "start": 89500,
+            "end": 100600,
+            "sha256": "6275ac4b49bdc923fdc83194c4105917f03e0f8be28b673caab04fb53fd90368",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Continúan los escenarios de dos Estados, las experiencias con mapas y las valoraciones de los interlocutores sobre el gobierno israelí. Los cálculos de rehenes y las previsiones políticas se limitan al contexto de la conversación. Se conserva la cronología documentada de Madrid y Oslo y se identifica el ataque en Doha al que alude la entrevista. Las conjeturas sobre mediaciones reservadas no se incorporan como hechos. La discusión pasa a la política exterior de España. Se conserva la separación entre la fecha de establecimiento de relaciones diplomáticas y la interpretación de Garín sobre las motivaciones de políticos españoles."
+          },
+          {
+            "start": 100600,
+            "end": 108400,
+            "sha256": "e344b118b581849e704dc6c1f85e9fae7f997d8fad5759e4e815864521415aa6",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Se revisa el tramo sobre Josep Borrell, España, las flotillas y la comparación con episodios de Líbano y de una misión arqueológica en Yemen. Las valoraciones personales, las motivaciones atribuidas y los relatos no verificables permanecen en calidad de testimonios. El episodio cambia de asunto al final del tramo y pasa al libro del invitado sobre la Revolución francesa."
+          },
+          {
+            "start": 108400,
+            "end": 116068,
+            "sha256": "a0bc8ca030c691357b1e80b068bb6c61d08376c4656c53193825b22d37f748c5",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "El cierre comenta el libro sobre la Revolución francesa, la cronología como método y el libro sobre el Renacimiento anunciado para el 17 de septiembre de 2025. Las tesis artísticas e históricas del tramo pertenecen a la conversación editorial final. Se incluye la despedida en la revisión, sin convertir la promoción editorial en un hecho del conflicto. La mención interna a septiembre de 2025 sitúa el marco temporal de los comentarios de coyuntura."
+          }
+        ]
+      }
     },
     {
       "order": 61,
@@ -9121,10 +9365,38 @@
       "sourceNodesDocumented": 45,
       "sourceRelationsDocumented": 63,
       "personsProfiled": 8,
-      "documentaryChecks": 13,
+      "documentaryChecks": 17,
       "timelineVerifiedEventsCommitted": 0,
-      "qualityNotes": "Segunda revisión 18-11-2026: 45 entidades, 63 aristas, 38/38 anclas exactas TXT NotebookLM (11 previas + 27 nuevas). Corregidos Ramsés II, Merneptah, Hicsos/apiru, localización templo no probada, diferencias Primer/Segundo Templo, Gerizim, 722/587/539, guerra siria c.200, macabeos 167/164/153/142, Pompeyo 63 y Herodes 40/37. Audio/minutajes sin cotejar; publicidad final ajena al tema excluida.",
-      "lastUpdated": "2026-11-18"
+      "qualityNotes": "Segunda revisión 18-11-2026: 45 entidades, 63 aristas, 38/38 anclas exactas TXT NotebookLM (11 previas + 27 nuevas). Corregidos Ramsés II, Merneptah, Hicsos/apiru, localización templo no probada, diferencias Primer/Segundo Templo, Gerizim, 722/587/539, guerra siria c.200, macabeos 167/164/153/142, Pompeyo 63 y Herodes 40/37. Audio/minutajes sin cotejar; publicidad final ajena al tema excluida.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (13.974 caracteres). La huella se conserva y el recuento pasa de 13.973 puntos de código a 13.974 unidades UTF-16 por un carácter suplementario. Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
+        "unit": "characters",
+        "totalUnits": 13974,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 8000,
+            "sha256": "bf8e07fbc2e5ddd8c76ba2bd085cfc717701a46f8aadb0065dfe3ba728549008",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Lectura directa del primer tramo: Abraham se presenta en el marco de las tradiciones patriarcales, mientras hicsos y apiru se tratan como categorías históricas diferentes. Se conservan el contraste Ramsés II y la estela de Merneptah, la cautela sobre las estructuras de Jerusalén y la cronología de Israel y Judá. Se documentan la referencia dinástica de Tel Dan y las fechas distintas de Nínive y Harrán."
+          },
+          {
+            "start": 8000,
+            "end": 13974,
+            "sha256": "c7f6cedf820c3f2c042761a621e905e3c6b6d19bef504fe8232c53c4c948e595",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+            "findings": "Lectura directa del segundo tramo: regreso bajo dominio persa, Segundo Templo, conflictos helenísticos y sucesión asmonea. Se preserva la cronología contrastada del módulo, incluida la intervención de Pompeyo y la llegada al poder de Herodes. El texto se completa con el contraste sobre Salomé Alejandra y el puerto de Sebastos. El cierre comercial se leyó como parte de la fuente y queda fuera de las notas históricas."
+          }
+        ]
+      }
     },
     {
       "order": 66,
@@ -9141,10 +9413,62 @@
       "sourceNodesDocumented": 41,
       "sourceRelationsDocumented": 56,
       "personsProfiled": 6,
-      "documentaryChecks": 14,
+      "documentaryChecks": 18,
       "timelineVerifiedEventsCommitted": 0,
-      "qualityNotes": "Segunda revisión 18-11-2026: 41 entidades y 56 relaciones; 33/33 anclas literales exactas en subtítulos NotebookLM (10 previas + 23 nuevas), 0 audio y 0 minutajes cotejados. Diferenciadas fuentes retrospectivas, noticias sobre comunidades cristianas y arqueología de contexto: Tácito, Plinio, Suetonio, Josefo/Santiago, Luciano, Mara, Alexamenos, Juan Bautista, Yeshu. Osarios, Nazaret y calcáneo Yehohanan no son pruebas materiales de Jesús individual. Siclo de Tiro no acredita móvil económico; radiocarbono de muestras de Sábana Santa 1260–1390. Falta transcripción humana y audio.",
-      "lastUpdated": "2026-11-18"
+      "qualityNotes": "Segunda revisión 18-11-2026: 41 entidades y 56 relaciones; 33/33 anclas literales exactas en subtítulos NotebookLM (10 previas + 23 nuevas), 0 audio y 0 minutajes cotejados. Diferenciadas fuentes retrospectivas, noticias sobre comunidades cristianas y arqueología de contexto: Tácito, Plinio, Suetonio, Josefo/Santiago, Luciano, Mara, Alexamenos, Juan Bautista, Yeshu. Osarios, Nazaret y calcáneo Yehohanan no son pruebas materiales de Jesús individual. Siclo de Tiro no acredita móvil económico; radiocarbono de muestras de Sábana Santa 1260–1390. Falta transcripción humana y audio.\n05/12/2026. Leído íntegramente el TXT original de Drive sin minutaje (24.493 caracteres). Pendientes cotejo con el audio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-12-05",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "bf6ddf2bdae9867807a4544b902c2262afeef367a7c111b16eb3390e2c8448d2",
+        "unit": "characters",
+        "totalUnits": 24493,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 5101,
+            "sha256": "4dc19acefafc26a7486d674f6b1f1b059c404f35904f1c7ceb8f3ff628a96ed4",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Cabecera íntegra y planteamiento. Se conserva la distinción entre pregunta histórica y creencia religiosa. Se reusa la evaluación de los criterios de vergüenza y atestación múltiple. Se revisan las referencias de Tácito, Plinio y Suetonio, diferenciando texto antiguo, opinión del autor y las atribuciones modernas sobre fuentes, independencia y método de ejecución."
+          },
+          {
+            "start": 5101,
+            "end": 10170,
+            "sha256": "d62efa0ffdfd34787c6a573cba8d794e0405190149264d03c235ccc33a1c053c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se sigue la secuencia de Luciano, Mara bar Serapión, el grafito conocido como Alexámenos y Flavio Josefo. Se preserva la crítica de datación, lectura polémica, identificación y transmisión de cada testimonio. Se distingue el Testimonium de la referencia a Santiago y del pasaje de Juan el Bautista."
+          },
+          {
+            "start": 10170,
+            "end": 14995,
+            "sha256": "4516e4d6c561462ebc65d048ecadcf4e6afeacf705ac96df1bc33ec1208de805",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se verifican los pasajes sobre Maqueronte, el Yeshu de la literatura rabínica, los evangelios y Gálatas. Se conservan las notas de crítica sobre dependencia textual, antigüedad y parentesco. Las pruebas materiales sobre Pilato y el osario se tratan como contexto, con sus límites epigráficos y de identificación."
+          },
+          {
+            "start": 14995,
+            "end": 19898,
+            "sha256": "a040e372a2a6e9c0c8b3d974c47d2358add1f416829ddd0365173581b8813233",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se preservan los hallazgos de Nazaret y de la época romana como contexto. Se acota la horquilla de datación de la embarcación de Galilea y se verifica la composición mixta y datación de las monedas de Isfiya. La interpretación financiera del episodio de los cambistas permanece como hipótesis. Se conserva la datación de las muestras de la Sábana Santa."
+          },
+          {
+            "start": 19898,
+            "end": 24493,
+            "sha256": "310cb30e5ec9736a260d384bd4b83f793bfac6d4ce4f24bf57f08539b39d041b",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+            "findings": "Se revisan la cronología literaria medieval del Grial, la recapitulación y el listado de lugares. Se documentan dos sinagogas del periodo del Segundo Templo en Migdal. Se distingue la verificación de un entorno arqueológico de una identificación personal. Se lee el cierre íntegro."
+          }
+        ]
+      }
     },
     {
       "order": 67,
@@ -25205,7 +25529,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25218,7 +25542,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25232,11 +25556,161 @@
             "entities": 17,
             "relations": 20,
             "biographies": 1,
-            "statements": 10,
-            "independentChecks": 5,
+            "statements": 19,
+            "independentChecks": 14,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar audio y turnos; continuar revisión por épocas y matizar comparaciones sobre persecución, identidad y economía con fuentes históricas independientes."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (129.129 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "9cb89ef6d1bf13412bfbe116df83c031dde41ef0a4797d9a25c4046b775644be",
+            "totalCharacters": 129129,
+            "reviewedRanges": [
+              [
+                0,
+                12000
+              ],
+              [
+                12000,
+                24000
+              ],
+              [
+                24000,
+                36000
+              ],
+              [
+                36000,
+                48000
+              ],
+              [
+                48000,
+                60000
+              ],
+              [
+                60000,
+                72000
+              ],
+              [
+                72000,
+                84000
+              ],
+              [
+                84000,
+                96000
+              ],
+              [
+                96000,
+                108000
+              ],
+              [
+                108000,
+                120000
+              ],
+              [
+                120000,
+                129129
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "9cb89ef6d1bf13412bfbe116df83c031dde41ef0a4797d9a25c4046b775644be",
+          "unit": "characters",
+          "totalUnits": 129129,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 12000,
+              "sha256": "9a6454179daedb6e423ace6c8338157f957495a3ae7b44e6ff1fa3755fa15be0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Presentación de diversidad interna, prácticas y calendario. La analogía cultural del entrevistado queda atribuida como tal. Se conserva la distinción con religión y etnicidad, y la advertencia frente a generalizaciones económicas. Se registran apertura y corte publicitario como parte textual sin añadirlos al módulo."
+            },
+            {
+              "start": 12000,
+              "end": 24000,
+              "sha256": "31dbe215cc89d32bd33730fea8714408e4e844f1a0347c8a8300f3d163dd2d42",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Tradiciones patriarcales y mosaicas, samaritanos, interpretación del vocabulario antiguo y uso historiográfico de la Biblia. Se preserva la separación entre tradición, arqueología e hipótesis; la difusión histórica del término Palestina y la acuñación provincial requieren distinción."
+            },
+            {
+              "start": 24000,
+              "end": 36000,
+              "sha256": "a3bf5558fc24614289a37ae312302e6fd7c0405ecd0cd5c1393bbee3aa5b4a5c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Migraciones antiguas, Egipto y tradiciones mesopotámica y mosaica. La relación propuesta de los hicsos, el éxodo, Akenatón y la cronología de Abraham se mantienen como hipótesis de la entrevista, sin elevarlas a hechos. Se distingue analogía narrativa con los relatos mesopotámicos de identificación de personas históricas."
+            },
+            {
+              "start": 36000,
+              "end": 48000,
+              "sha256": "b2502df07cb78602c1e9a5e76deaf480f380917f13f8aec610f84e172185aa0c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Reinos de Israel y Judá, época helenística, reino cliente de Herodes, el Segundo Templo, primera guerra judeorromana y revuelta de Bar Kojba. Se conserva el contraste previo sobre diásporas anteriores a Roma; se separan destrucción del Templo en 70 y revuelta del siglo II. Lectura incluye analogías contemporáneas sin convertirlas en relaciones históricas."
+            },
+            {
+              "start": 48000,
+              "end": 60000,
+              "sha256": "5be8beeef6a3909c3cfa45c7b50588d66281618cf9ac42f6ebed17da92a18c96",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Diáspora tardoantigua, separación gradual de comunidades judías y cristianas, sitio de Dura Europos, persecuciones medievales y coexistencia bajo distintos regímenes islámicos. Se precisa la localización arqueológica y la fecha de la expulsión inglesa y se conservan las cautelas frente a generalizaciones."
+            },
+            {
+              "start": 60000,
+              "end": 72000,
+              "sha256": "2dddf9d745f863e239f8dff6c0aaf6ed73b6fe2ccf25e38920242cd8dc264054",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Migraciones transatlánticas de los siglos XIX y XX, alyot, visitas de Montefiore y desarrollo del sionismo político. Se atribuyen al entrevistado sus analogías nacionalistas y sus hipótesis sobre causalidad. Se preserva el contraste previo de Herzl y se diferencian los viajes de Montefiore, el barrio construido y el expediente Dreyfus."
+            },
+            {
+              "start": 72000,
+              "end": 84000,
+              "sha256": "fa5113fb74dcd61dd3669313e31cfe2b42c285c5e01adc16f0003315ab3a4aaf",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Discusión de migraciones otomano-americanas, antisemitismo religioso y racial, crédito y propaganda nazi. Se mantiene la crítica del estereotipo económico. El entrevistado declara que sus porcentajes de ejemplo son hipotéticos; no se tabulan como datos. Se preserva la distinción entre explicaciones del entrevistado y evidencia."
+            },
+            {
+              "start": 84000,
+              "end": 96000,
+              "sha256": "3068895aba8b2a2694d5316dc1cc6c8f5ef5c1b4c304d7543e88ee6ff8c5c8db",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Propaganda de la Alemania nazi, interpretaciones contemporáneas del entrevistado, transición al conflicto israelí-palestino y compromisos británicos en la Primera Guerra Mundial. Se prepara el contraste de la correspondencia Husein-McMahon con la cronología diplomática, sin resolver la disputa territorial mediante inferencias rígidas."
+            },
+            {
+              "start": 96000,
+              "end": 108000,
+              "sha256": "c7881bbdb10adcb63f8c59511ab1c36d099b28564d29444e0a92aeb46f5c3068",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Declaración Balfour, correspondencia de guerra, Mandato, violencia intercomunitaria y propuesta de partición. Se distinguen fecha, destinatario y texto de Balfour del Acuerdo Sykes-Picot, y la recomendación de 1947 de la declaración israelí de 1948. Las interpretaciones sobre responsabilidades se mantienen atribuidas."
+            },
+            {
+              "start": 108000,
+              "end": 120000,
+              "sha256": "41ec04f0a61728fc513db169ce44f6c18dcf9f9eee280bbd40368f0663eb5227",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Guerra de 1948, desplazamiento y población refugiada, administración de Cisjordania y Gaza, 1967 y retirada de Gaza. Se comprueba quién delimitó las fronteras de India y Pakistán y se precisan las fechas de 2005, 2006 y 2007. Las estimaciones, comparaciones políticas y afirmaciones cambiantes sobre ayuda humanitaria se dejan fuera del registro factual sin un marco verificable."
+            },
+            {
+              "start": 120000,
+              "end": 129129,
+              "sha256": "b42d02e7960040fdec1064ceec0f0edf3f89301b6d29087f19f0c0d79d44f6c6",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Cierre sobre el conflicto contemporáneo, escenarios de negociación, reconciliación europea y nacionalismos, rematado con una comparación entre Castilla y León. Las previsiones, los juicios políticos y las comparaciones de la entrevista se mantienen como opiniones. Se distingue la cronología medieval documentada de su uso argumentativo en el cierre."
+            }
+          ]
         }
       },
       {
@@ -25260,7 +25734,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-17",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25273,7 +25747,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25287,11 +25761,77 @@
             "entities": 25,
             "relations": 31,
             "biographies": 4,
-            "statements": 14,
-            "independentChecks": 10,
+            "statements": 17,
+            "independentChecks": 13,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar íntegramente audio y voces; verificar la historia de cada tradición copta y la transmisión de sus textos, sin confundir una ruta de peregrinación con un itinerario del siglo I; revisar procedencia de las dos asociaciones UNESCO retiradas."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (38.132 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "0eca8445e6b2595409c84c404acb3c92ef1828b266411feba0982cfb37f63440",
+            "totalCharacters": 38132,
+            "reviewedRanges": [
+              [
+                0,
+                10000
+              ],
+              [
+                10000,
+                19500
+              ],
+              [
+                19500,
+                29200
+              ],
+              [
+                29200,
+                38132
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "0eca8445e6b2595409c84c404acb3c92ef1828b266411feba0982cfb37f63440",
+          "unit": "characters",
+          "totalUnits": 38132,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 10000,
+              "sha256": "06d89e3572f0ab1161d199f7261692719fea0be632262f46fc8f86c44cbabd12",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Cabecera del archivo, presentación de la charla y lectura de Mateo 2:13–23. Se conserva el contraste previo con Lucas y la lectura de la huida, la matanza y el retorno como relato atribuido a Mateo. Distinción entre la cita de Oseas y la reelaboración de Jeremías. El comentario sobre representaciones pictóricas del viaje y paralelos con Moisés ilustra la recepción cultural y la lectura literaria."
+            },
+            {
+              "start": 10000,
+              "end": 19500,
+              "sha256": "31bc2286d5ebdaf24732330766a574f356f136bcee9a0788cafb1ffbc68a67f0",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Continúa el paralelo literario con Moisés y el análisis de la documentación disponible. Se mantiene la distinción existente entre interpretación del evangelio, tradición copta y evidencia histórica sobre el viaje. La charla recorre Rafa, Al-Arish, Al-Farma, Bubastis, Mostorod, Bilbeis y Samanud. El recipiente y el pozo se presentan como elementos de la tradición devocional."
+            },
+            {
+              "start": 19500,
+              "end": 29200,
+              "sha256": "099b9da413f70b08adaefc3d99e8a6c248cc730deb654ccbd2b3424d378ce1ec",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "El recorrido narrado pasa por Saja, los monasterios de Uadi al Natrún, Matariya, el Viejo Cairo y Maadi. Se conservan las entradas ya publicadas de Matariya, el santuario de Onías y la iglesia de Abu Serga. La huella, las apariciones y las reliquias se registran como tradiciones atribuidas. El recorrido distingue los edificios e itinerarios documentables de los sucesos religiosos narrados."
+            },
+            {
+              "start": 29200,
+              "end": 38132,
+              "sha256": "045931a4eb0e354948948411b4dbe69de9a2cccd89b24ba5f4dbdbd68b5e6afa",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "El cierre sigue la ruta por el Egipto Medio hasta Al Muharraq y vuelve a la narración de Mateo sobre el retorno. Distingue la variante etíope presentada por el locutor, la tradición copta y la interpretación histórica expresa del locutor. La ruta ministerial incorpora Gebel el Teir, Al Muharraq y Dronka. La invitación comercial y el anuncio de la siguiente charla también se han leído y carecen de efectos sobre el grafo histórico."
+            }
+          ]
         }
       },
       {
@@ -25424,7 +25964,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25437,7 +25977,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25448,14 +25988,164 @@
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica_ni_audiovisual",
           "audioVerified": false,
           "signals": {
-            "entities": 17,
-            "relations": 20,
+            "entities": 29,
+            "relations": 38,
             "biographies": 0,
-            "statements": 9,
-            "independentChecks": 4,
+            "statements": 23,
+            "independentChecks": 26,
             "verifiedTimelineEvents": 1
           },
-          "nextAction": "Cotejar audio y voces; ampliar revisión cronológica y contrastar declaraciones políticas y experiencias personales con fuentes de su periodo."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (116.068 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "9b7c661ea48f3af0df3cba4cf3b8d53ce6daceec1c3709b0be696a9f0cd48d48",
+            "totalCharacters": 116068,
+            "reviewedRanges": [
+              [
+                0,
+                11000
+              ],
+              [
+                11000,
+                21900
+              ],
+              [
+                21900,
+                32900
+              ],
+              [
+                32900,
+                44400
+              ],
+              [
+                44400,
+                56000
+              ],
+              [
+                56000,
+                66800
+              ],
+              [
+                66800,
+                77800
+              ],
+              [
+                77800,
+                89500
+              ],
+              [
+                89500,
+                100600
+              ],
+              [
+                100600,
+                108400
+              ],
+              [
+                108400,
+                116068
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "9b7c661ea48f3af0df3cba4cf3b8d53ce6daceec1c3709b0be696a9f0cd48d48",
+          "unit": "characters",
+          "totalUnits": 116068,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 11000,
+              "sha256": "1c04d504e62ef2d8b773701f7947a761adc9beb4bfe84228293d294ea130f0bb",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "El original abre con un montaje de declaraciones y la conversación de Roberto Vaquero con Alberto Garín. El invitado relata su estancia en Jerusalén y experiencias en la Ciudad Vieja. Su lectura sobre Belén se mantiene como afirmación atribuida y ya contrastada con la encuesta del PCPSR. Reconciliada la secuencia de la resolución de partición, la guerra de 1947–1949, el control egipcio de Gaza y el jordano de Cisjordania. Los contrafactuales militares y las tesis sobre una intención compartida se mantienen fuera del registro factual. Identificados como actores el rey Abdalá, la Legión Árabe, los gobiernos vecinos y la OLP. Se coteja el paso de la OLP de Jordania al Líbano y se separa su cronología de la explicación del entrevistado sobre las causas de la guerra civil libanesa."
+            },
+            {
+              "start": 11000,
+              "end": 21900,
+              "sha256": "10f9db7392cd0af4b9dab150990fb4f5157b89d2e8912ad68bb68f902b0d72c9",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Los interlocutores discuten presencia judía histórica, identidades en el mundo romano, estimaciones demográficas de Jerusalén y migraciones de finales del siglo XIX. Se registran como interpretaciones y estimaciones las mayorías demográficas, la fecha de su cambio y la supuesta uniformidad en las compraventas. Aparecen las primeras aliyot, Moses Montefiore y las migraciones a América. La mención a la filantropía, la evolución de la población y la atribución de mejoras económicas son afirmaciones distintas. La pausa comercial se incluye en el rango leído."
+            },
+            {
+              "start": 21900,
+              "end": 32900,
+              "sha256": "1105b95ff75bfa6247cc760765354b705ebd6238a13b3fcf4a238438a1dd8326",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Convivencia otomana, Jóvenes Turcos y genocidio armenio se atribuyen a instituciones y actores identificados. El paralelismo propuesto por Garín sobre distintos episodios de violencia queda tratado como interpretación, sin proyectar responsabilidad sobre poblaciones. Se detectan confusiones cronológicas en la mención a 1918 y en la fecha del episodio de Hebrón. El informe del Mandato y las actas de la Sociedad de Naciones sitúan el episodio de Hebrón en agosto de 1929. Continúa una discusión lingüística y de identidad. La afirmación sobre el estatus del hebreo y del árabe se remite al contraste ya publicado sobre la ley básica de 2018."
+            },
+            {
+              "start": 32900,
+              "end": 44400,
+              "sha256": "73d4409897aaeca3a65de757ce4960b082c018098d218ab56e20961d084c1a50",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Los compromisos británicos y la resolución de 1947 se reconcilian con los contrastes vigentes de Balfour, Huséin–McMahon, Sykes-Picot, Nakba y la secuencia del Mandato. Se proponen paralelos entre Palestina, las fronteras polaco-alemanas y la partición de la India. Se distingue cada marco jurídico y se trata como interpretación del entrevistado su analogía sobre los desplazamientos. Se mantienen atribuidas las cifras aproximadas, las generalizaciones sobre países receptores y las opiniones sobre la hipótesis de dos Estados y los asentamientos."
+            },
+            {
+              "start": 44400,
+              "end": 56000,
+              "sha256": "7ae3f8e560fb152d21aab36c5cc046e131d80efa308268252cd9f15b75fd49f9",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Los interlocutores discuten los orígenes de varias fronteras contemporáneas, los derechos de residentes y descendientes y escenarios hipotéticos de restitución. Los juicios sobre la supuesta artificialidad de Estados quedan atribuidos. Se identifica una discordancia puntual sobre la fecha de proclamación de Israel. La nota añade referencia primaria al dato de 1948 que ya figuraba en el módulo. La mención de una familia como ejemplo se mantiene en calidad de anécdota. Las comparaciones partidistas y las alusiones a limpiezas étnicas no constituyen una determinación judicial."
+            },
+            {
+              "start": 56000,
+              "end": 66800,
+              "sha256": "321de79e7c6dec12e91916cba5c070c4a859e6884719e3b31c9c49e0bcd80a17",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Comparaciones políticas con Irán y discusión sobre Hamás, posibles garantías internacionales y propuestas de retirada de asentamientos. Se conservan como propuestas y opiniones las soluciones planteadas por los interlocutores. Se cotejan la referencia a la retirada del Sinaí y la concreción del desmantelamiento de asentamientos de Gaza bajo el gobierno de Ariel Sharón. Se distinguen las fechas y regímenes de ambas decisiones. La alusión al juicio por corrupción de Benjamin Netanyahu se separa de la predicción del entrevistado. Las impresiones sobre dirigentes, corrientes religiosas y acceso a Jericó se conservan atribuidas. El contraste publicado de Oslo 1993 y Gaza–Jericó 1994 se mantiene."
+            },
+            {
+              "start": 66800,
+              "end": 77800,
+              "sha256": "954f193b46279d9d72d37e09b13008fab246993a13df5d302cd0b56da4feb2e6",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "El tramo mezcla anécdotas de controles militares, la historia de grupos armados y reacciones a los ataques del 7 de octubre de 2023. Se contrasta el informe de la comisión de investigación. Las aseveraciones individuales se mantienen atribuidas en el expediente. Se detecta un cruce de fecha y protagonista en la referencia a la Conferencia de Madrid. La intervención de Isaac Shamir en 1991 queda cotejada con el acta de Naciones Unidas. Se distinguen la posición favorable a dos Estados, que comparten los interlocutores, y las opiniones sobre actores actuales. Se registra por separado la cronología de la retirada de Gaza, las elecciones de 2006 y el control de Gaza en 2007."
+            },
+            {
+              "start": 77800,
+              "end": 89500,
+              "sha256": "3211793adfd8185792feff3a9129d6bd383a510514f1a41f6e7b6b2f084113a0",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Se leen las comparaciones de posguerra y la discusión sobre distintas explicaciones del ascenso de Hamás. Las alegaciones sobre financiación y las hipótesis de intenciones se mantienen diferenciadas y atribuidas. Se coteja el primer mandato de Netanyahu y se distinguen los asesinatos políticos históricos citados de las inferencias sobre motivaciones actuales. Se separan las posiciones individuales de las de las poblaciones. Maruán Barguti aparece como posible interlocutor según Garín. El resultado judicial israelí de 2004 se documenta mediante la Unión Interparlamentaria, que también recoge objeciones sobre las garantías del proceso."
+            },
+            {
+              "start": 89500,
+              "end": 100600,
+              "sha256": "6275ac4b49bdc923fdc83194c4105917f03e0f8be28b673caab04fb53fd90368",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Continúan los escenarios de dos Estados, las experiencias con mapas y las valoraciones de los interlocutores sobre el gobierno israelí. Los cálculos de rehenes y las previsiones políticas se limitan al contexto de la conversación. Se conserva la cronología documentada de Madrid y Oslo y se identifica el ataque en Doha al que alude la entrevista. Las conjeturas sobre mediaciones reservadas no se incorporan como hechos. La discusión pasa a la política exterior de España. Se conserva la separación entre la fecha de establecimiento de relaciones diplomáticas y la interpretación de Garín sobre las motivaciones de políticos españoles."
+            },
+            {
+              "start": 100600,
+              "end": 108400,
+              "sha256": "e344b118b581849e704dc6c1f85e9fae7f997d8fad5759e4e815864521415aa6",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Se revisa el tramo sobre Josep Borrell, España, las flotillas y la comparación con episodios de Líbano y de una misión arqueológica en Yemen. Las valoraciones personales, las motivaciones atribuidas y los relatos no verificables permanecen en calidad de testimonios. El episodio cambia de asunto al final del tramo y pasa al libro del invitado sobre la Revolución francesa."
+            },
+            {
+              "start": 108400,
+              "end": 116068,
+              "sha256": "a0bc8ca030c691357b1e80b068bb6c61d08376c4656c53193825b22d37f748c5",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "El cierre comenta el libro sobre la Revolución francesa, la cronología como método y el libro sobre el Renacimiento anunciado para el 17 de septiembre de 2025. Las tesis artísticas e históricas del tramo pertenecen a la conversación editorial final. Se incluye la despedida en la revisión, sin convertir la promoción editorial en un hecho del conflicto. La mención interna a septiembre de 2025 sitúa el marco temporal de los comentarios de coyuntura."
+            }
+          ]
         }
       },
       {
@@ -25796,20 +26486,20 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
           "untimedTranscriptCompletenessVerified": false,
           "untimedTranscriptTimecodesAvailable": false,
-          "untimedTranscriptCharacters": 13973,
+          "untimedTranscriptCharacters": 13974,
           "untimedTranscriptWordsApprox": 2326,
           "untimedTranscriptSha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
           "untimedTranscriptDriveId": null,
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": true,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25820,14 +26510,56 @@
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica_ni_audiovisual",
           "audioVerified": false,
           "signals": {
-            "entities": 18,
-            "relations": 19,
+            "entities": 45,
+            "relations": 63,
             "biographies": 0,
-            "statements": 11,
-            "independentChecks": 3,
+            "statements": 15,
+            "independentChecks": 17,
             "verifiedTimelineEvents": 0
           },
-          "nextAction": "Cotejar audio, hipótesis sobre orígenes, cronologías antiguas y afirmaciones arqueológicas sobre el templo."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (13.974 caracteres). La huella se conserva y el recuento pasa de 13.973 puntos de código a 13.974 unidades UTF-16 por un carácter suplementario. Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
+            "totalCharacters": 13974,
+            "reviewedRanges": [
+              [
+                0,
+                8000
+              ],
+              [
+                8000,
+                13974
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
+          "unit": "characters",
+          "totalUnits": 13974,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 8000,
+              "sha256": "bf8e07fbc2e5ddd8c76ba2bd085cfc717701a46f8aadb0065dfe3ba728549008",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Lectura directa del primer tramo: Abraham se presenta en el marco de las tradiciones patriarcales, mientras hicsos y apiru se tratan como categorías históricas diferentes. Se conservan el contraste Ramsés II y la estela de Merneptah, la cautela sobre las estructuras de Jerusalén y la cronología de Israel y Judá. Se documentan la referencia dinástica de Tel Dan y las fechas distintas de Nínive y Harrán."
+            },
+            {
+              "start": 8000,
+              "end": 13974,
+              "sha256": "c7f6cedf820c3f2c042761a621e905e3c6b6d19bef504fe8232c53c4c948e595",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
+              "findings": "Lectura directa del segundo tramo: regreso bajo dominio persa, Segundo Templo, conflictos helenísticos y sucesión asmonea. Se preserva la cronología contrastada del módulo, incluida la intervención de Pompeyo y la llegada al poder de Herodes. El texto se completa con el contraste sobre Salomé Alejandra y el puerto de Sebastos. El cierre comercial se leyó como parte de la fuente y queda fuera de las notas históricas."
+            }
+          ]
         }
       },
       {
@@ -25882,7 +26614,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-15",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -25895,7 +26627,7 @@
           "untimedTranscriptDriveUrl": null,
           "untimedTranscriptImportedAt": "2026-11-12",
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
-          "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
+          "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false
         },
@@ -25906,14 +26638,92 @@
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica_ni_audiovisual",
           "audioVerified": false,
           "signals": {
-            "entities": 18,
-            "relations": 20,
+            "entities": 41,
+            "relations": 56,
             "biographies": 0,
-            "statements": 10,
-            "independentChecks": 5,
+            "statements": 14,
+            "independentChecks": 18,
             "verifiedTimelineEvents": 0
           },
-          "nextAction": "Cotejar audio y profundizar crítica de las fuentes antiguas, sus dependencias y hallazgos arqueológicos."
+          "nextAction": "Leído íntegramente el TXT original de Drive sin minutaje (24.493 caracteres). Pendientes cotejo con el audio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "bf6ddf2bdae9867807a4544b902c2262afeef367a7c111b16eb3390e2c8448d2",
+            "totalCharacters": 24493,
+            "reviewedRanges": [
+              [
+                0,
+                5101
+              ],
+              [
+                5101,
+                10170
+              ],
+              [
+                10170,
+                14995
+              ],
+              [
+                14995,
+                19898
+              ],
+              [
+                19898,
+                24493
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "bf6ddf2bdae9867807a4544b902c2262afeef367a7c111b16eb3390e2c8448d2",
+          "unit": "characters",
+          "totalUnits": 24493,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 5101,
+              "sha256": "4dc19acefafc26a7486d674f6b1f1b059c404f35904f1c7ceb8f3ff628a96ed4",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Cabecera íntegra y planteamiento. Se conserva la distinción entre pregunta histórica y creencia religiosa. Se reusa la evaluación de los criterios de vergüenza y atestación múltiple. Se revisan las referencias de Tácito, Plinio y Suetonio, diferenciando texto antiguo, opinión del autor y las atribuciones modernas sobre fuentes, independencia y método de ejecución."
+            },
+            {
+              "start": 5101,
+              "end": 10170,
+              "sha256": "d62efa0ffdfd34787c6a573cba8d794e0405190149264d03c235ccc33a1c053c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se sigue la secuencia de Luciano, Mara bar Serapión, el grafito conocido como Alexámenos y Flavio Josefo. Se preserva la crítica de datación, lectura polémica, identificación y transmisión de cada testimonio. Se distingue el Testimonium de la referencia a Santiago y del pasaje de Juan el Bautista."
+            },
+            {
+              "start": 10170,
+              "end": 14995,
+              "sha256": "4516e4d6c561462ebc65d048ecadcf4e6afeacf705ac96df1bc33ec1208de805",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se verifican los pasajes sobre Maqueronte, el Yeshu de la literatura rabínica, los evangelios y Gálatas. Se conservan las notas de crítica sobre dependencia textual, antigüedad y parentesco. Las pruebas materiales sobre Pilato y el osario se tratan como contexto, con sus límites epigráficos y de identificación."
+            },
+            {
+              "start": 14995,
+              "end": 19898,
+              "sha256": "a040e372a2a6e9c0c8b3d974c47d2358add1f416829ddd0365173581b8813233",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se preservan los hallazgos de Nazaret y de la época romana como contexto. Se acota la horquilla de datación de la embarcación de Galilea y se verifica la composición mixta y datación de las monedas de Isfiya. La interpretación financiera del episodio de los cambistas permanece como hipótesis. Se conserva la datación de las muestras de la Sábana Santa."
+            },
+            {
+              "start": 19898,
+              "end": 24493,
+              "sha256": "310cb30e5ec9736a260d384bd4b83f793bfac6d4ce4f24bf57f08539b39d041b",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo de las anotaciones anteriores.",
+              "findings": "Se revisan la cronología literaria medieval del Grial, la recapitulación y el listado de lugares. Se documentan dos sinagogas del periodo del Segundo Templo en Migdal. Se distingue la verificación de un entorno arqueológico de una identificación personal. Se lee el cierre íntegro."
+            }
+          ]
         }
       },
       {

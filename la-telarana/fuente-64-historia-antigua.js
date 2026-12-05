@@ -5,11 +5,28 @@ window.IDEA_TELARANA_F64_REVIEW = {
     "sourceOrder": 64,
     "title": "F64 · Historia antigua de los judíos",
     "url": "https://www.youtube.com/watch?v=TNTf1wtPaCs",
-    "reviewStage": "segunda_revision_antiguedad_egipto_templo_asmoneos_roma_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "18-11-2026. Segunda revisión documental del TXT NotebookLM F64 sin minutos. Las 11 notas heredadas se anclan literalmente en posiciones correctas (con especificación de pasajes ambiguos), y las 27 nuevas incorporan anclas exactas. Distinciones: hicsos y apiru no prueban relato bíblico; reinado Ramsés II c.1279–1213 no s.XI; Estela Merneptah c.1208 demuestra población Israel, no éxodo; primer templo vs segundo; ubicación exacta del templo en recinto de Haram al-Sharif discutida, no probado hallazgo bajo Al-Aqsa; Monte Gerizim sagrado para samaritanos, no centro único Jerusalén; conquistas 722 y 587/586, Ciro 539; Quinta Guerra Siria c.202–195; revuelta macabea c.167, rededicación 164, Jonatán 153, independencia Simón 142, Juan Hircano sucesor; Pompeyo 63 y Herodes proclamado 40/ocupación 37. La promoción final sobre leyenda negra no pertenece al relato antiguo y no se incorpora como hechos de F64. Ningún minuto/audio verificado; revisión abierta."
+    "methodologicalNote": "18-11-2026. Segunda revisión documental del TXT NotebookLM F64 sin minutos. Las 11 notas heredadas se anclan literalmente en posiciones correctas (con especificación de pasajes ambiguos), y las 27 nuevas incorporan anclas exactas. Distinciones: hicsos y apiru no prueban relato bíblico; reinado Ramsés II c.1279–1213 no s.XI; Estela Merneptah c.1208 demuestra población Israel, no éxodo; primer templo vs segundo; ubicación exacta del templo en recinto de Haram al-Sharif discutida, no probado hallazgo bajo Al-Aqsa; Monte Gerizim sagrado para samaritanos, no centro único Jerusalén; conquistas 722 y 587/586, Ciro 539; Quinta Guerra Siria c.202–195; revuelta macabea c.167, rededicación 164, Jonatán 153, independencia Simón 142, Juan Hircano sucesor; Pompeyo 63 y Herodes proclamado 40/ocupación 37. La promoción final sobre leyenda negra no pertenece al relato antiguo y no se incorpora como hechos de F64. Ningún minuto/audio verificado; revisión abierta.",
+    "canonicalDriveReview": {
+      "sha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
+      "unit": "characters",
+      "totalUnits": 13974,
+      "batches": [
+        {
+          "start": 0,
+          "end": 8000,
+          "sha256": "bf8e07fbc2e5ddd8c76ba2bd085cfc717701a46f8aadb0065dfe3ba728549008"
+        },
+        {
+          "start": 8000,
+          "end": 13974,
+          "sha256": "c7f6cedf820c3f2c042761a621e905e3c6b6d19bef504fe8232c53c4c948e595"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -185,7 +202,19 @@ window.IDEA_TELARANA_F64_REVIEW = {
       "source": "https://www.youtube.com/watch?v=TNTf1wtPaCs",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f64-historia-judios",
+          "title": "F64 · La casa de David en la estela de Tel Dan",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://thejewishmuseum.org/exhibitions/tel-dan-stele/",
+          "status": "verificacion-externa",
+          "text": "La inscripción aramea del siglo IX a. C. contiene una referencia a la casa de David. Documenta el uso de esa denominación dinástica y deja abiertas la extensión territorial y la cronología del reino reconstruido en el episodio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f64-salomon",
@@ -241,6 +270,17 @@ window.IDEA_TELARANA_F64_REVIEW = {
           "text": "El relato de conquista, deportación y asimilación simplifica procesos complejos; las cifras y conclusiones requieren fuentes propias.",
           "transcriptSearch": "incluyendo en el 722 antes de Cristo",
           "transcriptCharOffset": 6792,
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f64-historia-judios",
+          "title": "F64 · De Nínive a la resistencia final en Harrán",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle",
+          "status": "verificacion-externa",
+          "text": "La Crónica de la caída de Nínive registra la toma de la capital en 612 a. C. y actividad de Asur-ubalit II en la campaña de Harrán en 609 a. C. El episodio condensa esos años en una fecha.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -348,6 +388,17 @@ window.IDEA_TELARANA_F64_REVIEW = {
           "text": "Se menciona el nombramiento de Herodes y una serie de episodios familiares y arquitectónicos que requieren contraste.",
           "transcriptSearch": "en el año 40 antes de Cristo el senado de Roma nombró a Herodes",
           "transcriptCharOffset": 11904,
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f64-historia-judios",
+          "title": "F64 · Cesarea y el puerto de Sebastos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://static-en.parks.org.il/wp-content/uploads/2026/02/ENG_Caesarea-Park.pdf#page=2",
+          "status": "verificacion-externa",
+          "text": "El parque arqueológico fecha la inauguración del puerto de la Cesarea herodiana en 10 a. C. La ciudad recibió el nombre de Cesarea y el puerto el de Sebastos, equivalente griego de Augusto.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -926,6 +977,17 @@ window.IDEA_TELARANA_F64_REVIEW = {
           "text": "Nombre reconocible en el texto automático; hay que distinguirlo del posterior reinado herodiano.",
           "transcriptCharOffset": 11337,
           "transcriptSearch": "Alejandro janeo murió el año 76 antes de Cristo"
+        },
+        {
+          "episodeId": "idealab-f64-historia-judios",
+          "title": "F64 · Salomé Alejandra y la sucesión asmonea",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/567623277",
+          "status": "verificacion-externa",
+          "text": "Salomé Alejandra reinó nueve años, hasta 67 a. C. Tras su muerte se disputaron el poder sus hijos Hircano II y Aristóbulo II, antes de la intervención de Pompeyo en 63 a. C.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },

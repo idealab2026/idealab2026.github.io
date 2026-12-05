@@ -5,11 +5,43 @@ window.IDEA_TELARANA_F66_REVIEW = {
     "sourceOrder": 66,
     "title": "F66 · Fuentes sobre Jesús histórico",
     "url": "https://www.youtube.com/watch?v=VeZ7tAlczk0",
-    "reviewStage": "segunda_revision_fuentes_tacito_josefo_epigrafia_criterios_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "18-11-2026: F66 segunda revisión basada en subtítulos NotebookLM sin audio ni minutaje. Se asignan offsets de caracteres exactos a notas originales y nuevas. Se separan hechos plausibles del consenso histórico (Jesús predicador del siglo I) de sobreinterpretaciones: Tácito no dice usar archivo imperial ni describe cruz; Plinio informa culto de cristianos c.112 no Jesús presencial; Suetonio Chrestus ambiguo; Josefo Testimonium debatido y Santiago Ant.20 testimonio más firme; Luciano y Mara tardíos, «rey sabio» anónimo, grafito Alexamenos siglo II–III; Josefo Bautista y celda de Maqueronte no identificada; Yeshu de Talmud tardío e identidad debatida; Gálatas no ADN; inscripción Pilato, osario Caifás, calcáneo Yehohanan, Nazaret y barca Galilea no son objetos directamente vinculados a Jesús; siclos de Tiro documentados pero móvil del Templo hipotético; radiocarbono de la Sábana Santa 1260–1390 para muestras; criterios de vergüenza y atestación múltiple no infalibles. No se inventan tiempos ni voces; revisión abierta."
+    "methodologicalNote": "18-11-2026: F66 segunda revisión basada en subtítulos NotebookLM sin audio ni minutaje. Se asignan offsets de caracteres exactos a notas originales y nuevas. Se separan hechos plausibles del consenso histórico (Jesús predicador del siglo I) de sobreinterpretaciones: Tácito no dice usar archivo imperial ni describe cruz; Plinio informa culto de cristianos c.112 no Jesús presencial; Suetonio Chrestus ambiguo; Josefo Testimonium debatido y Santiago Ant.20 testimonio más firme; Luciano y Mara tardíos, «rey sabio» anónimo, grafito Alexamenos siglo II–III; Josefo Bautista y celda de Maqueronte no identificada; Yeshu de Talmud tardío e identidad debatida; Gálatas no ADN; inscripción Pilato, osario Caifás, calcáneo Yehohanan, Nazaret y barca Galilea no son objetos directamente vinculados a Jesús; siclos de Tiro documentados pero móvil del Templo hipotético; radiocarbono de la Sábana Santa 1260–1390 para muestras; criterios de vergüenza y atestación múltiple no infalibles. No se inventan tiempos ni voces; revisión abierta.",
+    "canonicalDriveReview": {
+      "sha256": "bf6ddf2bdae9867807a4544b902c2262afeef367a7c111b16eb3390e2c8448d2",
+      "unit": "characters",
+      "totalUnits": 24493,
+      "batches": [
+        {
+          "start": 0,
+          "end": 5101,
+          "sha256": "4dc19acefafc26a7486d674f6b1f1b059c404f35904f1c7ceb8f3ff628a96ed4"
+        },
+        {
+          "start": 5101,
+          "end": 10170,
+          "sha256": "d62efa0ffdfd34787c6a573cba8d794e0405190149264d03c235ccc33a1c053c"
+        },
+        {
+          "start": 10170,
+          "end": 14995,
+          "sha256": "4516e4d6c561462ebc65d048ecadcf4e6afeacf705ac96df1bc33ec1208de805"
+        },
+        {
+          "start": 14995,
+          "end": 19898,
+          "sha256": "a040e372a2a6e9c0c8b3d974c47d2358add1f416829ddd0365173581b8813233"
+        },
+        {
+          "start": 19898,
+          "end": 24493,
+          "sha256": "310cb30e5ec9736a260d384bd4b83f793bfac6d4ce4f24bf57f08539b39d041b"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +53,19 @@ window.IDEA_TELARANA_F66_REVIEW = {
       "source": "https://www.youtube.com/watch?v=VeZ7tAlczk0",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f66-jesus-historico",
+          "title": "F66 · La primera aparición literaria conservada del Grial",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.cambridge.org/core/books/abs/grail-legend-in-modern-literature/medieval-texts/678C1880FA60776FF7A0173D7DCCBE47",
+          "status": "verificacion-externa",
+          "text": "El testimonio literario del Grial más antiguo conservado está en el Perceval o Cuento del Grial, romance artúrico inacabado que Chrétien de Troyes escribió a finales del siglo XII. Es un testimonio de la tradición literaria medieval.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f42-jesus",
@@ -745,6 +789,17 @@ window.IDEA_TELARANA_F66_REVIEW = {
           "text": "El vídeo correctamente aclara que no está identificada; la existencia de una barca no prueba pasajes concretos.",
           "transcriptCharOffset": 16806,
           "transcriptSearch": "conocido mundialmente como el barco de Jesús"
+        },
+        {
+          "episodeId": "idealab-f66-jesus-historico",
+          "title": "F66 · La horquilla de datación de la embarcación de Galilea",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://en.yigal-allon-centre.org.il/the-ancient-boat/",
+          "status": "verificacion-externa",
+          "text": "El Centro Yigal Alon, que conserva la embarcación hallada en 1986, sitúa su datación por radiocarbono entre 100 a. C. y 100 d. C. El hallazgo aporta contexto sobre la navegación de la época en el lago de Galilea.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -769,6 +824,17 @@ window.IDEA_TELARANA_F66_REVIEW = {
           "text": "La práctica monetaria y la interpretación causal del episodio de los cambistas deben separarse.",
           "transcriptCharOffset": 18094,
           "transcriptSearch": "Ciclo de Tiro"
+        },
+        {
+          "episodeId": "idealab-f66-jesus-historico",
+          "title": "F66 · Las monedas de plata del tesoro de Isfiya",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://chre.ashmus.ox.ac.uk/hoard/7657",
+          "status": "verificacion-externa",
+          "text": "El catálogo numismático de Oxford registra unas 4.500 monedas de plata en el conjunto hallado en 1960. Las fuentes describen varios tipos, entre ellos siclos o medios siclos de Tiro y denarios romanos, y ofrecen recuentos diferentes. El catálogo fecha las piezas tirias entre 41/40 a. C. y 52/53 d. C.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -889,6 +955,17 @@ window.IDEA_TELARANA_F66_REVIEW = {
           "text": "La suma de indicios puede apoyar historicidad sin transformar todos los hallazgos en prueba física directa.",
           "transcriptCharOffset": 21404,
           "transcriptSearch": "La arqueología nos ha tirado a la cara las piedras"
+        },
+        {
+          "episodeId": "idealab-f66-jesus-historico",
+          "title": "F66 · Las sinagogas de Migdal en el periodo del Segundo Templo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.haifa.ac.il/en/2022/01/06/migdal_synagogue/",
+          "status": "verificacion-externa",
+          "text": "Los informes de la excavación y de la Universidad de Haifa documentan dos sinagogas del periodo del Segundo Templo en Migdal, la antigua Magdala. La primera se identificó en 2009 y la segunda se anunció en 2021. Los hallazgos documentan prácticas y espacios comunitarios del asentamiento.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     }

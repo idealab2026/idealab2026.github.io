@@ -5,11 +5,38 @@ window.IDEA_TELARANA_F58_REVIEW = {
     "sourceOrder": 58,
     "title": "F58 · La huida a Egipto y sus tradiciones",
     "url": "https://www.youtube.com/watch?v=c8MzBddVca0",
-    "reviewStage": "segunda_revision_mateo_lucas_onias_wadi_patrimonio_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Se distinguen texto evangélico, tradiciones coptas y patrimonio cultural. La inscripción UNESCO reconoce festividades, no verifica un viaje antiguo. Audio pendiente. 17-11-2026: revisión editorial de Mateo 2 vs Lucas 2:39; tipología literaria de Oseas 11:1 en Mateo 2:15 (Flinders); distinción templo de Onías en Egipto con ubicación historiográfica discutida vs hipótesis de sinagoga localizada cerca de Matariya (Oxford/Posen); Wadi al-Natrun monacato desde siglo IV, no huella material del siglo I (Cambridge); fuentes primarias Iglesia Copta y Ministerio egipcio documentan itinerario patrimonial, UNESCO festividades inmateriales 2022, nunca su verificación histórica. Abu Serga se agrega expresamente solo como contexto externo, no cita del vídeo. Corrección de offsets textuales originales contra TXT privado; ninguna voz ni minuto verificados. 17-11-2026: depuración adicional de asociaciones espurias: el TXT F58 no contiene «UNESCO» ni «festividades». Se retiran dos aristas episodio→UNESCO/fiestas que podían presentarse como menciones de vídeo; la nota sobre «árbol» se desplaza a la ficha del Árbol de María y UNESCO queda señalada como fuente externa de contraste."
+    "methodologicalNote": "Se distinguen texto evangélico, tradiciones coptas y patrimonio cultural. La inscripción UNESCO reconoce festividades, no verifica un viaje antiguo. Audio pendiente. 17-11-2026: revisión editorial de Mateo 2 vs Lucas 2:39; tipología literaria de Oseas 11:1 en Mateo 2:15 (Flinders); distinción templo de Onías en Egipto con ubicación historiográfica discutida vs hipótesis de sinagoga localizada cerca de Matariya (Oxford/Posen); Wadi al-Natrun monacato desde siglo IV, no huella material del siglo I (Cambridge); fuentes primarias Iglesia Copta y Ministerio egipcio documentan itinerario patrimonial, UNESCO festividades inmateriales 2022, nunca su verificación histórica. Abu Serga se agrega expresamente solo como contexto externo, no cita del vídeo. Corrección de offsets textuales originales contra TXT privado; ninguna voz ni minuto verificados. 17-11-2026: depuración adicional de asociaciones espurias: el TXT F58 no contiene «UNESCO» ni «festividades». Se retiran dos aristas episodio→UNESCO/fiestas que podían presentarse como menciones de vídeo; la nota sobre «árbol» se desplaza a la ficha del Árbol de María y UNESCO queda señalada como fuente externa de contraste.",
+    "canonicalDriveReview": {
+      "sha256": "0eca8445e6b2595409c84c404acb3c92ef1828b266411feba0982cfb37f63440",
+      "unit": "characters",
+      "totalUnits": 38132,
+      "batches": [
+        {
+          "start": 0,
+          "end": 10000,
+          "sha256": "06d89e3572f0ab1161d199f7261692719fea0be632262f46fc8f86c44cbabd12"
+        },
+        {
+          "start": 10000,
+          "end": 19500,
+          "sha256": "31bc2286d5ebdaf24732330766a574f356f136bcee9a0788cafb1ffbc68a67f0"
+        },
+        {
+          "start": 19500,
+          "end": 29200,
+          "sha256": "099b9da413f70b08adaefc3d99e8a6c248cc730deb654ccbd2b3424d378ce1ec"
+        },
+        {
+          "start": 29200,
+          "end": 38132,
+          "sha256": "045931a4eb0e354948948411b4dbe69de9a2cccd89b24ba5f4dbdbd68b5e6afa"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +48,41 @@ window.IDEA_TELARANA_F58_REVIEW = {
       "source": "https://www.youtube.com/watch?v=c8MzBddVca0",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f58-egipto",
+          "title": "F58 · Jeremías 31:15 en el relato de Mateo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://bible.usccb.org/bible/matthew/2",
+          "status": "verificacion-externa",
+          "text": "Mateo 2:17–18 aplica el lamento de Raquel en Jeremías 31:15 al episodio de los niños de Belén. La referencia identifica el antecedente literario del pasaje.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f58-egipto",
+          "title": "F58 · Samanud y Saja (Sakha) en la ruta copta",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://egymonuments.gov.eg/ar/news/the-journey-of-the-holy-family/",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Turismo y Antigüedades de Egipto sitúa Samanud y Saja en el tramo del Delta del itinerario reconocido por la Iglesia copta ortodoxa. La documentación identifica lugares asociados a la tradición.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f58-egipto",
+          "title": "F58 · Final del itinerario patrimonial egipcio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://egymonuments.gov.eg/ar/news/the-journey-of-the-holy-family/",
+          "status": "verificacion-externa",
+          "text": "La charla sitúa el final del viaje en el monasterio de Al Muharraq. El itinerario del Ministerio de Turismo y Antigüedades incluye también la gruta de Dronka, en Asiut, antes del regreso. Ambas descripciones se refieren a la tradición de peregrinación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f58-huida",
