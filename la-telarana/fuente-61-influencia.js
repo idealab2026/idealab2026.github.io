@@ -5,14 +5,31 @@ window.IDEA_TELARANA_F61_REVIEW = {
     "sourceOrder": 61,
     "title": "F61 · Debate sobre influencia y generalizaciones",
     "url": "https://www.youtube.com/watch?v=ej2RrEljROE",
-    "reviewStage": "segunda_revision_fec_ihra_barrera_alemania_anclas_txt",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "transcriptComplete": false,
     "reviewComplete": false,
     "methodologicalNote": "17-11-2026: Segunda revisión documental. El TXT de NotebookLM F61 carece de minutajes; todas las anclas de texto se comprobaron literalmente. Las referencias automáticas de minuto heredadas eran orientativas y se retiran de las notas. Tres enlaces iniciales episodio→LDA/Pew/antisemitismo confundían fuentes externas con menciones del clip y se suprimen. Se distinguen AIPAC, AIPAC PAC, UDP, FEC y LDA, sin atribuir su actuación a una población. La encuesta Pew de 2020 registra heterogeneidad política; la IHRA separa crítica a gobiernos de prejuicios colectivos. La mención a una actriz de Scream se identifica mediante noticias como Melissa Barrera; Spyglass y Barrera ofrecen versiones contrapuestas. La afirmación absoluta sobre imposibilidad de crítica a Israel en Alemania se contrapone al comunicado ministerial del 12-12-2025. El medio europeo anónimo del relato de David Jiménez no se identifica. No se verificaron el audio, la diarización ni el episodio completo.",
     "automaticCaptions": true,
-    "captionTimeHintsAvailable": true
+    "captionTimeHintsAvailable": true,
+    "canonicalDriveReview": {
+      "sha256": "63a92d98adb55f044c8ddba7a4908a87ac159415c97e9406b6739ce01cda416f",
+      "unit": "characters",
+      "totalUnits": 10523,
+      "batches": [
+        {
+          "start": 0,
+          "end": 5500,
+          "sha256": "ebcd33d8e99f816ade191e3072601fd4a894925eef4200ec8c3bb36323952fdd"
+        },
+        {
+          "start": 5500,
+          "end": 10523,
+          "sha256": "afd7f6401611c06a98be723584b096728c7978ef30e749406700f41c288e72c7"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -129,6 +146,17 @@ window.IDEA_TELARANA_F61_REVIEW = {
           "transcriptSearch": "un lobby",
           "minuteVerified": false,
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f61-influencia",
+          "title": "F61 · Acuerdo bilateral de asistencia entre Estados Unidos e Israel",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://2017-2021.state.gov/ten-year-memorandum-of-understanding-between-the-united-states-and-israel/",
+          "status": "verificacion-externa",
+          "text": "El Departamento de Estado documenta el memorando bilateral firmado en 2016, cuya vigencia presupuestaria empezó en 2019. El compromiso de 38.000 millones de dólares para diez años es un acuerdo entre gobiernos. Su existencia permite documentar la política bilateral y deja aparte las hipótesis sobre presiones o responsabilidades colectivas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -267,6 +295,17 @@ window.IDEA_TELARANA_F61_REVIEW = {
           "audioVerified": false,
           "status": "episodio_origen_sin_audio_ni_transcripcion_verificados",
           "text": "La descripción del clip identifica el episodio original. Sus subtítulos continúan el pasaje tras el corte del clip; los tiempos son orientativos y el audio y las voces no se han cotejado."
+        },
+        {
+          "episodeId": "idealab-f61-influencia",
+          "title": "F61 · Alcance de las órdenes de arresto de noviembre de 2024",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
+          "status": "verificacion-externa",
+          "text": "La Sala de Cuestiones Preliminares de la Corte Penal Internacional anunció el 21 de noviembre de 2024 órdenes de arresto individuales contra Benjamín Netanyahu y Yoav Gallant. La Sala aplicó el umbral de motivos razonables en una fase previa al juicio. Las órdenes y una sentencia de culpabilidad son actos procesales distintos.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -472,7 +511,19 @@ window.IDEA_TELARANA_F61_REVIEW = {
       "source": "https://www.pewresearch.org/religion/2021/05/11/jewish-americans-in-2020/",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f61-influencia",
+          "title": "F61 · Opiniones diferenciadas sobre la población y el gobierno de Israel",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.pewresearch.org/short-reads/2024/04/02/how-us-jews-are-experiencing-the-israel-hamas-war/",
+          "status": "verificacion-externa",
+          "text": "En el sondeo estadounidense publicado por Pew en abril de 2024, el 89 % de las personas judías encuestadas expresó una opinión favorable de la población israelí, y el 54 % del gobierno israelí. Pew encontró diferencias por edad y afinidad partidista. Los resultados corresponden a esa muestra y fecha.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     }
   ],
   "edges": [
