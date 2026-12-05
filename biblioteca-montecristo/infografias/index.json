@@ -71,7 +71,10 @@
       "book": "./infografias/la-ola-que-viene/libro.png"
     },
     "psicologia-dinero": {
-      "chapters": {},
+      "chapters": {
+        "sKdoht5PT1M": "./infografias/psicologia-dinero/sKdoht5PT1M.png",
+        "8ubSGj-se0I": "./infografias/psicologia-dinero/8ubSGj-se0I.png"
+      },
       "book": "./infografias/psicologia-dinero/libro.png"
     },
     "sapiens": {
