@@ -11,7 +11,15 @@ window.IDEA_TELARANA_F68_REVIEW = {
     "reviewComplete": false,
     "methodologicalNote": "Revisión documental parcial ampliada: relatos de nacimiento y pasión, cronología romana y métodos históricos. Subtítulos automáticos orientativos; audio, voces e integridad sin cotejo. Segunda revisión 18-11-2026: TXT NotebookLM cotejado por frases y posiciones; no audio ni minutos cotejados. Errores: Mateo 2 dice Belén, no Nazaret; Suetonio Claud.25.4 menciona Chrestus, no Tácito; Adriano reinó 117–138 y revuelta 132–135, Templo destruido 70 por Tito; Josefo XVII notables retenidos y liberados, no primogénitos; muerte por flagelación y altura atlética son inferencias, no examen forense; 30/33 hipótesis, pascua sinóptica/joánica 15/14 nisán (no 13 como resuelve el invitado); censo históricamente documentado de Quirinio c.6 d.C. choca con muerte de Herodes c.4 a.C.; primavera 25 abril no demostrada. Nostra aetate prohíbe atribución colectiva de la muerte de Cristo. Estudio médico retrospectivo presenta distintas hipótesis; citas y fuentes externos separados. Minutos ?t= no verificados retirados.",
     "automaticCaptions": true,
-    "captionTimeHintsAvailable": true
+    "captionTimeHintsAvailable": true,
+    "canonicalDriveReview": {
+      "sha256": "1d7abfc5927c3a33ccf0dcb539dfa4acc12d2123329c74fd0da713c9d9e65bd9",
+      "unit": "characters",
+      "totalUnits": 125314,
+      "reviewedUnits": 125314,
+      "readingBatches": 11,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -58,7 +66,30 @@ window.IDEA_TELARANA_F68_REVIEW = {
       "source": "https://www.youtube.com/watch?v=vPaUnI8nhfU",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f68-pasion",
+          "title": "F68 · Qumrán y el debate sobre la comunidad de los rollos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.loc.gov/exhibits/scrolls/late.html",
+          "status": "verificacion-externa",
+          "text": "La Biblioteca del Congreso recoge la identificación de los habitantes del asentamiento con los esenios como interpretación debatida. Esa identificación requiere evidencia adicional para vincular a Juan Bautista con el grupo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f68-pasion",
+          "title": "F68 · Origen del monograma IHS",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.jesuits.org/glossary/ihs-2/",
+          "status": "verificacion-externa",
+          "text": "La Compañía de Jesús explica IHS como las tres primeras letras del nombre de Jesús en griego, incorporadas al sello de la orden.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f42-pilato",
@@ -81,6 +112,17 @@ window.IDEA_TELARANA_F68_REVIEW = {
           "minuteVerified": false,
           "audioVerified": false,
           "transcriptCharOffset": 1238
+        },
+        {
+          "episodeId": "idealab-f68-pasion",
+          "title": "F68 · Transmisión manuscrita de Juan 7:53–8:11",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://bible.usccb.org/bible/john/8",
+          "status": "verificacion-externa",
+          "text": "La edición anotada de la Conferencia Episcopal estadounidense señala que muchos manuscritos griegos tempranos carecen del relato de la mujer acusada de adulterio. La ubicación del episodio en el texto transmitido no establece cuándo habría sucedido ni la presencia romana en Jerusalén.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -151,6 +193,17 @@ window.IDEA_TELARANA_F68_REVIEW = {
           "minuteVerified": false,
           "audioVerified": false,
           "transcriptCharOffset": 885
+        },
+        {
+          "episodeId": "idealab-f68-pasion",
+          "title": "F68 · El Cristo de Benvenuto Cellini en El Escorial",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://monasteriodelescorial.com/basilica/cristo-cellini/",
+          "status": "verificacion-externa",
+          "text": "La basílica de El Escorial identifica la escultura de mármol como obra de Benvenuto Cellini, regalada a Felipe II por Francisco I de Médici en 1576. Es un testimonio del arte renacentista que comenta la entrevista.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -199,6 +252,28 @@ window.IDEA_TELARANA_F68_REVIEW = {
           "minuteVerified": false,
           "audioVerified": false,
           "transcriptCharOffset": 1433
+        },
+        {
+          "episodeId": "idealab-f68-pasion",
+          "title": "F68 · Datación del grafito de Alexámenos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://colosseo.it/en/opere/scratched-graffito-with-blasphemous-crucifix/",
+          "status": "verificacion-externa",
+          "text": "El Parque Arqueológico del Coliseo sitúa el grafito del Palatino a finales del siglo II o comienzos del III. Su ficha deja abierta la interpretación de la escena.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f68-pasion",
+          "title": "F68 · Horas narradas en Marcos y Juan",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://bible.usccb.org/bible/john/19",
+          "status": "verificacion-externa",
+          "text": "Marcos 15:25 sitúa la crucifixión en la hora tercera. Juan 19:14 sitúa la escena ante Pilato hacia la sexta. Las dos referencias corresponden a momentos narrativos distintos y dejan abierta la hora exacta.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },

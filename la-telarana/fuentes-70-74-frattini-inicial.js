@@ -18,7 +18,15 @@ window.IDEA_TELARANA_F70_REVIEW = {
     "reviewStage": "decimotercera_revision_dauray_2012_fleet_2003_desprecinto_2013_20261119",
     "methodologicalNote": "Minutajes obtenidos del texto pegado; no del audio. Biografías separadas de opiniones, denuncias y hechos documentados. NO publicar el Google Doc privado ni tratar una imputación verbal como prueba. Los minutajes en los enlaces indican capítulos, no citas comprobadas palabra a palabra. Segunda pasada documental: Archivo Apostólico abierto a investigadores acreditados, fondos Pío XII abiertos en 2020, reforma Praedicate Evangelium vigente en 2022, cuentas IOR 2025 publicadas en 2026. Se distingue el texto primario de las valoraciones del episodio; audio sin cotejar. Tercera pasada (18/11/2026): evaluación técnica externa MONEYVAL 2024, informe ASIF 2025 y decisión judicial del caso financiero de Londres (marzo de 2026). Contexto externo separado del testimonio; IOR, Secretaría de Estado y Santa Sede no se equiparan como responsables de una misma actuación. Sin nuevos minutajes de audio verificados. Cuarta pasada (19/11/2026): examen directo de resoluciones vaticanas oficiales de Vatileaks 2012: Gabriele (fallo 06/10, 3 años reducidos a 18 meses), falta de apelación y ejecución (25/10), Sciarpelletti (fallo 10/11 y publicación 01/12, 4 meses reducidos a 2, suspendidos cinco años), y gracia papal ya recogida (22/12). Existen procesos y sentencias individuales; no constituyen prueba por sí solos de una red criminal de filtraciones ni atribuyen a Frattini las conclusiones judiciales. 0 minutos de audio cotejados. Quinta revisión (19/11/2026): recuperado Google Doc privado de transcripción F70; 1:17:24 pregunta por «224 millones» y «responsabilidad moral» SIN moneda; la respuesta 1:17:31–44 los atribuye a Benedicto XVI/abusos. Se documenta de forma independiente la firma el 25/05/1984 del acuerdo IOR–acreedores del Banco Ambrosiano (Banca d'Italia, 1984) y el reporte UPI julio 1984 de 240,9 millones de USD abonados. Otras fuentes posteriores citan 224 millones USD, no euros: importes no conciliados aún con recibos primarios. Se califica como discrepancia plausible y atribución no comprobada, NO confusión demostrada del interlocutor; audio sin cotejar y nota existente sin inventar moneda. Sexta revisión 19/11/2026: transcripción F70 24:49–25:19 atribuye a justicia británica condena de Becciu, pero sentencia penal 16/12/2023 procede del Tribunal del Estado de la Ciudad del Vaticano, 5 años 6 meses y multa 8.000 €. El tribunal cifró inversión 2013–2014 en Athena en 200,5 millones USD y describió separadamente 125.000 € para cooperativa SPES del hermano Antonino. Sentencia civil inglesa [2025] EWHC 355 (Comm) relaciona a fondos Athena, Mincione y Secretaría de Estado, NO condena al cardenal. Tras nulidad relativa marzo 2026, audiencia vaticana octubre fijó próximas 26–29/01/2027: procedimiento no concluido definitivamente. 0 minutos de audio cotejados; notas ASR privadamente leídas, no audio. Séptima revisión 19/11/2026: confrontación de afirmaciones privadas de F70 en 1:13:57–1:14:43 (reparto automático del 50 % del cepillo; destino exclusivamente caritativo; supuesto uso de 13 M€ de déficit por Francisco) con informes oficiales completos del Óbolo 2024/2025, estados consolidados Santa Sede 2024 y declaración 2021 del prefecto de Economía. Cuentas: Óbolo 2024 58,0 M€ ingresos/75,4 gastos, 61,2 misión+13,3 proyectos; Óbolo 2025 57,6/59,8, 41,2 misión+13,3 proyectos; Santa Sede 2024 operativo -44,4 M€, financiero +46 M€, superávit +1,6 M€. No existe en estos documentos verificación del flujo automático 50 % ni de la operación concreta 13 M€; financiaciones a misión sí figuran. Entrevista no equivale a chequeo de audio; no publicada transcripción privada. Octava revisión 19/11/2026: texto privado F70 1:15:01 afirma ausencia universal de registro de donaciones; 1:15:31–39 habla de ausencia de recibo por billetes en cepillo. Son enunciados distintos: el motu proprio de 26/12/2020 exige subcuentas segregadas del Óbolo y otros fondos; portal oficial solicita datos identificativos para canales electrónicos, y declara tratamiento de datos; anexo R5/ASIF sobre donaciones aborda anonimato y efectivo como indicadores de riesgo; FAQ Óbolo distingue ausencia de deducción fiscal en ITALIA de documentación bancaria. Ninguna fuente acredita identidad de cada donante anónimo o cumplimiento perfecto ni condenas. Dos notas solo de transcripción, audio 0 cotejado. Distinción recibir recibo/registro agregado/identificación AML. Novena revisión (19/11/2026): transcripción privada F70 21:18–21:53 atribuye a Juan Pablo II ocultamiento de Maciel motivado por aportaciones de empresarios. Fuentes primarias: audiencia pública Juan Pablo II 30/11/2004 con Maciel; comunicado Doctrina de la Fe 19/05/2006 reconoce denuncias desde 1998 e imposición de vida retirada sin juicio canónico; visita apostólica 01/05/2010 reconoce delitos y sistema de poder de Maciel y reforma necesaria. Fuente periodística Jason Berry/NCR 06/04/2010 investiga presuntos pagos a miembros de Curia con testimonios y fuentes anónimas. Ninguna de estas fuentes acredita que Juan Pablo II recibiera dinero, supiera personalmente todos los hechos, u ordenara proteger a Maciel por preservar aportaciones; clasificar ese móvil como alegación no verificada. El pódcast no ha sido cotejado con audio. Mantener distinción Legionarios como congregación, Santa Sede, Óbolo e IOR como entidades separadas. Décima revisión (19/11/2026): lectura directa original Jason Berry/NCR 06/04/2010. Exlegionario anónimo atribuye a familia mexicana entrega de 50.000 USD a Dziwisz en misa privada de 1997; otros testimonios refieren a Sodano 10.000 y 5.000 USD en ocasiones no datadas, a Martínez Somalo sobre sin importe en 1994 y a Pironio reforma de residencia sin cuantía. Stephen Fichter, testigo identificado, habla de 10.000 USD en efectivo preparados para viajes de Maciel (no transferencias a cardenales). Otro testigo afirma rechazo por Ratzinger de sobre en 1997. Alegación sobre presión Sodano–CDF procede de información indirecta, no de acta canónica primaria. El reportaje indicó solicitudes de comentario sin respuestas obtenidas; no equiparar ausencia de respuesta con admisión. Código de Derecho Canónico canon 1302 regula fiducia para causas pías, NO determina ilicitud de todo sobre; Cafardi ofrece interpretación general. Todos los pagos y presiones permanecen testimonios o alegaciones, nunca hechos judiciales verificados; no hay recibos bancarios cotejados ni prueba de conocimiento del papa. No se cotejó audio F70. Undécima revisión 19/11/2026: investigación Berry/NCR 18/02/2013 atribuye a exlegionario un sobre de 90.000 USD a Martínez Somalo, cuantía NO presente en artículo del mismo autor en 2010; no cotejados recibos o transcripción original del testigo. Fallo primario Dauray v. Mee, Supremo Rhode Island 06/02/2015 (24 pp), distingue donación inicial de Mee ~1 M USD alrededor de 1989, 1,21 M USD en diciembre 2006, 590.000 USD agosto 2007 y 400.000 USD transferidos 14/05/2008; causa civil sobre activos y testamento de Legionarios. Dauray alegó ~60 M USD donaciones vitalicias, NO importe confirmado de auditoría ni declaración de fraude. Sentencia desestimó por ausencia de legitimación activa, sin resolver méritos; revocó honorarios procesales. Banco Fleet/BOA: préstamo 25 M USD y crédito 5 M USD para Thornwood comprado por 35 M USD en 1996, financiación no equiparable a pagos a prelados. Se rectifica Martínez Somalo prefecto 1992–2004, y Dziwisz no cardenal en 1997 (creado 2006), con biografías vaticanas. No transcripción audio ni duplicación de 10k Fichter como un pago curial. Duodécima revisión 19/11/2026: se identificaron dos procedimientos posteriores a Dauray 2015. En PP-2016-1451, Superior Court 07/10/2016 deniega reapertura de sucesión solicitada por Americans United for Life (AUL). En PC-2016-2900, resolución judicial oficial de 04/01/2017 desestima las pretensiones AUTÓNOMAS I fraude y II influencia indebida, pero rechaza desestimar III interferencia ilícita de expectativa hereditaria, IV conspiración civil derivada y V petición de remedio constructive trust. Continuar acción NO implica prueba material ni condena. Según documentos judiciales: testamento 1991 90% Legionarios/10% AUL, codicilo 1995 100% Legionarios, testamento 2000 mantiene beneficiario exclusivo y designa a Anthony Bannon albacea. No se ha localizado en fuentes abiertas consultadas resolución final del litigio 2017, ni verificado audio de F70. No confundir causa de Dauray, reapertura AUL 2016 y acción tort AUL 2017, ni inferir delito del deber fiduciario. Decimotercera revisión 19/11/2026: lectura directa sentencia primaria Superior Court de Rhode Island 07/09/2012 (39 páginas), PB 10-1195, 11-2640, 11-2757. FALLO efectivo: summary judgment por falta de standing Dauray; discusión EN ARGUENDO sobre hechos discutidos de influencia indebida, fraude y deber fiduciario no resuelve responsabilidad. Pleito Legion of Christ v Fleet No 01-1039 tras negativa bancaria de marzo 2001 a transferir trust Gabrielle de 1987 para atender hipoteca: acuerdo homologado agosto 2003 reestructura fideicomisos, Timothy trust terminación prevista 2042. Resolución 2012 describe condiciones de inversión 1999, poder a Bannon 2000, codicilo Brackett 2002, carta Maciel-Mee 23/11/1991 y testimonio José Alonso; documentos subyacentes no examinados íntegramente. Resolución judicial 23/01/2013 da entrada procesal a AP, Providence Journal, NYT y NCR y permite abrir registros de juicio, NO todo discovery no presentado; apertura no avala la veracidad de todos los testimonios. No consta cierre final de AUL 2017 tras búsqueda, 0 minutos de audio cotejado. Diferenciar hechos de decisión judicial, relato de exhibits y alegaciones materiales. Control QA de decimotercera revisión: tres enlaces anteriores basados SOLO en minutajes de transcripción privada (cepillo, Óbolo y mención Maciel) dejan de tener confianza documentado y pasan a hipótesis, manteniendo sin cotejo el audio y sin aumentar conteo de vínculos documentales.",
     "independentDocumentaryRelations": 141,
-    "explicitContradictionReviews": 16
+    "explicitContradictionReviews": 16,
+    "canonicalDriveReview": {
+      "sha256": "a0c17dcd99f03ace093c3f3cb58599c99c1430c23f208cb5dd763d7713096d9a",
+      "unit": "characters",
+      "totalUnits": 113341,
+      "reviewedUnits": 113341,
+      "readingBatches": 8,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -41,6 +49,138 @@ window.IDEA_TELARANA_F70_REVIEW = {
           "source": "https://www.youtube.com/watch?v=rLGs5AXE5iQ&t=4644s",
           "status": "alegacion_no_verificada",
           "text": "El texto de transcripción hacia 1:17:24 recoge pregunta sobre 224 millones por «responsabilidad moral», sin especificar moneda, y respuesta que los atribuye a una decisión de Benedicto XVI por abusos sexuales. El acuerdo IOR–acreedores Ambrosiano (25/05/1984) se documenta independientemente; la similitud de cifras y fórmula no demuestra que el interlocutor se refiera a ese expediente. El pago de 240,9 millones USD fue referido en prensa contemporánea. No se ha cotejado el audio."
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Mandatos de la Curia durante la sede vacante",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/francesco/es/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+          "status": "verificacion-externa",
+          "text": "El artículo 18 de Praedicate Evangelium prevé el cese de los dirigentes y miembros de las instituciones curiales al quedar vacante la Sede, con excepciones. Los secretarios atienden el gobierno ordinario y requieren confirmación del nuevo papa. El 9 de mayo de 2025, León XIV dispuso la continuidad provisional de los cargos incluidos en su comunicado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Declaración de renuncia de Benedicto XVI",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/en/speeches/2013/february/documents/hf_ben-xvi_spe_20130211_declaratio.html",
+          "status": "verificacion-externa",
+          "text": "Benedicto XVI anunció su renuncia el 11 de febrero de 2013 y fijó su efecto para el 28 de febrero a las 20:00. En la declaración aludió al deterioro de sus fuerzas por la edad. La entrevista propone una lectura personal de su decisión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Intercambios de opiniones y pactos en la elección pontificia",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html",
+          "status": "verificacion-externa",
+          "text": "Los apartados 81 y 82 de Universi Dominici Gregis permiten intercambiar opiniones durante la sede vacante y prohíben pactos que obliguen a dar o negar el voto y compromisos sobre decisiones del futuro pontificado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Comisión pontificia sobre el caso Galileo",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://www.vatican.va/beatificazione_gp2/documents/pontificato_gp2_sp.html",
+          "status": "verificacion-externa",
+          "text": "Juan Pablo II instituyó la comisión de estudio en 1981 y recibió sus conclusiones ante la Pontificia Academia de las Ciencias el 31 de octubre de 1992. El discurso de 1992 aborda los errores cometidos en el caso Galileo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Requisito de milagro en la vía de ofrecimiento de la vida",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://www.causesanti.va/it/documenti/maiorem-hac-dilectionem-english.html",
+          "status": "verificacion-externa",
+          "text": "El artículo 2.e de Maiorem hac dilectionem exige un milagro para la beatificación por ofrecimiento de la vida. El motu proprio distingue esa vía del martirio y de las virtudes heroicas. La transcripción propone una regla general de tres milagros.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Cargo de Zbigniew Brzezinski",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://history.state.gov/milestones/1977-1980/foreword",
+          "status": "verificacion-externa",
+          "text": "Zbigniew Brzezinski fue consejero de Seguridad Nacional de Jimmy Carter. El pasaje de la entrevista lo vincula al mismo cargo bajo Ronald Reagan.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Reconocimiento de Croacia y cronología de Vukovar",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://sabor.hr/en/about-parliament/history/important-dates/15-january-day-international-recognition-republic-croatia",
+          "status": "verificacion-externa",
+          "text": "La Santa Sede reconoció a Croacia el 13 de enero de 1992. El Tribunal Penal Internacional para la ex Yugoslavia sitúa la capitulación de las fuerzas croatas en Vukovar el 18 de noviembre de 1991, tras varios meses de combates. La secuencia corrige la cronología implícita de la entrevista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Acuerdo provisional entre la Santa Sede y China sobre obispos",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2018/09/22/0673/01468.html",
+          "status": "verificacion-externa",
+          "text": "El acuerdo provisional sobre el nombramiento de obispos se firmó en Pekín el 22 de septiembre de 2018. El anuncio identifica como firmantes a Antoine Camilleri y Wang Chao. La Santa Sede comunicó el 22 de octubre de 2024 una prórroga de cuatro años.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Cooperación penal entre la Santa Sede e Italia",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19290211_patti-lateranensi_it.html",
+          "status": "verificacion-externa",
+          "text": "El artículo 22 del Tratado de Letrán faculta a Italia para intervenir en delitos cometidos en la Ciudad del Vaticano a petición y por delegación de la Santa Sede. También prevé el supuesto en que el autor se refugie en territorio italiano.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Pena impuesta a John Geoghan",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://graphics.boston.com/globe/spotlight/abuse/print/022202_geoghan.htm",
+          "status": "verificacion-externa",
+          "text": "La cobertura contemporánea de The Boston Globe sitúa en febrero de 2002 la condena de John Geoghan a entre nueve y diez años de prisión. La investigación institucional sobre abusos en Boston documentó denuncias y traslados por separado. La transcripción atribuye cuatro cadenas perpetuas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Cargos de Bernard Law en Boston y Roma",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_law_bf.html",
+          "status": "verificacion-externa",
+          "text": "La biografía oficial sitúa la renuncia de Bernard Law al arzobispado de Boston el 13 de diciembre de 2002 y su etapa como arcipreste de Santa María la Mayor entre mayo de 2004 y noviembre de 2011. El informe de la fiscalía de Massachusetts recoge quejas y traslados en Boston. Los motivos y la supuesta inmunidad que atribuye la entrevista quedan sin corroboración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f70-frattini",
+          "title": "F70 · Administración temporal de Cáritas Internacional en 2022",
+          "publishedAt": "2026-04-02",
+          "timeSec": null,
+          "source": "https://press.vatican.va/content/francesco/en/motu_proprio/documents/20221121-decreto-caritas-internationalis.html",
+          "status": "verificacion-externa",
+          "text": "Francisco nombró a Pier Francesco Pinelli administrador temporal de Cáritas Internacional con efecto el 22 de noviembre de 2022. El comunicado atribuyó la intervención a deficiencias de gestión y organización. El decreto asignó a Luis Antonio Tagle tareas de relación con iglesias locales y organizaciones miembro.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -3817,7 +3957,15 @@ window.IDEA_TELARANA_F71_REVIEW = {
       7107,
       7153
     ],
-    "explicitContradictionReviews": 2
+    "explicitContradictionReviews": 2,
+    "canonicalDriveReview": {
+      "sha256": "e7ec6654b6aee89b9d7cd1a7730f580f8f2b1842335a797a86da33aea2af04ba",
+      "unit": "characters",
+      "totalUnits": 157543,
+      "reviewedUnits": 157543,
+      "readingBatches": 14,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -3867,6 +4015,50 @@ window.IDEA_TELARANA_F71_REVIEW = {
           "source": "https://www.youtube.com/watch?v=WPW8yHSduFA&t=2385s",
           "status": "opinion_atribuida",
           "text": "En ≈39:45 la entrevista atribuye cambios de carácter a la medicación de Morell. La literatura médica reconoce polifarmacia; no establece que esos tratamientos expliquen causalmente decisiones políticas o asesinatos masivos."
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Edad de los cardenales electores y sede vacante",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html",
+          "status": "verificacion-externa",
+          "text": "El n.º 33 de Universi Dominici Gregis fija el requisito de edad en relación con el día de inicio de la sede vacante. La misma constitución prevé que cardenales mayores de ochenta años puedan asistir a reuniones preparatorias del cónclave.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Entrada en vigor de la Carta de la ONU",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://www.un.org/en/about-us/un-charter/",
+          "status": "verificacion-externa",
+          "text": "La Carta fundacional de Naciones Unidas se firmó el 26 de junio de 1945 en San Francisco y entró en vigor el 24 de octubre de 1945. Las dos fechas precisan el contexto institucional mencionado en la entrevista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Inicio de la ofensiva de las Ardenas",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://history.army.mil/portals/143/Images/Publications/catalog/22-2-1.pdf#page=17",
+          "status": "verificacion-externa",
+          "text": "La historia oficial del Ejército estadounidense sitúa el inicio de la ofensiva alemana en las Ardenas el 16 de diciembre de 1944. La fecha es el punto de referencia para cotejar cronologías militares con anotaciones de otra procedencia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Bosnia 1995 y Kosovo 1999",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://www.nato.int/en/news-and-events/events/transcripts/2005/07/01/crossing-the-rubicon",
+          "status": "verificacion-externa",
+          "text": "La OTAN sitúa la operación Deliberate Force, en Bosnia, tras el ataque del 28 de agosto de 1995 en Sarajevo. Allied Force corresponde a la campaña de Kosovo de 1999. El pasaje de la entrevista reúne episodios de esas dos campañas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -3913,6 +4105,50 @@ window.IDEA_TELARANA_F71_REVIEW = {
           "source": "https://www.youtube.com/watch?v=WPW8yHSduFA&t=2225s",
           "status": "alegacion_no_verificada",
           "text": "La entrevista examina conducta pública y privada de Hitler; las hipótesis psicosexuales o de diagnóstico médico que plantea no deben confundirse con hechos clínicos probados."
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Nombramiento de Hitler como canciller",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/hitler-appointed-chancellor",
+          "status": "verificacion-externa",
+          "text": "Paul von Hindenburg nombró canciller a Adolf Hitler el 30 de enero de 1933. El apoyo electoral al Partido Nazi explica parte de la secuencia política y el acceso al cargo se formalizó por nombramiento presidencial.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Informe de Walter Langer y edición de 1972",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/C%20Pdf/cmhPub_45-5.pdf#page=214",
+          "status": "verificacion-externa",
+          "text": "La Office of Strategic Services encargó el perfil de Walter Langer, completado a finales de 1943. Su edición como libro está documentada en 1972. La fecha del encargo, la edición impresa y la apertura de una copia de archivo son hechos distintos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Guillermo II en el exilio neerlandés",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://www.dhm.de/lemo/biografie/wilhelm-ii",
+          "status": "verificacion-externa",
+          "text": "El Deutsches Historisches Museum fecha la salida de Guillermo II a los Países Bajos en noviembre de 1918, al final de la Primera Guerra Mundial. El exilio comenzó más de catorce años antes del acceso de Hitler a la Cancillería.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Documentación del número de víctimas del Holocausto",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+          "status": "verificacion-externa",
+          "text": "Seis millones de judíos fueron asesinados por el régimen nazi, sus aliados y colaboradores. El Museo Conmemorativo del Holocausto de Estados Unidos documenta víctimas en centros de exterminio, en fusilamientos masivos, en guetos y en otros contextos de persecución y asesinato.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -4005,6 +4241,17 @@ window.IDEA_TELARANA_F71_REVIEW = {
           "source": "https://www.youtube.com/watch?v=WPW8yHSduFA&t=7107s",
           "status": "alegacion_no_verificada",
           "text": "La entrevista plantea dudas y menciona la hipótesis de una huida a Argentina. No se publica como hecho: la explicación histórica aceptada es que Hitler murió en Berlín en 1945."
+        },
+        {
+          "episodeId": "idealab-f71-frattini",
+          "title": "F71 · Identificación del U-570 en el diario naval",
+          "publishedAt": "2025-03-06",
+          "timeSec": null,
+          "source": "https://cd.royalnavy.mod.uk/-/media/rnweb/locations-and-operations/navy-historical-branch/pdfs/1941/war_diary_naval_1941_08---day-16-to-day-31.pdf?rev=f2570990e92a49108df0bfbb18eb5fde#page=349",
+          "status": "verificacion-externa",
+          "text": "El diario naval británico registra el U-570 en agosto de 1941 e identifica ese submarino con el posterior HMS Graph de la Royal Navy. El número mencionado en las alegaciones de posguerra requiere distinguirse de la trayectoria documentada de esa unidad.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -5957,7 +6204,15 @@ window.IDEA_TELARANA_F73_REVIEW = {
       4392,
       4443,
       5005
-    ]
+    ],
+    "canonicalDriveReview": {
+      "sha256": "e28367b08506dd6b51b1c08732e26c1d8fcf09ce2a33c38100e68f0952ed003d",
+      "unit": "characters",
+      "totalUnits": 121620,
+      "reviewedUnits": 121620,
+      "readingBatches": 12,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -6016,6 +6271,17 @@ window.IDEA_TELARANA_F73_REVIEW = {
           "source": "https://www.youtube.com/watch?v=KxrKZU9T_6I&t=2870s",
           "status": "alegacion_no_verificada",
           "text": "En ≈47:50 Frattini afirma que Stuxnet se denominó Juegos Olímpicos porque participaron cinco agencias. La documentación técnica sobre el malware no confirma esta etimología ni la lista cerrada de agencias."
+        },
+        {
+          "episodeId": "idealab-f73-frattini",
+          "title": "F73 · Lugar del hundimiento del Rainbow Warrior",
+          "publishedAt": "2026-10-26",
+          "timeSec": null,
+          "source": "https://nzhistory.govt.nz/rainbow-warrior-sunk-in-auckland",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Cultura y Patrimonio de Nueva Zelanda sitúa el hundimiento del Rainbow Warrior el 10 de julio de 1985 en el puerto de Waitematā, en Auckland. El atolón de Mururoa era el destino previsto de la campaña de protesta.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -6085,6 +6351,17 @@ window.IDEA_TELARANA_F73_REVIEW = {
           "source": "https://www.youtube.com/watch?v=KxrKZU9T_6I&t=1303s",
           "status": "opinion_atribuida",
           "text": "Frattini interpreta la evolución del enfrentamiento entre Irán e Israel y sus consecuencias geopolíticas."
+        },
+        {
+          "episodeId": "idealab-f73-frattini",
+          "title": "F73 · Designación del líder supremo de Irán",
+          "publishedAt": "2026-10-26",
+          "timeSec": null,
+          "source": "https://www.constituteproject.org/constitution/Iran_1989",
+          "status": "verificacion-externa",
+          "text": "El artículo 107 de la Constitución de Irán atribuye la elección del líder a la Asamblea de Expertos elegida por la población. La Asamblea Consultiva Islámica ejerce la función legislativa de acuerdo con los artículos 58 y 62.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -6154,6 +6431,17 @@ window.IDEA_TELARANA_F73_REVIEW = {
           "source": "https://www.youtube.com/watch?v=KxrKZU9T_6I&t=5991s",
           "status": "alegacion_no_verificada",
           "text": "Se comentan posibles conexiones CNI–Mossad–CIA. La mera coincidencia temática entre agencias no establece una operación conjunta acreditada."
+        },
+        {
+          "episodeId": "idealab-f73-frattini",
+          "title": "F73 · Control parlamentario del CNI",
+          "publishedAt": "2026-10-26",
+          "timeSec": null,
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628#a11",
+          "status": "verificacion-externa",
+          "text": "El artículo 11 de la Ley 11/2002 dispone que el CNI informe al Congreso sobre su funcionamiento y sus actividades a través de la comisión que controla los créditos para gastos reservados. La ley establece el carácter secreto de esas sesiones y deliberaciones.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -6246,6 +6534,17 @@ window.IDEA_TELARANA_F73_REVIEW = {
           "source": "https://www.youtube.com/watch?v=KxrKZU9T_6I&t=347s",
           "status": "declaracion_atribuida_a_transcripcion_sin_verificacion_audio",
           "text": "Los acuerdos con Emiratos y Baréin se firmaron el 15/09/2020; la normalización con Marruecos se anunció el 10/12/2020 y se formalizó el 22/12/2020. No consta que Mohamed VI originara las adhesiones de los países del Golfo."
+        },
+        {
+          "episodeId": "idealab-f73-frattini",
+          "title": "F73 · Declaración trilateral de Rabat",
+          "publishedAt": "2026-10-26",
+          "timeSec": null,
+          "source": "https://peacemaker.un.org/en/node/9969",
+          "status": "verificacion-externa",
+          "text": "El texto depositado en Naciones Unidas fija el 22 de diciembre de 2020 como fecha de la declaración suscrita por Marruecos, Estados Unidos e Israel. El documento prevé reanudar los contactos oficiales y establecer relaciones diplomáticas plenas. Las atribuciones personales de la negociación forman parte del relato de la entrevista.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -6947,7 +7246,19 @@ window.IDEA_TELARANA_F73_REVIEW = {
       "photo": "",
       "x": 35600,
       "y": 7800,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f73-frattini",
+          "title": "F73 · Relevo en la dirección de inteligencia militar israelí",
+          "publishedAt": "2026-10-26",
+          "timeSec": null,
+          "source": "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/august-24-pr/change-in-command-of-the-intelligence-directorate-j2/",
+          "status": "verificacion-externa",
+          "text": "El comunicado de las FDI publicado el 22 de agosto de 2024 documenta que Shlomi Binder asumió la jefatura de la Dirección de Inteligencia en sustitución de Aharon Haliva. El comunicado sitúa la ceremonia el 21 de agosto.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f73-unidad8200",
@@ -10291,7 +10602,15 @@ window.IDEA_TELARANA_F74_REVIEW = {
       4471,
       4788
     ],
-    "explicitContradictionReviews": 2
+    "explicitContradictionReviews": 2,
+    "canonicalDriveReview": {
+      "sha256": "2e10ac929e8f618ade2bc189937edca328549531913ec7bfcd3d5516076786b7",
+      "unit": "characters",
+      "totalUnits": 150603,
+      "reviewedUnits": 150603,
+      "readingBatches": 19,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -10350,6 +10669,28 @@ window.IDEA_TELARANA_F74_REVIEW = {
           "source": "https://www.youtube.com/watch?v=82W2taMMsTo&t=950s",
           "status": "mencion_temporizada_sin_cotejo_audio",
           "text": "En ≈15:50 Frattini afirma haber obtenido los diarios de Morell. Está acreditada la existencia histórica de notas clínicas y tratamientos, pero no se valida en este paso el acceso concreto del entrevistado a cada documento."
+        },
+        {
+          "episodeId": "idealab-f74-frattini",
+          "title": "F74 · El último pago de intereses de los bonos Dawes y Young",
+          "publishedAt": "2026-03-05",
+          "timeSec": null,
+          "source": "https://www.loc.gov/item/global-legal-monitor/2010-10-28/germany-dawes-and-young-plan-bonds-paid-off/",
+          "status": "verificacion-externa",
+          "text": "La Biblioteca del Congreso documenta que el 1 de octubre de 2010 Alemania liquidó los intereses residuales de los bonos vinculados a los planes Dawes y Young. La fecha corresponde a ese pago de intereses, tras las suspensiones y acuerdos posteriores.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f74-frattini",
+          "title": "F74 · El flujo de petróleo por Ormuz en el año 2024",
+          "publishedAt": "2026-03-05",
+          "timeSec": null,
+          "source": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+          "status": "verificacion-externa",
+          "text": "La EIA estimó el flujo de petróleo por el estrecho en 20 millones de barriles diarios en 2024. China, India, Japón y Corea del Sur representaron conjuntamente el 69 % de los flujos de crudo y condensados. El valor conjunto y el flujo total tienen denominadores distintos.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -10419,6 +10760,17 @@ window.IDEA_TELARANA_F74_REVIEW = {
           "source": "https://www.youtube.com/watch?v=82W2taMMsTo&t=1413s",
           "status": "mencion_en_transcripcion",
           "text": "Se examinan los tratamientos que Morell suministraba a Hitler, según la reconstrucción del entrevistado; cifras y diagnósticos concretos quedan pendientes de contraste."
+        },
+        {
+          "episodeId": "idealab-f74-frattini",
+          "title": "F74 · La afiliación al partido nazi de Theodor Morell",
+          "publishedAt": "2026-03-05",
+          "timeSec": null,
+          "source": "https://www.lagis-hessen.de/en/subjects/xsrec/id/24455/current/15447/mode/categories/sn/bio?q=YTo4OntzOjk6Im5hbWVuc3R5cCI7czoxOiJiIjtzOjQ6Im5hbWUiO3M",
+          "status": "verificacion-externa",
+          "text": "El repertorio biográfico histórico del estado de Hesse registra el ingreso de Morell en el NSDAP en 1933. La Neue Deutsche Biographie documenta por separado que Morell evitó aceptar un rango honorario en las SS.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -10442,6 +10794,17 @@ window.IDEA_TELARANA_F74_REVIEW = {
           "source": "https://www.youtube.com/watch?v=82W2taMMsTo&t=4788s",
           "status": "opinion_atribuida",
           "text": "Frattini valora el poder político y la influencia global del Vaticano; sus interpretaciones no se registran como relaciones ilícitas demostradas."
+        },
+        {
+          "episodeId": "idealab-f74-frattini",
+          "title": "F74 · El acuerdo provisional de la Santa Sede con China",
+          "publishedAt": "2026-03-05",
+          "timeSec": null,
+          "source": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2022/10/22/0788/01620.html",
+          "status": "verificacion-externa",
+          "text": "La Santa Sede documenta la firma del acuerdo provisional sobre el nombramiento de obispos el 22 de septiembre de 2018. El 22 de octubre de 2024 anunció otra prórroga de cuatro años. Los comunicados públicos describen el objeto y la vigencia del acuerdo.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -10557,6 +10920,17 @@ window.IDEA_TELARANA_F74_REVIEW = {
           "source": "https://www.youtube.com/watch?v=82W2taMMsTo&t=4450s",
           "status": "declaracion_de_la_transcripcion_sin_cotejo_audio",
           "text": "La entrevista trata en ≈01:14:10 fragmentos craneales y de mandíbula. La identificación odontológica es un cuerpo probatorio diferente al fragmento craneal atribuido erróneamente; no son hallazgos intercambiables."
+        },
+        {
+          "episodeId": "idealab-f74-frattini",
+          "title": "F74 · El fondo de entrevistas de Michael A. Musmanno",
+          "publishedAt": "2026-03-05",
+          "timeSec": null,
+          "source": "https://digital.library.duq.edu/digital/collection/mussinter",
+          "status": "verificacion-externa",
+          "text": "La Biblioteca Gumberg de la Universidad Duquesne conserva las entrevistas de la investigación estadounidense dirigida por Musmanno sobre la muerte de Hitler. El fondo permite consultar de forma individual testimonios de personas de su entorno. La biblioteca registra también Ten Days to Die entre sus obras.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },

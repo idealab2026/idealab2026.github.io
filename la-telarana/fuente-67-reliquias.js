@@ -12,7 +12,15 @@ window.IDEA_TELARANA_F67_REVIEW =
     "reviewComplete": false,
     "methodologicalNote": "Revisión parcial ampliada de una entrevista de 1:46:12. Subtítulos automáticos con tiempos orientativos hasta 1:46:10; audio, voces e integridad sin cotejar. Se distinguen texto religioso, testimonio, hipótesis iconográfica y crítica histórica. Revisión de trazabilidad: artículos científicos de 2019, 2024 y 2026 son contexto editorial externo, NO citas identificadas del vídeo. Las cifras 20 textos/4 históricos/100% y 150.000 horas/27 artículos de STURP figuran solo como declaraciones atribuidas pendientes de acreditación; un artículo de 1980 describe 32 miembros del equipo STURP. Cuarta revisión 18-11-2026: se comprobó texto NotebookLM y se retiraron marcas ?t= sin cotejo audiovisual. STURP documentado mediante Applied Optics 1980, 150.000 horas/27 publicaciones/33 miembros siguen como alegaciones; carbono 14 Nature 1989 y estudio textil Arizona 2026 que no encontró reparación en fragmentos A1A/A1B. ADN Scientific Reports 2026 no determina edad. IntCal20 distingue calibración de falsa tasa 70 %. Interlaboratorio 2019/2020 no establece nueva fecha. Justiniano II 692–695 no siglo VI. Whealey 2008: Josefo transmitido por Eusebio/Agapio/Miguel con dependencia, no testimonios independientes. Voz y minutos sin verificar. Contraste externo 26-11-2026: simulación geométrica, réplica experimental y críticas publicadas (resúmenes y bibliografía editorial, comunicado institucional); no cotejo de audio ni prueba de mecanismo histórico. Contraste externo 26-11-2026: composición de manchas, pigmentos y patrones; consultados resúmenes de Heller/Adler, McCrone, tablas de Applied Optics y texto HTML de Heger et al. Sin cotejo de audio. No inferir identidad ni edad de composición o color. Contraste externo Sudario de Oviedo 26-11-2026: resúmenes históricos, reproducciones HTML de dos comunicaciones de congreso y resumen indexado 2026 con acceso editorial 403. No se auditan datos originales de datación ni se demuestra identidad común; sin cotejo de audio. Contraste externo 26-11-2026: estudios ADN 2015 y 2026, corrección 2021 y preprint. Resúmenes indexados y corrección íntegra; acceso directo a los artículos limitado por redirecciones. No análisis de secuencias ni cotejo de audio. Contraste externo 26-11-2026: palinología, divergencia taxonómica y posibles ungüentos; consultados resúmenes, bibliografía y registro universitario, sin inspección de muestras originales ni cotejo de audio. Contraste externo 26-11-2026: tres artículos de coloración UV, consultados resúmenes editoriales y registros PubMed; equipo parcialmente compartido. No reproducción integral, datación ni prueba de origen histórico; sin cotejo de audio. Contraste externo 26-11-2026: catálogos numismáticos, traducción del canon 82, estudio histórico y resumen de actas de Fanti. No auditado modelo probabilístico ni cotejado audio; semejanza no prueba copia o antigüedad. Contraste externo 27-11-2026: téktōn, variantes manuscritas, tradición patrística y contexto socioeconómico; consultados texto bíblico, traducción de Justino, notas de Batey, resumen de Robinson y secciones HTML de 2025 y Häkkinen. Sin cotejo de audio ni prueba laboral individual.",
     "automaticCaptions": true,
-    "captionTimeHintsAvailable": true
+    "captionTimeHintsAvailable": true,
+    "canonicalDriveReview": {
+      "sha256": "cdf9015ec0a539510a05cb46f3a6b0f837bf203553426deec815e3618bbc548e",
+      "unit": "characters",
+      "totalUnits": 112829,
+      "reviewedUnits": 112829,
+      "readingBatches": 10,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -24,7 +32,118 @@ window.IDEA_TELARANA_F67_REVIEW =
       "source": "https://www.youtube.com/watch?v=RTXTbYvbn9Q",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Publicación póstuma de los fragmentos de Reimarus",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.deutsche-biographie.de/sfz75982.html?language=de",
+          "status": "verificacion-externa",
+          "text": "Entre 1774 y 1778, Gotthold Ephraim Lessing publicó anónimamente siete fragmentos de la Apologie de Hermann Samuel Reimarus, fallecido en 1768. La edición de los fragmentos se distingue de la edición moderna del manuscrito.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Bultmann, exégesis y oposición al antisemitismo nazi",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.deutsche-biographie.de/pnd118517406.html?language=de",
+          "status": "verificacion-externa",
+          "text": "La Deutsche Biographie documenta la oposición de Rudolf Bultmann al nacionalsocialismo, su rechazo en 1933 de la cláusula aria en la Iglesia y sus escritos contra las tendencias antijudías. Su programa de desmitologización proponía interpretar los enunciados míticos del Nuevo Testamento.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Alcance de las atribuciones sobre la Pasión",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html",
+          "status": "verificacion-externa",
+          "text": "El apartado 4 de Nostra aetate rechaza atribuir colectivamente al pueblo judío, del pasado o del presente, lo sucedido en la Pasión. La declaración distingue los protagonistas concretos de los relatos de cualquier imputación colectiva.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Paralelo textual entre 2 Tesalonicenses 3:10 y la Constitución soviética de 1936",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://bible.usccb.org/bible/2thessalonians/3",
+          "status": "verificacion-externa",
+          "text": "La fórmula que vincula comer y trabajar aparece en 2 Tesalonicenses 3:10 y en el artículo 12 de la Constitución de la URSS de 1936. La coincidencia permite identificar la referencia de la conversación, mientras que los documentos tienen contextos distintos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · La caída de Pablo en el relato de Hechos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://bible.usccb.org/bible/acts/9",
+          "status": "verificacion-externa",
+          "text": "Hechos 9:3–4 sitúa el episodio en el camino a Damasco y describe la caída de Pablo al suelo. El caballo pertenece a la representación habitual del episodio y no aparece en esos versículos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · La piscina de Betesda y los cinco pórticos de Juan 5:2",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://poj.peeters-leuven.be/content.php?id=3206458&url=article",
+          "status": "verificacion-externa",
+          "text": "Los estudios arqueológicos describen Betesda como dos vasos separados por un dique, con cuatro pórticos perimetrales y un quinto entre ambos. La disposición aporta contexto para la descripción de Juan 5:2. La datación del evangelio sigue siendo una cuestión distinta.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Fotografías de la Sábana Santa de 1898 y 1931",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.metmuseum.org/art/collection/search/687615",
+          "status": "verificacion-externa",
+          "text": "Los catálogos del Metropolitan Museum y del Museo della Sindone atribuyen las primeras fotografías a Secondo Pia, en 1898, y la serie de 1931 a Giuseppe Enrie. La atribución distingue la toma fotográfica de las reproducciones posteriores.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Réplica de la Síndone en Alcoy",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://rua.ua.es/dspace/bitstream/10045/5566/8/Santonja-Cardona-Jose-Luis-t-2.pdf#page=154",
+          "status": "verificacion-externa",
+          "text": "El monasterio del Santo Sepulcro de Alcoy conserva una réplica de la Sábana Santa. El estudio de José Luis Santonja Cardona documenta su tradición de procedencia a través de Juan Luis de Alzamora y don Juan de Austria.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Gran Rollo de Isaías",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.imj.org.il/en/exhibitions/voice-desert",
+          "status": "verificacion-externa",
+          "text": "El Museo de Israel conserva el Gran Rollo de Isaías, un manuscrito hebreo de Qumrán que contiene el libro completo y que el catálogo del museo fecha entre 120 y 100 a. C. La documentación acredita la antigüedad de esa copia, incluido el pasaje de Isaías 53.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f67-entrevista-jesus",
+          "title": "F67 · Antigüedad del complejo del Santo Sepulcro",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://academic.oup.com/reference/62384/reference-article-abstract/555074927",
+          "status": "verificacion-externa",
+          "text": "El complejo del Santo Sepulcro en Jerusalén fue fundado bajo Constantino I y consagrado en 335. La bibliografía histórica documenta la asociación cristiana del lugar con la muerte y resurrección de Jesús desde el siglo IV.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f67-rodriguez",
