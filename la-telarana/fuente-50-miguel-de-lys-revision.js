@@ -16,7 +16,7 @@ window.IDEA_TELARANA_F50_REVIEW = {
     "transcriptFormat": "NotebookLM TXT no reliable timecodes",
     "transcriptCharacters": 251787,
     "transcriptPrivateDriveUrl": null,
-    "reviewStage": "quinta_revision_teutoburgo_salem_waterloo_vlad_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "textualEvidenceScheme": "anchor phrase + approximate char offset in private TXT; not audio time",
     "updatedAt": "2026-11-17",
     "externalCheckSources": [
@@ -71,7 +71,119 @@ window.IDEA_TELARANA_F50_REVIEW = {
       "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/counting-the-stakes-a-reassessment-of-vlad-iii-draculas-practice-of-collective-impalements-in-fifteenthcentury-southeastern-europe/F1B68C737C004D494BBE3B8B9B5E0FF7",
       "https://www.bramstokerestate.com/resources/what-inspired-dracula"
     ],
-    "methodologicalNote": "Las afirmaciones proceden de subtítulos NotebookLM no cotejados ni diarizados. Las atribuciones personales concretas se mantienen genéricas cuando el texto no identifica hablante; las comparaciones entre personajes no se convierten en relaciones reales. Para Salem se añade contraste institucional sobre la forma de ejecución. Texto íntegro archivado solo en Drive. Segunda revisión 16-11-2026 sobre TXT privado real (251787 caracteres con cabecera): 12 anclas textuales localizadas y verificadas por cadena y posición; distinción explícita entre lo mencionado y el contexto externo. Contrastes con National Museum of Denmark (Gjermundbu), Parks Canada y Nature (L'Anse aux Meadows / tala 1021), Peabody Essex Museum (Salem: 19 ahorcados, Giles Corey aplastado, otros presos muertos), historia inquisitorial vaticana (Gregorio IX, s. XIII), UC Berkeley Law (cazas modernas) y Royal Museums Greenwich (patentes). No se presume que el invitado haya pronunciado nombres externos ni se inventan minutos o voces. El hito 1021 registra actividad, no llegada de Erik/Leif. 16-11-2026 tercera revisión, Egipto/Roma/piratería. Anclas textuales verificadas por cadena exacta en el TXT privado (sin audio ni minutos). Contrastes: organización laboral documentada de Guiza vs. corvea; Heródoto tardío; Vercingétorix permaneció en Alesia aunque envió caballería; Incitatus nunca fue nombrado senador o cónsul en lo acreditado; incendio de Roma 64 sin autoría de Nerón demostrada; bloqueo de Charleston 1718 con rescate médico acreditado pero diagnóstico individual de sífilis no probado; quilla y tablón son castigos distintos. No afirmar que nombres añadidos por fuentes externas fueron pronunciados. Cuarta revisión (16-11-2026) sobre TXT completo F50 reabierto: 27 nuevas anclas literales, posiciones de carácter sin inferir tiempo ni voces. Cleopatra: fuentes ptolemaicas, Plutarco, Accio 31 y anexión 30, estudio del cráneo de Éfeso de 2025 que descarta identificación con Arsínoe. Roma: 509 inicio tradicional de República, Mesalina tercera esposa, anécdotas sexuales antiguas no corroboradas, testimonios hostiles sobre Heliogábalo, anacronismo Calígula/Coliseo. Guangdong: Zheng Yi Sao se identifica como contraste externo, no nombre pronunciado; estimaciones de flota variables, amnistía Qing 1810. Libertalia literaria; origen biográfico de Zheng sin prueba documental suficiente. Audio no cotejado. Quinta revisión 17-11-2026, relectura del TXT privado íntegro F50 (251787 caracteres) con anclas literales: Salem (Samuel Parris, prima Abigail/Betty, Tituba esclavizada y origen incierto, pastel con orina de niñas dado a perro, tribunal colonial civil Oyer and Terminer no juzgado eclesiástico); Teutoburgo 9 y expediciones de Roma hasta retirada 16, atribución Kalkriese discutida en arqueología de 2026; Waterloo 1815, terreno embarrado y ejércitos aliados contra causalidad no verificada de hemorroides; Vlad III real, números de empalamientos sensacionalistas reevaluados en 2025, Stoker toma nombre con inspiración histórica limitada. No usar números de carácter como minutos ni atribuir a interlocutores nombres identificados mediante fuentes externas."
+    "methodologicalNote": "Las afirmaciones proceden de subtítulos NotebookLM no cotejados ni diarizados. Las atribuciones personales concretas se mantienen genéricas cuando el texto no identifica hablante; las comparaciones entre personajes no se convierten en relaciones reales. Para Salem se añade contraste institucional sobre la forma de ejecución. Texto íntegro archivado solo en Drive. Segunda revisión 16-11-2026 sobre TXT privado real (251787 caracteres con cabecera): 12 anclas textuales localizadas y verificadas por cadena y posición; distinción explícita entre lo mencionado y el contexto externo. Contrastes con National Museum of Denmark (Gjermundbu), Parks Canada y Nature (L'Anse aux Meadows / tala 1021), Peabody Essex Museum (Salem: 19 ahorcados, Giles Corey aplastado, otros presos muertos), historia inquisitorial vaticana (Gregorio IX, s. XIII), UC Berkeley Law (cazas modernas) y Royal Museums Greenwich (patentes). No se presume que el invitado haya pronunciado nombres externos ni se inventan minutos o voces. El hito 1021 registra actividad, no llegada de Erik/Leif. 16-11-2026 tercera revisión, Egipto/Roma/piratería. Anclas textuales verificadas por cadena exacta en el TXT privado (sin audio ni minutos). Contrastes: organización laboral documentada de Guiza vs. corvea; Heródoto tardío; Vercingétorix permaneció en Alesia aunque envió caballería; Incitatus nunca fue nombrado senador o cónsul en lo acreditado; incendio de Roma 64 sin autoría de Nerón demostrada; bloqueo de Charleston 1718 con rescate médico acreditado pero diagnóstico individual de sífilis no probado; quilla y tablón son castigos distintos. No afirmar que nombres añadidos por fuentes externas fueron pronunciados. Cuarta revisión (16-11-2026) sobre TXT completo F50 reabierto: 27 nuevas anclas literales, posiciones de carácter sin inferir tiempo ni voces. Cleopatra: fuentes ptolemaicas, Plutarco, Accio 31 y anexión 30, estudio del cráneo de Éfeso de 2025 que descarta identificación con Arsínoe. Roma: 509 inicio tradicional de República, Mesalina tercera esposa, anécdotas sexuales antiguas no corroboradas, testimonios hostiles sobre Heliogábalo, anacronismo Calígula/Coliseo. Guangdong: Zheng Yi Sao se identifica como contraste externo, no nombre pronunciado; estimaciones de flota variables, amnistía Qing 1810. Libertalia literaria; origen biográfico de Zheng sin prueba documental suficiente. Audio no cotejado. Quinta revisión 17-11-2026, relectura del TXT privado íntegro F50 (251787 caracteres) con anclas literales: Salem (Samuel Parris, prima Abigail/Betty, Tituba esclavizada y origen incierto, pastel con orina de niñas dado a perro, tribunal colonial civil Oyer and Terminer no juzgado eclesiástico); Teutoburgo 9 y expediciones de Roma hasta retirada 16, atribución Kalkriese discutida en arqueología de 2026; Waterloo 1815, terreno embarrado y ejércitos aliados contra causalidad no verificada de hemorroides; Vlad III real, números de empalamientos sensacionalistas reevaluados en 2025, Stoker toma nombre con inspiración histórica limitada. No usar números de carácter como minutos ni atribuir a interlocutores nombres identificados mediante fuentes externas.",
+    "canonicalDriveReview": {
+      "sha256": "b5236bc8ccaa08fbc4181a3c408cbd53a1afead81f5c304196a00e41ed55b111",
+      "unit": "characters",
+      "totalUnits": 251787,
+      "batches": [
+        {
+          "start": 0,
+          "end": 12000,
+          "sha256": "6ecaed3e56bff4c598f39f55d32eae6138831aa78da95d35443ad8cd250eacfc"
+        },
+        {
+          "start": 12000,
+          "end": 24000,
+          "sha256": "d90feb65478027eebd87a9d423efde14726ed1917581b4855fb2993eeab4c33a"
+        },
+        {
+          "start": 24000,
+          "end": 36000,
+          "sha256": "633ec60460d03534419f6e957150fdbc059d4b1283b3a4dacf9d2ee55f559c42"
+        },
+        {
+          "start": 36000,
+          "end": 48000,
+          "sha256": "8cc6d43abab871fc0bcdeb8d77f852fb6b029273ec73cbccf2e57f75c252a906"
+        },
+        {
+          "start": 48000,
+          "end": 60000,
+          "sha256": "b409ac4a16f423d0a10bdfdf5921cbb1dabadc147d66c60ede9f425bdb654791"
+        },
+        {
+          "start": 60000,
+          "end": 72000,
+          "sha256": "fb6265a6c13a2ac1407ce68952d2b09470d346d18e78425758d870609d4cd5ba"
+        },
+        {
+          "start": 72000,
+          "end": 84000,
+          "sha256": "9ee72477bc1dbc9ab9aff2a1e4b49290ccc6de0420ae3748c8f8c15e448c254d"
+        },
+        {
+          "start": 84000,
+          "end": 96000,
+          "sha256": "11a2f587ce167be11e5b8558c021757cbe87afb8b5a695a90d48eb23c27c31d0"
+        },
+        {
+          "start": 96000,
+          "end": 108000,
+          "sha256": "dfc658f6cfed20975b4590235262b7177a033895176bb58c8ddd5eb3a670aa29"
+        },
+        {
+          "start": 108000,
+          "end": 120000,
+          "sha256": "2bd56051c0f87d53300f50a9994617bdba41a8092ada64e1a014a9ac2295b564"
+        },
+        {
+          "start": 120000,
+          "end": 132000,
+          "sha256": "2ff5c9f79e7771376346701c8118b3f32d826b72e56196601e98f20f31ace9de"
+        },
+        {
+          "start": 132000,
+          "end": 144000,
+          "sha256": "c80af0ac6adf4849529797006dd4831fe684a00be3bf75173909a049e1c47bf7"
+        },
+        {
+          "start": 144000,
+          "end": 156000,
+          "sha256": "391921d70416b6382642331a90aa40dcfce0adbca06f5907c4d23541c64370e5"
+        },
+        {
+          "start": 156000,
+          "end": 168000,
+          "sha256": "8c02f22e48cb7d1966797ba25973cd9042d00e2bb134044d5a5de8b3dcae9b02"
+        },
+        {
+          "start": 168000,
+          "end": 180000,
+          "sha256": "8c08c68bf64bfffb7096959ccb94338219f78ed302940ed00187422439f9b2eb"
+        },
+        {
+          "start": 180000,
+          "end": 192000,
+          "sha256": "09c40f31c15ff1d448ab1d59728b4dc9bef3d7800c49bdeba3553469ee5d9a65"
+        },
+        {
+          "start": 192000,
+          "end": 204000,
+          "sha256": "62f7c0ac41bcec34a573922beb8d740f77cb928204478b7a4873995b0122009c"
+        },
+        {
+          "start": 204000,
+          "end": 216000,
+          "sha256": "da8bcc6924813715ec9944e086bfae635750a632d3736ee8aed10d5342cf9689"
+        },
+        {
+          "start": 216000,
+          "end": 228000,
+          "sha256": "e3bd73e8ae9ded116cfd3f241696c2c6da606eb5f1f3165808e0b11664107944"
+        },
+        {
+          "start": 228000,
+          "end": 240000,
+          "sha256": "264fc987bfec4780fc109e1b09a31d150356ef6131b2ee78f3fe15e26027450e"
+        },
+        {
+          "start": 240000,
+          "end": 251787,
+          "sha256": "945110544ef4fa4b3c833e309c35a6d97a5b6e329959212e1bfb9384a85dd0f3"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -83,7 +195,41 @@ window.IDEA_TELARANA_F50_REVIEW = {
       "source": "https://www.youtube.com/watch?v=H841XyN9B_4",
       "photo": "",
       "topic3d": "historia",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · La llegada de Perry y el tratado de Kanagawa",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://history.state.gov/milestones/1830-1860/opening-to-japan",
+          "status": "verificacion-externa",
+          "text": "La cronología del Departamento de Estado distingue la llegada de la expedición de Matthew Perry a la bahía de Edo en 1853 de la firma del Tratado de Kanagawa el 31 de marzo de 1854.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · Hagakure y su circulación en Japón",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.columbia.edu/itc/eacp/japanworks/main_pop/ps/ps_japan-hakagure.htm",
+          "status": "verificacion-externa",
+          "text": "Yamamoto Tsunetomo dictó Hagakure a comienzos del siglo XVIII a Tashirō Tsuramoto. La edición de Columbia destaca su circulación inicialmente limitada al dominio de Saga. Su recepción posterior explica parte de su fama como expresión del bushidō.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · Qué identificaron las pruebas de ADN de los Romanov",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1371/journal.pone.0004838",
+          "status": "verificacion-externa",
+          "text": "El estudio de Coble y sus colaboradores distingue la fosa investigada en 1991 de los dos restos recuperados en 2007. El ADN identifica al segundo grupo como Alekséi y una de sus hermanas. El propio estudio deja abierta la identificación de esa hermana por su nombre.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f50-miguel-de-lys",
@@ -146,6 +292,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "status": "interpretacion_historica_atribuida",
           "text": "El invitado advierte contra tratar tres milenios de historia egipcia como un periodo homogéneo y comenta diferencias entre reinos, dinastías y técnicas constructivas. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 12707; buscar «Egipto». Sin minuto ni audio cotejado.",
           "transcriptCharOffset": 12707
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · El registro de ausencias de Deir el-Medina",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg?hl=en",
+          "status": "verificacion-externa",
+          "text": "El ostracon EA 5634 del British Museum registra ausencias y sus motivos en el año 40 de Ramsés II, en el siglo XIII a. C. La fecha es posterior al 3000 o 3200 a. C. que se propone en la conversación.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -168,6 +325,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "status": "interpretacion_historica_atribuida",
           "text": "La conversación examina técnicas de cantería, transporte y construcción, y cuestiona explicaciones basadas exclusivamente en esclavitud o intervención extraterrestre. No determina el método exacto para todos los monumentos. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 12167; buscar «pirámides». Sin minuto ni audio cotejado.",
           "transcriptCharOffset": 12167
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · El antiguo brazo Ahramat del Nilo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nature.com/articles/s43247-024-01379-7",
+          "status": "verificacion-externa",
+          "text": "El estudio de 2024 identifica tramos de un antiguo brazo del Nilo junto a varios complejos piramidales. Sus conexiones respaldan la hipótesis del acceso fluvial para personas y materiales. La reconstrucción del cauce deja abierta la manera exacta de levantar cada edificio.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -211,6 +379,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "source": "https://www.youtube.com/watch?v=H841XyN9B_4",
           "status": "contexto_textual_atribuido",
           "text": "El episodio relaciona el relato de la Atlántida con los diálogos filosóficos de Platón, diferenciando ficción o alegoría de pruebas arqueológicas. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 20098; buscar «Platón». Sin minuto ni audio cotejado."
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · Qué dice el papiro de Herculano sobre Platón",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.ispc.cnr.it/en/2024/05/06/lo-sguardo-tecnologico-legge-i-papiri-carbonizzati/",
+          "status": "verificacion-externa",
+          "text": "El proyecto GreekSchools comunicó una lectura de la Historia de la Academia de Filodemo que sitúa el entierro en el jardín de la Academia, cerca del santuario de las Musas. La noticia corresponde al texto recuperado de un papiro, no a la excavación de la tumba.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -359,6 +538,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "status": "critica_cinematografica_atribuida",
           "text": "Miguel de Lys comenta detalles y anacronismos que atribuye a la película Napoleón, separando la licencia dramática de la reconstrucción documental. Algunas críticas concretas quedan pendientes de comprobar en el filme. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 200732; buscar «Napoleón». Sin minuto ni audio cotejado.",
           "transcriptCharOffset": 200732
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · La restauración progresiva de la esclavitud colonial",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/consulat-et-premier-empire/retablissement-progressif-de-l-esclavage",
+          "status": "verificacion-externa",
+          "text": "La Asamblea Nacional francesa documenta que la ley del 20 de mayo de 1802 mantuvo la esclavitud en determinados territorios bajo el Consulado. Otras disposiciones aplicaron el restablecimiento en distintas colonias, con una cronología desigual.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -402,6 +592,39 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "status": "generalizacion_historiografica_cuestionada",
           "text": "Se discute el tópico de un milenio de oscuridad uniforme, incidiendo en diferencias regionales, etapas culturales y exageraciones sobre vida cotidiana e higiene. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 149925; buscar «Edad Media». Sin minuto ni audio cotejado.",
           "transcriptCharOffset": 149925
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · El códice ya existía en el Imperio romano",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.bl.uk/stories/blogs/posts/the-beginnings-of-the-codex",
+          "status": "verificacion-externa",
+          "text": "La British Library data el fragmento en forma de códice De Bellis Macedonicis entre finales del siglo I y comienzos del II. El formato de páginas reunidas, por tanto, ya estaba en uso en la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · Los pariatges de Andorra",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.consellgeneral.ad/ca/arxiu/publicacions-del-consell-general/pariatges-andorra-1278-1288/view",
+          "status": "verificacion-externa",
+          "text": "El Consell General conserva la transcripción de los acuerdos de 1278 y 1288. Documentan la posesión compartida del señorío entre el obispo de Urgel y el conde de Foix, origen institucional del coprincipado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · La peste negra también llegó a Escandinavia",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://historiska.se/en/explore-history/history-hub/the-black-death/",
+          "status": "verificacion-externa",
+          "text": "El Museo de Historia de Suecia sitúa la llegada de la peste negra a Noruega en 1349 y a Suecia al año siguiente. La cronología contradice la exclusión de Escandinavia que aparece en la transcripción.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -424,6 +647,28 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "status": "divulgacion_historica_atribuida",
           "text": "El invitado desmonta estereotipos sobre vikingos: no los reduce a saqueadores, subraya intercambios y comenta el anacronismo de cascos con cuernos en su representación habitual. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 103044; buscar «vikingos». Sin minuto ni audio cotejado.",
           "transcriptCharOffset": 103044
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · La embajada de Ibn Fadlán al Volga",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://nyupress.org/9781479899890/mission-to-the-volga/",
+          "status": "verificacion-externa",
+          "text": "La edición académica sitúa a Ibn Fadlán en una misión diplomática enviada en 921–922 por el califa abasí al gobernante de los búlgaros del Volga. Su relato incluye un encuentro con los rus. El marco documentado del viaje es la embajada, frente al secuestro narrado en el episodio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · Los restos de la tumba Bj.581 de Birka",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.15184/aqy.2018.258",
+          "status": "verificacion-externa",
+          "text": "La reevaluación publicada en Antiquity explica que el estudio de 2017 identificó como femenina a la persona enterrada en la tumba Bj.581. El ajuar y el contexto sostienen una interpretación guerrera. El caso individual deja abierta la frecuencia de ese papel en el mundo vikingo.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -552,6 +797,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "status": "distincion_historica_contextual",
           "text": "La conversación diferencia procesos por brujería europeos del caso colonial de Salem; equiparar todas las ejecuciones a hogueras o al mismo sistema judicial sería incorrecto. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 130377; buscar «brujas». Sin minuto ni audio cotejado.",
           "transcriptCharOffset": 130377
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · La primera circulación impresa del Malleus maleficarum",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.themorgan.org/incunables/134608",
+          "status": "verificacion-externa",
+          "text": "La ficha del incunable en la Morgan Library documenta que la obra ya estaba impresa antes del 15 de abril de 1487. La evidencia sitúa el tratado a finales del siglo XV. Sus afirmaciones reflejan las creencias de sus promotores.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -594,6 +850,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "source": "https://www.youtube.com/watch?v=H841XyN9B_4",
           "status": "fuente_literaria_contextual",
           "text": "Se menciona el impacto de la novela de Stevenson en la imagen cultural del pirata; no debe confundirse su argumento literario con documentación directa de la piratería histórica. Evidencia: transcripción NotebookLM F50 en Drive, carácter aproximado 80323; buscar «isla del tesoro». Sin minuto ni audio cotejado."
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · La primera edición de La isla del tesoro",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.loc.gov/item/50041964/",
+          "status": "verificacion-externa",
+          "text": "La Library of Congress conserva una primera edición en libro de La isla del tesoro de Robert Louis Stevenson, publicada en Londres en 1883. El episodio cita 1898.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -1624,6 +1891,17 @@ window.IDEA_TELARANA_F50_REVIEW = {
           "source": "https://www.youtube.com/watch?v=H841XyN9B_4",
           "status": "afirmacion_del_episodio_y_contraste_diferenciados",
           "text": "F50 asocia una anécdota de Calígula con toldos del Coliseo. Calígula murió en 41 d. C.; el Anfiteatro Flavio se construyó a partir de 72 y se inauguró en 80. El recinto concreto de la anécdota no puede ser ese edificio. Evidencia: subtítulos NotebookLM F50 archivados en Drive, carácter aproximado 63336; buscar «a veces también en el coliseo». La posición identifica el archivo de texto, no un minuto del vídeo. La mención está localizada en el texto y sus implicaciones se someten a contrastes documentales independientes. No se ha cotejado la voz ni el audio."
+        },
+        {
+          "episodeId": "idealab-f50-miguel-de-lys-wild-project284-2024",
+          "title": "F50 · El gesto de los gladiadores en la pintura de Gérôme",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://phxart.org/arts/pollice-verso-thumbs-down-pollice-verso-con-el-pulgar-al-reves/",
+          "status": "verificacion-externa",
+          "text": "El Phoenix Art Museum conserva Pollice Verso, de Jean-Léon Gérôme, pintado en 1872. Es un testimonio del imaginario moderno sobre la arena romana. Su composición carece de valor como prueba directa del significado de los gestos en la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
