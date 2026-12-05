@@ -7,7 +7,7 @@ window.IDEA_TELARANA_F29_REVIEW = {
     "sourceUrl": "https://www.youtube.com/watch?v=QHGrY87hkUw",
     "publishedAt": "2026-08-20",
     "duration": "59:53",
-    "reviewStage": "transcripcion_con_minutajes_recuperada_revision_editorial_en_curso",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "transcriptAvailable": true,
     "fullTranscriptAvailableExternally": true,
     "fullTranscriptPreservedInDrive": true,
@@ -19,7 +19,68 @@ window.IDEA_TELARANA_F29_REVIEW = {
     "transcriptFormat": "youtube_caption_segments_with_timestamps",
     "transcriptSegments": 1541,
     "transcriptLastTimestamp": "00:59:51",
-    "transcriptVerifiedByAudio": false
+    "transcriptVerifiedByAudio": false,
+    "canonicalDriveReview": {
+      "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+      "unit": "caption_segments",
+      "totalUnits": 1541,
+      "batches": [
+        {
+          "start": 0,
+          "end": 400,
+          "sha256": "9b7ec9fc2a0bbd96672aa71e792482826fea3e4d42a679e1731758426a222c3c"
+        },
+        {
+          "start": 400,
+          "end": 800,
+          "sha256": "6015929f53fd29d37677931dd999a5c118047495499d74b3694158ca26e47409"
+        },
+        {
+          "start": 800,
+          "end": 1200,
+          "sha256": "28cb303d3e655df5da3e83b63d8df5056043b38fc8fd0607f1a0b3eea0e0b5ae"
+        },
+        {
+          "start": 1200,
+          "end": 1541,
+          "sha256": "0fdce98bf859ad6b129a43b9ed81d05ef330492763e9ad5b3bf5f78284ca703e"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 1541,
+      "reviewedRanges": [
+        [
+          0,
+          400
+        ],
+        [
+          400,
+          800
+        ],
+        [
+          800,
+          1200
+        ],
+        [
+          1200,
+          1541
+        ]
+      ],
+      "reviewedSegments": 1541,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 1541,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -42,6 +103,28 @@ window.IDEA_TELARANA_F29_REVIEW = {
           "timeSec": 690,
           "status": "tesis_entrevistado_no_verificada",
           "text": "En el programa se sostiene que la CIA y el MI6 habrían condicionado la política española durante décadas. Es una tesis del emisor y no debe visualizarse como una relación orgánica o una subordinación acreditada."
+        },
+        {
+          "episodeId": "idealab-f29-parte1",
+          "title": "F29 · El Tratado del Atlántico Norte de 1949",
+          "publishedAt": "2026-08-20",
+          "timeSec": null,
+          "source": "https://www.nato.int/en/about-us/organization/founding-treaty",
+          "status": "verificacion-externa",
+          "text": "El episodio alude a la fundación de la OTAN. El tratado se firmó en Washington el 4 de abril de 1949 por doce Estados, entre ellos Estados Unidos y el Reino Unido. La referencia histórica se distingue de la tesis posterior del presentador sobre influencias políticas. Pasaje de los subtítulos en 00:10:05. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f29-parte1",
+          "title": "F29 · Cronología de la cobertura periodística citada",
+          "publishedAt": "2026-08-20",
+          "timeSec": null,
+          "source": "https://theobjective.com/internacional/2026-08-02/contrainteligencia-aliada-acusa-coronel-banos-seguir-directrices-moscu/",
+          "status": "verificacion-externa",
+          "text": "Después de comentar una entrevista publicada el 31 de julio de 2026, Baños responde a un artículo de Pablo Muñoz publicado en The Objective el 2 de agosto. La secuencia queda documentada mediante las fechas de ambas publicaciones. Pasaje de los subtítulos en 00:37:45. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -132,7 +215,19 @@ window.IDEA_TELARANA_F29_REVIEW = {
       "topic3d": "global",
       "x": 12160,
       "y": 3900,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f29-parte1",
+          "title": "F29 · Identificación editorial de la entrevista citada",
+          "publishedAt": "2026-08-20",
+          "timeSec": null,
+          "source": "https://tuckercarlson.com/tucker-show-elizabeth-lane-073126",
+          "status": "verificacion-externa",
+          "text": "La ficha del programa de Tucker Carlson identifica públicamente a la persona entrevistada como Elizabeth Lane. El canal oficial de vídeo fecha la publicación el 31 de julio de 2026. Estos documentos fijan el nombre que empleó la edición y la fecha de publicación. Pasaje de los subtítulos en 00:06:46. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f29-institute-statecraft",
@@ -167,6 +262,17 @@ window.IDEA_TELARANA_F29_REVIEW = {
           "timeSec": 1666,
           "status": "mencion_transcripcion_no_prueba_coordinacion",
           "text": "El programa menciona Integrity Initiative y le atribuye financiación británica en un tramo sobre propaganda. Esa mención no demuestra que el programa participase en una actuación contra Baños; la financiación documentada debe distinguirse de cualquier imputación."
+        },
+        {
+          "episodeId": "idealab-f29-parte1",
+          "title": "F29 · Financiación pública documentada de Integrity Initiative",
+          "publishedAt": "2026-08-20",
+          "timeSec": null,
+          "source": "https://questions-statements.parliament.uk/written-questions/detail/2018-11-27/196177",
+          "status": "verificacion-externa",
+          "text": "En una respuesta parlamentaria británica de 2018, el Gobierno declaró 296.500 libras en 2017/18 y 1.961.000 libras en 2018/19 para el programa del Institute for Statecraft. El alcance del documento es la financiación consignada en esa respuesta. Pasaje de los subtítulos en 00:28:08. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -233,7 +339,19 @@ window.IDEA_TELARANA_F29_REVIEW = {
       "topic3d": "global",
       "x": 11440,
       "y": 4310,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f29-parte1",
+          "title": "F29 · Nombramiento formal de la dirección del DSN en 2018",
+          "publishedAt": "2026-08-20",
+          "timeSec": null,
+          "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-8187",
+          "status": "verificacion-externa",
+          "text": "El fragmento citado emplea la expresión nombramiento al hablar de Pedro Baños. El Real Decreto 447/2018 identifica a Miguel Ángel Ballesteros Martín como quien fue nombrado director del Departamento de Seguridad Nacional el 18 de junio de 2018. La disposición acredita el nombramiento formal. Pasaje de los subtítulos en 00:26:44. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "on-george-soros",
