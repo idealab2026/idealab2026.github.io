@@ -5,11 +5,53 @@ window.IDEA_TELARANA_F45_REVIEW = {
     "sourceOrder": 45,
     "title": "F45 · Secretos de las pirámides de Egipto",
     "url": "https://www.youtube.com/watch?v=zYmH-59KakM",
-    "reviewStage": "tercera_revision_snefru_seked_imhotep_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Conversación larga sin audio ni voces cotejadas. El gran vacío y el corredor norte son estructuras diferentes; sus funciones y las hipótesis sobre construcción requieren cautela. Segunda revisión 16-11-2026 sobre TXT NotebookLM F45 (172600 caracteres con cabecera, sin voces/minutajes): Wadi al-Jarf/Merer, mano de obra y asentamientos, muografía, gran vacío 2017, corredor 2023 y SAR controvertido. Actualización independiente posterior a la entrevista: artículo SAR Biondi/Malanga 2022 RETRACTADO 10-08-2026 por MDPI; los autores discrepan. No se acreditan estructuras de 2025 bajo Kefrén. Distinguir documento original, hipótesis de participantes y fuente externa. 17-11-2026: nueva lectura con anclas literales del TXT privado, 8 entidades y 10 relaciones sobre Snefru, Meidum, Pirámide Acodada y Roja, paper de Belmonte-Magli (2015) y crítica de Monnier-Puchkov (2016), seked según UCL, tumba de Imhotep según ARCE. Sin voz, audio ni minuto cotejados. Porcentaje público heurístico sin variación. Contraste externo 27-11-2026: IFAO/Liverpool, crítica de Hatnub (registro indexado), Ahramat (resumen y comunicado) y modelo IER 2026 (secciones HTML). Distinguir hallazgo, interpretación y simulación. Sin cotejo del audio, anexos ni reproducción del modelo."
+    "methodologicalNote": "Conversación larga sin audio ni voces cotejadas. El gran vacío y el corredor norte son estructuras diferentes; sus funciones y las hipótesis sobre construcción requieren cautela. Segunda revisión 16-11-2026 sobre TXT NotebookLM F45 (172600 caracteres con cabecera, sin voces/minutajes): Wadi al-Jarf/Merer, mano de obra y asentamientos, muografía, gran vacío 2017, corredor 2023 y SAR controvertido. Actualización independiente posterior a la entrevista: artículo SAR Biondi/Malanga 2022 RETRACTADO 10-08-2026 por MDPI; los autores discrepan. No se acreditan estructuras de 2025 bajo Kefrén. Distinguir documento original, hipótesis de participantes y fuente externa. 17-11-2026: nueva lectura con anclas literales del TXT privado, 8 entidades y 10 relaciones sobre Snefru, Meidum, Pirámide Acodada y Roja, paper de Belmonte-Magli (2015) y crítica de Monnier-Puchkov (2016), seked según UCL, tumba de Imhotep según ARCE. Sin voz, audio ni minuto cotejados. Porcentaje público heurístico sin variación. Contraste externo 27-11-2026: IFAO/Liverpool, crítica de Hatnub (registro indexado), Ahramat (resumen y comunicado) y modelo IER 2026 (secciones HTML). Distinguir hallazgo, interpretación y simulación. Sin cotejo del audio, anexos ni reproducción del modelo.",
+    "canonicalDriveReview": {
+      "sha256": "05bce7d21ca943ff5a8cfc8578b155bc32ee145f3859297bb9fd05ed9b818164",
+      "unit": "characters",
+      "totalUnits": 172600,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24000,
+          "sha256": "5ae298cf471ddcfccd85e8483993c618eb36a1f9d891439e4e68686eac79a58d"
+        },
+        {
+          "start": 24000,
+          "end": 48000,
+          "sha256": "28bb8312e9a8ff1691b2e022f1eb704abe80807188e6cf8fb29e43c2e17ff0bd"
+        },
+        {
+          "start": 48000,
+          "end": 72000,
+          "sha256": "48463623644f1842171310808244e2e203532d8ad3459e9f882ab8c657a4b600"
+        },
+        {
+          "start": 72000,
+          "end": 96000,
+          "sha256": "627729667c6f6d2eeceb5ba30be5876ab7f36a03604b0928d39bc86d7cf9a4af"
+        },
+        {
+          "start": 96000,
+          "end": 120000,
+          "sha256": "3541b4a6e774ffcb9f6990e32b5d7202b08d70fffa42278a08267b2bb6444f33"
+        },
+        {
+          "start": 120000,
+          "end": 144000,
+          "sha256": "8592268a46ed694974c8b983dfa1d6717be93bc3aeffecf408344bcd6dc0248f"
+        },
+        {
+          "start": 144000,
+          "end": 172600,
+          "sha256": "9191ce9eb286021e664784b70a89ce5c5fdcd434a43d3b40d7a10b2490642403"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +63,140 @@ window.IDEA_TELARANA_F45_REVIEW = {
       "source": "https://www.youtube.com/watch?v=zYmH-59KakM",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Juicio funerario y pesada del corazón en el papiro de Hunefer",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://artsandculture.google.com/asset/page-from-the-book-of-the-dead-of-hunefer/-gFGdB-pjqRpeg",
+          "status": "verificacion-externa",
+          "text": "La ficha del British Museum identifica en el Libro de los Muertos de Hunefer el corazón pesado frente a una pluma de Maat y la presentación del difunto ante Osiris. El ejemplar documenta esta expresión iconográfica del juicio funerario.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Mención de Israel en la estela de Merneptah",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://cojs.org/Stelae_and_Reliefs_of_Pharaoh_Merneptah-_c-_1207_BCE/",
+          "status": "verificacion-externa",
+          "text": "La estela de victoria de Merneptah, fechada hacia 1207 a. C., menciona a Israel con un determinativo colectivo de pueblo. El documento aporta una mención antigua en Canaán. La identificación de aquel grupo con un Estado posterior o con los hicsos requiere otras fuentes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Evidencia de servidumbre y de esclavitud en el antiguo Egipto",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://escholarship.org/uc/item/8mx2073f",
+          "status": "verificacion-externa",
+          "text": "La UCLA Encyclopedia of Egyptology revisa testimonios de esclavitud, servidumbre y trabajo obligatorio en distintos periodos, y distingue su vocabulario y condición económica. La evidencia de cada régimen de trabajo requiere su propio contexto, incluida la organización de las obras de Guiza.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Cronología de los templos megalíticos de Malta y Gozo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://whc.unesco.org/en/list/132",
+          "status": "verificacion-externa",
+          "text": "La ficha de Patrimonio Mundial sitúa los conjuntos de Ġgantija, Ħaġar Qim y Mnajdra, junto a los demás templos inscritos, entre el cuarto y el tercer milenio a. C. La datación del conjunto documenta una tradición constructiva del Mediterráneo central.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Papiro de la huelga de Deir el-Medina",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://collezioni.museoegizio.it/en-GB/material/Cat_1880",
+          "status": "verificacion-externa",
+          "text": "El Museo Egizio conserva el papiro administrativo Cat. 1880. Amunnakht registra en él el paro durante el año 29 de Ramsés III y las reclamaciones de los obreros de la necrópolis por las raciones adeudadas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Referencia exacta al relato de Heródoto sobre la construcción",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://resources.warburg.sas.ac.uk/pdf/hkh75b2477451v1.pdf#page=453",
+          "status": "verificacion-externa",
+          "text": "La cifra de veinte años se encuentra en Historias II, 124.5, el libro dedicado a Egipto. Heródoto recoge un relato transmitido muchos siglos después de la construcción. La duración que ofrece procede de ese testimonio tardío.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Harsomtus y el loto en un relieve de Dendera",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.ifao.egnet.net/bifao/082/10/#page=5",
+          "status": "verificacion-externa",
+          "text": "La publicación egiptológica del IFAO identifica la figura de Harsomtus saliendo del loto en una escena de la cripta. El relieve conserva el motivo de la serpiente dentro de una envoltura y su contexto simbólico en el templo de Hathor.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Restituciones artificiales del dedo gordo en Egipto",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.manchester.ac.uk/about/news/egyptian-toes-likely-to-be-the-worlds-oldest-prosthetics",
+          "status": "verificacion-externa",
+          "text": "Jacky Finch estudió dos dedos artificiales egipcios mediante réplicas y pruebas de marcha. Los resultados apoyan un posible uso protésico para los objetos estudiados, uno de ellos hecho de madera y cuero y hallado asociado a una momia cerca de Luxor.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Figuras funerarias shabti y trabajo en el más allá",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.metmuseum.org/art/collection/search/544876",
+          "status": "verificacion-externa",
+          "text": "La figurilla funeraria de Seniu, conservada en The Met, tiene una inscripción para que la figura cumpla determinadas labores por el difunto en la otra vida. Es un ejemplo material de la función que describe el episodio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Cleopatra VII y Cesarión en el templo de Hathor",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://archiviofotografico.museoegizio.it/en/archive/dendera/temple-of-hathor/19th-century-pictures/",
+          "status": "verificacion-externa",
+          "text": "El archivo fotográfico del Museo Egizio identifica en el muro exterior sur de Dendera un relieve de Cleopatra VII y Ptolomeo XV Cesarión en una escena ritual. La pieza documenta su representación conjunta en el templo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Alcance del hallazgo de la tumba KV62 de Tutankamón",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://egymonuments.gov.eg/monuments/tomb-of-tutankhamun/",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Turismo y Antigüedades de Egipto describe KV62 como la única tumba real del Valle de los Reyes descubierta relativamente intacta y registra su hallazgo por Howard Carter en 1922. El ámbito de esa formulación es el Valle de los Reyes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f45-piramides",
+          "title": "F45 · Indicios genómicos de contacto preeuropeo entre Rapa Nui y América",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1038/s41586-024-07881-4",
+          "status": "verificacion-externa",
+          "text": "Moreno-Mayar y colaboradores estimaron un episodio de mezcla entre ancestros polinesios de Rapa Nui y poblaciones indígenas americanas hacia 1250–1430 d. C. en su análisis de 15 individuos antiguos. Se trata de evidencia de contacto inferido, con dirección y ruta sometidas a otras líneas de investigación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-tito-vivas",
