@@ -519,13 +519,23 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 2395,
           "method": "lectura directa de 452 segmentos del TXT original y conciliación editorial con anotaciones previas",
           "findings": "Relatos autobiográficos sobre tiroteos, viaje con Al Kassar, captación de fuentes, empresas, seguridad y destinos policiales; se mantienen sin corroborar los detalles personales. Se conservan los contrastes existentes, sin añadir relaciones personales no probadas."
+        },
+        {
+          "start": 905,
+          "end": 1305,
+          "sha256": "0bc5f031ec83abff38c6833f5b4ba9e279a3d92bcf23cdd69f748883d109039d",
+          "readAt": "2026-12-05",
+          "startSec": 2393,
+          "endSec": 3448,
+          "method": "lectura directa de 400 segmentos del TXT original y conciliación con anotaciones previas",
+          "findings": "Sindicato y organización policial; etapa empresarial y opinión del entrevistado sobre los GAL; propuesta alegada, hipótesis sobre Carrero y referencias a Al Kassar. Conservar atribuciones, condenas documentadas y límites separados; no se acreditan relatos personales ni causalidad."
         }
       ],
       "legacy": {
         "temporalPercent": 52.515930564711056,
         "nextStartSec": 9564,
         "segmentsWithinLegacyIntervals": 3614,
-        "remainingReconciliationSegments": 2709,
+        "remainingReconciliationSegments": 2309,
         "notCertifiedAsCanonical": true
       }
     },
@@ -543,18 +553,22 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         [
           453,
           905
+        ],
+        [
+          905,
+          1305
         ]
       ],
-      "reviewedSegments": 905,
-      "textCoverage": 12.97,
+      "reviewedSegments": 1305,
+      "textCoverage": 18.71,
       "lastReviewed": "2026-12-05",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 905,
+      "nextSegment": 1305,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
       "legacyTemporalPercent": 52.515930564711056,
-      "unresolved": "Reconciliar segmentos 905–3613 previamente analizados mediante referencia externa; contrastar expedientes individuales, destinos y relatos autobiográficos; cotejo audiovisual y editorial integral pendientes."
+      "unresolved": "Reconciliar segmentos 1305–3613 previamente analizados mediante referencia externa; contrastar expedientes individuales, propuestas alegadas y relatos autobiográficos; cotejo audiovisual y editorial integral pendientes."
     }
   },
   "nodes": [
@@ -1234,6 +1248,33 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=2088s",
           "text": "Relata que, tras una discusión con un responsable de seguridad, fue destinado a una comisaría y atribuye después otros cambios de destino a conflictos con sus superiores. No se ha revisado su expediente de personal ni se ha corroborado esa causalidad."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 2402,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=2402s",
+          "text": "El entrevistado explica sus críticas a la organización militar de la policía uniformada. La Ley 55/1978 regulaba la Policía Nacional como cuerpo de organización militar no integrado en las Fuerzas Armadas; la Ley Orgánica 2/1986 estableció el carácter civil del Cuerpo Nacional de Policía. Sus relatos personales requieren expediente."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 2768,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=2768s",
+          "text": "El entrevistado expresa una valoración favorable de los GAL y afirma que recibió una propuesta que no aceptó. Se trata de opiniones y un relato no corroborado; no prueban su intervención ni justifican los delitos judicialmente documentados en el caso Marey."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 3116,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=3116s",
+          "text": "Defiende a Al Kassar y atribuye motivaciones políticas a su extradición. Estas motivaciones y la relación personal que describe no se han corroborado. La autorización de extradición y el veredicto documentados no prueban su versión de los hechos."
         }
       ],
       "topic3d": "politica",
