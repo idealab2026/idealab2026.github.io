@@ -14528,7 +14528,7 @@
         "relatedTelarana": [
           "f05-tcu-partidos-2020"
         ],
-        "methodologicalLimits": "Nota institucional agregada, informe íntegro no leído."
+        "methodologicalLimits": "La nota institucional presenta resultados agregados de 25 formaciones. No se ha leído el informe íntegro; el dato no atribuye incumplimientos concretos al PSOE ni acredita delitos."
       }
     },
     {
@@ -14556,7 +14556,7 @@
         "relatedTelarana": [
           "f05-fasee-fiscalizacion-2024"
         ],
-        "methodologicalLimits": "Nota institucional consultada, no informe o diario íntegro."
+        "methodologicalLimits": "La conclusión procede de la nota institucional y se refiere a la fiscalización administrativa examinada. No se ha revisado el informe íntegro ni equivale a una resolución penal."
       }
     },
     {
@@ -14584,7 +14584,7 @@
         "relatedTelarana": [
           "f05-pu-senado-2026"
         ],
-        "methodologicalLimits": "Nota institucional consultada, no informe o diario íntegro."
+        "methodologicalLimits": "Se ha consultado la nota institucional del Senado, que identifica al compareciente. No se ha leído el diario de sesiones íntegro ni se han verificado todas sus declaraciones."
       }
     },
     {
@@ -15605,7 +15605,7 @@
       "t": "CNMV acuerda la exclusión de negociación",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 05 · contraste independiente",
-      "d": "La CNMV publica el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos en liquidación.",
+      "d": "La CNMV comunicó el 6 de noviembre de 2026 el acuerdo de exclusión de negociación de las acciones de Tubos Reunidos, S.A. en liquidación; la decisión consta en su registro de información privilegiada.",
       "g": [
         "Europa"
       ],
@@ -15680,7 +15680,7 @@
         "relatedTelarana": [
           "f05-pu-concurso-aplazado-2026"
         ],
-        "methodologicalLimits": "Comunicación periodística; no declaración judicial."
+        "methodologicalLimits": "Información periodística basada en la reunión y en fuentes sindicales al 4 de diciembre de 2026. No equivale a una declaración judicial de concurso ni acredita su evolución posterior."
       }
     },
     {
@@ -16634,7 +16634,14 @@
         "relatedTelarana": [
           "twp253-drive-burgos"
         ],
-        "methodologicalLimits": "Contexto histórico; no acredita participación de Villarejo."
+        "methodologicalLimits": "La documentación consultada sitúa la vista en diciembre de 1970 y la prensa contemporánea informa sobre el consejo de guerra del día 3. Es contexto histórico; no acredita participación de Villarejo.",
+        "additionalSources": [
+          {
+            "title": "Crónica contemporánea del consejo de guerra de Burgos",
+            "url": "https://static-cache.elnortedecastilla.es/pdf/visor/web/files/proceso-burgos.pdf#page=1",
+            "note": "Edición de 4 de diciembre de 1970 con información datada en Burgos el día 3."
+          }
+        ]
       }
     }
   ]

@@ -55,10 +55,10 @@ const normal=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").to
 for(const e of feed.items){
  assert(!feedIds.has(e.id),"ID duplicado: "+e.id);
  assert(!ids.has(e.id),"ID ya presente en la línea histórica: "+e.id);
- assert(/^study-(?:v\d+|vf\d+|f\d+)-[a-z0-9-]+$/.test(e.id),"ID editorial sin prefijo de fuente");
+ assert(/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(e.id),"ID editorial sin prefijo de fuente");
  feedIds.add(e.id);
  const inv=e.investigation||{};
- assert(inv.status==="hecho_documentado","Solo se pueden publicar hechos contrastados");
+ assert(inv.status==="hecho_documentado"||(inv.status==="hecho_documentado_por_prensa"&&inv.sourceOrder===6),"Solo se admiten hechos documentados o referencias de prensa identificadas de F06");
  const year=inv.datePrecision==="año_ac"?-Number.parseInt(inv.date,10):Number(inv.date.slice(0,4));
  if(inv.datePrecision==="año_ac"){
   assert(/^[1-9]\d{0,3} a\. C\.$/.test(inv.date||""),"Fecha a. C. inválida");
@@ -593,7 +593,8 @@ assert.equal(bySource[1],99,"F01: cinco hitos iniciales y 94 incorporaciones rev
 assert.deepEqual(actualF01,reviewedF01,"F01: cambio de identidad, fecha o referencia exige revisión documental");
 assert.equal(bySource[2],17,"Diecisiete hitos contrastados de la fuente 02");
 assert.equal(bySource[4],34,"Treinta y cuatro hitos de historia española de la fuente 04");
-assert.equal(bySource[5],110,"110 hitos de F05 sin duplicar otros hitos");
+assert.equal(bySource[5],163,"163 hitos de F05 sin duplicar otros hitos");
+assert.equal(bySource[6],34,"34 hitos de F06 conservados con sus identificadores");
 assert.equal(bySource[7],5,"Cinco hechos independientes documentados de la fuente 07");
 assert.equal(bySource[8],2,"Archivo de 2022 y declaracion de culpabilidad Carvajal 2025, independientes del episodio F08");
 assert.equal(bySource.suplementaria,7,"Siete hechos contrastados de fuente no numerada");
@@ -615,7 +616,7 @@ assert(graphModules,"Falta el registro de carga del grafo");
 const registry=JSON.parse(graphModules[1]);
 assert(registry.some(m=>m.key==="IDEA_TELARANA_FRATTINI_EXTERNAL"&&m.kind==="mergePodcastStudy"),"El contexto Frattini no está conectado al registro de carga");
 assert(graphHTML.includes('mergePodcastStudy(doc)'),"El registro no ejecuta la fusión documental");
-assert(graphHTML.includes('study-(?:v\\d+|vf\\d+|f\\d+)-'),"La Telaraña no admite las identidades de hitos documentales y fuentes recientes");
+assert(graphHTML.includes('study-(?:v\\d+|vf\\d+|f\\d+|twp253)-'),"La Telaraña no admite las identidades de hitos documentales y fuentes recientes");
 assert(historyHTML.includes("timeline-v4.js?v="),"No se actualizó la caché del visor");
 console.log("OK: "+feed.items.length+" acontecimientos contrastados, sin duplicados ni alegaciones convertidas en hechos");
 
@@ -641,3 +642,9 @@ console.log("OK: "+feed.items.length+" acontecimientos contrastados, sin duplica
  assert(feed.items.filter(e=>e.investigation.sourceOrder===1).every(e=>e.investigation.relatedTelarana.every(id=>nodeIds.has(id))));
  assert.equal(audit.strictComplete,false,"No declarar cierre integral sin cotejo audiovisual");
 }
+
+for (const order of [5,6]) {
+ const expected=feed.items.filter(e=>e.investigation.sourceOrder===order).map(e=>e.id).sort();
+ assert.deepEqual(progress.timeline.eventsBySource[String(order)].slice().sort(),expected,"Inventario desincronizado F"+order);
+}
+assert.equal(feed.items.filter(e=>e.investigation.sourceOrder===6&&e.investigation.status==="hecho_documentado_por_prensa").length,9,"F06 debe conservar la calificación de fuente periodística");
