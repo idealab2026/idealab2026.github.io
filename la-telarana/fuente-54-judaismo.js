@@ -5,11 +5,78 @@ window.IDEA_TELARANA_F54_REVIEW = {
     "sourceOrder": 54,
     "title": "F54 · Conversación sobre judaísmo y economía",
     "url": "https://www.youtube.com/watch?v=ndMcUWvRsj8",
-    "reviewStage": "primera_revision_documental_parcial_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Transcripción automática sin turnos ni audio cotejados. Se separan experiencias y opiniones de datos; se evitan generalizaciones sobre las personas judías. Las referencias estadísticas se limitan a su población, periodo y método."
+    "methodologicalNote": "Transcripción automática sin turnos ni audio cotejados. Se separan experiencias y opiniones de datos; se evitan generalizaciones sobre las personas judías. Las referencias estadísticas se limitan a su población, periodo y método.",
+    "canonicalDriveReview": {
+      "sha256": "cc7cc5c0da68e6362db4b6cd8a4fe92187eef356a190311ccd773d3cbcae5d6a",
+      "unit": "characters",
+      "totalUnits": 101437,
+      "batches": [
+        {
+          "start": 0,
+          "end": 9072,
+          "sha256": "56bff5f5cc1d4bcd80fecd1114fa9555b051104a35fa5dc39eab3a9dd548173b"
+        },
+        {
+          "start": 9072,
+          "end": 17806,
+          "sha256": "2d4bdc4f3fa4e5f9692103826bcbe4e81c717cd3ed497b4bbd28f3ffdc1ec810"
+        },
+        {
+          "start": 17806,
+          "end": 26588,
+          "sha256": "85ab4a564c0c631fe3ceee5fbea7d7073cab3cab711415ede526c0a52272242f"
+        },
+        {
+          "start": 26588,
+          "end": 35444,
+          "sha256": "b4c9b0b3b4d59d402f5c9195d00c2ec568de9c53a3c89250bf9a08ece0e8c483"
+        },
+        {
+          "start": 35444,
+          "end": 44300,
+          "sha256": "fc8aca5ce3070b194db32da0b73e1cca6d881312ccf362d8c4dceae90f99029a"
+        },
+        {
+          "start": 44300,
+          "end": 53166,
+          "sha256": "104a07231499cff60b723eeed69d2856c5478346581cd28008b762a4f21412b3"
+        },
+        {
+          "start": 53166,
+          "end": 61999,
+          "sha256": "99291825bc8bdbe2889f3c86f8f41116f8cc6bfb3553e5c12428a120cc9bf251"
+        },
+        {
+          "start": 61999,
+          "end": 70906,
+          "sha256": "aa1bcb71e6ab1011e1d43ac0e1aab9901d3dadf2b0aa55350e86a1327bac9456"
+        },
+        {
+          "start": 70906,
+          "end": 79493,
+          "sha256": "3a1657ff574aa22d43755004852c94bd6e6afd27b05648aa19f9fbb7d7fcd039"
+        },
+        {
+          "start": 79493,
+          "end": 88290,
+          "sha256": "28204ab9649145712ea18c38abd486f2b34cfc81879d3994598f8ed96679b508"
+        },
+        {
+          "start": 88290,
+          "end": 97060,
+          "sha256": "b60701dd9b1e109e76f660dc8be231ac0f21af05d76bc447993cb0d30213f53d"
+        },
+        {
+          "start": 97060,
+          "end": 101437,
+          "sha256": "4d622135de1ccbc1405fd5a3b398012bfd950c42f65c15212c508a7990e04cea"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -86,6 +153,17 @@ window.IDEA_TELARANA_F54_REVIEW = {
           "text": "El diálogo distingue algunas prácticas ortodoxas y reconoce diversidad de comportamientos. Sus afirmaciones precisas y los turnos deben cotejarse con el audio.",
           "transcriptCharOffset": 51320,
           "transcriptSearch": "nosotros los ortogos"
+        },
+        {
+          "episodeId": "idealab-f54-judaismo-economia",
+          "title": "F54 · El fallo israelí de 2024 sobre estudiantes de yeshivá",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.loc.gov/item/global-legal-monitor/2024-07-02/israel-high-court-rules-that-state-must-draft-yeshiva-students-to-the-military/",
+          "status": "verificacion-externa",
+          "text": "El 25 de junio de 2024, el Tribunal Supremo de Israel, actuando como Alta Corte de Justicia, resolvió que el Estado debía aplicar la legislación de servicio militar a los estudiantes de yeshivá comprendidos en el fallo. La resolución establece una obligación jurídica. La incorporación efectiva requiere datos específicos de ejecución.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -219,7 +297,19 @@ window.IDEA_TELARANA_F54_REVIEW = {
       "source": "https://encyclopedia.ushmm.org/content/en/article/antisemitism",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f54-judaismo-economia",
+          "title": "F54 · Documentación histórica de las víctimas del Holocausto",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://encyclopedia.ushmm.org/content/es/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+          "status": "verificacion-externa",
+          "text": "El Museo Conmemorativo del Holocausto de Estados Unidos documenta que la Alemania nazi y sus aliados y colaboradores asesinaron a seis millones de judíos europeos. El cálculo histórico combina documentos nazis, registros de la época y reconstrucciones demográficas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f54-pew-2020",
@@ -251,6 +341,39 @@ window.IDEA_TELARANA_F54_REVIEW = {
           "text": "El diálogo menciona empresas emergentes y formula afirmaciones comparativas sobre Israel y Tel Aviv. No se ha verificado la clasificación, su año o la definición utilizada; no se presenta como hecho.",
           "transcriptCharOffset": 5434,
           "transcriptSearch": "Israel que es uno"
+        },
+        {
+          "episodeId": "idealab-f54-judaismo-economia",
+          "title": "F54 · La operación de 32.000 millones de dólares en ciberseguridad",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://blog.google/company-news/inside-google/company-announcements/google-agreement-acquire-wiz/",
+          "status": "verificacion-externa",
+          "text": "La operación coincide en sector e importe con la adquisición de Wiz por Google. Google anunció el acuerdo por 32.000 millones de dólares el 18 de marzo de 2025 y comunicó su cierre el 11 de marzo de 2026. El TXT menciona otra empresa como compradora. La identificación por la cifra y el sector requiere aún confirmar la formulación con el audio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f54-judaismo-economia",
+          "title": "F54 · Qué mide la cifra de fecundidad de la OCDE",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.oecd.org/en/publications/society-at-a-glance-2024_918d8db3-en/full-report/fertility_748a5055.html",
+          "status": "verificacion-externa",
+          "text": "Para 2022, la OCDE registró en Israel una tasa de fecundidad de 2,9 hijos por mujer, la más alta entre sus miembros. La cifra se calcula con tasas de fecundidad por edad y resume el país. La pregunta sobre ingreso y número de hijos en hogares concretos requiere datos que vinculen ambas variables a ese nivel.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f54-judaismo-economia",
+          "title": "F54 · La reforma de 1970 de la Ley del Retorno",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://main.knesset.gov.il/EN/about/history/documents/kns7_return_eng.pdf",
+          "status": "verificacion-externa",
+          "text": "La Ley del Retorno es de 1950. La enmienda de 1970 extendió los derechos del artículo 4A a hijos y nietos de personas judías y a los cónyuges previstos en la ley, con sus condiciones y excepciones. El artículo 4B formula por separado una definición para el ámbito de esa ley.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },

@@ -5,11 +5,38 @@ window.IDEA_TELARANA_F47_REVIEW = {
     "sourceOrder": 47,
     "title": "F47 · Arqueología, Egipto y América precolombina",
     "url": "https://www.youtube.com/watch?v=gw6bQKgWGcg",
-    "reviewStage": "segunda_revision_documental_nazca_caral_etiopia_tutankamon_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Entrevista sin audio ni diarización cotejados. Se distinguen observaciones, hipótesis y correcciones apoyadas en documentación; se incluyen hechos posteriores como contexto independiente. 16-11-2026: segunda revisión del texto recuperado (85.732 caracteres con cabecera); 13 expresiones de búsqueda comprobadas literalmente. Distingue Caral (piedra+tierra), el decreto colonial italiano de 1936, el carácter ceremonial no excluyente de Cahuachi y las afirmaciones sobre agua/rituales en Nazca. Se agregan contexto de UNESCO, PNAS 2024 y prensa Tutankamón. Voz/minuto sin cotejo."
+    "methodologicalNote": "Entrevista sin audio ni diarización cotejados. Se distinguen observaciones, hipótesis y correcciones apoyadas en documentación; se incluyen hechos posteriores como contexto independiente. 16-11-2026: segunda revisión del texto recuperado (85.732 caracteres con cabecera); 13 expresiones de búsqueda comprobadas literalmente. Distingue Caral (piedra+tierra), el decreto colonial italiano de 1936, el carácter ceremonial no excluyente de Cahuachi y las afirmaciones sobre agua/rituales en Nazca. Se agregan contexto de UNESCO, PNAS 2024 y prensa Tutankamón. Voz/minuto sin cotejo.",
+    "canonicalDriveReview": {
+      "sha256": "3bc0f47051819736895fea0aa71061b43e0bf765a7c93c0293f673bfc29737e8",
+      "unit": "characters",
+      "totalUnits": 85732,
+      "batches": [
+        {
+          "start": 0,
+          "end": 23000,
+          "sha256": "e1d15b60022770fb32e5fe984608db534e8dac53ae4ff6cbfaad44fbdca2c6a4"
+        },
+        {
+          "start": 23000,
+          "end": 46000,
+          "sha256": "77b159e09eb9721a3d257ac97d67ae448cef62d576278e5a02e8f0252ce0da92"
+        },
+        {
+          "start": 46000,
+          "end": 69000,
+          "sha256": "4680f64fc2d6c3d47a992c62f796a7edcd993ddaf84ce30edca569a568cc3f89"
+        },
+        {
+          "start": 69000,
+          "end": 85732,
+          "sha256": "ed38e12454b6184e87f03ca770fd1b6d17fa2e717cf74e65689faf36ac5e9b28"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +48,63 @@ window.IDEA_TELARANA_F47_REVIEW = {
       "source": "https://www.youtube.com/watch?v=gw6bQKgWGcg",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f47-patrimonio",
+          "title": "F47 · Naturaleza de la estela de Hammurabi",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.louvre.fr/en/the-code-of-hammurabi",
+          "status": "verificacion-externa",
+          "text": "El Louvre describe la estela, grabada hacia 1750 a. C., como una colección de decisiones judiciales de Hammurabi que abarca familia, propiedad, comercio y trabajo. El sentido de código en su denominación moderna requiere esa precisión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f47-patrimonio",
+          "title": "F47 · La pirámide funeraria de Cayo Cestio en Roma",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.turismoroma.it/it/node/1070",
+          "status": "verificacion-externa",
+          "text": "Roma conserva una pirámide funeraria construida para Cayo Cestio a finales del siglo I a. C. La documentación municipal identifica también otras pirámides antiguas hoy desaparecidas. Son ejemplos romanos de arquitectura funeraria con referencias egipcias.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f47-patrimonio",
+          "title": "F47 · Detección de la señal Wow! en 1977",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://immigration.osu.edu/news/did-ohio-state-really-detect-alien-signal-0",
+          "status": "verificacion-externa",
+          "text": "El observatorio Big Ear de la Universidad Estatal de Ohio registró la señal el 15 de agosto de 1977. Jerry Ehman anotó la impresión y documentó una ventana de observación de 72 segundos. Se trata de una detección de radio de origen discutido.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f47-patrimonio",
+          "title": "F47 · Emisión radiofónica de La guerra de los mundos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://blogs.loc.gov/loc/2016/10/lcm-page-from-the-past-war-of-the-worlds/",
+          "status": "verificacion-externa",
+          "text": "Orson Welles dirigió y narró la adaptación radiofónica emitida el 30 de octubre de 1938. La Biblioteca del Congreso recoge reacciones de parte de la audiencia y explica cómo la cobertura de prensa amplificó el relato de un pánico generalizado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f47-patrimonio",
+          "title": "F47 · Pirámides y necrópolis real de Meroe",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://whc.unesco.org/en/list/1336",
+          "status": "verificacion-externa",
+          "text": "La ficha de Patrimonio Mundial identifica las pirámides funerarias de Meroe y sitúa el conjunto entre los principales testimonios del reino de Kush. Meroe albergó la mayoría de los enterramientos reales desde el siglo III a. C.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-tito-vivas",

@@ -22,6 +22,6 @@ const p=JSON.parse(read('la-telarana/progreso-fuentes.json')),s=p.sourceCatalog.
 assert.equal(s.analysisCoverage.signals.entities,31);assert.equal(s.analysisCoverage.signals.relations,52);assert.equal(s.analysisCoverage.signals.biographies,8);
 assert.equal(s.analysisCoverage.signals.verifiedTimelineEvents,7);assert.equal(s.analysisCoverage.percent,25);
 assert.equal(p.timeline.committedVerifiedEvents,h.items.length);assert.equal(p.timeline.eventsBySource["47"].length,7);
-assert(read('la-telarana/index.html').includes('fuente-47-patrimonio.js?v=20261116-1'));
+assert(read('la-telarana/index.html').includes('fuente-47-patrimonio.js?v=20261205-f47-texto85732'));
 assert(read('.github/workflows/pages.yml').includes('cp la-telarana/fuente-47-patrimonio.js'));
 console.log('OK: F47, 31 nodos, 52 aristas, 7 hitos y cautelas de audio');
