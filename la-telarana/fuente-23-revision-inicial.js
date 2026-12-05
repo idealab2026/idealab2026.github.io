@@ -10,7 +10,7 @@ window.IDEA_TELARANA_F23_REVIEW = {
     "transcriptStoredPrivately": true,
     "transcriptAudioMatched": false,
     "verifiedMinuteReferences": 0,
-    "reviewStage": "segunda_revision_cronologica_y_separacion_documental_sin_cotejo_audio",
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "methodologicalNote": "Las atribuciones financieras, políticas y de operaciones encubiertas no se consideran acreditadas por mera mención.",
     "transcriptTimecodedSegments": 4123,
     "transcriptCaptionEnd": "02:11:26",
@@ -30,7 +30,77 @@ window.IDEA_TELARANA_F23_REVIEW = {
     ],
     "subtitleEvidenceAnchors": 12,
     "independentDocumentaryChecks": 7,
-    "reviewNote": "12 marcas de subtítulos verificadas en TXT con timecodes, no en audio; 7 relaciones documentales apoyadas por fuentes independientes y varias declaraciones/alegaciones separadas. Jacques Baud: identificación ASR probable, pendiente de escucha."
+    "reviewNote": "12 marcas de subtítulos verificadas en TXT con timecodes, no en audio; 7 relaciones documentales apoyadas por fuentes independientes y varias declaraciones/alegaciones separadas. Jacques Baud: identificación ASR probable, pendiente de escucha.",
+    "canonicalDriveReview": {
+      "sha256": "9ca1441ff0fa83a9f8aa26b1cf9168efd32156c516db389192f37bcaf604928d",
+      "unit": "caption_segments",
+      "totalUnits": 4123,
+      "batches": [
+        {
+          "start": 0,
+          "end": 800,
+          "sha256": "8b088b60fd5e55112776401771d0a55df150aa6111b6fe8e4dd52c4a22fcb78a"
+        },
+        {
+          "start": 800,
+          "end": 1600,
+          "sha256": "eaaf3fcd98358a2e0e5bc8b3a6cfbd9b853e0c1f68a1db6705f91cb1931db0d0"
+        },
+        {
+          "start": 1600,
+          "end": 2400,
+          "sha256": "6a878db9d4c1159e18da2c7e68b0fd21af0c441e7eb173d83139f52eda3a58ca"
+        },
+        {
+          "start": 2400,
+          "end": 3200,
+          "sha256": "5aed8deaa327c430744dfac1abafc506811b46e2c17053d77e1d675bc27ab9e5"
+        },
+        {
+          "start": 3200,
+          "end": 4123,
+          "sha256": "a5653a3584d598d99d1bec8a31b40062b4294dba1610277e8342b4425ac0e506"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "9ca1441ff0fa83a9f8aa26b1cf9168efd32156c516db389192f37bcaf604928d",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 4123,
+      "reviewedRanges": [
+        [
+          0,
+          800
+        ],
+        [
+          800,
+          1600
+        ],
+        [
+          1600,
+          2400
+        ],
+        [
+          2400,
+          3200
+        ],
+        [
+          3200,
+          4123
+        ]
+      ],
+      "reviewedSegments": 4123,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 4123,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -62,6 +132,171 @@ window.IDEA_TELARANA_F23_REVIEW = {
           "source": "https://www.youtube.com/watch?v=EMZzh2ZpLj8&t=2048s",
           "status": "alegacion_no_verificada",
           "text": "La fuente sostiene que el diseño institucional europeo se realizó desde Washington y Wall Street. Tesis amplia no probada por el texto de la entrevista."
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Alcance del artículo 122 del TFUE",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E122",
+          "status": "verificacion-externa",
+          "text": "El artículo 122 prevé medidas del Consejo ante determinadas situaciones económicas y ayuda financiera de la Unión en caso de catástrofes o acontecimientos excepcionales. El texto mantiene los demás procedimientos de los Tratados. Pasaje de los subtítulos en 00:17:30. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Cronología del Plan Dawes",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://history.state.gov/milestones/1921-1936/dawes",
+          "status": "verificacion-externa",
+          "text": "La referencia transcrita como «Dus» encaja con el Plan Dawes. El archivo diplomático estadounidense documenta su formulación en 1924 para reorganizar las reparaciones alemanas tras la Primera Guerra Mundial. El Plan Young lo sucedió en 1929. Pasaje de los subtítulos en 00:21:32. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Los cargos de Allen y John Foster Dulles",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://history.state.gov/historicaldocuments/frus1952-54v02p2/persons",
+          "status": "verificacion-externa",
+          "text": "La transcripción mezcla a los dos hermanos al hablar de Adenauer. Los documentos diplomáticos identifican a Allen Dulles como director de la CIA a partir de febrero de 1953 y a John Foster Dulles como secretario de Estado desde enero de ese año. Pasaje de los subtítulos en 00:25:35. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Secuencia de los cargos de Robert Schuman en 1940",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www2.assemblee-nationale.fr/sycomore/fiche/6358",
+          "status": "verificacion-externa",
+          "text": "La Asamblea Nacional francesa documenta que Schuman fue subsecretario de Refugiados con Reynaud y en el primer gabinete de Pétain. Votó los plenos poderes el 10 de julio de 1940 y dejó el cargo el 12. Más tarde las autoridades alemanas lo encarcelaron tras negarse a cooperar en Mosela. Pasaje de los subtítulos en 00:29:21. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Elección de la presidencia de la Comisión Europea",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016M017",
+          "status": "verificacion-externa",
+          "text": "El artículo 17.7 del Tratado dispone que el Consejo Europeo proponga por mayoría cualificada una candidatura a la presidencia de la Comisión teniendo en cuenta las elecciones europeas. El Parlamento Europeo elige a la persona candidata y somete el colegio de comisarios a un voto de aprobación. Pasaje de los subtítulos en 00:43:09. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Fecha y contexto de la conversación Baker–Gorbachov",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://nsarchive.gwu.edu/document/16116-document-05-memorandum-conversation-between",
+          "status": "verificacion-externa",
+          "text": "El memorando desclasificado sitúa la reunión entre James Baker y Mijaíl Gorbachov en Moscú el 9 de febrero de 1990, durante la presidencia de George H. W. Bush. El intercambio sobre el alcance de la OTAN se produjo en las conversaciones sobre la reunificación alemana. Pasaje de los subtítulos en 00:47:52. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Mecanismos de relación entre Rusia y la OTAN",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nato.int/en/about-us/organization/nato-structure/nato-russia-council",
+          "status": "verificacion-externa",
+          "text": "La relación institucional documentada incluye un Consejo Conjunto Permanente creado por el Acta Fundacional de 1997. En 2002 la Declaración de Roma lo sustituyó por el Consejo OTAN–Rusia como foro de consulta y cooperación. Pasaje de los subtítulos en 00:52:47. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Inauguración del gasoducto Baltic Pipe",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://cinea.ec.europa.eu/news-events/news/cef-energy-baltic-pipe-celebrates-its-commissioning-poland-2022-09-27_en",
+          "status": "verificacion-externa",
+          "text": "La forma transcrita como «Baltic Dry Pipe» corresponde al Baltic Pipe. La agencia ejecutiva de la UE documenta la ceremonia del 27 de septiembre de 2022 y su función de conectar las redes danesa y polaca para transportar gas procedente de Noruega. Pasaje de los subtítulos en 01:05:52. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Fecha de la crisis financiera rusa",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.elibrary.imf.org/view/journals/002/1999/100/article-A001-en.xml",
+          "status": "verificacion-externa",
+          "text": "El pasaje sitúa el derrumbe en 1997. El informe del FMI señala presiones desde finales de 1997 y fecha el estallido de la crisis en el 17 de agosto de 1998, cuando Rusia anunció la reestructuración de deuda en rublos y amplió la banda cambiaria. Pasaje de los subtítulos en 01:12:10. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Diferencia entre una stablecoin privada y una CBDC",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.bis.org/publications/aer-2021/cbdcs-opportunity-monetary-system",
+          "status": "verificacion-externa",
+          "text": "El invitado describe la stablecoin privada como una CBDC descentralizada. En la definición del Banco de Pagos Internacionales, una CBDC es un instrumento digital denominado en la unidad de cuenta nacional y un pasivo directo del banco central. Una stablecoin privada tiene un emisor diferente. Pasaje de los subtítulos en 01:32:52. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · La crisis de Credit Suisse en 2023",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.finma.ch/en/news/2023/12/20231219-mm-cs-bericht/",
+          "status": "verificacion-externa",
+          "text": "FINMA, la autoridad supervisora suiza, documenta una pérdida de confianza y rápidas salidas de liquidez. Las autoridades suizas intervinieron en marzo de 2023 para apoyar la adquisición por UBS. El relato sobre una actuación extranjera deliberada sigue siendo una interpretación del invitado. Pasaje de los subtítulos en 01:34:59. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Qué se denomina eurodólar",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.federalreserve.gov/apps/reportingforms/Download/DownloadAttachment?guid=b96c7030-99aa-41dd-add7-c62180d38028#page=32",
+          "status": "verificacion-externa",
+          "text": "La Reserva Federal emplea el término eurodólar para pasivos en dólares registrados fuera de Estados Unidos. El nombre describe dónde se contabiliza un pasivo denominado en dólares. Pasaje de los subtítulos en 01:36:19. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Qué partes de la unión bancaria funcionan",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.consilium.europa.eu/es/policies/banking-union/",
+          "status": "verificacion-externa",
+          "text": "El Consejo de la UE identifica dos pilares de la unión bancaria ya operativos, el Mecanismo Único de Supervisión y el Mecanismo Único de Resolución. El sistema europeo común de garantía de depósitos sigue como propuesta. Pasaje de los subtítulos en 01:50:43. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · Independencia institucional del BCE",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A12016E130",
+          "status": "verificacion-externa",
+          "text": "El artículo 130 del TFUE exige que el BCE y los bancos centrales nacionales ejerzan sus funciones sin solicitar ni aceptar instrucciones de gobiernos, instituciones de la UE u otros órganos. Las relaciones internacionales de cooperación son distintas del mandato previsto en el Tratado. Pasaje de los subtítulos en 01:51:52. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f23-source",
+          "title": "F23 · La dirección del FMI y la resolución sobre Christine Lagarde",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.imf.org/en/about/senior-officials/archive/christine-lagarde",
+          "status": "verificacion-externa",
+          "text": "Christine Lagarde asumió la dirección del FMI el 5 de julio de 2011. La resolución francesa por negligencia, con dispensa de pena, está fechada el 19 de diciembre de 2016, después de que ya hubiera comenzado su segundo mandato en el FMI. Pasaje de los subtítulos en 01:55:30. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
