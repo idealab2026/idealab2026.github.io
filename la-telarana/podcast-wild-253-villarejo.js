@@ -68,12 +68,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 5989,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "blanqueo, captación de fuentes, fiscalización del CNI, alegaciones de poder informal, Carvajal y doctrina Botín; transcripción automática sin cotejo audio"
+        },
+        {
+          "startSec": 5989,
+          "endSec": 7172,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "Fiscalía, Kitchen, Gürtel, Bárcenas, Rajoy y comienzo del asunto Pequeño Nicolás; transcripción automática sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 5985,
-      "coveragePercent": 32.877389584706656,
-      "nextStartSec": 5989,
+      "reviewedSeconds": 7168,
+      "coveragePercent": 39.37596132718084,
+      "nextStartSec": 7172,
       "audioVerified": false,
       "checks": [
         {
@@ -255,6 +261,51 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "RTVE recoge archivo de la causa fiscal de la familia Botín el 22/05/2012 tras regularización. No acredita las cantidades de patrimonio alegadas ni una operación de blanqueo vinculada a los Pujol.",
           "status": "contraste_prensa_con_limites",
           "ref": "https://www.rtve.es/noticias/20120522/audiencia-nacional-archiva-causa-contra-familia-botin-por-fraude-fiscal/530679.shtml"
+        },
+        {
+          "statement": "El extracto indexado del Diario de Sesiones recoge su afirmación de contacto directo con Rajoy sobre Kitchen. Acredita la existencia del testimonio, no la realidad del contacto. No se pudo recuperar el texto completo del Diario en esta revisión.",
+          "status": "declaracion_documentada",
+          "ref": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        {
+          "statement": "El extracto indexado del Diario de Sesiones recoge la negación de Rajoy de haber hablado o enviado mensajes a Villarejo. Contradice el testimonio de este; no resuelve por sí solo la discrepancia. Texto completo no recuperado.",
+          "status": "declaracion_documentada",
+          "ref": "https://www.congreso.es/en/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-14-CI-27.CODI.%29&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        {
+          "statement": "La memoria de la Fiscalía sitúa en esa fecha el inicio de la devolución de fondos de varios condenados en la pieza Época I, en ejecución de sentencia. No atribuir todo el importe a Bárcenas ni confundirlo con la orden de repatriación de 2021.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.fiscal.es/memorias/memoria2022/FISCALIA_SITE/capitulo_II/cap_II_6_5.html"
+        },
+        {
+          "statement": "Se informa de la firmeza de la absolución de Villarejo, Gemma Alcalá y Carlos Mier por falta de prueba suficiente sobre su intervención en la grabación y difusión. La fecha es la publicación de la noticia; la firmeza se declaró a finales de febrero. No acredita fabricación de pruebas ni vínculo laboral de Gómez Iglesias con el CNI.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.eldiario.es/politica/justicia-declara-firme-absolucion-villarejo-caso-grabacion-cni_1_10112382.html"
+        },
+        {
+          "statement": "La prensa informa de la desestimación del recurso que pedía nuevas imputaciones en Kitchen. La pieza ya fue juzgada y estaba pendiente de sentencia según dicha información. No acreditar culpabilidad de los acusados ni tratar a Cospedal, López del Hierro o al PP como acusados en este juicio.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.europapress.es/nacional/noticia-audiencia-nacional-rechaza-imputar-cospedal-pieza-espionaje-barcenas-caso-villarejo-20261123140725.html"
+        },
+        {
+          "statement": "RTVE informa del cierre del juicio de Kitchen el 28/07/2026. La tesis de Fiscalía sobre espionaje a Bárcenas y recuperación de documentación se distingue de la versión de las defensas. No se ha recuperado una sentencia posterior.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20260728/juicio-kitchen-visto-para-sentencia-tras-informe-defensor-exchofer-barcenas/17171234.shtml"
+        },
+        {
+          "statement": "RTVE recoge la cifra de 48,2 millones de euros acumulados en Suiza por Bárcenas según la sentencia de 2018; no confirma los casi 60 millones que menciona el entrevistado.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20180524/audiencia-nacional-condena-a-barcenas-correa-pp-pieza-principal-del-caso-guertel/1738964.shtml"
+        },
+        {
+          "statement": "RTVE documenta la ratificación en términos generales de las condenas de Gürtel Época I por el Supremo el 14/10/2020 y responsabilidad civil a título lucrativo del PP, no condena penal del partido. No acredita que la causa fuese organizada por Rubalcaba.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
+        },
+        {
+          "statement": "El País informa el 12/01/2023 de la absolución por la grabación de una reunión policial y del CNI del 20/10/2014; la falta de prueba de intervención no equivale a acreditar una conspiración contra los absueltos.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/espana/2023-01-12/villarejo-absuelto-de-grabar-una-conversacion-del-cni-sobre-el-pequeno-nicolas.html"
         }
       ],
       "crossSourceTimelineReferences": [
@@ -264,7 +315,12 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-f01-botin-archivo-2012",
         "study-f01-carvajal-extradicion-2023",
         "study-f08-carvajal-declaracion-culpabilidad-2025",
-        "study-f02-sanz-roldan-iberdrola-2020"
+        "study-f02-sanz-roldan-iberdrola-2020",
+        "study-v1-kitchen-2013",
+        "study-v7-supremo-guertel-2020",
+        "study-f01-kitchen-vista-cerrada-2026",
+        "study-f01-guertel-repatriacion-2021",
+        "study-f01-cospedal-rechazo-nueva-imputacion-2026"
       ],
       "timelineEventIds": [
         "study-twp253-boe-ingreso-1972",
@@ -282,7 +338,11 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-twp253-aml-2010",
         "study-twp253-secretos-1968",
         "study-twp253-casteleiro-2022",
-        "study-twp253-doctrina-botin"
+        "study-twp253-doctrina-botin",
+        "study-twp253-kitchen-declaracion-villarejo-2021",
+        "study-twp253-kitchen-declaracion-rajoy-2021",
+        "study-twp253-guertel-repatriacion-2022",
+        "study-twp253-nicolas-absolucion-firme-2023"
       ],
       "updatedAt": "2026-12-05"
     }
@@ -593,6 +653,87 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "episodeId": "wild-project-253-villarejo-2024",
           "title": "F06 · quinto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 5989,
+          "text": "Formula alegaciones sobre fiscales y el curso de su causa. No se ha consultado el libro invocado ni se acredita la intervención ilícita que atribuye.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6164,
+          "text": "Describe su intervención en Kitchen y una finalidad de seguridad nacional. Es su versión; el propósito de la operación fue objeto de acusación y debate en el juicio.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6245,
+          "text": "Atribuye el encargo de Kitchen conjuntamente a Interior y al CNI. No se ha acreditado la participación del CNI en los términos del relato.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6387,
+          "text": "Alega utilización partidista de información financiera por responsables públicos. No se han recuperado documentos de las actuaciones concretas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6523,
+          "text": "Describe un encuentro casual con Bárcenas. No se ha recuperado la grabación mencionada.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6631,
+          "text": "Atribuye a Rubalcaba la organización de Gürtel y relata encargos de otros gobiernos. No se acredita esa atribución con la existencia de las condenas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6775,
+          "text": "Afirma haber intercambiado mensajes con Rajoy. Existen testimonios parlamentarios contradictorios; no se ha cotejado un registro de mensajes.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 6882,
+          "text": "Niega haber conocido a Gómez Iglesias y sostiene que este trabajaba para el CNI. No hay corroboración suficiente de esa supuesta relación laboral.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7095,
+          "text": "Alega fabricación de pruebas para vincularle al Pequeño Nicolás. La absolución firme por la grabación del CNI no acredita dicha alegación.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · declaración atribuida",
           "publishedAt": "2024-01-04",
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
         }
@@ -1272,6 +1413,111 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular."
         }
       ]
+    },
+    {
+      "id": "twp253-kitchen-declaracion-villarejo-2021",
+      "name": "Comparecencia de Villarejo sobre Kitchen (Congreso)",
+      "kind": "Declaración parlamentaria",
+      "subtitle": "2021-05-27",
+      "source": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "El extracto indexado del Diario de Sesiones recoge su afirmación de contacto directo con Rajoy sobre Kitchen. Acredita la existencia del testimonio, no la realidad del contacto. No se pudo recuperar el texto completo del Diario en esta revisión.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 6775,
+          "status": "declaracion_documentada",
+          "source": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "text": "El extracto indexado del Diario de Sesiones recoge su afirmación de contacto directo con Rajoy sobre Kitchen. Acredita la existencia del testimonio, no la realidad del contacto. No se pudo recuperar el texto completo del Diario en esta revisión."
+        }
+      ]
+    },
+    {
+      "id": "twp253-kitchen-declaracion-rajoy-2021",
+      "name": "Comparecencia de Rajoy sobre Kitchen (Congreso)",
+      "kind": "Declaración parlamentaria",
+      "subtitle": "2021-12-13",
+      "source": "https://www.congreso.es/en/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-14-CI-27.CODI.%29&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "note": "El extracto indexado del Diario de Sesiones recoge la negación de Rajoy de haber hablado o enviado mensajes a Villarejo. Contradice el testimonio de este; no resuelve por sí solo la discrepancia. Texto completo no recuperado.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 6775,
+          "status": "declaracion_documentada",
+          "source": "https://www.congreso.es/en/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-14-CI-27.CODI.%29&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+          "text": "El extracto indexado del Diario de Sesiones recoge la negación de Rajoy de haber hablado o enviado mensajes a Villarejo. Contradice el testimonio de este; no resuelve por sí solo la discrepancia. Texto completo no recuperado."
+        }
+      ]
+    },
+    {
+      "id": "twp253-guertel-repatriacion-2022",
+      "name": "Inicio de la repatriación de 43 millones de euros de Gürtel",
+      "kind": "Memoria de la Fiscalía",
+      "subtitle": "2022-02-14",
+      "source": "https://www.fiscal.es/memorias/memoria2022/FISCALIA_SITE/capitulo_II/cap_II_6_5.html",
+      "note": "La memoria de la Fiscalía sitúa en esa fecha el inicio de la devolución de fondos de varios condenados en la pieza Época I, en ejecución de sentencia. No atribuir todo el importe a Bárcenas ni confundirlo con la orden de repatriación de 2021.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 6730,
+          "status": "verificado_documento_institucional",
+          "source": "https://www.fiscal.es/memorias/memoria2022/FISCALIA_SITE/capitulo_II/cap_II_6_5.html",
+          "text": "La memoria de la Fiscalía sitúa en esa fecha el inicio de la devolución de fondos de varios condenados en la pieza Época I, en ejecución de sentencia. No atribuir todo el importe a Bárcenas ni confundirlo con la orden de repatriación de 2021."
+        }
+      ]
+    },
+    {
+      "id": "twp253-nicolas-absolucion-firme-2023",
+      "name": "Comunicación periodística de la firmeza de la absolución por la grabación al CNI",
+      "kind": "Resolución judicial referida por prensa",
+      "subtitle": "2023-04-14",
+      "source": "https://www.eldiario.es/politica/justicia-declara-firme-absolucion-villarejo-caso-grabacion-cni_1_10112382.html",
+      "note": "Se informa de la firmeza de la absolución de Villarejo, Gemma Alcalá y Carlos Mier por falta de prueba suficiente sobre su intervención en la grabación y difusión. La fecha es la publicación de la noticia; la firmeza se declaró a finales de febrero. No acredita fabricación de pruebas ni vínculo laboral de Gómez Iglesias con el CNI.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 7172,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.eldiario.es/politica/justicia-declara-firme-absolucion-villarejo-caso-grabacion-cni_1_10112382.html",
+          "text": "Se informa de la firmeza de la absolución de Villarejo, Gemma Alcalá y Carlos Mier por falta de prueba suficiente sobre su intervención en la grabación y difusión. La fecha es la publicación de la noticia; la firmeza se declaró a finales de febrero. No acredita fabricación de pruebas ni vínculo laboral de Gómez Iglesias con el CNI."
+        }
+      ]
+    },
+    {
+      "id": "twp253-kitchen-estado-2026",
+      "name": "Estado procesal de Kitchen a noviembre de 2026",
+      "kind": "Actualización procesal referida por prensa",
+      "subtitle": "2026-11-23",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-rechaza-imputar-cospedal-pieza-espionaje-barcenas-caso-villarejo-20261123140725.html",
+      "note": "La prensa informa de la desestimación del recurso que pedía nuevas imputaciones en Kitchen. La pieza ya fue juzgada y estaba pendiente de sentencia según dicha información. No acreditar culpabilidad de los acusados ni tratar a Cospedal, López del Hierro o al PP como acusados en este juicio.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · sexto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 6164,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-rechaza-imputar-cospedal-pieza-espionaje-barcenas-caso-villarejo-20261123140725.html",
+          "text": "La prensa informa de la desestimación del recurso que pedía nuevas imputaciones en Kitchen. La pieza ya fue juzgada y estaba pendiente de sentencia según dicha información. No acreditar culpabilidad de los acusados ni tratar a Cospedal, López del Hierro o al PP como acusados en este juicio."
+        }
+      ]
     }
   ],
   "edges": [
@@ -1731,6 +1977,66 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "documentado",
       "note": "La sentencia aborda límites de la acusación popular en el procedimiento abreviado cuando fiscal y acusación particular solicitan sobreseimiento en el supuesto analizado. No equivale a inmunidad personal; distinguir acusación popular de particular.",
       "source": "https://www.iberley.es/jurisprudencia/sentencia-penal-n-1045-2007-ts-sala-penal-sec-1-rec-315-2007-17-12-2007-4221891",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo6-0",
+      "a": "twp253-kitchen-declaracion-villarejo-2021",
+      "b": "twp253-villarejo",
+      "type": "Declaración parlamentaria atribuida",
+      "confidence": "documentado",
+      "note": "El extracto indexado del Diario de Sesiones recoge su afirmación de contacto directo con Rajoy sobre Kitchen. Acredita la existencia del testimonio, no la realidad del contacto. No se pudo recuperar el texto completo del Diario en esta revisión.",
+      "source": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "declaracion_atribuida",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo6-1",
+      "a": "twp253-kitchen-declaracion-rajoy-2021",
+      "b": "twp253-kitchen-declaracion-villarejo-2021",
+      "type": "Versiones parlamentarias contradictorias",
+      "confidence": "documentado",
+      "note": "El extracto indexado del Diario de Sesiones recoge la negación de Rajoy de haber hablado o enviado mensajes a Villarejo. Contradice el testimonio de este; no resuelve por sí solo la discrepancia. Texto completo no recuperado.",
+      "source": "https://www.congreso.es/en/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-14-CI-27.CODI.%29&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "declaracion_atribuida",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo6-2",
+      "a": "twp253-guertel-repatriacion-2022",
+      "b": "twp253-episodio",
+      "type": "Contraste económico institucional",
+      "confidence": "documentado",
+      "note": "La memoria de la Fiscalía sitúa en esa fecha el inicio de la devolución de fondos de varios condenados en la pieza Época I, en ejecución de sentencia. No atribuir todo el importe a Bárcenas ni confundirlo con la orden de repatriación de 2021.",
+      "source": "https://www.fiscal.es/memorias/memoria2022/FISCALIA_SITE/capitulo_II/cap_II_6_5.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo6-3",
+      "a": "twp253-nicolas-absolucion-firme-2023",
+      "b": "twp253-pequeno-nicolas",
+      "type": "Contexto procesal de la investigación",
+      "confidence": "parcial",
+      "note": "Se informa de la firmeza de la absolución de Villarejo, Gemma Alcalá y Carlos Mier por falta de prueba suficiente sobre su intervención en la grabación y difusión. La fecha es la publicación de la noticia; la firmeza se declaró a finales de febrero. No acredita fabricación de pruebas ni vínculo laboral de Gómez Iglesias con el CNI.",
+      "source": "https://www.eldiario.es/politica/justicia-declara-firme-absolucion-villarejo-caso-grabacion-cni_1_10112382.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo6-4",
+      "a": "twp253-kitchen-estado-2026",
+      "b": "twp253-episodio",
+      "type": "Actualización procesal posterior al podcast",
+      "confidence": "parcial",
+      "note": "La prensa informa de la desestimación del recurso que pedía nuevas imputaciones en Kitchen. La pieza ya fue juzgada y estaba pendiente de sentencia según dicha información. No acreditar culpabilidad de los acusados ni tratar a Cospedal, López del Hierro o al PP como acusados en este juicio.",
+      "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-rechaza-imputar-cospedal-pieza-espionaje-barcenas-caso-villarejo-20261123140725.html",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
