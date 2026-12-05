@@ -71,6 +71,15 @@ for(const [id,item] of Object.entries(media)){
  const boeExtract=credit.origin==="https://www.boe.es"&&consolidatedBoe&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
   item.image===`./entity-media/${consolidatedBoe.toLowerCase()}.webp`&&item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&item.caption?.startsWith("Recorte del texto consolidado · ");
+ const page=credit.hash.match(/^#page=([1-9][0-9]*)$/)?.[1];
+ const historicBoe=credit.pathname.match(/^\/boe\/dias\/([0-9]{4})\/([0-9]{2})\/([0-9]{2})\/pdfs\/(A[0-9]+-[0-9]+)\.pdf$/);
+ const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
+  item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
+  item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const senateRecord=credit.pathname.match(/^\/legis([0-9]+)\/publicaciones\/pdf\/senado\/ds\/DS_C_\1_([0-9]+)\.PDF$/);
+ const senate=credit.origin==="https://www.senado.es"&&senateRecord&&page&&
+  item.image===`./entity-media/senado-ds-c-${senateRecord[1]}-${senateRecord[2]}-p${page}.webp`&&
+  item.license==="Reutilización con atribución"&&item.author==="Senado de España";
  const borme=credit.origin==="https://www.boe.es"&&credit.pathname==="/diario_borme/txt.php"&&
   /^BORME-A-[0-9]{4}-[0-9]+-[0-9]+$/.test(boeId)&&
   item.image==="./entity-media/"+boeId.toLowerCase()+".webp"&&
@@ -128,11 +137,11 @@ for(const [id,item] of Object.entries(media)){
   credit.hash==="#page=12"&&item.image==="./entity-media/archivo-lausana-1924.webp";
  const unRecord=credit.pathname.match(/^\/record\/([1-9][0-9]+)$/)?.[1];
  const unDocument=credit.origin==="https://digitallibrary.un.org"&&unRecord&&item.image===`./entity-media/onu-${unRecord}.webp`&&
-  item.author==="Naciones Unidas"&&item.caption?.startsWith("Recorte de la edición oficial en español. ");
+  item.author==="Naciones Unidas"&&/^Recorte de la edición oficial en (español|inglés)\. /.test(item.caption||"");
  const riDecision=credit.pathname.match(/^\/Decisions\/([0-9]{2}-[0-9]+)\.pdf$/)?.[1];
  const riId=riDecision||(credit.pathname==="/Opinions/13-135%2C%20136%2C%20137.pdf"&&"13-135-136-137");
- const riJudiciary=credit.origin==="https://www.courts.ri.gov"&&riId&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
-  item.image===`./entity-media/archivo-ri-${riId}.webp`&&item.provider==="Rhode Island Judiciary";
+ const riJudiciary=credit.origin==="https://www.courts.ri.gov"&&riId&&page&&item.provider==="Rhode Island Judiciary"&&
+  (item.image===`./entity-media/archivo-ri-${riId}.webp`||item.image===`./entity-media/archivo-ri-${riId}-p${page}.webp`);
  const abrahamAccords=credit.origin==="https://trumpwhitehouse.archives.gov"&&
   credit.pathname==="/wp-content/uploads/2020/09/ABRAHAM-ACCORDS-DECLARATION.pdf"&&credit.hash==="#page=1"&&
   item.image==="./entity-media/archivo-acuerdos-abraham-2020.webp";
@@ -143,7 +152,7 @@ for(const [id,item] of Object.entries(media)){
   credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
   item.license==="CC BY 3.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||openCollection||boe||boeExtract||borme||rijks||article||eu||federal||loc||historical||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boeArchive||senate||borme||rijks||article||eu||federal||loc||historical||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
