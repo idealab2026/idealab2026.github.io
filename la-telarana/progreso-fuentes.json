@@ -3890,7 +3890,7 @@
       "sourceNodesDocumented": 9,
       "sourceRelationsDocumented": 8,
       "verifiedIndependentChecks": 2,
-      "qualityNotes": "Transcripción privada recuperada y revisada temáticamente; 15 personas identificadas en el texto y fichas con biografía independiente y declaraciones atribuidas al entrevistado. Contrastados la trayectoria ministerial de García-Margallo y la declaración bilateral España–Marruecos de abril de 2022. No atribuir reconocimiento español de soberanía marroquí: el texto oficial declara el plan de autonomía como base seria, realista y creíble. Cotejo de audio/minutos y QA de imágenes pendientes.",
+      "qualityNotes": "Transcripción privada recuperada y revisada temáticamente; 15 personas identificadas en el texto y fichas con biografía independiente y declaraciones atribuidas al entrevistado. Contrastados la trayectoria ministerial de García-Margallo y la declaración bilateral España–Marruecos de abril de 2022. No atribuir reconocimiento español de soberanía marroquí: el texto oficial declara el plan de autonomía como base seria, realista y creíble. Cotejo de audio/minutos y QA de imágenes pendientes.\n05/12/2026: lectura de los 1789 segmentos del TXT original de Drive con alcance de revisión textual. Se reutilizan las anotaciones, entidades y relaciones previas. Continúan pendientes el cotejo del audio y la revisión editorial integral.",
       "verifiedMinuteReferences": 0,
       "transcriptAudioMatched": false,
       "timelineVerifiedEventsCommitted": 1,
@@ -3914,7 +3914,66 @@
         "Ursula Vaner Legend": "Ursula von der Leyen",
         "Mao Setun": "Mao Zedong"
       },
-      "lastUpdated": "2026-11-10"
+      "lastUpdated": "2026-11-10",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "1c9a5f4ff5d3a099897cacb973ef868e950694d94e7af4d8c8ab02c59e36f035",
+        "unit": "caption_segments",
+        "totalUnits": 1789,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 890,
+            "sha256": "66d937ad50bc531cc28dc54edadc4944c5f27acf7a358e2203a7430da35f779a",
+            "readAt": "2026-12-05",
+            "startSec": 0,
+            "endSec": 2214,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Presentación de García-Margallo, su posición sobre la política exterior de España, la Transición, la pertenencia europea y atlántica, la relación con Marruecos, Argelia, Iberoamérica y la interconexión energética ibérica. Se preserva el contraste publicado entre la caracterización del invitado sobre el Sáhara y la declaración España–Marruecos de 2022. Tras publicidad, aborda cómo distingue reuniones privadas e informales institucionales y expone su tesis sobre el debilitamiento del multilateralismo, las esferas de influencia, Ucrania y Taiwán. Después trata la relación transatlántica, Israel, Irán y su programa nuclear. Se corrigen cronologías de China e Irán que pueden estar afectadas por la transcripción; las cifras contemporáneas, las atribuciones y las previsiones quedan como opinión o contraste pendiente."
+          },
+          {
+            "start": 890,
+            "end": 1789,
+            "sha256": "b91b95bb7a2f8723e69c0929224c4b8e9df09761995ad782f56b7666f0faa9ce",
+            "readAt": "2026-12-05",
+            "startSec": 2212,
+            "endSec": 4448,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Incluye la comparación con Roma, el peso económico europeo, mercados de capital, regulación y productividad; conserva el carácter prospectivo de las cifras y tesis. Contrasta los importes del marco comercial EE. UU.–UE y las fechas de la justicia universal con los documentos oficiales. Sigue el relato ministerial sobre China, Gibraltar, Siria y la expropiación de Repsol, la relación con Marruecos, el alcance de las cláusulas de la OTAN, la migración y el efecto que el entrevistado atribuye a los aranceles. Las conversaciones privadas y las motivaciones no se corroboran por la sola narración. El cierre versa sobre migración, demografía, productividad, la interpretación de la conquista y el legado entre España e Iberoamérica. Se corrigen dos fechas universitarias y se preservan el hito de 2022 y los perfiles anteriores; recomendaciones y despedida revisadas."
+          }
+        ],
+        "readbackCharacters": 104190
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "1c9a5f4ff5d3a099897cacb973ef868e950694d94e7af4d8c8ab02c59e36f035",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 1789,
+        "reviewedRanges": [
+          [
+            0,
+            890
+          ],
+          [
+            890,
+            1789
+          ]
+        ],
+        "reviewedSegments": 1789,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 1789,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 19,
@@ -12878,7 +12937,7 @@
           "inReview": true,
           "imageAtGraphNode": "wikipedia_o_icono",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "transcriptCharactersReadBack": 62974,
           "transcriptSource": "notebooklm_automatic_text_in_private_idealab_drive",
           "timecodedTranscriptStoredInDrive": true,
@@ -12889,7 +12948,8 @@
           "timecodedTranscriptAudioVerified": false,
           "timecodedTranscriptEditorialReviewComplete": false,
           "timecodedTranscriptImportedAt": "2026-11-12",
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "1c9a5f4ff5d3a099897cacb973ef868e950694d94e7af4d8c8ab02c59e36f035"
         },
         "analysisCoverage": {
           "percent": 40,
@@ -12901,8 +12961,8 @@
             "entities": 9,
             "relations": 8,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 2,
+            "statements": 9,
+            "independentChecks": 11,
             "verifiedTimelineEvents": 1,
             "captionSegments": 1789,
             "expectedEntities": 10,
@@ -12918,7 +12978,66 @@
             "cronologia": 1.3,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 1789/1789 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "1c9a5f4ff5d3a099897cacb973ef868e950694d94e7af4d8c8ab02c59e36f035",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1789,
+            "reviewedRanges": [
+              [
+                0,
+                890
+              ],
+              [
+                890,
+                1789
+              ]
+            ],
+            "reviewedSegments": 1789,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 1789,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "1c9a5f4ff5d3a099897cacb973ef868e950694d94e7af4d8c8ab02c59e36f035",
+          "unit": "caption_segments",
+          "totalUnits": 1789,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 890,
+              "sha256": "66d937ad50bc531cc28dc54edadc4944c5f27acf7a358e2203a7430da35f779a",
+              "readAt": "2026-12-05",
+              "startSec": 0,
+              "endSec": 2214,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Presentación de García-Margallo, su posición sobre la política exterior de España, la Transición, la pertenencia europea y atlántica, la relación con Marruecos, Argelia, Iberoamérica y la interconexión energética ibérica. Se preserva el contraste publicado entre la caracterización del invitado sobre el Sáhara y la declaración España–Marruecos de 2022. Tras publicidad, aborda cómo distingue reuniones privadas e informales institucionales y expone su tesis sobre el debilitamiento del multilateralismo, las esferas de influencia, Ucrania y Taiwán. Después trata la relación transatlántica, Israel, Irán y su programa nuclear. Se corrigen cronologías de China e Irán que pueden estar afectadas por la transcripción; las cifras contemporáneas, las atribuciones y las previsiones quedan como opinión o contraste pendiente."
+            },
+            {
+              "start": 890,
+              "end": 1789,
+              "sha256": "b91b95bb7a2f8723e69c0929224c4b8e9df09761995ad782f56b7666f0faa9ce",
+              "readAt": "2026-12-05",
+              "startSec": 2212,
+              "endSec": 4448,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Incluye la comparación con Roma, el peso económico europeo, mercados de capital, regulación y productividad; conserva el carácter prospectivo de las cifras y tesis. Contrasta los importes del marco comercial EE. UU.–UE y las fechas de la justicia universal con los documentos oficiales. Sigue el relato ministerial sobre China, Gibraltar, Siria y la expropiación de Repsol, la relación con Marruecos, el alcance de las cláusulas de la OTAN, la migración y el efecto que el entrevistado atribuye a los aranceles. Las conversaciones privadas y las motivaciones no se corroboran por la sola narración. El cierre versa sobre migración, demografía, productividad, la interpretación de la conquista y el legado entre España e Iberoamérica. Se corrigen dos fechas universitarias y se preservan el hito de 2022 y los perfiles anteriores; recomendaciones y despedida revisadas."
+            }
+          ],
+          "readbackCharacters": 104190
         }
       },
       {
