@@ -5,11 +5,33 @@ window.IDEA_TELARANA_F59_REVIEW = {
     "sourceOrder": 59,
     "title": "F59 · Moisés, Éxodo y arqueología",
     "url": "https://www.youtube.com/watch?v=VnLmil1VTDw",
-    "reviewStage": "segunda_revision_f55_canon_merneptah_hicsos_elefantina_decalogo_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "La falta de evidencia no demuestra inexistencia; distinguir hicsos, israelitas, filisteos y palestinos. Identidad del invitado y posible relación con otras fuentes pendientes. Revisión 17-11-2026: se reutilizan seis IDs ya revisados en F55, pero NO se importan sus podcastNotes ni offsets porque pertenecen a otra transcripción. F59 documenta errores: Merneptah hijo de Ramsés II y no de Ramsés I; hicsos de origen levantino no identificables sin más con hebreos; filisteos y topónimo Palestina no equivalen a población palestina contemporánea; mandamientos negativos no son por ello copia egipcia. Los papiros de Elefantina son de época persa, no hicsa; Sallier I es narración literaria ramésida. Se usan ARCE, Met, Oxford, Brooklyn/Berlín y UCLA. No audio, diarización ni tiempos verificados."
+    "methodologicalNote": "La falta de evidencia no demuestra inexistencia; distinguir hicsos, israelitas, filisteos y palestinos. Identidad del invitado y posible relación con otras fuentes pendientes. Revisión 17-11-2026: se reutilizan seis IDs ya revisados en F55, pero NO se importan sus podcastNotes ni offsets porque pertenecen a otra transcripción. F59 documenta errores: Merneptah hijo de Ramsés II y no de Ramsés I; hicsos de origen levantino no identificables sin más con hebreos; filisteos y topónimo Palestina no equivalen a población palestina contemporánea; mandamientos negativos no son por ello copia egipcia. Los papiros de Elefantina son de época persa, no hicsa; Sallier I es narración literaria ramésida. Se usan ARCE, Met, Oxford, Brooklyn/Berlín y UCLA. No audio, diarización ni tiempos verificados.",
+    "canonicalDriveReview": {
+      "sha256": "f7b4106646379075d1904461a2dfdb9912bce3c8d5892ecb4c9572ecd8c5c0f8",
+      "unit": "characters",
+      "totalUnits": 16112,
+      "batches": [
+        {
+          "start": 0,
+          "end": 8000,
+          "sha256": "ab129ee1de91c524b3a4fe7159f0e77270a0c4b3a79562e842a1737415f08028"
+        },
+        {
+          "start": 8000,
+          "end": 16000,
+          "sha256": "9818e8b7aa47f2b7c4c05597fbffc4764f21609bbbc1fcd25fe4161b4cd9278c"
+        },
+        {
+          "start": 16000,
+          "end": 16112,
+          "sha256": "5838a011f0c43577ff9af3e690d1660f88ef391779a546b33369ad94a79374b7"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +43,19 @@ window.IDEA_TELARANA_F59_REVIEW = {
       "source": "https://www.youtube.com/watch?v=VnLmil1VTDw",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f59-exodo",
+          "title": "F59 · La conquista persa de Babilonia en 539 a. C.",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.cabinet.ox.ac.uk/nabonidus-chronicle-bm-0",
+          "status": "verificacion-externa",
+          "text": "La Crónica de Nabónido registra la caída de Babilonia en 539 a. C. bajo Ciro de Persia. El contexto de este pasaje corresponde a la transición del reino neobabilónico al dominio aqueménida, siglos antes de las conquistas árabes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f30-jordi-wild",
@@ -54,6 +88,17 @@ window.IDEA_TELARANA_F59_REVIEW = {
           "transcriptCharOffset": 322,
           "transcriptSearch": "Moisés",
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f59-exodo",
+          "title": "F59 · Mose como nombre propio en Egipto",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://library.biblicalarchaeology.org/images/bsbr190301700ljpg/",
+          "status": "verificacion-externa",
+          "text": "La capilla funeraria de un escriba de Saqqara del siglo XIII a. C. documenta el nombre egipcio Mose como forma independiente. La inscripción permite matizar la afirmación de que solo existía como epíteto y aporta un paralelo lingüístico sin identificar al personaje bíblico.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -372,6 +417,17 @@ window.IDEA_TELARANA_F59_REVIEW = {
           "audioVerified": false,
           "status": "contraste_documental_externo_no_afirmacion_del_video",
           "text": "El personaje histórico Seqenenra también aparece en un relato ramésida posterior."
+        },
+        {
+          "episodeId": "idealab-f59-exodo",
+          "title": "F59 · El estudio de la momia de Seqenenra",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.3389/fmed.2021.637527",
+          "status": "verificacion-externa",
+          "text": "La tomografía de 2021 documenta lesiones craneofaciales graves en la momia de Seqenenra. Sus autores proponen una muerte violenta en un contexto bélico. La secuencia y las circunstancias concretas siguen siendo una reconstrucción.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
