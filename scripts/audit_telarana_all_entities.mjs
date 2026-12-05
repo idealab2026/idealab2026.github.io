@@ -134,12 +134,22 @@ for(const [id,item] of Object.entries(media)){
   govRegister?`fr-${govRegister[1]}`:govPresidential?`dcpd-${govPresidential[1]}`:"";
  const govinfo=credit.origin==="https://www.govinfo.gov"&&govFile&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
   item.image===`./entity-media/govinfo-${govFile}.webp`;
- const federal=(whiteHouse||usaid||gao||govinfo)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const campDavid=credit.origin==="https://www.govinfo.gov"&&
+  credit.pathname==="/content/pkg/WCPD-2000-07-31/pdf/WCPD-2000-07-31-Pg1672-3.pdf"&&credit.hash==="#page=1"&&
+  item.image==="./entity-media/govinfo-wcpd-camp-david-2000.webp";
+ const dojTestimony=credit.origin==="https://oig.justice.gov"&&credit.pathname==="/sites/default/files/2019-12/t1220_0.pdf"&&
+  credit.hash==="#page=1"&&item.image==="./entity-media/doj-oig-testimonio-horowitz-2012.webp";
+ const fecFiling=credit.origin==="https://docquery.fec.gov"&&credit.pathname==="/pdf/644/202603129837939644/202603129837939644.pdf"&&
+  credit.hash==="#page=1"&&item.image==="./entity-media/fec-schedule-e-202603129837939644.webp"&&
+  item.author==="Federal Election Commission"&&item.caption?.startsWith("Encabezado del formulario federal");
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
   Boolean(item.author?.trim()&&item.caption?.trim());
  const historicalPlate=credit.origin==="https://beatrice1838.org"&&credit.pathname==="/source-records/plate-sarc"&&
   item.image==="./entity-media/archivo-sarcofago-micerinos-1840.webp";
+ const vysePage=credit.origin==="https://beatrice1838.org"&&credit.pathname==="/source-records/v84"&&
+  item.image==="./entity-media/archivo-vyse-1840-p84.webp"&&item.author==="Richard William Howard Vyse";
  const lucian=credit.origin==="https://archive.org"&&
   credit.pathname==="/details/worksoflucianofs04luciuoft/page/78/mode/2up"&&
   item.image==="./entity-media/archivo-muerte-peregrino-1905.webp";
@@ -166,15 +176,15 @@ for(const [id,item] of Object.entries(media)){
  const abrahamAccords=credit.origin==="https://trumpwhitehouse.archives.gov"&&
   credit.pathname==="/wp-content/uploads/2020/09/ABRAHAM-ACCORDS-DECLARATION.pdf"&&credit.hash==="#page=1"&&
   item.image==="./entity-media/archivo-acuerdos-abraham-2020.webp";
- const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft|chronicaminorasa09momm|in\.ernet\.dli\.2015\.39829)\/page\/([1-9][0-9]*)\/mode\/1up$/);
- const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio|mommsen|polibio)-/.test(item.image)&&
+ const archivePage=credit.pathname.match(/^\/details\/(3eddialoguesofpl03plat|dialoguesofplat04plat|worksofflaviusjo1890jose|livesoftwelvecsa00suet|lettersofyounger00plinuoft|chronicaminorasa09momm|in\.ernet\.dli\.2015\.39829|spicilegiumsyria00cureuoft)\/page\/([1-9][0-9]*)\/mode\/1up$/);
+ const archiveBook=credit.origin==="https://archive.org"&&archivePage&&/^\.\/entity-media\/archivo-(platon|josefo|suetonio|plinio|mommsen|polibio|cureton)-/.test(item.image)&&
   item.image.endsWith(`-${archivePage[2]}.webp`)&&item.provider.includes("Internet Archive");
  const artBible=credit.origin==="https://archive.org"&&credit.pathname==="/details/artbiblecomprisi00lond/page/n1125/mode/1up"&&
   item.image==="./entity-media/archivo-artbible-marcos-1125.webp"&&item.provider==="Internet Archive";
  const tacitus=credit.origin==="https://www.loc.gov"&&credit.pathname==="/resource/gdcebookspublic.2019452794/"&&
   credit.searchParams.get("sp")==="77"&&item.image==="./entity-media/archivo-tacito-anales-15-44.webp"&&
   item.license==="CC BY 3.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
- const historical=(historicalPlate||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||artBible)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
