@@ -1301,13 +1301,13 @@
       "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
       "captionsSource": "HappyScribe, reconocimiento automático de voz con marcas de tiempo",
       "transcriptAudioMatched": false,
-      "sourceNodesDocumented": 41,
-      "sourceRelationsDocumented": 41,
+      "sourceNodesDocumented": 49,
+      "sourceRelationsDocumented": 49,
       "biographiesContextualized": 3,
       "imagesViaWikipediaCandidate": 3,
       "imagesRuntimeVerified": 0,
-      "sourceTimelineVerifiedEventsCommitted": 25,
-      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.\n05/12/2026: quinto tramo 01:20:18–01:39:49, cuatro nodos documentales, cuatro relaciones, diez contrastes, cuatro hitos nuevos y cuatro referencias cronológicas reutilizadas (F01/F02/F08). Ocho anotaciones atribuidas. Cobertura temporal 32.88%; no cotejo audio. No se crean aristas por alegaciones de redes ocultas no acreditadas.\n05/12/2026: sexto tramo 01:39:49–01:59:32; cinco nodos de contexto documental, cinco relaciones, nueve contrastes, cuatro hitos nuevos y cinco referencias cronológicas reutilizadas. Nueve anotaciones atribuidas. Cobertura temporal 39.38%; no cotejo audio. Diarios parlamentarios consultados mediante extractos indexados; resoluciones judiciales citadas por prensa no recuperadas íntegramente.\n05/12/2026: séptimo tramo 01:59:32–02:19:07; seis nodos de contexto documental, seis relaciones, nueve contrastes, cinco hitos nuevos y dos referencias cronológicas reutilizadas. Diez anotaciones atribuidas. Cobertura temporal 45.83%; no cotejo audio. Autos de Banca Catalana y pieza inmobiliaria de Oleguer consultados por referencias periodísticas; no se crean relaciones financieras ni causales por acusaciones no acreditadas.",
+      "sourceTimelineVerifiedEventsCommitted": 33,
+      "qualityNotes": "Transcripción textual íntegra de 257.517 caracteres y 50.473 palabras aportada por el usuario (Texto pegado(2).txt) importada en Google Docs nativo de IDEA LAB. Lectura posterior confirma todos los 170 bloques y extremos. Se ha guardado SHA-256 de archivo de origen. No se ha corroborado que el texto coincida exactamente con el contenido alojado en NotebookLM ni se ha cotejado el audio. Las acusaciones requieren verificación documental independiente; no marcar fuente completada. Validación criptográfica: el SHA-256 recalculado desde el texto recuperado de Google Docs coincide exactamente con el SHA-256 del fichero original. Documento índice privado ampliado con 13 asuntos rastreables por posición y cadena de búsqueda; todavía no completada la contrastación de hechos.\n12/11/2026: verificado en Drive TXT temporal (411445 caracteres y 6975 segmentos hasta 05:03:25). Se incorporaron 13 anotaciones nuevas, con atribución y condición probatoria. Referencias históricas existentes enriquecidas sin duplicar eventos. La transcripción NO fue cotejada con el audio y no se completó la revisión exhaustiva.\n04/12/2026: primer tramo secuencial F06, 00:00:04–00:20:04, transcripción automática consultada, audio no cotejado. Cuatro nodos documentales/institucionales y cuatro relaciones, cinco contrastes, dos hitos nuevos y reutilización del hito sindical F01. BOE 1972 texto y captura p.15385 confirma aprobado, no toma de posesión. Excedencia contrastada por prensa con discrepancia 1993/1994. Se inicia métrica temporal separada del índice heredado de planificación.\n04/12/2026: segundo tramo secuencial F06 00:20:04–00:40:06, texto automático HappyScribe consultado, audio no cotejado. Cuatro nodos documentales, cuatro relaciones, seis contrastes y 3 hitos nuevos. Tres anotaciones atribuidas, sin crear aristas personales por testimonios no corroborados. Se distingue fallo inicial anulado de situación posterior; no se certifica presencia en 23-F ni viaje a Somalia. Cobertura temporal acumulada 13.19%.\n04/12/2026: tercer tramo 00:40:06–01:00:07, tres nodos documentales, tres relaciones, siete contrastes y tres hitos nuevos. Cinco declaraciones atribuidas no corroboradas. Cobertura temporal 19.79%; no cotejo audio.\n05/12/2026: cuarto tramo 01:00:07–01:20:18, cinco nodos de contexto documental, cinco relaciones, ocho contrastes y cuatro hitos nuevos; diez anotaciones de testimonios. Reutilización del hito diplomático F01. Cobertura temporal 26.44%; no cotejo audio. No se crean aristas causales por acusaciones no acreditadas.\n05/12/2026: quinto tramo 01:20:18–01:39:49, cuatro nodos documentales, cuatro relaciones, diez contrastes, cuatro hitos nuevos y cuatro referencias cronológicas reutilizadas (F01/F02/F08). Ocho anotaciones atribuidas. Cobertura temporal 32.88%; no cotejo audio. No se crean aristas por alegaciones de redes ocultas no acreditadas.\n05/12/2026: sexto tramo 01:39:49–01:59:32; cinco nodos de contexto documental, cinco relaciones, nueve contrastes, cuatro hitos nuevos y cinco referencias cronológicas reutilizadas. Nueve anotaciones atribuidas. Cobertura temporal 39.38%; no cotejo audio. Diarios parlamentarios consultados mediante extractos indexados; resoluciones judiciales citadas por prensa no recuperadas íntegramente.\n05/12/2026: séptimo tramo 01:59:32–02:19:07; seis nodos de contexto documental, seis relaciones, nueve contrastes, cinco hitos nuevos y dos referencias cronológicas reutilizadas. Diez anotaciones atribuidas. Cobertura temporal 45.83%; no cotejo audio. Autos de Banca Catalana y pieza inmobiliaria de Oleguer consultados por referencias periodísticas; no se crean relaciones financieras ni causales por acusaciones no acreditadas.\n05/12/2026: octavo tramo 02:19:07–02:39:24; ocho nodos documentales, ocho relaciones, diez contrastes, ocho hitos nuevos y doce anotaciones atribuidas. Cobertura temporal 52.52%; no cotejo audio. Comunicado ginebrino consultado mediante extracto indexado; autos de Rosell por referencias periodísticas; sentencia civil reproducida. No se crean aristas de culpabilidad por afirmaciones no corroboradas.",
       "transcriptDocUrl": null,
       "transcriptIndexDocUrl": null,
       "transcriptTextFromUserImported": true,
@@ -1323,7 +1323,7 @@
       "timecodedTranscriptReadbackVerified": true,
       "timecodedTranscriptCharactersReadBack": 411445,
       "timecodedTranscriptNewEditorialAnnotations": 13,
-      "documentaryChecks": 54,
+      "documentaryChecks": 64,
       "sequentialReview": {
         "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
         "reviewedIntervals": [
@@ -1368,12 +1368,18 @@
             "endSec": 8347,
             "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
             "scope": "final asunto Pequeño Nicolás, Operación Cataluña, Banca Catalana, elecciones 2011/2012, entorno Pujol, alegaciones sobre estructuras fiduciarias; transcripción automática consultada sin cotejo audio"
+          },
+          {
+            "startSec": 8347,
+            "endSec": 9564,
+            "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+            "scope": "banca suiza, cierre de diligencias, entorno de Rosell/Laporta, Método 3 y fútbol; transcripción automática consultada sin cotejo audio"
           }
         ],
         "durationSec": 18204,
-        "reviewedSeconds": 8343,
-        "coveragePercent": 45.83058668424522,
-        "nextStartSec": 8347,
+        "reviewedSeconds": 9560,
+        "coveragePercent": 52.515930564711056,
+        "nextStartSec": 9564,
         "audioVerified": false,
         "checks": [
           {
@@ -1645,6 +1651,56 @@
             "statement": "El Diario de Sesiones del 24/03/2025 recoge preguntas sobre la captación de confidentes y la negativa de Cospedal a haber encargado la operación en los términos planteados. Se trata de preguntas y declaraciones, no hechos judicialmente probados.",
             "status": "declaracion_documentada",
             "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+          },
+          {
+            "statement": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+          },
+          {
+            "statement": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+          },
+          {
+            "statement": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml"
+          },
+          {
+            "statement": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/"
+          },
+          {
+            "statement": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html"
+          },
+          {
+            "statement": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml"
+          },
+          {
+            "statement": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación.",
+            "status": "resolucion_reproducida",
+            "ref": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331"
+          },
+          {
+            "statement": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/"
+          },
+          {
+            "statement": "El País identifica a Arturo Fasana como gestor y a Dante Canonica como abogado y director de Lucum en la investigación suiza. Se documentan funciones fiduciarias, no delitos de blanqueo probados ni la supuesta cuenta común Soleado con Pujol.",
+            "status": "contraste_prensa_con_limites",
+            "ref": "https://elpais.com/espana/2021-12-13/la-fiscalia-suiza-cierra-la-investigacion-sobre-los-100-millones-que-juan-carlos-i-recibio-de-arabia-saudi.html"
+          },
+          {
+            "statement": "La Fiscalía española describe el archivo de diligencias sobre el rey emérito y los límites jurídicos de la persecución penal, entre ellos la inviolabilidad y las regularizaciones en los supuestos analizados. No constituye una sentencia absolutoria ni demuestra pagos a autoridades suizas.",
+            "status": "verificado_documento_institucional",
+            "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
           }
         ],
         "crossSourceTimelineReferences": [
@@ -1688,7 +1744,15 @@
           "study-twp253-elecciones-2011",
           "study-twp253-banca-catalana-1986",
           "study-twp253-elecciones-catalunya-2012",
-          "study-twp253-oleguer-archivo-2023"
+          "study-twp253-oleguer-archivo-2023",
+          "study-twp253-lucum-ingreso-2008",
+          "study-twp253-ginebra-archivo-2021",
+          "study-twp253-rosell-absolucion-2019",
+          "study-twp253-rosell-querella-archivo-2023",
+          "study-twp253-rosell-querella-apelacion-2024",
+          "study-twp253-metodo3-testimonio-2014",
+          "study-twp253-real-madrid-voto-2007",
+          "study-twp253-negreira-testificales-2026"
         ],
         "updatedAt": "2026-12-05"
       }
@@ -7876,8 +7940,8 @@
         "externalTranscriptUrl": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
         "fullTranscriptAccessibleExternally": true,
         "docTranscriptHasFullText": true,
-        "sourceNodesContextualized": 41,
-        "sourceRelationsContextualized": 41,
+        "sourceNodesContextualized": 49,
+        "sourceRelationsContextualized": 49,
         "sourceBiographiesPrepared": 3,
         "directImageCountVerified": 0,
         "imageWikipediaLookupCandidates": 3,
@@ -7898,12 +7962,12 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 41,
-            "relations": 41,
+            "entities": 49,
+            "relations": 49,
             "biographies": 3,
             "statements": 13,
-            "independentChecks": 54,
-            "verifiedTimelineEvents": 25,
+            "independentChecks": 64,
+            "verifiedTimelineEvents": 33,
             "captionSegments": 6975,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -7918,7 +7982,7 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Continuar desde 02:19:07; contrastar declaraciones sobre Juan Carlos I, fiduciarios y archivos suizos, sin atribuir fondos compartidos no acreditados."
+          "nextAction": "Continuar desde 02:39:24; finalizar fútbol y abordar declaraciones sobre Juan Carlos I y Corinna Larsen con fuentes judiciales, sin atribuir hechos médicos o delitos no acreditados."
         },
         "sequentialReview": {
           "method": "lectura secuencial de transcripción automática; cobertura temporal como proxy, separada del contraste",
@@ -7964,12 +8028,18 @@
               "endSec": 8347,
               "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
               "scope": "final asunto Pequeño Nicolás, Operación Cataluña, Banca Catalana, elecciones 2011/2012, entorno Pujol, alegaciones sobre estructuras fiduciarias; transcripción automática consultada sin cotejo audio"
+            },
+            {
+              "startSec": 8347,
+              "endSec": 9564,
+              "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+              "scope": "banca suiza, cierre de diligencias, entorno de Rosell/Laporta, Método 3 y fútbol; transcripción automática consultada sin cotejo audio"
             }
           ],
           "durationSec": 18204,
-          "reviewedSeconds": 8343,
-          "coveragePercent": 45.83058668424522,
-          "nextStartSec": 8347,
+          "reviewedSeconds": 9560,
+          "coveragePercent": 52.515930564711056,
+          "nextStartSec": 9564,
           "audioVerified": false,
           "checks": [
             {
@@ -8241,6 +8311,56 @@
               "statement": "El Diario de Sesiones del 24/03/2025 recoge preguntas sobre la captación de confidentes y la negativa de Cospedal a haber encargado la operación en los términos planteados. Se trata de preguntas y declaraciones, no hechos judicialmente probados.",
               "status": "declaracion_documentada",
               "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+            },
+            {
+              "statement": "El comunicado de la Fiscalía de Ginebra confirma la transferencia del Ministerio de Finanzas saudí a la cuenta de la fundación Lucum en Mirabaud. No acredita fondos comunes con Pujol ni visitas concretas a Zarzuela.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+            },
+            {
+              "statement": "El Ministerio Público de Ginebra comunica un archivo parcial y una orden penal contra Mirabaud por incumplir la obligación de comunicación. No se acredita un soborno a autoridades suizas ni vínculo necesario entre el ingreso y los contratos ferroviarios.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://justice.ge.ch/fr/actualites/procedure-liee-aux-avoirs-detenus-par-lancien-roi-despagne-en-suisse"
+            },
+            {
+              "statement": "RTVE informa de la confirmación de la absolución por blanqueo y organización criminal. La absolución no prueba que la prisión preventiva fuera consecuencia de una conspiración.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.rtve.es/deportes/20190703/audiencia-nacional-confirma-absolucion-sandro-rosell-por-blanqueo/1966423.shtml"
+            },
+            {
+              "statement": "EFE informa del archivo de la querella relativa a la supuesta fabricación de pruebas en Operación Cataluña. No se ha consultado el auto íntegro.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://efe.com/espana/2023-11-28/rosell-villarejo-querella-operacion-cataluna/"
+            },
+            {
+              "statement": "Europa Press informa de que la Audiencia Provincial de Madrid confirma el archivo por insuficiencia de indicios. Actualización posterior a la entrevista, no prueba de todas las afirmaciones del entrevistado.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.europapress.es/nacional/noticia-audiencia-madrid-confirma-archivo-querella-rosell-contra-villarejo-operacion-cataluna-20240305143102.html"
+            },
+            {
+              "statement": "RTVE recoge la declaración testifical de Francisco Marco sobre solicitudes de Xavier Martorell de informes sobre políticos de UDC. No prueba instrucciones de Laporta, financiación partidista, comisiones o cifras globales de gasto.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://www.rtve.es/noticias/20141110/exdirector-metodo-3-admite-jefe-seguridad-del-barca-pidio-informes-politicos/1045522.shtml"
+            },
+            {
+              "statement": "La sentencia reproducida declara nula la norma electoral XV y los votos emitidos a su amparo. Se trata de la validez de las reglas electorales, no de una condena penal de Florentino Pérez por falsificación.",
+              "status": "resolucion_reproducida",
+              "ref": "https://www.iberley.es/jurisprudencia/sentencia-civil-jpi-madrid-sec-47-rec-755-2006-01-02-2007-3623331"
+            },
+            {
+              "statement": "La información recoge las declaraciones de Gerard López y Antonio Alonso. Es una actualización posterior al podcast; no acredita compra de partidos o árbitros ni equivale a apertura de juicio oral o condena.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://elpais.com/deportes/futbol/2026-11-13/la-instruccion-del-caso-negreira-concluye-las-declaraciones-y-se-aproxima-a-su-fin.html/"
+            },
+            {
+              "statement": "El País identifica a Arturo Fasana como gestor y a Dante Canonica como abogado y director de Lucum en la investigación suiza. Se documentan funciones fiduciarias, no delitos de blanqueo probados ni la supuesta cuenta común Soleado con Pujol.",
+              "status": "contraste_prensa_con_limites",
+              "ref": "https://elpais.com/espana/2021-12-13/la-fiscalia-suiza-cierra-la-investigacion-sobre-los-100-millones-que-juan-carlos-i-recibio-de-arabia-saudi.html"
+            },
+            {
+              "statement": "La Fiscalía española describe el archivo de diligencias sobre el rey emérito y los límites jurídicos de la persecución penal, entre ellos la inviolabilidad y las regularizaciones en los supuestos analizados. No constituye una sentencia absolutoria ni demuestra pagos a autoridades suizas.",
+              "status": "verificado_documento_institucional",
+              "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
             }
           ],
           "crossSourceTimelineReferences": [
@@ -8284,7 +8404,15 @@
             "study-twp253-elecciones-2011",
             "study-twp253-banca-catalana-1986",
             "study-twp253-elecciones-catalunya-2012",
-            "study-twp253-oleguer-archivo-2023"
+            "study-twp253-oleguer-archivo-2023",
+            "study-twp253-lucum-ingreso-2008",
+            "study-twp253-ginebra-archivo-2021",
+            "study-twp253-rosell-absolucion-2019",
+            "study-twp253-rosell-querella-archivo-2023",
+            "study-twp253-rosell-querella-apelacion-2024",
+            "study-twp253-metodo3-testimonio-2014",
+            "study-twp253-real-madrid-voto-2007",
+            "study-twp253-negreira-testificales-2026"
           ],
           "updatedAt": "2026-12-05"
         }
