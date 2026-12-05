@@ -9,3 +9,9 @@ El original de la [solicitud #76](https://github.com/idealab2026/idealab2026.git
 - PNG público saneado SHA-256: `d9fae8ab883a50385b3651530e5198a715da5a2ab3d606f4d4acd58495d522f8`, 1678 × 937; la edición tiene menor resolución que el original.
 
 El PNG público conserva solo IHDR, IDAT e IEND. Se comprobaron CRC, descompresión y hash Git. Esta revisión no aprueba el original ni otras imágenes.
+
+## Segundo vídeo del capítulo · 05/12/2026
+
+El [segundo vídeo del capítulo 34](https://www.youtube.com/watch?v=tdqeCtQ16ds) tiene la misma cobertura literaria según el catálogo, desde el encuentro en el Coliseo hasta el reconocimiento del conde. Se cotejaron ambas descripciones y la lámina publicada con el capítulo 34. Los vídeos duran 6:24 y 7:24, respectivamente. El cotejo se limita al texto y a las descripciones.
+
+Los dos episodios usan el mismo PNG aprobado en noviembre, con sus bytes y SHA-256 íntegros. La lámina alternativa de la [solicitud #241](https://github.com/idealab2026/idealab2026.github.io/issues/241) conserva su estado privado y presenta errores tipográficos en el cartel dibujado.
