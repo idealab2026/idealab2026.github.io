@@ -5,11 +5,73 @@ window.IDEA_TELARANA_F57_REVIEW = {
     "sourceOrder": 57,
     "title": "F57 · Historia del pueblo judío",
     "url": "https://www.youtube.com/watch?v=WzQL3CzV5IE",
-    "reviewStage": "primera_revision_documental_parcial_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Se distinguen tradiciones, evidencia histórica y opiniones; la experiencia judía varía por época y lugar. Audio y atribuciones pendientes de cotejo."
+    "methodologicalNote": "Se distinguen tradiciones, evidencia histórica y opiniones; la experiencia judía varía por época y lugar. Audio y atribuciones pendientes de cotejo.",
+    "canonicalDriveReview": {
+      "sha256": "9cb89ef6d1bf13412bfbe116df83c031dde41ef0a4797d9a25c4046b775644be",
+      "unit": "characters",
+      "totalUnits": 129129,
+      "batches": [
+        {
+          "start": 0,
+          "end": 12000,
+          "sha256": "9a6454179daedb6e423ace6c8338157f957495a3ae7b44e6ff1fa3755fa15be0"
+        },
+        {
+          "start": 12000,
+          "end": 24000,
+          "sha256": "31dbe215cc89d32bd33730fea8714408e4e844f1a0347c8a8300f3d163dd2d42"
+        },
+        {
+          "start": 24000,
+          "end": 36000,
+          "sha256": "a3bf5558fc24614289a37ae312302e6fd7c0405ecd0cd5c1393bbee3aa5b4a5c"
+        },
+        {
+          "start": 36000,
+          "end": 48000,
+          "sha256": "b2502df07cb78602c1e9a5e76deaf480f380917f13f8aec610f84e172185aa0c"
+        },
+        {
+          "start": 48000,
+          "end": 60000,
+          "sha256": "5be8beeef6a3909c3cfa45c7b50588d66281618cf9ac42f6ebed17da92a18c96"
+        },
+        {
+          "start": 60000,
+          "end": 72000,
+          "sha256": "2dddf9d745f863e239f8dff6c0aaf6ed73b6fe2ccf25e38920242cd8dc264054"
+        },
+        {
+          "start": 72000,
+          "end": 84000,
+          "sha256": "fa5113fb74dcd61dd3669313e31cfe2b42c285c5e01adc16f0003315ab3a4aaf"
+        },
+        {
+          "start": 84000,
+          "end": 96000,
+          "sha256": "3068895aba8b2a2694d5316dc1cc6c8f5ef5c1b4c304d7543e88ee6ff8c5c8db"
+        },
+        {
+          "start": 96000,
+          "end": 108000,
+          "sha256": "c7881bbdb10adcb63f8c59511ab1c36d099b28564d29444e0a92aeb46f5c3068"
+        },
+        {
+          "start": 108000,
+          "end": 120000,
+          "sha256": "41ec04f0a61728fc513db169ce44f6c18dcf9f9eee280bbd40368f0663eb5227"
+        },
+        {
+          "start": 120000,
+          "end": 129129,
+          "sha256": "b42d02e7960040fdec1064ceec0f0edf3f89301b6d29087f19f0c0d79d44f6c6"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -21,7 +83,19 @@ window.IDEA_TELARANA_F57_REVIEW = {
       "source": "https://www.youtube.com/watch?v=WzQL3CzV5IE",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · La comisión fronteriza en la partición de la India británica",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
+          "status": "verificacion-externa",
+          "text": "Las fronteras se trazaron mediante comisiones presididas por Cyril Radcliffe, designadas por el último virrey de la India británica. Los límites se anunciaron el 17 de agosto de 1947, tras las declaraciones de independencia de India y Pakistán.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f57-alberto-garin",
@@ -130,6 +204,28 @@ window.IDEA_TELARANA_F57_REVIEW = {
           "text": "La entrevista presenta desplazamientos y comunidades de la diáspora. Existieron comunidades judías en muchos territorios del Imperio romano; no se reduce toda la dispersión a un único acontecimiento.",
           "transcriptCharOffset": 43529,
           "transcriptSearch": "diáspora"
+        },
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Dura-Europos y sus edificios de culto",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://news.yale.edu/2024/08/12/house-call-new-study-rethinks-early-christian-landmark",
+          "status": "verificacion-externa",
+          "text": "Dura-Europos se encuentra en el este de la actual Siria. El equipo de excavación documentó una sinagoga, un edificio cristiano y un mitreo. Las semejanzas arquitectónicas entre los edificios forman parte del debate sobre sus usos y su evolución.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Mishkenot Sha’ananim y Yemin Moshe",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://shimur.org/signs/%D7%9E%D7%A9%D7%9B%D7%A0%D7%95%D7%AA-%D7%A9%D7%90%D7%A0%D7%A0%D7%99%D7%9D-%D7%99%D7%9E%D7%99%D7%9F-%D7%9E%D7%A9%D7%94/",
+          "status": "verificacion-externa",
+          "text": "Mishkenot Sha’ananim se construyó en 1860 en las afueras de la Ciudad Vieja de Jerusalén. El barrio adyacente de Yemin Moshe corresponde a una iniciativa de la década de 1890 apoyada por el fondo Montefiore.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -219,7 +315,19 @@ window.IDEA_TELARANA_F57_REVIEW = {
       "source": "https://encyclopedia.ushmm.org/content/en/article/antisemitism",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Edicto de expulsión en Inglaterra de 1290",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nationalarchives.gov.uk/education/teaching-resources/jews-in-england-in-1290/",
+          "status": "verificacion-externa",
+          "text": "El archivo británico fecha el edicto de Eduardo I el 18 de julio de 1290. La expulsión de las comunidades judías de Inglaterra ocurrió en el siglo XIII.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f56-holocausto",
@@ -262,6 +370,17 @@ window.IDEA_TELARANA_F57_REVIEW = {
           "text": "La entrevista trata a Herzl y la política sionista del siglo XIX. La Library of Congress fecha el libro en 1896 y el primer congreso en 1897.",
           "transcriptCharOffset": 67696,
           "transcriptSearch": "sionismo"
+        },
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Declaración Balfour de 1917",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://unispal.un.org/pdfs/a364add1.pdf#page=22",
+          "status": "verificacion-externa",
+          "text": "La carta de Arthur Balfour del 2 de noviembre de 1917 iba dirigida al británico lord Rothschild. Apoyaba el establecimiento de un hogar nacional para el pueblo judío en Palestina y explicitaba la protección de los derechos civiles y religiosos de las comunidades no judías existentes.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -274,7 +393,19 @@ window.IDEA_TELARANA_F57_REVIEW = {
       "source": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_2.html",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Cronología judicial del caso Dreyfus",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.courdecassation.fr/toutes-les-actualites/2026/07/12/journee-de-commemoration-nationale-de-la-reconnaissance-de",
+          "status": "verificacion-externa",
+          "text": "El tribunal militar condenó a Alfred Dreyfus en diciembre de 1894. Émile Zola publicó su carta abierta en enero de 1898 y la Corte de Casación anuló definitivamente la última condena en julio de 1906. La cronología distingue el inicio del caso, el debate público y la rehabilitación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f57-economia",
@@ -307,7 +438,41 @@ window.IDEA_TELARANA_F57_REVIEW = {
       "source": "https://www.un.org/unispal/history/",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Fecha del Acuerdo Sykes-Picot",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://unispal.un.org/pdfs/232358BACBEB7B55852571100078477C.pdf#page=1",
+          "status": "verificacion-externa",
+          "text": "El texto conservado del acuerdo anglo-francés Sykes-Picot se fecha el 16 de mayo de 1916, durante la Primera Guerra Mundial y antes de la Declaración Balfour de noviembre de 1917.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Plan de partición recomendado en 1947",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/record/210008?ln=es",
+          "status": "verificacion-externa",
+          "text": "El 29 de noviembre de 1947, la Asamblea General adoptó la Resolución 181 (II), que recomendaba el plan para un Estado árabe y otro judío con un régimen internacional para Jerusalén. La recomendación y la proclamación de independencia israelí de 1948 corresponden a actos distintos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f57-judios",
+          "title": "F57 · Retirada de asentamientos y tropas de Gaza en 2005",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/history/",
+          "status": "verificacion-externa",
+          "text": "Israel retiró a sus colonos y tropas de Gaza en 2005. La historia de Naciones Unidas documenta que conservó controles sobre fronteras, litoral y espacio aéreo. La retirada y el ejercicio efectivo de esos controles requieren fechas y descripciones distintas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     }
   ],
   "edges": [
