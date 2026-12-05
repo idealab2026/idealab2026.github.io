@@ -5,7 +5,7 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
     "title": "El Nuevo Orden Mundial que nos ocultan | Lorenzo Ramírez #68",
     "url": "https://www.youtube.com/watch?v=DRgeXx3rJl0",
     "publishedAt": "2025-03-19",
-    "reviewStage": "revision_documental_con_minutajes_y_contrastes_independientes_20261112",
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
     "transcriptAvailable": true,
     "sourceOrder": 21,
     "methodologicalNote": "Revisión incremental de subtítulos con minutajes automáticos, sin cotejo directo del audio. Separar declaraciones del programa, documentación histórica independiente, hipótesis y alegaciones. No deducir vínculos de poder de meras menciones. Se han añadido precisiones con fuentes oficiales sobre euro digital y Lagarde cuando procede.",
@@ -16,7 +16,131 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
     "transcriptTimestampedSegments": 3743,
     "transcriptLastTimestamp": "01:59:55",
     "timecodeAccuracy": "subtitle_segment_start_not_audio_verified",
-    "timecodedSource": "IDEA LAB institutional Drive / 01_TRANSCRIPCIONES_CON_MARCAS_DE_TIEMPO_SIN_COTEJO_AUDIO"
+    "timecodedSource": "IDEA LAB institutional Drive / 01_TRANSCRIPCIONES_CON_MARCAS_DE_TIEMPO_SIN_COTEJO_AUDIO",
+    "canonicalDriveReview": {
+      "sha256": "ea5660211b06e2b527e65adb9543bde12d099474329280e57e374c417e4a9baf",
+      "unit": "caption_segments",
+      "totalUnits": 3743,
+      "batches": [
+        {
+          "start": 0,
+          "end": 360,
+          "sha256": "3f0691c71dd82a76c4de1957ea7058e803af9af7b70d2492a192896c23234a76"
+        },
+        {
+          "start": 360,
+          "end": 720,
+          "sha256": "83d5afe9799d3631d13086e2a33ccf3a9b17de9f31bf7f8b797d085734b0acfd"
+        },
+        {
+          "start": 720,
+          "end": 1080,
+          "sha256": "65215be81ba691b5caa29f6f16baa7c6a8bc8f2a616da6e70caecb7dcd1fcee7"
+        },
+        {
+          "start": 1080,
+          "end": 1440,
+          "sha256": "bdfc4ffea77100f1e15c85634111af198a18e31e9696ba2f9203aa9de1756d3b"
+        },
+        {
+          "start": 1440,
+          "end": 1800,
+          "sha256": "75a7532ad09183aa295ef9414ee0fa5ab0ca1f43fc1dd8b8cfd5248279d92f50"
+        },
+        {
+          "start": 1800,
+          "end": 2160,
+          "sha256": "77dc41cde3e1ef68cef9cc4effca86e0896c754ed078115eeb186175a39bf440"
+        },
+        {
+          "start": 2160,
+          "end": 2520,
+          "sha256": "c9a597ee232a4cb50106865addce80fb9c6ae90fc7e9f0d063d8a3f9e4a57cd9"
+        },
+        {
+          "start": 2520,
+          "end": 2880,
+          "sha256": "8efea99e4adcd1156432f554efe933e21ab51b2541a84fd085726aa2dafe34e7"
+        },
+        {
+          "start": 2880,
+          "end": 3240,
+          "sha256": "4e483092ce8f3509ebe595f7fde33d0c104d9fbae0ecf859439465c564fc1321"
+        },
+        {
+          "start": 3240,
+          "end": 3600,
+          "sha256": "0172781e2b5496408e7c7335c6f1258d53a7ca004403877afbb2309a95d94d4d"
+        },
+        {
+          "start": 3600,
+          "end": 3743,
+          "sha256": "6580249ca5293fb650292b7703aedd100f2e2a445451c8cd0a580f6efe4df479"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "ea5660211b06e2b527e65adb9543bde12d099474329280e57e374c417e4a9baf",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 3743,
+      "reviewedRanges": [
+        [
+          0,
+          360
+        ],
+        [
+          360,
+          720
+        ],
+        [
+          720,
+          1080
+        ],
+        [
+          1080,
+          1440
+        ],
+        [
+          1440,
+          1800
+        ],
+        [
+          1800,
+          2160
+        ],
+        [
+          2160,
+          2520
+        ],
+        [
+          2520,
+          2880
+        ],
+        [
+          2880,
+          3240
+        ],
+        [
+          3240,
+          3600
+        ],
+        [
+          3600,
+          3743
+        ]
+      ],
+      "reviewedSegments": 3743,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 3743,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -30,7 +154,19 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
       "x": 5500,
       "y": 2250,
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f21-orden-mundial",
+          "title": "F21 · Votación del Bundestag sobre el freno de deuda",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.bundestag.de/dokumente/textarchiv/2025/kw11-de-sondersitzung-1056228",
+          "status": "verificacion-externa",
+          "text": "El 18 de marzo de 2025, el 20.º Bundestag aprobó la reforma de los artículos 109, 115 y 143h de la Ley Fundamental por 512 votos a favor y 206 en contra, antes de la constitución de la nueva Cámara. El texto preveía excepciones a la regla de deuda para determinados gastos y un fondo especial de 500.000 millones de euros. Pasaje de los subtítulos en 01:03:01. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f21-luismi",
@@ -229,6 +365,17 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
           "timeSec": 32,
           "status": "tesis_politica_atribuida",
           "text": "Al abrir el episodio, el entrevistado sostiene que la orientación general de Donald Trump sería una continuación de procesos iniciados bajo Joe Biden y Barack Obama. Es una tesis analítica del entrevistado, no un hecho documental que demuestre una coordinación."
+        },
+        {
+          "episodeId": "idealab-f21-orden-mundial",
+          "title": "F21 · Reserva estratégica de Bitcoin de Estados Unidos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/",
+          "status": "verificacion-externa",
+          "text": "La orden ejecutiva del 6 de marzo de 2025 ordenó establecer dos instrumentos distintos, una reserva estratégica de Bitcoin y una cartera de otros activos digitales. Prevé capitalizar inicialmente la reserva con Bitcoin del Gobierno procedente de decomisos definitivos. Pasaje de los subtítulos en 01:44:56. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -307,6 +454,17 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
           "timeSec": 2847,
           "status": "alegacion_no_verificada",
           "text": "En el programa se atribuyen a Ursula von der Leyen aspiraciones a la Secretaría General de la OTAN y se sugieren motivaciones personales para su política hacia Rusia. Se trata de alegaciones del entrevistado, no corroboradas aquí por documentos sobre candidaturas o decisiones."
+        },
+        {
+          "episodeId": "idealab-f21-orden-mundial",
+          "title": "F21 · Nombramiento de la Comisión Europea",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_17/oj",
+          "status": "verificacion-externa",
+          "text": "El artículo 17.7 del Tratado de la Unión Europea dispone que el Consejo adopta de común acuerdo con la presidencia electa la lista elaborada a partir de las propuestas de los Estados miembros. El Parlamento Europeo vota la aprobación del colegio y el Consejo Europeo lo nombra. Pasaje de los subtítulos en 00:46:13. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -840,6 +998,17 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
           "timeSec": 6659,
           "status": "afirmacion_contradiccion_documental",
           "text": "El entrevistado afirma que el euro digital permitiría imponer tipos de interés negativos y limitar el efectivo. Contraste posterior: en las preguntas frecuentes del BCE el diseño descrito contempla tenencias sin remuneración, no dinero programable; la Comisión Europea plantea que complemente, no sustituya, el efectivo. La tesis del programa no está demostrada por el diseño oficial."
+        },
+        {
+          "episodeId": "idealab-f21-orden-mundial",
+          "title": "F21 · Diseño propuesto del euro digital",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.ecb.europa.eu/euro/digital_euro/how-it-works/html/index.en.html",
+          "status": "verificacion-externa",
+          "text": "El BCE describe un medio de pago digital que coexistiría con el efectivo. Distingue los pagos condicionales elegidos por el usuario del dinero programable con restricciones de uso o duración, que excluye del diseño propuesto. Pasaje de los subtítulos en 01:51:04. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ],
       "x": 6120,
@@ -918,6 +1087,17 @@ window.IDEA_TELARANA_SOURCE21_EDITORIAL = {
           "timeSec": 1530,
           "status": "posicion_politica_atribuida",
           "text": "El programa plantea que Europa podría mantener relaciones comerciales con China aun perteneciendo a la OTAN. Es una posición de política económica del entrevistado, no la constatación de una decisión institucional de la alianza."
+        },
+        {
+          "episodeId": "idealab-f21-orden-mundial",
+          "title": "F21 · Adhesión de China a la OMC",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.wto.org/english/thewto_e/acc_e/a1_chine_e.htm",
+          "status": "verificacion-externa",
+          "text": "La conferencia ministerial de la OMC aprobó por consenso la adhesión de China el 10 de noviembre de 2001. China se convirtió formalmente en miembro el 11 de diciembre de 2001. Esas fechas distinguen la tramitación multilateral de las posiciones políticas anteriores. Pasaje de los subtítulos en 00:17:50. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ],
       "x": 6825,
