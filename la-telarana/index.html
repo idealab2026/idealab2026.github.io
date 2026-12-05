@@ -1570,7 +1570,7 @@ function relationStatusLabel(edge){
 var timelineHitos=[];
 function showTimelineForNode(panel,node){
  var matches=timelineHitos.filter(function(e){
-  return e.investigation&&e.investigation.status==="hecho_documentado"&&
+  return e.investigation&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
    Array.isArray(e.investigation.relatedTelarana)&&
    e.investigation.relatedTelarana.includes(node.id);
  }).sort(function(a,b){return Number(a.y)-Number(b.y)});
@@ -1583,7 +1583,7 @@ function showTimelineForNode(panel,node){
   link.target="_blank";link.rel="noopener noreferrer";
   var date=event.investigation.date||String(Math.floor(event.y));
   var timeTag=event.investigation.temporalRelationToSource==="posterior_al_episodio"?" · posterior a la entrevista":event.investigation.temporalRelationToSource==="fecha_de_la_fuente"?" · fecha de la fuente":"";
-  link.append(N("small",date+" · hecho contrastado"+timeTag));
+  link.append(N("small",date+(event.investigation.status==="hecho_documentado_por_prensa"?" · referido por prensa":" · hecho contrastado")+timeTag));
   link.append(N("strong",event.t));
   section.append(link);
  });
@@ -1596,8 +1596,8 @@ async function hydrateTimelineConnections(){
   if(!response.ok)return;
   var doc=await response.json();
   timelineHitos=Array.isArray(doc.items)?doc.items.filter(function(e){
-   return e&&/^study-(?:v\d+|vf\d+|f\d+)-[a-z0-9-]+$/.test(e.id||"")&&
-    e.investigation&&e.investigation.status==="hecho_documentado"&&
+   return e&&/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(e.id||"")&&
+    e.investigation&&(e.investigation.status==="hecho_documentado"||(e.investigation.status==="hecho_documentado_por_prensa"&&e.investigation.sourceOrder===6))&&
     Array.isArray(e.investigation.relatedTelarana);
   }):[];
   if(selection&&selection.kind==="node")inspect();
