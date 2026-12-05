@@ -5,12 +5,39 @@ window.IDEA_TELARANA_F35_REVIEW = {
     "sourceOrder": 35,
     "title": "F35 · Conflicto entre Estados Unidos e Irán",
     "url": "https://www.youtube.com/watch?v=aLZZsl74_VQ",
-    "reviewStage": "revision_documental_ampliada_subtitulos_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": true,
     "reviewComplete": false,
     "methodologicalNote": "Vídeo de 18:48 con subtítulos automáticos hasta 18:43; tiempos orientativos sin cotejo de audio. Se distinguen hechos fechados, perspectivas y resultados aún no comprobados.",
-    "automaticCaptions": true
+    "automaticCaptions": true,
+    "canonicalDriveReview": {
+      "sha256": "87080ecc61fa177bd04402382d566ac07451349e01abe3ed6091db31ab425a81",
+      "unit": "characters",
+      "totalUnits": 20732,
+      "batches": [
+        {
+          "start": 0,
+          "end": 5659,
+          "sha256": "0ee5e0945b7a34abd2c94a5891420ab3b63ea9e1ec8330bf9fa27aa03f0e8f0b"
+        },
+        {
+          "start": 5659,
+          "end": 11235,
+          "sha256": "18bfa6e6e503a323005142c33882a4ebbec1929abf9e7cdf40237a488036cf95"
+        },
+        {
+          "start": 11235,
+          "end": 16465,
+          "sha256": "fa1c2a964a38ec1eb4d32d76ee74b904ba2c396c6023671923abf2c7f33fc358"
+        },
+        {
+          "start": 16465,
+          "end": 20732,
+          "sha256": "0a86fffeda29fd0e8af559d4a8f4f0493ec3e7e785775ec5f8c96e7d4c746dbf"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -22,7 +49,30 @@ window.IDEA_TELARANA_F35_REVIEW = {
       "source": "https://www.youtube.com/watch?v=aLZZsl74_VQ",
       "topic3d": "global",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f35-iran-inicial",
+          "title": "F35 · Inicio de la secretaría general de Hasán Nasralá",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.refworld.org/reference/countryrep/irbc/1992/en/93711",
+          "status": "verificacion-externa",
+          "text": "Hasán Nasralá fue elegido secretario general de Hezbolá en 1992, tras Abás al Musaui. El episodio adelanta el comienzo de su liderazgo a la década de 1980.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f35-iran-inicial",
+          "title": "F35 · Anuncio del alto el fuego de junio de 2025",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/sg/en/content/highlight/2025-06-24.html",
+          "status": "verificacion-externa",
+          "text": "El 24 de junio de 2025, el secretario general de la ONU acogió el anuncio del presidente de Estados Unidos sobre un alto el fuego entre Israel e Irán y pidió a ambos países que lo respetaran.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f35-mosadeq",
@@ -85,7 +135,19 @@ window.IDEA_TELARANA_F35_REVIEW = {
       "source": "https://www.youtube.com/watch?v=aLZZsl74_VQ",
       "topic3d": "global",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f35-iran-inicial",
+          "title": "F35 · El contexto económico de las protestas de diciembre de 2025",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=30690",
+          "status": "verificacion-externa",
+          "text": "La relatora especial de la ONU situó el inicio de las protestas el 28 de diciembre de 2025 en el Gran Bazar de Teherán. Su comunicación menciona la depreciación de la moneda, la inflación y el deterioro del nivel de vida entre los factores iniciales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f35-jcpoa",
@@ -126,7 +188,19 @@ window.IDEA_TELARANA_F35_REVIEW = {
       "source": "https://www.iaea.org/sites/default/files/documents/gov-2015-53.pdf",
       "topic3d": "global",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f35-iran-inicial",
+          "title": "F35 · Alcance de la evaluación del OIEA en junio de 2025",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.iaea.org/sites/default/files/25/06/gov2025-38.pdf",
+          "status": "verificacion-externa",
+          "text": "En junio de 2025, la Junta de Gobernadores del OIEA declaró que Irán había incumplido obligaciones de salvaguardias y que seguían pendientes cuestiones de verificación. El organismo indicó que, mientras esas cuestiones siguieran abiertas, no podía garantizar que el programa fuera exclusivamente pacífico. La previsión del episodio sobre la proximidad de un arma corresponde al narrador.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f35-rehenes",
