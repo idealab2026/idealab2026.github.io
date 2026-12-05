@@ -5105,7 +5105,15 @@ window.IDEA_TELARANA_F72_REVIEW = {
       4289,
       4514,
       8204
-    ]
+    ],
+    "canonicalDriveReview": {
+      "sha256": "152f601086728e193ab1bab9215273abb43c69c9334d437de9ecffd271babfcd",
+      "unit": "characters",
+      "totalUnits": 217030,
+      "reviewedUnits": 217030,
+      "readingBatches": 18,
+      "lastRead": "2026-12-05"
+    }
   },
   "nodes": [
     {
@@ -5146,6 +5154,39 @@ window.IDEA_TELARANA_F72_REVIEW = {
           "source": "https://www.youtube.com/watch?v=z-0I92HGceY&t=4289s",
           "status": "alegacion_no_verificada",
           "text": "En ≈01:11:29 atribuye el diseño de Stuxnet a cinco países, incluida Holanda. La documentación técnica consultada acredita el malware y su finalidad aparente, pero no documenta esa lista de autores."
+        },
+        {
+          "episodeId": "idealab-f72-frattini",
+          "title": "F72 · Las relaciones entre Israel e Irán durante el sah",
+          "publishedAt": "2026-09-28",
+          "timeSec": null,
+          "source": "https://history.state.gov/historicaldocuments/frus1969-76v27/d131",
+          "status": "verificacion-externa",
+          "text": "Un informe estadounidense desclasificado de 1975 documenta que Washington describía entonces vínculos iraníes con Israel y cooperación civil en agua y agricultura. El informe refleja la evaluación estadounidense de la época y contextualiza el cambio de la relación tras la revolución iraní.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f72-frattini",
+          "title": "F72 · La transición siria de enero de 2025",
+          "publishedAt": "2026-09-28",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/record/4076069/files/S_PV.9857-EN.pdf#page=2",
+          "status": "verificacion-externa",
+          "text": "El enviado especial de Naciones Unidas informó al Consejo de Seguridad el 12 de febrero de 2025 de que Ahmed al‑Sharaa fue declarado presidente interino el 29 de enero. El acta del Consejo identifica una autoridad de transición surgida de una declaración de diversas facciones y permite precisar la caracterización informal de la entrevista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f72-frattini",
+          "title": "F72 · Control judicial previo del CNI",
+          "publishedAt": "2026-09-28",
+          "timeSec": null,
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-8627",
+          "status": "verificacion-externa",
+          "text": "La Ley Orgánica 2/2002 encomienda a un magistrado del Tribunal Supremo resolver sobre la autorización previa de medidas del CNI que afecten a la inviolabilidad del domicilio o al secreto de las comunicaciones. El precepto establece un marco general de control que se distingue de las afirmaciones de la entrevista sobre actuaciones concretas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -5169,6 +5210,17 @@ window.IDEA_TELARANA_F72_REVIEW = {
           "source": "https://www.youtube.com/watch?v=z-0I92HGceY&t=198s",
           "status": "mencion_en_transcripcion",
           "text": "Frattini repasa su trayectoria como corresponsal y su trabajo investigando operaciones de inteligencia israelíes."
+        },
+        {
+          "episodeId": "idealab-f72-frattini",
+          "title": "F72 · Protección jurídica de periodistas en conflictos",
+          "publishedAt": "2026-09-28",
+          "timeSec": null,
+          "source": "https://www.icrc.org/es/document/protocolo-i-adicional-convenios-ginebra-1949-proteccion-victimas-conflictos-armados-internacionales-1977",
+          "status": "verificacion-externa",
+          "text": "El artículo 79 del Protocolo adicional I a los Convenios de Ginebra considera civiles a los periodistas que cumplen misiones profesionales en zonas de conflicto armado, con las condiciones del artículo. La norma distingue ese estatuto del régimen de corresponsales acreditados ante fuerzas armadas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -5307,6 +5359,17 @@ window.IDEA_TELARANA_F72_REVIEW = {
           "source": "https://www.youtube.com/watch?v=z-0I92HGceY&t=4514s",
           "status": "mencion_en_transcripcion",
           "text": "El capítulo describe su captura en Argentina y posterior proceso en Israel, operación ya presente en investigaciones históricas anteriores; no crear un segundo Eichmann."
+        },
+        {
+          "episodeId": "idealab-f72-frattini",
+          "title": "F72 · Reclamación argentina ante el Consejo de Seguridad",
+          "publishedAt": "2026-09-28",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/record/280594?ln=en",
+          "status": "verificacion-externa",
+          "text": "El 23 de junio de 1960 el Consejo de Seguridad adoptó la resolución 138 tras la denuncia de Argentina por el traslado de Adolf Eichmann a Israel. La resolución pidió una reparación apropiada y preservó la dimensión diplomática de un caso también tratado judicialmente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
