@@ -28,6 +28,7 @@ const wf=read(".github/workflows/pages.yml");
 const videos=["rLGs5AXE5iQ","WPW8yHSduFA","z-0I92HGceY","KxrKZU9T_6I","82W2taMMsTo"];
 const expectedNodes=[105,28,30,130,28],expectedEdges=[181,36,38,191,35],
       expectedMarkers=[777,1006,1483,840,1019];
+const expectedDocumentaryNotes=[12,9,5,5,5];
 assert(reg.total===74&&reg.counts.uniqueSources===71&&reg.counts.inReview===reg.inReview.length,
   "El inventario 74/71 está desincronizado");
 assert(!source.includes("docs.google.com/document/d/"),
@@ -40,7 +41,7 @@ assert(graph3d.includes('["iglesia","Iglesia y Vaticano"'),
   "No se ha creado el sector eclesial del orbe");
 assert(html.includes('<option value="iglesia">Iglesia y Vaticano</option>'),
   "La nueva categoría no está disponible para seleccionar");
-let totalNotes=0,totalExternal=0;
+let totalInterviewNotes=0,totalDocumentaryNotes=0,totalExternal=0;
 for(let i=0;i<videos.length;i++){
  const n=i+70,mod=ctx.window["IDEA_TELARANA_F"+n+"_REVIEW"];
  assert(mod,"No existe el módulo F"+n);
@@ -76,16 +77,24 @@ for(let i=0;i<videos.length;i++){
    "Se ha tratado una primera lectura como revisión exhaustiva F"+n);
  assert(mod.nodes.some(x=>x.name==="Eric Frattini"),"F"+n+" carece de ficha del entrevistado");
  const notes=mod.nodes.flatMap(x=>x.podcastNotes||[]);
- assert(notes.length>=6&&notes.every(x=>Number.isInteger(x.timeSec)&&x.timeSec>=0&&x.source.includes("youtube.com/watch?v=")&&x.status),
+ const interviewNotes=notes.filter(x=>x.status!=="verificacion-externa");
+ const documentaryNotes=notes.filter(x=>x.status==="verificacion-externa");
+ assert(interviewNotes.length>=6&&interviewNotes.every(x=>Number.isInteger(x.timeSec)&&x.timeSec>=0&&x.source.includes("youtube.com/watch?v=")&&x.status),
    "F"+n+": faltan notas con tiempos y estado probatorio");
+ assert(documentaryNotes.length===expectedDocumentaryNotes[i]&&documentaryNotes.every(x=>
+   x.timeSec===null&&x.minuteVerified===false&&x.audioVerified===false&&
+   x.source.startsWith("https://")&&!/youtu(?:be\.com|\.be)/.test(x.source)),
+   "F"+n+": recuento o procedencia de los contrastes documentales sin minutaje incorrectos");
  assert(documented.every(x=>x.confidence==="documentado"&&x.source.startsWith("https://")&&!x.source.includes("youtube.com")),
    "F"+n+": se ha elevado un testimonio a vínculo contrastado");
  const remaining=mod.edges.filter(x=>x.claimStatus!=="hecho_verificado_independiente"&&x.claimStatus!=="hecho_documentado_por_portavoz_citado");
  assert(remaining.every(x=>x.confidence==="hipotesis"),
    "F"+n+": mención en entrevista codificada como relación probada");
- totalNotes+=notes.length;totalExternal+=documented.length;
+ totalInterviewNotes+=interviewNotes.length;
+ totalDocumentaryNotes+=documentaryNotes.length;
+ totalExternal+=documented.length;
 }
-assert(totalNotes===90&&totalExternal===372,
+assert(totalInterviewNotes===90&&totalExternal===372,
   "No cuadran las notas ni los vínculos independientes de F70–F74");
 const history70=feed.items.find(x=>x.id==="study-f70-benedicto-gabriele-indulto-2012"),
       history72=feed.items.find(x=>x.id==="study-f72-presentacion-archivo-nuclear-iran-2018");
@@ -934,4 +943,4 @@ assert(feed.items.length>=126&&reg.timeline.committedVerifiedEvents===feed.items
   "Descuadre de hitos con la Línea de la Historia");
 assert(reg.sourceCatalog.entries.find(x=>x.order===34)?.videoId==="j_5Tj0kIj2c",
   "La fuente anterior de Frattini F34 no debe duplicarse");
-console.log("OK: 5 Docs manuales recibidos; "+totalNotes+" notas con anclas textuales, "+totalExternal+" relaciones externas y cronología sincronizada; Iglesia y Vaticano en 3D");
+console.log("Inventario F70–F74: "+totalInterviewNotes+" notas de entrevista, "+totalDocumentaryNotes+" contrastes documentales sin minutaje y "+totalExternal+" relaciones externas.");
