@@ -10,8 +10,96 @@ window.IDEA_TELARANA_F19_REVIEW = {
     "transcriptStoredPrivately": true,
     "transcriptAudioMatched": false,
     "verifiedMinuteReferences": 0,
-    "reviewStage": "primera_lectura_tematica_fuente_no_completada",
-    "methodologicalNote": "Las atribuciones financieras, políticas y de operaciones encubiertas no se consideran acreditadas por mera mención."
+    "reviewStage": "texto_completo_audio_y_revision_editorial_pendientes",
+    "methodologicalNote": "Las atribuciones financieras, políticas y de operaciones encubiertas no se consideran acreditadas por mera mención.",
+    "canonicalDriveReview": {
+      "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+      "unit": "caption_segments",
+      "totalUnits": 2590,
+      "batches": [
+        {
+          "start": 0,
+          "end": 400,
+          "sha256": "e3693eadbfe116a625971beda2acb3328a640c265b0f483913fd9c236fd7e8a8"
+        },
+        {
+          "start": 400,
+          "end": 800,
+          "sha256": "a3a143bb1882a6b09f02b04ec54ab1afefb3ff0fa80a65f9c1f970fe0c21c8c1"
+        },
+        {
+          "start": 800,
+          "end": 1200,
+          "sha256": "aa5e092ea721673fd79f140e7eebc9a78fc165c26e33ce10275da48b7fc50edb"
+        },
+        {
+          "start": 1200,
+          "end": 1600,
+          "sha256": "9271a66f6ee1e6725e33aa1ed12e81ad0f432c12d9d541536736bd995e2136b8"
+        },
+        {
+          "start": 1600,
+          "end": 2000,
+          "sha256": "4b849b35fe464a37deae44047a5ed82f51515a00559ead7275405c1a16a12921"
+        },
+        {
+          "start": 2000,
+          "end": 2400,
+          "sha256": "9553541bfaf09120367ab99d7097cced53456d8b299af06a39decaf1c2ffe223"
+        },
+        {
+          "start": 2400,
+          "end": 2590,
+          "sha256": "48933f47690ae59acaccd98a68f6cadd3fb34eb217d31fa9f41399cbc7e34455"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 2590,
+      "reviewedRanges": [
+        [
+          0,
+          400
+        ],
+        [
+          400,
+          800
+        ],
+        [
+          800,
+          1200
+        ],
+        [
+          1200,
+          1600
+        ],
+        [
+          1600,
+          2000
+        ],
+        [
+          2000,
+          2400
+        ],
+        [
+          2400,
+          2590
+        ]
+      ],
+      "reviewedSegments": 2590,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 2590,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -25,7 +113,41 @@ window.IDEA_TELARANA_F19_REVIEW = {
       "photo": "",
       "x": 8000,
       "y": 2700,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Mandato del programa de crédito corporativo en 2020",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.newyorkfed.org/markets/secondary-market-corporate-credit-facility",
+          "status": "verificacion-externa",
+          "text": "La mesa alude a bancos y gestoras en los programas implantados durante la pandemia. Para el programa de compras de deuda corporativa en el mercado secundario, la Reserva Federal de Nueva York documenta la contratación de BlackRock Financial Markets Advisory el 24 de marzo de 2020 como gestor de inversiones. Pasaje de los subtítulos en 00:18:34. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Cierre de las últimas centrales nucleares en Alemania",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.bundesregierung.de/breg-de/schwerpunkte/bezahlbare-und-saubere-energie-1581908",
+          "status": "verificacion-externa",
+          "text": "La mesa atribuye a Merkel el cierre nuclear alemán. El Gobierno Federal sitúa en 2011 la aprobación legal de la aceleración del abandono nuclear, y el 15 de abril de 2023 como fecha de cierre de las últimas centrales. Pasaje de los subtítulos en 00:51:40. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Infraestructura española de regasificación",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.enagas.es/content/dam/enagas/es/ficheros/sala-de-comunicacion/publicaciones/informe-sistema-gasista/informe-sistema-gasista-2024.pdf#page=27",
+          "status": "verificacion-externa",
+          "text": "Los participantes discuten la posición de España en el mercado europeo del gas. El informe de 2024 de Enagás registra siete plantas españolas. La proporción de las instalaciones europeas y el potencial exportador requieren comparar métricas y capacidades concretas. Pasaje de los subtítulos en 01:00:42. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f19-lorenzo",
@@ -114,6 +236,28 @@ window.IDEA_TELARANA_F19_REVIEW = {
           "source": "https://www.youtube.com/watch?v=TS5c9NXubIs",
           "status": "resumen-editorial",
           "text": "Mención localizada aproximadamente en 0% del texto automático, sin minuto ni hablante validado. Se debate su entrada en la OMC y peso comercial; fecha entrada verificable independientemente."
+        },
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Continuidad y cambios en aranceles estadounidenses",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/may/us-trade-representative-katherine-tai-take-further-action-china-tariffs-after-releasing-statutory",
+          "status": "verificacion-externa",
+          "text": "La mesa presenta las políticas comerciales hacia China como equivalentes entre administraciones. La Oficina del Representante Comercial documenta una revisión y aumentos sectoriales en 2024, incluidos componentes de baterías. La continuidad del marco de la sección 301 coexistió con esos cambios. Pasaje de los subtítulos en 01:04:27. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Derechos compensatorios sobre vehículos eléctricos",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/eli/2024/2754/oj",
+          "status": "verificacion-externa",
+          "text": "La mesa analiza si los derechos europeos podrían alterar la competencia. El Reglamento de Ejecución 2024/2754 impuso derechos compensatorios definitivos en octubre de 2024 a determinadas importaciones de vehículos eléctricos de batería originarios de China. Su efecto futuro se mantiene como previsión de la mesa. Pasaje de los subtítulos en 01:19:26. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ],
       "x": 9205,
@@ -137,6 +281,17 @@ window.IDEA_TELARANA_F19_REVIEW = {
           "source": "https://www.youtube.com/watch?v=TS5c9NXubIs",
           "status": "resumen-editorial",
           "text": "Mención localizada aproximadamente en 0% del texto automático, sin minuto ni hablante validado. China ingresó en la OMC el 11 de diciembre de 2001 según la entidad; 'cambió más el mundo que el 11-S' es opinión."
+        },
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Ingreso de China en la OMC",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.wto.org/English/thewto_e/acc_e/a1_chine_e.htm",
+          "status": "verificacion-externa",
+          "text": "La mesa sitúa la entrada de China en la OMC el 11 de diciembre de 2001. La organización confirma la fecha de admisión como su 143.º miembro. Las atribuciones sobre el papel de empresas y las consecuencias políticas se mantienen como interpretaciones de la mesa. Pasaje de los subtítulos en 00:12:33. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ],
       "x": 9440,
@@ -160,6 +315,17 @@ window.IDEA_TELARANA_F19_REVIEW = {
           "source": "https://www.youtube.com/watch?v=TS5c9NXubIs",
           "status": "resumen-editorial",
           "text": "Mención localizada aproximadamente en 1% del texto automático, sin minuto ni hablante validado. Políticas y consecuencias debatidas; deben contrastarse con medidas concretas."
+        },
+        {
+          "episodeId": "idealab-f19-source",
+          "title": "F19 · Resultado electoral de 2024",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.archives.gov/electoral-college/2024",
+          "status": "verificacion-externa",
+          "text": "Al comentar el regreso de Donald Trump y la candidatura de Kamala Harris, los participantes exponen tesis sobre el comportamiento de los votantes. El resultado oficial fue de 312 votos electorales para Trump y 226 para Harris. Pasaje de los subtítulos en 00:36:07. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ],
       "x": 9675,
