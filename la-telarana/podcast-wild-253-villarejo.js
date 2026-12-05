@@ -16,8 +16,8 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
     "transcriptLanguage": "es",
     "transcriptVerifiedAgainstAudio": false,
     "timestampSource": "transcripción automática HappyScribe; las marcas corresponden a fragmentos aproximados",
-    "reviewStage": "revision_parcial_con_subtitulos_y_atribuciones_minutadas",
-    "claimLimits": "F06 tiene TXT original con 6.975 segmentos cronometrados en Drive y un antiguo Google Doc sin minutajes por segmento. Las marcas son automáticas y no están cotejadas contra audio. Las hipótesis de Villarejo, especialmente acerca del 11-M y servicios de inteligencia, se registran como acusaciones extraordinarias NO verificadas; no hay conexiones operativas entre presuntos autores sin prueba primaria independiente.",
+    "reviewStage": "transcripcion_leida_completa_audio_y_revision_editorial_pendientes",
+    "claimLimits": "F06 tiene TXT original con 6.975 segmentos cronometrados en Drive y un antiguo Google Doc sin minutajes por segmento. Las marcas son automáticas y no están cotejadas contra audio. Las hipótesis de Villarejo, especialmente acerca del 11-M y servicios de inteligencia, se registran como acusaciones extraordinarias NO verificadas; no hay conexiones operativas entre presuntos autores sin prueba primaria independiente. Se han leído los 6975 segmentos (100 % textual); no equivale a cotejo del audio, revisión editorial integral ni prueba de las acusaciones.",
     "transcriptIndexDocUrl": null,
     "fullTranscriptVerifiedDriveReadback": true,
     "fullTranscriptSource": "Archivo aportado por el usuario en conversación: Texto pegado(2).txt",
@@ -529,13 +529,113 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 3448,
           "method": "lectura directa de 400 segmentos del TXT original y conciliación con anotaciones previas",
           "findings": "Sindicato y organización policial; etapa empresarial y opinión del entrevistado sobre los GAL; propuesta alegada, hipótesis sobre Carrero y referencias a Al Kassar. Conservar atribuciones, condenas documentadas y límites separados; no se acreditan relatos personales ni causalidad."
+        },
+        {
+          "start": 1305,
+          "end": 1905,
+          "sha256": "b53f1c6026f5d90ce357e3c3fa2cb7c6a01240935738b61d9ef744db0824a655",
+          "readAt": "2026-12-05",
+          "startSec": 3449,
+          "endSec": 5020,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Hipótesis sobre Carrero y servicios de inteligencia, archivos y relatos internacionales; las referencias existentes no prueban la causalidad alegada. Se distingue un estereotipo antisemita de una afirmación documentada."
+        },
+        {
+          "start": 1905,
+          "end": 2505,
+          "sha256": "4ff1f790c7069c47d2a4e397a4fca44ba6d4359cfd24233472da6d83d0e846ca",
+          "readAt": "2026-12-05",
+          "startSec": 5017,
+          "endSec": 6630,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Captación y fiscalización de inteligencia, Kitchen y relatos económicos: atribuciones y límites, sin acreditar operaciones por el solo testimonio."
+        },
+        {
+          "start": 2505,
+          "end": 3105,
+          "sha256": "abe7b2574f8ff667b8d3cc6b775650219ed205362a8188d24fd1636df009bd6f",
+          "readAt": "2026-12-05",
+          "startSec": 6627,
+          "endSec": 8224,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Relatos políticos y judiciales, Pequeño Nicolás, Cataluña y banca: se mantienen discrepancias cronológicas y límites de las fuentes, sin convertir acusaciones en vínculos probados."
+        },
+        {
+          "start": 3105,
+          "end": 3614,
+          "sha256": "006792acc87d97db6b9c183308bd045ff036c5b736c7b97937fd10a12a2e176a",
+          "readAt": "2026-12-05",
+          "startSec": 8220,
+          "endSec": 9565,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Suiza, Rosell, fútbol y Método 3: diferenciar archivo, absolución y acusación; no acreditar titulares reales ni conexiones financieras mediante declaraciones no corroboradas."
+        },
+        {
+          "start": 3614,
+          "end": 4214,
+          "sha256": "d2b0ee86e229a762907e19deeaf846a441478d2b877defc95d22b890751455f9",
+          "readAt": "2026-12-05",
+          "startSec": 9562,
+          "endSec": 11099,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Alegaciones personales y versiones sobre Pinto: no divulgar datos íntimos, distinguir defensa y acusaciones de las resoluciones judiciales y sus causas específicas."
+        },
+        {
+          "start": 4214,
+          "end": 4814,
+          "sha256": "f06a5a8cb5ac5cb8f29a4a6e6b6cbbf34043c62bbe63c8a71e17191d8fd3e6a1",
+          "readAt": "2026-12-05",
+          "startSec": 11097,
+          "endSec": 12633,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Relatos sobre Windsor y el 11-M: una hipótesis sobre el origen del incendio y acusaciones extraordinarias sobre servicios extranjeros no quedan probadas por el testimonio."
+        },
+        {
+          "start": 4814,
+          "end": 5414,
+          "sha256": "2a6213709e9bfbfafe246c5242645e91ca699f041f405268f23b21c2c62eb891",
+          "readAt": "2026-12-05",
+          "startSec": 12632,
+          "endSec": 14200,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "11-M, tarjeta de memoria, acusaciones políticas, atentados de 2017 y detención: preservar atribución y no dar por acreditadas hipótesis de autoría o financiación."
+        },
+        {
+          "start": 5414,
+          "end": 6014,
+          "sha256": "27fd55377469a4d58efaddb0209182445941207bc145a377148674afea20a56f",
+          "readAt": "2026-12-05",
+          "startSec": 14199,
+          "endSec": 15712,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Versión del entrevistado sobre causas, detención y prisión; no se han corroborado todos los episodios ni se incorporan datos personales sensibles de terceros."
+        },
+        {
+          "start": 6014,
+          "end": 6614,
+          "sha256": "cb7e289ab26acee509b7146fd8a6549382fe84791b3b5add986608c2934254fb",
+          "readAt": "2026-12-05",
+          "startSec": 15710,
+          "endSec": 17258,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Privacidad, procedimientos, seguridad personal y opiniones políticas: separar afirmaciones personales de hechos probados y no añadir diagnósticos ni relaciones especulativas."
+        },
+        {
+          "start": 6614,
+          "end": 6975,
+          "sha256": "64536bf2e314496351947da9d025d84f1af203f003bcf6fe71f6fd8a65cd110b",
+          "readAt": "2026-12-05",
+          "startSec": 17256,
+          "endSec": 18205,
+          "method": "lectura directa de los segmentos del TXT original y conciliación editorial",
+          "findings": "Grabaciones, versiones sobre su custodia, opiniones políticas, llamamiento final y créditos: mantener atribución y preservar como pendientes el audio y el control editorial integral."
         }
       ],
       "legacy": {
         "temporalPercent": 52.515930564711056,
         "nextStartSec": 9564,
         "segmentsWithinLegacyIntervals": 3614,
-        "remainingReconciliationSegments": 2309,
+        "remainingReconciliationSegments": 0,
         "notCertifiedAsCanonical": true
       }
     },
@@ -557,18 +657,58 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         [
           905,
           1305
+        ],
+        [
+          1305,
+          1905
+        ],
+        [
+          1905,
+          2505
+        ],
+        [
+          2505,
+          3105
+        ],
+        [
+          3105,
+          3614
+        ],
+        [
+          3614,
+          4214
+        ],
+        [
+          4214,
+          4814
+        ],
+        [
+          4814,
+          5414
+        ],
+        [
+          5414,
+          6014
+        ],
+        [
+          6014,
+          6614
+        ],
+        [
+          6614,
+          6975
         ]
       ],
-      "reviewedSegments": 1305,
-      "textCoverage": 18.71,
+      "reviewedSegments": 6975,
+      "textCoverage": 100,
       "lastReviewed": "2026-12-05",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 1305,
+      "nextSegment": 6975,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
       "legacyTemporalPercent": 52.515930564711056,
-      "unresolved": "Reconciliar segmentos 1305–3613 previamente analizados mediante referencia externa; contrastar expedientes individuales, propuestas alegadas y relatos autobiográficos; cotejo audiovisual y editorial integral pendientes."
+      "unresolved": "Texto completo leído; cotejo audiovisual y editorial integral pendientes. Contrastación independiente de acusaciones, expedientes y relatos autobiográficos aún incompleta."
     }
   },
   "nodes": [
@@ -1275,6 +1415,123 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=3116s",
           "text": "Defiende a Al Kassar y atribuye motivaciones políticas a su extradición. Estas motivaciones y la relación personal que describe no se han corroborado. La autorización de extradición y el veredicto documentados no prueban su versión de los hechos."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 3668,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=3668s",
+          "text": "El entrevistado formula una generalización sobre identidad judía y poder que constituye un estereotipo antisemita, no una prueba sobre personas, instituciones o actuaciones concretas."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 9800,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=9800s",
+          "text": "En este tramo aparecen alegaciones sobre una persona y cuestiones de carácter íntimo. Se omiten los detalles sensibles; la transcripción no acredita los hechos ni sustituye expedientes o pruebas independientes."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 10480,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=10480s",
+          "text": "En relación con el caso Pinto, Villarejo ofrece su versión y rechaza acusaciones. Sus declaraciones no determinan lo sucedido ni sustituyen las resoluciones; las causas distintas deben examinarse por separado."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 11450,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=11450s",
+          "text": "Sobre el incendio del Windsor, el entrevistado propone una explicación de su origen. La versión requiere contraste con la investigación y no debe presentarse como una causa judicialmente establecida."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 11950,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=11950s",
+          "text": "Formula acusaciones sobre servicios extranjeros y el 11-M. Son afirmaciones extraordinarias no verificadas en esta revisión; no se crean vínculos operativos ni se atribuye autoría por el testimonio."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 12870,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=12870s",
+          "text": "Sobre la tarjeta de memoria y controversias políticas, expone una interpretación propia y diversas acusaciones. No se han corroborado aquí la autoría ni todas las motivaciones y relaciones que sostiene."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 13375,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=13375s",
+          "text": "Comenta los atentados de 2017 y plantea hipótesis acerca de actuaciones de inteligencia. Su relato no acredita conocimiento previo ni implicación de personas o instituciones."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 14620,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=14620s",
+          "text": "Expone su propia posición procesal sobre una sentencia que en la fecha de la entrevista no era firme. La evolución posterior requiere consultar las resoluciones correspondientes; no debe tomarse ese momento como situación actual."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 15120,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=15120s",
+          "text": "Relata experiencias personales en prisión y formula juicios sobre otras personas. Se conserva la atribución y se omiten datos íntimos que no son necesarios para comprender la fuente."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "timeSec": 17580,
+          "status": "testimonio_no_verificado",
+          "source": "https://www.youtube.com/watch?v=fxvXXVrkRb4&t=17580s",
+          "text": "Al hablar de grabaciones y su custodia ofrece una explicación propia. La existencia de una grabación no prueba automáticamente su autoría, integridad, contexto ni todas las conclusiones sugeridas."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste de prensa",
+          "publishedAt": "2024-01-04",
+          "timeSec": 10480,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.rtve.es/noticias/20260205/villarejo-lopez-madrid-doctora-elisa-pinto/16925022.shtml",
+          "text": "RTVE informó el 05/02/2026 de absoluciones por cohecho en una pieza y de otro procedimiento distinto por acoso, amenazas y lesiones. Son causas diferentes; no se ha verificado aquí una resolución posterior de la segunda."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste de prensa",
+          "publishedAt": "2024-01-04",
+          "timeSec": 11450,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://elpais.com/politica/2015/02/10/actualidad/1423592429_170836.html",
+          "text": "La información de El País de 2015 indica que la justicia no halló la causa del incendio del Windsor. No confirma la explicación concreta que propone el entrevistado."
+        },
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · auditoría canónica Drive · contraste de prensa",
+          "publishedAt": "2024-01-04",
+          "timeSec": 14620,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://efe.com/espana/2025-09-17/villarejo-excomisario-rebaja-pena-carcel/",
+          "text": "EFE informó el 17/09/2025 de una reducción de 19 a 13 años en una sentencia del caso Tándem, posterior a la entrevista. No se ha revisado aquí la resolución íntegra ni una evolución posterior."
         }
       ],
       "topic3d": "politica",
