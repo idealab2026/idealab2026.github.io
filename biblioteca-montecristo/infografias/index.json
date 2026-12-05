@@ -160,7 +160,12 @@
         "rwnG_ITlvtc": "./infografias/psicologia-dinero/rwnG_ITlvtc.png",
         "rix-sH2byxE": "./infografias/psicologia-dinero/rix-sH2byxE.png"
       },
-      "book": "./infografias/psicologia-dinero/libro.png"
+      "book": "./infografias/psicologia-dinero/libro.png",
+      "revisions": {
+        "libro": "./infografias/psicologia-dinero/libro-298b1c13b833.png",
+        "sKdoht5PT1M": "./infografias/psicologia-dinero/sKdoht5PT1M-c6f585329c5b.png",
+        "8ubSGj-se0I": "./infografias/psicologia-dinero/8ubSGj-se0I-e3e3930c650a.png"
+      }
     },
     "sapiens": {
       "chapters": {
