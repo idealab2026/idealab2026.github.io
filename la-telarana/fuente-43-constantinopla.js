@@ -5,11 +5,28 @@ window.IDEA_TELARANA_F43_REVIEW = {
     "sourceOrder": 43,
     "title": "F43 · La caída de Constantinopla",
     "url": "https://www.youtube.com/watch?v=oyeaQtn_svI",
-    "reviewStage": "primera_revision_documental_parcial_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Transcripción automática breve sin minutajes, integridad ni audio verificados. Se separan datos contrastados, estimaciones militares y detalles narrativos o psicológicos inciertos."
+    "methodologicalNote": "Transcripción automática breve sin minutajes, integridad ni audio verificados. Se separan datos contrastados, estimaciones militares y detalles narrativos o psicológicos inciertos.",
+    "canonicalDriveReview": {
+      "sha256": "85f71069257225fe5dd2f607b5556a2af46a3c60cbdc86ace910e201146c8d45",
+      "unit": "characters",
+      "totalUnits": 13502,
+      "batches": [
+        {
+          "start": 0,
+          "end": 6900,
+          "sha256": "d907627956af155d4375a07cd71be1dcc9919b131e86bee8dee7164a7df090ff"
+        },
+        {
+          "start": 6900,
+          "end": 13502,
+          "sha256": "f2030d686ec369ff4b41e82c4c57ed4a829be989989de9fd605ab47ca94f6318"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -92,7 +109,19 @@ window.IDEA_TELARANA_F43_REVIEW = {
       "source": "https://www.metmuseum.org/pt/essays/byzantium-ca-330-1453",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f43-constantinopla",
+          "title": "F43 · Restauración de Constantinopla en 1261",
+          "publishedAt": "2004-10-01",
+          "timeSec": null,
+          "source": "https://www.metmuseum.org/fr/essays/constantinople-after-1261",
+          "status": "verificacion-externa",
+          "text": "La cronología del Metropolitan Museum confirma que Constantinopla volvió al poder bizantino en 1261, durante el reinado de Miguel VIII Paleólogo. Este restablecimiento separa el dominio latino inaugurado en 1204 de la conquista otomana de 1453.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f41-bizancio",
@@ -142,6 +171,17 @@ window.IDEA_TELARANA_F43_REVIEW = {
           "timeSec": null,
           "status": "relato_de_la_fuente_sin_audio",
           "text": "El texto sitúa la conquista el 29 de mayo de 1453 y describe un asedio. Cambridge confirma la fecha independientemente del vídeo; el texto y el audio no se han cotejado."
+        },
+        {
+          "episodeId": "idealab-f43-constantinopla",
+          "title": "F43 · Estimaciones de defensores en 1453",
+          "publishedAt": "2016-08",
+          "timeSec": null,
+          "source": "https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-george-sphrantzes/",
+          "status": "verificacion-externa",
+          "text": "El relato menciona estimaciones incompatibles y prefiere 17.000 defensores. La crónica de Jorge Frantzés da un recuento menor con categorías propias. La discrepancia impide tratar los 17.000 como un censo consensuado.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -174,7 +214,19 @@ window.IDEA_TELARANA_F43_REVIEW = {
       "source": "https://www.metmuseum.org/pt/essays/byzantium-ca-330-1453",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f43-constantinopla",
+          "title": "F43 · La Santa Sofía de época justinianea",
+          "publishedAt": "2004-10-01",
+          "timeSec": null,
+          "source": "https://whc.unesco.org/en/list/356",
+          "status": "verificacion-externa",
+          "text": "Santa Sofía aparece en la apertura del episodio. La UNESCO fecha la construcción justinianea del monumento entre 532 y 537 y atribuye su diseño a Antemio de Tralles e Isidoro de Mileto.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f43-cuerno-oro",
