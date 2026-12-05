@@ -5922,12 +5922,112 @@
       "sourceTimelineVerifiedEventsCommitted": 6,
       "sourcePrimaryModule": "la-telarana/fuente-30-revision-inicial.js",
       "editorialDossierUrl": null,
-      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 265704 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.",
+      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 265704 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.\n05/12/2026. Texto de Drive completo, 4462/4462 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados. Se conserva el análisis anterior.",
       "previousEditorialNotesWithoutTimestamp": "Fuente publicada el 17/02/2022, 7 días antes de invasión a gran escala. Sin transcripción en Drive ni audio cotejado. 11 relaciones históricas documentadas (4 clasificadas como posteriores a la entrevista), 7 referencias editoriales de la sinopsis. 6 hitos de Línea de la Historia con etiqueta de temporalidad relativa. No atribuir predicciones ni afirmaciones literales.",
       "timecodedTranscriptStoredInDrive": true,
       "timecodedTranscriptCharactersReadBack": 265704,
       "timecodedTranscriptReadbackVerified": true,
-      "timecodedNotesStarted": 4
+      "timecodedNotesStarted": 4,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "55b97c3e89232c5eabe2d435a3b0b6b668d237c182f694c06935d0ec06f74240",
+        "unit": "caption_segments",
+        "totalUnits": 4462,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 820,
+            "sha256": "f5aba56dcaa23edddcc3c55d5f4ab8852449e65c97e5ec6b1f0178c37cac2e4d",
+            "readAt": "2026-12-05",
+            "startSec": 0,
+            "endSec": 1859,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Presentación del episodio, contexto tras la disolución de la URSS, incorporación de miembros a la OTAN, Maidan, Crimea, Donbás, Minsk y comercio del gas. Se reutilizan las verificaciones publicadas sobre Minsk. Los nuevos contrastes precisan la frontera OTAN–URSS, el estatus del referéndum de Crimea, las categorías del recuento de fallecidos anterior a la invasión a gran escala y la unidad del compromiso de vacunación."
+          },
+          {
+            "start": 820,
+            "end": 1640,
+            "sha256": "5bf1de76539f2bf49f459ba375053e7c8fee24fca230b392e921690c8e55ce84",
+            "readAt": "2026-12-05",
+            "startSec": 1857,
+            "endSec": 3608,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Pronósticos formulados antes de la invasión a gran escala, alternativas imaginadas por el invitado, OTSC, China y Taiwán, reglas de ingreso en la OTAN, asociación con la UE y lecturas diplomáticas sobre Putin. Se conserva el hito posterior del 24/02/2022. El artículo 10 y la fecha de entrada en vigor del acuerdo de asociación precisan el contexto institucional."
+          },
+          {
+            "start": 1640,
+            "end": 2460,
+            "sha256": "95356066f43d7a6154a209a8713d6477affe9fec6e29cb6be24e4ed10d7216ad",
+            "readAt": "2026-12-05",
+            "startSec": 3606,
+            "endSec": 5346,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Se retoma el pasaje Soros–Maidán con las referencias ya publicadas, sin elevar la valoración sobre influencia a un hecho. Continúan apreciaciones sobre Putin, sanciones, sistemas de pagos, gasto militar, política estadounidense, dependencia energética y el primer proceso de impeachment de Trump. Se incorporan alcance y fechas verificables donde hay expedientes públicos."
+          },
+          {
+            "start": 2460,
+            "end": 3280,
+            "sha256": "7b0d51f5203416f5069dd6c58ca666f6aa023b5d1b488e33b0e9b3caa6b34f4a",
+            "readAt": "2026-12-05",
+            "startSec": 5343,
+            "endSec": 7066,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Pasajes sobre calidad democrática, el modelo político y económico chino, infraestructura exterior, tecnología, patentes y rivalidad entre potencias. Se verifican el cambio constitucional de Barbados y el alcance de la estadística PCT. Las proyecciones sobre confrontaciones y las analogías históricas corresponden a la opinión del invitado."
+          },
+          {
+            "start": 3280,
+            "end": 4462,
+            "sha256": "c8353339600fcdca3eff5db6fa94f6dd4589b4e74727c796daff674bb3f8eda4",
+            "readAt": "2026-12-05",
+            "startSec": 7064,
+            "endSec": 9601,
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+            "findings": "Tramo final sobre rivalidad entre potencias, financiadores y redes de influencia, Maquiavelo y publicaciones del invitado, privacidad, relaciones hispano-marroquíes y anécdotas de cierre. Se conserva el contraste previo sobre Open Society y se evita inferir autoridad conjunta a partir de pertenencias y fortunas. Las nuevas referencias documentan dos actuaciones concretas del Parlamento Europeo."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "55b97c3e89232c5eabe2d435a3b0b6b668d237c182f694c06935d0ec06f74240",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 4462,
+        "reviewedRanges": [
+          [
+            0,
+            820
+          ],
+          [
+            820,
+            1640
+          ],
+          [
+            1640,
+            2460
+          ],
+          [
+            2460,
+            3280
+          ],
+          [
+            3280,
+            4462
+          ]
+        ],
+        "reviewedSegments": 4462,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 4462,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 31,
@@ -5950,7 +6050,219 @@
       "verifiedIndependentChecks": 0,
       "sourceTimelineVerifiedEventsCommitted": 0,
       "sourcePrimaryModule": "la-telarana/fuente-31-revision-inicial.js",
-      "qualityNotes": "Primera integración pública de la entrevista, 6.104 segmentos con minutajes leídos en Drive. Seis notas de atribución textual, ninguna prueba independiente de afirmaciones geopolíticas. La transcripción no está cotejada con el audio."
+      "qualityNotes": "Primera integración pública de la entrevista, 6.104 segmentos con minutajes leídos en Drive. Seis notas de atribución textual, ninguna prueba independiente de afirmaciones geopolíticas. La transcripción no está cotejada con el audio.\n05/12/2026. Texto de Drive completo, 6104/6104 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados. Se conserva el análisis anterior.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+        "unit": "caption_segments",
+        "totalUnits": 6104,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 500,
+            "sha256": "7d840e4f1bed61573982c19c9a96b6b991d965e8c4db844678cfee4ff6da3e41",
+            "startSec": 1,
+            "endSec": 1070,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se identifica la promoción inicial y la conversación sobre la Estrategia de Seguridad Nacional estadounidense, Europa y riesgo de guerra. Se revisan las comparaciones sobre desarrollo tecnológico chino y vehículo eléctrico. Los escenarios y cifras exigen atribución y fecha."
+          },
+          {
+            "start": 500,
+            "end": 1000,
+            "sha256": "ea834774773869ab0a021806da5f20f5504ffdeb2ac31b2b962ba928c81503cc",
+            "startSec": 1069,
+            "endSec": 2071,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan semiconductores, cadena de materiales críticos, logística y escenarios sobre Taiwán. Se separan producción, capacidad de procesado y exportaciones. Las predicciones militares y explicaciones operativas permanecen fuera del material publicable."
+          },
+          {
+            "start": 1000,
+            "end": 1500,
+            "sha256": "efaa44f55df6e1fd8f32c4be4e8fce4a55e2ddde7b93e1a3d9b2923a0346e3c1",
+            "startSec": 2069,
+            "endSec": 3047,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo revisa escenarios sobre Taiwán y las comparaciones de Estados Unidos y China. Se distingue estadística de deuda, tenencias, política monetaria e indicadores sociales. Las referencias a redes de pago quedan como contexto, sin difundir posibles vías de elusión."
+          },
+          {
+            "start": 1500,
+            "end": 2000,
+            "sha256": "bfdea98601764485a6ec11b787b9dd93724dd8ce4cba0ed95e1934f59ee55a95",
+            "startSec": 3046,
+            "endSec": 3982,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan política comercial estadounidense, anuncios de inversión, negociaciones con Europa, relaciones con Rusia y política industrial china. Se distinguen compromisos anunciados y resultados. Las sumas requieren confirmar unidad monetaria, fecha y naturaleza de la cifra."
+          },
+          {
+            "start": 2000,
+            "end": 2500,
+            "sha256": "e8aeef07e1be44a97fd3a339a5a04ded1c719453d1c8b791bafc3fb0bb1bece3",
+            "startSec": 3979,
+            "endSec": 4957,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan la Estrategia de Seguridad Nacional, comercio e infraestructura en América y la discusión sobre Venezuela. Los motivos y acuerdos atribuidos se distinguen de anuncios confirmados. Se marca la discrepancia en el año indicado para las elecciones estadounidenses de mitad de mandato."
+          },
+          {
+            "start": 2500,
+            "end": 3000,
+            "sha256": "9b6e3900d72c1427fdef472ea6ba822fea56e351bface8efc7b6fcdd209e5501",
+            "startSec": 4955,
+            "endSec": 5920,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan escenarios sobre Venezuela y declaraciones atribuidas sobre política hemisférica, además de afirmaciones sobre la Corte Penal Internacional y Gaza. Se distinguen hipótesis, pronunciamientos oficiales y competencia judicial. Quedan fuera detalles de armas y planes de ataque."
+          },
+          {
+            "start": 3000,
+            "end": 3500,
+            "sha256": "d83cbc6d9dea20b29357fe757e0377726f02cccfe19d23085273b6c12a20cc71",
+            "startSec": 5918,
+            "endSec": 6886,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan Gaza, la solución de dos Estados y el cambio al conflicto ruso-ucraniano. El invitado responde sobre su propia trayectoria y sus posiciones. Sus declaraciones personales y valoraciones políticas no acreditan relaciones de terceros."
+          },
+          {
+            "start": 3500,
+            "end": 4000,
+            "sha256": "bc3b41c6a86b35feb65b0650530510ab60f186092cec13977285f50e194fed26",
+            "startSec": 6884,
+            "endSec": 7894,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan afirmaciones sobre gasto de defensa, servicio militar y relaciones con Rusia. Se separan compromisos de la OTAN, presupuestos nacionales y opiniones sobre posibles conflictos. Se identifican discusiones que no requieren publicar detalles operativos."
+          },
+          {
+            "start": 4000,
+            "end": 4500,
+            "sha256": "a93674f368e9d292df6140938e0dd4a49cee155e6c2ac686a8dc0c13dac4f511",
+            "startSec": 7893,
+            "endSec": 8866,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan negociaciones y escenarios de paz en Ucrania, recursos y relaciones transatlánticas. Se distinguen documentos públicos, versiones sobre reuniones y estimaciones de víctimas. Las atribuciones no verificadas y especulaciones de escalada quedan fuera."
+          },
+          {
+            "start": 4500,
+            "end": 5000,
+            "sha256": "a727e54a7067902a0a8aa75ae0303ddc3c43c7af8c690c98d00fba2615c91497",
+            "startSec": 8865,
+            "endSec": 9835,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan perfiles políticos, el órgano anticorrupción ucraniano y el papel comercial del Ártico. Se separan valoraciones, alegaciones, estatutos institucionales y proyecciones sobre rutas. Se identifica contenido autobiográfico."
+          },
+          {
+            "start": 5000,
+            "end": 5500,
+            "sha256": "76a4c91fd33fade863839b8339c1ea7734d38dcbefa0f8d43cc9cb47965dc2fb",
+            "startSec": 9833,
+            "endSec": 10815,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Tras una inserción comercial, se revisan interpretaciones sobre la Agenda 2030, regulación de emisiones, movilidad, vivienda y confianza en la democracia. Se distinguen textos adoptados internacionalmente, propuestas europeas y opiniones de los interlocutores."
+          },
+          {
+            "start": 5500,
+            "end": 6000,
+            "sha256": "505fd690caa6947ffb781fe23d1f4c8b800d1748384253196bf59b1d3d5ec735",
+            "startSec": 10812,
+            "endSec": 11767,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan posiciones sobre precariedad y representación, críticas al poder empresarial, referencias a deuda, visados y sistemas monetarios. Se distinguen los actos oficiales de generalizaciones y atribuciones sobre el poder. Se identifica el paso al cierre."
+          },
+          {
+            "start": 6000,
+            "end": 6104,
+            "sha256": "207830b0658370ed001093c0c0b30feb573beca24e615ec06faa1aa73e817032",
+            "startSec": 11765,
+            "endSec": 11984,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Despedida y síntesis de las posiciones del invitado sobre defensa y disuasión. El registro de subtítulos termina en 03:19:44."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 6104,
+        "reviewedRanges": [
+          [
+            0,
+            500
+          ],
+          [
+            500,
+            1000
+          ],
+          [
+            1000,
+            1500
+          ],
+          [
+            1500,
+            2000
+          ],
+          [
+            2000,
+            2500
+          ],
+          [
+            2500,
+            3000
+          ],
+          [
+            3000,
+            3500
+          ],
+          [
+            3500,
+            4000
+          ],
+          [
+            4000,
+            4500
+          ],
+          [
+            4500,
+            5000
+          ],
+          [
+            5000,
+            5500
+          ],
+          [
+            5500,
+            6000
+          ],
+          [
+            6000,
+            6104
+          ]
+        ],
+        "reviewedSegments": 6104,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 6104,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 39,
@@ -6251,8 +6563,108 @@
         "study-f34-sarah-renuncia-2021"
       ],
       "imageRuntimeVerified": false,
-      "qualityNotes": "13/11/2026: segunda pasada por nombres de Curia y escándalo de Boston: 19 nodos, 30 aristas, 17 vínculos documentados independientes, 13 menciones atribuidas y 7 hitos. Burke (Malta 2014), Müller (fin del mandato 2017), Sarah (renuncia 2021) contrastados; Law/Geoghan con Globe/Pulitzer y boletín vaticano. «Guoham»→Geoghan es hipótesis fonética, sin cotejo de audio. Las supuestas resistencias concertadas y acusaciones no se elevan a hechos. Doc manual continúa vacío; TXT sin minutajes; revisión abierta.",
-      "lastUpdated": "2026-11-13"
+      "qualityNotes": "13/11/2026: segunda pasada por nombres de Curia y escándalo de Boston: 19 nodos, 30 aristas, 17 vínculos documentados independientes, 13 menciones atribuidas y 7 hitos. Burke (Malta 2014), Müller (fin del mandato 2017), Sarah (renuncia 2021) contrastados; Law/Geoghan con Globe/Pulitzer y boletín vaticano. «Guoham»→Geoghan es hipótesis fonética, sin cotejo de audio. Las supuestas resistencias concertadas y acusaciones no se elevan a hechos. Doc manual continúa vacío; TXT sin minutajes; revisión abierta.\n05/12/2026. TXT sin minutaje de Drive leído en su totalidad (135278 caracteres). Pendientes cotejo con el episodio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-11-13",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "9e4dcdb3945f7e8ddd7fc06b417290c8ef71fc628e3e725e923c91bc13ed7e7e",
+        "unit": "characters",
+        "totalUnits": 135278,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 13500,
+            "sha256": "f3ef5e53de55e6c2f572be4accbdca26d8eb304828376c2bbf4741929f950c3b",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "El tramo incluye cabecera institucional, presentación y recuerdos biográficos sobre Bergoglio, su residencia, funeral y formación jesuita. Se distinguen hechos de registro oficial, memoria de terceros y valoraciones sobre sus motivos. El texto automático carece de minutaje."
+          },
+          {
+            "start": 13500,
+            "end": 27000,
+            "sha256": "24ba1e307b5ac3d3d0430088dd66c9e02422ec62bfb262041b81e782919189cf",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan la relación con Argentina y España, la interpretación de la periferia, la renuncia de Benedicto XVI y los intentos de reforma económica. Se conserva el hito documental sobre COSEA. Los relatos sobre actuaciones no documentadas y testimonios personales quedan atribuidos."
+          },
+          {
+            "start": 27000,
+            "end": 40500,
+            "sha256": "72acee27a0f3222f1abb7c59923760f3579ea912252cb87877f11db93e0e4825",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan el debate pastoral, tensiones en la Curia, contexto editorial del libro y previsiones del cónclave. Se preserva el análisis de nombramientos de Burke, Müller y Sarah. Los detalles de salud y las imputaciones se mantienen fuera del material publicable."
+          },
+          {
+            "start": 40500,
+            "end": 54000,
+            "sha256": "d54a4ea4aac136a347b1fda5739682909f69acd353a4f712b8c8b627a380b197",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "El tramo distingue congregaciones generales, reglas de voto y pronósticos sobre candidatos. Las versiones sobre pactos y votaciones cerradas quedan como testimonios atribuidos. Se detecta una discrepancia sobre la mayoría exigida a medida que avanzan los escrutinios."
+          },
+          {
+            "start": 54000,
+            "end": 67500,
+            "sha256": "bc10e798abf9473f2b678f72286d1619690d71c4a3a0ac8909daa5e2ccd67f18",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan juicios sobre diplomacia y Argentina y la discusión de expedientes de abusos en Boston y Chile. Se conservan las comprobaciones previas, incluida la documentación chilena. Se distinguen testimonios, imputaciones y decisiones oficiales, preservando la privacidad de las víctimas."
+          },
+          {
+            "start": 67500,
+            "end": 81000,
+            "sha256": "959a7430cb4aab22d5d5904787ae72e48d1eaa0141ec0ccf7dd1e3b3d37a73d9",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "La conversación repasa reacciones institucionales ante casos de abuso y distingue hechos de procedimiento de las alegaciones del invitado. Se comparan el gobierno territorial vaticano, los dicasterios y la ordenación como vías y ámbitos institucionales distintos; la conversación añade opiniones y ejemplos de ficción."
+          },
+          {
+            "start": 81000,
+            "end": 94500,
+            "sha256": "561a3485b576e3527414173ff34c9ac19cab875875bd9fef830be1956623913f",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se contraponen políticas eclesiásticas y juicios de los interlocutores sobre el liderazgo y la sucesión. Las previsiones sobre el siguiente pontífice y su edad se registran como pronósticos; se distinguen elegibilidad como elector y elegibilidad para ser elegido."
+          },
+          {
+            "start": 94500,
+            "end": 108000,
+            "sha256": "4a92ccdc7af8f6e837ff8efa07f8323be4407eb0d22db698027f6c35b2eb7d03",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se revisan la terminología del papado emérito y las afirmaciones sobre la renuncia y la muerte de Benedicto XVI. Los recuerdos atribuidos al invitado y las reconstrucciones cinematográficas se distinguen de los documentos y de los actos oficiales verificables."
+          },
+          {
+            "start": 108000,
+            "end": 121500,
+            "sha256": "1c8ff7a13fe2d22b114632ae765463557e74abdd27001a9008421884fa5b2f4b",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se distinguen las afirmaciones sobre edición de libros, ventas y acceso periodístico de la evidencia documental del ensayo. Los recuerdos profesionales y personales se registran como testimonio no corroborado cuando el pasaje no ofrece prueba independiente."
+          },
+          {
+            "start": 121500,
+            "end": 135000,
+            "sha256": "465e22078134d543d185906e740ef7cd98e81fdf3c5659b5c8cc25405287cb35",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "El cierre trata la escritura de ficción y de ensayo, y pasa a proyectos de expediciones; se distingue entre realizaciones según relato del invitado y proyectos anunciados. Se revisan anécdotas retrospectivas, opiniones sobre entrevistas y recuerdos profesionales; se conserva solamente el contexto del episodio sin incorporar afirmaciones de terceros ni detalles incidentales."
+          },
+          {
+            "start": 135000,
+            "end": 135278,
+            "sha256": "e18d7769cbf4df144f04809bf90dd71460a4798b7e0035793541a107729450dc",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+            "findings": "Se lee el cierre completo de la despedida, que contiene un recuerdo de etapa televisiva y agradecimientos. No aporta un hecho pertinente adicional a la cronología vaticana."
+          }
+        ]
+      }
     },
     {
       "order": 33,
@@ -6271,8 +6683,52 @@
       "personsProfiled": 16,
       "archivalChecks": 9,
       "timelineVerifiedEventsCommitted": 2,
-      "qualityNotes": "Segunda revisión documental F33: Gutle, cinco hijas e historiador Niall Ferguson identificados en archivo y fuentes biográficas; la fuente oral solo nombra a Gutle y Ferguson, no a las cinco hijas. 19 embarazos no equivalen automáticamente a 19 nacimientos: 10 hijos llegaron a adultos según historia independiente. Archivo Rothschild vinculado a la familia; audio sin cotejar. Tercera revisión: la formación de Mayer en 1757 corresponde a Jacob Wolf Oppenheimer en el banco de Simon Wolf, según archivo Rothschild. Samuel Oppenheimer murió en 1703, décadas antes del nacimiento de Mayer.",
-      "lastUpdated": "2026-11-16"
+      "qualityNotes": "Segunda revisión documental F33: Gutle, cinco hijas e historiador Niall Ferguson identificados en archivo y fuentes biográficas; la fuente oral solo nombra a Gutle y Ferguson, no a las cinco hijas. 19 embarazos no equivalen automáticamente a 19 nacimientos: 10 hijos llegaron a adultos según historia independiente. Archivo Rothschild vinculado a la familia; audio sin cotejar. Tercera revisión: la formación de Mayer en 1757 corresponde a Jacob Wolf Oppenheimer en el banco de Simon Wolf, según archivo Rothschild. Samuel Oppenheimer murió en 1703, décadas antes del nacimiento de Mayer.\n05/12/2026. TXT sin minutaje de Drive leído en su totalidad (24879 caracteres). Pendientes cotejo con el episodio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-11-16",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "3a9ce6214a74544fae84e6d498cfb2ce27a08f4114a6ebe1b358557840348b44",
+        "unit": "characters",
+        "totalUnits": 24879,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 10200,
+            "sha256": "8ad1cfacb8522085c4c20472d88ecaaf16376a6e5a5b22e68e923aed8371a747",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Cabecera del archivo, contexto de Fráncfort y el aprendizaje comercial de Mayer Amschel, el vínculo con Guillermo de Hesse, formación de la familia y comienzos textiles y bancarios de Nathan. Cotejo de la genealogía, los antecedentes Oppenheimer y la formación de la firma con los contrastes previos. Se añade el dato del museo local sobre la población de la Judengasse y una cronología de Manchester y Londres claramente atribuida al archivo familiar."
+          },
+          {
+            "start": 10200,
+            "end": 15100,
+            "sha256": "d09b08dda462fd17433b942dd4f2e72527d8723c0e41a32229ad814da2ab7959",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Financiación durante las guerras napoleónicas, comunicaciones y letras de cambio entre París y Londres, y leyenda de Waterloo. Se reutiliza el contraste existente con la documentación de financiación británica. Las cifras de comisiones y las atribuciones a autores quedan como referencias del narrador que requieren cotejo de las obras."
+          },
+          {
+            "start": 15100,
+            "end": 19900,
+            "sha256": "f50651ff9201cb9039dbcc09b7c9285b1e8e44f79581179bbe673c13277875c0",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Continuación sobre los préstamos, fallecimiento del fundador, reglas privadas atribuidas al testamento, las cinco ciudades bancarias, flujos de información y financiación de infraestructura. Se conserva la sociedad de 1810 ya documentada. Las prescripciones que el narrador atribuye al testamento requerirían examinar el documento. Se acota la financiación ferroviaria a un caso archivado."
+          },
+          {
+            "start": 19900,
+            "end": 24879,
+            "sha256": "333b2b67c94fcd09bbc990389df71637544e34fdb1e9f479274bb47701d80f59",
+            "readAt": "2026-12-05",
+            "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+            "findings": "Persecución nazi y confiscaciones, evolución empresarial de las ramas francesa y británica y mitos del cierre. Se contrastan la confiscación con un expediente austriaco de procedencia y la reorganización empresarial con el comunicado de 2018. La mención de activos gestionados no proporciona una estimación del patrimonio de una familia. Rumores y datos íntimos se excluyen de la documentación pública."
+          }
+        ]
+      }
     },
     {
       "order": 32,
@@ -6291,8 +6747,172 @@
       "personsProfiled": 6,
       "documentaryChecks": 7,
       "timelineVerifiedEventsCommitted": 5,
-      "qualityNotes": "Segunda revisión documental F32: contraste OTAN Lisboa 2010/Madrid 2022, Agenda ONU 2015 y causa española por cartas explosivas. Información judicial de 2024 posterior a la entrevista; no vincular a Rusia sin prueba. Transcripción NotebookLM sin audio, voces ni minutajes fiables. Tercera revisión: reunión Burns–Naryshkin, Ankara 14-11-2022, contrastada; agenda oficial de riesgo nuclear. La conjetura de pactos secretos permanece sin acreditación.",
-      "lastUpdated": "2026-11-16"
+      "qualityNotes": "Segunda revisión documental F32: contraste OTAN Lisboa 2010/Madrid 2022, Agenda ONU 2015 y causa española por cartas explosivas. Información judicial de 2024 posterior a la entrevista; no vincular a Rusia sin prueba. Transcripción NotebookLM sin audio, voces ni minutajes fiables. Tercera revisión: reunión Burns–Naryshkin, Ankara 14-11-2022, contrastada; agenda oficial de riesgo nuclear. La conjetura de pactos secretos permanece sin acreditación.\n05/12/2026. TXT sin minutaje de Drive leído en su totalidad (169597 caracteres). Pendientes cotejo con el episodio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-11-16",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "f8d8c38b272060f3c740652bf348379690403f0e3f68ceb1b9ac7e4fc75117ed",
+        "unit": "characters",
+        "totalUnits": 169597,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 9674,
+            "sha256": "a1ddd00bb8e47c7cd934dac0e22677003bc013c299c285c661d5106008f4dc40",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Cabecera íntegra y presentación. Jordi Wild y Pedro Baños plantean el libro La encrucijada mundial como un ensayo sobre geopolítica, opinión pública y tecnología. Las predicciones anteriores a febrero de 2022 se tratan como recuerdos y opiniones del invitado."
+          },
+          {
+            "start": 9674,
+            "end": 19374,
+            "sha256": "dbcbfae13a560e816998b32ed915667ec6cd263c29102674730455ca9bfa94b0",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La conversación repasa la invasión de Ucrania y el apoyo internacional desde la perspectiva de finales de 2022. Las afirmaciones sobre intención, pérdidas y desenlace se atribuyen al invitado."
+          },
+          {
+            "start": 19374,
+            "end": 28729,
+            "sha256": "2fcf8bd6cc752776e13bb06d9c6a43b6da965df0970aa39a509022848a6ecf9f",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se preservan los conceptos estratégicos de la OTAN de Lisboa y Madrid. Se identifica la Estrategia de Seguridad Nacional estadounidense de 2022. Las interpretaciones sobre jerarquía entre adversarios y futuros bloques son del entrevistado."
+          },
+          {
+            "start": 28729,
+            "end": 38093,
+            "sha256": "59f68263adb0d4077e99884d14a113fe15148a0f8812489063e3c2491c196e31",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se reconcilia el encuentro de responsables de inteligencia en Ankara en noviembre de 2022 con el contraste previo. La agenda públicamente conocida debe diferenciarse de conjeturas sobre acuerdos o concesiones territoriales."
+          },
+          {
+            "start": 38093,
+            "end": 47575,
+            "sha256": "39894017e3a2d70230b85d68d84dd37070f1e69bc85709f8c4076c1e96a857a5",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El invitado expone supuestos sobre disuasión y escalada. Las referencias a propaganda y a la salud de dirigentes quedan como afirmaciones atribuidas, sin inferencias biográficas ni de responsabilidad."
+          },
+          {
+            "start": 47575,
+            "end": 56988,
+            "sha256": "ef4173de07eb11ec0dbff6b03f1cb74ade2ae1281fda8439167206150d54b9d8",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El bloque pasa de la política interna rusa a las relaciones con Bielorrusia. El cargo público documentado de Putin en 1998 era la dirección del FSB. Las especulaciones personales no se incorporan como hechos."
+          },
+          {
+            "start": 56988,
+            "end": 66382,
+            "sha256": "ddc5c81d8aaf86f5a730abc5b7b7e1c17c0c51ca2ee9315392aa3c7af9fe5fca",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "La reacción temprana a las noticias españolas se conserva como contexto temporal. Se reusa la resolución de la Audiencia Nacional ya documentada y se distinguen sus conclusiones de las hipótesis vertidas durante el episodio."
+          },
+          {
+            "start": 66382,
+            "end": 75650,
+            "sha256": "41eab72901b0aebcc15be388d7117c9853476089a3b7906515414d6fb6265be4",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Continúa el comentario de actualidad y aborda el papel de Reino Unido, la Iniciativa de los Tres Mares y la dependencia europea del gas. Las hipótesis sobre autoría en Nord Stream quedan atribuidas."
+          },
+          {
+            "start": 75650,
+            "end": 85238,
+            "sha256": "bd3ca7127d91cf71fd9d7bdfa7a113732e4d826fd9f39ffce87e5fdfc6e8ab92",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El episodio usa el acuerdo nuclear iraní y la crisis energética alemana para explicar relaciones comerciales. Se mantiene la atribución de la posición oficial de Pekín sobre Taiwán y el carácter opinativo de las predicciones."
+          },
+          {
+            "start": 85238,
+            "end": 94607,
+            "sha256": "8cb2419a09872dbd152b35d5fba6ecd9c96c1ec1b3442584bc701b988f7de08f",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se discuten la interdependencia en el estrecho de Taiwán, la industria china y las relaciones de la UE con el Magreb. El caso de Hamburgo se acota a la operación documentada en una terminal."
+          },
+          {
+            "start": 94607,
+            "end": 103823,
+            "sha256": "cbcd10e2e90057eeeeaeddd2951f05052b37ca261bc80d09b1135a6a3e849499",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se discuten inversiones, tecnología y el perfil de Xi Jinping. Se distinguen las fechas de la secretaría general del Partido y de la presidencia estatal. Las interpretaciones sobre Hu Jintao y estilos de poder permanecen atribuidas."
+          },
+          {
+            "start": 103823,
+            "end": 113227,
+            "sha256": "32e48a30c276445c8568ac3b21e03f076866c2001c2fc943c7bf07172b88b968",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se comentan protestas y restricciones en China, así como la posición exterior de India. Se documenta la composición del Quad en 2022. Las generalizaciones culturales y de salud quedan como opiniones."
+          },
+          {
+            "start": 113227,
+            "end": 122744,
+            "sha256": "716a0247f709ff05a3279638c05e176220d358ffae1250f42b64494591f73274",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Continúa el debate sobre India y los países del Golfo. Se corrige el calendario de incorporación a los BRICS. Los juicios sobre materias primas y la situación política de América Latina son valoraciones del invitado."
+          },
+          {
+            "start": 122744,
+            "end": 132126,
+            "sha256": "fd6d1f943fde839629b1e32e6106ab4f34fc00285ee2ec0834d04b9ba6be4462",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "El invitado propone cooperación iberoamericana y cambios en la representación política y en el funcionamiento democrático. Las caracterizaciones nacionales y culturales se atribuyen como opiniones."
+          },
+          {
+            "start": 132126,
+            "end": 141171,
+            "sha256": "d2397e430f976f5e8f1f20b0aed182377dc197e3dbaaed91badc04882a1bdff8",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Argumentos sobre calidad de la enseñanza, becas, formación profesional y cualificación de responsables públicos. Se conservan como propuestas y valoraciones del invitado."
+          },
+          {
+            "start": 141171,
+            "end": 150027,
+            "sha256": "2f041fc81b1d5b857e52208778287f7970bf01d2256d348c2c6f07a12632cf4c",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Liderazgo, Merkel y propuestas de reforma democrática. El contrafactual sobre la política alemana permanece atribuido. El tránsito de los Objetivos de Desarrollo del Milenio a la Agenda 2030 se reconcilia con el contraste previo."
+          },
+          {
+            "start": 150027,
+            "end": 158987,
+            "sha256": "d114946f8af2321d91b00213bd21ef73f8f8d415ee83cbe30f1a0fb91fb16395",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Los 17 objetivos y 169 metas se distinguen de la tesis del invitado sobre un gobierno mundial. La descripción institucional del euro digital permite precisar el estado y alcance de lo que presenta como una predicción."
+          },
+          {
+            "start": 158987,
+            "end": 168180,
+            "sha256": "f5c79327c9b296bba266f9cd9a9abe62f06e397f3473b62822358e820ced6c1d",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Trata privacidad y perfiles de consumo, implantación de tecnología y previsiones demográficas y geopolíticas. Los escenarios a diez y cincuenta años son previsiones de los interlocutores. Comienza la despedida."
+          },
+          {
+            "start": 168180,
+            "end": 169597,
+            "sha256": "c7f75bc0bf820d9890ffb0ead90317125b93e5ef05cdf0e4508dc3480e380cd6",
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Última despedida y referencias al público joven, la educación y la libertad de expresión. Se verifican el cierre íntegro del texto y el salto de línea final."
+          }
+        ]
+      }
     },
     {
       "order": 35,
@@ -6311,8 +6931,52 @@
       "personsProfiled": 0,
       "documentaryChecks": 10,
       "timelineVerifiedEventsCommitted": 2,
-      "qualityNotes": "Ampliada con guerra Irán-Irak, armas químicas y contexto Irán-Contra. Subtítulos orientativos; audio sin cotejo y conducta de cada gobierno por verificar.",
-      "lastUpdated": "2026-11-16"
+      "qualityNotes": "Ampliada con guerra Irán-Irak, armas químicas y contexto Irán-Contra. Subtítulos orientativos; audio sin cotejo y conducta de cada gobierno por verificar.\n05/12/2026. TXT sin minutaje de Drive leído en su totalidad (20732 caracteres). Pendientes cotejo con el episodio y revisión editorial integral. Se conserva el análisis anterior.",
+      "lastUpdated": "2026-11-16",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "87080ecc61fa177bd04402382d566ac07451349e01abe3ed6091db31ab425a81",
+        "unit": "characters",
+        "totalUnits": 20732,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 5659,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Cabecera íntegra y apertura. Se conservan los contrastes previos sobre Mosaddeq, el sah anterior al golpe de 1953, la Revolución de 1979 y el error textual sobre los 444 días de cautiverio. Se mantienen los antecedentes de la guerra Irán-Irak y la evidencia histórica previa sobre su impacto humanitario y sobre Irán-Contra.",
+            "sha256": "0ee5e0945b7a34abd2c94a5891420ab3b63ea9e1ec8330bf9fa27aa03f0e8f0b"
+          },
+          {
+            "start": 5659,
+            "end": 11235,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se sigue la evolución de relaciones regionales, sanciones, acuerdo nuclear de 2015, retirada estadounidense de 2018 y escalada entre 2020 y 2023. Se reusan los antecedentes de la retirada y la entrada de Soleimani. Las interpretaciones sobre intenciones y equilibrio regional permanecen atribuidas.",
+            "sha256": "18bfa6e6e503a323005142c33882a4ebbec1929abf9e7cdf40237a488036cf95"
+          },
+          {
+            "start": 11235,
+            "end": 16465,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Revisión cronológica general de la escalada regional de 2024 y del paso hacia la confrontación de 2025. Se precisa que Nasralá asumió la secretaría general en 1992. Se distingue la valoración del narrador sobre el programa nuclear de lo que el OIEA declara poder verificar.",
+            "sha256": "fa1c2a964a38ec1eb4d32d76ee74b904ba2c396c6023671923abf2c7f33fc358"
+          },
+          {
+            "start": 16465,
+            "end": 20732,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+            "findings": "Se contrastan el anuncio de alto el fuego en junio de 2025, el inicio de las protestas en diciembre de 2025 y el contexto internacional ya documentado del 28 de febrero de 2026. La relatora de la ONU registra depreciación del rial. Las cifras de represión y las explicaciones sobre intenciones conservan su atribución. Se revisan la despedida y todos los espacios de cierre.",
+            "sha256": "0a86fffeda29fd0e8af559d4a8f4f0493ec3e7e785775ec5f8c96e7d4c746dbf"
+          }
+        ]
+      }
     },
     {
       "order": 37,
@@ -18151,7 +18815,7 @@
           "inReview": true,
           "imageAtGraphNode": "pendiente_verificacion",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "editorialDossierCreated": true,
           "editorialDossierUrl": null,
           "audioVerified": false,
@@ -18174,7 +18838,8 @@
           "timecodedTranscriptCharactersReadBack": 265704,
           "timecodedTranscriptReadbackVerified": true,
           "legacyDocTranscriptContentImported": false,
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "55b97c3e89232c5eabe2d435a3b0b6b668d237c182f694c06935d0ec06f74240"
         },
         "analysisCoverage": {
           "percent": 61,
@@ -18186,8 +18851,8 @@
             "entities": 16,
             "relations": 18,
             "biographies": 0,
-            "statements": 4,
-            "independentChecks": 11,
+            "statements": 17,
+            "independentChecks": 24,
             "verifiedTimelineEvents": 6,
             "captionSegments": 4462,
             "expectedEntities": 13,
@@ -18203,7 +18868,107 @@
             "cronologia": 5,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 4462/4462 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "55b97c3e89232c5eabe2d435a3b0b6b668d237c182f694c06935d0ec06f74240",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 4462,
+            "reviewedRanges": [
+              [
+                0,
+                820
+              ],
+              [
+                820,
+                1640
+              ],
+              [
+                1640,
+                2460
+              ],
+              [
+                2460,
+                3280
+              ],
+              [
+                3280,
+                4462
+              ]
+            ],
+            "reviewedSegments": 4462,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 4462,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "55b97c3e89232c5eabe2d435a3b0b6b668d237c182f694c06935d0ec06f74240",
+          "unit": "caption_segments",
+          "totalUnits": 4462,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 820,
+              "sha256": "f5aba56dcaa23edddcc3c55d5f4ab8852449e65c97e5ec6b1f0178c37cac2e4d",
+              "readAt": "2026-12-05",
+              "startSec": 0,
+              "endSec": 1859,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Presentación del episodio, contexto tras la disolución de la URSS, incorporación de miembros a la OTAN, Maidan, Crimea, Donbás, Minsk y comercio del gas. Se reutilizan las verificaciones publicadas sobre Minsk. Los nuevos contrastes precisan la frontera OTAN–URSS, el estatus del referéndum de Crimea, las categorías del recuento de fallecidos anterior a la invasión a gran escala y la unidad del compromiso de vacunación."
+            },
+            {
+              "start": 820,
+              "end": 1640,
+              "sha256": "5bf1de76539f2bf49f459ba375053e7c8fee24fca230b392e921690c8e55ce84",
+              "readAt": "2026-12-05",
+              "startSec": 1857,
+              "endSec": 3608,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Pronósticos formulados antes de la invasión a gran escala, alternativas imaginadas por el invitado, OTSC, China y Taiwán, reglas de ingreso en la OTAN, asociación con la UE y lecturas diplomáticas sobre Putin. Se conserva el hito posterior del 24/02/2022. El artículo 10 y la fecha de entrada en vigor del acuerdo de asociación precisan el contexto institucional."
+            },
+            {
+              "start": 1640,
+              "end": 2460,
+              "sha256": "95356066f43d7a6154a209a8713d6477affe9fec6e29cb6be24e4ed10d7216ad",
+              "readAt": "2026-12-05",
+              "startSec": 3606,
+              "endSec": 5346,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Se retoma el pasaje Soros–Maidán con las referencias ya publicadas, sin elevar la valoración sobre influencia a un hecho. Continúan apreciaciones sobre Putin, sanciones, sistemas de pagos, gasto militar, política estadounidense, dependencia energética y el primer proceso de impeachment de Trump. Se incorporan alcance y fechas verificables donde hay expedientes públicos."
+            },
+            {
+              "start": 2460,
+              "end": 3280,
+              "sha256": "7b0d51f5203416f5069dd6c58ca666f6aa023b5d1b488e33b0e9b3caa6b34f4a",
+              "readAt": "2026-12-05",
+              "startSec": 5343,
+              "endSec": 7066,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Pasajes sobre calidad democrática, el modelo político y económico chino, infraestructura exterior, tecnología, patentes y rivalidad entre potencias. Se verifican el cambio constitucional de Barbados y el alcance de la estadística PCT. Las proyecciones sobre confrontaciones y las analogías históricas corresponden a la opinión del invitado."
+            },
+            {
+              "start": 3280,
+              "end": 4462,
+              "sha256": "c8353339600fcdca3eff5db6fa94f6dd4589b4e74727c796daff674bb3f8eda4",
+              "readAt": "2026-12-05",
+              "startSec": 7064,
+              "endSec": 9601,
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores",
+              "findings": "Tramo final sobre rivalidad entre potencias, financiadores y redes de influencia, Maquiavelo y publicaciones del invitado, privacidad, relaciones hispano-marroquíes y anécdotas de cierre. Se conserva el contraste previo sobre Open Society y se evita inferir autoridad conjunta a partir de pertenencias y fortunas. Las nuevas referencias documentan dos actuaciones concretas del Parlamento Europeo."
+            }
+          ]
         }
       },
       {
@@ -18227,7 +18992,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "timecodedTranscriptStoredInDrive": true,
           "timecodedTranscriptFormat": "TXT_with_timestamped_caption_segments",
           "timecodedTranscriptSegments": 6104,
@@ -18239,7 +19004,8 @@
           "timecodedTranscriptCharactersReadBack": 353539,
           "timecodedTranscriptReadbackVerified": true,
           "legacyDocTranscriptContentImported": false,
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8"
         },
         "analysisCoverage": {
           "percent": 23,
@@ -18251,8 +19017,8 @@
             "entities": 7,
             "relations": 6,
             "biographies": 0,
-            "statements": 6,
-            "independentChecks": 0,
+            "statements": 13,
+            "independentChecks": 7,
             "verifiedTimelineEvents": 0,
             "captionSegments": 6104,
             "expectedEntities": 18,
@@ -18268,7 +19034,219 @@
             "cronologia": 0,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 6104/6104 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 6104,
+            "reviewedRanges": [
+              [
+                0,
+                500
+              ],
+              [
+                500,
+                1000
+              ],
+              [
+                1000,
+                1500
+              ],
+              [
+                1500,
+                2000
+              ],
+              [
+                2000,
+                2500
+              ],
+              [
+                2500,
+                3000
+              ],
+              [
+                3000,
+                3500
+              ],
+              [
+                3500,
+                4000
+              ],
+              [
+                4000,
+                4500
+              ],
+              [
+                4500,
+                5000
+              ],
+              [
+                5000,
+                5500
+              ],
+              [
+                5500,
+                6000
+              ],
+              [
+                6000,
+                6104
+              ]
+            ],
+            "reviewedSegments": 6104,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 6104,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+          "unit": "caption_segments",
+          "totalUnits": 6104,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 500,
+              "sha256": "7d840e4f1bed61573982c19c9a96b6b991d965e8c4db844678cfee4ff6da3e41",
+              "startSec": 1,
+              "endSec": 1070,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se identifica la promoción inicial y la conversación sobre la Estrategia de Seguridad Nacional estadounidense, Europa y riesgo de guerra. Se revisan las comparaciones sobre desarrollo tecnológico chino y vehículo eléctrico. Los escenarios y cifras exigen atribución y fecha."
+            },
+            {
+              "start": 500,
+              "end": 1000,
+              "sha256": "ea834774773869ab0a021806da5f20f5504ffdeb2ac31b2b962ba928c81503cc",
+              "startSec": 1069,
+              "endSec": 2071,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan semiconductores, cadena de materiales críticos, logística y escenarios sobre Taiwán. Se separan producción, capacidad de procesado y exportaciones. Las predicciones militares y explicaciones operativas permanecen fuera del material publicable."
+            },
+            {
+              "start": 1000,
+              "end": 1500,
+              "sha256": "efaa44f55df6e1fd8f32c4be4e8fce4a55e2ddde7b93e1a3d9b2923a0346e3c1",
+              "startSec": 2069,
+              "endSec": 3047,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo revisa escenarios sobre Taiwán y las comparaciones de Estados Unidos y China. Se distingue estadística de deuda, tenencias, política monetaria e indicadores sociales. Las referencias a redes de pago quedan como contexto, sin difundir posibles vías de elusión."
+            },
+            {
+              "start": 1500,
+              "end": 2000,
+              "sha256": "bfdea98601764485a6ec11b787b9dd93724dd8ce4cba0ed95e1934f59ee55a95",
+              "startSec": 3046,
+              "endSec": 3982,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan política comercial estadounidense, anuncios de inversión, negociaciones con Europa, relaciones con Rusia y política industrial china. Se distinguen compromisos anunciados y resultados. Las sumas requieren confirmar unidad monetaria, fecha y naturaleza de la cifra."
+            },
+            {
+              "start": 2000,
+              "end": 2500,
+              "sha256": "e8aeef07e1be44a97fd3a339a5a04ded1c719453d1c8b791bafc3fb0bb1bece3",
+              "startSec": 3979,
+              "endSec": 4957,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan la Estrategia de Seguridad Nacional, comercio e infraestructura en América y la discusión sobre Venezuela. Los motivos y acuerdos atribuidos se distinguen de anuncios confirmados. Se marca la discrepancia en el año indicado para las elecciones estadounidenses de mitad de mandato."
+            },
+            {
+              "start": 2500,
+              "end": 3000,
+              "sha256": "9b6e3900d72c1427fdef472ea6ba822fea56e351bface8efc7b6fcdd209e5501",
+              "startSec": 4955,
+              "endSec": 5920,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan escenarios sobre Venezuela y declaraciones atribuidas sobre política hemisférica, además de afirmaciones sobre la Corte Penal Internacional y Gaza. Se distinguen hipótesis, pronunciamientos oficiales y competencia judicial. Quedan fuera detalles de armas y planes de ataque."
+            },
+            {
+              "start": 3000,
+              "end": 3500,
+              "sha256": "d83cbc6d9dea20b29357fe757e0377726f02cccfe19d23085273b6c12a20cc71",
+              "startSec": 5918,
+              "endSec": 6886,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan Gaza, la solución de dos Estados y el cambio al conflicto ruso-ucraniano. El invitado responde sobre su propia trayectoria y sus posiciones. Sus declaraciones personales y valoraciones políticas no acreditan relaciones de terceros."
+            },
+            {
+              "start": 3500,
+              "end": 4000,
+              "sha256": "bc3b41c6a86b35feb65b0650530510ab60f186092cec13977285f50e194fed26",
+              "startSec": 6884,
+              "endSec": 7894,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan afirmaciones sobre gasto de defensa, servicio militar y relaciones con Rusia. Se separan compromisos de la OTAN, presupuestos nacionales y opiniones sobre posibles conflictos. Se identifican discusiones que no requieren publicar detalles operativos."
+            },
+            {
+              "start": 4000,
+              "end": 4500,
+              "sha256": "a93674f368e9d292df6140938e0dd4a49cee155e6c2ac686a8dc0c13dac4f511",
+              "startSec": 7893,
+              "endSec": 8866,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan negociaciones y escenarios de paz en Ucrania, recursos y relaciones transatlánticas. Se distinguen documentos públicos, versiones sobre reuniones y estimaciones de víctimas. Las atribuciones no verificadas y especulaciones de escalada quedan fuera."
+            },
+            {
+              "start": 4500,
+              "end": 5000,
+              "sha256": "a727e54a7067902a0a8aa75ae0303ddc3c43c7af8c690c98d00fba2615c91497",
+              "startSec": 8865,
+              "endSec": 9835,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan perfiles políticos, el órgano anticorrupción ucraniano y el papel comercial del Ártico. Se separan valoraciones, alegaciones, estatutos institucionales y proyecciones sobre rutas. Se identifica contenido autobiográfico."
+            },
+            {
+              "start": 5000,
+              "end": 5500,
+              "sha256": "76a4c91fd33fade863839b8339c1ea7734d38dcbefa0f8d43cc9cb47965dc2fb",
+              "startSec": 9833,
+              "endSec": 10815,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Tras una inserción comercial, se revisan interpretaciones sobre la Agenda 2030, regulación de emisiones, movilidad, vivienda y confianza en la democracia. Se distinguen textos adoptados internacionalmente, propuestas europeas y opiniones de los interlocutores."
+            },
+            {
+              "start": 5500,
+              "end": 6000,
+              "sha256": "505fd690caa6947ffb781fe23d1f4c8b800d1748384253196bf59b1d3d5ec735",
+              "startSec": 10812,
+              "endSec": 11767,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan posiciones sobre precariedad y representación, críticas al poder empresarial, referencias a deuda, visados y sistemas monetarios. Se distinguen los actos oficiales de generalizaciones y atribuciones sobre el poder. Se identifica el paso al cierre."
+            },
+            {
+              "start": 6000,
+              "end": 6104,
+              "sha256": "207830b0658370ed001093c0c0b30feb573beca24e615ec06faa1aa73e817032",
+              "startSec": 11765,
+              "endSec": 11984,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Despedida y síntesis de las posiciones del invitado sobre defensa y disuasión. El registro de subtítulos termina en 03:19:44."
+            }
+          ]
         }
       },
       {
@@ -18292,7 +19270,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -18319,12 +19297,258 @@
             "entities": 18,
             "relations": 25,
             "biographies": 6,
-            "statements": 5,
-            "independentChecks": 3,
+            "statements": 11,
+            "independentChecks": 9,
             "verifiedTimelineEvents": 5,
             "documentaryChecks": 7
           },
-          "nextAction": "Cotejar audio y atribución de la reunión CIA–SVR en Ankara (14-11-2022); investigar otras declaraciones. La reunión es documentada, no prueba negociaciones secretas."
+          "nextAction": "TXT sin minutaje de Drive leído en su totalidad (169597 caracteres). Pendientes cotejo con el episodio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "f8d8c38b272060f3c740652bf348379690403f0e3f68ceb1b9ac7e4fc75117ed",
+            "totalCharacters": 169597,
+            "reviewedRanges": [
+              [
+                0,
+                9674
+              ],
+              [
+                9674,
+                19374
+              ],
+              [
+                19374,
+                28729
+              ],
+              [
+                28729,
+                38093
+              ],
+              [
+                38093,
+                47575
+              ],
+              [
+                47575,
+                56988
+              ],
+              [
+                56988,
+                66382
+              ],
+              [
+                66382,
+                75650
+              ],
+              [
+                75650,
+                85238
+              ],
+              [
+                85238,
+                94607
+              ],
+              [
+                94607,
+                103823
+              ],
+              [
+                103823,
+                113227
+              ],
+              [
+                113227,
+                122744
+              ],
+              [
+                122744,
+                132126
+              ],
+              [
+                132126,
+                141171
+              ],
+              [
+                141171,
+                150027
+              ],
+              [
+                150027,
+                158987
+              ],
+              [
+                158987,
+                168180
+              ],
+              [
+                168180,
+                169597
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "f8d8c38b272060f3c740652bf348379690403f0e3f68ceb1b9ac7e4fc75117ed",
+          "unit": "characters",
+          "totalUnits": 169597,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 9674,
+              "sha256": "a1ddd00bb8e47c7cd934dac0e22677003bc013c299c285c661d5106008f4dc40",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Cabecera íntegra y presentación. Jordi Wild y Pedro Baños plantean el libro La encrucijada mundial como un ensayo sobre geopolítica, opinión pública y tecnología. Las predicciones anteriores a febrero de 2022 se tratan como recuerdos y opiniones del invitado."
+            },
+            {
+              "start": 9674,
+              "end": 19374,
+              "sha256": "dbcbfae13a560e816998b32ed915667ec6cd263c29102674730455ca9bfa94b0",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La conversación repasa la invasión de Ucrania y el apoyo internacional desde la perspectiva de finales de 2022. Las afirmaciones sobre intención, pérdidas y desenlace se atribuyen al invitado."
+            },
+            {
+              "start": 19374,
+              "end": 28729,
+              "sha256": "2fcf8bd6cc752776e13bb06d9c6a43b6da965df0970aa39a509022848a6ecf9f",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se preservan los conceptos estratégicos de la OTAN de Lisboa y Madrid. Se identifica la Estrategia de Seguridad Nacional estadounidense de 2022. Las interpretaciones sobre jerarquía entre adversarios y futuros bloques son del entrevistado."
+            },
+            {
+              "start": 28729,
+              "end": 38093,
+              "sha256": "59f68263adb0d4077e99884d14a113fe15148a0f8812489063e3c2491c196e31",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se reconcilia el encuentro de responsables de inteligencia en Ankara en noviembre de 2022 con el contraste previo. La agenda públicamente conocida debe diferenciarse de conjeturas sobre acuerdos o concesiones territoriales."
+            },
+            {
+              "start": 38093,
+              "end": 47575,
+              "sha256": "39894017e3a2d70230b85d68d84dd37070f1e69bc85709f8c4076c1e96a857a5",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El invitado expone supuestos sobre disuasión y escalada. Las referencias a propaganda y a la salud de dirigentes quedan como afirmaciones atribuidas, sin inferencias biográficas ni de responsabilidad."
+            },
+            {
+              "start": 47575,
+              "end": 56988,
+              "sha256": "ef4173de07eb11ec0dbff6b03f1cb74ade2ae1281fda8439167206150d54b9d8",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El bloque pasa de la política interna rusa a las relaciones con Bielorrusia. El cargo público documentado de Putin en 1998 era la dirección del FSB. Las especulaciones personales no se incorporan como hechos."
+            },
+            {
+              "start": 56988,
+              "end": 66382,
+              "sha256": "ddc5c81d8aaf86f5a730abc5b7b7e1c17c0c51ca2ee9315392aa3c7af9fe5fca",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "La reacción temprana a las noticias españolas se conserva como contexto temporal. Se reusa la resolución de la Audiencia Nacional ya documentada y se distinguen sus conclusiones de las hipótesis vertidas durante el episodio."
+            },
+            {
+              "start": 66382,
+              "end": 75650,
+              "sha256": "41eab72901b0aebcc15be388d7117c9853476089a3b7906515414d6fb6265be4",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Continúa el comentario de actualidad y aborda el papel de Reino Unido, la Iniciativa de los Tres Mares y la dependencia europea del gas. Las hipótesis sobre autoría en Nord Stream quedan atribuidas."
+            },
+            {
+              "start": 75650,
+              "end": 85238,
+              "sha256": "bd3ca7127d91cf71fd9d7bdfa7a113732e4d826fd9f39ffce87e5fdfc6e8ab92",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El episodio usa el acuerdo nuclear iraní y la crisis energética alemana para explicar relaciones comerciales. Se mantiene la atribución de la posición oficial de Pekín sobre Taiwán y el carácter opinativo de las predicciones."
+            },
+            {
+              "start": 85238,
+              "end": 94607,
+              "sha256": "8cb2419a09872dbd152b35d5fba6ecd9c96c1ec1b3442584bc701b988f7de08f",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se discuten la interdependencia en el estrecho de Taiwán, la industria china y las relaciones de la UE con el Magreb. El caso de Hamburgo se acota a la operación documentada en una terminal."
+            },
+            {
+              "start": 94607,
+              "end": 103823,
+              "sha256": "cbcd10e2e90057eeeeaeddd2951f05052b37ca261bc80d09b1135a6a3e849499",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se discuten inversiones, tecnología y el perfil de Xi Jinping. Se distinguen las fechas de la secretaría general del Partido y de la presidencia estatal. Las interpretaciones sobre Hu Jintao y estilos de poder permanecen atribuidas."
+            },
+            {
+              "start": 103823,
+              "end": 113227,
+              "sha256": "32e48a30c276445c8568ac3b21e03f076866c2001c2fc943c7bf07172b88b968",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se comentan protestas y restricciones en China, así como la posición exterior de India. Se documenta la composición del Quad en 2022. Las generalizaciones culturales y de salud quedan como opiniones."
+            },
+            {
+              "start": 113227,
+              "end": 122744,
+              "sha256": "716a0247f709ff05a3279638c05e176220d358ffae1250f42b64494591f73274",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Continúa el debate sobre India y los países del Golfo. Se corrige el calendario de incorporación a los BRICS. Los juicios sobre materias primas y la situación política de América Latina son valoraciones del invitado."
+            },
+            {
+              "start": 122744,
+              "end": 132126,
+              "sha256": "fd6d1f943fde839629b1e32e6106ab4f34fc00285ee2ec0834d04b9ba6be4462",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "El invitado propone cooperación iberoamericana y cambios en la representación política y en el funcionamiento democrático. Las caracterizaciones nacionales y culturales se atribuyen como opiniones."
+            },
+            {
+              "start": 132126,
+              "end": 141171,
+              "sha256": "d2397e430f976f5e8f1f20b0aed182377dc197e3dbaaed91badc04882a1bdff8",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Argumentos sobre calidad de la enseñanza, becas, formación profesional y cualificación de responsables públicos. Se conservan como propuestas y valoraciones del invitado."
+            },
+            {
+              "start": 141171,
+              "end": 150027,
+              "sha256": "2f041fc81b1d5b857e52208778287f7970bf01d2256d348c2c6f07a12632cf4c",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Liderazgo, Merkel y propuestas de reforma democrática. El contrafactual sobre la política alemana permanece atribuido. El tránsito de los Objetivos de Desarrollo del Milenio a la Agenda 2030 se reconcilia con el contraste previo."
+            },
+            {
+              "start": 150027,
+              "end": 158987,
+              "sha256": "d114946f8af2321d91b00213bd21ef73f8f8d415ee83cbe30f1a0fb91fb16395",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Los 17 objetivos y 169 metas se distinguen de la tesis del invitado sobre un gobierno mundial. La descripción institucional del euro digital permite precisar el estado y alcance de lo que presenta como una predicción."
+            },
+            {
+              "start": 158987,
+              "end": 168180,
+              "sha256": "f5c79327c9b296bba266f9cd9a9abe62f06e397f3473b62822358e820ced6c1d",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Trata privacidad y perfiles de consumo, implantación de tecnología y previsiones demográficas y geopolíticas. Los escenarios a diez y cincuenta años son previsiones de los interlocutores. Comienza la despedida."
+            },
+            {
+              "start": 168180,
+              "end": 169597,
+              "sha256": "c7f75bc0bf820d9890ffb0ead90317125b93e5ef05cdf0e4508dc3480e380cd6",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Última despedida y referencias al público joven, la educación y la libertad de expresión. Se verifican el cierre íntegro del texto y el salto de línea final."
+            }
+          ]
         }
       },
       {
@@ -18348,7 +19572,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -18376,12 +19600,78 @@
             "entities": 18,
             "relations": 36,
             "biographies": 16,
-            "statements": 10,
-            "independentChecks": 2,
+            "statements": 15,
+            "independentChecks": 7,
             "archivalChecks": 9,
             "verifiedTimelineEvents": 2
           },
-          "nextAction": "Cotejar audio del nombre «Samuel Oppenheimer»; contrastar cifras económicas y continuar entrevista. Archivo Rothschild: aprendiz en 1757 bajo Jacob Wolf Oppenheimer; Samuel murió en 1703."
+          "nextAction": "TXT sin minutaje de Drive leído en su totalidad (24879 caracteres). Pendientes cotejo con el episodio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "3a9ce6214a74544fae84e6d498cfb2ce27a08f4114a6ebe1b358557840348b44",
+            "totalCharacters": 24879,
+            "reviewedRanges": [
+              [
+                0,
+                10200
+              ],
+              [
+                10200,
+                15100
+              ],
+              [
+                15100,
+                19900
+              ],
+              [
+                19900,
+                24879
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "3a9ce6214a74544fae84e6d498cfb2ce27a08f4114a6ebe1b358557840348b44",
+          "unit": "characters",
+          "totalUnits": 24879,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 10200,
+              "sha256": "8ad1cfacb8522085c4c20472d88ecaaf16376a6e5a5b22e68e923aed8371a747",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Cabecera del archivo, contexto de Fráncfort y el aprendizaje comercial de Mayer Amschel, el vínculo con Guillermo de Hesse, formación de la familia y comienzos textiles y bancarios de Nathan. Cotejo de la genealogía, los antecedentes Oppenheimer y la formación de la firma con los contrastes previos. Se añade el dato del museo local sobre la población de la Judengasse y una cronología de Manchester y Londres claramente atribuida al archivo familiar."
+            },
+            {
+              "start": 10200,
+              "end": 15100,
+              "sha256": "d09b08dda462fd17433b942dd4f2e72527d8723c0e41a32229ad814da2ab7959",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Financiación durante las guerras napoleónicas, comunicaciones y letras de cambio entre París y Londres, y leyenda de Waterloo. Se reutiliza el contraste existente con la documentación de financiación británica. Las cifras de comisiones y las atribuciones a autores quedan como referencias del narrador que requieren cotejo de las obras."
+            },
+            {
+              "start": 15100,
+              "end": 19900,
+              "sha256": "f50651ff9201cb9039dbcc09b7c9285b1e8e44f79581179bbe673c13277875c0",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Continuación sobre los préstamos, fallecimiento del fundador, reglas privadas atribuidas al testamento, las cinco ciudades bancarias, flujos de información y financiación de infraestructura. Se conserva la sociedad de 1810 ya documentada. Las prescripciones que el narrador atribuye al testamento requerirían examinar el documento. Se acota la financiación ferroviaria a un caso archivado."
+            },
+            {
+              "start": 19900,
+              "end": 24879,
+              "sha256": "333b2b67c94fcd09bbc990389df71637544e34fdb1e9f479274bb47701d80f59",
+              "readAt": "2026-12-05",
+              "method": "Lectura secuencial del TXT canónico de Drive y cotejo con las anotaciones anteriores; desplazamientos UTF-16",
+              "findings": "Persecución nazi y confiscaciones, evolución empresarial de las ramas francesa y británica y mitos del cierre. Se contrastan la confiscación con un expediente austriaco de procedencia y la reorganización empresarial con el comunicado de 2018. La mención de activos gestionados no proporciona una estimación del patrimonio de una familia. Rumores y datos íntimos se excluyen de la documentación pública."
+            }
+          ]
         }
       },
       {
@@ -18405,7 +19695,7 @@
           "inReview": true,
           "imageAtGraphNode": "primer_mapa_sin_revision_fotografica",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-13",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -18439,12 +19729,162 @@
             "entities": 19,
             "relations": 30,
             "biographies": 11,
-            "statements": 13,
-            "independentChecks": 17,
+            "statements": 18,
+            "independentChecks": 22,
             "verifiedTimelineEvents": 7,
             "unverifiedAudioTimecodes": 0
           },
-          "nextAction": "Revisar y cotejar audio del bloque sobre Burke, Sarah, Müller, Law y «Guoham»/Geoghan; ampliar entidades del resto del TXT; contrastar denuncias sobre COSEA/IOR sin asumirlas."
+          "nextAction": "TXT sin minutaje de Drive leído en su totalidad (135278 caracteres). Pendientes cotejo con el episodio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "9e4dcdb3945f7e8ddd7fc06b417290c8ef71fc628e3e725e923c91bc13ed7e7e",
+            "totalCharacters": 135278,
+            "reviewedRanges": [
+              [
+                0,
+                13500
+              ],
+              [
+                13500,
+                27000
+              ],
+              [
+                27000,
+                40500
+              ],
+              [
+                40500,
+                54000
+              ],
+              [
+                54000,
+                67500
+              ],
+              [
+                67500,
+                81000
+              ],
+              [
+                81000,
+                94500
+              ],
+              [
+                94500,
+                108000
+              ],
+              [
+                108000,
+                121500
+              ],
+              [
+                121500,
+                135000
+              ],
+              [
+                135000,
+                135278
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "9e4dcdb3945f7e8ddd7fc06b417290c8ef71fc628e3e725e923c91bc13ed7e7e",
+          "unit": "characters",
+          "totalUnits": 135278,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 13500,
+              "sha256": "f3ef5e53de55e6c2f572be4accbdca26d8eb304828376c2bbf4741929f950c3b",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "El tramo incluye cabecera institucional, presentación y recuerdos biográficos sobre Bergoglio, su residencia, funeral y formación jesuita. Se distinguen hechos de registro oficial, memoria de terceros y valoraciones sobre sus motivos. El texto automático carece de minutaje."
+            },
+            {
+              "start": 13500,
+              "end": 27000,
+              "sha256": "24ba1e307b5ac3d3d0430088dd66c9e02422ec62bfb262041b81e782919189cf",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan la relación con Argentina y España, la interpretación de la periferia, la renuncia de Benedicto XVI y los intentos de reforma económica. Se conserva el hito documental sobre COSEA. Los relatos sobre actuaciones no documentadas y testimonios personales quedan atribuidos."
+            },
+            {
+              "start": 27000,
+              "end": 40500,
+              "sha256": "72acee27a0f3222f1abb7c59923760f3579ea912252cb87877f11db93e0e4825",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan el debate pastoral, tensiones en la Curia, contexto editorial del libro y previsiones del cónclave. Se preserva el análisis de nombramientos de Burke, Müller y Sarah. Los detalles de salud y las imputaciones se mantienen fuera del material publicable."
+            },
+            {
+              "start": 40500,
+              "end": 54000,
+              "sha256": "d54a4ea4aac136a347b1fda5739682909f69acd353a4f712b8c8b627a380b197",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "El tramo distingue congregaciones generales, reglas de voto y pronósticos sobre candidatos. Las versiones sobre pactos y votaciones cerradas quedan como testimonios atribuidos. Se detecta una discrepancia sobre la mayoría exigida a medida que avanzan los escrutinios."
+            },
+            {
+              "start": 54000,
+              "end": 67500,
+              "sha256": "bc10e798abf9473f2b678f72286d1619690d71c4a3a0ac8909daa5e2ccd67f18",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan juicios sobre diplomacia y Argentina y la discusión de expedientes de abusos en Boston y Chile. Se conservan las comprobaciones previas, incluida la documentación chilena. Se distinguen testimonios, imputaciones y decisiones oficiales, preservando la privacidad de las víctimas."
+            },
+            {
+              "start": 67500,
+              "end": 81000,
+              "sha256": "959a7430cb4aab22d5d5904787ae72e48d1eaa0141ec0ccf7dd1e3b3d37a73d9",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "La conversación repasa reacciones institucionales ante casos de abuso y distingue hechos de procedimiento de las alegaciones del invitado. Se comparan el gobierno territorial vaticano, los dicasterios y la ordenación como vías y ámbitos institucionales distintos; la conversación añade opiniones y ejemplos de ficción."
+            },
+            {
+              "start": 81000,
+              "end": 94500,
+              "sha256": "561a3485b576e3527414173ff34c9ac19cab875875bd9fef830be1956623913f",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se contraponen políticas eclesiásticas y juicios de los interlocutores sobre el liderazgo y la sucesión. Las previsiones sobre el siguiente pontífice y su edad se registran como pronósticos; se distinguen elegibilidad como elector y elegibilidad para ser elegido."
+            },
+            {
+              "start": 94500,
+              "end": 108000,
+              "sha256": "4a92ccdc7af8f6e837ff8efa07f8323be4407eb0d22db698027f6c35b2eb7d03",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se revisan la terminología del papado emérito y las afirmaciones sobre la renuncia y la muerte de Benedicto XVI. Los recuerdos atribuidos al invitado y las reconstrucciones cinematográficas se distinguen de los documentos y de los actos oficiales verificables."
+            },
+            {
+              "start": 108000,
+              "end": 121500,
+              "sha256": "1c8ff7a13fe2d22b114632ae765463557e74abdd27001a9008421884fa5b2f4b",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se distinguen las afirmaciones sobre edición de libros, ventas y acceso periodístico de la evidencia documental del ensayo. Los recuerdos profesionales y personales se registran como testimonio no corroborado cuando el pasaje no ofrece prueba independiente."
+            },
+            {
+              "start": 121500,
+              "end": 135000,
+              "sha256": "465e22078134d543d185906e740ef7cd98e81fdf3c5659b5c8cc25405287cb35",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "El cierre trata la escritura de ficción y de ensayo, y pasa a proyectos de expediciones; se distingue entre realizaciones según relato del invitado y proyectos anunciados. Se revisan anécdotas retrospectivas, opiniones sobre entrevistas y recuerdos profesionales; se conserva solamente el contexto del episodio sin incorporar afirmaciones de terceros ni detalles incidentales."
+            },
+            {
+              "start": 135000,
+              "end": 135278,
+              "sha256": "e18d7769cbf4df144f04809bf90dd71460a4798b7e0035793541a107729450dc",
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT original de Drive institucional sin minutajes, por caracteres UTF-16",
+              "findings": "Se lee el cierre completo de la despedida, que contiene un recuerdo de etapa televisiva y agradecimientos. No aporta un hecho pertinente adicional a la cronología vaticana."
+            }
+          ]
         }
       },
       {
@@ -18468,7 +19908,7 @@
           "inReview": true,
           "imageAtGraphNode": "no_iniciada",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-16",
+          "lastUpdated": "2026-12-05",
           "untimedTranscriptStoredInDrive": true,
           "untimedTranscriptOrigin": "NotebookLM transcript export; no reliable timecodes",
           "untimedTranscriptAudioVerified": false,
@@ -18496,12 +19936,78 @@
             "entities": 14,
             "relations": 18,
             "biographies": 0,
-            "statements": 8,
-            "independentChecks": 8,
+            "statements": 12,
+            "independentChecks": 12,
             "documentaryChecks": 7,
             "verifiedTimelineEvents": 2
           },
-          "nextAction": "Cotejar audio y discrepancia 44/444; seguir el vídeo y contrastar afirmaciones sobre apoyo militar y respuesta a armas químicas."
+          "nextAction": "TXT sin minutaje de Drive leído en su totalidad (20732 caracteres). Pendientes cotejo con el episodio y revisión editorial integral.",
+          "textAudit": {
+            "sha256": "87080ecc61fa177bd04402382d566ac07451349e01abe3ed6091db31ab425a81",
+            "totalCharacters": 20732,
+            "reviewedRanges": [
+              [
+                0,
+                5659
+              ],
+              [
+                5659,
+                11235
+              ],
+              [
+                11235,
+                16465
+              ],
+              [
+                16465,
+                20732
+              ]
+            ]
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "87080ecc61fa177bd04402382d566ac07451349e01abe3ed6091db31ab425a81",
+          "unit": "characters",
+          "totalUnits": 20732,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 5659,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Cabecera íntegra y apertura. Se conservan los contrastes previos sobre Mosaddeq, el sah anterior al golpe de 1953, la Revolución de 1979 y el error textual sobre los 444 días de cautiverio. Se mantienen los antecedentes de la guerra Irán-Irak y la evidencia histórica previa sobre su impacto humanitario y sobre Irán-Contra.",
+              "sha256": "0ee5e0945b7a34abd2c94a5891420ab3b63ea9e1ec8330bf9fa27aa03f0e8f0b"
+            },
+            {
+              "start": 5659,
+              "end": 11235,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se sigue la evolución de relaciones regionales, sanciones, acuerdo nuclear de 2015, retirada estadounidense de 2018 y escalada entre 2020 y 2023. Se reusan los antecedentes de la retirada y la entrada de Soleimani. Las interpretaciones sobre intenciones y equilibrio regional permanecen atribuidas.",
+              "sha256": "18bfa6e6e503a323005142c33882a4ebbec1929abf9e7cdf40237a488036cf95"
+            },
+            {
+              "start": 11235,
+              "end": 16465,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Revisión cronológica general de la escalada regional de 2024 y del paso hacia la confrontación de 2025. Se precisa que Nasralá asumió la secretaría general en 1992. Se distingue la valoración del narrador sobre el programa nuclear de lo que el OIEA declara poder verificar.",
+              "sha256": "fa1c2a964a38ec1eb4d32d76ee74b904ba2c396c6023671923abf2c7f33fc358"
+            },
+            {
+              "start": 16465,
+              "end": 20732,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa del intervalo exacto del TXT de Drive y cotejo con las anotaciones existentes.",
+              "findings": "Se contrastan el anuncio de alto el fuego en junio de 2025, el inicio de las protestas en diciembre de 2025 y el contexto internacional ya documentado del 28 de febrero de 2026. La relatora de la ONU registra depreciación del rial. Las cifras de represión y las explicaciones sobre intenciones conservan su atribución. Se revisan la despedida y todos los espacios de cierre.",
+              "sha256": "0a86fffeda29fd0e8af559d4a8f4f0493ec3e7e785775ec5f8c96e7d4c746dbf"
+            }
+          ]
         }
       },
       {
