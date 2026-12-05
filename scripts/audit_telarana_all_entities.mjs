@@ -97,7 +97,17 @@ for(const [id,item] of Object.entries(media)){
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
   Boolean(item.author?.trim()&&item.caption?.trim());
- assert(commons||museum||boe||borme||rijks||article||eu||federal||loc,"Falta una ficha pública de procedencia y licencia: "+id);
+ const historicalPlate=credit.origin==="https://beatrice1838.org"&&credit.pathname==="/source-records/plate-sarc"&&
+  item.image==="./entity-media/archivo-sarcofago-micerinos-1840.webp";
+ const lucian=credit.origin==="https://archive.org"&&
+  credit.pathname==="/details/worksoflucianofs04luciuoft/page/78/mode/2up"&&
+  item.image==="./entity-media/archivo-muerte-peregrino-1905.webp";
+ const misson=credit.origin==="https://www.gutenberg.org"&&credit.pathname==="/ebooks/57005"&&
+  item.image==="./entity-media/archivo-capitan-misson-1728.webp";
+ const upham=credit.origin==="https://archive.org"&&credit.pathname==="/details/cihm_34248/page/n102/mode/1up"&&
+  item.image==="./entity-media/archivo-witch-cake-upham-1867.webp";
+ const historical=(historicalPlate||lucian||misson||upham)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ assert(commons||museum||boe||borme||rijks||article||eu||federal||loc||historical,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
