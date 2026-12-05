@@ -37,7 +37,13 @@ const editorialEpisodeGraphics = new Set([
   'dM5lCZoqDhU', '8RbQvoPkoAs', 'm7e8w1wkh9w',
   'Mcx1aX_xZ8s', 'qqJgP3bsBzo', 'MTZNjShrrfk', 'AA-oFBdweKA', '-TKfZ_6izeE',
   'OlGWnalF1dk', 'G6EuuX3NPD4', 'InZ1s9rGzvc', 'XhBNnugYrJs', '4XnmPgEvQf4',
-  'Rghd1Jcmaxo', 'hMzBJCm6y6U', 'Or20NY846m4', '23T7OIwjAcE', 'jxyLtYfYGpc'
+  'Rghd1Jcmaxo', 'hMzBJCm6y6U', 'Or20NY846m4', '23T7OIwjAcE', 'jxyLtYfYGpc',
+  'eYDJs5AEsyw', 'F13bdJQU_wY', 'VeNxlxUbWw8', 'TY4jX9Mm2gM', '049puh0OU-s',
+  'IN20-dpMlHM', 'i47Rk-HSmJA', 'H-UsLEHgzOU', 'T2QcHXCWIcY', 'twUGI6G4Pk8',
+  '-924WXL0a0g', 'w884RpCNgEY', '1m37kO6NQjE', 'InkGu4xPxRw', 'nJbZdyJN5Pw',
+  'aM-M0psJXHI', '6TGKgjFSl-0', 'RV3CUavdSac', 'yQGw-zlT-zk', 'WCO4X1q1WsM',
+  'jxB9htjWne4', '7B8MJv7M-ng', 'V5xX485pGYM', '6d-8GIX4dns', 'bX9nITnXfYY',
+  'C0v5yRLdFHo'
 ]);
 let books=[],book=null,episode=null,visuals={version:1,books:{}};
 function amazonUrl(b){const u=String(b.amazonUrl||'');return /^https:\/\/www\.amazon\.es\/s\?/i.test(u)?u:'https://www.amazon.es/s?i=stripbooks&k='+encodeURIComponent([b.title,b.author].filter(Boolean).join(' '))}
