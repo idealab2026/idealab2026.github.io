@@ -71,6 +71,14 @@ class BibliotecaTests(unittest.TestCase):
                 self.assertRegex(volume["id"], r"^tomo-[a-z0-9-]+$")
                 self.assertEqual(volume["image"], f"./infografias/{slug}/{volume['id']}.png")
                 paths.append((volume["id"], volume["image"]))
+            if "evidence" in block:
+                self.assertEqual(slug, "esto-no-existe")
+                prefix = f"./infografias/{slug}/datos-principales"
+                image_path = block["evidence"]
+                file = ROOT / "biblioteca-montecristo" / image_path.removeprefix("./")
+                data = file.read_bytes()
+                self.assertTrue(data.startswith(b"\x89PNG\r\n\x1a\n"), file)
+                self.assertEqual(image_path, f"{prefix}-{hashlib.sha256(data).hexdigest()[:12]}.png")
             originals = dict(paths)
             for name, image_path in block.get("revisions", {}).items():
                 self.assertIn(name, originals)
