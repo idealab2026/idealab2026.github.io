@@ -971,14 +971,20 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 13,
       "targetStatements": 27,
       "targetReferences": 9,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 4,
-      "recordedChecks": 11,
-      "originalUnavailable": false
+      "recordedStatements": 17,
+      "recordedChecks": 24,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 4462,
+        "totalSegments": 4462,
+        "complete": false
+      }
     }
   },
   {
@@ -999,14 +1005,20 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 18,
       "targetStatements": 36,
       "targetReferences": 12,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 6,
-      "recordedChecks": 0,
-      "originalUnavailable": false
+      "recordedStatements": 13,
+      "recordedChecks": 7,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 6104,
+        "totalSegments": 6104,
+        "complete": false
+      }
     }
   },
   {
@@ -1027,13 +1039,13 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 29,
       "targetStatements": 49,
       "targetReferences": 17,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "characters",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 5,
-      "recordedChecks": 3,
+      "recordedStatements": 11,
+      "recordedChecks": 9,
       "originalUnavailable": false
     }
   },
@@ -1052,13 +1064,13 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 12,
       "targetReferences": 5,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "characters",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 10,
-      "recordedChecks": 2,
+      "recordedStatements": 15,
+      "recordedChecks": 7,
       "originalUnavailable": false
     }
   },
@@ -1079,13 +1091,13 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 23,
       "targetStatements": 39,
       "targetReferences": 13,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "characters",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 13,
-      "recordedChecks": 17,
+      "recordedStatements": 18,
+      "recordedChecks": 22,
       "originalUnavailable": false
     }
   },
@@ -1104,13 +1116,13 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 12,
       "targetReferences": 5,
-      "textCoverage": null,
-      "textBasis": null,
+      "textCoverage": 100,
+      "textBasis": "characters",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 8,
-      "recordedChecks": 8,
+      "recordedStatements": 12,
+      "recordedChecks": 12,
       "originalUnavailable": false
     }
   },
