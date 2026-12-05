@@ -5,11 +5,43 @@ window.IDEA_TELARANA_F55_REVIEW = {
     "sourceOrder": 55,
     "title": "F55 · Éxodo y Moisés: arqueología y relato",
     "url": "https://www.youtube.com/watch?v=00iUpGp4Iko",
-    "reviewStage": "segunda_revision_critica_estela_hicsos_sallier_sargon_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Transcripción automática sin audio cotejado. Se distinguen testimonio, relato religioso, documentos antiguos e hipótesis; la ausencia de prueba no demuestra inexistencia absoluta. 17-11-2026: segunda revisión con TXT NotebookLM privado y corrección de 9 offsets históricos que eran aproximados: todas las referencias existentes ahora apuntan al término literal. Estela de Merneptah (~1208 a. C.) referencia Israel en Canaán, NO confirma Israel en Egipto; Beni Hasan 'aamu' 37 y jefe Abisha según Ministerio egipcio, NO israelitas identificados; OEAW Tell el-Dab'a/Qantir distingue Avaris y Pi-Ramsés; Sallier I es relato literario copiado en época de Merneptah, NO carta contemporánea; leyenda Sargón K.3401 copia neoasiria s. VII a. C., no documento del III milenio; versiones de Éxodo 14 admiten modelos textuales alternativos. Nuevas citas solo como anclas TXT, nunca audio/minutos. Las fuentes académicas externas no se atribuyen al vídeo."
+    "methodologicalNote": "Transcripción automática sin audio cotejado. Se distinguen testimonio, relato religioso, documentos antiguos e hipótesis; la ausencia de prueba no demuestra inexistencia absoluta. 17-11-2026: segunda revisión con TXT NotebookLM privado y corrección de 9 offsets históricos que eran aproximados: todas las referencias existentes ahora apuntan al término literal. Estela de Merneptah (~1208 a. C.) referencia Israel en Canaán, NO confirma Israel en Egipto; Beni Hasan 'aamu' 37 y jefe Abisha según Ministerio egipcio, NO israelitas identificados; OEAW Tell el-Dab'a/Qantir distingue Avaris y Pi-Ramsés; Sallier I es relato literario copiado en época de Merneptah, NO carta contemporánea; leyenda Sargón K.3401 copia neoasiria s. VII a. C., no documento del III milenio; versiones de Éxodo 14 admiten modelos textuales alternativos. Nuevas citas solo como anclas TXT, nunca audio/minutos. Las fuentes académicas externas no se atribuyen al vídeo.",
+    "canonicalDriveReview": {
+      "sha256": "b40c48381ccc4b26d8375eb96918e2047aa5749badb2f7ca35c6bb1d087fe349",
+      "unit": "characters",
+      "totalUnits": 52575,
+      "batches": [
+        {
+          "start": 0,
+          "end": 10500,
+          "sha256": "9380911c16256c87192c389e0efa905e60c17420b9e99d96c4399abf23274ddf"
+        },
+        {
+          "start": 10500,
+          "end": 21000,
+          "sha256": "41b3f25843528fd94d508d9dcb2811f37d3bec923b756b874652edd9720e5bc2"
+        },
+        {
+          "start": 21000,
+          "end": 31500,
+          "sha256": "4cf7a94f7f7ef6d0f7261e32c7232a61f71b0810484873a6ef77c9d27263de7c"
+        },
+        {
+          "start": 31500,
+          "end": 42000,
+          "sha256": "2ae4e70dc7638188982d6a52eca40e32d076a43ee9a838a711e7e515860d2e05"
+        },
+        {
+          "start": 42000,
+          "end": 52575,
+          "sha256": "cc19ffe13cbcbf54bf8c05d193e56300aa68b0732a37f86fffd287402fba6407"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -134,6 +166,17 @@ window.IDEA_TELARANA_F55_REVIEW = {
           "transcriptCharOffset": 23790,
           "transcriptSearch": "ixos como príncipes",
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f55-exodo",
+          "title": "F55 · Yakubher en los sellos egipcios",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=93",
+          "status": "verificacion-externa",
+          "text": "El British Museum documenta un sello de esteatita (EA40741) con el nombre Yakubher. La inscripción acredita el nombre en su contexto egipcio. La semejanza con el nombre Jacob no identifica a su portador con el patriarca del Génesis.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -191,7 +234,19 @@ window.IDEA_TELARANA_F55_REVIEW = {
       "source": "https://www.thetorah.com/article/the-exodus-story-as-jewish-mnemohistory",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f55-exodo",
+          "title": "F55 · Relieves de Qadesh y acuerdo con Hattusili III",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://digitallibrary.un.org/nanna/record/3813098/files/HQ_245_Rev_1.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1",
+          "status": "verificacion-externa",
+          "text": "El texto del tratado entre Ramsés II y Hattusili III se conserva en una versión acadia hallada en Hattusa y en una versión jeroglífica de Karnak. El acuerdo corresponde a un episodio diplomático posterior a la batalla de Qadesh y debe distinguirse de sus relieves conmemorativos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f55-beni-hasan",
@@ -259,6 +314,17 @@ window.IDEA_TELARANA_F55_REVIEW = {
           "transcriptCharOffset": 49001,
           "transcriptSearch": "Agenaton",
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f55-exodo",
+          "title": "F55 · Akenatón y Moisés en la obra de Jan Assmann",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.5743/cairo/9789774166310.001.0001",
+          "status": "verificacion-externa",
+          "text": "En From Akhenaten to Moses, Jan Assmann compara las transformaciones religiosas asociadas a ambas figuras y sus tradiciones de memoria. El paralelismo teológico es objeto de interpretación histórica y literaria. La relación biográfica entre ambos personajes carece de demostración en este contraste.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -304,6 +370,17 @@ window.IDEA_TELARANA_F55_REVIEW = {
           "transcriptCharOffset": 39539,
           "transcriptSearch": "fondo del Mar Rojo",
           "audioVerified": false
+        },
+        {
+          "episodeId": "idealab-f55-exodo",
+          "title": "F55 · El colgante del papiro Westcar",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://inscriptionslibrary.bibalex.org/Presentation/Monument.aspx?INS_ID=13&Lang=en&MON_ID=2857",
+          "status": "verificacion-externa",
+          "text": "La traducción de la Bibliotheca Alexandrina atribuye a Djadjaemankh, sacerdote lector de Esnefru, el prodigio de apartar el agua de un lago para recuperar el colgante de una remera. Djedi protagoniza otro de los cuentos del papiro. La comparación con el Éxodo es un paralelo literario.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
