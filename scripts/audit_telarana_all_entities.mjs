@@ -95,10 +95,15 @@ for(const [id,item] of Object.entries(media)){
   /^\.\/entity-media\/(heritage|entropy|information)-/.test(item.image);
  const nature=credit.origin==="https://www.nature.com"&&/^\/articles\/s[0-9-]+[a-z0-9]\/figures\/[0-9]+$/.test(credit.pathname)&&
   /^\.\/entity-media\/(scientific-reports|nature)-/.test(item.image);
+ const springerFigure=credit.pathname.match(/^\/article\/10\.1007\/(s[0-9-]+)\/figures\/([1-9][0-9]*)$/);
+ const springer=credit.origin==="https://link.springer.com"&&springerFigure&&
+  item.image===`./entity-media/springer-${springerFigure[1]}-f${springerFigure[2]}.webp`;
+ const whiteSands=credit.origin==="https://pmc.ncbi.nlm.nih.gov"&&credit.pathname==="/articles/PMC13666055/"&&
+  credit.hash==="#F3"&&item.image==="./entity-media/science-advances-aeh0707-f3.webp";
  const frontiers=credit.origin==="https://www.frontiersin.org"&&
   /^\/journals\/marine-science\/articles\/10\.3389\/fmars\.[0-9]{4}\.[0-9]+\/full$/.test(credit.pathname)&&
   /^\.\/entity-media\/frontiers-[a-z0-9-]+\.webp$/.test(item.image);
- const article=(plos||mdpi||nature||frontiers)&&item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const article=(plos||mdpi||nature||springer||whiteSands||frontiers)&&item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
   /^CELEX:[35][0-9]{4}(R|IP)[0-9]{4}$/.test(celex)&&
