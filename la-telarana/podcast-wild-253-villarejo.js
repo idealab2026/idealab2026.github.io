@@ -56,12 +56,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 3607,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "actividad sindical, excedencia, GAL, financiación y comienzo de hipótesis sobre Carrero Blanco; texto automático sin cotejo audio"
+        },
+        {
+          "startSec": 3607,
+          "endSec": 4818,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "Carrero, CIA, archivos incautados, supuesta contratación por inteligencia, CNI y operaciones internacionales; transcripción automática sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 3603,
-      "coveragePercent": 19.792353328938695,
-      "nextStartSec": 3607,
+      "reviewedSeconds": 4814,
+      "coveragePercent": 26.444737420347174,
+      "nextStartSec": 4818,
       "audioVerified": false,
       "checks": [
         {
@@ -153,11 +159,52 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "La STC 68/2001 documenta la condena de José Barrionuevo por malversación y detención ilegal en la causa Marey; no prueba participación de Villarejo.",
           "status": "verificado_documento_institucional",
           "ref": "https://www.boe.es/diario_boe/txt.php?id=BOE-T-2001-6813"
+        },
+        {
+          "statement": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/"
+        },
+        {
+          "statement": "La ley define funciones y sujeción al ordenamiento jurídico del CNI; no proporciona porcentajes de personal operativo ni confirma la contratación privada alegada.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628"
+        },
+        {
+          "statement": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml"
+        },
+        {
+          "statement": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm"
+        },
+        {
+          "statement": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters"
+        },
+        {
+          "statement": "El telegrama de 22/12/1973 confirma reunión de Kissinger con Carrero el 19/12 y salida de Madrid ese día. No acredita que se adelantara deliberadamente el viaje ni complicidad en el atentado. Se reutiliza hito F01.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195"
+        },
+        {
+          "statement": "El memorando FRUS 197, sin fecha, pide actualizar el estudio de política hacia España por la muerte de Carrero y la política española sobre bases durante la guerra de octubre de 1973. No acredita uso clandestino concreto ni nexo causal con el atentado.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d197"
+        },
+        {
+          "statement": "El epílogo del inspector general fecha la firma del informe sobre CIA-Contra-cocaína el 17/12/1997.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://oig.justice.gov/sites/default/files/archive/special/9712/epilogue.htm"
         }
       ],
       "crossSourceTimelineReferences": [
         "study-f01-huelga-policia-villarejo-1980",
-        "study-v1-carrero-1973"
+        "study-v1-carrero-1973",
+        "study-f01-kissinger-visita-informe-1973"
       ],
       "timelineEventIds": [
         "study-twp253-boe-ingreso-1972",
@@ -167,9 +214,13 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-twp253-ley55-1978",
         "study-twp253-rtve-1981",
         "study-twp253-marey-sentencia-1998",
-        "study-twp253-frus-memo-1973"
+        "study-twp253-frus-memo-1973",
+        "study-twp253-cia-1947",
+        "study-twp253-cni-filtraciones-2023",
+        "study-twp253-oig-contra",
+        "study-twp253-atf-fast-furious"
       ],
-      "updatedAt": "2026-12-04"
+      "updatedAt": "2026-12-05"
     }
   },
   "nodes": [
@@ -316,6 +367,96 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "episodeId": "wild-project-253-villarejo-2024",
           "title": "F06 · tercer tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 3607,
+          "text": "Atribuye a la CIA la muerte de Carrero y afirma que Kissinger adelantó su viaje. La documentación consultada confirma la visita, no la imputación.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 3789,
+          "text": "Cuestiona el acceso de su defensa a grabaciones y archivos incautados. No se ha revisado el inventario judicial completo.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4027,
+          "text": "Afirma haber trabajado como contratista de los servicios secretos en excedencia. No se han recuperado contratos ni órdenes.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4246,
+          "text": "Refiere conversaciones con Cospedal y atribuye motivaciones a Sanz Roldán. No se corroboran los detalles de esas afirmaciones.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4395,
+          "text": "Alega financiación de fuentes españolas por la CIA. La investigación de 2023 no demuestra una práctica sistemática.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4491,
+          "text": "Generaliza la participación de la DEA en tráfico de drogas. No aporta evidencia cuantitativa verificable.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4553,
+          "text": "Invoca Irán-Contra; distinguir tráfico de algunos simpatizantes de una supuesta dirección institucional del narcotráfico.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4571,
+          "text": "Atribuye a una operación estadounidense en México una finalidad de favorecer a un cartel. La documentación consultada no demuestra esa finalidad.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4675,
+          "text": "Formula otras acusaciones relativas a una operación antidroga; no corroboradas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 4735,
+          "text": "Expresa valoraciones de servicios de inteligencia extranjeros y afirma contactos con la CIA; no acreditar vínculos personales solo por testimonio.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · declaración atribuida",
           "publishedAt": "2024-01-04",
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
         }
@@ -806,6 +947,111 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis."
         }
       ]
+    },
+    {
+      "id": "twp253-cia-1947",
+      "name": "National Security Act de 1947 y creación de la CIA",
+      "kind": "Norma y contexto institucional",
+      "subtitle": "1947-07-26",
+      "source": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/",
+      "note": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 3665,
+          "status": "contraste_independiente",
+          "source": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/",
+          "text": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas."
+        }
+      ]
+    },
+    {
+      "id": "twp253-cni-ley11-2002",
+      "name": "Ley 11/2002 reguladora del CNI",
+      "kind": "Norma",
+      "subtitle": "2002-05-06",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+      "note": "La ley define funciones y sujeción al ordenamiento jurídico del CNI; no proporciona porcentajes de personal operativo ni confirma la contratación privada alegada.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 4365,
+          "status": "contraste_independiente",
+          "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+          "text": "La ley define funciones y sujeción al ordenamiento jurídico del CNI; no proporciona porcentajes de personal operativo ni confirma la contratación privada alegada."
+        }
+      ]
+    },
+    {
+      "id": "twp253-cni-filtraciones-2023",
+      "name": "Investigación judicial por presunta filtración de información del CNI a EE. UU.",
+      "kind": "Actuación judicial referida por prensa",
+      "subtitle": "2023-12-04",
+      "source": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml",
+      "note": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 4472,
+          "status": "contraste_independiente",
+          "source": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml",
+          "text": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención."
+        }
+      ]
+    },
+    {
+      "id": "twp253-oig-contra",
+      "name": "Informe del inspector general del DOJ sobre la controversia CIA-Contra-cocaína",
+      "kind": "Informe de supervisión institucional",
+      "subtitle": "1997-12-17",
+      "source": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm",
+      "note": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 4553,
+          "status": "contraste_independiente",
+          "source": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm",
+          "text": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación."
+        }
+      ]
+    },
+    {
+      "id": "twp253-atf-fast-furious",
+      "name": "Comparecencia del inspector general sobre Fast and Furious",
+      "kind": "Documento de control parlamentario",
+      "subtitle": "2012-09-20",
+      "source": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters",
+      "note": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · cuarto tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 4571,
+          "status": "contraste_independiente",
+          "source": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters",
+          "text": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado."
+        }
+      ]
     }
   ],
   "edges": [
@@ -1157,6 +1403,66 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "documentado",
       "note": "El memorando desclasificado informa de la reivindicación de ETA y analiza las consecuencias políticas del atentado. No aporta prueba de participación estadounidense ni permite excluir por sí solo cualquier hipótesis.",
       "source": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2Ed2/d196",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo4-0",
+      "a": "twp253-cia-1947",
+      "b": "twp253-episodio",
+      "type": "Contexto institucional",
+      "confidence": "documentado",
+      "note": "La CIA identifica a la OSS como antecedente y la ley firmada el 26/07/1947 como base de su creación. No acredita acusaciones sobre operaciones concretas.",
+      "source": "https://www.cia.gov/stories/story/ask-molly-the-national-security-act-of-1947/",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo4-1",
+      "a": "twp253-cni-ley11-2002",
+      "b": "twp253-cni",
+      "type": "Marco jurídico",
+      "confidence": "documentado",
+      "note": "La ley define funciones y sujeción al ordenamiento jurídico del CNI; no proporciona porcentajes de personal operativo ni confirma la contratación privada alegada.",
+      "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-8628",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo4-2",
+      "a": "twp253-cni-filtraciones-2023",
+      "b": "twp253-cni",
+      "type": "Investigación institucional referida",
+      "confidence": "parcial",
+      "note": "RTVE recoge la confirmación de la ministra de Defensa de una investigación y detenciones en septiembre de 2023. No establece condena, identidad de receptores ni práctica sistemática. Fecha de confirmación pública, no de detención.",
+      "source": "https://www.rtve.es/noticias/20231204/juez-investiga-a-agentes-del-cni-por-filtrar-a-estados-unidos-informacion-reservada/2464486.shtml",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo4-3",
+      "a": "twp253-oig-contra",
+      "b": "twp253-episodio",
+      "type": "Contraste de alegación histórica",
+      "confidence": "documentado",
+      "note": "El resumen documenta traficantes que apoyaron a la Contra y una intervención de la CIA en un caso de devolución de dinero; no sustenta las principales acusaciones periodísticas ni examina integralmente la conducta de la CIA. Fecha de firma según epílogo, no de publicación.",
+      "source": "https://oig.justice.gov/sites/default/files/legacy/special/9712/exsump1.htm",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo4-4",
+      "a": "twp253-atf-fast-furious",
+      "b": "twp253-episodio",
+      "type": "Contraste institucional de operación mencionada",
+      "confidence": "documentado",
+      "note": "El Departamento de Justicia registra la comparecencia de Michael Horowitz sobre la revisión de la operación de ATF. No confirma la finalidad de favorecer a un cartel que atribuye el entrevistado.",
+      "source": "https://www.justice.gov/ola/report-office-inspector-general-review-atfs-operation-fast-and-furious-and-related-matters",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
