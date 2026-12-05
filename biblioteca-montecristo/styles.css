@@ -26,3 +26,8 @@ header .brand span{display:inline-block;white-space:nowrap}
 @media(max-width:350px){header .brand span{font-size:.58rem;letter-spacing:.08em}header .back{font-size:.64rem}}
 
 .episode-n:empty{visibility:hidden}
+
+.evidence-zoom{display:block;width:100%;border:0;padding:0;background:transparent}
+.evidence-zoom:focus-visible{outline:2px solid var(--ink);outline-offset:-3px}
+.evidence-sources{margin-top:16px}
+.evidence-sources summary{cursor:pointer;font-weight:650}

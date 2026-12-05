@@ -63,7 +63,33 @@ function graphicPath(b,ch){
      /^[a-f0-9]{12}\.png$/.test(revision.slice(base.length+1))) return revision;
   return path===base+'.png'?path:null;
 }
-function renderGraphic(container,b,ch,download){const root=visuals.books&&visuals.books[b.slug];const valid=(p)=>typeof p==='string'&&p.startsWith('./infografias/'+b.slug+'/')&&/^[a-zA-Z0-9_-]+[.]png$/.test(p.split('/').pop());if(!ch&&root&&Array.isArray(root.volumes)&&root.volumes.length){const volumes=root.volumes.filter(v=>v&&/^tomo-[a-z0-9-]+$/.test(v.id)&&valid(v.image));if(volumes.length){container.replaceChildren();volumes.forEach(v=>{const section=el('section','volume-graphic');const head=el('div','volume-heading');head.append(el('strong','',v.label||v.id));const link=el('a','button small','↓ Descargar PNG');link.href=v.image;link.download=v.id+'-notebooklm.png';head.append(link);const img=el('img','notebooklm-image');img.src=v.image;img.alt='Infografía NotebookLM '+(v.label||v.id)+' de '+b.title;img.loading='lazy';section.append(head,img);container.append(section)});download.textContent='↓ Primer tomo PNG';download.onclick=()=>{const a=el('a');a.href=volumes[0].image;a.download=volumes[0].id+'-notebooklm.png';document.body.append(a);a.click();a.remove()};return true}}const path=graphicPath(b,ch);container.replaceChildren();if(path){const img=el('img','notebooklm-image');img.src=path;const editorial=ch?editorialEpisodeGraphics.has(ch.id):editorialBookGraphics.has(b.slug);img.alt='Infografía de '+(editorial?'IDEA LAB':'NotebookLM')+': '+(ch?ch.title:b.title);img.loading='lazy';img.addEventListener('click',()=>{const dlg=document.createElement('dialog');dlg.className='image-lightbox';const large=el('img');large.src=path;large.alt=img.alt;const close=el('button','button','Cerrar ✕');close.addEventListener('click',()=>dlg.close());dlg.append(close,large);dlg.addEventListener('close',()=>dlg.remove());document.body.append(dlg);dlg.showModal()});container.append(img);download.textContent='↓ Descargar PNG';download.onclick=()=>{const a=el('a');a.href=path;a.download=(ch?ch.id:'libro')+(editorial?'-infografia.png':'-notebooklm.png');document.body.append(a);a.click();a.remove()};return true}const svg=ch?episodeGraphic(b,ch):makeBookGraphic(b);container.append(svg);download.textContent='↓ Esquema SVG';download.onclick=()=>downloadSvg(svg,'esquema-provisional-'+b.slug+'-'+(ch?ch.id:'libro')+'.svg');return false}
+function openInfographic(path,alt){
+  const dialog=el('dialog','image-lightbox');
+  const close=el('button','button','Cerrar ✕');
+  const image=el('img');
+  image.src=path;
+  image.alt=alt;
+  close.addEventListener('click',()=>dialog.close());
+  dialog.append(close,image);
+  dialog.addEventListener('close',()=>dialog.remove());
+  document.body.append(dialog);
+  dialog.showModal();
+}
+function bookEvidencePath(b){
+  if(b.slug!=='esto-no-existe')return null;
+  const path=visuals.books?.[b.slug]?.evidence;
+  return typeof path==='string' && /^\.\/infografias\/esto-no-existe\/datos-principales-[a-f0-9]{12}\.png$/.test(path)?path:null;
+}
+function renderBookEvidence(b){
+  const path=bookEvidencePath(b);
+  $('book-evidence').classList.toggle('hidden',!path);
+  if(!path)return;
+  const image=$('book-evidence-image');
+  image.src=path;
+  $('book-evidence-download').href=path;
+  $('book-evidence-open').onclick=()=>openInfographic(path,image.alt);
+}
+function renderGraphic(container,b,ch,download){const root=visuals.books&&visuals.books[b.slug];const valid=(p)=>typeof p==='string'&&p.startsWith('./infografias/'+b.slug+'/')&&/^[a-zA-Z0-9_-]+[.]png$/.test(p.split('/').pop());if(!ch&&root&&Array.isArray(root.volumes)&&root.volumes.length){const volumes=root.volumes.filter(v=>v&&/^tomo-[a-z0-9-]+$/.test(v.id)&&valid(v.image));if(volumes.length){container.replaceChildren();volumes.forEach(v=>{const section=el('section','volume-graphic');const head=el('div','volume-heading');head.append(el('strong','',v.label||v.id));const link=el('a','button small','↓ Descargar PNG');link.href=v.image;link.download=v.id+'-notebooklm.png';head.append(link);const img=el('img','notebooklm-image');img.src=v.image;img.alt='Infografía NotebookLM '+(v.label||v.id)+' de '+b.title;img.loading='lazy';section.append(head,img);container.append(section)});download.textContent='↓ Primer tomo PNG';download.onclick=()=>{const a=el('a');a.href=volumes[0].image;a.download=volumes[0].id+'-notebooklm.png';document.body.append(a);a.click();a.remove()};return true}}const path=graphicPath(b,ch);container.replaceChildren();if(path){const img=el('img','notebooklm-image');img.src=path;const editorial=ch?editorialEpisodeGraphics.has(ch.id):editorialBookGraphics.has(b.slug);img.alt='Infografía de '+(editorial?'IDEA LAB':'NotebookLM')+': '+(ch?ch.title:b.title);img.loading='lazy';img.addEventListener('click',()=>openInfographic(path,img.alt));container.append(img);download.textContent='↓ Descargar PNG';download.onclick=()=>{const a=el('a');a.href=path;a.download=(ch?ch.id:'libro')+(editorial?'-infografia.png':'-notebooklm.png');document.body.append(a);a.click();a.remove()};return true}const svg=ch?episodeGraphic(b,ch):makeBookGraphic(b);container.append(svg);download.textContent='↓ Esquema SVG';download.onclick=()=>downloadSvg(svg,'esquema-provisional-'+b.slug+'-'+(ch?ch.id:'libro')+'.svg');return false}
 
 const svgNS='http://www.w3.org/2000/svg';
 function node(tag,attrs,par){let n=document.createElementNS(svgNS,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,v));if(par)par.appendChild(n);return n}
@@ -159,7 +185,7 @@ $('book-graphic-caption').textContent=hasGraphic
   ? bookCredit+' Haz clic para ampliarla.'
   : 'Esquema provisional creado a partir de las descripciones del canal.';
 }
-function showBook(b){book=b;episode=null;$('landing').classList.add('hidden');$('reader').classList.add('active');$('book-title').textContent=b.title;$('book-topic').textContent=b.topic;$('book-subtitle').textContent=(b.author||'')+' · '+b.chapters.length+' vídeos documentados';const p=$('playlist-link');p.classList.toggle('hidden',!b.playlist);if(b.playlist)p.href=b.playlist;const amazon=$('amazon-book-link');amazon.href=amazonUrl(b);renderBookInfographic(b);
+function showBook(b){book=b;episode=null;$('landing').classList.add('hidden');$('reader').classList.add('active');$('book-title').textContent=b.title;$('book-topic').textContent=b.topic;$('book-subtitle').textContent=(b.author||'')+' · '+b.chapters.length+' vídeos documentados';const p=$('playlist-link');p.classList.toggle('hidden',!b.playlist);if(b.playlist)p.href=b.playlist;const amazon=$('amazon-book-link');amazon.href=amazonUrl(b);renderBookInfographic(b);renderBookEvidence(b);
 const nav=$('chapter-list');nav.replaceChildren(el('h2','', 'Vídeos del canal · '+b.chapters.length));if(b.slug==='conde-montecristo'){nav.append(el('p','meta','La numeración corresponde a los capítulos del libro, no a la posición en YouTube.'));const audit=montecristoCatalogAudit(b);if(audit)nav.append(el('p','meta',audit))}let chs=sortChapters(b);chs.forEach(ch=>{let btn=el('button','episode-row'),num=el('span','episode-n',chapterLabel(b,ch)),col=el('span');num.setAttribute('aria-hidden','true');col.append(el('strong','',shortTitle(ch.title,105)));col.append(el('small','',ch.date?new Date(ch.date).toLocaleDateString('es-ES',{day:'2-digit',month:'short',year:'numeric'}):'Ver capítulo'));btn.append(num,col);btn.addEventListener('click',()=>showEpisode(ch));btn.dataset.episode=ch.id;nav.append(btn)});if(chs.length)showEpisode(chs[0]);window.scrollTo({top:0,behavior:'smooth'})}
 function showEpisode(ch){episode=ch;document.querySelectorAll('.episode-row').forEach(b=>{let active=b.dataset.episode===ch.id;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'true':'false')});const area=$('episode');area.replaceChildren();area.append(el('span','eyebrow','VÍDEO ORIGINAL DEL CANAL'),el('h2','',ch.title));const video=el('div','video-box'),thumbnail=el('img');thumbnail.src=videoThumb(ch);thumbnail.alt='Miniatura del vídeo';thumbnail.loading='lazy';const play=el('button','play');play.type='button';play.setAttribute('aria-label','Reproducir el vídeo de YouTube');play.append(el('span','','▶'));play.addEventListener('click',()=>{const fr=el('iframe');fr.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(ch.id)+'?autoplay=1';fr.title=ch.title;fr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';fr.allowFullscreen=true;fr.referrerPolicy='strict-origin-when-cross-origin';video.replaceChildren(fr)});video.append(thumbnail,play);area.append(video);
 const bar=el('div','episode-toolbar');const meta=el('span','meta',ch.date?new Date(ch.date).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'}):'Vídeo del canal');const link=el('a','button small','Abrir en YouTube ↗');link.href=ch.url;link.target='_blank';link.rel='noopener noreferrer';bar.append(meta,link);area.append(bar);
@@ -205,11 +231,13 @@ function refreshInfographics(verifyCentral=false){
       lastInfographicsCheck=Date.now();
       document.documentElement.dataset.infographicsOrigin=origin;
       const previousBookPath=book && graphicPath(book,null);
+      const previousEvidencePath=book && bookEvidencePath(book);
       const previousEpisodePath=episode && graphicPath(book,episode);
       visuals=index;
-      const imageCount=Object.values(visuals.books||{}).reduce((sum,block)=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+(Array.isArray(block.volumes)?block.volumes.length:0),0);
+      const imageCount=Object.values(visuals.books||{}).reduce((sum,block)=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+(typeof block.evidence==='string'?1:0)+(Array.isArray(block.volumes)?block.volumes.length:0),0);
       $('infographic-count').textContent=imageCount;
       if(book && previousBookPath!==graphicPath(book,null)) renderBookInfographic(book);
+      if(book && previousEvidencePath!==bookEvidencePath(book)) renderBookEvidence(book);
       if(episode && previousEpisodePath!==graphicPath(book,episode)){
         renderEpisodeInfographic(document.querySelector('#episode .chapter-visual'),episode);
       }
