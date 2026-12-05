@@ -54,7 +54,7 @@ body.graph-expanded{overflow:hidden}
 #network .edge-hit.inactive{pointer-events:none}
 #network .node.dimmed{opacity:.42}
 #edge-mode[aria-pressed="true"]{border-color:#b88e5b;color:#ffd3a3}
-.photo-credit{display:block;font-size:.73rem;color:#a2c3d9;margin:5px 0 12px;text-decoration:underline;text-underline-offset:2px}
+.photo-credit{display:block;font-size:.73rem;color:#a2c3d9;margin:5px 0 12px}.photo-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
 /* Ficha lateral en pantalla completa. Reutiliza el inspector original:
    una sola ficha y un solo estado de selección, sin duplicar identificadores. */
@@ -716,7 +716,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261205-colecciones-museos"></script>
+<script src="./photo-catalog.js?v=20261205-facsimiles-y-museos"></script>
 <script src="./person-biographies.js?v=20261117-f58-bios"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261110-revision0910"></script>
@@ -1741,8 +1741,16 @@ img.onerror=function(){var replacement=N("div",iconForEntity(obj),"icon-fallback
 p.append(img);
 var media=entityImage(obj),legacyPage=photoPages.get(obj.id);
 if(media||legacyPage){
- var credit=N("a",media?[media.caption||"Imagen",media.author,media.license,media.provider||"Wikimedia Commons"].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons", "photo-credit");
- credit.href=media?media.source:legacyPage;credit.target="_blank";credit.rel="noopener noreferrer";p.append(credit);
+ var cc=media&&/^CC (BY(?:-SA)?) ([1-4]\.\d)(?: ([a-z]+))?$/i.exec(media.license||"");
+ var credit=N("div",null,"photo-credit");
+ var imageSource=N("a",media?[media.caption||"Imagen",media.author,media.provider||"Wikimedia Commons",cc?null:media.license].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons");
+ imageSource.href=media?media.source:legacyPage;imageSource.target="_blank";imageSource.rel="noopener noreferrer";credit.append(imageSource);
+ if(cc){
+  var licenseLink=N("a",media.license);
+  licenseLink.href="https://creativecommons.org/licenses/"+cc[1].toLowerCase()+"/"+cc[2]+"/"+(cc[3]?cc[3].toLowerCase()+"/":"");
+  licenseLink.target="_blank";licenseLink.rel="license noopener noreferrer";credit.append(" · ",licenseLink);
+ }
+ p.append(credit);
 }}p.append(N("h2",obj.name));p.append(N("span",obj.kind||"Entidad","badge"));if(obj.subtitle)p.append(N("span",obj.subtitle,"badge"));if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{if(obj.archiveNote){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note){p.append(N("p",obj.note))}showPodcastNotes(p,obj.podcastNotes)}if(obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
 else{p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
