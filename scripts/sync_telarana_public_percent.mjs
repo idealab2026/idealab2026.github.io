@@ -67,7 +67,8 @@ function progressV2(parent,registry){
  }
  const closed=parent.reviewComplete===true&&t.complete===true&&registry.reviewed.some(r=>r.order===parent.order);
  const audio=t.audioVerified===true||t.audioMatched===true||t.timecodedTranscriptAudioVerified===true||t.untimedTranscriptAudioVerified===true;
- return {version:2,targetEntities,targetStatements,targetReferences:Math.max(5,Math.ceil(targetStatements/3)),textCoverage,textBasis,anchorRecovery,closed:strictAudit?strictAudit.complete:closed,audioVerified:strictAudit?strict.audioVerified===true:audio,recordedStatements:Math.max(0,Number(s.statements)||0),recordedChecks:Math.max(0,Number(s.independentChecks)||0),originalUnavailable:parent.order===48||parent.order===49,...(strictAudit?{strictAudit}:{})};
+ const originalUnavailable=textCoverage===null&&(parent.order===48||parent.order===49);
+ return {version:2,targetEntities,targetStatements,targetReferences:Math.max(5,Math.ceil(targetStatements/3)),textCoverage,textBasis,anchorRecovery,closed:strictAudit?strictAudit.complete:closed,audioVerified:strictAudit?strict.audioVerified===true:audio,recordedStatements:Math.max(0,Number(s.statements)||0),recordedChecks:Math.max(0,Number(s.independentChecks)||0),originalUnavailable,...(strictAudit?{strictAudit}:{})};
 }
 const mismatches=[];
 for(const row of rows){
