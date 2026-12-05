@@ -5,11 +5,48 @@ window.IDEA_TELARANA_F41_REVIEW = {
     "sourceOrder": 41,
     "title": "F41 · Historia del Imperio otomano",
     "url": "https://www.youtube.com/watch?v=etoEJ27_j6s",
-    "reviewStage": "primera_revision_documental_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Texto automático sin minutajes ni cotejo audiovisual. Contiene posibles errores de siglo y de nombre que pueden provenir del reconocimiento; no se atribuyen al audio sin verificar. Los totales demográficos y militares se citan como estimaciones y no se presentan como cifras exactas."
+    "methodologicalNote": "Texto automático sin minutajes ni cotejo audiovisual. Contiene posibles errores de siglo y de nombre que pueden provenir del reconocimiento; no se atribuyen al audio sin verificar. Los totales demográficos y militares se citan como estimaciones y no se presentan como cifras exactas.",
+    "canonicalDriveReview": {
+      "sha256": "4e6e1ddff098b7c2b67ceb585b8f3d7dec51c4a879f552dc340a2095b0c3c79b",
+      "unit": "characters",
+      "totalUnits": 31067,
+      "batches": [
+        {
+          "start": 0,
+          "end": 5881,
+          "sha256": "d6fd6866eabcbd4a8ad3cc672328eb6b433ca53038861f25fa43eef03e52289f"
+        },
+        {
+          "start": 5881,
+          "end": 11412,
+          "sha256": "930c6d07bb5a63a1c33f60a1062604fca881490187cc418e2d5f0c55cf346e15"
+        },
+        {
+          "start": 11412,
+          "end": 17146,
+          "sha256": "8993187f6f6d1affdc0fbdeac324178ec9411bea91019358d68b7c1914efc735"
+        },
+        {
+          "start": 17146,
+          "end": 22758,
+          "sha256": "838854b6f4001988e2120d6c7c849b927301251ff27040573fcc6b4fb041bb77"
+        },
+        {
+          "start": 22758,
+          "end": 28504,
+          "sha256": "58d12780c718e51e662d7718964cead00b39b58f5a4967a51ff257adf32e1da2"
+        },
+        {
+          "start": 28504,
+          "end": 31067,
+          "sha256": "6574c6a724d27a9b59e8c1d8ccd5c966b13e1a559f9fc9d962c1d1e00facc9d9"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -50,6 +87,50 @@ window.IDEA_TELARANA_F41_REVIEW = {
           "timeSec": null,
           "status": "contraste_documental",
           "text": "El Metropolitan Museum sitúa el reinado de Osmán en torno a 1299–1324 y la Biblioteca del Congreso sitúa la abolición del sultanato en 1922."
+        },
+        {
+          "episodeId": "idealab-f41-imperio-otomano",
+          "title": "F41 · Kösem y la regencia durante la minoría de Murad IV",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://islamansiklopedisi.org.tr/kosem-sultan",
+          "status": "verificacion-externa",
+          "text": "Kösem Sultan era madre de Murad IV. Asumió la regencia cuando su hijo, todavía menor de edad, accedió al trono en 1623. Conservó influencia política durante el reinado de su segundo hijo, Ibrahim, y el de su nieto Mehmed IV.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f41-imperio-otomano",
+          "title": "F41 · La matanza de Quíos de 1822",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nationalgallery.gr/en/exhibitions/the-greek-war-of-independence-delacroix-and-the-french-painters-1815-1848/",
+          "status": "verificacion-externa",
+          "text": "La Galería Nacional de Grecia y el Metropolitan Museum documentan que la matanza de abril de 1822 asociada a la guerra de independencia griega ocurrió en Quíos. El TXT registra Kos como lugar. La atribución de esa forma al narrador requiere cotejo con el audio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f41-imperio-otomano",
+          "title": "F41 · Administración británica y anexión de Chipre",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.loc.gov/item/a22000924/",
+          "status": "verificacion-externa",
+          "text": "La Convención de Chipre de junio de 1878 permitió al Reino Unido ocupar y administrar la isla. La anexión británica se proclamó el 5 de noviembre de 1914, según el expediente conservado en la Biblioteca del Congreso.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f41-imperio-otomano",
+          "title": "F41 · La ocupación y el protectorado británico de Egipto",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://history.state.gov/historicaldocuments/frus1914Supp/d274",
+          "status": "verificacion-externa",
+          "text": "La ocupación militar británica de Egipto comenzó en 1882. La proclamación formal del protectorado se produjo el 18 de diciembre de 1914, al inicio de la Primera Guerra Mundial.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -280,6 +361,28 @@ window.IDEA_TELARANA_F41_REVIEW = {
           "timeSec": null,
           "status": "contraste_documental",
           "text": "La Biblioteca del Congreso fecha la firma el 24 de julio de 1923 y distingue la proclamación de la república del 29 de octubre del mismo año."
+        },
+        {
+          "episodeId": "idealab-f41-imperio-otomano",
+          "title": "F41 · La autonomía kurda prevista en el Tratado de Sèvres",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch10subch1",
+          "status": "verificacion-externa",
+          "text": "Los artículos 62 a 64 de Sèvres preveían elaborar un régimen de autonomía local para determinadas zonas de mayoría kurda y establecían condiciones para una eventual independencia. Este régimen quedó sin aplicación cuando el acuerdo de paz de Lausana sustituyó al de Sèvres.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f41-imperio-otomano",
+          "title": "F41 · De Sykes-Picot a la adjudicación de mandatos en San Remo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.un.org/unispal/es/history/origins-and-evolution-of-the-palestine-problem/part-i-1917-1947/",
+          "status": "verificacion-externa",
+          "text": "El acuerdo Sykes-Picot de 1916 trazó un reparto de zonas de influencia. La adjudicación de los mandatos se decidió en San Remo el 25 de abril de 1920. Francia recibió el de Siria y Líbano y el Reino Unido los de Palestina y Mesopotamia. El caso iraquí se instrumentó después mediante un tratado con Gran Bretaña.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
