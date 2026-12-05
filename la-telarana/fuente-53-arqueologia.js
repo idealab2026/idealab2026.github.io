@@ -6,11 +6,43 @@ window.IDEA_TELARANA_F53_REVIEW =
     "sourceOrder": 53,
     "title": "F53 · Pirámides y antiguo Egipto",
     "url": "https://www.youtube.com/watch?v=yhHoetTIARc",
-    "reviewStage": "tercera_revision_ampliada_karnak_diplomacia_mitos_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "El TXT automático no contiene minutajes fiables ni asignación de voces. «Goblitpay» se identifica tentativamente como Göbekli Tepe, «Eric Bondaniken» por la referencia al libro de Däniken y «Lord Carnarbon» como quinto conde de Carnarvon. La especulación sobre autismo de Howard Carter procede de una anécdota atribuida y NO es un diagnóstico verificable. Los diarios de Oxford y la ficha UNESCO son documentos independientes; hipótesis y mitos permanecen diferenciados. Se añaden contrastes de Ptah/Sejmet (CFEETK), Ruy González de Clavijo y Enrique III (Encyclopaedia Iranica), Pedro Páez (CSIC), Rapa Nui (Nature 2024) y Younger Dryas (PNAS). Las versiones fonéticas del TXT («Taj», «Segmet», «Felipe Segi», «Junger Dryas») siguen sin cotejo acústico; no se atribuyen errores a la voz del invitado. Las biografías independientes de Carter, Clavijo y Páez se entregan en campos estructurados para distinguirlas de las alegaciones relatadas en la entrevista."
+    "methodologicalNote": "El TXT automático no contiene minutajes fiables ni asignación de voces. «Goblitpay» se identifica tentativamente como Göbekli Tepe, «Eric Bondaniken» por la referencia al libro de Däniken y «Lord Carnarbon» como quinto conde de Carnarvon. La especulación sobre autismo de Howard Carter procede de una anécdota atribuida y NO es un diagnóstico verificable. Los diarios de Oxford y la ficha UNESCO son documentos independientes; hipótesis y mitos permanecen diferenciados. Se añaden contrastes de Ptah/Sejmet (CFEETK), Ruy González de Clavijo y Enrique III (Encyclopaedia Iranica), Pedro Páez (CSIC), Rapa Nui (Nature 2024) y Younger Dryas (PNAS). Las versiones fonéticas del TXT («Taj», «Segmet», «Felipe Segi», «Junger Dryas») siguen sin cotejo acústico; no se atribuyen errores a la voz del invitado. Las biografías independientes de Carter, Clavijo y Páez se entregan en campos estructurados para distinguirlas de las alegaciones relatadas en la entrevista.",
+    "canonicalDriveReview": {
+      "sha256": "cbb9eecb3d48119b60441d0f1db9075ebb4821a489336660a1a68e8f5ab5e954",
+      "unit": "characters",
+      "totalUnits": 52911,
+      "batches": [
+        {
+          "start": 0,
+          "end": 12000,
+          "sha256": "096010a4256b459e7ed103154357822f13c0637631dcba9007e866137d15ab6d"
+        },
+        {
+          "start": 12000,
+          "end": 24000,
+          "sha256": "607f3b3957116619dca685fdc5e67848490caddaf71a1c49ee76785e0e970160"
+        },
+        {
+          "start": 24000,
+          "end": 36000,
+          "sha256": "cad72983f6666050ae5044b70584971d34467794c70aabe5a81192a16b193f56"
+        },
+        {
+          "start": 36000,
+          "end": 48000,
+          "sha256": "6e60282269d84f989f67c074c39731e5ff91da3db55daf0fcf7fc3adf93f6973"
+        },
+        {
+          "start": 48000,
+          "end": 52911,
+          "sha256": "1b088e3a20ada8f7194fbc6ff581967ec18edbb3cb71c8ff1e34b15b63c1f050"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -22,7 +54,30 @@ window.IDEA_TELARANA_F53_REVIEW =
       "source": "https://www.youtube.com/watch?v=yhHoetTIARc",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f53-arqueologia",
+          "title": "F53 · El tabot en la celebración etíope del Timkat",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://ich.unesco.org/en/Decisions/14.COM/10.b.11",
+          "status": "verificacion-externa",
+          "text": "La UNESCO documenta que las parroquias etíopes llevan sus tabots en procesión durante la Epifanía. La práctica ritual acredita la tradición y el uso de réplicas del Arca de la Alianza.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f53-arqueologia",
+          "title": "F53 · La tradición del Arca en el Kəbrä Nägäśt",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://assets.cambridge.org/97805215/37223/sample/9780521537223ws.pdf#page=19",
+          "status": "verificacion-externa",
+          "text": "El Kəbrä Nägäśt contiene el relato tradicional de Menelik, hijo de Salomón y la reina de Saba. Los colofones estudiados sitúan la versión etiópica tras el final de la dinastía zagüe, a finales del siglo XIII. La datación del texto no permite fijar al siglo X el origen de la tradición oral.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-tito-vivas",
@@ -44,7 +99,30 @@ window.IDEA_TELARANA_F53_REVIEW =
       "source": "https://whc.unesco.org/en/list/86",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f53-arqueologia",
+          "title": "F53 · Qué detectó ScanPyramids en 2017",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1038/nature24647",
+          "status": "verificacion-externa",
+          "text": "Morishima y sus colaboradores detectaron mediante muones de rayos cósmicos un gran vacío sobre la Gran Galería de la pirámide de Keops. Tres sistemas de detección respaldaron el hallazgo. El estudio dejó indeterminada su función.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f53-arqueologia",
+          "title": "F53 · El corredor de la cara norte de Keops",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://doi.org/10.1038/s41467-023-36351-0",
+          "status": "verificacion-externa",
+          "text": "En 2023 un segundo estudio caracterizó un espacio en forma de corredor detrás del chevrón de la cara norte. Su posición y geometría permiten distinguirlo del gran vacío comunicado en 2017.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-gobekli",
@@ -152,6 +230,17 @@ window.IDEA_TELARANA_F53_REVIEW =
           "timeSec": null,
           "status": "relato_de_la_conversacion_sin_audio",
           "text": "La conversación distingue las huellas materiales de las hipótesis sobre las razones de los hechos. La arqueología puede contrastar interpretaciones, aunque no todas las motivaciones sean observables directamente."
+        },
+        {
+          "episodeId": "idealab-f53-arqueologia",
+          "title": "F53 · La reflexión de Edward O. Wilson sobre las humanidades",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nationalgeographic.com/science/article/141102-edward-wilson-meaning-existence-darwin-extraterrestrials-ngbooktalk",
+          "status": "verificacion-externa",
+          "text": "La charla retoma un argumento de The Meaning of Human Existence. Wilson presenta las humanidades como una expresión particular de nuestra especie y el posible encuentro con otra civilización como un ejercicio de reflexión.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
