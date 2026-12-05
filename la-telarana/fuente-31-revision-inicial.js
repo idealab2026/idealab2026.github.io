@@ -12,8 +12,150 @@ window.IDEA_TELARANA_F31_REVIEW = {
     "fullTranscriptPreservedInDrive": true,
     "transcriptFormat": "youtube_caption_segments_with_timestamps",
     "audioVerified": false,
-    "reviewStage": "primera_revision_cronometrada_temas_y_protagonistas",
-    "methodologicalNote": "Fuente F31 recuperada como subtítulos con 6.104 segmentos y marcas de tiempo hasta 03:19:44, archivada en Drive institucional privado. Los pasajes citados no se han cotejado con el audio. Las opiniones y afirmaciones geopolíticas de sus participantes se etiquetan como discurso atribuido, sin convertirlas en hechos ni relaciones entre actores."
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
+    "methodologicalNote": "Fuente F31 recuperada como subtítulos con 6.104 segmentos y marcas de tiempo hasta 03:19:44, archivada en Drive institucional privado. Los pasajes citados no se han cotejado con el audio. Las opiniones y afirmaciones geopolíticas de sus participantes se etiquetan como discurso atribuido, sin convertirlas en hechos ni relaciones entre actores.",
+    "canonicalDriveReview": {
+      "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+      "unit": "caption_segments",
+      "totalUnits": 6104,
+      "batches": [
+        {
+          "start": 0,
+          "end": 500,
+          "sha256": "7d840e4f1bed61573982c19c9a96b6b991d965e8c4db844678cfee4ff6da3e41"
+        },
+        {
+          "start": 500,
+          "end": 1000,
+          "sha256": "ea834774773869ab0a021806da5f20f5504ffdeb2ac31b2b962ba928c81503cc"
+        },
+        {
+          "start": 1000,
+          "end": 1500,
+          "sha256": "efaa44f55df6e1fd8f32c4be4e8fce4a55e2ddde7b93e1a3d9b2923a0346e3c1"
+        },
+        {
+          "start": 1500,
+          "end": 2000,
+          "sha256": "bfdea98601764485a6ec11b787b9dd93724dd8ce4cba0ed95e1934f59ee55a95"
+        },
+        {
+          "start": 2000,
+          "end": 2500,
+          "sha256": "e8aeef07e1be44a97fd3a339a5a04ded1c719453d1c8b791bafc3fb0bb1bece3"
+        },
+        {
+          "start": 2500,
+          "end": 3000,
+          "sha256": "9b6e3900d72c1427fdef472ea6ba822fea56e351bface8efc7b6fcdd209e5501"
+        },
+        {
+          "start": 3000,
+          "end": 3500,
+          "sha256": "d83cbc6d9dea20b29357fe757e0377726f02cccfe19d23085273b6c12a20cc71"
+        },
+        {
+          "start": 3500,
+          "end": 4000,
+          "sha256": "bc3b41c6a86b35feb65b0650530510ab60f186092cec13977285f50e194fed26"
+        },
+        {
+          "start": 4000,
+          "end": 4500,
+          "sha256": "a93674f368e9d292df6140938e0dd4a49cee155e6c2ac686a8dc0c13dac4f511"
+        },
+        {
+          "start": 4500,
+          "end": 5000,
+          "sha256": "a727e54a7067902a0a8aa75ae0303ddc3c43c7af8c690c98d00fba2615c91497"
+        },
+        {
+          "start": 5000,
+          "end": 5500,
+          "sha256": "76a4c91fd33fade863839b8339c1ea7734d38dcbefa0f8d43cc9cb47965dc2fb"
+        },
+        {
+          "start": 5500,
+          "end": 6000,
+          "sha256": "505fd690caa6947ffb781fe23d1f4c8b800d1748384253196bf59b1d3d5ec735"
+        },
+        {
+          "start": 6000,
+          "end": 6104,
+          "sha256": "207830b0658370ed001093c0c0b30feb573beca24e615ec06faa1aa73e817032"
+        }
+      ]
+    },
+    "strictAudit": {
+      "version": 1,
+      "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+      "sha256": "5e3d44d61ce34c8d52aa8dddc3d4634fe9089711c6a47106369c5f7293490ce8",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "totalSegments": 6104,
+      "reviewedRanges": [
+        [
+          0,
+          500
+        ],
+        [
+          500,
+          1000
+        ],
+        [
+          1000,
+          1500
+        ],
+        [
+          1500,
+          2000
+        ],
+        [
+          2000,
+          2500
+        ],
+        [
+          2500,
+          3000
+        ],
+        [
+          3000,
+          3500
+        ],
+        [
+          3500,
+          4000
+        ],
+        [
+          4000,
+          4500
+        ],
+        [
+          4500,
+          5000
+        ],
+        [
+          5000,
+          5500
+        ],
+        [
+          5500,
+          6000
+        ],
+        [
+          6000,
+          6104
+        ]
+      ],
+      "reviewedSegments": 6104,
+      "textCoverage": 100,
+      "lastReviewed": "2026-12-05",
+      "segmentIndex": "zero_based_half_open",
+      "nextSegment": 6104,
+      "audioVerified": false,
+      "fullEditorialQA": false,
+      "strictComplete": false,
+      "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+    }
   },
   "nodes": [
     {
@@ -27,7 +169,52 @@ window.IDEA_TELARANA_F31_REVIEW = {
       "topic3d": "global",
       "x": 11300,
       "y": 5150,
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Propuesta europea sobre emisiones de vehículos en 2035",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM%3A2025%3A995%3AFIN",
+          "status": "verificacion-externa",
+          "text": "El 16 de diciembre de 2025, la Comisión Europea presentó una propuesta de reducir del 100 % al 90 % el objetivo de reducción de CO₂ para la flota de turismos y furgonetas nuevos en 2035, respecto de 2021. La publicación correspondía a una propuesta legislativa. Pasaje de los subtítulos en 00:13:27. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Reservas probadas de crudo de Venezuela",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.eia.gov/international/content/analysis/countries_long/venezuela/pdf/venezuela_2024.pdf#page=10",
+          "status": "verificacion-externa",
+          "text": "La Agencia de Información Energética de Estados Unidos sitúa las reservas probadas de crudo de Venezuela en unos 303.000 millones de barriles en 2023, aproximadamente el 17 % de las reservas mundiales de crudo de ese año. Pasaje de los subtítulos en 01:17:03. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Competencia judicial en el caso sobre la Convención de Genocidio",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://api.icj-cij.org/sites/default/files/case-related/192/192-20240126-sum-01-00-en.pdf",
+          "status": "verificacion-externa",
+          "text": "La demanda de Sudáfrica contra Israel bajo la Convención sobre el Genocidio se tramita ante la Corte Internacional de Justicia como un litigio entre Estados. La resolución de 26 de enero de 2024 versa sobre medidas provisionales. Pasaje de los subtítulos en 01:37:24. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Adopción de la Agenda 2030",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://sdgs.un.org/2030agenda",
+          "status": "verificacion-externa",
+          "text": "Los Estados miembros de Naciones Unidas adoptaron la Agenda 2030 el 25 de septiembre de 2015. El documento reúne 17 objetivos y 169 metas. El texto dispone que la ejecución tenga en cuenta capacidades, prioridades y políticas nacionales. Pasaje de los subtítulos en 02:48:42. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f04-pedro-banos",
@@ -95,6 +282,17 @@ window.IDEA_TELARANA_F31_REVIEW = {
           "timeSec": 3457,
           "status": "mencion_temporizada_pendiente_contraste",
           "text": "En el programa se alude a un encuentro en Alaska entre Donald Trump y Vladímir Putin y a conversaciones posteriores. El minutaje documenta la mención, pero los detalles y fechas no se dan por verificados solo por este subtítulo."
+        },
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Calendario de las elecciones estadounidenses de mitad de mandato",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf",
+          "status": "verificacion-externa",
+          "text": "La Comisión Electoral Federal fijó la elección federal general de mitad de mandato para el 3 de noviembre de 2026. La entrevista menciona 2027 al referirse a ese calendario. Pasaje de los subtítulos en 01:21:12. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -141,6 +339,17 @@ window.IDEA_TELARANA_F31_REVIEW = {
           "timeSec": 2201,
           "status": "interpretacion_atribuida",
           "text": "Baños relaciona en su exposición la actuación de la OTAN en Afganistán y los procedimientos utilizados por Ucrania. Cualquier inferencia causal adicional requiere fuentes independientes."
+        },
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Alcance del compromiso de gasto de la OTAN",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+          "status": "verificacion-externa",
+          "text": "La declaración de La Haya fija un objetivo anual del 5 % del PIB para 2035. Distingue al menos un 3,5 % para defensa básica y hasta un 1,5 % para otras partidas relacionadas con seguridad y defensa, con revisión de la trayectoria en 2029. Pasaje de los subtítulos en 02:05:58. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
@@ -164,6 +373,17 @@ window.IDEA_TELARANA_F31_REVIEW = {
           "timeSec": 3457,
           "status": "mencion_temporizada_pendiente_contraste",
           "text": "La conversación menciona una cumbre en Alaska y un contacto entre Trump y Putin. El texto obtenido es una referencia del programa, sin verificación independiente de detalles."
+        },
+        {
+          "episodeId": "idealab-f31-twp354-timestamped-20261112",
+          "title": "F31 · Fecha del ensayo soviético citado",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.nationalww2museum.org/war/articles/tsar-bomba-largest-atomic-test-world-history",
+          "status": "verificacion-externa",
+          "text": "El ensayo soviético que la entrevista denomina «Bomba del Zar» tuvo lugar el 30 de octubre de 1961. El invitado lo sitúa hacia la década anterior. Pasaje de los subtítulos en 00:07:08. Cotejo de audio pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     }

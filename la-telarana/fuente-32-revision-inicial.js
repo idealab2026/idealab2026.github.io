@@ -6,11 +6,113 @@ window.IDEA_TELARANA_F32_REVIEW =
     "sourceOrder": 32,
     "title": "F32 · The Wild Project 173 con Pedro Baños",
     "url": "https://www.youtube.com/watch?v=LAa4e9H1Nlo",
-    "reviewStage": "tercera_revision_documental_ankara_2022_sin_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "El texto de NotebookLM está sin minutajes ni cotejo de voz o audio. La estrategia OTAN de 2010, Agenda 2030 ONU y sentencias por los paquetes explosivos se aportan como contraste documental; las investigaciones judiciales de 2024 son posteriores al episodio de 2022. La especulación sobre autoría rusa no se presenta como hecho. La posición oficial china refleja exclusivamente la postura de Pekín. Encuentro CIA-SVR en Ankara 14-11-2022 contrastado en prensa contemporánea y declaraciones oficiales; agenda oficial de riesgos nucleares ≠ supuesta negociación secreta. Los nombres de Burns y Naryshkin son normalización contextual del TXT."
+    "methodologicalNote": "El texto de NotebookLM está sin minutajes ni cotejo de voz o audio. La estrategia OTAN de 2010, Agenda 2030 ONU y sentencias por los paquetes explosivos se aportan como contraste documental; las investigaciones judiciales de 2024 son posteriores al episodio de 2022. La especulación sobre autoría rusa no se presenta como hecho. La posición oficial china refleja exclusivamente la postura de Pekín. Encuentro CIA-SVR en Ankara 14-11-2022 contrastado en prensa contemporánea y declaraciones oficiales; agenda oficial de riesgos nucleares ≠ supuesta negociación secreta. Los nombres de Burns y Naryshkin son normalización contextual del TXT.",
+    "canonicalDriveReview": {
+      "sha256": "f8d8c38b272060f3c740652bf348379690403f0e3f68ceb1b9ac7e4fc75117ed",
+      "unit": "characters",
+      "totalUnits": 169597,
+      "batches": [
+        {
+          "start": 0,
+          "end": 9674,
+          "sha256": "a1ddd00bb8e47c7cd934dac0e22677003bc013c299c285c661d5106008f4dc40"
+        },
+        {
+          "start": 9674,
+          "end": 19374,
+          "sha256": "dbcbfae13a560e816998b32ed915667ec6cd263c29102674730455ca9bfa94b0"
+        },
+        {
+          "start": 19374,
+          "end": 28729,
+          "sha256": "2fcf8bd6cc752776e13bb06d9c6a43b6da965df0970aa39a509022848a6ecf9f"
+        },
+        {
+          "start": 28729,
+          "end": 38093,
+          "sha256": "59f68263adb0d4077e99884d14a113fe15148a0f8812489063e3c2491c196e31"
+        },
+        {
+          "start": 38093,
+          "end": 47575,
+          "sha256": "39894017e3a2d70230b85d68d84dd37070f1e69bc85709f8c4076c1e96a857a5"
+        },
+        {
+          "start": 47575,
+          "end": 56988,
+          "sha256": "ef4173de07eb11ec0dbff6b03f1cb74ade2ae1281fda8439167206150d54b9d8"
+        },
+        {
+          "start": 56988,
+          "end": 66382,
+          "sha256": "ddc5c81d8aaf86f5a730abc5b7b7e1c17c0c51ca2ee9315392aa3c7af9fe5fca"
+        },
+        {
+          "start": 66382,
+          "end": 75650,
+          "sha256": "41eab72901b0aebcc15be388d7117c9853476089a3b7906515414d6fb6265be4"
+        },
+        {
+          "start": 75650,
+          "end": 85238,
+          "sha256": "bd3ca7127d91cf71fd9d7bdfa7a113732e4d826fd9f39ffce87e5fdfc6e8ab92"
+        },
+        {
+          "start": 85238,
+          "end": 94607,
+          "sha256": "8cb2419a09872dbd152b35d5fba6ecd9c96c1ec1b3442584bc701b988f7de08f"
+        },
+        {
+          "start": 94607,
+          "end": 103823,
+          "sha256": "cbcd10e2e90057eeeeaeddd2951f05052b37ca261bc80d09b1135a6a3e849499"
+        },
+        {
+          "start": 103823,
+          "end": 113227,
+          "sha256": "32e48a30c276445c8568ac3b21e03f076866c2001c2fc943c7bf07172b88b968"
+        },
+        {
+          "start": 113227,
+          "end": 122744,
+          "sha256": "716a0247f709ff05a3279638c05e176220d358ffae1250f42b64494591f73274"
+        },
+        {
+          "start": 122744,
+          "end": 132126,
+          "sha256": "fd6d1f943fde839629b1e32e6106ab4f34fc00285ee2ec0834d04b9ba6be4462"
+        },
+        {
+          "start": 132126,
+          "end": 141171,
+          "sha256": "d2397e430f976f5e8f1f20b0aed182377dc197e3dbaaed91badc04882a1bdff8"
+        },
+        {
+          "start": 141171,
+          "end": 150027,
+          "sha256": "2f041fc81b1d5b857e52208778287f7970bf01d2256d348c2c6f07a12632cf4c"
+        },
+        {
+          "start": 150027,
+          "end": 158987,
+          "sha256": "d114946f8af2321d91b00213bd21ef73f8f8d415ee83cbe30f1a0fb91fb16395"
+        },
+        {
+          "start": 158987,
+          "end": 168180,
+          "sha256": "f5c79327c9b296bba266f9cd9a9abe62f06e397f3473b62822358e820ced6c1d"
+        },
+        {
+          "start": 168180,
+          "end": 169597,
+          "sha256": "c7f75bc0bf820d9890ffb0ead90317125b93e5ef05cdf0e4508dc3480e380cd6"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -18,11 +120,45 @@ window.IDEA_TELARANA_F32_REVIEW =
       "name": "The Wild Project #173 · Pedro Baños",
       "kind": "Fuente",
       "subtitle": "Entrevista sobre geopolítica",
-      "note": "Texto automático recuperado; faltan la revisión íntegra y el cotejo con audio.",
+      "note": "El TXT original de Drive está revisado íntegramente. El cotejo de audio y la revisión editorial integral siguen pendientes.",
       "source": "https://www.youtube.com/watch?v=LAa4e9H1Nlo",
       "topic3d": "global",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f32-twp173",
+          "title": "F32 · Los cuatro integrantes del Quad en 2022",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://2021-2025.state.gov/joint-statement-on-quad-cooperation-in-the-indo-pacific/",
+          "status": "verificacion-externa",
+          "text": "La declaración conjunta del 11 de febrero de 2022 identifica como integrantes del Quad a Australia, India, Japón y Estados Unidos. Corea del Sur, Nueva Zelanda y Taiwán aparecen en el episodio al comentar la cooperación regional.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f32-twp173",
+          "title": "F32 · El calendario de la ampliación de los BRICS",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://brics.br/en/about-the-brics",
+          "status": "verificacion-externa",
+          "text": "En 2022 los miembros eran Brasil, Rusia, India, China y Sudáfrica. La cumbre de Johannesburgo decidió la ampliación en agosto de 2023, con efecto desde 2024. Irán ingresó en esa ampliación y Argentina declinó su invitación.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f32-twp173",
+          "title": "F32 · El diseño propuesto del euro digital",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://www.ecb.europa.eu/euro/digital_euro/how-it-works/html/index.en.html",
+          "status": "verificacion-externa",
+          "text": "Las previsiones del invitado sobre caducidad y límites de gasto son escenarios planteados durante la entrevista. El Banco Central Europeo describe el euro digital propuesto como un medio de pago de uso general, sin restricciones programadas sobre en qué, cuándo o dónde se gasta. Los pagos condicionados serían una opción que podría elegir la persona usuaria.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f04-pedro-banos",
@@ -83,7 +219,19 @@ window.IDEA_TELARANA_F32_REVIEW =
       "source": "https://www.nato.int/nato_static_fl2014/assets/pdf/2022/6/pdf/290622-strategic-concept.pdf",
       "topic3d": "global",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f32-twp173",
+          "title": "F32 · La trayectoria institucional de Vladímir Putin",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://downloads.regulations.gov/ITA-2022-0005-0003/attachment_2.pdf",
+          "status": "verificacion-externa",
+          "text": "Putin sirvió en el KGB durante la etapa soviética. En julio de 1998 fue nombrado director del Servicio Federal de Seguridad de Rusia (FSB), un organismo sucesor del KGB.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f30-china",
@@ -94,7 +242,19 @@ window.IDEA_TELARANA_F32_REVIEW =
       "source": "https://www.nato.int/nato_static_fl2014/assets/pdf/2022/6/pdf/290622-strategic-concept.pdf",
       "topic3d": "global",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f32-twp173",
+          "title": "F32 · La participación de COSCO en la terminal de Hamburgo",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://report.hhla.de/half-year-financial-report-2023/interim-management-report/course-of-business/significant-events-and-transactions.html",
+          "status": "verificacion-externa",
+          "text": "HHLA documenta la venta, el 20 de junio de 2023, de una participación minoritaria del 24,99 % en Container Terminal Tollerort GmbH. Ese porcentaje se refiere a la sociedad que opera una terminal de contenedores del puerto de Hamburgo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f30-2022-strategy",
@@ -132,6 +292,17 @@ window.IDEA_TELARANA_F32_REVIEW =
           "timeSec": null,
           "status": "contraste_documental_fuente_primaria",
           "text": "La información oficial china del 16 de octubre de 2022 recoge la preferencia por una reunificación pacífica y la negativa a renunciar al uso de la fuerza. Refleja la posición de Pekín, no determina el estatus de Taiwán ni prueba una invasión futura."
+        },
+        {
+          "episodeId": "idealab-f32-twp173",
+          "title": "F32 · Dos votaciones para los terceros mandatos de Xi Jinping",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://en.moj.gov.cn/2022-10/23/c_823553.htm",
+          "status": "verificacion-externa",
+          "text": "La reelección citada durante la entrevista corresponde a la secretaría general del Partido Comunista de China, el 23 de octubre de 2022. Su tercer mandato como presidente de la República Popular China comenzó tras la elección del 10 de marzo de 2023.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
