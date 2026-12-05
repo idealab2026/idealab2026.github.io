@@ -5512,13 +5512,183 @@
       "verifiedIndependentChecks": 7,
       "sourceTimelineVerifiedEventsCommitted": 3,
       "sourcePrimaryModule": "la-telarana/fuente-28-revision-inicial.js",
-      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 263903 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.",
+      "qualityNotes": "El TXT original con marcas de tiempo fue recuperado y leído de vuelta en el Drive institucional, 263903 caracteres. Las cifras y palabras proceden de subtítulos automáticos, no cotejados con audio. Los expedientes Google Docs previos conservan estado parcial y no se han reemplazado. La ficha sigue pendiente de revisión editorial exhaustiva y contraste de declaraciones.\n05/12/2026. Texto de Drive completo, 4491/4491 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados. Se conserva el análisis anterior.",
       "publishedAt": "2026-05-02 (iVoox)",
       "previousEditorialNotesWithoutTimestamp": "Fuente web y descripción oficial Inversión Racional revisadas, sin transcripción íntegra ni audio. Relaciones verificadas: investidura, Bessent-Tesoro, financiación indirecta Thiel-superPAC, respaldo PAC a Vance y estructura AIPAC-PAC/UDP. El índice solo acredita comienzo de capítulos; no se crean afirmaciones literales ni relaciones de control.",
       "timecodedTranscriptStoredInDrive": true,
       "timecodedTranscriptCharactersReadBack": 263903,
       "timecodedTranscriptReadbackVerified": true,
-      "timecodedNotesStarted": 2
+      "timecodedNotesStarted": 2,
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+        "unit": "caption_segments",
+        "totalUnits": 4491,
+        "readbackVerified": true,
+        "lastRead": "2026-12-05",
+        "batches": [
+          {
+            "start": 0,
+            "end": 450,
+            "sha256": "a1e1501ef9c7eaccd06285bdb59b262663ee2a0cb6a54f4a5d75f5e1902e1e0b",
+            "startSec": 0,
+            "endSec": 877,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El montaje de apertura adelanta los principales juicios de la entrevista. Se distingue de la conversación y de sus referencias a encuestas, mercado y antecedentes empresariales. Las alegaciones personales e íntimas no se trasladan a las notas."
+          },
+          {
+            "start": 450,
+            "end": 900,
+            "sha256": "06fa714e75a5f503600ecdcbf8826e7edc87a227099cba48961be0773f3cecc7",
+            "startSec": 875,
+            "endSec": 1769,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo revisa nombramientos, financiación política y opiniones sobre los donantes, así como la interpretación del asalto al Capitolio y de elecciones posteriores. Se conservan las comprobaciones publicadas sobre comités y cargos. Se identifica una inserción promocional."
+          },
+          {
+            "start": 900,
+            "end": 1350,
+            "sha256": "0a7fe0ccb6c3d5ae52cdd368b288ecc7bf2f683b49b8360dc647d2afeb15ff16",
+            "startSec": 1767,
+            "endSec": 2596,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan la reflexión sobre fuentes y los relatos sobre la selección del secretario del Tesoro. Las trayectorias profesionales y el cargo documentado se distinguen de los rumores de nombramiento, conversaciones narradas e hipótesis sobre política económica."
+          },
+          {
+            "start": 1350,
+            "end": 1800,
+            "sha256": "6bd0c1016b072ffb1d294bfdedd1b9f06031e2bba7b55aa88d08e9691257e2c3",
+            "startSec": 2594,
+            "endSec": 3453,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan las menciones a estrategia arancelaria, JD Vance, Peter Thiel y diplomacia. Se conservan los contrastes previos sobre contribuciones, nominación y toma de posesión. Las atribuciones de motivos y alegaciones personales quedan fuera de las notas."
+          },
+          {
+            "start": 1800,
+            "end": 2250,
+            "sha256": "5e086d0baa75db9c4cf61604d58ad15ebbdd1bb143c643fe51f1ae442106fd50",
+            "startSec": 3452,
+            "endSec": 4310,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan las referencias a supervisión bursátil, reclamaciones de devolución arancelaria y relaciones entre compañías y el sector público. Se diferencia el alcance jurídico de una sentencia de las inferencias sobre beneficiarios y conducta de terceros. Se separa la publicidad."
+          },
+          {
+            "start": 2250,
+            "end": 2700,
+            "sha256": "8e1b40795428f1db682b2522525980598d467cf8c6a2c14f27795fae0fe0fc0f",
+            "startSec": 4308,
+            "endSec": 5154,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan la regulación de stablecoins, la concentración bancaria y la lectura de la Estrategia de Seguridad Nacional. Se distinguen marco jurídico vigente, proyectos y consecuencias previstas. Las interpretaciones sobre nombramientos y conducta de países no se elevan a hechos."
+          },
+          {
+            "start": 2700,
+            "end": 3150,
+            "sha256": "f262ef7224483df2a7d4ae64ada0d9d73f5695f3069e8a3b95a45737f697c94f",
+            "startSec": 5151,
+            "endSec": 6001,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo discute vínculos entre gobiernos, historia regional y financiación política. Se conservan las comprobaciones sobre identidad y naturaleza de cada comité. Se distinguen gastos declarados y alegaciones de control, que carecen de acreditación en la entrevista."
+          },
+          {
+            "start": 3150,
+            "end": 3600,
+            "sha256": "c6633be16d41dd05efa3459bef54ba2c86b0597fd6203ba9c2dc88b27429c2de",
+            "startSec": 6000,
+            "endSec": 6851,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan el poder corporativo, la política hacia Irán y alegaciones relacionadas con publicaciones judiciales. Las menciones, contactos, narraciones de terceros e hipótesis causales siguen atribuidas. Se excluyen acusaciones personales, detalles íntimos y descripciones operativas."
+          },
+          {
+            "start": 3600,
+            "end": 4050,
+            "sha256": "3d2ab3a016958710da41ebe4ca43a8ee4a0cafdb7ba6f9c7bae0c35e3eeaa247",
+            "startSec": 6849,
+            "endSec": 7669,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "El tramo aborda política energética, mercado petrolero, previsiones electorales y relaciones con Rusia y China. Se distingue entre datos con fechas, escenarios y relatos sobre acuerdos no publicados. Se omiten posibles vías de elusión y elementos útiles para reproducir actos violentos."
+          },
+          {
+            "start": 4050,
+            "end": 4491,
+            "sha256": "f98454417b42e4c4b8c11aa0dd105d740ae3b122814c65f52ceb40099acba246",
+            "startSec": 7667,
+            "endSec": 8486,
+            "readAt": "2026-12-05",
+            "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+            "findings": "Se revisan política española, verificación de edad, contratación tecnológica y el cierre. Los comentarios sobre terceros quedan atribuidos. Se comprueba el final del texto original a las 02:21:26."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 4491,
+        "reviewedRanges": [
+          [
+            0,
+            450
+          ],
+          [
+            450,
+            900
+          ],
+          [
+            900,
+            1350
+          ],
+          [
+            1350,
+            1800
+          ],
+          [
+            1800,
+            2250
+          ],
+          [
+            2250,
+            2700
+          ],
+          [
+            2700,
+            3150
+          ],
+          [
+            3150,
+            3600
+          ],
+          [
+            3600,
+            4050
+          ],
+          [
+            4050,
+            4491
+          ]
+        ],
+        "reviewedSegments": 4491,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-05",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 4491,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+      }
     },
     {
       "order": 29,
@@ -17373,7 +17543,7 @@
           "inReview": true,
           "imageAtGraphNode": "pendiente_verificacion",
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-11-12",
+          "lastUpdated": "2026-12-05",
           "externalDocumentsVerified": 7,
           "audioVerified": false,
           "verifiedMinuteReferences": 0,
@@ -17389,7 +17559,8 @@
           "timecodedTranscriptCharactersReadBack": 263903,
           "timecodedTranscriptReadbackVerified": true,
           "legacyDocTranscriptContentImported": false,
-          "timecodedTranscriptContentImported": true
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptSha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403"
         },
         "analysisCoverage": {
           "percent": 58,
@@ -17401,8 +17572,8 @@
             "entities": 13,
             "relations": 14,
             "biographies": 0,
-            "statements": 2,
-            "independentChecks": 7,
+            "statements": 5,
+            "independentChecks": 10,
             "verifiedTimelineEvents": 3,
             "captionSegments": 4491,
             "expectedEntities": 13,
@@ -17418,7 +17589,177 @@
             "cronologia": 3.8,
             "qa": 2
           },
-          "nextAction": "Extraer declaraciones con minutajes y su atribución"
+          "nextAction": "Texto de Drive completo, 4491/4491 segmentos. Pendientes audio, revisión editorial integral y contrastes señalados.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 4491,
+            "reviewedRanges": [
+              [
+                0,
+                450
+              ],
+              [
+                450,
+                900
+              ],
+              [
+                900,
+                1350
+              ],
+              [
+                1350,
+                1800
+              ],
+              [
+                1800,
+                2250
+              ],
+              [
+                2250,
+                2700
+              ],
+              [
+                2700,
+                3150
+              ],
+              [
+                3150,
+                3600
+              ],
+              [
+                3600,
+                4050
+              ],
+              [
+                4050,
+                4491
+              ]
+            ],
+            "reviewedSegments": 4491,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-05",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 4491,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Pendientes el cotejo del audio y de los turnos, la revisión editorial integral y los contrastes señalados en el registro."
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+          "unit": "caption_segments",
+          "totalUnits": 4491,
+          "readbackVerified": true,
+          "lastRead": "2026-12-05",
+          "batches": [
+            {
+              "start": 0,
+              "end": 450,
+              "sha256": "a1e1501ef9c7eaccd06285bdb59b262663ee2a0cb6a54f4a5d75f5e1902e1e0b",
+              "startSec": 0,
+              "endSec": 877,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El montaje de apertura adelanta los principales juicios de la entrevista. Se distingue de la conversación y de sus referencias a encuestas, mercado y antecedentes empresariales. Las alegaciones personales e íntimas no se trasladan a las notas."
+            },
+            {
+              "start": 450,
+              "end": 900,
+              "sha256": "06fa714e75a5f503600ecdcbf8826e7edc87a227099cba48961be0773f3cecc7",
+              "startSec": 875,
+              "endSec": 1769,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo revisa nombramientos, financiación política y opiniones sobre los donantes, así como la interpretación del asalto al Capitolio y de elecciones posteriores. Se conservan las comprobaciones publicadas sobre comités y cargos. Se identifica una inserción promocional."
+            },
+            {
+              "start": 900,
+              "end": 1350,
+              "sha256": "0a7fe0ccb6c3d5ae52cdd368b288ecc7bf2f683b49b8360dc647d2afeb15ff16",
+              "startSec": 1767,
+              "endSec": 2596,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan la reflexión sobre fuentes y los relatos sobre la selección del secretario del Tesoro. Las trayectorias profesionales y el cargo documentado se distinguen de los rumores de nombramiento, conversaciones narradas e hipótesis sobre política económica."
+            },
+            {
+              "start": 1350,
+              "end": 1800,
+              "sha256": "6bd0c1016b072ffb1d294bfdedd1b9f06031e2bba7b55aa88d08e9691257e2c3",
+              "startSec": 2594,
+              "endSec": 3453,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan las menciones a estrategia arancelaria, JD Vance, Peter Thiel y diplomacia. Se conservan los contrastes previos sobre contribuciones, nominación y toma de posesión. Las atribuciones de motivos y alegaciones personales quedan fuera de las notas."
+            },
+            {
+              "start": 1800,
+              "end": 2250,
+              "sha256": "5e086d0baa75db9c4cf61604d58ad15ebbdd1bb143c643fe51f1ae442106fd50",
+              "startSec": 3452,
+              "endSec": 4310,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan las referencias a supervisión bursátil, reclamaciones de devolución arancelaria y relaciones entre compañías y el sector público. Se diferencia el alcance jurídico de una sentencia de las inferencias sobre beneficiarios y conducta de terceros. Se separa la publicidad."
+            },
+            {
+              "start": 2250,
+              "end": 2700,
+              "sha256": "8e1b40795428f1db682b2522525980598d467cf8c6a2c14f27795fae0fe0fc0f",
+              "startSec": 4308,
+              "endSec": 5154,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan la regulación de stablecoins, la concentración bancaria y la lectura de la Estrategia de Seguridad Nacional. Se distinguen marco jurídico vigente, proyectos y consecuencias previstas. Las interpretaciones sobre nombramientos y conducta de países no se elevan a hechos."
+            },
+            {
+              "start": 2700,
+              "end": 3150,
+              "sha256": "f262ef7224483df2a7d4ae64ada0d9d73f5695f3069e8a3b95a45737f697c94f",
+              "startSec": 5151,
+              "endSec": 6001,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo discute vínculos entre gobiernos, historia regional y financiación política. Se conservan las comprobaciones sobre identidad y naturaleza de cada comité. Se distinguen gastos declarados y alegaciones de control, que carecen de acreditación en la entrevista."
+            },
+            {
+              "start": 3150,
+              "end": 3600,
+              "sha256": "c6633be16d41dd05efa3459bef54ba2c86b0597fd6203ba9c2dc88b27429c2de",
+              "startSec": 6000,
+              "endSec": 6851,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan el poder corporativo, la política hacia Irán y alegaciones relacionadas con publicaciones judiciales. Las menciones, contactos, narraciones de terceros e hipótesis causales siguen atribuidas. Se excluyen acusaciones personales, detalles íntimos y descripciones operativas."
+            },
+            {
+              "start": 3600,
+              "end": 4050,
+              "sha256": "3d2ab3a016958710da41ebe4ca43a8ee4a0cafdb7ba6f9c7bae0c35e3eeaa247",
+              "startSec": 6849,
+              "endSec": 7669,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "El tramo aborda política energética, mercado petrolero, previsiones electorales y relaciones con Rusia y China. Se distingue entre datos con fechas, escenarios y relatos sobre acuerdos no publicados. Se omiten posibles vías de elusión y elementos útiles para reproducir actos violentos."
+            },
+            {
+              "start": 4050,
+              "end": 4491,
+              "sha256": "f98454417b42e4c4b8c11aa0dd105d740ae3b122814c65f52ceb40099acba246",
+              "startSec": 7667,
+              "endSec": 8486,
+              "readAt": "2026-12-05",
+              "method": "Lectura directa secuencial del TXT minutado de Drive institucional",
+              "findings": "Se revisan política española, verificación de edad, contratación tecnológica y el cierre. Los comentarios sobre terceros quedan atribuidos. Se comprueba el final del texto original a las 02:21:26."
+            }
+          ]
         }
       },
       {
