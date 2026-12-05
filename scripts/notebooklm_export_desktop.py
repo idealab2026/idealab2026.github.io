@@ -29,7 +29,7 @@ GROUP_TITLES = {
     "JDBc-CWyqYY": "De la evasion al tesoro",
 }
 CAP = re.compile(
-    r"\bcap(?:[ií]tulo)?\s*[:.\- ]*(\d{1,3})"
+    r"\bcap(?:[ií]tulos?)?\s*[:.\- ]*(\d{1,3})"
     r"(?:\s*(?:a|al|[-–])\s*(\d{1,3}))?", re.I
 )
 
