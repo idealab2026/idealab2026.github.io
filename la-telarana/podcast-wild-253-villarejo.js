@@ -74,12 +74,18 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "endSec": 7172,
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
           "scope": "Fiscalía, Kitchen, Gürtel, Bárcenas, Rajoy y comienzo del asunto Pequeño Nicolás; transcripción automática sin cotejo audio"
+        },
+        {
+          "startSec": 7172,
+          "endSec": 8347,
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas",
+          "scope": "final asunto Pequeño Nicolás, Operación Cataluña, Banca Catalana, elecciones 2011/2012, entorno Pujol, alegaciones sobre estructuras fiduciarias; transcripción automática consultada sin cotejo audio"
         }
       ],
       "durationSec": 18204,
-      "reviewedSeconds": 7168,
-      "coveragePercent": 39.37596132718084,
-      "nextStartSec": 7172,
+      "reviewedSeconds": 8343,
+      "coveragePercent": 45.83058668424522,
+      "nextStartSec": 8347,
       "audioVerified": false,
       "checks": [
         {
@@ -306,6 +312,51 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "statement": "El País informa el 12/01/2023 de la absolución por la grabación de una reunión policial y del CNI del 20/10/2014; la falta de prueba de intervención no equivale a acreditar una conspiración contra los absueltos.",
           "status": "contraste_prensa_con_limites",
           "ref": "https://elpais.com/espana/2023-01-12/villarejo-absuelto-de-grabar-una-conversacion-del-cni-sobre-el-pequeno-nicolas.html"
+        },
+        {
+          "statement": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal"
+        },
+        {
+          "statement": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391"
+        },
+        {
+          "statement": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html"
+        },
+        {
+          "statement": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601"
+        },
+        {
+          "statement": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml"
+        },
+        {
+          "statement": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html"
+        },
+        {
+          "statement": "El archivo del Parlament confirma 62 escaños de CiU en la IX legislatura y 50 en la X. No aporta evidencia causal de la pérdida de escaños.",
+          "status": "verificado_documento_institucional",
+          "ref": "https://www.parlament.cat/wp/pcat/parlament/que-es-el-parlament/resultats-electorals/"
+        },
+        {
+          "statement": "La hemeroteca de 2/12/1986 informa de la decisión del fiscal general Javier Moscoso de no recurrir el auto sobre Pujol. No prueba destituciones ni represalias contra los fiscales.",
+          "status": "contraste_prensa_con_limites",
+          "ref": "https://elpais.com/diario/1986/12/02/espana/533862002_850215.html"
+        },
+        {
+          "statement": "El Diario de Sesiones del 24/03/2025 recoge preguntas sobre la captación de confidentes y la negativa de Cospedal a haber encargado la operación en los términos planteados. Se trata de preguntas y declaraciones, no hechos judicialmente probados.",
+          "status": "declaracion_documentada",
+          "ref": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-32.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
         }
       ],
       "crossSourceTimelineReferences": [
@@ -320,7 +371,9 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-v7-supremo-guertel-2020",
         "study-f01-kitchen-vista-cerrada-2026",
         "study-f01-guertel-repatriacion-2021",
-        "study-f01-cospedal-rechazo-nueva-imputacion-2026"
+        "study-f01-cospedal-rechazo-nueva-imputacion-2026",
+        "study-f01-martin-blas-congreso-2024",
+        "study-twp253-nicolas-absolucion-firme-2023"
       ],
       "timelineEventIds": [
         "study-twp253-boe-ingreso-1972",
@@ -342,7 +395,12 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
         "study-twp253-kitchen-declaracion-villarejo-2021",
         "study-twp253-kitchen-declaracion-rajoy-2021",
         "study-twp253-guertel-repatriacion-2022",
-        "study-twp253-nicolas-absolucion-firme-2023"
+        "study-twp253-nicolas-absolucion-firme-2023",
+        "study-twp253-operacion-cataluna-comision-2024",
+        "study-twp253-elecciones-2011",
+        "study-twp253-banca-catalana-1986",
+        "study-twp253-elecciones-catalunya-2012",
+        "study-twp253-oleguer-archivo-2023"
       ],
       "updatedAt": "2026-12-05"
     }
@@ -734,6 +792,96 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "status": "testimonio_no_verificado",
           "episodeId": "wild-project-253-villarejo-2024",
           "title": "F06 · sexto tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7172,
+          "text": "Reitera su versión sobre la grabación del CNI y la investigación del Pequeño Nicolás. Se reutiliza el contraste sobre su absolución firme; no acredita manipulación deliberada de pruebas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7397,
+          "text": "Alega aumento de comisiones del 3 al 7 por ciento y participación en un gabinete de crisis. No se han recuperado documentos que acrediten las cifras o la composición concreta.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7507,
+          "text": "Atribuye protección política a Pujol en Banca Catalana. La decisión judicial de no procesamiento no prueba esa atribución.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7586,
+          "text": "Alega un intento de presión política mediante informes policiales. No se ha recuperado documentación suficiente sobre esa reunión ni sus términos.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7726,
+          "text": "Afirma haber captado a Victoria Álvarez. La existencia de preguntas parlamentarias posteriores sobre esa captación no verifica por sí sola el relato.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7733,
+          "text": "Refiere reuniones con Josep Pujol y una operación financiera vinculada a Oleguer. No se han verificado las reuniones, las condiciones del préstamo ni el supuesto aval.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 7942,
+          "text": "Afirma haber recibido una oferta de 100 millones para detener sus investigaciones. No se ha recuperado documentación independiente.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8005,
+          "text": "Atribuye al Gobierno el encargo de Operación Cataluña y al CNI manipulación de pruebas. No se acredita la cadena de mando alegada con las fuentes examinadas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8156,
+          "text": "Alega coincidencia de fondos de la familia Pujol y Juan Carlos I en una estructura fiduciaria. No se han recuperado registros bancarios que lo demuestren.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
+          "publishedAt": "2024-01-04",
+          "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
+        },
+        {
+          "timeSec": 8172,
+          "text": "Describe supuesta operativa y comisión de una cuenta denominada Soleado o Interface. No se han verificado sus titulares, comisiones ni relación con las personas citadas.",
+          "status": "testimonio_no_verificado",
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · declaración atribuida",
           "publishedAt": "2024-01-04",
           "source": "https://podcasts.happyscribe.com/the-wild-project/the-wild-project-253-ft-comisario-villarejo-la-mentira-del-11m-intentan-matarle-espias-rusas"
         }
@@ -1518,6 +1666,132 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
           "text": "La prensa informa de la desestimación del recurso que pedía nuevas imputaciones en Kitchen. La pieza ya fue juzgada y estaba pendiente de sentencia según dicha información. No acreditar culpabilidad de los acusados ni tratar a Cospedal, López del Hierro o al PP como acusados en este juicio."
         }
       ]
+    },
+    {
+      "id": "twp253-operacion-cataluna-comision-2024",
+      "name": "Constitución de la comisión de investigación sobre Operación Cataluña",
+      "kind": "Actuación parlamentaria",
+      "subtitle": "2024-02-28",
+      "source": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal",
+      "note": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 7365,
+          "status": "verificado_documento_institucional",
+          "source": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal",
+          "text": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "twp253-elecciones-2011",
+      "name": "Elecciones generales de 20 de noviembre de 2011",
+      "kind": "Resultado electoral oficial",
+      "subtitle": "2011-11-20",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391",
+      "note": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 7397,
+          "status": "verificado_documento_institucional",
+          "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391",
+          "text": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado."
+        }
+      ]
+    },
+    {
+      "id": "twp253-banca-catalana-1986",
+      "name": "Decisión de no procesar a Jordi Pujol en Banca Catalana",
+      "kind": "Actuación judicial referida por prensa",
+      "subtitle": "1986-11-21",
+      "source": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html",
+      "note": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 7507,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html",
+          "text": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad."
+        }
+      ]
+    },
+    {
+      "id": "twp253-elecciones-catalunya-2012",
+      "name": "Elecciones al Parlament de Catalunya de noviembre de 2012",
+      "kind": "Resultado electoral institucional",
+      "subtitle": "2012-11-25",
+      "source": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601",
+      "note": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 7661,
+          "status": "verificado_documento_institucional",
+          "source": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601",
+          "text": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal."
+        }
+      ]
+    },
+    {
+      "id": "twp253-oleguer-archivo-2023",
+      "name": "Sobreseimiento provisional de la pieza inmobiliaria de Oleguer Pujol",
+      "kind": "Actuación judicial referida por prensa",
+      "subtitle": "2023-07-13",
+      "source": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml",
+      "note": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 7733,
+          "status": "contraste_prensa_con_limites",
+          "source": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml",
+          "text": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal."
+        }
+      ]
+    },
+    {
+      "id": "twp253-lucum-memoria-fiscalia",
+      "name": "Memoria de Fiscalía sobre las diligencias relativas al rey emérito",
+      "kind": "Documento institucional",
+      "subtitle": "2023",
+      "source": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html",
+      "note": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas.",
+      "topic3d": "politica",
+      "photo": "",
+      "podcastNotes": [
+        {
+          "episodeId": "wild-project-253-villarejo-2024",
+          "title": "F06 · séptimo tramo · contraste documental",
+          "publishedAt": "2024-01-04",
+          "timeSec": 8156,
+          "status": "verificado_documento_institucional",
+          "source": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html",
+          "text": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas."
+        }
+      ]
     }
   ],
   "edges": [
@@ -2037,6 +2311,78 @@ window.IDEA_TELARANA_SOURCE06_PODCAST = {
       "confidence": "parcial",
       "note": "La prensa informa de la desestimación del recurso que pedía nuevas imputaciones en Kitchen. La pieza ya fue juzgada y estaba pendiente de sentencia según dicha información. No acreditar culpabilidad de los acusados ni tratar a Cospedal, López del Hierro o al PP como acusados en este juicio.",
       "source": "https://www.europapress.es/nacional/noticia-audiencia-nacional-rechaza-imputar-cospedal-pieza-espionaje-barcenas-caso-villarejo-20261123140725.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo7-0",
+      "a": "twp253-operacion-cataluna-comision-2024",
+      "b": "twp253-operacion-cataluna",
+      "type": "Fiscalización parlamentaria",
+      "confidence": "documentado",
+      "note": "El Congreso documenta la constitución de la comisión el 28/02/2024. Su objeto es investigar presuntas irregularidades; su existencia no es una declaración judicial de culpabilidad.",
+      "source": "https://www.congreso.es/es/busqueda-de-iniciativas?_iniciativas_id=041%2F000055&_iniciativas_legislatura=XV&_iniciativas_mode=mostrarDetalle&p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo7-1",
+      "a": "twp253-elecciones-2011",
+      "b": "twp253-episodio",
+      "type": "Corrección cronológica",
+      "confidence": "documentado",
+      "note": "La Junta Electoral Central publica los resultados de las elecciones celebradas en noviembre de 2011, no en 2012 como indica el entrevistado.",
+      "source": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19391",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo7-2",
+      "a": "twp253-banca-catalana-1986",
+      "b": "twp253-jordi-pujol",
+      "type": "Contexto procesal histórico",
+      "confidence": "parcial",
+      "note": "La hemeroteca contemporánea informa de la decisión de no procesar a Pujol, por 33 votos a 8. No se ha recuperado el auto original; no acredita la supuesta intervención política sobre fiscales ni permite afirmar culpabilidad.",
+      "source": "https://elpais.com/diario/1986/11/22/espana/532998002_850215.html",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo7-3",
+      "a": "twp253-elecciones-catalunya-2012",
+      "b": "twp253-operacion-cataluna",
+      "type": "Contexto electoral sin causalidad atribuida",
+      "confidence": "documentado",
+      "note": "El Parlament informa de los 50 escaños de CiU, doce menos que en las elecciones anteriores. La coincidencia temporal con la operación no demuestra una relación causal.",
+      "source": "https://www.parlament.cat/web/actualitat/noticies/index.html?p_format=D&p_id=126009601",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo7-4",
+      "a": "twp253-oleguer-archivo-2023",
+      "b": "twp253-episodio",
+      "type": "Contraste procesal de operación inmobiliaria",
+      "confidence": "parcial",
+      "note": "RTVE reproduce el sentido del auto de Pedraz: sobreseimiento provisional por falta de indicios suficientes. La operación de compra de 1.152 oficinas del Santander se valoró en 2.117 millones de euros; no equivale a acreditar un préstamo garantizado con fondos ilícitos. Distinguir esta pieza de la causa principal.",
+      "source": "https://www.rtve.es/noticias/20230713/audiencia-nacional-archiva-investigacion-sobre-inversiones-inmobiliarias-oleguer-pujol/2452011.shtml",
+      "episodeId": "wild-project-253-villarejo-2024",
+      "claimStatus": "contexto_documental",
+      "podcastNotes": []
+    },
+    {
+      "id": "twp253-tramo7-5",
+      "a": "twp253-lucum-memoria-fiscalia",
+      "b": "twp253-episodio",
+      "type": "Contraste de alegación financiera",
+      "confidence": "documentado",
+      "note": "La memoria describe el ingreso de 2008 en Lucum y el análisis fiscal de distintos fondos. No acredita la supuesta cuenta compartida con la familia Pujol ni el relato sobre Soleado. Se mantiene la distinción entre diligencias archivadas y condenas.",
+      "source": "https://www.fiscal.es/memorias/memoria2023/FISCALIA_SITE/capitulo_III/cap_III_12_7.html",
       "episodeId": "wild-project-253-villarejo-2024",
       "claimStatus": "contexto_documental",
       "podcastNotes": []
