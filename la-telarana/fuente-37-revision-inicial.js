@@ -6,11 +6,43 @@ window.IDEA_TELARANA_F37_REVIEW =
     "sourceOrder": 37,
     "title": "F37 · El buen salvaje y el origen del cuento humano",
     "url": "https://www.youtube.com/watch?v=-5HzKQ9amDw",
-    "reviewStage": "revision_documental_f37_iberia_glaciacion_sin_cotejo_audio",
+    "reviewStage": "texto_drive_completo_audio_y_revision_editorial_pendientes",
     "audioVerified": false,
     "timecodesAvailable": false,
     "reviewComplete": false,
-    "methodologicalNote": "Ampliación del análisis: arqueología, clima, patentes y opiniones sobre creencias; sin minutajes, audio o identificación de voces cotejados. La datación de Göbekli Tepe es aproximada. Se añade contraste de la afirmación del TXT sobre una supuesta cubierta glaciar española completa; revisión Oliva et al. 2019 (doi:10.1016/j.earscirev.2019.03.015), glaciares restringidos a cordilleras. Sin audio cotejado, ni tiempo ni identificación de voz."
+    "methodologicalNote": "Ampliación del análisis: arqueología, clima, patentes y opiniones sobre creencias; sin minutajes, audio o identificación de voces cotejados. La datación de Göbekli Tepe es aproximada. Se añade contraste de la afirmación del TXT sobre una supuesta cubierta glaciar española completa; revisión Oliva et al. 2019 (doi:10.1016/j.earscirev.2019.03.015), glaciares restringidos a cordilleras. Sin audio cotejado, ni tiempo ni identificación de voz.",
+    "canonicalDriveReview": {
+      "sha256": "6cdb36519cd79f25197ebdaa5ed2f07a70400163bdccccb9c13dbab7ef82924c",
+      "unit": "characters",
+      "totalUnits": 57827,
+      "batches": [
+        {
+          "start": 0,
+          "end": 11600,
+          "sha256": "d92c48b9e13937aa486c2e1e693b4d9ebd6cbe8ec32e0ac32a72e31dbfc3f983"
+        },
+        {
+          "start": 11600,
+          "end": 23100,
+          "sha256": "784bf7f572380cbde3baaa221b154618b195f9886b57932e5636001eb90dde75"
+        },
+        {
+          "start": 23100,
+          "end": 34700,
+          "sha256": "ac92beffe22eb279a8f38fb4af1e6ebeb37b4d5d12358a8a87404d8ffaca3ff6"
+        },
+        {
+          "start": 34700,
+          "end": 46200,
+          "sha256": "6a209b88cbeda12170a0e23a49c71f263196ff8cf210e193494477907da837a2"
+        },
+        {
+          "start": 46200,
+          "end": 57827,
+          "sha256": "cbcc5770e4ec1b63eb199f2b487e04d89e676603fff282fde6960d99d9362dc4"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -22,7 +54,30 @@ window.IDEA_TELARANA_F37_REVIEW =
       "source": "https://www.youtube.com/watch?v=-5HzKQ9amDw",
       "topic3d": "historia",
       "photo": "",
-      "podcastNotes": []
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f37-buen-salvaje",
+          "title": "F37 · Figuras antropomórficas y límites de su interpretación",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://archeologie.culture.gouv.fr/lascaux/en/interpretations",
+          "status": "verificacion-externa",
+          "text": "La charla relaciona las figuras con atributos animales con el chamanismo. El portal arqueológico del Ministerio de Cultura francés identifica una figura antropomórfica en la escena del Pozo de Lascaux y recoge el chamanismo entre varias interpretaciones del arte parietal. El motivo representado y su interpretación se documentan por separado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f37-buen-salvaje",
+          "title": "F37 · Alcance del juramento presidencial estadounidense",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://constitution.congress.gov/static/files/Literal_Print_of_Constitution_MCT_1.9.26.pdf#page=8",
+          "status": "verificacion-externa",
+          "text": "Los interlocutores evocan el uso ceremonial de una Biblia. El artículo II de la Constitución de Estados Unidos exige un juramento o afirmación y fija su fórmula. La cláusula no exige un texto religioso.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ]
     },
     {
       "id": "f39-gobekli",
@@ -310,6 +365,17 @@ window.IDEA_TELARANA_F37_REVIEW =
           "status": "relato_del_episodio_sin_audio",
           "text": "La charla expresa afición y especulaciones sobre visitas extraterrestres. Sus participantes también reconocen que algunas ideas carecen de base científica; no se atribuye una conclusión probada.",
           "transcriptSearch": "pseudo teorías"
+        },
+        {
+          "episodeId": "idealab-f37-buen-salvaje",
+          "title": "F37 · Qué documenta el archivo de Betty y Barney Hill",
+          "publishedAt": "",
+          "timeSec": null,
+          "source": "https://library.unh.edu/find/archives/collections/using-materials/using-betty-barney-hill-collection",
+          "status": "verificacion-externa",
+          "text": "El texto automático parece aludir a Betty y Barney Hill. La Universidad de Nuevo Hampshire conserva correspondencia, diarios, manuscritos y materiales periodísticos vinculados a sus relatos. La colección documenta los testimonios y su recepción. La verificación de una causa externa exige otras pruebas.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ]
     },
