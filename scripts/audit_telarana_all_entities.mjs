@@ -351,7 +351,11 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/govinfo-cfr-title11-10016-p1.webp"&&item.author==="Office of the Federal Register · GovInfo";
  const fecAdvisory=credit.origin==="https://www.fec.gov"&&credit.pathname==="/files/legal/aos/2010-11/AO-2010-11.pdf"&&
   page==="1"&&item.image==="./entity-media/fec-dictamen-2010-11-p1.webp"&&item.author==="Federal Election Commission";
- const federal=(independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const fedFischerG30=credit.origin==="https://www.federalreserve.gov"&&
+  credit.pathname==="/newsevents/speech/files/fischer20161009a.pdf"&&page==="1"&&
+  item.image==="./entity-media/fed-fischer-g30-2016-p1.webp"&&
+  item.author==="Stanley Fischer · Board of Governors of the Federal Reserve System";
+ const federal=(fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -430,6 +434,11 @@ for(const [id,item] of Object.entries(media)){
   (page==="1"||page==="2")&&item.image===`./entity-media/uk-2025-ewhc-355-p${page}.webp`&&
   item.license==="OJL 2.0"&&item.author==="High Court of Justice / Crown copyright"&&
   item.caption?.endsWith("Contains information licensed under the Open Justice - Licence v2.0.");
+ const ukParliamentQuote=credit.origin==="https://questions-statements.parliament.uk"&&
+  credit.pathname==="/written-questions/detail/2018-11-27/196177"&&
+  item.image==="./entity-media/parlamento-britanico-196177-extracto.webp"&&
+  item.author==="UK Parliament · Sir Alan Duncan"&&item.license==="OPL 3.0"&&
+  item.caption?.startsWith("Extracto de la respuesta parlamentaria 196177 maquetado para esta ficha.");
  const ukCssf=credit.origin==="https://assets.publishing.service.gov.uk"&&
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
@@ -456,8 +465,8 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
