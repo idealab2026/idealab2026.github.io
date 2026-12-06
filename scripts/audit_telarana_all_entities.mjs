@@ -536,7 +536,7 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/mintpress-whitney-webb-firma-2019.webp"&&
   item.license==="CC BY-NC-SA 3.0"&&item.author==="Whitney Webb / MintPress News";
  const pubmedId=credit.pathname.match(/^\/([0-9]+)\/$/)?.[1];
- const renderedPubMed=["29989172","20234501","12717543","15825245"].includes(pubmedId)&&
+ const renderedPubMed=["29989172","20234501","12717543","15825245","16574970","34733010","36923675","22390994","3512867"].includes(pubmedId)&&
   item.image===`./entity-media/nlm-pubmed-${pubmedId}.webp`;
  const nlmBibliography=item.license==="Public domain"&&(
   (credit.origin==="https://www.ncbi.nlm.nih.gov"&&credit.pathname==="/nlmcatalog/100935363"&&
