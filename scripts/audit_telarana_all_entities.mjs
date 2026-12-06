@@ -321,6 +321,10 @@ for(const [id,item] of Object.entries(media)){
  const fecExcerpt=credit.origin==="https://docquery.fec.gov"&&
   fecExcerptSources.get(fecExcerptName)===credit.pathname+credit.hash&&
   item.author==="Federal Election Commission"&&item.caption?.startsWith("Recorte del asiento federal");
+ const fecCycleCommittee=credit.pathname.match(/^\/data\/committee\/(C00441949|C00799031)\/$/)?.[1];
+ const fecCycleSummary=credit.origin==="https://www.fec.gov"&&fecCycleCommittee&&credit.searchParams.get("cycle")==="2026"&&
+  item.image===`./entity-media/fec-${fecCycleCommittee.toLowerCase()}-balance-ciclo-2026.webp`&&
+  item.author==="Federal Election Commission"&&item.caption?.startsWith("Resumen visual de La Telaraña elaborado con los datos agregados de la FEC ");
  const fecFundSummary=credit.origin==="https://docquery.fec.gov"&&
   credit.pathname==="/pdf/276/202511189792631276/202511189792631276.pdf"&&page==="2"&&
   item.image==="./entity-media/fec-jstreetfund-2025-octubre-p2.webp"&&item.author==="Federal Election Commission";
@@ -367,7 +371,11 @@ for(const [id,item] of Object.entries(media)){
  const nasaEclipse=credit.origin==="https://eclipse.gsfc.nasa.gov"&&
   credit.pathname==="/5MCLEmap/0001-0100/LE0033-04-03P.gif"&&item.image==="./entity-media/nasa-esp-meeus-eclipse-0033-04-03.webp"&&
   item.author==="Eclipse map/figure/table/predictions courtesy of Fred Espenak, NASA/Goddard Space Flight Center, from eclipse.gsfc.nasa.gov.";
- const federal=(nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const nurembergTranscript=credit.origin==="https://nuremberg.law.harvard.edu"&&
+  credit.pathname==="/transcripts/1-transcript-for-nmt-1-medical-case"&&credit.searchParams.get("seq")==="2318"&&
+  item.image==="./entity-media/harvard-nmt01-brandt-1947-p2301.webp"&&
+  item.author==="U.S. Military Tribunal I · Harvard Law School Library, Historical & Special Collections";
+ const federal=(nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -468,6 +476,11 @@ for(const [id,item] of Object.entries(media)){
   pewPages.has(page)&&item.image===`./entity-media/${pewPages.get(page)}.webp`&&
   item.author==="“Jewish Americans in 2020.” Pew Research Center, Washington, D.C. (May 11, 2021)"&&
   item.license==="Reutilización con atribución";
+ const pewReligiousMajorities=credit.origin==="https://www.pewresearch.org"&&
+  credit.pathname==="/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_report.pdf"&&page==="17"&&
+  item.image==="./entity-media/pew-religiones-mayorias-2020-p17.webp"&&
+  item.author==="“How the Global Religious Landscape Changed From 2010 to 2020.” Pew Research Center, Washington, D.C. (June 9, 2025)"&&
+  item.license==="Reutilización con atribución";
  const moncloaExtract=credit.origin==="https://www.lamoncloa.gob.es"&&
   item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"&&item.license==="Reutilización con atribución"&&(
    (credit.pathname==="/consejodeministros/ruedas/Documents/2020/03.11.2020%20%282%29.pdf"&&page==="5"&&
@@ -481,7 +494,7 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||pewAmericanJews||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
