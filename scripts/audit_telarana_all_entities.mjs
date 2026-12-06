@@ -535,7 +535,18 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/the-implications-of-juilian-assange-persecution-for-journalism-and-democracy/244339/"&&
   item.image==="./entity-media/mintpress-whitney-webb-firma-2019.webp"&&
   item.license==="CC BY-NC-SA 3.0"&&item.author==="Whitney Webb / MintPress News";
- assert(commons||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ const nlmBibliography=item.license==="Public domain"&&(
+  (credit.origin==="https://www.ncbi.nlm.nih.gov"&&credit.pathname==="/nlmcatalog/100935363"&&
+   item.image==="./entity-media/nlm-schenck-catalogo-1998.webp"&&
+   item.author==="National Library of Medicine · NLM Catalog")||
+  (credit.origin==="https://pubmed.ncbi.nlm.nih.gov"&&credit.pathname==="/4575430/"&&
+   item.image==="./entity-media/nlm-sognnaes-strom-1973.webp"&&
+   item.author==="National Library of Medicine · PubMed"));
+ const shamirErratum=credit.origin==="https://paperity.org"&&
+  credit.pathname==="/p/124174893/erratum-to-a-burial-textile-from-the-first-century-ce-in-jerusalem-compared-to-roman"&&
+  item.image==="./entity-media/shamir-2015-fe-erratas-corpus.webp"&&
+  item.license==="CC BY 4.0"&&item.author==="Orit Shamir · EDP Sciences";
+ assert(commons||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
