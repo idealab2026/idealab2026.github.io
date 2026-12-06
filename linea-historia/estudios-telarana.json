@@ -17172,25 +17172,25 @@
     },
     {
       "id": "study-f76-granada-1492",
-      "y": 1492,
+      "y": 1492.0027322404371,
       "t": "Entrega de Granada a los Reyes Católicos",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "La entrega de la capital nazarí en 1492 puso fin al reino de Granada como poder político independiente; no supuso la desaparición inmediata de la población ni de las tradiciones musulmanas de la península.",
+      "d": "El Portal de Archivos Españoles fecha la entrega y rendición de la Alhambra el 2 de enero de 1492, tras las capitulaciones del 25 de noviembre de 1491. El fin del reino nazarí no supuso la desaparición inmediata de sus comunidades musulmanas.",
       "g": [
         "Europa"
       ],
       "investigation": {
-        "date": "1492",
-        "datePrecision": "año",
+        "date": "1492-01-02",
+        "datePrecision": "día",
         "status": "hecho_documentado",
         "sourceOrder": 76,
         "sourceType": "youtube",
         "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
         "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
         "confirmedBy": {
-          "label": "Fuente documental independiente",
-          "url": "https://ejercito.defensa.gob.es/museo/HECHOS_HISTORICOS/HECHOS_HISTORICOS/07.16_julio._LA_BATALLA_DE_LAS_NAVAS_DE_TOLOSA.html"
+          "label": "PARES · Guerra de Granada (1482–1492)",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403"
         },
         "relatedTelarana": [
           "f76-granada-1492",
@@ -18265,6 +18265,36 @@
           "f76-marruecos"
         ],
         "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-tweeps-2017",
+      "y": 2017.3835616438357,
+      "t": "Intervención de Abdullah bin Zayed en el foro Tweeps de Riad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El organizador MiSK fecha el foro sobre extremismo en Riad el 21 de mayo de 2017. Abdullah bin Zayed, ministro de Exteriores de Emiratos Árabes Unidos, intervino sobre cooperación internacional y extremismo.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2017-05-21",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fundación MiSK · organizador del foro",
+          "url": "https://misk.org.sa/en/tweeps-tackled-extremist-ideology-online-hailed-launching-etidal-center/"
+        },
+        "relatedTelarana": [
+          "f76-abdullah-bin-zayed",
+          "f76-foro-misk-2017",
+          "f76-emiratos"
+        ],
+        "methodologicalLimits": "Acredita la intervención y fecha, no la literalidad completa de la cita viral ni una predicción de conflictos. El audio de F76 permanece sin cotejo."
       }
     }
   ]

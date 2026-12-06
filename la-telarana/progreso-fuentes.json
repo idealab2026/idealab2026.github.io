@@ -10774,8 +10774,8 @@
       ],
       "sourceNodesDocumented": 195,
       "sourceRelationsDocumented": 341,
-      "documentaryChecks": 83,
-      "sourceTimelineVerifiedEventsCommitted": 50,
+      "documentaryChecks": 84,
+      "sourceTimelineVerifiedEventsCommitted": 51,
       "timelineEventIds": [
         "study-f76-concilio-toledo-589",
         "study-f76-abu-bakr-632",
@@ -10826,7 +10826,8 @@
         "study-f76-angelus-2006",
         "study-f76-audiencia-2006",
         "study-f76-ley-francia-2010",
-        "study-f76-constitucion-marruecos-2011"
+        "study-f76-constitucion-marruecos-2011",
+        "study-f76-tweeps-2017"
       ],
       "crossSourceTimelineReferences": [
         "study-f01-ceuta-resolucion-pe-2021",
@@ -10959,9 +10960,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 605,
+    "committedVerifiedEvents": 606,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 472,
+    "fromSourceInReview": 473,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11682,7 +11683,8 @@
         "study-f76-angelus-2006",
         "study-f76-audiencia-2006",
         "study-f76-ley-francia-2010",
-        "study-f76-constitucion-marruecos-2011"
+        "study-f76-constitucion-marruecos-2011",
+        "study-f76-tweeps-2017"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",
@@ -30838,9 +30840,9 @@
             "entities": 195,
             "relations": 341,
             "biographies": 0,
-            "statements": 121,
-            "independentChecks": 83,
-            "verifiedTimelineEvents": 50,
+            "statements": 122,
+            "independentChecks": 84,
+            "verifiedTimelineEvents": 51,
             "captionSegments": 802,
             "expectedEntities": 20,
             "expectedStatements": 42

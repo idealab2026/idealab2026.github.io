@@ -128,7 +128,42 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "strictComplete": false,
       "unresolved": "Cobertura textual completa 802/802. Pendientes cotejo audiovisual y QA integral; citas literales, alegaciones de financiación, amenazas, genealogías, testimonios personales y pronósticos sin corroboración específica. No declarar cierre estricto."
     },
-    "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio."
+    "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio.",
+    "editorialQA": {
+      "status": "parcial",
+      "date": "2026-12-06",
+      "checks": [
+        {
+          "topic": "Entrega de Granada",
+          "result": "Sustituida referencia inadecuada por PARES y fecha precisada al 2/01/1492.",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403"
+        },
+        {
+          "topic": "Foro Tweeps",
+          "result": "Fecha del organizador y crónica contemporánea; literalidad completa pendiente.",
+          "urls": [
+            "https://misk.org.sa/en/tweeps-tackled-extremist-ideology-online-hailed-launching-etidal-center/",
+            "https://www.arabnews.com/saudi-arabia/uae-foreign-minister-warns-europe-over-terror-threat-1103086",
+            "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE"
+          ]
+        },
+        {
+          "topic": "Ratisbona",
+          "result": "Texto original comprobado, incluida nota de aclaración.",
+          "url": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html"
+        },
+        {
+          "topic": "Fecundidad",
+          "result": "Confirmadas proyecciones de 2017 para 2015–2020, no observación actual.",
+          "url": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/"
+        },
+        {
+          "topic": "Afiliación religiosa Francia",
+          "result": "Confirmado universo de 18 a 59 años en 2019–2020.",
+          "url": "https://www.insee.fr/fr/statistiques/6793308"
+        }
+      ]
+    }
   },
   "nodes": [
     {
@@ -1468,6 +1503,17 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=6075s",
           "status": "declaracion-atribuida",
           "text": "La entrevista combina historia acreditable, valoraciones políticas, experiencias no corroboradas y proyecciones. Reconoce en 01:20:24–01:20:31 que la convivencia no es imposible, lo que matiza la tesis inicial. No generalizar amenazas a poblaciones religiosas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Verificación adicional del foro Tweeps 2017",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.arabnews.com/saudi-arabia/uae-foreign-minister-warns-europe-over-terror-threat-1103086",
+          "status": "verificacion-externa",
+          "text": "MiSK, organizador, fecha la sesión en Riad el 21 de mayo de 2017; Arab News publicó al día siguiente la advertencia del ministro de Exteriores Abdullah bin Zayed sobre extremistas procedentes de Europa y las decisiones políticas. El ministerio emiratí también recoge su intervención. Se acredita la advertencia, no la expresión despectiva literal que el entrevistado atribuye al ministro ni la validez predictiva de sus palabras.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -4422,6 +4468,17 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "text": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
           "audioVerified": false,
           "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Verificación adicional del foro Tweeps 2017",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.arabnews.com/saudi-arabia/uae-foreign-minister-warns-europe-over-terror-threat-1103086",
+          "status": "verificacion-externa",
+          "text": "MiSK, organizador, fecha la sesión en Riad el 21 de mayo de 2017; Arab News publicó al día siguiente la advertencia del ministro de Exteriores Abdullah bin Zayed sobre extremistas procedentes de Europa y las decisiones políticas. El ministerio emiratí también recoge su intervención. Se acredita la advertencia, no la expresión despectiva literal que el entrevistado atribuye al ministro ni la validez predictiva de sus palabras.",
+          "audioVerified": false,
+          "minuteVerified": false
         }
       ],
       "x": 5226,
@@ -4444,6 +4501,17 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
           "status": "verificacion-externa",
           "text": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Verificación adicional del foro Tweeps 2017",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.arabnews.com/saudi-arabia/uae-foreign-minister-warns-europe-over-terror-threat-1103086",
+          "status": "verificacion-externa",
+          "text": "MiSK, organizador, fecha la sesión en Riad el 21 de mayo de 2017; Arab News publicó al día siguiente la advertencia del ministro de Exteriores Abdullah bin Zayed sobre extremistas procedentes de Europa y las decisiones políticas. El ministerio emiratí también recoge su intervención. Se acredita la advertencia, no la expresión despectiva literal que el entrevistado atribuye al ministro ni la validez predictiva de sus palabras.",
           "audioVerified": false,
           "minuteVerified": false
         }

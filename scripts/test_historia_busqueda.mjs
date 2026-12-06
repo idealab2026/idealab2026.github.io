@@ -15,7 +15,7 @@ const html=read("index.html");
 assert.match(html,/id="history-search-results"/);
 assert.match(html,/id="history-search-matches"/);
 assert.match(html,/id="history-search-status"/);
-assert.match(html,/timeline-v4\.js\?v=20261205-f06-identidades/);
+assert.match(html,/src="\.\/timeline-v4\.js\?v=\d{8}-[a-z0-9-]+"/i,"La cronología debe cargar su script con versión de caché");
 
 const begin=src.indexOf("var historySearchAliases=");
 const end=src.indexOf("function visible(){",begin);

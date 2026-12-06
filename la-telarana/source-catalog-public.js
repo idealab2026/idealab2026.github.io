@@ -2206,8 +2206,8 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 121,
-      "recordedChecks": 83,
+      "recordedStatements": 122,
+      "recordedChecks": 84,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
