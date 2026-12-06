@@ -1528,7 +1528,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Invitado; autor presentado de Leyendas de Castilla",
       "note": "Invitado; autor presentado de Leyendas de Castilla",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=316s",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1576,7 +1576,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Libro citado por el presentador; no confundir relato literario con fuente histórica primaria",
       "note": "Libro citado por el presentador; no confundir relato literario con fuente histórica primaria",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=316s",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1600,7 +1600,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Cita atribuida pendiente de documento original",
       "note": "Cita atribuida pendiente de documento original",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=105s",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1624,7 +1624,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Referencia a una frase aproximada; pendiente de fuente primaria",
       "note": "Referencia a una frase aproximada; pendiente de fuente primaria",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=236s",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1648,7 +1648,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Autor de una interpretación sobre el origen de España según el invitado",
       "note": "Autor de una interpretación sobre el origen de España según el invitado",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=476s",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1672,7 +1672,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Rey visigodo asociado a la conversión oficial del reino",
       "note": "Rey visigodo asociado a la conversión oficial del reino",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1194512.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1696,7 +1696,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Concilio de 589; no equivale por sí solo a fundación de España moderna",
       "note": "Concilio de 589; no equivale por sí solo a fundación de España moderna",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1194512.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1720,7 +1720,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conversión oficial y evolución del reino entre 586 y 711",
       "note": "Conversión oficial y evolución del reino entre 586 y 711",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1194512.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1744,7 +1744,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Figura del reino visigodo; cita y fecha precisas pendientes",
       "note": "Figura del reino visigodo; cita y fecha precisas pendientes",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1194512.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1792,7 +1792,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Presión política migratoria denunciada por el Parlamento Europeo",
       "note": "Presión política migratoria denunciada por el Parlamento Europeo",
       "source": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/human-rights-breaches-at-the-spanish-moroccan-border-in-russia-and-in-sri-lanka",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1840,7 +1840,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Profeta del islam; no confundir con sus sucesores califas",
       "note": "Profeta del islam; no confundir con sus sucesores califas",
       "source": "https://www.britannica.com/biography/Abu-Bakr",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1864,7 +1864,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Primer califa tras muerte de Mahoma",
       "note": "Primer califa tras muerte de Mahoma",
       "source": "https://www.britannica.com/biography/Abu-Bakr",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1888,7 +1888,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Dirigente del desembarco de 711; contexto del contraste, no identificación literal del pasaje",
       "note": "Dirigente del desembarco de 711; contexto del contraste, no identificación literal del pasaje",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1011531.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1912,7 +1912,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Rey derrotado en 711, según tesauro de Cultura",
       "note": "Rey derrotado en 711, según tesauro de Cultura",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1011531.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1936,7 +1936,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Dirigente de la expansión de 712; contexto independiente",
       "note": "Dirigente de la expansión de 712; contexto independiente",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1011531.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1960,7 +1960,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Inicio de la conquista documentado por el Ministerio de Cultura",
       "note": "Inicio de la conquista documentado por el Ministerio de Cultura",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1011531.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -1984,7 +1984,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Etapas de dominio político distintas y cambiantes",
       "note": "Etapas de dominio político distintas y cambiantes",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1011531.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2056,7 +2056,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Organización incluida en el marco antiterrorista de la UE",
       "note": "Organización incluida en el marco antiterrorista de la UE",
       "source": "https://www.consilium.europa.eu/es/policies/sanctions-against-terrorism/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2128,7 +2128,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alianzas indígenas en la conquista",
       "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
       "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2152,7 +2152,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alianzas indígenas en la conquista",
       "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
       "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2176,7 +2176,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alianzas indígenas en la conquista",
       "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
       "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2200,7 +2200,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alianzas indígenas en la conquista",
       "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
       "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2224,7 +2224,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Devoción guadalupana",
       "note": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
       "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2248,7 +2248,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Devoción guadalupana",
       "note": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
       "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2272,7 +2272,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Virgen de Luján",
       "note": "Mención de devociones marianas americanas. Pendiente de contraste de la historia particular y de la atribución de apariciones a cada devoción.",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1278s",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2296,7 +2296,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Debate historiográfico",
       "note": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
       "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2320,7 +2320,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Debate historiográfico",
       "note": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
       "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2344,7 +2344,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Samuel ha-Leví y Pedro I",
       "note": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
       "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2368,7 +2368,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Samuel ha-Leví y Pedro I",
       "note": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
       "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2392,7 +2392,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Samuel ha-Leví y Pedro I",
       "note": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
       "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2416,7 +2416,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Traducciones toledanas",
       "note": "El Instituto Cervantes recoge la transferencia de obras árabe-islámicas a latín y castellano y cuestiona una escuela formal y la imagen de convivencia armónica sin matices.",
       "source": "https://cultura.cervantes.es/hamburgo/es/escuela-de-traductores-de-toledo%3A--mito-o-realidad-/146315",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2440,7 +2440,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Ascendencia de Santa Teresa",
       "note": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
       "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2464,7 +2464,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Ascendencia de Santa Teresa",
       "note": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
       "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2488,7 +2488,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Ascendencia de Santa Teresa",
       "note": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
       "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2512,7 +2512,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Ascendencias de otros autores",
       "note": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2536,7 +2536,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Ascendencias de otros autores",
       "note": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2560,7 +2560,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Ascendencias de otros autores",
       "note": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2584,7 +2584,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Expulsión de los judíos",
       "note": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2608,7 +2608,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Expulsión de los judíos",
       "note": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2632,7 +2632,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Expulsión de los judíos",
       "note": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2656,7 +2656,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Cronología diferenciada de los moriscos",
       "note": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2680,7 +2680,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Cronología diferenciada de los moriscos",
       "note": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2704,7 +2704,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Servicio del Cid a Zaragoza",
       "note": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
       "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2728,7 +2728,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Jimena Díaz y el Cid",
       "note": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2752,7 +2752,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Jimena Díaz y el Cid",
       "note": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2776,7 +2776,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Servicio del Cid a Zaragoza",
       "note": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
       "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2800,7 +2800,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Jimena Díaz y el Cid",
       "note": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2824,7 +2824,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Servicio del Cid a Zaragoza",
       "note": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
       "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2848,7 +2848,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conversiones y discriminación",
       "note": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2872,7 +2872,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conversiones y discriminación",
       "note": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2896,7 +2896,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Navas de Tolosa y carácter de cruzada",
       "note": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
       "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2920,7 +2920,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Navas de Tolosa y carácter de cruzada",
       "note": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
       "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2944,7 +2944,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alfonso VIII y la coalición",
       "note": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2968,7 +2968,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alfonso VIII y la coalición",
       "note": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -2992,7 +2992,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alfonso VIII y la coalición",
       "note": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
       "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3016,7 +3016,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Navas de Tolosa y carácter de cruzada",
       "note": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
       "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3040,7 +3040,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Berenguela y Fernando III",
       "note": "PARES documenta que Berenguela, hija de Alfonso VIII y Leonor de Inglaterra, fue madre de Fernando III y renunció a la corona castellana en su favor en 1217.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46067",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3064,7 +3064,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Fernando III y Andalucía",
       "note": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3088,7 +3088,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Blanca de Castilla y Luis IX",
       "note": "La biografía histórica de Blanca documenta su filiación con Alfonso VIII, su matrimonio con Luis VIII y la maternidad de Luis IX. Fernando III y Luis IX eran primos hermanos.",
       "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3112,7 +3112,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Número de cruzadas de Luis IX",
       "note": "La transcripción dice tres. Luis IX encabezó la séptima y la octava cruzadas; la afirmación de tres no se acredita. Pendiente cotejo de audio.",
       "source": "https://crusadesatlas.org/en/kisi/ix-louis",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3136,7 +3136,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Fernando III y Andalucía",
       "note": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3160,7 +3160,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Final del reino nazarí",
       "note": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3184,7 +3184,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Final del reino nazarí",
       "note": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3208,7 +3208,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Expulsión de moriscos",
       "note": "La expulsión se decretó bajo Felipe III en 1609, con fases, diferencias regionales y excepciones. El temor a vínculos exteriores existió, pero no prueba una amenaza colectiva ni una falta universal de integración.",
       "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12898302/imprimir",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3232,7 +3232,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conquista otomana de Constantinopla",
       "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3256,7 +3256,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conquista otomana de Constantinopla",
       "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3280,7 +3280,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conquista otomana de Constantinopla",
       "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3304,7 +3304,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conquista otomana de Constantinopla",
       "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3328,7 +3328,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Conquista otomana de Constantinopla",
       "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3352,7 +3352,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Cuarta Cruzada y saqueo",
       "note": "El Met fecha la conquista latina en 1204, no 1214; el gobierno bizantino se restableció en 1261. El episodio muestra conflictos entre poderes cristianos.",
       "source": "https://www.metmuseum.org/es/essays/byzantium-ca-330-1453",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3376,7 +3376,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coexistencia otomana",
       "note": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3400,7 +3400,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Santa Sofía",
       "note": "El Met confirma su conversión en mezquita en 1453. UNESCO documenta el cambio de estatus desde museo en julio de 2020; la datación exacta de la etapa museística queda pendiente.",
       "source": "https://www.unesco.org/en/articles/unesco-statement-hagia-sophia-istanbul",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3424,7 +3424,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coexistencia otomana",
       "note": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
       "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3448,7 +3448,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Lepanto y la coalición",
       "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
       "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3472,7 +3472,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Lepanto y la coalición",
       "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
       "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3496,7 +3496,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Lepanto y la coalición",
       "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
       "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3520,7 +3520,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Lepanto y la coalición",
       "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
       "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3544,7 +3544,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Enderûn y devşirme",
       "note": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
       "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3568,7 +3568,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Enderûn y devşirme",
       "note": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
       "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3592,7 +3592,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Enderûn y devşirme",
       "note": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
       "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3616,7 +3616,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Cervantes en Argel",
       "note": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
       "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3640,7 +3640,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Cervantes en Argel",
       "note": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
       "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3664,7 +3664,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "David y Samuel ibn Nahmias",
       "note": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
       "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3688,7 +3688,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "David y Samuel ibn Nahmias",
       "note": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
       "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3712,7 +3712,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Imprenta sefardí en el Imperio otomano",
       "note": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
       "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3736,7 +3736,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Imprenta sefardí en el Imperio otomano",
       "note": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
       "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3760,7 +3760,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Imprenta sefardí en el Imperio otomano",
       "note": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
       "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3808,7 +3808,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discriminación religiosa en Egipto",
       "note": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
       "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3832,7 +3832,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discriminación religiosa en Egipto",
       "note": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
       "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3856,7 +3856,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Comunicado de la Conferencia Episcopal",
       "note": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
       "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3880,7 +3880,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Comunicado de la Conferencia Episcopal",
       "note": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
       "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3904,7 +3904,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Odsiecz wiedeńska: socorro de Viena",
       "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
       "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3928,7 +3928,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Odsiecz wiedeńska: socorro de Viena",
       "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
       "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3952,7 +3952,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Odsiecz wiedeńska: socorro de Viena",
       "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
       "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -3976,7 +3976,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Odsiecz wiedeńska: socorro de Viena",
       "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
       "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4000,7 +4000,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Participación de la husaria polaca",
       "note": "El Sejm polaco destaca la aportación de la caballería polaca dentro de la coalición. La victoria no fue obra de un solo ejército.",
       "source": "https://orka.sejm.gov.pl/proc7.nsf/uchwaly/1132_u.htm",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4024,7 +4024,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caída de Hosni Mubarak",
       "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
       "source": "https://www.wilsoncenter.org/egypt-0",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4048,7 +4048,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caída de Hosni Mubarak",
       "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
       "source": "https://www.wilsoncenter.org/egypt-0",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4072,7 +4072,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caída de Hosni Mubarak",
       "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
       "source": "https://www.wilsoncenter.org/egypt-0",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4096,7 +4096,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caída de Hosni Mubarak",
       "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
       "source": "https://www.wilsoncenter.org/egypt-0",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4120,7 +4120,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caída de Hosni Mubarak",
       "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
       "source": "https://www.wilsoncenter.org/egypt-0",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4144,7 +4144,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Elección y presidencia de Mohamed Morsi",
       "note": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
       "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4168,7 +4168,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Elección y presidencia de Mohamed Morsi",
       "note": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
       "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4192,7 +4192,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Crisis constitucional y caída de Morsi",
       "note": "El proyecto universitario sobre la revolución documenta la declaración constitucional de noviembre de 2012 y el derrocamiento militar del 3/07/2013 tras protestas multitudinarias.",
       "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4216,7 +4216,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Transición tras el golpe de 2013",
       "note": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
       "source": "https://www.wilsoncenter.org/egypt",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4240,7 +4240,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Transición tras el golpe de 2013",
       "note": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
       "source": "https://www.wilsoncenter.org/egypt",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4264,7 +4264,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Apoyo financiero de Qatar a Egipto",
       "note": "El informe CRS de 2013 recoge préstamos y depósitos qataríes anunciados al Estado egipcio. No acredita por sí solo transferencias a organizaciones extremistas europeas; se necesitan receptores, fechas, instrumentos y documentación específica.",
       "source": "https://www.everycrsreport.com/reports/R43053.html",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4288,7 +4288,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Deterioro financiero tras Morsi",
       "note": "Reuters documentó el 19/09/2013 la devolución de un depósito qatarí de 2.000 millones de dólares tras fracasar la negociación para convertirlo en bonos.",
       "source": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=82019",
-      "topic3d": "global",
+      "topic3d": "finanzas",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4312,7 +4312,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Alfabetización y comportamiento electoral",
       "note": "La serie UNESCO/Banco Mundial mide alfabetización adulta, pero no permite afirmar que la mayoría de votantes fueran analfabetos ni atribuir causalmente el resultado electoral a esa variable.",
       "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
-      "topic3d": "global",
+      "topic3d": "finanzas",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4336,7 +4336,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Intento de golpe en Turquía",
       "note": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
       "source": "https://hudoc.echr.coe.int/?i=001-192804",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4360,7 +4360,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Intento de golpe en Turquía",
       "note": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
       "source": "https://hudoc.echr.coe.int/?i=001-192804",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4408,7 +4408,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Segunda Intifada",
       "note": "La cronología oficial israelí sitúa la Segunda Intifada entre 2000 y 2005, por lo que 2003 pertenece al periodo, no a su inicio. La presencia del entrevistado no se acredita; la fuente estatal tiene una perspectiva propia.",
       "source": "https://www.gov.il/en/pages/the-situation-on-the-eve-of-the-second-intifada",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4432,7 +4432,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Declaración de Abdullah bin Zayed",
       "note": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
       "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4456,7 +4456,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Declaración de Abdullah bin Zayed",
       "note": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
       "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4491,7 +4491,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Declaración de Abdullah bin Zayed",
       "note": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
       "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4526,7 +4526,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Frontera egipcia con Gaza y banderas",
       "note": "Afirmaciones sobre prohibiciones de banderas palestinas y una barrera fronteriza. Pendientes de precisar jurisdicciones, fechas, normas y fuentes independientes. No atribuir una motivación colectiva a los palestinos.",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3993s",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4550,7 +4550,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Identidad religiosa drusa",
       "note": "La religión drusa nació en el contexto ismailí fatimí del siglo XI y desarrolló una doctrina diferenciada. No debe identificarse a sus fieles con actores armados ni inferirse afiliación política por credo.",
       "source": "https://ismaili.com/topics/the-druze",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4574,7 +4574,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Violencia contra drusos y otros civiles",
       "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
       "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4598,7 +4598,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Violencia contra drusos y otros civiles",
       "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
       "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4622,7 +4622,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Violencia contra drusos y otros civiles",
       "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
       "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4694,7 +4694,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Diversidad de iglesias en Jerusalén",
       "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4718,7 +4718,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Diversidad de iglesias en Jerusalén",
       "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4742,7 +4742,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Diversidad de iglesias en Jerusalén",
       "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4766,7 +4766,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Diversidad de iglesias en Jerusalén",
       "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4790,7 +4790,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Diversidad de iglesias en Jerusalén",
       "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4814,7 +4814,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Diversidad de iglesias en Jerusalén",
       "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4838,7 +4838,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Statu quo de los lugares santos",
       "note": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4862,7 +4862,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Statu quo de los lugares santos",
       "note": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4886,7 +4886,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Statu quo de los lugares santos",
       "note": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
       "source": "https://www.un.org/unispal/document/auto-insert-212180/",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4910,7 +4910,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Destrucción del Segundo Templo",
       "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
       "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4934,7 +4934,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Destrucción del Segundo Templo",
       "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
       "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4958,7 +4958,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Destrucción del Segundo Templo",
       "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
       "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -4982,7 +4982,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Destrucción del Segundo Templo",
       "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
       "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5006,7 +5006,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Mandato británico de Palestina",
       "note": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
       "source": "https://www.un.org/unispal/document/auto-insert-195974/",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5030,7 +5030,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Mandato británico de Palestina",
       "note": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
       "source": "https://www.un.org/unispal/document/auto-insert-195974/",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5078,7 +5078,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Testimonio personal en Israel",
       "note": "El invitado afirma haber visitado lugares afectados por los ataques del 7 de octubre y hablado con víctimas. No hay corroboración independiente de su itinerario o encuentros. No se incorporan localizaciones operativas ni detalles del ataque.",
       "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4189s",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5126,7 +5126,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Incidente en el Museo Reina Sofía",
       "note": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
       "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5150,7 +5150,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Incidente en el Museo Reina Sofía",
       "note": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
       "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5174,7 +5174,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Archivo de la investigación interna",
       "note": "Europa Press recogió el 25/04/2026 una respuesta del Gobierno: el procedimiento interno concluyó el 02/03/2026 sin indicios de infracción disciplinaria. El archivo interno no es sentencia judicial ni invalida por sí solo todos los relatos.",
       "source": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5198,7 +5198,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coalición revolucionaria iraní",
       "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
       "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5222,7 +5222,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coalición revolucionaria iraní",
       "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
       "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5246,7 +5246,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coalición revolucionaria iraní",
       "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
       "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5270,7 +5270,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coalición revolucionaria iraní",
       "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
       "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5294,7 +5294,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Coalición revolucionaria iraní",
       "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
       "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5534,7 +5534,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Entrevista de Oriana Fallaci a Jomeini",
       "note": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
       "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5558,7 +5558,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Entrevista de Oriana Fallaci a Jomeini",
       "note": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
       "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5678,7 +5678,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Composición migratoria española",
       "note": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
       "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5702,7 +5702,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Composición migratoria española",
       "note": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
       "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5726,7 +5726,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Vínculos jurídicos con Iberoamérica",
       "note": "El artículo 22 del Código Civil establece dos años de residencia para nacionales de origen de países iberoamericanos y otros supuestos, frente al plazo general de diez. No significa concesión automática ni igualdad de culturas.",
       "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5774,7 +5774,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Inmigración pakistaní en Cataluña",
       "note": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
       "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5798,7 +5798,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Inmigración pakistaní en Cataluña",
       "note": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
       "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5846,7 +5846,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Inmigración pakistaní en Cataluña",
       "note": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
       "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
-      "topic3d": "global",
+      "topic3d": "espana",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5918,7 +5918,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Atatürk y legislación de vestimenta",
       "note": "HRW documenta las normas de 1925 y 1934 sobre indumentaria; no hacían referencia específica a la ropa de las mujeres. Las prohibiciones universitarias del pañuelo se desarrollaron posteriormente.",
       "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5966,7 +5966,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caso Leyla Şahin contra Turquía",
       "note": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
       "source": "https://hudoc.echr.coe.int/?i=001-70956",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -5990,7 +5990,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Caso Leyla Şahin contra Turquía",
       "note": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
       "source": "https://hudoc.echr.coe.int/?i=001-70956",
-      "topic3d": "global",
+      "topic3d": "oriente",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6014,7 +6014,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discurso de Ratisbona",
       "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
       "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6038,7 +6038,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discurso de Ratisbona",
       "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
       "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
-      "topic3d": "global",
+      "topic3d": "historia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6086,7 +6086,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discurso de Ratisbona",
       "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
       "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6110,7 +6110,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Aclaración de Benedicto XVI",
       "note": "El 17/09/2006 el pontífice explicó que la cita medieval no reflejaba su pensamiento personal y expresó pesar por las reacciones. La lectura del episodio debe incorporar esta aclaración.",
       "source": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6134,7 +6134,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Audiencia general de 20 de septiembre",
       "note": "El papa reiteró que las palabras polémicas de Manuel II no expresaban su convicción, y precisó su objetivo de diálogo entre culturas y religiones.",
       "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6158,7 +6158,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discurso de Ratisbona",
       "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
       "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
@@ -6182,7 +6182,7 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "subtitle": "Discurso de Ratisbona",
       "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
       "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
-      "topic3d": "global",
+      "topic3d": "iglesia",
       "podcastNotes": [
         {
           "episodeId": "idealab-f76-mario-opazo",
