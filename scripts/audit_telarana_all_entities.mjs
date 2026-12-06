@@ -121,7 +121,7 @@ for(const [id,item] of Object.entries(media)){
   item.license==="Reutilización con atribución"&&item.author==="Congreso de los Diputados";
  const norwayReport=credit.origin==="https://www.regjeringen.no"&&
   credit.pathname==="/contentassets/dfe61a56c81946989cabf12f673e276d/no/pdfa/nou200020000006000dddpdfa.pdf"&&
-  ["1","5"].includes(page)&&item.image===`./entity-media/archivo-noruega-nou-2000-6-p${page}.webp`&&
+  ["1","5","29"].includes(page)&&item.image===`./entity-media/archivo-noruega-nou-2000-6-p${page}.webp`&&
   item.license==="Public domain"&&item.author==="Comisión de investigación de Lillehammer"&&
   item.caption?.includes("NOU 2000:6");
  const borme=credit.origin==="https://www.boe.es"&&credit.pathname==="/diario_borme/txt.php"&&
@@ -186,6 +186,9 @@ for(const [id,item] of Object.entries(media)){
  const euBaud=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/eli/C/2026/2522/oj/eng/pdf"&&
   page==="1"&&item.image==="./entity-media/eur-lex-baud-consejo-t-169-26.webp"&&
   item.license==="Reutilización con atribución"&&item.author==="Unión Europea";
+ const israelBasicLaw=credit.origin==="https://fs.knesset.gov.il"&&credit.pathname==="/20/law/20_lsr_504220.pdf"&&
+  page==="2"&&item.image==="./entity-media/knesset-ley-basica-art4-lenguas-2018.webp"&&
+  item.license==="Public domain"&&item.author==="Knéset de Israel";
  const whiteHouse=credit.origin==="https://www.whitehouse.gov"&&
   credit.pathname==="/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"&&
   item.image==="./entity-media/casa-blanca-nss-2025.webp";
@@ -229,7 +232,15 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/files/docs/historical/nara/bog_minutes/19591110_Minutes.pdf"&&page==="3"&&
   item.image==="./entity-media/fed-archivo-triffin-1959.webp"&&
   item.author==="Junta de Gobernadores de la Reserva Federal / National Archives";
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin)&&
+ const fedFleet=credit.origin==="https://www.federalreserve.gov"&&
+  credit.pathname==="/boarddocs/press/orders/2004/20040308/attachment.pdf"&&page==="1"&&
+  item.image==="./entity-media/fed-fusion-bank-of-america-fleet-2004.webp"&&
+  item.author==="Junta de Gobernadores de la Reserva Federal";
+ const clintonForum=credit.origin==="https://www.govinfo.gov"&&
+  credit.pathname==="/content/pkg/PPP-2000-book3/pdf/PPP-2000-book3-doc-pg2838.pdf"&&page==="1"&&
+  item.image==="./entity-media/govinfo-clinton-israel-forum-2001.webp"&&
+  item.author==="Oficina del Registro Federal / National Archives";
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -285,7 +296,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeHerrero||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeHerrero||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
