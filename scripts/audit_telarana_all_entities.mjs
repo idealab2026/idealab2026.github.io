@@ -95,6 +95,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/en/view/bsb00003409"&&munichFolio&&
   item.image===`./entity-media/bsb-cod-hebr-95-${munichFolio}.webp`&&item.license==="PDM 1.0"&&
   item.author==="Salomón ben Sansón · Bayerische Staatsbibliothek, München";
+ const alexandrinusFolio={"/library/verified-alexandrinus-luke-2":"45r","/library/verified-alexandrinus-mark-6":"33r"}[credit.pathname];
+ const alexandrinusFacsimile=credit.origin==="https://theosislibrary.com"&&alexandrinusFolio&&
+  item.image===`./entity-media/alexandrinus-kenyon-1909-${alexandrinusFolio}.webp`&&item.license==="Public domain"&&
+  item.author==="British Museum · edición facsimilar de Frederic G. Kenyon (1909) · Getty Research Institute";
  const sallierFacsimile=credit.origin==="https://cplorg.contentdm.oclc.org"&&
   credit.pathname==="/digital/collection/p4014coll9/id/5144/"&&
   item.image==="./entity-media/cleveland-sallier-i-lamina-liii.webp"&&item.license==="PDM 1.0"&&
@@ -228,6 +232,10 @@ for(const [id,item] of Object.entries(media)){
   /^\.\/entity-media\/frontiers-[a-z0-9-]+\.webp$/.test(item.image);
  const textileMicrograph=credit.origin==="https://doi.org"&&credit.pathname==="/10.1051/shsconf/20151500010"&&
   item.image==="./entity-media/shsconf-shamir-00010-f2.webp"&&item.author==="Orit Shamir";
+ const wadiQuarry=credit.origin==="https://web.ujaen.es"&&
+  credit.pathname==="/investiga/egiptologia/journalarchitecture/downloads/JAEA4/JAEA4_Burgos_Laroze.pdf"&&page==="7"&&
+  item.image==="./entity-media/jaea-wadi-jarf-galeria-f6.webp"&&item.license==="CC BY-NC 2.0"&&
+  item.author==="Franck Burgos y Emmanuel Laroze · Journal of Ancient Egyptian Architecture 4 (2020)";
  const textileTable=credit.origin==="https://www.shs-conferences.org"&&
   credit.pathname==="/articles/shsconf/pdf/2015/02/shsconf_atsi2014_00010.pdf"&&page==="9"&&
   item.image==="./entity-media/shs-shamir-2015-en-gedi-tabla-1.webp"&&item.license==="CC BY 4.0"&&
@@ -270,7 +278,7 @@ for(const [id,item] of Object.entries(media)){
  const corkeWebster=credit.origin==="https://kclpure.kcl.ac.uk"&&
   credit.pathname==="/ws/portalfiles/portal/198570192/BY_WHOM_WERE_CORKE_WEBSTER_Publishedonline10January2023_GOLD_VoR_CC_BY_.pdf"&&
   page==="2"&&item.image==="./entity-media/oup-corke-webster-gtac041.webp"&&item.author==="James Corke-Webster";
- const article=galileeStudy||hatnubPaper||textileTable||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const article=galileeStudy||hatnubPaper||wadiQuarry||textileTable||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -355,7 +363,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/newsevents/speech/files/fischer20161009a.pdf"&&page==="1"&&
   item.image==="./entity-media/fed-fischer-g30-2016-p1.webp"&&
   item.author==="Stanley Fischer · Board of Governors of the Federal Reserve System";
- const federal=(fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const nasaEclipse=credit.origin==="https://eclipse.gsfc.nasa.gov"&&
+  credit.pathname==="/5MCLEmap/0001-0100/LE0033-04-03P.gif"&&item.image==="./entity-media/nasa-esp-meeus-eclipse-0033-04-03.webp"&&
+  item.author==="Eclipse map/figure/table/predictions courtesy of Fred Espenak, NASA/Goddard Space Flight Center, from eclipse.gsfc.nasa.gov.";
+ const federal=(nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -465,8 +476,8 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
