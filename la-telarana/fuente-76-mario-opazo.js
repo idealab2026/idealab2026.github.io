@@ -73,6 +73,16 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "endSec": 5156,
           "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y cuarto lote comprobada.",
           "findings": "Drusos y Suwayda, iglesias, Segundo Templo, Mandato, designación UE de Hamás, Reina Sofía y archivo, antisemitismo, revolución iraní, statu quo, ONS e INSEE, Mamdani. Alegaciones de coordinación, financiación, amenazas y generalizaciones sin acreditación."
+        },
+        {
+          "start": 670,
+          "end": 802,
+          "sha256": "5bbbfd3b4240cc8e6490d53c5146366115c4fc3e28f0d935189740a682cfbab7",
+          "readAt": "2026-12-06",
+          "startSec": 5156,
+          "endSec": 6135,
+          "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y quinto lote comprobada. Último timecode, no fin audiovisual certificado.",
+          "findings": "Fecundidad y pronósticos, Fallaci, monarquía marroquí, migración y nacionalidad, Cataluña, integración, velo, Atatürk, TEDH, Ratisbona y aclaraciones, rechazo de cruzada militar y propuesta cultural. Cobertura textual íntegra; pendientes audio, citas y alegaciones no acreditadas."
         }
       ]
     },
@@ -102,17 +112,21 @@ window.IDEA_TELARANA_F76_REVIEW = {
         [
           523,
           670
+        ],
+        [
+          670,
+          802
         ]
       ],
-      "reviewedSegments": 670,
-      "textCoverage": 83.54,
+      "reviewedSegments": 802,
+      "textCoverage": 100,
       "lastReviewed": "2026-12-06",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 670,
+      "nextSegment": 802,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
-      "unresolved": "Pendientes previos; cita viral íntegra de 2017, alegaciones sobre financiación, protestas, amenazas, normas de uso de espacio público y testimonios personales; cotejo audiovisual. Desde 01:25:56, demografía, integración y Ratisbona."
+      "unresolved": "Cobertura textual completa 802/802. Pendientes cotejo audiovisual y QA integral; citas literales, alegaciones de financiación, amenazas, genealogías, testimonios personales y pronósticos sin corroboración específica. No declarar cierre estricto."
     },
     "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio."
   },
@@ -1212,6 +1226,248 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5055s",
           "status": "declaracion-atribuida",
           "text": "Afirmaciones no identificadas sobre rezos en espacios públicos en Barcelona y Turquía, amenazas y restricciones personales. Requieren normas, fechas y documentación concreta; distinguir observaciones de causalidad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Fecundidad y proyecciones demográficas",
+          "timeSec": 5164,
+          "publishedAt": null,
+          "source": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/",
+          "status": "verificacion-externa",
+          "text": "Pew estimó para 2015–2020 2,6 hijos por mujer musulmana y 1,6 por mujer no musulmana en Europa. Sus escenarios a 2050 dependen de migración, edad, fecundidad y cambios de afiliación; proyecta reducción de la diferencia. No son mediciones de 2026 ni predicciones de conflicto.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Preferencia electoral por religión",
+          "timeSec": 5179,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5179s",
+          "status": "declaracion-atribuida",
+          "text": "Afirmación sin encuesta identificada, universo, fecha ni distribución de voto. No se asigna afiliación ideológica a personas por religión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Predicción de conflicto civil",
+          "timeSec": 5203,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5203s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado anticipa conflicto en Francia en menos de diez años. No ofrece definición operativa, modelo, probabilidad, tasa base ni evidencia para estimar ese plazo. Registrar como pronóstico atribuido, no hito histórico futuro.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Supuesta visita papal reciente a París",
+          "timeSec": 5246,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5246s",
+          "status": "declaracion-atribuida",
+          "text": "No se identifica pontífice, fecha ni acto. Pendiente de comprobación; no registrar como hecho.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Entrevista de Oriana Fallaci a Jomeini",
+          "timeSec": 5327,
+          "publishedAt": null,
+          "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+          "status": "verificacion-externa",
+          "text": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Autoridad religiosa del monarca marroquí",
+          "timeSec": 5390,
+          "publishedAt": null,
+          "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+          "status": "verificacion-externa",
+          "text": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Composición migratoria española",
+          "timeSec": 5466,
+          "publishedAt": null,
+          "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+          "status": "verificacion-externa",
+          "text": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Vínculos jurídicos con Iberoamérica",
+          "timeSec": 5484,
+          "publishedAt": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+          "status": "verificacion-externa",
+          "text": "El artículo 22 del Código Civil establece dos años de residencia para nacionales de origen de países iberoamericanos y otros supuestos, frente al plazo general de diez. No significa concesión automática ni igualdad de culturas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Inmigración pakistaní en Cataluña",
+          "timeSec": 5517,
+          "publishedAt": null,
+          "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+          "status": "verificacion-externa",
+          "text": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad confesional pakistaní",
+          "timeSec": 5541,
+          "publishedAt": null,
+          "source": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/pakistan/",
+          "status": "verificacion-externa",
+          "text": "El informe estadounidense de libertad religiosa 2023 estima que 80–85% de los musulmanes de Pakistán son suníes y 15–20% chiíes. No permite estimar la distribución confesional de la diáspora catalana ni generalizar sobre su integración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Predicción sobre Barcelona",
+          "timeSec": 5568,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5568s",
+          "status": "declaracion-atribuida",
+          "text": "Comparación futura con París y alegación de coordinación política no respaldada por indicadores ni actores específicos. No registrar como acontecimiento ni vínculo de complicidad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Factores de integración",
+          "timeSec": 5597,
+          "publishedAt": null,
+          "source": "https://www.oecd.org/en/data/dashboards/indicators-of-immigrant-integration.html",
+          "status": "verificacion-externa",
+          "text": "La OCDE emplea indicadores de educación, empleo, condiciones de vida, participación cívica y otros dominios. La religión puede ser variable de estudio, pero no queda acreditada como determinante único.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Prohibición francesa de ocultación del rostro",
+          "timeSec": 5653,
+          "publishedAt": null,
+          "source": "https://www.legifrance.gouv.fr/affichTexte.do?categorieLien=cid&cidTexte=JORFTEXT000022911670",
+          "status": "verificacion-externa",
+          "text": "La ley francesa 2010-1192 prohíbe cubrir el rostro en el espacio público con excepciones. No es una prohibición general de todo pañuelo religioso.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Atatürk y legislación de vestimenta",
+          "timeSec": 5707,
+          "publishedAt": null,
+          "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+          "status": "verificacion-externa",
+          "text": "HRW documenta las normas de 1925 y 1934 sobre indumentaria; no hacían referencia específica a la ropa de las mujeres. Las prohibiciones universitarias del pañuelo se desarrollaron posteriormente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caso Leyla Şahin contra Turquía",
+          "timeSec": 5722,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-70956",
+          "status": "verificacion-externa",
+          "text": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Libertad individual y vestimenta",
+          "timeSec": 5778,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5778s",
+          "status": "declaracion-atribuida",
+          "text": "La coacción para usar o retirar una prenda debe distinguirse de decisiones individuales voluntarias. No se puede asumir la existencia de coacción por el hecho de llevar un velo. El episodio no aporta datos sobre prevalencia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Supuesto encuentro personal con Ratzinger",
+          "timeSec": 5819,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5819s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado afirma haber conocido al futuro papa cuando era cardenal. No se documenta fecha, lugar ni encuentro; no se crea arista personal como hecho.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Aclaración de Benedicto XVI",
+          "timeSec": 5866,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html",
+          "status": "verificacion-externa",
+          "text": "El 17/09/2006 el pontífice explicó que la cita medieval no reflejaba su pensamiento personal y expresó pesar por las reacciones. La lectura del episodio debe incorporar esta aclaración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Audiencia general de 20 de septiembre",
+          "timeSec": 5880,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html",
+          "status": "verificacion-externa",
+          "text": "El papa reiteró que las palabras polémicas de Manuel II no expresaban su convicción, y precisó su objetivo de diálogo entre culturas y religiones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cierre: propuesta de cruzada cultural",
+          "timeSec": 5948,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5948s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado rechaza una cruzada militar y propone una movilización cultural. Es una posición normativa, no un acontecimiento ni prueba de una guerra organizada por confesión. No equiparar alumnado o apoyo a Palestina con Hamás.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conclusión de la fuente",
+          "timeSec": 6075,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=6075s",
+          "status": "declaracion-atribuida",
+          "text": "La entrevista combina historia acreditable, valoraciones políticas, experiencias no corroboradas y proyecciones. Reconoce en 01:20:24–01:20:31 que la convivencia no es imposible, lo que matiza la tesis inicial. No generalizar amenazas a poblaciones religiosas.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -5178,6 +5434,702 @@ window.IDEA_TELARANA_F76_REVIEW = {
       ],
       "x": 7014,
       "y": 3402
+    },
+    {
+      "id": "f76-pew",
+      "name": "Pew Research Center",
+      "kind": "Institución",
+      "subtitle": "Fecundidad y proyecciones demográficas",
+      "note": "Pew estimó para 2015–2020 2,6 hijos por mujer musulmana y 1,6 por mujer no musulmana en Europa. Sus escenarios a 2050 dependen de migración, edad, fecundidad y cambios de afiliación; proyecta reducción de la diferencia. No son mediciones de 2026 ni predicciones de conflicto.",
+      "source": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Fecundidad y proyecciones demográficas",
+          "timeSec": 5164,
+          "publishedAt": null,
+          "source": "https://www.pewresearch.org/religion/2017/11/29/europes-growing-muslim-population/",
+          "status": "verificacion-externa",
+          "text": "Pew estimó para 2015–2020 2,6 hijos por mujer musulmana y 1,6 por mujer no musulmana en Europa. Sus escenarios a 2050 dependen de migración, edad, fecundidad y cambios de afiliación; proyecta reducción de la diferencia. No son mediciones de 2026 ni predicciones de conflicto.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7600,
+      "y": 4400
+    },
+    {
+      "id": "f76-fallaci",
+      "name": "Oriana Fallaci",
+      "kind": "Persona",
+      "subtitle": "Entrevista de Oriana Fallaci a Jomeini",
+      "note": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Entrevista de Oriana Fallaci a Jomeini",
+          "timeSec": 5327,
+          "publishedAt": null,
+          "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+          "status": "verificacion-externa",
+          "text": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4299,
+      "y": 5683
+    },
+    {
+      "id": "f76-entrevista-fallaci-1979",
+      "name": "Entrevista de Fallaci a Jomeini (1979)",
+      "kind": "Acontecimiento",
+      "subtitle": "Entrevista de Oriana Fallaci a Jomeini",
+      "note": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Entrevista de Oriana Fallaci a Jomeini",
+          "timeSec": 5327,
+          "publishedAt": null,
+          "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+          "status": "verificacion-externa",
+          "text": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5866,
+      "y": 2507
+    },
+    {
+      "id": "f76-corriere",
+      "name": "Corriere della Sera",
+      "kind": "Organización",
+      "subtitle": "Entrevista de Oriana Fallaci a Jomeini",
+      "note": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Entrevista de Oriana Fallaci a Jomeini",
+          "timeSec": 5327,
+          "publishedAt": null,
+          "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+          "status": "verificacion-externa",
+          "text": "Corriere della Sera republicó su entrevista original del 26/09/1979 y documenta que la periodista se quitó el chador durante el encuentro. No acredita todas las tesis posteriores de la autora ni cifras recientes de ventas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6856,
+      "y": 5908
+    },
+    {
+      "id": "f76-constitucion-marruecos-2011",
+      "name": "Constitución de Marruecos (2011)",
+      "kind": "Documento",
+      "subtitle": "Autoridad religiosa del monarca marroquí",
+      "note": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+      "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Autoridad religiosa del monarca marroquí",
+          "timeSec": 5390,
+          "publishedAt": null,
+          "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+          "status": "verificacion-externa",
+          "text": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 3829,
+      "y": 4069
+    },
+    {
+      "id": "f76-mohamed-vi",
+      "name": "Mohamed VI de Marruecos",
+      "kind": "Persona",
+      "subtitle": "Autoridad religiosa del monarca marroquí",
+      "note": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+      "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Autoridad religiosa del monarca marroquí",
+          "timeSec": 5390,
+          "publishedAt": null,
+          "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+          "status": "verificacion-externa",
+          "text": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7303,
+      "y": 3380
+    },
+    {
+      "id": "f76-amir-muminin",
+      "name": "Amir al-Muminin · comendador de los creyentes",
+      "kind": "Concepto",
+      "subtitle": "Autoridad religiosa del monarca marroquí",
+      "note": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+      "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Autoridad religiosa del monarca marroquí",
+          "timeSec": 5390,
+          "publishedAt": null,
+          "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+          "status": "verificacion-externa",
+          "text": "La Constitución promulgada el 29/07/2011 distingue en el artículo 41 la función de Amir al-Muminin y garantía del libre ejercicio de cultos, y en el 42 las funciones políticas. El parentesco profético es tradición dinástica, no genealogía comprobada aquí.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5207,
+      "y": 6235
+    },
+    {
+      "id": "f76-ine",
+      "name": "Instituto Nacional de Estadística (España)",
+      "kind": "Institución",
+      "subtitle": "Composición migratoria española",
+      "note": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
+      "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Composición migratoria española",
+          "timeSec": 5466,
+          "publishedAt": null,
+          "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+          "status": "verificacion-externa",
+          "text": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4824,
+      "y": 2714
+    },
+    {
+      "id": "f76-espana",
+      "name": "España",
+      "kind": "Estado",
+      "subtitle": "Composición migratoria española",
+      "note": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
+      "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Composición migratoria española",
+          "timeSec": 5466,
+          "publishedAt": null,
+          "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+          "status": "verificacion-externa",
+          "text": "INE, censo a 1/01/2026: entre nacidos fuera de España, 12,1% nacieron en Marruecos, 10,7% en Colombia y 7,7% en Venezuela. Distinguir nacimiento, ciudadanía y religión; no se deduce integración individual.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7485,
+      "y": 5052
+    },
+    {
+      "id": "f76-codigo-civil-22",
+      "name": "Código Civil español · artículo 22",
+      "kind": "Documento",
+      "subtitle": "Vínculos jurídicos con Iberoamérica",
+      "note": "El artículo 22 del Código Civil establece dos años de residencia para nacionales de origen de países iberoamericanos y otros supuestos, frente al plazo general de diez. No significa concesión automática ni igualdad de culturas.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Vínculos jurídicos con Iberoamérica",
+          "timeSec": 5484,
+          "publishedAt": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+          "status": "verificacion-externa",
+          "text": "El artículo 22 del Código Civil establece dos años de residencia para nacionales de origen de países iberoamericanos y otros supuestos, frente al plazo general de diez. No significa concesión automática ni igualdad de culturas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 3944,
+      "y": 5125
+    },
+    {
+      "id": "f76-iberoamerica",
+      "name": "Iberoamérica",
+      "kind": "Lugar",
+      "subtitle": "Vínculos jurídicos con Iberoamérica",
+      "note": "El artículo 22 del Código Civil establece dos años de residencia para nacionales de origen de países iberoamericanos y otros supuestos, frente al plazo general de diez. No significa concesión automática ni igualdad de culturas.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Vínculos jurídicos con Iberoamérica",
+          "timeSec": 5484,
+          "publishedAt": null,
+          "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+          "status": "verificacion-externa",
+          "text": "El artículo 22 del Código Civil establece dos años de residencia para nacionales de origen de países iberoamericanos y otros supuestos, frente al plazo general de diez. No significa concesión automática ni igualdad de culturas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6505,
+      "y": 2679
+    },
+    {
+      "id": "f76-cataluna",
+      "name": "Cataluña",
+      "kind": "Lugar",
+      "subtitle": "Inmigración pakistaní en Cataluña",
+      "note": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+      "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Inmigración pakistaní en Cataluña",
+          "timeSec": 5517,
+          "publishedAt": null,
+          "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+          "status": "verificacion-externa",
+          "text": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6269,
+      "y": 6213
+    },
+    {
+      "id": "f76-idescat",
+      "name": "Idescat",
+      "kind": "Institución",
+      "subtitle": "Inmigración pakistaní en Cataluña",
+      "note": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+      "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Inmigración pakistaní en Cataluña",
+          "timeSec": 5517,
+          "publishedAt": null,
+          "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+          "status": "verificacion-externa",
+          "text": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4056,
+      "y": 3447
+    },
+    {
+      "id": "f76-pakistan",
+      "name": "Pakistán",
+      "kind": "Estado",
+      "subtitle": "Diversidad confesional pakistaní",
+      "note": "El informe estadounidense de libertad religiosa 2023 estima que 80–85% de los musulmanes de Pakistán son suníes y 15–20% chiíes. No permite estimar la distribución confesional de la diáspora catalana ni generalizar sobre su integración.",
+      "source": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/pakistan/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad confesional pakistaní",
+          "timeSec": 5541,
+          "publishedAt": null,
+          "source": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/pakistan/",
+          "status": "verificacion-externa",
+          "text": "El informe estadounidense de libertad religiosa 2023 estima que 80–85% de los musulmanes de Pakistán son suníes y 15–20% chiíes. No permite estimar la distribución confesional de la diáspora catalana ni generalizar sobre su integración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7556,
+      "y": 3992
+    },
+    {
+      "id": "f76-jordi-pujol",
+      "name": "Jordi Pujol",
+      "kind": "Persona",
+      "subtitle": "Inmigración pakistaní en Cataluña",
+      "note": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+      "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Inmigración pakistaní en Cataluña",
+          "timeSec": 5517,
+          "publishedAt": null,
+          "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+          "status": "verificacion-externa",
+          "text": "Idescat registra 63.296 residentes de nacionalidad pakistaní en 2025 (0,78% de población catalana). La serie no acredita selección migratoria por una estrategia lingüística atribuida a Jordi Pujol. Pendiente de documentos de política pública.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4607,
+      "y": 5954
+    },
+    {
+      "id": "f76-ocde",
+      "name": "OCDE",
+      "kind": "Institución",
+      "subtitle": "Factores de integración",
+      "note": "La OCDE emplea indicadores de educación, empleo, condiciones de vida, participación cívica y otros dominios. La religión puede ser variable de estudio, pero no queda acreditada como determinante único.",
+      "source": "https://www.oecd.org/en/data/dashboards/indicators-of-immigrant-integration.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Factores de integración",
+          "timeSec": 5597,
+          "publishedAt": null,
+          "source": "https://www.oecd.org/en/data/dashboards/indicators-of-immigrant-integration.html",
+          "status": "verificacion-externa",
+          "text": "La OCDE emplea indicadores de educación, empleo, condiciones de vida, participación cívica y otros dominios. La religión puede ser variable de estudio, pero no queda acreditada como determinante único.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5456,
+      "y": 2516
+    },
+    {
+      "id": "f76-ley-francia-2010",
+      "name": "Ley francesa 2010-1192",
+      "kind": "Documento",
+      "subtitle": "Prohibición francesa de ocultación del rostro",
+      "note": "La ley francesa 2010-1192 prohíbe cubrir el rostro en el espacio público con excepciones. No es una prohibición general de todo pañuelo religioso.",
+      "source": "https://www.legifrance.gouv.fr/affichTexte.do?categorieLien=cid&cidTexte=JORFTEXT000022911670",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Prohibición francesa de ocultación del rostro",
+          "timeSec": 5653,
+          "publishedAt": null,
+          "source": "https://www.legifrance.gouv.fr/affichTexte.do?categorieLien=cid&cidTexte=JORFTEXT000022911670",
+          "status": "verificacion-externa",
+          "text": "La ley francesa 2010-1192 prohíbe cubrir el rostro en el espacio público con excepciones. No es una prohibición general de todo pañuelo religioso.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7153,
+      "y": 5624
+    },
+    {
+      "id": "f76-ataturk",
+      "name": "Mustafa Kemal Atatürk",
+      "kind": "Persona",
+      "subtitle": "Atatürk y legislación de vestimenta",
+      "note": "HRW documenta las normas de 1925 y 1934 sobre indumentaria; no hacían referencia específica a la ropa de las mujeres. Las prohibiciones universitarias del pañuelo se desarrollaron posteriormente.",
+      "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Atatürk y legislación de vestimenta",
+          "timeSec": 5707,
+          "publishedAt": null,
+          "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+          "status": "verificacion-externa",
+          "text": "HRW documenta las normas de 1925 y 1934 sobre indumentaria; no hacían referencia específica a la ropa de las mujeres. Las prohibiciones universitarias del pañuelo se desarrollaron posteriormente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 3802,
+      "y": 4479
+    },
+    {
+      "id": "f76-hrw",
+      "name": "Human Rights Watch",
+      "kind": "Organización",
+      "subtitle": "Atatürk y legislación de vestimenta",
+      "note": "HRW documenta las normas de 1925 y 1934 sobre indumentaria; no hacían referencia específica a la ropa de las mujeres. Las prohibiciones universitarias del pañuelo se desarrollaron posteriormente.",
+      "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Atatürk y legislación de vestimenta",
+          "timeSec": 5707,
+          "publishedAt": null,
+          "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+          "status": "verificacion-externa",
+          "text": "HRW documenta las normas de 1925 y 1934 sobre indumentaria; no hacían referencia específica a la ropa de las mujeres. Las prohibiciones universitarias del pañuelo se desarrollaron posteriormente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7047,
+      "y": 3060
+    },
+    {
+      "id": "f76-sahin-2005",
+      "name": "Caso Leyla Şahin contra Turquía (2005)",
+      "kind": "Acontecimiento",
+      "subtitle": "Caso Leyla Şahin contra Turquía",
+      "note": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
+      "source": "https://hudoc.echr.coe.int/?i=001-70956",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caso Leyla Şahin contra Turquía",
+          "timeSec": 5722,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-70956",
+          "status": "verificacion-externa",
+          "text": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5612,
+      "y": 6298
+    },
+    {
+      "id": "f76-universidad-estambul",
+      "name": "Universidad de Estambul",
+      "kind": "Institución",
+      "subtitle": "Caso Leyla Şahin contra Turquía",
+      "note": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
+      "source": "https://hudoc.echr.coe.int/?i=001-70956",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caso Leyla Şahin contra Turquía",
+          "timeSec": 5722,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-70956",
+          "status": "verificacion-externa",
+          "text": "La Gran Sala del TEDH resolvió el 10/11/2005 que la restricción universitaria examinada no vulneró el artículo 9 ni el derecho a educación. Es una sentencia sobre circunstancias específicas, no una prohibición universal de velo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4483,
+      "y": 2941
+    },
+    {
+      "id": "f76-benedicto-xvi",
+      "name": "Benedicto XVI (Joseph Ratzinger)",
+      "kind": "Persona",
+      "subtitle": "Discurso de Ratisbona",
+      "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7583,
+      "y": 4653
+    },
+    {
+      "id": "f76-manuel-ii",
+      "name": "Manuel II Paleólogo",
+      "kind": "Persona",
+      "subtitle": "Discurso de Ratisbona",
+      "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4140,
+      "y": 5485
+    },
+    {
+      "id": "f76-universidad-ratisbona",
+      "name": "Universidad de Ratisbona",
+      "kind": "Institución",
+      "subtitle": "Discurso de Ratisbona",
+      "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6117,
+      "y": 2546
+    },
+    {
+      "id": "f76-discurso-ratisbona-2006",
+      "name": "Discurso de Ratisbona (2006)",
+      "kind": "Acontecimiento",
+      "subtitle": "Discurso de Ratisbona",
+      "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6645,
+      "y": 6048
+    },
+    {
+      "id": "f76-angelus-2006",
+      "name": "Ángelus de 17/09/2006",
+      "kind": "Acontecimiento",
+      "subtitle": "Aclaración de Benedicto XVI",
+      "note": "El 17/09/2006 el pontífice explicó que la cita medieval no reflejaba su pensamiento personal y expresó pesar por las reacciones. La lectura del episodio debe incorporar esta aclaración.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Aclaración de Benedicto XVI",
+          "timeSec": 5866,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html",
+          "status": "verificacion-externa",
+          "text": "El 17/09/2006 el pontífice explicó que la cita medieval no reflejaba su pensamiento personal y expresó pesar por las reacciones. La lectura del episodio debe incorporar esta aclaración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 3890,
+      "y": 3823
+    },
+    {
+      "id": "f76-audiencia-2006",
+      "name": "Audiencia general de 20/09/2006",
+      "kind": "Acontecimiento",
+      "subtitle": "Audiencia general de 20 de septiembre",
+      "note": "El papa reiteró que las palabras polémicas de Manuel II no expresaban su convicción, y precisó su objetivo de diálogo entre culturas y religiones.",
+      "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Audiencia general de 20 de septiembre",
+          "timeSec": 5880,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html",
+          "status": "verificacion-externa",
+          "text": "El papa reiteró que las palabras polémicas de Manuel II no expresaban su convicción, y precisó su objetivo de diálogo entre culturas y religiones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7425,
+      "y": 3603
+    },
+    {
+      "id": "f76-santa-sede",
+      "name": "Santa Sede",
+      "kind": "Institución",
+      "subtitle": "Discurso de Ratisbona",
+      "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4967,
+      "y": 6153
+    },
+    {
+      "id": "f76-juan-pablo-ii",
+      "name": "Juan Pablo II",
+      "kind": "Persona",
+      "subtitle": "Discurso de Ratisbona",
+      "note": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discurso de Ratisbona",
+          "timeSec": 5784,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+          "status": "verificacion-externa",
+          "text": "Fue Benedicto XVI, Joseph Ratzinger, el 12/09/2006. Citó explícitamente un diálogo atribuido a Manuel II Paleólogo, probablemente de 1391, y centró la conferencia en fe y razón. El texto rechaza la violencia para transmitir la fe y propugna diálogo cultural.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5057,
+      "y": 2612
     }
   ],
   "edges": [
@@ -8334,6 +9286,600 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "type": "Administración municipal",
       "note": "Administración de la ciudad.",
       "source": "https://www.nyc.gov/mayors-office",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ref-pew",
+      "a": "f76-episodio",
+      "b": "f76-pew",
+      "type": "Referencia en la revisión",
+      "note": "Fecundidad y proyecciones demográficas",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5164s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-fallaci",
+      "a": "f76-episodio",
+      "b": "f76-fallaci",
+      "type": "Referencia en la revisión",
+      "note": "Entrevista de Oriana Fallaci a Jomeini",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5327s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-entrevista-fallaci-1979",
+      "a": "f76-episodio",
+      "b": "f76-entrevista-fallaci-1979",
+      "type": "Referencia en la revisión",
+      "note": "Entrevista de Oriana Fallaci a Jomeini",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5327s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-corriere",
+      "a": "f76-episodio",
+      "b": "f76-corriere",
+      "type": "Referencia en la revisión",
+      "note": "Entrevista de Oriana Fallaci a Jomeini",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5327s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-constitucion-marruecos-2011",
+      "a": "f76-episodio",
+      "b": "f76-constitucion-marruecos-2011",
+      "type": "Referencia en la revisión",
+      "note": "Autoridad religiosa del monarca marroquí",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5390s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-mohamed-vi",
+      "a": "f76-episodio",
+      "b": "f76-mohamed-vi",
+      "type": "Referencia en la revisión",
+      "note": "Autoridad religiosa del monarca marroquí",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5390s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-amir-muminin",
+      "a": "f76-episodio",
+      "b": "f76-amir-muminin",
+      "type": "Referencia en la revisión",
+      "note": "Autoridad religiosa del monarca marroquí",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5390s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-ine",
+      "a": "f76-episodio",
+      "b": "f76-ine",
+      "type": "Referencia en la revisión",
+      "note": "Composición migratoria española",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5466s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-espana",
+      "a": "f76-episodio",
+      "b": "f76-espana",
+      "type": "Referencia en la revisión",
+      "note": "Composición migratoria española",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5466s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-codigo-civil-22",
+      "a": "f76-episodio",
+      "b": "f76-codigo-civil-22",
+      "type": "Referencia en la revisión",
+      "note": "Vínculos jurídicos con Iberoamérica",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5484s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-iberoamerica",
+      "a": "f76-episodio",
+      "b": "f76-iberoamerica",
+      "type": "Referencia en la revisión",
+      "note": "Vínculos jurídicos con Iberoamérica",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5484s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-cataluna",
+      "a": "f76-episodio",
+      "b": "f76-cataluna",
+      "type": "Referencia en la revisión",
+      "note": "Inmigración pakistaní en Cataluña",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5517s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-idescat",
+      "a": "f76-episodio",
+      "b": "f76-idescat",
+      "type": "Referencia en la revisión",
+      "note": "Inmigración pakistaní en Cataluña",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5517s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-pakistan",
+      "a": "f76-episodio",
+      "b": "f76-pakistan",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad confesional pakistaní",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5541s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-jordi-pujol",
+      "a": "f76-episodio",
+      "b": "f76-jordi-pujol",
+      "type": "Referencia en la revisión",
+      "note": "Inmigración pakistaní en Cataluña",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5517s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-ocde",
+      "a": "f76-episodio",
+      "b": "f76-ocde",
+      "type": "Referencia en la revisión",
+      "note": "Factores de integración",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5597s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-ley-francia-2010",
+      "a": "f76-episodio",
+      "b": "f76-ley-francia-2010",
+      "type": "Referencia en la revisión",
+      "note": "Prohibición francesa de ocultación del rostro",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5653s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-ataturk",
+      "a": "f76-episodio",
+      "b": "f76-ataturk",
+      "type": "Referencia en la revisión",
+      "note": "Atatürk y legislación de vestimenta",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5707s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-hrw",
+      "a": "f76-episodio",
+      "b": "f76-hrw",
+      "type": "Referencia en la revisión",
+      "note": "Atatürk y legislación de vestimenta",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5707s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sahin-2005",
+      "a": "f76-episodio",
+      "b": "f76-sahin-2005",
+      "type": "Referencia en la revisión",
+      "note": "Caso Leyla Şahin contra Turquía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5722s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-universidad-estambul",
+      "a": "f76-episodio",
+      "b": "f76-universidad-estambul",
+      "type": "Referencia en la revisión",
+      "note": "Caso Leyla Şahin contra Turquía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5722s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-benedicto-xvi",
+      "a": "f76-episodio",
+      "b": "f76-benedicto-xvi",
+      "type": "Referencia en la revisión",
+      "note": "Discurso de Ratisbona",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5784s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-manuel-ii",
+      "a": "f76-episodio",
+      "b": "f76-manuel-ii",
+      "type": "Referencia en la revisión",
+      "note": "Discurso de Ratisbona",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5784s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-universidad-ratisbona",
+      "a": "f76-episodio",
+      "b": "f76-universidad-ratisbona",
+      "type": "Referencia en la revisión",
+      "note": "Discurso de Ratisbona",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5784s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-discurso-ratisbona-2006",
+      "a": "f76-episodio",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Referencia en la revisión",
+      "note": "Discurso de Ratisbona",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5784s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-angelus-2006",
+      "a": "f76-episodio",
+      "b": "f76-angelus-2006",
+      "type": "Referencia en la revisión",
+      "note": "Aclaración de Benedicto XVI",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5866s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-audiencia-2006",
+      "a": "f76-episodio",
+      "b": "f76-audiencia-2006",
+      "type": "Referencia en la revisión",
+      "note": "Audiencia general de 20 de septiembre",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5880s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-santa-sede",
+      "a": "f76-episodio",
+      "b": "f76-santa-sede",
+      "type": "Referencia en la revisión",
+      "note": "Discurso de Ratisbona",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5784s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-juan-pablo-ii",
+      "a": "f76-episodio",
+      "b": "f76-juan-pablo-ii",
+      "type": "Referencia en la revisión",
+      "note": "Discurso de Ratisbona",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5784s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-fallaci-jomeini",
+      "a": "f76-fallaci",
+      "b": "f76-jomeini",
+      "type": "Entrevista documentada",
+      "note": "Entrevista publicada el 26 de septiembre de 1979.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-fallaci-entrevista",
+      "a": "f76-fallaci",
+      "b": "f76-entrevista-fallaci-1979",
+      "type": "Entrevistadora",
+      "note": "Autora de la entrevista.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-jomeini-entrevista",
+      "a": "f76-jomeini",
+      "b": "f76-entrevista-fallaci-1979",
+      "type": "Entrevistado",
+      "note": "Entrevista tras la revolución.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-corriere-entrevista",
+      "a": "f76-corriere",
+      "b": "f76-entrevista-fallaci-1979",
+      "type": "Publicación",
+      "note": "Publicación original en 1979.",
+      "source": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-mohamed-constitucion",
+      "a": "f76-mohamed-vi",
+      "b": "f76-constitucion-marruecos-2011",
+      "type": "Promulgación",
+      "note": "Dahir de 29/07/2011.",
+      "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-constitucion-amir",
+      "a": "f76-constitucion-marruecos-2011",
+      "b": "f76-amir-muminin",
+      "type": "Regulación constitucional",
+      "note": "Artículo 41.",
+      "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-mohamed-amir",
+      "a": "f76-mohamed-vi",
+      "b": "f76-amir-muminin",
+      "type": "Cargo constitucional",
+      "note": "Autoridad religiosa del monarca.",
+      "source": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ine-espana",
+      "a": "f76-ine",
+      "b": "f76-espana",
+      "type": "Estadística oficial",
+      "note": "Censo anual de población.",
+      "source": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-codigo-iberoamerica",
+      "a": "f76-codigo-civil-22",
+      "b": "f76-iberoamerica",
+      "type": "Régimen de nacionalidad",
+      "note": "Plazo reducido para nacionales de origen; condiciones adicionales.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-codigo-espana",
+      "a": "f76-codigo-civil-22",
+      "b": "f76-espana",
+      "type": "Legislación nacional",
+      "note": "Nacionalidad por residencia.",
+      "source": "https://boe.es/buscar/act.php?id=BOE-A-1889-4763#a22",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-idescat-cataluna",
+      "a": "f76-idescat",
+      "b": "f76-cataluna",
+      "type": "Estadística oficial",
+      "note": "Población extranjera por nacionalidad.",
+      "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-idescat-pakistan",
+      "a": "f76-idescat",
+      "b": "f76-pakistan",
+      "type": "Estadística de nacionalidad",
+      "note": "No es una medida de adscripción religiosa.",
+      "source": "https://www.idescat.cat/poblacioestrangera/?b=10&lang=es&nac=d426&res=e19&t=2000",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-francia-ley",
+      "a": "f76-francia",
+      "b": "f76-ley-francia-2010",
+      "type": "Legislación nacional",
+      "note": "Ley de ocultación del rostro.",
+      "source": "https://www.legifrance.gouv.fr/affichTexte.do?categorieLien=cid&cidTexte=JORFTEXT000022911670",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ataturk-turquia",
+      "a": "f76-ataturk",
+      "b": "f76-turquia",
+      "type": "Fundación de la República",
+      "note": "Contexto de secularización estatal.",
+      "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-hrw-turquia",
+      "a": "f76-hrw",
+      "b": "f76-turquia",
+      "type": "Informe documental",
+      "note": "Investigación histórica de restricciones de vestimenta.",
+      "source": "https://www.hrw.org/legacy/backgrounder/eca/turkey/2004/6.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-tedh-sahin",
+      "a": "f76-tedh",
+      "b": "f76-sahin-2005",
+      "type": "Sentencia judicial",
+      "note": "Gran Sala, 10/11/2005.",
+      "source": "https://hudoc.echr.coe.int/?i=001-70956",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sahin-universidad",
+      "a": "f76-sahin-2005",
+      "b": "f76-universidad-estambul",
+      "type": "Objeto del litigio",
+      "note": "Restricción universitaria impugnada.",
+      "source": "https://hudoc.echr.coe.int/?i=001-70956",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-benedicto-discurso",
+      "a": "f76-benedicto-xvi",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Autor del discurso",
+      "note": "Conferencia sobre fe y razón.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-manuel-discurso",
+      "a": "f76-manuel-ii",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Cita histórica",
+      "note": "Diálogo medieval citado y contextualizado.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-universidad-discurso",
+      "a": "f76-universidad-ratisbona",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Sede del discurso",
+      "note": "Conferencia el 12/09/2006.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-benedicto-angelus",
+      "a": "f76-benedicto-xvi",
+      "b": "f76-angelus-2006",
+      "type": "Aclaración pública",
+      "note": "Aclaración sobre la cita medieval.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-angelus-discurso",
+      "a": "f76-angelus-2006",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Aclaración posterior",
+      "note": "Explica que la cita no representa su pensamiento.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-benedicto-audiencia",
+      "a": "f76-benedicto-xvi",
+      "b": "f76-audiencia-2006",
+      "type": "Audiencia pública",
+      "note": "Reitera el objetivo de diálogo.",
+      "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-audiencia-discurso",
+      "a": "f76-audiencia-2006",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Aclaración posterior",
+      "note": "Explicación ampliada sobre fe y razón.",
+      "source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sede-discurso",
+      "a": "f76-santa-sede",
+      "b": "f76-discurso-ratisbona-2006",
+      "type": "Publicación oficial",
+      "note": "Texto original publicado en la web vaticana.",
+      "source": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html",
       "episodeId": "idealab-f76-mario-opazo",
       "confidence": "documentado",
       "claimStatus": "hecho-documentado"

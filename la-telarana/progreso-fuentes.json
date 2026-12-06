@@ -10772,10 +10772,10 @@
       "verifiedParticipants": [
         "Mario Opazo"
       ],
-      "sourceNodesDocumented": 166,
-      "sourceRelationsDocumented": 287,
-      "documentaryChecks": 69,
-      "sourceTimelineVerifiedEventsCommitted": 43,
+      "sourceNodesDocumented": 195,
+      "sourceRelationsDocumented": 341,
+      "documentaryChecks": 83,
+      "sourceTimelineVerifiedEventsCommitted": 50,
       "timelineEventIds": [
         "study-f76-concilio-toledo-589",
         "study-f76-abu-bakr-632",
@@ -10819,7 +10819,14 @@
         "study-f76-mamdani-2026",
         "study-f76-reina-investigacion-2026",
         "study-f76-reina-archivo-2026",
-        "study-f76-iftar-nyc-2026"
+        "study-f76-iftar-nyc-2026",
+        "study-f76-fallaci-1979",
+        "study-f76-sahin-2005",
+        "study-f76-ratisbona-2006",
+        "study-f76-angelus-2006",
+        "study-f76-audiencia-2006",
+        "study-f76-ley-francia-2010",
+        "study-f76-constitucion-marruecos-2011"
       ],
       "crossSourceTimelineReferences": [
         "study-f01-ceuta-resolucion-pe-2021",
@@ -10831,7 +10838,7 @@
         "study-f24-ataques-hamas-israel-2023"
       ],
       "lastUpdated": "2026-12-06",
-      "qualityNotes": "670/802 fragmentos de Drive hasta 01:25:56 exclusivo, cinco lotes contiguos con hash individual y rangos conservados. Audio sin cotejo. Sin enlaces de complicidad por religión ni orientación política.",
+      "qualityNotes": "802/802 fragmentos de Drive hasta último timecode 01:42:15; seis lotes contiguos con hash individual y rangos conservados. Lectura textual íntegra; sin cotejo audio ni cierre editorial estricto. Referencias cruzadas conservadas en registro interno, sin alterar los conjuntos de identidades propios de fuentes anteriores.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -10891,6 +10898,16 @@
             "endSec": 5156,
             "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y cuarto lote comprobada.",
             "findings": "Drusos y Suwayda, iglesias, Segundo Templo, Mandato, designación UE de Hamás, Reina Sofía y archivo, antisemitismo, revolución iraní, statu quo, ONS e INSEE, Mamdani. Alegaciones de coordinación, financiación, amenazas y generalizaciones sin acreditación."
+          },
+          {
+            "start": 670,
+            "end": 802,
+            "sha256": "5bbbfd3b4240cc8e6490d53c5146366115c4fc3e28f0d935189740a682cfbab7",
+            "readAt": "2026-12-06",
+            "startSec": 5156,
+            "endSec": 6135,
+            "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y quinto lote comprobada. Último timecode, no fin audiovisual certificado.",
+            "findings": "Fecundidad y pronósticos, Fallaci, monarquía marroquí, migración y nacionalidad, Cataluña, integración, velo, Atatürk, TEDH, Ratisbona y aclaraciones, rechazo de cruzada militar y propuesta cultural. Cobertura textual íntegra; pendientes audio, citas y alegaciones no acreditadas."
           }
         ]
       },
@@ -10920,17 +10937,21 @@
           [
             523,
             670
+          ],
+          [
+            670,
+            802
           ]
         ],
-        "reviewedSegments": 670,
-        "textCoverage": 83.54,
+        "reviewedSegments": 802,
+        "textCoverage": 100,
         "lastReviewed": "2026-12-06",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 670,
+        "nextSegment": 802,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
-        "unresolved": "Pendientes previos; cita viral íntegra de 2017, alegaciones sobre financiación, protestas, amenazas, normas de uso de espacio público y testimonios personales; cotejo audiovisual. Desde 01:25:56, demografía, integración y Ratisbona."
+        "unresolved": "Cobertura textual completa 802/802. Pendientes cotejo audiovisual y QA integral; citas literales, alegaciones de financiación, amenazas, genealogías, testimonios personales y pronósticos sin corroboración específica. No declarar cierre estricto."
       }
     }
   ],
@@ -10938,9 +10959,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 598,
+    "committedVerifiedEvents": 605,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 465,
+    "fromSourceInReview": 472,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11654,7 +11675,14 @@
         "study-f76-mamdani-2026",
         "study-f76-reina-investigacion-2026",
         "study-f76-reina-archivo-2026",
-        "study-f76-iftar-nyc-2026"
+        "study-f76-iftar-nyc-2026",
+        "study-f76-fallaci-1979",
+        "study-f76-sahin-2005",
+        "study-f76-ratisbona-2006",
+        "study-f76-angelus-2006",
+        "study-f76-audiencia-2006",
+        "study-f76-ley-francia-2010",
+        "study-f76-constitucion-marruecos-2011"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",
@@ -30801,18 +30829,18 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 84,
+          "percent": 100,
           "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica",
           "audioVerified": false,
           "signals": {
-            "entities": 166,
-            "relations": 287,
+            "entities": 195,
+            "relations": 341,
             "biographies": 0,
-            "statements": 99,
-            "independentChecks": 69,
-            "verifiedTimelineEvents": 43,
+            "statements": 121,
+            "independentChecks": 83,
+            "verifiedTimelineEvents": 50,
             "captionSegments": 802,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -30843,19 +30871,23 @@
               [
                 523,
                 670
+              ],
+              [
+                670,
+                802
               ]
             ],
-            "reviewedSegments": 670,
-            "textCoverage": 83.54,
+            "reviewedSegments": 802,
+            "textCoverage": 100,
             "lastReviewed": "2026-12-06",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 670,
+            "nextSegment": 802,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "Pendientes previos; cita viral íntegra de 2017, alegaciones sobre financiación, protestas, amenazas, normas de uso de espacio público y testimonios personales; cotejo audiovisual. Desde 01:25:56, demografía, integración y Ratisbona."
+            "unresolved": "Cobertura textual completa 802/802. Pendientes cotejo audiovisual y QA integral; citas literales, alegaciones de financiación, amenazas, genealogías, testimonios personales y pronósticos sin corroboración específica. No declarar cierre estricto."
           },
-          "nextAction": "Continuar desde fragmento 670 (base cero), 01:25:56: demografía, integración, Hispanoamérica, Ratisbona y cierre."
+          "nextAction": "Lectura textual terminada. Pendiente cotejo audiovisual, QA editorial integral y verificación de citas y alegaciones pendientes; no marcar revisión cerrada."
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -30916,6 +30948,16 @@
               "endSec": 5156,
               "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y cuarto lote comprobada.",
               "findings": "Drusos y Suwayda, iglesias, Segundo Templo, Mandato, designación UE de Hamás, Reina Sofía y archivo, antisemitismo, revolución iraní, statu quo, ONS e INSEE, Mamdani. Alegaciones de coordinación, financiación, amenazas y generalizaciones sin acreditación."
+            },
+            {
+              "start": 670,
+              "end": 802,
+              "sha256": "5bbbfd3b4240cc8e6490d53c5146366115c4fc3e28f0d935189740a682cfbab7",
+              "readAt": "2026-12-06",
+              "startSec": 5156,
+              "endSec": 6135,
+              "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y quinto lote comprobada. Último timecode, no fin audiovisual certificado.",
+              "findings": "Fecundidad y pronósticos, Fallaci, monarquía marroquí, migración y nacionalidad, Cataluña, integración, velo, Atatürk, TEDH, Ratisbona y aclaraciones, rechazo de cruzada militar y propuesta cultural. Cobertura textual íntegra; pendientes audio, citas y alegaciones no acreditadas."
             }
           ]
         }

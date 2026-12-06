@@ -2770,9 +2770,7 @@
         },
         "relatedTelarana": [
           "f24-episodio",
-          "f24-israel",
-          "f76-hamas",
-          "f76-israel"
+          "f24-israel"
         ],
         "methodologicalLimits": "La fecha y el hecho de los ataques están documentados de manera independiente. La relación causal sugerida entre el acuerdo entre Irán y Arabia Saudí y los ataques del 7 de octubre no se infiere de esta evidencia.",
         "otherSourceMentions": [
@@ -4141,10 +4139,7 @@
           "f41-constantinopla",
           "f43-episodio",
           "f43-constantino-xi",
-          "f43-asedio-1453",
-          "f76-mehmed-ii",
-          "f76-caida-1453",
-          "f76-constantinopla"
+          "f43-asedio-1453"
         ],
         "methodologicalLimits": "Fecha contrastada independientemente del audio de ambas fuentes. Las circunstancias exactas de la muerte del emperador son inciertas.",
         "additionalSources": [
@@ -4188,10 +4183,7 @@
         "relatedTelarana": [
           "f41-episodio",
           "f41-lepanto",
-          "f41-liga-santa",
-          "f76-lepanto-1571",
-          "f76-liga-santa",
-          "f76-juan-austria"
+          "f41-liga-santa"
         ],
         "methodologicalLimits": "Se conserva y enriquece el registro histórico preexistente de Lepanto. Las cifras de bajas del vídeo no quedan verificadas por esta referencia."
       }
@@ -4393,9 +4385,7 @@
         "relatedTelarana": [
           "f43-episodio",
           "f43-cuarta-cruzada",
-          "f41-constantinopla",
-          "f76-cuarta-cruzada",
-          "f76-constantinopla"
+          "f41-constantinopla"
         ],
         "methodologicalLimits": "Se registra únicamente el año. El audio y la integridad de la transcripción siguen sin cotejar; no se validan las cifras o descripciones literarias del vídeo."
       }
@@ -4750,8 +4740,7 @@
         "relatedTelarana": [
           "f57-episodio",
           "f57-decreto1492",
-          "f57-espana",
-          "f76-expulsion-1492"
+          "f57-espana"
         ],
         "methodologicalLimits": "La fecha corresponde a la firma del decreto, no al momento de salida de cada persona. El decreto y sus efectos afectaron de modo distinto a quienes partieron o se convirtieron."
       }
@@ -10563,8 +10552,7 @@
         "relatedTelarana": [
           "f04-expulsion-moriscos",
           "f04-felipe-iii",
-          "f04-lerma",
-          "f76-expulsion-1609"
+          "f04-lerma"
         ],
         "methodologicalLimits": "Contexto externo documentado. No confirma los diálogos reconstruidos, las motivaciones personales ni las interpretaciones del episodio; audio pendiente de cotejo."
       }
@@ -18062,6 +18050,221 @@
           "f76-nueva-york"
         ],
         "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-fallaci-1979",
+      "y": 1979.7342465753425,
+      "t": "Publicación de la entrevista de Oriana Fallaci a Jomeini",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Corriere della Sera publicó el 26 de septiembre de 1979 la entrevista de su periodista Oriana Fallaci con Ruhollah Jomeini. La conversación abordó la revolución iraní, la situación de las mujeres y la libertad política.",
+      "g": [
+        "Asia",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1979-09-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.corriere.it/sette/25_gennaio_19/oriana-fallaci-intervista-khomeini-17bbea3b-0379-4b10-9ceb-8053fdf18xlk.shtml"
+        },
+        "relatedTelarana": [
+          "f76-fallaci",
+          "f76-jomeini",
+          "f76-entrevista-fallaci-1979",
+          "f76-corriere"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-sahin-2005",
+      "y": 2005.8575342465754,
+      "t": "Sentencia de la Gran Sala del TEDH en Leyla Şahin contra Turquía",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Tribunal Europeo de Derechos Humanos resolvió el caso de la restricción del pañuelo religioso en la Universidad de Estambul, sin apreciar vulneración del artículo 9 ni del derecho a la educación en esas circunstancias.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2005-11-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://hudoc.echr.coe.int/?i=001-70956"
+        },
+        "relatedTelarana": [
+          "f76-sahin-2005",
+          "f76-tedh",
+          "f76-universidad-estambul",
+          "f76-turquia"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-ratisbona-2006",
+      "y": 2006.695890410959,
+      "t": "Discurso de Benedicto XVI en la Universidad de Ratisbona",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Joseph Ratzinger pronunció una conferencia sobre fe, razón y universidad en la que citó un diálogo medieval de Manuel II Paleólogo para reflexionar sobre la violencia religiosa y defender el diálogo entre culturas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2006-09-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.vatican.va/content/benedict-xvi/es/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html"
+        },
+        "relatedTelarana": [
+          "f76-benedicto-xvi",
+          "f76-manuel-ii",
+          "f76-discurso-ratisbona-2006",
+          "f76-universidad-ratisbona"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-angelus-2006",
+      "y": 2006.7095890410958,
+      "t": "Benedicto XVI aclara su discurso de Ratisbona durante el Ángelus",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El pontífice expresó pesar por la reacción al pasaje polémico de la conferencia y precisó que la cita medieval no reflejaba sus convicciones personales. Esta aclaración forma parte del contexto documental del discurso.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2006-09-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.vatican.va/content/benedict-xvi/es/angelus/2006/documents/hf_ben-xvi_ang_20060917.html"
+        },
+        "relatedTelarana": [
+          "f76-benedicto-xvi",
+          "f76-angelus-2006",
+          "f76-discurso-ratisbona-2006"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-audiencia-2006",
+      "y": 2006.717808219178,
+      "t": "Benedicto XVI explica el propósito de su conferencia de Ratisbona",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Durante la audiencia general el papa volvió a distinguir sus convicciones de las palabras del emperador bizantino y explicó que su intención era promover la relación entre fe y razón y el diálogo interreligioso.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2006-09-20",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html"
+        },
+        "relatedTelarana": [
+          "f76-benedicto-xvi",
+          "f76-audiencia-2006",
+          "f76-discurso-ratisbona-2006"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-ley-francia-2010",
+      "y": 2010.7753424657535,
+      "t": "Promulgación de la ley francesa contra la ocultación del rostro en espacios públicos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La ley 2010-1192, promulgada el 11 de octubre de 2010, regula la prohibición de prendas destinadas a ocultar el rostro en espacios públicos y contempla excepciones. No prohíbe todo pañuelo religioso.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2010-10-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.legifrance.gouv.fr/affichTexte.do?categorieLien=cid&cidTexte=JORFTEXT000022911670"
+        },
+        "relatedTelarana": [
+          "f76-francia",
+          "f76-ley-francia-2010"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-constitucion-marruecos-2011",
+      "y": 2011.572602739726,
+      "t": "Promulgación de la Constitución de Marruecos de 2011",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El dahir 1-11-91 promulgó el texto constitucional el 29 de julio de 2011. Su artículo 41 regula la autoridad religiosa del rey como comendador de los creyentes y garante del libre ejercicio de los cultos.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2011-07-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://bdj.mmsp.gov.ma/Fr/Document/5601-Dahir.aspx"
+        },
+        "relatedTelarana": [
+          "f76-constitucion-marruecos-2011",
+          "f76-mohamed-vi",
+          "f76-amir-muminin",
+          "f76-marruecos"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las interpretaciones políticas o teológicas ni los testimonios personales del episodio. Audio pendiente de cotejo."
       }
     }
   ]
