@@ -74,6 +74,16 @@ const spanishCourtExcerptSources=new Map([
  ["ts-auto-2025-02-04-p1","https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf#page=1"],
  ["madrid-auto-2026-04-11-p1","https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf#page=1"]
 ]);
+const crossrefWorks=new Map([
+ ["./entity-media/crossref-biorxiv-shroud-prepublicacion-2026.webp","10.64898/2026.03.19.712852"],
+ ["./entity-media/crossref-casabianca-2019.webp","10.1111/arcm.12467"],
+ ["./entity-media/crossref-di-lazzaro-2010.webp","10.2352/j.imagingsci.technol.2010.54.4.040302"],
+ ["./entity-media/crossref-heller-adler-1981.webp","10.1080/00085030.1981.10756882"],
+ ["./entity-media/crossref-massimo-vallerani-2009.webp","10.3280/hm2009-002002"],
+ ["./entity-media/crossref-mccrone-1990.webp","10.1021/ar00171a004"],
+ ["./entity-media/crossref-nothaft-navidad-2012.webp","10.1017/s0009640712001941"],
+ ["./entity-media/crossref-raymond-rogers-2005.webp","10.1016/j.tca.2004.09.029"]
+]);
 const pewPages=new Map([
  ["9","pew-judios-estados-unidos-2020-p9"], ["71","pew-practicas-judias-2020-p71"],
  ["161","pew-diversidad-politica-2020-p161"], ["171","pew-origen-judios-2020-p171"],
@@ -540,7 +550,7 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/mintpress-whitney-webb-firma-2019.webp"&&
   item.license==="CC BY-NC-SA 3.0"&&item.author==="Whitney Webb / MintPress News";
  const pubmedId=credit.pathname.match(/^\/([0-9]+)\/$/)?.[1];
- const renderedPubMed=["29989172","20234501","12717543","15825245","16574970","34733010","36923675","22390994","3512867","30129604","18709075","23262596"].includes(pubmedId)&&
+ const renderedPubMed=["29989172","20234501","12717543","15825245","16574970","34733010","36923675","22390994","3512867","30129604","18709075","23262596","42676221"].includes(pubmedId)&&
   item.image===`./entity-media/nlm-pubmed-${pubmedId}.webp`;
  const nlmBibliography=item.license==="Public domain"&&(
   (credit.origin==="https://www.ncbi.nlm.nih.gov"&&credit.pathname==="/nlmcatalog/100935363"&&
@@ -567,6 +577,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/sites/default/files/archive/special/0506/chapter3.htm"&&
   item.image==="./entity-media/doj-oig-kenneth-williams.webp"&&item.license==="Public domain"&&
   item.author==="Office of the Inspector General · U.S. Department of Justice";
+ const crossrefDoi=crossrefWorks.get(item.image);
+ const crossrefBibliography=crossrefDoi&&credit.origin==="https://api.crossref.org"&&
+  credit.pathname===`/works/${crossrefDoi}`&&item.license==="CC0 1.0"&&
+  item.author==="Datos bibliográficos registrados en Crossref";
  const shamirErratum=credit.origin==="https://paperity.org"&&
   credit.pathname==="/p/124174893/erratum-to-a-burial-textile-from-the-first-century-ce-in-jerusalem-compared-to-roman"&&
   item.image==="./entity-media/shamir-2015-fe-erratas-corpus.webp"&&
@@ -580,7 +594,7 @@ for(const [id,item] of Object.entries(media)){
  const dgseDecree=credit.origin==="https://www.legifrance.gouv.fr"&&credit.pathname==="/jorf/id/JORFTEXT000000517072"&&
   item.image==="./entity-media/dila-dgse-decreto-1982.webp"&&item.license==="Licence Ouverte 2.0"&&
   item.author==="Direction de l’information légale et administrative (DILA)";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización (?:no comercial )?con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
