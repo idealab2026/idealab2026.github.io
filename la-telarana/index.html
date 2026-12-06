@@ -716,7 +716,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261206-commons-y-contrastes-de-entrevistas"></script>
+<script src="./photo-catalog.js?v=20261206-commons-y-fuentes-institucionales"></script>
 <script src="./person-biographies.js?v=20261117-f58-bios"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
@@ -1745,6 +1745,8 @@ if(media||legacyPage){
  var licenseHref=cc?"https://creativecommons.org/licenses/"+cc[1].toLowerCase()+"/"+cc[2]+"/"+(cc[3]?cc[3].toLowerCase()+"/":""):null;
  if(media?.license==="OPL 3.0")licenseHref="https://www.parliament.uk/site-information/copyright/open-parliament-licence/";
  if(media?.license==="OJL 2.0")licenseHref="https://caselaw.nationalarchives.gov.uk/open-justice-licence/version/2";
+ if(media?.license==="Licence Ouverte 2.0")licenseHref="https://www.data.gouv.fr/pages/legal/licences/etalab-2-0";
+ if(media?.license==="MIT"&&media.image==="./entity-media/deepseek-logotipo-oficial.webp")licenseHref="./entity-media/deepseek-logotipo-licencia.txt";
  var credit=N("div",null,"photo-credit");
  var imageSource=N("a",media?[media.caption||"Imagen",media.author,media.provider||"Wikimedia Commons",licenseHref?null:media.license].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons");
  imageSource.href=media?media.source:legacyPage;imageSource.target="_blank";imageSource.rel="noopener noreferrer";credit.append(imageSource);
