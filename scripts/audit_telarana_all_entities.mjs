@@ -95,6 +95,9 @@ for(const [id,item] of Object.entries(media)){
  const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
   item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const boeStc34=credit.origin==="https://www.boe.es"&&credit.pathname==="/boe/dias/1996/04/17/pdfs/T00003-00008.pdf"&&page==="1"&&
+  /^\.\/entity-media\/boe-1996-04-17-t00003-00008-p1-(asensio|cronica)\.webp$/.test(item.image)&&
+  item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const gazetteRecord=credit.pathname.match(/^\/gazeta\/dias\/(1933\/09\/14|1934\/03\/06)\/pdfs\/(GMD-(?:1933-257|1934-65))\.pdf$/);
  const gazette=credit.origin==="https://www.boe.es"&&gazetteRecord&&page&&
   item.image===`./entity-media/boe-gaceta-${gazetteRecord[1].replaceAll("/","-")}-${gazetteRecord[2].toLowerCase()}-p${page}.webp`&&
@@ -338,12 +341,16 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
   item.license==="OGL 3"&&item.author==="Courts and Tribunals Judiciary / Crown copyright";
+ const ukOpenJustice=credit.origin==="https://caselaw.nationalarchives.gov.uk"&&credit.pathname==="/ewhc/comm/2025/355/data.pdf"&&
+  (page==="1"||page==="2")&&item.image===`./entity-media/uk-2025-ewhc-355-p${page}.webp`&&
+  item.license==="OJL 2.0"&&item.author==="High Court of Justice / Crown copyright"&&
+  item.caption?.endsWith("Contains information licensed under the Open Justice - Licence v2.0.");
  const ukCssf=credit.origin==="https://assets.publishing.service.gov.uk"&&
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
