@@ -63,6 +63,16 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "endSec": 4030,
           "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y tercer lote comprobada.",
           "findings": "Persecución religiosa, Nigeria y Egipto, CEE en Ceuta, Viena y coalición, islamización túrquica (hipótesis pendiente), transición egipcia 2011–2014, Qatar (financiación estatal), golpe turco, Intifada, declaración oficial de ministro emiratí; testimonios, acusaciones colectivas y citas virales no acreditados."
+        },
+        {
+          "start": 523,
+          "end": 670,
+          "sha256": "85ac0cb1cacb855c8fcfbe2ada2af86c8fedace7cfc539d66b883d334490e0b9",
+          "readAt": "2026-12-06",
+          "startSec": 4030,
+          "endSec": 5156,
+          "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y cuarto lote comprobada.",
+          "findings": "Drusos y Suwayda, iglesias, Segundo Templo, Mandato, designación UE de Hamás, Reina Sofía y archivo, antisemitismo, revolución iraní, statu quo, ONS e INSEE, Mamdani. Alegaciones de coordinación, financiación, amenazas y generalizaciones sin acreditación."
         }
       ]
     },
@@ -88,17 +98,21 @@ window.IDEA_TELARANA_F76_REVIEW = {
         [
           400,
           523
+        ],
+        [
+          523,
+          670
         ]
       ],
-      "reviewedSegments": 523,
-      "textCoverage": 65.21,
+      "reviewedSegments": 670,
+      "textCoverage": 83.54,
       "lastReviewed": "2026-12-06",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 523,
+      "nextSegment": 670,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
-      "unresolved": "Pendientes previos; situación por países de Oriente Medio, citas virales completas, alegaciones de financiación extremista sin trazabilidad, prácticas culturales, testimonios personales, normas de banderas y frontera de Gaza; audio sin cotejo. Continuar desde 01:07:10."
+      "unresolved": "Pendientes previos; cita viral íntegra de 2017, alegaciones sobre financiación, protestas, amenazas, normas de uso de espacio público y testimonios personales; cotejo audiovisual. Desde 01:25:56, demografía, integración y Ratisbona."
     },
     "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio."
   },
@@ -934,6 +948,270 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3993s",
           "status": "declaracion-atribuida",
           "text": "Afirmaciones sobre prohibiciones de banderas palestinas y una barrera fronteriza. Pendientes de precisar jurisdicciones, fechas, normas y fuentes independientes. No atribuir una motivación colectiva a los palestinos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Identidad religiosa drusa",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://ismaili.com/topics/the-druze",
+          "status": "verificacion-externa",
+          "text": "La religión drusa nació en el contexto ismailí fatimí del siglo XI y desarrolló una doctrina diferenciada. No debe identificarse a sus fieles con actores armados ni inferirse afiliación política por credo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Violencia contra drusos y otros civiles",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+          "status": "verificacion-externa",
+          "text": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Destrucción del Segundo Templo",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+          "status": "verificacion-externa",
+          "text": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Mandato británico de Palestina",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+          "status": "verificacion-externa",
+          "text": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Testimonio personal en Israel",
+          "timeSec": 4189,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4189s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado afirma haber visitado lugares afectados por los ataques del 7 de octubre y hablado con víctimas. No hay corroboración independiente de su itinerario o encuentros. No se incorporan localizaciones operativas ni detalles del ataque.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Supuesta alianza rojiverde",
+          "timeSec": 4252,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4252s",
+          "status": "declaracion-atribuida",
+          "text": "Hipótesis de coordinación entre organizaciones de izquierda e islamistas. No se aportan acuerdos, actores delimitados, financiación trazable o pruebas de una estructura unificada. No se crean enlaces de complicidad por afinidad ideológica o religiosa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Designación de Hamás",
+          "timeSec": 4268,
+          "publishedAt": null,
+          "source": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/19/hamas-and-palestinian-islamic-jihad-council-establishes-dedicated-sanctions-framework-and-lists-six-individuals/",
+          "status": "verificacion-externa",
+          "text": "El Consejo de la UE confirma inclusión de Hamás en su conjunto en la lista terrorista el 12 de septiembre de 2003. En 2024 estableció un marco específico de sanciones. No implica culpabilidad de palestinos, musulmanes, estudiantes ni manifestantes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Incidente en el Museo Reina Sofía",
+          "timeSec": 4365,
+          "publishedAt": null,
+          "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
+          "status": "verificacion-externa",
+          "text": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Archivo de la investigación interna",
+          "timeSec": 4381,
+          "publishedAt": null,
+          "source": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html",
+          "status": "verificacion-externa",
+          "text": "Europa Press recogió el 25/04/2026 una respuesta del Gobierno: el procedimiento interno concluyó el 02/03/2026 sin indicios de infracción disciplinaria. El archivo interno no es sentencia judicial ni invalida por sí solo todos los relatos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Protestas y supuestos daños coordinados",
+          "timeSec": 4419,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4419s",
+          "status": "declaracion-atribuida",
+          "text": "No se acreditan los hechos concretos de Limoges, Puerta del Sol ni una dirección conjunta de prensa, protestas o daños. Pendientes fechas, identificación y documentación. No asociar manifestaciones propalestinas con terrorismo sin pruebas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Antisemitismo en Europa",
+          "timeSec": 4513,
+          "publishedAt": null,
+          "source": "https://fra.europa.eu/fr/publication/2024/experiences-and-perceptions-antisemitism-third-survey",
+          "status": "verificacion-externa",
+          "text": "FRA documenta experiencias de prejuicio, hostilidad y discriminación de personas judías en 13 Estados de la UE. Encuesta de 2023 anterior a los ataques de octubre; publicada en julio de 2024. No identifica una causa única ni equipara toda crítica política a antisemitismo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Amenazas personales denunciadas",
+          "timeSec": 4538,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4538s",
+          "status": "declaracion-atribuida",
+          "text": "El entrevistado relata amenazas y una investigación policial. Sin expediente independiente, no identificar sospechosos, imputar delitos ni anticipar condenas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cita viral emiratí",
+          "timeSec": 4617,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4617s",
+          "status": "declaracion-atribuida",
+          "text": "Reitera una atribución de 2017 y una expresión en inglés. No se recuperó la grabación íntegra en este lote; conservar como atribución no verificada literalmente, sin repetir términos denigrantes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coalición revolucionaria iraní",
+          "timeSec": 4717,
+          "publishedAt": null,
+          "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+          "status": "verificacion-externa",
+          "text": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Statu quo de los lugares santos",
+          "timeSec": 4760,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Convivencia y vigilancia en Jerusalén",
+          "timeSec": 4824,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4824s",
+          "status": "declaracion-atribuida",
+          "text": "El propio invitado admite que la convivencia no es imposible, matizando su tesis inicial. No hay datos comparativos que acrediten que Jerusalén sea la ciudad más vigilada ni que la vigilancia sea condición suficiente para convivir.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Supuestas redes de infiltración",
+          "timeSec": 4882,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4882s",
+          "status": "declaracion-atribuida",
+          "text": "Se alegan redes de financiación e influencia universitaria y política sin individualizar donantes, destinatarios, documentos ni transferencias. No se registran aristas de financiación ni de infiltración como hechos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Religión en Inglaterra y Gales",
+          "timeSec": 4913,
+          "publishedAt": null,
+          "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+          "status": "verificacion-externa",
+          "text": "ONS: 6,5 % de residentes se identificó como musulmán en el censo de 2021, frente a 4,9 % en 2011. La afiliación religiosa declarada no prueba control político ni religión de cada alcalde.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Concentración local en Bradford",
+          "timeSec": 4929,
+          "publishedAt": null,
+          "source": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000032",
+          "status": "verificacion-externa",
+          "text": "ONS registra 30,5 % de afiliación musulmana en Bradford en 2021 y 33,4 % cristiana. No confirma la afirmación imprecisa de mayoría en municipios no identificados ni equipara ascendencia pakistaní con islamismo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Estimación de población musulmana en Francia",
+          "timeSec": 4997,
+          "publishedAt": null,
+          "source": "https://www.insee.fr/fr/statistiques/6793308",
+          "status": "verificacion-externa",
+          "text": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alcaldía de Nueva York",
+          "timeSec": 5019,
+          "publishedAt": null,
+          "source": "https://www.nyc.gov/mayors-office",
+          "status": "verificacion-externa",
+          "text": "La web municipal confirma toma de posesión de Zohran Mamdani el 1 de enero de 2026. Su religión o nacimiento no acreditan relaciones con organizaciones extremistas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Celebración municipal de iftar",
+          "timeSec": 5032,
+          "publishedAt": null,
+          "source": "https://www.nyc.gov/mayors-office/news/2026/03/transcript--mayor-mamdani-delivers-remarks-at-iftar-for-city-wor",
+          "status": "verificacion-externa",
+          "text": "La alcaldía publicó el discurso de Mamdani en un iftar para empleados municipales el 12 de marzo de 2026. La celebración no acredita imposición religiosa ni una red de infiltración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Libertad religiosa y espacio público",
+          "timeSec": 5055,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5055s",
+          "status": "declaracion-atribuida",
+          "text": "Afirmaciones no identificadas sobre rezos en espacios públicos en Barcelona y Turquía, amenazas y restricciones personales. Requieren normas, fechas y documentación concreta; distinguir observaciones de causalidad.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -3940,6 +4218,966 @@ window.IDEA_TELARANA_F76_REVIEW = {
       ],
       "x": 4346,
       "y": 4757
+    },
+    {
+      "id": "f76-drusos",
+      "name": "Drusos",
+      "kind": "Colectivo",
+      "subtitle": "Identidad religiosa drusa",
+      "note": "La religión drusa nació en el contexto ismailí fatimí del siglo XI y desarrolló una doctrina diferenciada. No debe identificarse a sus fieles con actores armados ni inferirse afiliación política por credo.",
+      "source": "https://ismaili.com/topics/the-druze",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Identidad religiosa drusa",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://ismaili.com/topics/the-druze",
+          "status": "verificacion-externa",
+          "text": "La religión drusa nació en el contexto ismailí fatimí del siglo XI y desarrolló una doctrina diferenciada. No debe identificarse a sus fieles con actores armados ni inferirse afiliación política por credo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7350,
+      "y": 4400
+    },
+    {
+      "id": "f76-siria",
+      "name": "Siria",
+      "kind": "Estado",
+      "subtitle": "Violencia contra drusos y otros civiles",
+      "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+      "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Violencia contra drusos y otros civiles",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+          "status": "verificacion-externa",
+          "text": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4483,
+      "y": 5515
+    },
+    {
+      "id": "f76-suwayda",
+      "name": "Suwayda",
+      "kind": "Lugar",
+      "subtitle": "Violencia contra drusos y otros civiles",
+      "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+      "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Violencia contra drusos y otros civiles",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+          "status": "verificacion-externa",
+          "text": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5844,
+      "y": 2756
+    },
+    {
+      "id": "f76-violencia-suwayda-2025",
+      "name": "Violencia en Suwayda (2025)",
+      "kind": "Acontecimiento",
+      "subtitle": "Violencia contra drusos y otros civiles",
+      "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+      "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Violencia contra drusos y otros civiles",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+          "status": "verificacion-externa",
+          "text": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6704,
+      "y": 5709
+    },
+    {
+      "id": "f76-amnesty",
+      "name": "Amnistía Internacional",
+      "kind": "Organización",
+      "subtitle": "Violencia contra drusos y otros civiles",
+      "note": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+      "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Violencia contra drusos y otros civiles",
+          "timeSec": 4047,
+          "publishedAt": null,
+          "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+          "status": "verificacion-externa",
+          "text": "La ONU registró escalada de violencia en Suwayda en julio de 2025, con participación de varios actores y víctimas civiles de distintas comunidades. Amnesty documentó ejecuciones extrajudiciales de drusos por fuerzas gubernamentales y afiliadas. No se acredita un exterminio de todos los drusos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4075,
+      "y": 4113
+    },
+    {
+      "id": "f76-onu",
+      "name": "Naciones Unidas",
+      "kind": "Institución",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7092,
+      "y": 3514
+    },
+    {
+      "id": "f76-jerusalen",
+      "name": "Jerusalén",
+      "kind": "Lugar",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5272,
+      "y": 5993
+    },
+    {
+      "id": "f76-patriarcado-latino",
+      "name": "Patriarcado latino de Jerusalén",
+      "kind": "Institución",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4939,
+      "y": 2936
+    },
+    {
+      "id": "f76-patriarcado-griego",
+      "name": "Patriarcado ortodoxo griego de Jerusalén",
+      "kind": "Institución",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7250,
+      "y": 4966
+    },
+    {
+      "id": "f76-patriarcado-armenio",
+      "name": "Patriarcado armenio de Jerusalén",
+      "kind": "Institución",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4175,
+      "y": 5030
+    },
+    {
+      "id": "f76-iglesia-etiopia",
+      "name": "Iglesia ortodoxa etíope",
+      "kind": "Institución",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6399,
+      "y": 2906
+    },
+    {
+      "id": "f76-iglesia-siriaca",
+      "name": "Iglesia ortodoxa siríaca",
+      "kind": "Institución",
+      "subtitle": "Diversidad de iglesias en Jerusalén",
+      "note": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Diversidad de iglesias en Jerusalén",
+          "timeSec": 4061,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "La documentación de Naciones Unidas distingue derechos de las comunidades latina, ortodoxa griega, armenia, copta, etíope y siríaca sobre lugares sagrados. No implica armonía universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6194,
+      "y": 5974
+    },
+    {
+      "id": "f76-santo-sepulcro",
+      "name": "Basílica del Santo Sepulcro",
+      "kind": "Lugar",
+      "subtitle": "Statu quo de los lugares santos",
+      "note": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Statu quo de los lugares santos",
+          "timeSec": 4760,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4272,
+      "y": 3573
+    },
+    {
+      "id": "f76-statusquo-1757",
+      "name": "Statu quo de los lugares santos (1757)",
+      "kind": "Institución histórica",
+      "subtitle": "Statu quo de los lugares santos",
+      "note": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Statu quo de los lugares santos",
+          "timeSec": 4760,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7312,
+      "y": 4046
+    },
+    {
+      "id": "f76-abdul-mecid-i",
+      "name": "Abdülmecid I",
+      "kind": "Persona",
+      "subtitle": "Statu quo de los lugares santos",
+      "note": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Statu quo de los lugares santos",
+          "timeSec": 4760,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+          "status": "verificacion-externa",
+          "text": "El documento de la ONU de 1949 registra el acuerdo otomano de 1757 y su reafirmación en 1852. Regula derechos de uso y culto sobre sitios concretos, no toda la vida religiosa de Jerusalén.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4751,
+      "y": 5750
+    },
+    {
+      "id": "f76-segundo-templo",
+      "name": "Segundo Templo de Jerusalén",
+      "kind": "Lugar",
+      "subtitle": "Destrucción del Segundo Templo",
+      "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Destrucción del Segundo Templo",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+          "status": "verificacion-externa",
+          "text": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5488,
+      "y": 2764
+    },
+    {
+      "id": "f76-imperio-romano",
+      "name": "Imperio romano",
+      "kind": "Institución histórica",
+      "subtitle": "Destrucción del Segundo Templo",
+      "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Destrucción del Segundo Templo",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+          "status": "verificacion-externa",
+          "text": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6962,
+      "y": 5463
+    },
+    {
+      "id": "f76-tito",
+      "name": "Tito",
+      "kind": "Persona",
+      "subtitle": "Destrucción del Segundo Templo",
+      "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Destrucción del Segundo Templo",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+          "status": "verificacion-externa",
+          "text": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4051,
+      "y": 4468
+    },
+    {
+      "id": "f76-destruccion-templo-70",
+      "name": "Destrucción del Segundo Templo (70)",
+      "kind": "Acontecimiento",
+      "subtitle": "Destrucción del Segundo Templo",
+      "note": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Destrucción del Segundo Templo",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+          "status": "verificacion-externa",
+          "text": "El Metropolitan Museum documenta la destrucción del Templo en el año 70 d. C. No prueba continuidad causal directa de los conflictos actuales desde la Antigüedad.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6870,
+      "y": 3236
+    },
+    {
+      "id": "f76-sociedad-naciones",
+      "name": "Sociedad de Naciones",
+      "kind": "Institución histórica",
+      "subtitle": "Mandato británico de Palestina",
+      "note": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Mandato británico de Palestina",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+          "status": "verificacion-externa",
+          "text": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5624,
+      "y": 6048
+    },
+    {
+      "id": "f76-mandato-palestina",
+      "name": "Mandato británico de Palestina",
+      "kind": "Institución histórica",
+      "subtitle": "Mandato británico de Palestina",
+      "note": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Mandato británico de Palestina",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+          "status": "verificacion-externa",
+          "text": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4643,
+      "y": 3133
+    },
+    {
+      "id": "f76-reino-unido",
+      "name": "Reino Unido",
+      "kind": "Estado",
+      "subtitle": "Mandato británico de Palestina",
+      "note": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Mandato británico de Palestina",
+          "timeSec": 4161,
+          "publishedAt": null,
+          "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+          "status": "verificacion-externa",
+          "text": "La Sociedad de Naciones aprobó el mandato británico el 24 de julio de 1922. Es un hito de la cuestión política contemporánea distinto de los antecedentes antiguos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7335,
+      "y": 4620
+    },
+    {
+      "id": "f76-israel",
+      "name": "Israel",
+      "kind": "Estado",
+      "subtitle": "Testimonio personal en Israel",
+      "note": "El invitado afirma haber visitado lugares afectados por los ataques del 7 de octubre y hablado con víctimas. No hay corroboración independiente de su itinerario o encuentros. No se incorporan localizaciones operativas ni detalles del ataque.",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4189s",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Testimonio personal en Israel",
+          "timeSec": 4189,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4189s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado afirma haber visitado lugares afectados por los ataques del 7 de octubre y hablado con víctimas. No hay corroboración independiente de su itinerario o encuentros. No se incorporan localizaciones operativas ni detalles del ataque.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4346,
+      "y": 5342
+    },
+    {
+      "id": "f76-consejo-ue",
+      "name": "Consejo de la Unión Europea",
+      "kind": "Institución",
+      "subtitle": "Designación de Hamás",
+      "note": "El Consejo de la UE confirma inclusión de Hamás en su conjunto en la lista terrorista el 12 de septiembre de 2003. En 2024 estableció un marco específico de sanciones. No implica culpabilidad de palestinos, musulmanes, estudiantes ni manifestantes.",
+      "source": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/19/hamas-and-palestinian-islamic-jihad-council-establishes-dedicated-sanctions-framework-and-lists-six-individuals/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Designación de Hamás",
+          "timeSec": 4268,
+          "publishedAt": null,
+          "source": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/19/hamas-and-palestinian-islamic-jihad-council-establishes-dedicated-sanctions-framework-and-lists-six-individuals/",
+          "status": "verificacion-externa",
+          "text": "El Consejo de la UE confirma inclusión de Hamás en su conjunto en la lista terrorista el 12 de septiembre de 2003. En 2024 estableció un marco específico de sanciones. No implica culpabilidad de palestinos, musulmanes, estudiantes ni manifestantes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6062,
+      "y": 2790
+    },
+    {
+      "id": "f76-reina-sofia",
+      "name": "Museo Nacional Centro de Arte Reina Sofía",
+      "kind": "Institución",
+      "subtitle": "Incidente en el Museo Reina Sofía",
+      "note": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
+      "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Incidente en el Museo Reina Sofía",
+          "timeSec": 4365,
+          "publishedAt": null,
+          "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
+          "status": "verificacion-externa",
+          "text": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6520,
+      "y": 5832
+    },
+    {
+      "id": "f76-incidente-reina-2026",
+      "name": "Incidente del Reina Sofía (2026)",
+      "kind": "Acontecimiento",
+      "subtitle": "Incidente en el Museo Reina Sofía",
+      "note": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
+      "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Incidente en el Museo Reina Sofía",
+          "timeSec": 4365,
+          "publishedAt": null,
+          "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
+          "status": "verificacion-externa",
+          "text": "EFE informó el 16/02/2026 de la investigación interna por un incidente con tres turistas israelíes y símbolos judíos. No queda corroborada en esta fuente la condición de superviviente del Holocausto afirmada en el episodio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4128,
+      "y": 3899
+    },
+    {
+      "id": "f76-archivo-reina-2026",
+      "name": "Archivo de investigación interna Reina Sofía (2026)",
+      "kind": "Acontecimiento",
+      "subtitle": "Archivo de la investigación interna",
+      "note": "Europa Press recogió el 25/04/2026 una respuesta del Gobierno: el procedimiento interno concluyó el 02/03/2026 sin indicios de infracción disciplinaria. El archivo interno no es sentencia judicial ni invalida por sí solo todos los relatos.",
+      "source": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Archivo de la investigación interna",
+          "timeSec": 4381,
+          "publishedAt": null,
+          "source": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html",
+          "status": "verificacion-externa",
+          "text": "Europa Press recogió el 25/04/2026 una respuesta del Gobierno: el procedimiento interno concluyó el 02/03/2026 sin indicios de infracción disciplinaria. El archivo interno no es sentencia judicial ni invalida por sí solo todos los relatos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7198,
+      "y": 3708
+    },
+    {
+      "id": "f76-iran",
+      "name": "Irán",
+      "kind": "Estado",
+      "subtitle": "Coalición revolucionaria iraní",
+      "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+      "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coalición revolucionaria iraní",
+          "timeSec": 4717,
+          "publishedAt": null,
+          "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+          "status": "verificacion-externa",
+          "text": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5063,
+      "y": 5922
+    },
+    {
+      "id": "f76-jomeini",
+      "name": "Ruhollah Jomeini",
+      "kind": "Persona",
+      "subtitle": "Coalición revolucionaria iraní",
+      "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+      "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coalición revolucionaria iraní",
+          "timeSec": 4717,
+          "publishedAt": null,
+          "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+          "status": "verificacion-externa",
+          "text": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5141,
+      "y": 2847
+    },
+    {
+      "id": "f76-sha-pahlavi",
+      "name": "Mohammad Reza Pahlaví",
+      "kind": "Persona",
+      "subtitle": "Coalición revolucionaria iraní",
+      "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+      "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coalición revolucionaria iraní",
+          "timeSec": 4717,
+          "publishedAt": null,
+          "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+          "status": "verificacion-externa",
+          "text": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7161,
+      "y": 5167
+    },
+    {
+      "id": "f76-bazargan",
+      "name": "Mehdi Bazargan",
+      "kind": "Persona",
+      "subtitle": "Coalición revolucionaria iraní",
+      "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+      "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coalición revolucionaria iraní",
+          "timeSec": 4717,
+          "publishedAt": null,
+          "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+          "status": "verificacion-externa",
+          "text": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4105,
+      "y": 4821
+    },
+    {
+      "id": "f76-revolucion-iran-1979",
+      "name": "Revolución iraní (1979)",
+      "kind": "Acontecimiento",
+      "subtitle": "Coalición revolucionaria iraní",
+      "note": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+      "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coalición revolucionaria iraní",
+          "timeSec": 4717,
+          "publishedAt": null,
+          "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+          "status": "verificacion-externa",
+          "text": "Iranica documenta corrientes religiosas, liberales y seculares que concurrieron a la revolución de 1979 y el posterior desplazamiento de rivales políticos. No prueba que la izquierda europea en su conjunto organizara el ascenso de Jomeini.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6592,
+      "y": 3012
+    },
+    {
+      "id": "f76-ons",
+      "name": "Office for National Statistics",
+      "kind": "Institución",
+      "subtitle": "Religión en Inglaterra y Gales",
+      "note": "ONS: 6,5 % de residentes se identificó como musulmán en el censo de 2021, frente a 4,9 % en 2011. La afiliación religiosa declarada no prueba control político ni religión de cada alcalde.",
+      "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Religión en Inglaterra y Gales",
+          "timeSec": 4913,
+          "publishedAt": null,
+          "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+          "status": "verificacion-externa",
+          "text": "ONS: 6,5 % de residentes se identificó como musulmán en el censo de 2021, frente a 4,9 % en 2011. La afiliación religiosa declarada no prueba control político ni religión de cada alcalde.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5980,
+      "y": 6026
+    },
+    {
+      "id": "f76-bradford",
+      "name": "Bradford",
+      "kind": "Lugar",
+      "subtitle": "Concentración local en Bradford",
+      "note": "ONS registra 30,5 % de afiliación musulmana en Bradford en 2021 y 33,4 % cristiana. No confirma la afirmación imprecisa de mayoría en municipios no identificados ni equipara ascendencia pakistaní con islamismo.",
+      "source": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000032",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Concentración local en Bradford",
+          "timeSec": 4929,
+          "publishedAt": null,
+          "source": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000032",
+          "status": "verificacion-externa",
+          "text": "ONS registra 30,5 % de afiliación musulmana en Bradford en 2021 y 33,4 % cristiana. No confirma la afirmación imprecisa de mayoría en municipios no identificados ni equipara ascendencia pakistaní con islamismo.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4395,
+      "y": 3390
+    },
+    {
+      "id": "f76-francia",
+      "name": "Francia",
+      "kind": "Estado",
+      "subtitle": "Estimación de población musulmana en Francia",
+      "note": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+      "source": "https://www.insee.fr/fr/statistiques/6793308",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Estimación de población musulmana en Francia",
+          "timeSec": 4997,
+          "publishedAt": null,
+          "source": "https://www.insee.fr/fr/statistiques/6793308",
+          "status": "verificacion-externa",
+          "text": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7344,
+      "y": 4264
+    },
+    {
+      "id": "f76-insee",
+      "name": "INSEE",
+      "kind": "Institución",
+      "subtitle": "Estimación de población musulmana en Francia",
+      "note": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+      "source": "https://www.insee.fr/fr/statistiques/6793308",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Estimación de población musulmana en Francia",
+          "timeSec": 4997,
+          "publishedAt": null,
+          "source": "https://www.insee.fr/fr/statistiques/6793308",
+          "status": "verificacion-externa",
+          "text": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4580,
+      "y": 5611
+    },
+    {
+      "id": "f76-ined",
+      "name": "INED",
+      "kind": "Institución",
+      "subtitle": "Estimación de población musulmana en Francia",
+      "note": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+      "source": "https://www.insee.fr/fr/statistiques/6793308",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Estimación de población musulmana en Francia",
+          "timeSec": 4997,
+          "publishedAt": null,
+          "source": "https://www.insee.fr/fr/statistiques/6793308",
+          "status": "verificacion-externa",
+          "text": "INSEE e INED: 10 % entre personas de 18 a 59 años en hogares ordinarios de Francia metropolitana en 2019–2020. No representa a todas las edades ni certifica una cifra actual del 20 %.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5708,
+      "y": 2750
+    },
+    {
+      "id": "f76-mamdani",
+      "name": "Zohran Mamdani",
+      "kind": "Persona",
+      "subtitle": "Alcaldía de Nueva York",
+      "note": "La web municipal confirma toma de posesión de Zohran Mamdani el 1 de enero de 2026. Su religión o nacimiento no acreditan relaciones con organizaciones extremistas.",
+      "source": "https://www.nyc.gov/mayors-office",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alcaldía de Nueva York",
+          "timeSec": 5019,
+          "publishedAt": null,
+          "source": "https://www.nyc.gov/mayors-office",
+          "status": "verificacion-externa",
+          "text": "La web municipal confirma toma de posesión de Zohran Mamdani el 1 de enero de 2026. Su religión o nacimiento no acreditan relaciones con organizaciones extremistas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6809,
+      "y": 5622
+    },
+    {
+      "id": "f76-nueva-york",
+      "name": "Nueva York",
+      "kind": "Lugar",
+      "subtitle": "Alcaldía de Nueva York",
+      "note": "La web municipal confirma toma de posesión de Zohran Mamdani el 1 de enero de 2026. Su religión o nacimiento no acreditan relaciones con organizaciones extremistas.",
+      "source": "https://www.nyc.gov/mayors-office",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alcaldía de Nueva York",
+          "timeSec": 5019,
+          "publishedAt": null,
+          "source": "https://www.nyc.gov/mayors-office",
+          "status": "verificacion-externa",
+          "text": "La web municipal confirma toma de posesión de Zohran Mamdani el 1 de enero de 2026. Su religión o nacimiento no acreditan relaciones con organizaciones extremistas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4057,
+      "y": 4248
+    },
+    {
+      "id": "f76-alcaldia-nyc",
+      "name": "Alcaldía de Nueva York",
+      "kind": "Institución",
+      "subtitle": "Celebración municipal de iftar",
+      "note": "La alcaldía publicó el discurso de Mamdani en un iftar para empleados municipales el 12 de marzo de 2026. La celebración no acredita imposición religiosa ni una red de infiltración.",
+      "source": "https://www.nyc.gov/mayors-office/news/2026/03/transcript--mayor-mamdani-delivers-remarks-at-iftar-for-city-wor",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Celebración municipal de iftar",
+          "timeSec": 5032,
+          "publishedAt": null,
+          "source": "https://www.nyc.gov/mayors-office/news/2026/03/transcript--mayor-mamdani-delivers-remarks-at-iftar-for-city-wor",
+          "status": "verificacion-externa",
+          "text": "La alcaldía publicó el discurso de Mamdani en un iftar para empleados municipales el 12 de marzo de 2026. La celebración no acredita imposición religiosa ni una red de infiltración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7014,
+      "y": 3402
     }
   ],
   "edges": [
@@ -6260,6 +7498,842 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "type": "Intervención pública",
       "note": "Declaraciones sobre cooperación antiextremista.",
       "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ref-drusos",
+      "a": "f76-episodio",
+      "b": "f76-drusos",
+      "type": "Referencia en la revisión",
+      "note": "Identidad religiosa drusa",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4047s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-siria",
+      "a": "f76-episodio",
+      "b": "f76-siria",
+      "type": "Referencia en la revisión",
+      "note": "Violencia contra drusos y otros civiles",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4047s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-suwayda",
+      "a": "f76-episodio",
+      "b": "f76-suwayda",
+      "type": "Referencia en la revisión",
+      "note": "Violencia contra drusos y otros civiles",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4047s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-violencia-suwayda-2025",
+      "a": "f76-episodio",
+      "b": "f76-violencia-suwayda-2025",
+      "type": "Referencia en la revisión",
+      "note": "Violencia contra drusos y otros civiles",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4047s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-amnesty",
+      "a": "f76-episodio",
+      "b": "f76-amnesty",
+      "type": "Referencia en la revisión",
+      "note": "Violencia contra drusos y otros civiles",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4047s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-onu",
+      "a": "f76-episodio",
+      "b": "f76-onu",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-jerusalen",
+      "a": "f76-episodio",
+      "b": "f76-jerusalen",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-patriarcado-latino",
+      "a": "f76-episodio",
+      "b": "f76-patriarcado-latino",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-patriarcado-griego",
+      "a": "f76-episodio",
+      "b": "f76-patriarcado-griego",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-patriarcado-armenio",
+      "a": "f76-episodio",
+      "b": "f76-patriarcado-armenio",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-iglesia-etiopia",
+      "a": "f76-episodio",
+      "b": "f76-iglesia-etiopia",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-iglesia-siriaca",
+      "a": "f76-episodio",
+      "b": "f76-iglesia-siriaca",
+      "type": "Referencia en la revisión",
+      "note": "Diversidad de iglesias en Jerusalén",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4061s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-santo-sepulcro",
+      "a": "f76-episodio",
+      "b": "f76-santo-sepulcro",
+      "type": "Referencia en la revisión",
+      "note": "Statu quo de los lugares santos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4760s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-statusquo-1757",
+      "a": "f76-episodio",
+      "b": "f76-statusquo-1757",
+      "type": "Referencia en la revisión",
+      "note": "Statu quo de los lugares santos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4760s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-abdul-mecid-i",
+      "a": "f76-episodio",
+      "b": "f76-abdul-mecid-i",
+      "type": "Referencia en la revisión",
+      "note": "Statu quo de los lugares santos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4760s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-segundo-templo",
+      "a": "f76-episodio",
+      "b": "f76-segundo-templo",
+      "type": "Referencia en la revisión",
+      "note": "Destrucción del Segundo Templo",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-imperio-romano",
+      "a": "f76-episodio",
+      "b": "f76-imperio-romano",
+      "type": "Referencia en la revisión",
+      "note": "Destrucción del Segundo Templo",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-tito",
+      "a": "f76-episodio",
+      "b": "f76-tito",
+      "type": "Referencia en la revisión",
+      "note": "Destrucción del Segundo Templo",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-destruccion-templo-70",
+      "a": "f76-episodio",
+      "b": "f76-destruccion-templo-70",
+      "type": "Referencia en la revisión",
+      "note": "Destrucción del Segundo Templo",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sociedad-naciones",
+      "a": "f76-episodio",
+      "b": "f76-sociedad-naciones",
+      "type": "Referencia en la revisión",
+      "note": "Mandato británico de Palestina",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-mandato-palestina",
+      "a": "f76-episodio",
+      "b": "f76-mandato-palestina",
+      "type": "Referencia en la revisión",
+      "note": "Mandato británico de Palestina",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-reino-unido",
+      "a": "f76-episodio",
+      "b": "f76-reino-unido",
+      "type": "Referencia en la revisión",
+      "note": "Mandato británico de Palestina",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4161s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-israel",
+      "a": "f76-episodio",
+      "b": "f76-israel",
+      "type": "Referencia en la revisión",
+      "note": "Testimonio personal en Israel",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4189s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-consejo-ue",
+      "a": "f76-episodio",
+      "b": "f76-consejo-ue",
+      "type": "Referencia en la revisión",
+      "note": "Designación de Hamás",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4268s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-reina-sofia",
+      "a": "f76-episodio",
+      "b": "f76-reina-sofia",
+      "type": "Referencia en la revisión",
+      "note": "Incidente en el Museo Reina Sofía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4365s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-incidente-reina-2026",
+      "a": "f76-episodio",
+      "b": "f76-incidente-reina-2026",
+      "type": "Referencia en la revisión",
+      "note": "Incidente en el Museo Reina Sofía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4365s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-archivo-reina-2026",
+      "a": "f76-episodio",
+      "b": "f76-archivo-reina-2026",
+      "type": "Referencia en la revisión",
+      "note": "Archivo de la investigación interna",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4381s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-iran",
+      "a": "f76-episodio",
+      "b": "f76-iran",
+      "type": "Referencia en la revisión",
+      "note": "Coalición revolucionaria iraní",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4717s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-jomeini",
+      "a": "f76-episodio",
+      "b": "f76-jomeini",
+      "type": "Referencia en la revisión",
+      "note": "Coalición revolucionaria iraní",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4717s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sha-pahlavi",
+      "a": "f76-episodio",
+      "b": "f76-sha-pahlavi",
+      "type": "Referencia en la revisión",
+      "note": "Coalición revolucionaria iraní",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4717s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-bazargan",
+      "a": "f76-episodio",
+      "b": "f76-bazargan",
+      "type": "Referencia en la revisión",
+      "note": "Coalición revolucionaria iraní",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4717s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-revolucion-iran-1979",
+      "a": "f76-episodio",
+      "b": "f76-revolucion-iran-1979",
+      "type": "Referencia en la revisión",
+      "note": "Coalición revolucionaria iraní",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4717s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-ons",
+      "a": "f76-episodio",
+      "b": "f76-ons",
+      "type": "Referencia en la revisión",
+      "note": "Religión en Inglaterra y Gales",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4913s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-bradford",
+      "a": "f76-episodio",
+      "b": "f76-bradford",
+      "type": "Referencia en la revisión",
+      "note": "Concentración local en Bradford",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4929s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-francia",
+      "a": "f76-episodio",
+      "b": "f76-francia",
+      "type": "Referencia en la revisión",
+      "note": "Estimación de población musulmana en Francia",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4997s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-insee",
+      "a": "f76-episodio",
+      "b": "f76-insee",
+      "type": "Referencia en la revisión",
+      "note": "Estimación de población musulmana en Francia",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4997s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-ined",
+      "a": "f76-episodio",
+      "b": "f76-ined",
+      "type": "Referencia en la revisión",
+      "note": "Estimación de población musulmana en Francia",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=4997s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-mamdani",
+      "a": "f76-episodio",
+      "b": "f76-mamdani",
+      "type": "Referencia en la revisión",
+      "note": "Alcaldía de Nueva York",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5019s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-nueva-york",
+      "a": "f76-episodio",
+      "b": "f76-nueva-york",
+      "type": "Referencia en la revisión",
+      "note": "Alcaldía de Nueva York",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5019s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-alcaldia-nyc",
+      "a": "f76-episodio",
+      "b": "f76-alcaldia-nyc",
+      "type": "Referencia en la revisión",
+      "note": "Celebración municipal de iftar",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=5032s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-druze-syria",
+      "a": "f76-drusos",
+      "b": "f76-siria",
+      "type": "Presencia histórica",
+      "note": "Comunidad religiosa con presencia en Siria.",
+      "source": "https://ismaili.com/topics/the-druze",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-suwayda-event",
+      "a": "f76-violencia-suwayda-2025",
+      "b": "f76-suwayda",
+      "type": "Lugar histórico",
+      "note": "Violencia documentada en julio de 2025.",
+      "source": "https://dppa.un.org/en/node/101741",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-druze-event",
+      "a": "f76-drusos",
+      "b": "f76-violencia-suwayda-2025",
+      "type": "Comunidad afectada",
+      "note": "Civiles drusos afectados por graves violaciones.",
+      "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-amnesty-event",
+      "a": "f76-amnesty",
+      "b": "f76-violencia-suwayda-2025",
+      "type": "Investigación documental",
+      "note": "Investigación de ejecuciones extrajudiciales.",
+      "source": "https://www.amnesty.org/en/latest/news/2025/09/syria-new-investigation-reveals-evidence-government-and-affiliated-forces-extrajudicially-executed-dozens-of-druze-people-in-suwayda/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-onu-suwayda",
+      "a": "f76-onu",
+      "b": "f76-violencia-suwayda-2025",
+      "type": "Información institucional",
+      "note": "Informe ante el Consejo de Seguridad del 17 de julio de 2025.",
+      "source": "https://dppa.un.org/en/node/101741",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-onu-status",
+      "a": "f76-onu",
+      "b": "f76-statusquo-1757",
+      "type": "Documentación histórica",
+      "note": "Documento de trabajo de 1949 sobre derechos históricos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-otomano-status",
+      "a": "f76-imperio-otomano",
+      "b": "f76-statusquo-1757",
+      "type": "Regulación histórica",
+      "note": "Decreto otomano de 1757.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-mecid-status",
+      "a": "f76-abdul-mecid-i",
+      "b": "f76-statusquo-1757",
+      "type": "Reafirmación",
+      "note": "Reafirmación por firman de 1852.",
+      "source": "https://www.palquest.org/en/historictext/40682/ottoman-firman-christian-holy-places-jerusalem-and-bethlehem",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-status-sepulcro",
+      "a": "f76-statusquo-1757",
+      "b": "f76-santo-sepulcro",
+      "type": "Régimen de usos",
+      "note": "Régimen de derechos de posesión y culto.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-latino-sepulcro",
+      "a": "f76-patriarcado-latino",
+      "b": "f76-santo-sepulcro",
+      "type": "Derechos religiosos",
+      "note": "Comunidad latina con derechos de culto.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-griego-sepulcro",
+      "a": "f76-patriarcado-griego",
+      "b": "f76-santo-sepulcro",
+      "type": "Derechos religiosos",
+      "note": "Comunidad ortodoxa griega con derechos históricos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-armenio-sepulcro",
+      "a": "f76-patriarcado-armenio",
+      "b": "f76-santo-sepulcro",
+      "type": "Derechos religiosos",
+      "note": "Comunidad armenia con derechos históricos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-etiope-sepulcro",
+      "a": "f76-iglesia-etiopia",
+      "b": "f76-santo-sepulcro",
+      "type": "Derechos religiosos",
+      "note": "Derechos de celebración en determinados lugares y momentos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-siriaca-sepulcro",
+      "a": "f76-iglesia-siriaca",
+      "b": "f76-santo-sepulcro",
+      "type": "Derechos religiosos",
+      "note": "Derechos de celebración en determinados lugares y momentos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-coptos-sepulcro",
+      "a": "f76-coptos",
+      "b": "f76-santo-sepulcro",
+      "type": "Derechos religiosos",
+      "note": "Derechos de culto coptos.",
+      "source": "https://www.un.org/unispal/document/auto-insert-212180/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-templo-jerusalen",
+      "a": "f76-segundo-templo",
+      "b": "f76-jerusalen",
+      "type": "Ubicación histórica",
+      "note": "Templo en Jerusalén.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-tito-templo",
+      "a": "f76-tito",
+      "b": "f76-destruccion-templo-70",
+      "type": "Participación histórica",
+      "note": "Campaña romana de 70 d. C.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-romano-templo",
+      "a": "f76-imperio-romano",
+      "b": "f76-destruccion-templo-70",
+      "type": "Participación histórica",
+      "note": "Destrucción en el contexto de la revuelta contra Roma.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-destruccion-templo",
+      "a": "f76-destruccion-templo-70",
+      "b": "f76-segundo-templo",
+      "type": "Destrucción histórica",
+      "note": "Destrucción del edificio en 70 d. C.",
+      "source": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sociedad-mandato",
+      "a": "f76-sociedad-naciones",
+      "b": "f76-mandato-palestina",
+      "type": "Aprobación institucional",
+      "note": "Aprobación en 1922.",
+      "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-uk-mandato",
+      "a": "f76-reino-unido",
+      "b": "f76-mandato-palestina",
+      "type": "Administración histórica",
+      "note": "Potencia mandataria.",
+      "source": "https://www.un.org/unispal/document/auto-insert-195974/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ue-hamas",
+      "a": "f76-consejo-ue",
+      "b": "f76-hamas",
+      "type": "Designación terrorista",
+      "note": "Inclusión de Hamás en su conjunto en 2003.",
+      "source": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/19/hamas-and-palestinian-islamic-jihad-council-establishes-dedicated-sanctions-framework-and-lists-six-individuals/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-museo-incidente",
+      "a": "f76-reina-sofia",
+      "b": "f76-incidente-reina-2026",
+      "type": "Incidente documentado",
+      "note": "Investigación interna anunciada el 16 de febrero de 2026.",
+      "source": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-museo-archivo",
+      "a": "f76-reina-sofia",
+      "b": "f76-archivo-reina-2026",
+      "type": "Procedimiento interno",
+      "note": "Archivo sin indicios de infracción disciplinaria según respuesta parlamentaria.",
+      "source": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-incidente-archivo",
+      "a": "f76-incidente-reina-2026",
+      "b": "f76-archivo-reina-2026",
+      "type": "Secuencia administrativa",
+      "note": "Investigación y cierre posterior.",
+      "source": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-jomeini-revolucion",
+      "a": "f76-jomeini",
+      "b": "f76-revolucion-iran-1979",
+      "type": "Liderazgo político",
+      "note": "Retorno del exilio y liderazgo revolucionario.",
+      "source": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-pahlavi-revolucion",
+      "a": "f76-sha-pahlavi",
+      "b": "f76-revolucion-iran-1979",
+      "type": "Caída del régimen",
+      "note": "Salida del sha y fin de la monarquía.",
+      "source": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-bazargan-revolucion",
+      "a": "f76-bazargan",
+      "b": "f76-revolucion-iran-1979",
+      "type": "Gobierno provisional",
+      "note": "Nombrado primer ministro provisional.",
+      "source": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-jomeini-bazargan",
+      "a": "f76-jomeini",
+      "b": "f76-bazargan",
+      "type": "Nombramiento",
+      "note": "Nombramiento del 5 de febrero de 1979.",
+      "source": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-revolucion-iran",
+      "a": "f76-revolucion-iran-1979",
+      "b": "f76-iran",
+      "type": "Acontecimiento histórico",
+      "note": "Cambio de régimen en 1979.",
+      "source": "https://www.iranicaonline.org/articles/islam-in-iran-xiii-islamic-political-movements-in-20th-century-iran/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ons-bradford",
+      "a": "f76-ons",
+      "b": "f76-bradford",
+      "type": "Estadística censal",
+      "note": "Datos de religión del censo de 2021.",
+      "source": "https://www.ons.gov.uk/visualisations/censusareachanges/E08000032",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ons-uk",
+      "a": "f76-ons",
+      "b": "f76-reino-unido",
+      "type": "Estadística censal",
+      "note": "Datos correspondientes a Inglaterra y Gales, no todo Reino Unido.",
+      "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-insee-francia",
+      "a": "f76-insee",
+      "b": "f76-francia",
+      "type": "Estudio estadístico",
+      "note": "Encuesta de afiliación religiosa de 2019–2020.",
+      "source": "https://www.insee.fr/fr/statistiques/6793308",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ined-insee",
+      "a": "f76-ined",
+      "b": "f76-insee",
+      "type": "Colaboración estadística",
+      "note": "Encuesta Trajectoires et Origines.",
+      "source": "https://www.insee.fr/fr/statistiques/6793308",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-mamdani-alcaldia",
+      "a": "f76-mamdani",
+      "b": "f76-alcaldia-nyc",
+      "type": "Cargo público",
+      "note": "Alcalde desde el 1 de enero de 2026.",
+      "source": "https://www.nyc.gov/mayors-office",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-alcaldia-nyc-ciudad",
+      "a": "f76-alcaldia-nyc",
+      "b": "f76-nueva-york",
+      "type": "Administración municipal",
+      "note": "Administración de la ciudad.",
+      "source": "https://www.nyc.gov/mayors-office",
       "episodeId": "idealab-f76-mario-opazo",
       "confidence": "documentado",
       "claimStatus": "hecho-documentado"

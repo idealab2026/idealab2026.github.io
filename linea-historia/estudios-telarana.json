@@ -2770,7 +2770,9 @@
         },
         "relatedTelarana": [
           "f24-episodio",
-          "f24-israel"
+          "f24-israel",
+          "f76-hamas",
+          "f76-israel"
         ],
         "methodologicalLimits": "La fecha y el hecho de los ataques están documentados de manera independiente. La relación causal sugerida entre el acuerdo entre Irán y Arabia Saudí y los ataques del 7 de octubre no se infiere de esta evidencia.",
         "otherSourceMentions": [
@@ -16776,7 +16778,7 @@
         "Europa"
       ],
       "investigation": {
-        "date": "589",
+        "date": "0589",
         "datePrecision": "año",
         "status": "hecho_documentado",
         "sourceOrder": 76,
@@ -16804,7 +16806,7 @@
         "Asia"
       ],
       "investigation": {
-        "date": "632",
+        "date": "0632",
         "datePrecision": "año",
         "status": "hecho_documentado",
         "sourceOrder": 76,
@@ -16832,7 +16834,7 @@
         "Europa"
       ],
       "investigation": {
-        "date": "711",
+        "date": "0711",
         "datePrecision": "año",
         "status": "hecho_documentado",
         "sourceOrder": 76,
@@ -17636,6 +17638,428 @@
           "f76-comunicado-ceuta-2021",
           "f76-conferencia-episcopal",
           "f76-ceuta-2021"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-templo-0070",
+      "y": 70,
+      "t": "Destrucción del Segundo Templo de Jerusalén",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Metropolitan Museum sitúa en el año 70 d. C. la destrucción del Templo por fuerzas romanas durante la revuelta judía. El suceso constituye un antecedente antiguo, no una causa suficiente de los conflictos modernos.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "0070",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html"
+        },
+        "relatedTelarana": [
+          "f76-destruccion-templo-70",
+          "f76-segundo-templo",
+          "f76-tito",
+          "f76-jerusalen"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-statusquo-1757",
+      "y": 1757,
+      "t": "Regulación otomana del statu quo de los lugares santos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Gobierno otomano fijó en 1757 un régimen de derechos y prácticas en ciertos lugares sagrados objeto de disputas, en particular entre confesiones cristianas; la ONU documentó su continuidad histórica.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1757",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.un.org/unispal/document/auto-insert-212180/"
+        },
+        "relatedTelarana": [
+          "f76-statusquo-1757",
+          "f76-imperio-otomano",
+          "f76-santo-sepulcro"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-firman-1852",
+      "y": 1852.103825136612,
+      "t": "Reafirmación del statu quo de los lugares santos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El firman de Abdülmecid I de 8 de febrero de 1852 documenta la regulación otomana de derechos disputados entre comunidades religiosas en Jerusalén y Belén. No fue un tratado universal de convivencia.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1852-02-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.palquest.org/en/historictext/40682/ottoman-firman-christian-holy-places-jerusalem-and-bethlehem"
+        },
+        "relatedTelarana": [
+          "f76-abdul-mecid-i",
+          "f76-statusquo-1757",
+          "f76-jerusalen"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-mandato-1922",
+      "y": 1922.558904109589,
+      "t": "Aprobación del Mandato británico de Palestina",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El informe de la Administración de Palestina de 1922 confirma que el Consejo de la Sociedad de Naciones aprobó el mandato el 24 de julio. La entrada formal en vigor ocurrió posteriormente.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1922-07-24",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.un.org/unispal/document/auto-insert-195974/"
+        },
+        "relatedTelarana": [
+          "f76-mandato-palestina",
+          "f76-sociedad-naciones",
+          "f76-reino-unido"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-sha-salida-1979",
+      "y": 1979.041095890411,
+      "t": "Salida de Mohammad Reza Pahlaví de Irán",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "En medio de la movilización contra la monarquía, Mohammad Reza Pahlaví y Farah abandonaron Irán el 16 de enero de 1979, dejando el gobierno en manos de Shapur Bakhtiar.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1979-01-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/"
+        },
+        "relatedTelarana": [
+          "f76-sha-pahlavi",
+          "f76-iran",
+          "f76-revolucion-iran-1979"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-jomeini-regreso-1979",
+      "y": 1979.0849315068492,
+      "t": "Regreso de Ruhollah Jomeini a Irán",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Jomeini regresó del exilio el 1 de febrero de 1979 y fue recibido por una multitud en Teherán; el 5 de febrero nombró a Mehdi Bazargan jefe de un gobierno provisional.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1979-02-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/"
+        },
+        "relatedTelarana": [
+          "f76-jomeini",
+          "f76-iran",
+          "f76-bazargan",
+          "f76-revolucion-iran-1979"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-revolucion-1979",
+      "y": 1979.1123287671232,
+      "t": "Caída de la monarquía iraní",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Consejo Supremo del Ejército ordenó el retorno de las tropas a los cuarteles el 11 de febrero de 1979. La revolución triunfó tras una movilización de corrientes heterogéneas que luego disputaron el poder.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1979-02-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.iranicaonline.org/articles/chronology-of-iranian-history-part-4/"
+        },
+        "relatedTelarana": [
+          "f76-revolucion-iran-1979",
+          "f76-jomeini",
+          "f76-sha-pahlavi"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-hamas-lista-2003",
+      "y": 2003.695890410959,
+      "t": "La UE incluye a Hamás en su conjunto en su lista terrorista",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Consejo de la Unión Europea adoptó la Posición Común 2003/651/PESC, ampliando la designación anterior para incluir a Hamás como organización en su conjunto. La medida no se aplica por identidad religiosa o nacional.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2003-09-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/19/hamas-and-palestinian-islamic-jihad-council-establishes-dedicated-sanctions-framework-and-lists-six-individuals/"
+        },
+        "relatedTelarana": [
+          "f76-hamas",
+          "f76-consejo-ue"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-hamas-sanciones-2024",
+      "y": 2024.049180327869,
+      "t": "Marco europeo específico de sanciones contra apoyos a Hamás y Yihad Islámica Palestina",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Consejo estableció un marco de medidas restrictivas contra quienes apoyen, faciliten o posibiliten acciones violentas de ambas organizaciones. La inclusión de individuos exige decisiones específicas.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2024-01-19",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/19/hamas-and-palestinian-islamic-jihad-council-establishes-dedicated-sanctions-framework-and-lists-six-individuals/"
+        },
+        "relatedTelarana": [
+          "f76-consejo-ue",
+          "f76-hamas"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-onu-suwayda-2025",
+      "y": 2025.5397260273974,
+      "t": "Informe ante el Consejo de Seguridad sobre la violencia en Suwayda",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El secretario general adjunto Khaled Khiari informó sobre la escalada de violencia en el sur de Siria, instó a proteger a la población civil y a preservar la transición política inclusiva.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2025-07-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://dppa.un.org/en/node/101741"
+        },
+        "relatedTelarana": [
+          "f76-onu",
+          "f76-violencia-suwayda-2025",
+          "f76-suwayda",
+          "f76-siria"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-mamdani-2026",
+      "y": 2026,
+      "t": "Zohran Mamdani asume la alcaldía de Nueva York",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La web oficial de la ciudad documenta la toma de posesión de Zohran Mamdani como 112.º alcalde de Nueva York el 1 de enero de 2026, tras haber sido miembro de la Asamblea estatal.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2026-01-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.nyc.gov/mayors-office"
+        },
+        "relatedTelarana": [
+          "f76-mamdani",
+          "f76-nueva-york",
+          "f76-alcaldia-nyc"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-reina-investigacion-2026",
+      "y": 2026.1260273972603,
+      "t": "El Reina Sofía anuncia investigación interna tras incidente con turistas israelíes",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "EFE informó el 16 de febrero de 2026 de la investigación anunciada por el museo tras un incidente con tres visitantes que portaban símbolos israelíes o judíos. La investigación posterior fue archivada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-02-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://efe.com/cultura/2026-02-16/museo-reina-sofia-turistas-israel/"
+        },
+        "relatedTelarana": [
+          "f76-reina-sofia",
+          "f76-incidente-reina-2026"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-reina-archivo-2026",
+      "y": 2026.164383561644,
+      "t": "Conclusión de la información previa interna del Reina Sofía",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Según la respuesta gubernamental recogida por Europa Press, el procedimiento interno concluyó el 2 de marzo de 2026 sin indicios de infracción disciplinaria. No equivale a una sentencia sobre el incidente.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-03-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.europapress.es/cultura/noticia-reina-sofia-archiva-investigacion-expulsion-mujeres-banderas-israelies-no-hallar-infraccion-20260425114449.html"
+        },
+        "relatedTelarana": [
+          "f76-reina-sofia",
+          "f76-archivo-reina-2026",
+          "f76-incidente-reina-2026"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-iftar-nyc-2026",
+      "y": 2026.1917808219177,
+      "t": "Discurso del alcalde de Nueva York en un iftar para empleados municipales",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La Alcaldía publicó el 12 de marzo de 2026 la transcripción del discurso de Mamdani en una celebración del fin del ayuno diario de Ramadán para empleados de la ciudad. No prueba imposición religiosa.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2026-03-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.nyc.gov/mayors-office/news/2026/03/transcript--mayor-mamdani-delivers-remarks-at-iftar-for-city-wor"
+        },
+        "relatedTelarana": [
+          "f76-mamdani",
+          "f76-alcaldia-nyc",
+          "f76-nueva-york"
         ],
         "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
       }
