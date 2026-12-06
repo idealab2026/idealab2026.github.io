@@ -125,6 +125,10 @@ for(const [id,item] of Object.entries(media)){
  const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
   item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const boeManosLimpias=credit.origin==="https://www.boe.es"&&
+  credit.pathname==="/boe/dias/1995/05/10/pdfs/B08984-08990.pdf"&&page==="4"&&
+  item.image==="./entity-media/boe-manos-limpias-1995-p4.webp"&&
+  item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const ceutaDelegation=credit.origin==="https://www.boe.es"&&
   credit.pathname==="/buscar/pdf/2026/BOE-A-2026-18149-consolidado.pdf"&&page==="5"&&
   item.image==="./entity-media/boe-a-2026-18149-delegacion-p5.webp"&&
@@ -507,7 +511,7 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
