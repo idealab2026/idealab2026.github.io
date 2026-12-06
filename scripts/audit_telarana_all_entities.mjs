@@ -522,6 +522,9 @@ for(const [id,item] of Object.entries(media)){
    (credit.pathname==="/consejodeministros/referencias/documents/2008/refc20080606.pdf"&&page==="37"&&
     item.image==="./entity-media/moncloa-extradicion-alkassar-2008-p37.webp"));
  const moncloaPress=credit.origin==="https://www.lamoncloa.gob.es"&&item.license==="Reutilización con atribución"&&(
+  (credit.pathname==="/consejodeministros/resumenes/Paginas/2026/250826-rueda-prensa-ministros.aspx"&&
+   item.image==="./entity-media/moncloa-ceuta-marlaska-250826.webp"&&
+   item.author==="Pool Moncloa / Fernando Calvo · Origen de los datos: sitio web de lamoncloa.gob.es")||
   (credit.pathname==="/consejodeministros/resumenes/Paginas/2022/100522-rp-cministros.aspx"&&
    item.image==="./entity-media/moncloa-comparecencia-ccn-2022.webp"&&
    item.author==="Pool Moncloa / Borja Puig de la Bellacasa · Origen de los datos: sitio web de lamoncloa.gob.es")||
@@ -560,6 +563,10 @@ for(const [id,item] of Object.entries(media)){
  const aiAntiquityByline=id==="f52-iban-martin"&&credit.origin==="https://ai-antiquity.org"&&
   credit.pathname==="/index.php/ai/article/view/14"&&item.image==="./entity-media/ai-antiquity-iban-martin.webp"&&
   item.author==="Iban Martín Prado"&&item.license==="CC BY-NC 4.0";
+ const phoenixAgent=id==="sf1821-kenneth-williams"&&credit.origin==="https://oig.justice.gov"&&
+  credit.pathname==="/sites/default/files/archive/special/0506/chapter3.htm"&&
+  item.image==="./entity-media/doj-oig-kenneth-williams.webp"&&item.license==="Public domain"&&
+  item.author==="Office of the Inspector General · U.S. Department of Justice";
  const shamirErratum=credit.origin==="https://paperity.org"&&
   credit.pathname==="/p/124174893/erratum-to-a-burial-textile-from-the-first-century-ce-in-jerusalem-compared-to-roman"&&
   item.image==="./entity-media/shamir-2015-fe-erratas-corpus.webp"&&
@@ -573,7 +580,7 @@ for(const [id,item] of Object.entries(media)){
  const dgseDecree=credit.origin==="https://www.legifrance.gouv.fr"&&credit.pathname==="/jorf/id/JORFTEXT000000517072"&&
   item.image==="./entity-media/dila-dgse-decreto-1982.webp"&&item.license==="Licence Ouverte 2.0"&&
   item.author==="Direction de l’information légale et administrative (DILA)";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización (?:no comercial )?con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
