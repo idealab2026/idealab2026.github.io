@@ -237,7 +237,14 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/cambridge-brock-tiber-figura-1.webp"&&item.author==="Andrea L. Brock";
  const karapanagiotis=credit.origin==="https://www.mdpi.com"&&credit.pathname==="/2673-7248/5/1/8"&&
   item.image==="./entity-media/textiles-karapanagiotis-5010008.webp"&&item.author==="Ioannis Karapanagiotis";
- const article=galileeStudy||((plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const hatnubPaper=credit.origin==="https://egittolizzando.altervista.org"&&
+  credit.pathname==="/wp-content/uploads/2020/05/The-ramp-at-Hatnub-quarry-no-solution-for-pyramids.pdf"&&
+  page==="1"&&item.image==="./entity-media/palarch-brichieri-hatnub-2019-portada.webp"&&
+  item.author==="Stephen Brichieri-Colombi"&&item.license==="Reutilización con atribución";
+ const corkeWebster=credit.origin==="https://kclpure.kcl.ac.uk"&&
+  credit.pathname==="/ws/portalfiles/portal/198570192/BY_WHOM_WERE_CORKE_WEBSTER_Publishedonline10January2023_GOLD_VoR_CC_BY_.pdf"&&
+  page==="2"&&item.image==="./entity-media/oup-corke-webster-gtac041.webp"&&item.author==="James Corke-Webster";
+ const article=galileeStudy||hatnubPaper||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -304,7 +311,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/content/pkg/PPP-2000-book3/pdf/PPP-2000-book3-doc-pg2838.pdf"&&page==="1"&&
   item.image==="./entity-media/govinfo-clinton-israel-forum-2001.webp"&&
   item.author==="Oficina del Registro Federal / National Archives";
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const blaschkeReport=credit.origin==="https://prologue.blogs.archives.gov"&&
+  credit.pathname==="/hitlers-teeth-upper-jaw/"&&item.image==="./entity-media/nara-rg319-blaschke-1946.webp"&&
+  item.author==="Ejército de los Estados Unidos · National Archives, RG 319";
+ const federal=(blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -387,7 +397,11 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ const moncloaYak=credit.origin==="https://www.lamoncloa.gob.es"&&
+  credit.pathname==="/consejodeministros/referencias/documents/2007/refc20070525.pdf"&&
+  page==="22"&&item.image==="./entity-media/moncloa-yak42-2007-p22.webp"&&
+  item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"&&item.license==="Reutilización con atribución";
+ assert(commons||moncloaYak||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
