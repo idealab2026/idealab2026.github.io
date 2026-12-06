@@ -516,7 +516,8 @@ function make(options){
    let alpha=focus&&mode==="focus"?(linked?.94:.022):theme!=="todos"?(same?.75:(group(aNode)===theme||group(bNode)===theme)?.25:.022):.23;
    const depthFade=clip(.70-(a.depth+b.depth)/(ORB_RADIUS*5),.22,1);
    alpha*=depthFade;if(selected||hot)alpha=1;
-   const ink=selected?"#ffffff":hot?"#ffd48f":linked?"#f2c48b":same?topics.find(t=>t[0]===theme)[2]:e.confidence==="hipotesis"?"#e6a37f":"#9ac3dc";
+   // El nivel de evidencia conserva su color incluso en foco, selección y hover.
+   const ink=e.confidence==="documentado"?"#f2c48b":e.confidence==="indicio"?"#f59a48":"#bd96f4";
    // Arco suave cercano a la superficie de la esfera: apariencia neuronal.
    const p1=pos.get(e.a),p2=pos.get(e.b),joint=unit({
     x:p1.x+p2.x,y:p1.y+p2.y,z:p1.z+p2.z});
@@ -535,7 +536,9 @@ function make(options){
    ctx.lineWidth=selected?3.8:hot?3:linked?2.6:same?2:1.3;
    ctx.strokeStyle=color(ink,alpha);ctx.shadowColor=ink;
    ctx.shadowBlur=selected||hot||linked?9:0;
-   if(e.confidence==="hipotesis")ctx.setLineDash([3,7]);
+   if(e.confidence==="indicio")ctx.setLineDash([2,5]);
+   else if(e.confidence!=="documentado")ctx.setLineDash([8,7]);
+   else ctx.setLineDash([]);
    ctx.stroke();ctx.shadowBlur=0;ctx.setLineDash([]);
    if(alpha>.11)edgeHits.push({id:e.id,a,b,c,alpha});
   });
