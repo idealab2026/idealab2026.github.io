@@ -85,6 +85,7 @@ const crossrefWorks=new Map([
  ["./entity-media/crossref-guttmann-club-berna-2025.webp","10.1093/ehr/ceaf096"],
  ["./entity-media/crossref-heller-adler-1981.webp","10.1080/00085030.1981.10756882"],
  ["./entity-media/crossref-israel-law-review-refugiados-1948.webp","10.1017/s0021223717000280"],
+ ["./entity-media/crossref-jamaluddine-gaza-2025.webp","10.1016/s0140-6736(24)02678-3"],
  ["./entity-media/crossref-jumper-shroud-optics-1980.webp","10.1364/ao.19.001909"],
  ["./entity-media/crossref-lopez-morell-parejo.webp","10.55509/ayer/1099"],
  ["./entity-media/crossref-massimo-vallerani-2009.webp","10.3280/hm2009-002002"],
@@ -105,7 +106,9 @@ const federalRecordSources=new Map([
 const factualReferenceSources=new Map([
  ["./entity-media/bibliografia-max-frei-1982.webp",["https://shroud.com/pdfs/ssi03part3.pdf","Datos bibliográficos de Shroud Spectrum International"]],
  ["./entity-media/ginebra-lucum-comunicado-20211213.webp",["https://justice.ge.ch/justice/media/2021-12/pj-mp-communique-avoirs-detenus-ancien-roi-Espagne-2021-12-13.pdf#page=1","Datos del Ministerio Público de Ginebra"]],
- ["./entity-media/inist-bryant-1148555.webp",["https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1148555","Datos bibliográficos de Inist-CNRS"]]
+ ["./entity-media/inist-bryant-1148555.webp",["https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1148555","Datos bibliográficos de Inist-CNRS"]],
+ ["./entity-media/palquest-carta-nacional-palestina-1964.webp",["https://www.palquest.org/en/historictext/9613/palestine-national-qawmi-charter","Datos de PalQuest · Institute for Palestine Studies"]],
+ ["./entity-media/pcpsr-cristianos-encuesta-2020.webp",["https://www.pcpsr.org/en/node/806","Datos de Palestinian Center for Policy and Survey Research"]]
 ]);
 const pewPages=new Map([
  ["9","pew-judios-estados-unidos-2020-p9"], ["71","pew-practicas-judias-2020-p71"],
