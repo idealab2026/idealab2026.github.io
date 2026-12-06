@@ -336,7 +336,14 @@ for(const [id,item] of Object.entries(media)){
  const chevalier=credit.origin==="https://archive.org"&&chevalierPage&&
   item.image===`./entity-media/archivo-chevalier-${chevalierPage==="n76"?"memorandum":"clemente"}-${chevalierPage}.webp`&&
   item.author?.endsWith("edición de Ulysse Chevalier")&&item.provider.includes("Internet Archive");
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const berghoeffer=credit.origin==="https://ubdocs.aau.at"&&credit.pathname==="/open/voll/altbestand/AC06384322.pdf"&&
+  item.author==="Christian Wilhelm Berghoeffer"&&(
+   (page==="241"&&/^\.\/entity-media\/archivo-berghoeffer-(jeannette|isabella|babette|julie|henriette)-p241\.webp$/.test(item.image))||
+   (page==="207"&&item.image==="./entity-media/archivo-berghoeffer-contrato-1810-p207.webp"));
+ const salemJuryWarrant=credit.origin==="https://digitalarchives.sec.state.ma.us"&&
+  credit.pathname==="/uncategorised/SO_b5e39fab-01f1-4921-89ec-cfb5daf5b079/"&&
+  item.image==="./entity-media/archivo-massachusetts-salem-oat-1692.webp";
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const ukCourt=credit.origin==="https://www.judiciary.uk"&&
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
