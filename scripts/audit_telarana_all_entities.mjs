@@ -126,6 +126,10 @@ for(const [id,item] of Object.entries(media)){
   item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
   /^Recorte de la edición del [0-9]{2}\/[0-9]{2}\/[0-9]{4} · (Asiento|Encabezado del asiento) [0-9]+$/.test(item.caption||"");
+ const bormeLiquidator=credit.origin==="https://www.boe.es"&&
+  credit.pathname==="/borme/dias/2010/01/25/pdfs/BORME-C-2010-1382.pdf"&&page==="1"&&
+  item.image==="./entity-media/borme-c-2010-1382-p1.webp"&&item.license==="Reutilización con atribución"&&
+  item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const rijks=credit.origin==="https://id.rijksmuseum.nl"&&/^\/[0-9]+$/.test(credit.pathname)&&
   item.image.startsWith("./entity-media/rijksmuseum-")&&item.license==="Public domain";
  const articleId=credit.searchParams.get("id")||"";
@@ -199,7 +203,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/sites/default/files/research/online-documents/presidential-appointment-books/1956/april-1956.pdf"&&
   credit.hash==="#page=28"&&item.image==="./entity-media/archivo-eisenhower-artajo-1956-p28.webp"&&
   item.author==="Oficina del presidente de Estados Unidos / Eisenhower Presidential Library";
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive)&&
+ const rossiniOpinion=credit.origin==="https://www.govinfo.gov"&&
+  credit.pathname==="/content/pkg/USCOURTS-dcd-1_08-mj-00692/pdf/USCOURTS-dcd-1_08-mj-00692-0.pdf"&&page==="1"&&
+  item.image==="./entity-media/govinfo-rossini-08-692-p1.webp"&&item.author==="U.S. District Court for the District of Columbia";
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -251,7 +258,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
   item.license==="OGL 3"&&item.author==="Courts and Tribunals Judiciary / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||bormeLiquidator||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
