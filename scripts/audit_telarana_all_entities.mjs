@@ -299,7 +299,11 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/uno/index.php/Studia_Historica/es/article/download/shhmo201941271101/21520/74321"&&page==="12"&&
   item.image==="./entity-media/usal-perez-alvarez-villamizar-p82.webp"&&item.license==="CC BY-NC-SA 4.0"&&
   item.author==="María José Pérez Álvarez";
- const article=villamizarNote||galileeStudy||hatnubPaper||wadiQuarry||textileTable||textileSeam||koenigHeading||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const gobekliBurials=credit.origin==="https://journals.plos.org"&&credit.pathname==="/plosone/article/file"&&
+  articleId==="10.1371/journal.pone.0358979"&&credit.searchParams.get("type")==="printable"&&page==="1"&&
+  item.image==="./entity-media/plosone-gresky-clare-2026-autoria.webp"&&item.license==="CC BY 4.0"&&
+  item.author==="Julia Gresky y Lee Clare";
+ const article=gobekliBurials||villamizarNote||galileeStudy||hatnubPaper||wadiQuarry||textileTable||textileSeam||koenigHeading||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
