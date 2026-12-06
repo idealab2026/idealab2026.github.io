@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "scope": "Registro interno de 75 entradas, 72 fuentes distintas y tres duplicaciones de referencias. Cinco aportaciones manuales F70–F74 (Eric Frattini) tienen transcripciones completas en Google Docs con marcas temporales, leídas de vuelta, pero sin cotejo audiovisual. La web no publica esta tabla ni el texto completo de los documentos.",
-  "total": 75,
+  "total": 76,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 69,
+    "inReview": 70,
     "notStarted": 3,
-    "pending": 72,
+    "pending": 73,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 72
+    "uniqueSources": 73
   },
   "reviewed": [
     {
@@ -10756,15 +10756,89 @@
       ],
       "lastUpdated": "2026-12-05",
       "qualityNotes": "1.362/1.362 segmentos del TXT de YouTube reabierto en Drive. Minutajes automáticos y turnos pendientes de cotejo en audio. Las menciones y las hipótesis no acreditan relaciones sustantivas."
+    },
+    {
+      "order": 76,
+      "videoId": "7fRs9ufDbE8",
+      "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+      "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-76-mario-opazo.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Mario Opazo"
+      ],
+      "sourceNodesDocumented": 26,
+      "sourceRelationsDocumented": 31,
+      "documentaryChecks": 8,
+      "sourceTimelineVerifiedEventsCommitted": 3,
+      "timelineEventIds": [
+        "study-f76-concilio-toledo-589",
+        "study-f76-abu-bakr-632",
+        "study-f76-conquista-711"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-f01-ceuta-resolucion-pe-2021"
+      ],
+      "lastUpdated": "2026-12-06",
+      "qualityNotes": "Lectura desde Drive 147/802 fragmentos, hasta 18:49 exclusivo; RTF convertido a texto con inicios de subtítulos. Sin audio. No inferir vínculos de amenaza o culpabilidad por religión. Resto indexado, no certificado.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "09f7b87396b497c55cac1237d551422fbc2b2da8f58219e3d0851dc92916e2bc",
+        "unit": "caption_segments",
+        "totalUnits": 802,
+        "readbackVerified": true,
+        "lastRead": "2026-12-06",
+        "batches": [
+          {
+            "start": 0,
+            "end": 147,
+            "sha256": "54553abf13d779d994eb7a6210185c78cfdf7dde84fd4676fe16c5c165947136",
+            "readAt": "2026-12-06",
+            "startSec": 0,
+            "endSec": 1129,
+            "method": "Lectura directa secuencial de los fragmentos minutados del documento nativo de Drive y contraste independiente",
+            "findings": "Introducción y tesis de incompatibilidad; citas pendientes de Erdoğan y Golda Meir; apostasía, integración y datos FRA; presentación, anuncio TheNomba; Recaredo, San Isidoro, Ceuta, Mahoma y Abu Bakr, conquista de 711, leyenda de Florinda y periodo de Al-Ándalus. Separar tesis religiosas, testimonios, analogías e historia documentada."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "09f7b87396b497c55cac1237d551422fbc2b2da8f58219e3d0851dc92916e2bc",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 802,
+        "reviewedRanges": [
+          [
+            0,
+            147
+          ]
+        ],
+        "reviewedSegments": 147,
+        "textCoverage": 18.33,
+        "lastReviewed": "2026-12-06",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 147,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Citas primarias, fuentes de demografía y religiones; resto de entrevista desde 18:49 y cotejo audio."
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 555,
+    "committedVerifiedEvents": 558,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 422,
+    "fromSourceInReview": 425,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11430,6 +11504,16 @@
       "74": [
         "study-f74-investigacion-odontologica-hitler-2018"
       ],
+      "75": [
+        "study-f75-banco-popular-resolucion-2017",
+        "study-f75-reserva-federal-blackrock-2020",
+        "study-f75-acuerdo-iran-arabia-saudita-2023"
+      ],
+      "76": [
+        "study-f76-concilio-toledo-589",
+        "study-f76-abu-bakr-632",
+        "study-f76-conquista-711"
+      ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",
         "study-vf150-munich-1972",
@@ -11438,11 +11522,6 @@
         "study-vf150-mashal-1997",
         "study-vf150-yassin-2004",
         "study-vf150-rantisi-2004"
-      ],
-      "75": [
-        "study-f75-banco-popular-resolucion-2017",
-        "study-f75-reserva-federal-blackrock-2020",
-        "study-f75-acuerdo-iran-arabia-saudita-2023"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",
@@ -11484,7 +11563,7 @@
     "unidentifiedSourceLabel": "Inventariada ayer en NotebookLM · título y enlace pendientes de sincronizar con la web",
     "sort": "source_order",
     "originalCatalogTotal": 33,
-    "addedSourceCount": 2,
+    "addedSourceCount": 3,
     "reviewCompletenessRule": "El check verde requiere revisión integral del texto y verificación documental; la sola inserción del enlace no significa revisión.",
     "sourceScope": "internal_only_not_public_site",
     "expandedNotebookEntryTotal": 67
@@ -11558,8 +11637,8 @@
     "exclusionNote": "Otros 18 cuadernos Cultura (279 entradas) no se incorporan automáticamente a La Telaraña; son en su mayoría libros y materiales de proyectos distintos.",
     "duplicateRecords": 3,
     "uniqueNotebookSources": 64,
-    "extraVideos": 8,
-    "uniqueTotalIncludingExtras": 72,
+    "extraVideos": 9,
+    "uniqueTotalIncludingExtras": 73,
     "allTitlesRecovered": true,
     "entriesWithoutOriginalURL": 3,
     "metadataSource": "TSV de NotebookLM adjuntado por el usuario el 09/11/2026, validado 67/67",
@@ -11570,8 +11649,8 @@
       "KxrKZU9T_6I",
       "82W2taMMsTo"
     ],
-    "manualTranscriptionDocsCreated": 5,
-    "manualTranscriptionDocsReceived": 5
+    "manualTranscriptionDocsCreated": 6,
+    "manualTranscriptionDocsReceived": 6
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
@@ -30538,6 +30617,107 @@
               "readAt": "2026-12-05",
               "method": "Lectura directa secuencial de los subtítulos originales del TXT verificado en Drive institucional",
               "findings": "Ben-Gvir, Pete Hegseth, religión institucional, Nietzsche y libre albedrío. Rectificación del invitado sobre su previsión de invasión, tesis de reparto pactado, Maidán/Donbás, Victoria Nuland, Putin, Nixon/Kissinger/Mao/Brézhnev, OTAN, Estonia y Alaska, previsiones de guerra y Ártico. Contrastar la cronología de 2014/2022 con documentos internacionales; distinguir interpretaciones y predicciones. Despedida, regalo y frase elegida en una conversación previa."
+            }
+          ]
+        }
+      },
+      {
+        "order": 76,
+        "notebook": null,
+        "title": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "originalUrl": "https://youtu.be/7fRs9ufDbE8",
+        "videoId": "7fRs9ufDbE8",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 6135,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-06",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 99383,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 802,
+          "manualChapters": 29,
+          "timecodedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 802,
+          "timecodedTranscriptSha256": "09f7b87396b497c55cac1237d551422fbc2b2da8f58219e3d0851dc92916e2bc",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 99383,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 18,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "indice_editorial_heuristico_no_cobertura_semantica",
+          "audioVerified": false,
+          "signals": {
+            "entities": 26,
+            "relations": 31,
+            "biographies": 0,
+            "statements": 18,
+            "independentChecks": 8,
+            "verifiedTimelineEvents": 3,
+            "captionSegments": 802,
+            "expectedEntities": 20,
+            "expectedStatements": 42
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "09f7b87396b497c55cac1237d551422fbc2b2da8f58219e3d0851dc92916e2bc",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 802,
+            "reviewedRanges": [
+              [
+                0,
+                147
+              ]
+            ],
+            "reviewedSegments": 147,
+            "textCoverage": 18.33,
+            "lastReviewed": "2026-12-06",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 147,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Citas primarias, fuentes de demografía y religiones; resto de entrevista desde 18:49 y cotejo audio."
+          },
+          "nextAction": "Continuar desde segmento 147 (18:49). Conquista de América, convivencia en Al-Ándalus, sefardíes y Cid. Reutilizar hitos F04, F41, F43, F57 y F01 cuando proceda."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "09f7b87396b497c55cac1237d551422fbc2b2da8f58219e3d0851dc92916e2bc",
+          "unit": "caption_segments",
+          "totalUnits": 802,
+          "readbackVerified": true,
+          "lastRead": "2026-12-06",
+          "batches": [
+            {
+              "start": 0,
+              "end": 147,
+              "sha256": "54553abf13d779d994eb7a6210185c78cfdf7dde84fd4676fe16c5c165947136",
+              "readAt": "2026-12-06",
+              "startSec": 0,
+              "endSec": 1129,
+              "method": "Lectura directa secuencial de los fragmentos minutados del documento nativo de Drive y contraste independiente",
+              "findings": "Introducción y tesis de incompatibilidad; citas pendientes de Erdoğan y Golda Meir; apostasía, integración y datos FRA; presentación, anuncio TheNomba; Recaredo, San Isidoro, Ceuta, Mahoma y Abu Bakr, conquista de 711, leyenda de Florinda y periodo de Al-Ándalus. Separar tesis religiosas, testimonios, analogías e historia documentada."
             }
           ]
         }

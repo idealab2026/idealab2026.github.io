@@ -14,7 +14,7 @@ assert.equal(selected.origin, 'central_verified');
 assert.deepEqual(JSON.parse(exportCatalog(selected.source)), JSON.parse(bytes));
 assert.equal((await choose(source, async () => { throw new Error('offline'); })).origin, 'producer_fallback');
 assert.equal((await choose(source, async url => url.endsWith('manifest.json') ? manifest : bytes + ' ')).origin, 'producer_fallback');
-const changed = bytes.replace('"order": 1,', '"order": 75,');
+const changed = bytes.replace('"order": 1,', '"order": 76,');
 const changedHash = createHash('sha256').update(changed).digest('hex');
 const changedManifest = JSON.stringify({ schema: 'idealab.dataset.snapshot.v1', dataset_id: 'telarana.sources.public', sha256: changedHash, snapshot: `snapshots/${changedHash}.json` });
 assert.equal((await choose(source, async url => url.endsWith('manifest.json') ? changedManifest : changed)).origin, 'producer_fallback');

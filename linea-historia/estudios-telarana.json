@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -16753,6 +16753,90 @@
           "f75-episodio"
         ],
         "methodologicalLimits": "El comunicado acredita el acuerdo diplomático. La comparación del invitado con sucesos posteriores es una interpretación geopolítica."
+      }
+    },
+    {
+      "id": "study-f76-concilio-toledo-589",
+      "y": 589,
+      "t": "III Concilio de Toledo y conversión oficial del reino visigodo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El III Concilio de Toledo marca el abandono oficial del arrianismo; no fija por sí solo el nacimiento de España como Estado moderno.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "589",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1194512.html"
+        },
+        "relatedTelarana": [
+          "f76-concilio-toledo-589"
+        ],
+        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
+      }
+    },
+    {
+      "id": "study-f76-abu-bakr-632",
+      "y": 632,
+      "t": "Abu Bakr sucede a Mahoma e inicia el califato",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Tras la muerte de Mahoma, Abu Bakr asume la dirección política y administrativa de la comunidad.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "632",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.britannica.com/biography/Abu-Bakr"
+        },
+        "relatedTelarana": [
+          "f76-abu-bakr"
+        ],
+        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
+      }
+    },
+    {
+      "id": "study-f76-conquista-711",
+      "y": 711,
+      "t": "Inicio de la conquista musulmana de la península ibérica",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Ministerio de Cultura sitúa el desembarco de Tariq y la derrota de Rodrigo en 711.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "711",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1011531.html"
+        },
+        "relatedTelarana": [
+          "f76-conquista-711"
+        ],
+        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
       }
     }
   ]
