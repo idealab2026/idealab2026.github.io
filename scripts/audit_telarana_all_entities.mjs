@@ -96,7 +96,11 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/en/view/bsb00003409"&&munichFolio&&
   item.image===`./entity-media/bsb-cod-hebr-95-${munichFolio}.webp`&&item.license==="PDM 1.0"&&
   item.author==="Salomón ben Sansón · Bayerische Staatsbibliothek, München";
- const alexandrinusFolio={"/library/verified-alexandrinus-luke-2":"45r","/library/verified-alexandrinus-mark-6":"33r"}[credit.pathname];
+ const alexandrinusFolio={
+  "/library/verified-alexandrinus-luke-2":"45r",
+  "/library/verified-alexandrinus-mark-6":"33r",
+  "/library/verified-alexandrinus-john-18":"79v"
+ }[credit.pathname];
  const alexandrinusFacsimile=credit.origin==="https://theosislibrary.com"&&alexandrinusFolio&&
   item.image===`./entity-media/alexandrinus-kenyon-1909-${alexandrinusFolio}.webp`&&item.license==="Public domain"&&
   item.author==="British Museum · edición facsimilar de Frederic G. Kenyon (1909) · Getty Research Institute";
