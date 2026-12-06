@@ -88,6 +88,10 @@ for(const [id,item] of Object.entries(media)){
  const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
   item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const boeHerrero=credit.origin==="https://www.boe.es"&&
+  credit.pathname==="/boe/dias/1994/10/06/pdfs/B16596-16672.pdf"&&page==="1"&&
+  item.image==="./entity-media/boe-herrero-antena-3-1994-p1.webp"&&
+  item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const senateRecord=credit.pathname.match(/^\/legis([0-9]+)\/publicaciones\/pdf\/senado\/ds\/DS_C_\1_([0-9]+)\.PDF$/);
  const senate=credit.origin==="https://www.senado.es"&&senateRecord&&page&&
   item.image===`./entity-media/senado-ds-c-${senateRecord[1]}-${senateRecord[2]}-p${page}.webp`&&
@@ -170,7 +174,9 @@ for(const [id,item] of Object.entries(media)){
  const cadizSeaLevel=credit.origin==="https://rodin.uca.es"&&
   credit.pathname==="/xmlui/bitstream/handle/10498/33771/OA_2024_0740.pdf"&&["1","9"].includes(page)&&
   item.image===`./entity-media/estudio-caporizzo-cadiz-2024-p${page}.webp`;
- const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction||barcaccia||cadizSeaLevel)&&
+ const kenDark=credit.origin==="https://doi.org"&&credit.pathname==="/10.1017/S0022046920002559"&&
+  item.image==="./entity-media/cambridge-ken-dark-stones-2021.webp"&&item.author==="Ken Dark";
+ const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -219,7 +225,11 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/doj-usaid-apprio-2025.webp";
  const dojUsaid=credit.origin==="https://www.justice.gov"&&(dojUsaidReport||dojApprioAgreement)&&
   item.author==="U.S. Department of Justice · Criminal Division";
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion||dojUsaid)&&
+ const fedTriffin=credit.origin==="https://fraser.stlouisfed.org"&&
+  credit.pathname==="/files/docs/historical/nara/bog_minutes/19591110_Minutes.pdf"&&page==="3"&&
+  item.image==="./entity-media/fed-archivo-triffin-1959.webp"&&
+  item.author==="Junta de Gobernadores de la Reserva Federal / National Archives";
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -275,7 +285,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeHerrero||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
