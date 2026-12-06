@@ -192,6 +192,9 @@ for(const [id,item] of Object.entries(media)){
   item.author==="Filippo Biondi y Corrado Malanga"&&item.caption?.includes("retractó en 2026");
  const nature=credit.origin==="https://www.nature.com"&&/^\/articles\/s[0-9-]+[a-z0-9]\/figures\/[0-9]+$/.test(credit.pathname)&&
   /^\.\/entity-media\/(scientific-reports|nature)-/.test(item.image);
+ const natureSindoneHeading=credit.origin==="https://www.nature.com"&&credit.pathname==="/articles/s40494-026-02530-7.pdf"&&
+  page==="1"&&item.image==="./entity-media/nature-sindone-2026-autoria.webp"&&
+  item.author==="Rachel Freer-Waters y A. J. Timothy Jull"&&item.license==="CC BY 4.0";
  const springerFigure=credit.pathname.match(/^\/article\/10\.1007\/(s[0-9-]+)\/figures\/([1-9][0-9]*)$/);
  const springer=credit.origin==="https://link.springer.com"&&springerFigure&&
   item.image===`./entity-media/springer-${springerFigure[1]}-f${springerFigure[2]}.webp`;
@@ -233,7 +236,7 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/cambridge-brock-tiber-figura-1.webp"&&item.author==="Andrea L. Brock";
  const karapanagiotis=credit.origin==="https://www.mdpi.com"&&credit.pathname==="/2673-7248/5/1/8"&&
   item.image==="./entity-media/textiles-karapanagiotis-5010008.webp"&&item.author==="Ioannis Karapanagiotis";
- const article=galileeStudy||((plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const article=galileeStudy||((plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
