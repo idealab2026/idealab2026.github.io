@@ -413,6 +413,7 @@ jobs:
           cp la-telarana/photo-catalog.js dist/la-telarana/photo-catalog.js
           mkdir -p dist/la-telarana/entity-media
           cp la-telarana/entity-media/*.webp dist/la-telarana/entity-media/
+          cp la-telarana/entity-media/deepseek-logotipo-licencia.txt dist/la-telarana/entity-media/
           cp la-telarana/personas-fuentes-18-21.js dist/la-telarana/personas-fuentes-18-21.js
           cp la-telarana/personas-fuentes-09-10.js dist/la-telarana/personas-fuentes-09-10.js
           cp la-telarana/personas-fuentes-11-12.js dist/la-telarana/personas-fuentes-11-12.js
