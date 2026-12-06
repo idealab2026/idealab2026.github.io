@@ -77,11 +77,15 @@ const spanishCourtExcerptSources=new Map([
 const crossrefWorks=new Map([
  ["./entity-media/crossref-biorxiv-shroud-prepublicacion-2026.webp","10.64898/2026.03.19.712852"],
  ["./entity-media/crossref-casabianca-2019.webp","10.1111/arcm.12467"],
+ ["./entity-media/crossref-dellapergola-poblacion-2024.webp","10.1007/978-3-032-15750-8_8"],
  ["./entity-media/crossref-di-lazzaro-2010.webp","10.2352/j.imagingsci.technol.2010.54.4.040302"],
  ["./entity-media/crossref-heller-adler-1981.webp","10.1080/00085030.1981.10756882"],
+ ["./entity-media/crossref-israel-law-review-refugiados-1948.webp","10.1017/s0021223717000280"],
+ ["./entity-media/crossref-lopez-morell-parejo.webp","10.55509/ayer/1099"],
  ["./entity-media/crossref-massimo-vallerani-2009.webp","10.3280/hm2009-002002"],
  ["./entity-media/crossref-mccrone-1990.webp","10.1021/ar00171a004"],
  ["./entity-media/crossref-nothaft-navidad-2012.webp","10.1017/s0009640712001941"],
+ ["./entity-media/crossref-paracas-cavernas-2022.webp","10.1016/j.jasrep.2021.103264"],
  ["./entity-media/crossref-raymond-rogers-2005.webp","10.1016/j.tca.2004.09.029"]
 ]);
 const pewPages=new Map([
@@ -127,8 +131,9 @@ for(const [id,item] of Object.entries(media)){
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
   /^Recorte de la edición del [0-9]{2}\/[0-9]{2}\/[0-9]{4}$/.test(item.caption||"");
  const consolidatedBoe=credit.pathname.match(/^\/buscar\/pdf\/([0-9]{4})\/(BOE-A-\1-[0-9]+)-consolidado\.pdf$/)?.[2];
+ const article24=consolidatedBoe==="BOE-A-1978-31229"&&credit.hash==="#page=7"&&item.image==="./entity-media/boe-constitucion-articulo-24.webp";
  const boeExtract=credit.origin==="https://www.boe.es"&&consolidatedBoe&&/^#page=[1-9][0-9]*$/.test(credit.hash)&&
-  item.image===`./entity-media/${consolidatedBoe.toLowerCase()}.webp`&&item.license==="Reutilización con atribución"&&
+  (item.image===`./entity-media/${consolidatedBoe.toLowerCase()}.webp`||article24)&&item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&item.caption?.startsWith("Recorte del texto consolidado · ");
  const page=credit.hash.match(/^#page=([1-9][0-9]*)$/)?.[1];
  const boePublication=credit.pathname.match(/^\/boe\/dias\/([0-9]{4})\/([0-9]{2})\/([0-9]{2})\/pdfs\/(BOE-[ATB]-\1-[0-9]+)\.pdf$/);
@@ -414,7 +419,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/archive/usao/nys/pressreleases/November08/alkassarmorenoverdictpr%20.pdf"&&page==="1"&&
   item.image==="./entity-media/doj-veredicto-al-kassar-2008.webp"&&
   item.author==="U.S. Department of Justice · U.S. Attorney for the Southern District of New York";
- const federal=(dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const stateBriefing=credit.origin==="https://2021-2025.state.gov"&&
+  credit.pathname==="/briefings/department-press-briefing-november-15-2022/"&&
+  item.image==="./entity-media/state-briefing-20221115.webp"&&item.author==="U.S. Department of State";
+ const federal=(dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum||stateBriefing)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -594,7 +602,11 @@ for(const [id,item] of Object.entries(media)){
  const dgseDecree=credit.origin==="https://www.legifrance.gouv.fr"&&credit.pathname==="/jorf/id/JORFTEXT000000517072"&&
   item.image==="./entity-media/dila-dgse-decreto-1982.webp"&&item.license==="Licence Ouverte 2.0"&&
   item.author==="Direction de l’information légale et administrative (DILA)";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ const readingSurvey=credit.origin==="https://transparencia.gob.es"&&
+  credit.pathname==="/masinformacion/informes-de-interes/cultura_y_ocio/Habitos_lectura_compra_libros_Espana_2025"&&
+  item.image==="./entity-media/transparencia-barometro-lectura-2025.webp"&&item.license==="Reutilización con atribución"&&
+  item.author==="Origen de los datos: Portal de la Transparencia de la Administración General del Estado";
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf||readingSurvey,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización (?:no comercial )?con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
