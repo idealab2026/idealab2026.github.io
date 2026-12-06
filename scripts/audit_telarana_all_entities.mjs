@@ -79,6 +79,7 @@ const crossrefWorks=new Map([
  ["./entity-media/crossref-casabianca-2019.webp","10.1111/arcm.12467"],
  ["./entity-media/crossref-dellapergola-poblacion-2024.webp","10.1007/978-3-032-15750-8_8"],
  ["./entity-media/crossref-di-lazzaro-2010.webp","10.2352/j.imagingsci.technol.2010.54.4.040302"],
+ ["./entity-media/crossref-fichter-obispos-2019.webp","10.1093/oso/9780190920289.001.0001"],
  ["./entity-media/crossref-heller-adler-1981.webp","10.1080/00085030.1981.10756882"],
  ["./entity-media/crossref-israel-law-review-refugiados-1948.webp","10.1017/s0021223717000280"],
  ["./entity-media/crossref-lopez-morell-parejo.webp","10.55509/ayer/1099"],
@@ -87,6 +88,12 @@ const crossrefWorks=new Map([
  ["./entity-media/crossref-nothaft-navidad-2012.webp","10.1017/s0009640712001941"],
  ["./entity-media/crossref-paracas-cavernas-2022.webp","10.1016/j.jasrep.2021.103264"],
  ["./entity-media/crossref-raymond-rogers-2005.webp","10.1016/j.tca.2004.09.029"]
+]);
+const federalRecordSources=new Map([
+ ["./entity-media/doj-carvajal-20250625.webp",["https://www.justice.gov/usao-sdny/pr/former-venezuelan-general-pleads-guilty-narco-terrorism-weapons-and-drug-trafficking","U.S. Department of Justice · U.S. Attorney for the Southern District of New York"]],
+ ["./entity-media/doj-oig-informe-contra-1997.webp",["https://oig.justice.gov/sites/default/files/archive/special/9712/epilogue.htm","Office of the Inspector General · U.S. Department of Justice"]],
+ ["./entity-media/govinfo-designacion-hizballah-1997.webp",["https://www.govinfo.gov/content/pkg/FR-1997-10-08/html/97-27030.htm","U.S. Department of State · Federal Register"]],
+ ["./entity-media/usaspending-credence-7200aa24n00001.webp",["https://api.usaspending.gov/api/v2/awards/CONT_AWD_7200AA24N00001_7200_47QRAD20DU108_4732/","USAspending · U.S. Department of the Treasury"]]
 ]);
 const pewPages=new Map([
  ["9","pew-judios-estados-unidos-2020-p9"], ["71","pew-practicas-judias-2020-p71"],
@@ -422,7 +429,9 @@ for(const [id,item] of Object.entries(media)){
  const stateBriefing=credit.origin==="https://2021-2025.state.gov"&&
   credit.pathname==="/briefings/department-press-briefing-november-15-2022/"&&
   item.image==="./entity-media/state-briefing-20221115.webp"&&item.author==="U.S. Department of State";
- const federal=(dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum||stateBriefing)&&
+ const federalReference=federalRecordSources.get(item.image);
+ const federalRecord=federalReference?.[0]===credit.href&&federalReference[1]===item.author;
+ const federal=(dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum||stateBriefing||federalRecord)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
