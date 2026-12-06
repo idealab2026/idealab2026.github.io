@@ -2190,7 +2190,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
-    "percent": 18,
+    "percent": 33,
     "percentInherited": false,
     "creator": "Aladetres",
     "participants": [
@@ -2201,17 +2201,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 20,
       "targetStatements": 42,
       "targetReferences": 14,
-      "textCoverage": 18.33,
+      "textCoverage": 33.29,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 18,
-      "recordedChecks": 8,
+      "recordedStatements": 34,
+      "recordedChecks": 21,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 147,
+        "reviewedSegments": 267,
         "totalSegments": 802,
         "complete": false
       }

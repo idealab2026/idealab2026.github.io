@@ -4740,7 +4740,8 @@
         "relatedTelarana": [
           "f57-episodio",
           "f57-decreto1492",
-          "f57-espana"
+          "f57-espana",
+          "f76-expulsion-1492"
         ],
         "methodologicalLimits": "La fecha corresponde a la firma del decreto, no al momento de salida de cada persona. El decreto y sus efectos afectaron de modo distinto a quienes partieron o se convirtieron."
       }
@@ -10552,7 +10553,8 @@
         "relatedTelarana": [
           "f04-expulsion-moriscos",
           "f04-felipe-iii",
-          "f04-lerma"
+          "f04-lerma",
+          "f76-expulsion-1609"
         ],
         "methodologicalLimits": "Contexto externo documentado. No confirma los diálogos reconstruidos, las motivaciones personales ni las interpretaciones del episodio; audio pendiente de cotejo."
       }
@@ -16837,6 +16839,186 @@
           "f76-conquista-711"
         ],
         "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
+      }
+    },
+    {
+      "id": "study-f76-jimena-matrimonio-1074",
+      "y": 1074.545205479452,
+      "t": "Matrimonio de Rodrigo Díaz de Vivar y Jimena Díaz",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La carta de arras de 19 de julio de 1074 acredita el matrimonio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1074-07-19",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687"
+        },
+        "relatedTelarana": [
+          "f76-cid",
+          "f76-jimena"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f76-cid-zaragoza-1082",
+      "y": 1082,
+      "t": "El Cid al servicio de Al-Mutamán de Zaragoza",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La campaña de Almenar de 1082 documenta el servicio de Rodrigo a Al-Mutamán y alianzas que atravesaban fronteras religiosas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1082",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico"
+        },
+        "relatedTelarana": [
+          "f76-cid",
+          "f76-almutaman",
+          "f76-taifa-zaragoza"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f76-jimena-valencia-1099",
+      "y": 1099,
+      "t": "Jimena Díaz asume el señorío de Valencia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "A la muerte del Cid en 1099, Jimena quedó como señora de Valencia y de los territorios controlados por Rodrigo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1099",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687"
+        },
+        "relatedTelarana": [
+          "f76-cid",
+          "f76-jimena",
+          "f76-valencia-medieval"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f76-evacuacion-valencia-1102",
+      "y": 1102,
+      "t": "Evacuación de Valencia por disposición de Alfonso VI",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "En mayo de 1102 se evacuó Valencia; terminó el señorío de Jimena.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1102",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687"
+        },
+        "relatedTelarana": [
+          "f76-jimena",
+          "f76-alfonso-vi",
+          "f76-valencia-medieval"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f76-abuelo-teresa-1485",
+      "y": 1485,
+      "t": "Condena inquisitorial de Juan Sánchez de Toledo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El abuelo converso de Santa Teresa fue condenado por la Inquisición de Toledo en 1485 acusado de judaizar.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1485",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm"
+        },
+        "relatedTelarana": [
+          "f76-juan-sanchez-toledo",
+          "f76-teresa-jesus",
+          "f76-inquisicion"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f76-tenochtitlan-1521",
+      "y": 1521,
+      "t": "Caída de México-Tenochtitlan y Tlatelolco",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La derrota mexica en 1521 marca el inicio del periodo virreinal. La alianza indígena con los españoles fue decisiva.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1521",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://inah.gob.mx/boletines/conmemoran-504-anos-de-la-resistencia-mexica-en-tlatelolco"
+        },
+        "relatedTelarana": [
+          "f76-tenochtitlan-1521",
+          "f76-cortes",
+          "f76-tlaxcala",
+          "f76-triple-alianza"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
       }
     }
   ]

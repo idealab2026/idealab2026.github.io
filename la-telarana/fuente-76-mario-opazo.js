@@ -33,6 +33,16 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "endSec": 1129,
           "method": "Lectura directa secuencial de los fragmentos minutados del documento nativo de Drive y contraste independiente",
           "findings": "Introducción y tesis de incompatibilidad; citas pendientes de Erdoğan y Golda Meir; apostasía, integración y datos FRA; presentación, anuncio TheNomba; Recaredo, San Isidoro, Ceuta, Mahoma y Abu Bakr, conquista de 711, leyenda de Florinda y periodo de Al-Ándalus. Separar tesis religiosas, testimonios, analogías e historia documentada."
+        },
+        {
+          "start": 147,
+          "end": 267,
+          "sha256": "4c63cabe3f6a71ab81e6b78cd2f5be576dfb3ef7dd352862e4b62103e4bda857",
+          "readAt": "2026-12-06",
+          "startSec": 1129,
+          "endSec": 2029,
+          "method": "Lectura directa secuencial de Drive y contraste independiente; SHA-256 de fragmentos unidos por LF sin salto final; hash integral y primer lote coinciden.",
+          "findings": "Capítulos 11–15: conquista, alianzas indígenas, Guadalupe como tradición, debate Castro/Sánchez-Albornoz, arabización, traducciones toledanas, sefardíes, Pedro I y Samuel ha-Leví, Santa Teresa, expulsiones diferenciadas, Cid y Jimena. Separar hechos de tesis; pendientes cifras, genealogías, Luján y audio."
         }
       ]
     },
@@ -45,18 +55,18 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "reviewedRanges": [
         [
           0,
-          147
+          267
         ]
       ],
-      "reviewedSegments": 147,
-      "textCoverage": 18.33,
+      "reviewedSegments": 267,
+      "textCoverage": 33.29,
       "lastReviewed": "2026-12-06",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 147,
+      "nextSegment": 267,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
-      "unresolved": "Citas primarias, fuentes de demografía y religiones; resto de entrevista desde 18:49 y cotejo audio."
+      "unresolved": "Citas primarias previas; cifras demográficas y arabismos, genealogías del Siglo de Oro, devoción de Luján, alcance de participación de Jimena en campañas; desde 33:49 (Navas de Tolosa) y audio."
     },
     "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio."
   },
@@ -265,6 +275,182 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=576s",
           "status": "declaracion-atribuida",
           "text": "Las comparaciones entre sociedades medievales y actuales se conservan como analogías del invitado, no como identidad causal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alianzas indígenas en la conquista",
+          "timeSec": 1176,
+          "publishedAt": null,
+          "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+          "status": "verificacion-externa",
+          "text": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista, mestizaje y coerción",
+          "timeSec": 1188,
+          "publishedAt": null,
+          "source": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/17359/18608?inline=1",
+          "status": "verificacion-externa",
+          "text": "Las alianzas y el mestizaje no anulan la imposición colonial ni el impacto traumático de la conquista. El INAH registra experiencias indígenas diversas; la identidad cultural total de España e Hispanoamérica es una valoración personal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Devoción guadalupana",
+          "timeSec": 1274,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
+          "status": "verificacion-externa",
+          "text": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Virgen de Luján",
+          "timeSec": 1278,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1278s",
+          "status": "declaracion-atribuida",
+          "text": "Mención de devociones marianas americanas. Pendiente de contraste de la historia particular y de la atribución de apariciones a cada devoción.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Debate historiográfico",
+          "timeSec": 1382,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
+          "status": "verificacion-externa",
+          "text": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Arabización e islamización",
+          "timeSec": 1441,
+          "publishedAt": null,
+          "source": "https://estudiosmedievales.revistas.csic.es/index.php/estudiosmedievales/article/view/1246",
+          "status": "verificacion-externa",
+          "text": "Distinguir adopción lingüística/cultural y conversión religiosa. El estudio de Ruiz Souza analiza la apropiación cristiana del patrimonio andalusí; no hay una equivalencia necesaria entre ambos procesos. El recuento 2000–4000 términos y las etimologías concretas quedan pendientes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Samuel ha-Leví y Pedro I",
+          "timeSec": 1529,
+          "publishedAt": null,
+          "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+          "status": "verificacion-externa",
+          "text": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Traducciones toledanas",
+          "timeSec": 1538,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/hamburgo/es/escuela-de-traductores-de-toledo%3A--mito-o-realidad-/146315",
+          "status": "verificacion-externa",
+          "text": "El Instituto Cervantes recoge la transferencia de obras árabe-islámicas a latín y castellano y cuestiona una escuela formal y la imagen de convivencia armónica sin matices.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencia de Santa Teresa",
+          "timeSec": 1567,
+          "publishedAt": null,
+          "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+          "status": "verificacion-externa",
+          "text": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencias de otros autores",
+          "timeSec": 1601,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+          "status": "declaracion-atribuida",
+          "text": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Expulsión de los judíos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+          "status": "verificacion-externa",
+          "text": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cronología diferenciada de los moriscos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+          "status": "verificacion-externa",
+          "text": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conversiones y discriminación",
+          "timeSec": 1690,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
+          "status": "verificacion-externa",
+          "text": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Hipótesis genealógica general",
+          "timeSec": 1743,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1743s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado reconoce como opinión su tesis sobre mayor ascendencia sefardí. No se aporta evidencia genética o demográfica comparable ni base para negar el mestizaje de otras comunidades.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Jimena Díaz y el Cid",
+          "timeSec": 1851,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+          "status": "verificacion-externa",
+          "text": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Servicio del Cid a Zaragoza",
+          "timeSec": 1997,
+          "publishedAt": null,
+          "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+          "status": "verificacion-externa",
+          "text": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -871,6 +1057,774 @@ window.IDEA_TELARANA_F76_REVIEW = {
       ],
       "x": 5095,
       "y": 4976
+    },
+    {
+      "id": "f76-cortes",
+      "name": "Hernán Cortés",
+      "kind": "Persona",
+      "subtitle": "Alianzas indígenas en la conquista",
+      "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alianzas indígenas en la conquista",
+          "timeSec": 1176,
+          "publishedAt": null,
+          "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+          "status": "verificacion-externa",
+          "text": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6600,
+      "y": 4400
+    },
+    {
+      "id": "f76-tlaxcala",
+      "name": "Tlaxcaltecas",
+      "kind": "Colectivo",
+      "subtitle": "Alianzas indígenas en la conquista",
+      "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alianzas indígenas en la conquista",
+          "timeSec": 1176,
+          "publishedAt": null,
+          "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+          "status": "verificacion-externa",
+          "text": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5036,
+      "y": 5008
+    },
+    {
+      "id": "f76-triple-alianza",
+      "name": "Triple Alianza mexica",
+      "kind": "Institución histórica",
+      "subtitle": "Alianzas indígenas en la conquista",
+      "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alianzas indígenas en la conquista",
+          "timeSec": 1176,
+          "publishedAt": null,
+          "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+          "status": "verificacion-externa",
+          "text": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5779,
+      "y": 3503
+    },
+    {
+      "id": "f76-tenochtitlan-1521",
+      "name": "Caída de México-Tenochtitlan (1521)",
+      "kind": "Acontecimiento",
+      "subtitle": "Alianzas indígenas en la conquista",
+      "note": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alianzas indígenas en la conquista",
+          "timeSec": 1176,
+          "publishedAt": null,
+          "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+          "status": "verificacion-externa",
+          "text": "La alianza entre tlaxcaltecas y españoles contra la Triple Alianza está documentada por INAH. La cifra de 300 hombres no describe todas las fuerzas ni todas las fases de conquista.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6248,
+      "y": 5114
+    },
+    {
+      "id": "f76-juan-diego",
+      "name": "Juan Diego Cuauhtlatoatzin",
+      "kind": "Persona",
+      "subtitle": "Devoción guadalupana",
+      "note": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
+      "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Devoción guadalupana",
+          "timeSec": 1274,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
+          "status": "verificacion-externa",
+          "text": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4814,
+      "y": 4243
+    },
+    {
+      "id": "f76-virgen-guadalupe",
+      "name": "Virgen de Guadalupe (devoción)",
+      "kind": "Concepto",
+      "subtitle": "Devoción guadalupana",
+      "note": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
+      "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Devoción guadalupana",
+          "timeSec": 1274,
+          "publishedAt": null,
+          "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
+          "status": "verificacion-externa",
+          "text": "El Vaticano recoge la tradición de apariciones a Juan Diego en 1531. Es testimonio de una tradición religiosa, no prueba empírica de un milagro ni refutación de abusos coloniales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6459,
+      "y": 3917
+    },
+    {
+      "id": "f76-virgen-lujan",
+      "name": "Virgen de Luján (devoción)",
+      "kind": "Concepto",
+      "subtitle": "Virgen de Luján",
+      "note": "Mención de devociones marianas americanas. Pendiente de contraste de la historia particular y de la atribución de apariciones a cada devoción.",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1278s",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Virgen de Luján",
+          "timeSec": 1278,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1278s",
+          "status": "declaracion-atribuida",
+          "text": "Mención de devociones marianas americanas. Pendiente de contraste de la historia particular y de la atribución de apariciones a cada devoción.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5466,
+      "y": 5269
+    },
+    {
+      "id": "f76-americo-castro",
+      "name": "Américo Castro",
+      "kind": "Persona",
+      "subtitle": "Debate historiográfico",
+      "note": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
+      "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Debate historiográfico",
+          "timeSec": 1382,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
+          "status": "verificacion-externa",
+          "text": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5285,
+      "y": 3601
+    },
+    {
+      "id": "f76-sanchez-albornoz",
+      "name": "Claudio Sánchez-Albornoz",
+      "kind": "Persona",
+      "subtitle": "Debate historiográfico",
+      "note": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
+      "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Debate historiográfico",
+          "timeSec": 1382,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
+          "status": "verificacion-externa",
+          "text": "Américo Castro y Claudio Sánchez-Albornoz mantuvieron interpretaciones divergentes de la identidad española. El desacuerdo no prueba ni armonía universal ni incompatibilidad religiosa universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6545,
+      "y": 4709
+    },
+    {
+      "id": "f76-samuel-ha-levi",
+      "name": "Samuel ha-Leví",
+      "kind": "Persona",
+      "subtitle": "Samuel ha-Leví y Pedro I",
+      "note": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+      "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Samuel ha-Leví y Pedro I",
+          "timeSec": 1529,
+          "publishedAt": null,
+          "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+          "status": "verificacion-externa",
+          "text": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4868,
+      "y": 4743
+    },
+    {
+      "id": "f76-pedro-i-castilla",
+      "name": "Pedro I de Castilla",
+      "kind": "Persona",
+      "subtitle": "Samuel ha-Leví y Pedro I",
+      "note": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+      "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Samuel ha-Leví y Pedro I",
+          "timeSec": 1529,
+          "publishedAt": null,
+          "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+          "status": "verificacion-externa",
+          "text": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6081,
+      "y": 3585
+    },
+    {
+      "id": "f76-sinagoga-transito",
+      "name": "Sinagoga del Tránsito",
+      "kind": "Lugar",
+      "subtitle": "Samuel ha-Leví y Pedro I",
+      "note": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+      "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Samuel ha-Leví y Pedro I",
+          "timeSec": 1529,
+          "publishedAt": null,
+          "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+          "status": "verificacion-externa",
+          "text": "El Museo Sefardí documenta cargos de oidor, diplomático y tesorero real de Samuel ha-Leví, así como su patrocinio de la sinagoga del Tránsito.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5969,
+      "y": 5259
+    },
+    {
+      "id": "f76-traducciones-toledo",
+      "name": "Traducciones medievales de Toledo",
+      "kind": "Concepto",
+      "subtitle": "Traducciones toledanas",
+      "note": "El Instituto Cervantes recoge la transferencia de obras árabe-islámicas a latín y castellano y cuestiona una escuela formal y la imagen de convivencia armónica sin matices.",
+      "source": "https://cultura.cervantes.es/hamburgo/es/escuela-de-traductores-de-toledo%3A--mito-o-realidad-/146315",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Traducciones toledanas",
+          "timeSec": 1538,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/hamburgo/es/escuela-de-traductores-de-toledo%3A--mito-o-realidad-/146315",
+          "status": "verificacion-externa",
+          "text": "El Instituto Cervantes recoge la transferencia de obras árabe-islámicas a latín y castellano y cuestiona una escuela formal y la imagen de convivencia armónica sin matices.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4921,
+      "y": 3949
+    },
+    {
+      "id": "f76-teresa-jesus",
+      "name": "Santa Teresa de Jesús",
+      "kind": "Persona",
+      "subtitle": "Ascendencia de Santa Teresa",
+      "note": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+      "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencia de Santa Teresa",
+          "timeSec": 1567,
+          "publishedAt": null,
+          "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+          "status": "verificacion-externa",
+          "text": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6579,
+      "y": 4207
+    },
+    {
+      "id": "f76-juan-sanchez-toledo",
+      "name": "Juan Sánchez de Toledo",
+      "kind": "Persona",
+      "subtitle": "Ascendencia de Santa Teresa",
+      "note": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+      "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencia de Santa Teresa",
+          "timeSec": 1567,
+          "publishedAt": null,
+          "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+          "status": "verificacion-externa",
+          "text": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5182,
+      "y": 5136
+    },
+    {
+      "id": "f76-inquisicion",
+      "name": "Inquisición española",
+      "kind": "Institución histórica",
+      "subtitle": "Ascendencia de Santa Teresa",
+      "note": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+      "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencia de Santa Teresa",
+          "timeSec": 1567,
+          "publishedAt": null,
+          "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+          "status": "verificacion-externa",
+          "text": "El Centro Virtual Cervantes documenta al abuelo converso Juan Sánchez de Toledo y su condena inquisitorial en 1485. No permite extrapolar a todos los autores del Siglo de Oro.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5584,
+      "y": 3507
+    },
+    {
+      "id": "f76-san-juan-cruz",
+      "name": "San Juan de la Cruz",
+      "kind": "Persona",
+      "subtitle": "Ascendencias de otros autores",
+      "note": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencias de otros autores",
+          "timeSec": 1601,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+          "status": "declaracion-atribuida",
+          "text": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6388,
+      "y": 4980
+    },
+    {
+      "id": "f76-fray-luis-leon",
+      "name": "Fray Luis de León",
+      "kind": "Persona",
+      "subtitle": "Ascendencias de otros autores",
+      "note": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencias de otros autores",
+          "timeSec": 1601,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+          "status": "declaracion-atribuida",
+          "text": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4801,
+      "y": 4437
+    },
+    {
+      "id": "f76-garcilaso-vega",
+      "name": "Garcilaso de la Vega",
+      "kind": "Persona",
+      "subtitle": "Ascendencias de otros autores",
+      "note": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Ascendencias de otros autores",
+          "timeSec": 1601,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+          "status": "declaracion-atribuida",
+          "text": "San Juan de la Cruz, fray Luis de León y Garcilaso de la Vega son mencionados; no se acredita aquí la genealogía individual ni una mayoría de autores conversos. Pendiente de expedientes biográficos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6338,
+      "y": 3765
+    },
+    {
+      "id": "f76-isabel-i",
+      "name": "Isabel I de Castilla",
+      "kind": "Persona",
+      "subtitle": "Expulsión de los judíos",
+      "note": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Expulsión de los judíos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+          "status": "verificacion-externa",
+          "text": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5658,
+      "y": 5299
+    },
+    {
+      "id": "f76-fernando-ii",
+      "name": "Fernando II de Aragón",
+      "kind": "Persona",
+      "subtitle": "Expulsión de los judíos",
+      "note": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Expulsión de los judíos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+          "status": "verificacion-externa",
+          "text": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5123,
+      "y": 3709
+    },
+    {
+      "id": "f76-expulsion-1492",
+      "name": "Decreto de expulsión de los judíos (1492)",
+      "kind": "Acontecimiento",
+      "subtitle": "Expulsión de los judíos",
+      "note": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Expulsión de los judíos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+          "status": "verificacion-externa",
+          "text": "PARES conserva el decreto fechado el 31 de marzo de 1492. Distinguir judíos no convertidos, conversos y sus descendientes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6592,
+      "y": 4520
+    },
+    {
+      "id": "f76-expulsion-1609",
+      "name": "Expulsión general de los moriscos (1609)",
+      "kind": "Acontecimiento",
+      "subtitle": "Cronología diferenciada de los moriscos",
+      "note": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cronología diferenciada de los moriscos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+          "status": "verificacion-externa",
+          "text": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4961,
+      "y": 4914
+    },
+    {
+      "id": "f76-felipe-iii",
+      "name": "Felipe III",
+      "kind": "Persona",
+      "subtitle": "Cronología diferenciada de los moriscos",
+      "note": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cronología diferenciada de los moriscos",
+          "timeSec": 1633,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+          "status": "verificacion-externa",
+          "text": "La expulsión general de los moriscos fue decidida en 1609 bajo Felipe III, no simultáneamente al decreto de 1492.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5897,
+      "y": 3522
+    },
+    {
+      "id": "f76-cid",
+      "name": "Rodrigo Díaz de Vivar (El Cid)",
+      "kind": "Persona",
+      "subtitle": "Servicio del Cid a Zaragoza",
+      "note": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+      "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Servicio del Cid a Zaragoza",
+          "timeSec": 1997,
+          "publishedAt": null,
+          "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+          "status": "verificacion-externa",
+          "text": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6148,
+      "y": 5181
+    },
+    {
+      "id": "f76-jimena",
+      "name": "Jimena Díaz",
+      "kind": "Persona",
+      "subtitle": "Jimena Díaz y el Cid",
+      "note": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Jimena Díaz y el Cid",
+          "timeSec": 1851,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+          "status": "verificacion-externa",
+          "text": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4843,
+      "y": 4127
+    },
+    {
+      "id": "f76-alfonso-vi",
+      "name": "Alfonso VI de León y Castilla",
+      "kind": "Persona",
+      "subtitle": "Jimena Díaz y el Cid",
+      "note": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Jimena Díaz y el Cid",
+          "timeSec": 1851,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+          "status": "verificacion-externa",
+          "text": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6517,
+      "y": 4022
+    },
+    {
+      "id": "f76-taifa-zaragoza",
+      "name": "Taifa de Zaragoza",
+      "kind": "Institución histórica",
+      "subtitle": "Servicio del Cid a Zaragoza",
+      "note": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+      "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Servicio del Cid a Zaragoza",
+          "timeSec": 1997,
+          "publishedAt": null,
+          "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+          "status": "verificacion-externa",
+          "text": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5353,
+      "y": 5230
+    },
+    {
+      "id": "f76-valencia-medieval",
+      "name": "Valencia medieval",
+      "kind": "Lugar",
+      "subtitle": "Jimena Díaz y el Cid",
+      "note": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Jimena Díaz y el Cid",
+          "timeSec": 1851,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+          "status": "verificacion-externa",
+          "text": "PARES documenta matrimonio de 1074 y señorío de Valencia 1099–1102. No acredita acompañamiento en todas las campañas, dirección encubierta del Cid ni educación excepcional. Su parentesco con Alfonso V es de bisnieta según la genealogía archivística, no nieta directa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5395,
+      "y": 3553
+    },
+    {
+      "id": "f76-almutaman",
+      "name": "Al-Mutamán de Zaragoza",
+      "kind": "Persona",
+      "subtitle": "Servicio del Cid a Zaragoza",
+      "note": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+      "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Servicio del Cid a Zaragoza",
+          "timeSec": 1997,
+          "publishedAt": null,
+          "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+          "status": "verificacion-externa",
+          "text": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6497,
+      "y": 4819
+    },
+    {
+      "id": "f76-judios-sefardies",
+      "name": "Judíos sefardíes",
+      "kind": "Colectivo",
+      "subtitle": "Conversiones y discriminación",
+      "note": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conversiones y discriminación",
+          "timeSec": 1690,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
+          "status": "verificacion-externa",
+          "text": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4830,
+      "y": 4629
+    },
+    {
+      "id": "f76-conversos",
+      "name": "Conversos de la península ibérica",
+      "kind": "Colectivo",
+      "subtitle": "Conversiones y discriminación",
+      "note": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conversiones y discriminación",
+          "timeSec": 1690,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12903892/imprimir",
+          "status": "verificacion-externa",
+          "text": "Las conversiones no implicaron integración inmediata: PARES conserva la orden de 1436 que restringía el acceso de conversos y descendientes al notariado de Barcelona. No permite inferir proporciones globales de conversiones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6187,
+      "y": 3643
     }
   ],
   "edges": [
@@ -1211,6 +2165,578 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "type": "Resolución parlamentaria",
       "note": "Resolución de 10/06/2021; censura el uso de presión migratoria.",
       "source": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/human-rights-breaches-at-the-spanish-moroccan-border-in-russia-and-in-sri-lanka",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ref-cortes",
+      "a": "f76-episodio",
+      "b": "f76-cortes",
+      "type": "Referencia en la revisión",
+      "note": "Alianzas indígenas en la conquista",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1176s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-tlaxcala",
+      "a": "f76-episodio",
+      "b": "f76-tlaxcala",
+      "type": "Referencia en la revisión",
+      "note": "Alianzas indígenas en la conquista",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1176s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-triple-alianza",
+      "a": "f76-episodio",
+      "b": "f76-triple-alianza",
+      "type": "Referencia en la revisión",
+      "note": "Alianzas indígenas en la conquista",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1176s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-tenochtitlan-1521",
+      "a": "f76-episodio",
+      "b": "f76-tenochtitlan-1521",
+      "type": "Referencia en la revisión",
+      "note": "Alianzas indígenas en la conquista",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1176s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-juan-diego",
+      "a": "f76-episodio",
+      "b": "f76-juan-diego",
+      "type": "Referencia en la revisión",
+      "note": "Devoción guadalupana",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1274s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-virgen-guadalupe",
+      "a": "f76-episodio",
+      "b": "f76-virgen-guadalupe",
+      "type": "Referencia en la revisión",
+      "note": "Devoción guadalupana",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1274s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-virgen-lujan",
+      "a": "f76-episodio",
+      "b": "f76-virgen-lujan",
+      "type": "Referencia en la revisión",
+      "note": "Virgen de Luján",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1278s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-americo-castro",
+      "a": "f76-episodio",
+      "b": "f76-americo-castro",
+      "type": "Referencia en la revisión",
+      "note": "Debate historiográfico",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1382s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sanchez-albornoz",
+      "a": "f76-episodio",
+      "b": "f76-sanchez-albornoz",
+      "type": "Referencia en la revisión",
+      "note": "Debate historiográfico",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1382s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-samuel-ha-levi",
+      "a": "f76-episodio",
+      "b": "f76-samuel-ha-levi",
+      "type": "Referencia en la revisión",
+      "note": "Samuel ha-Leví y Pedro I",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1529s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-pedro-i-castilla",
+      "a": "f76-episodio",
+      "b": "f76-pedro-i-castilla",
+      "type": "Referencia en la revisión",
+      "note": "Samuel ha-Leví y Pedro I",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1529s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sinagoga-transito",
+      "a": "f76-episodio",
+      "b": "f76-sinagoga-transito",
+      "type": "Referencia en la revisión",
+      "note": "Samuel ha-Leví y Pedro I",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1529s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-traducciones-toledo",
+      "a": "f76-episodio",
+      "b": "f76-traducciones-toledo",
+      "type": "Referencia en la revisión",
+      "note": "Traducciones toledanas",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1538s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-teresa-jesus",
+      "a": "f76-episodio",
+      "b": "f76-teresa-jesus",
+      "type": "Referencia en la revisión",
+      "note": "Ascendencia de Santa Teresa",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1567s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-juan-sanchez-toledo",
+      "a": "f76-episodio",
+      "b": "f76-juan-sanchez-toledo",
+      "type": "Referencia en la revisión",
+      "note": "Ascendencia de Santa Teresa",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1567s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-inquisicion",
+      "a": "f76-episodio",
+      "b": "f76-inquisicion",
+      "type": "Referencia en la revisión",
+      "note": "Ascendencia de Santa Teresa",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1567s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-san-juan-cruz",
+      "a": "f76-episodio",
+      "b": "f76-san-juan-cruz",
+      "type": "Referencia en la revisión",
+      "note": "Ascendencias de otros autores",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-fray-luis-leon",
+      "a": "f76-episodio",
+      "b": "f76-fray-luis-leon",
+      "type": "Referencia en la revisión",
+      "note": "Ascendencias de otros autores",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-garcilaso-vega",
+      "a": "f76-episodio",
+      "b": "f76-garcilaso-vega",
+      "type": "Referencia en la revisión",
+      "note": "Ascendencias de otros autores",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1601s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-isabel-i",
+      "a": "f76-episodio",
+      "b": "f76-isabel-i",
+      "type": "Referencia en la revisión",
+      "note": "Expulsión de los judíos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1633s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-fernando-ii",
+      "a": "f76-episodio",
+      "b": "f76-fernando-ii",
+      "type": "Referencia en la revisión",
+      "note": "Expulsión de los judíos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1633s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-expulsion-1492",
+      "a": "f76-episodio",
+      "b": "f76-expulsion-1492",
+      "type": "Referencia en la revisión",
+      "note": "Expulsión de los judíos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1633s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-expulsion-1609",
+      "a": "f76-episodio",
+      "b": "f76-expulsion-1609",
+      "type": "Referencia en la revisión",
+      "note": "Cronología diferenciada de los moriscos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1633s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-felipe-iii",
+      "a": "f76-episodio",
+      "b": "f76-felipe-iii",
+      "type": "Referencia en la revisión",
+      "note": "Cronología diferenciada de los moriscos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1633s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-cid",
+      "a": "f76-episodio",
+      "b": "f76-cid",
+      "type": "Referencia en la revisión",
+      "note": "Servicio del Cid a Zaragoza",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1997s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-jimena",
+      "a": "f76-episodio",
+      "b": "f76-jimena",
+      "type": "Referencia en la revisión",
+      "note": "Jimena Díaz y el Cid",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1851s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-alfonso-vi",
+      "a": "f76-episodio",
+      "b": "f76-alfonso-vi",
+      "type": "Referencia en la revisión",
+      "note": "Jimena Díaz y el Cid",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1851s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-taifa-zaragoza",
+      "a": "f76-episodio",
+      "b": "f76-taifa-zaragoza",
+      "type": "Referencia en la revisión",
+      "note": "Servicio del Cid a Zaragoza",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1997s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-valencia-medieval",
+      "a": "f76-episodio",
+      "b": "f76-valencia-medieval",
+      "type": "Referencia en la revisión",
+      "note": "Jimena Díaz y el Cid",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1851s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-almutaman",
+      "a": "f76-episodio",
+      "b": "f76-almutaman",
+      "type": "Referencia en la revisión",
+      "note": "Servicio del Cid a Zaragoza",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1997s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-judios-sefardies",
+      "a": "f76-episodio",
+      "b": "f76-judios-sefardies",
+      "type": "Referencia en la revisión",
+      "note": "Conversiones y discriminación",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1690s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-conversos",
+      "a": "f76-episodio",
+      "b": "f76-conversos",
+      "type": "Referencia en la revisión",
+      "note": "Conversiones y discriminación",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=1690s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-cortes-tlaxcala",
+      "a": "f76-cortes",
+      "b": "f76-tlaxcala",
+      "type": "Alianza militar",
+      "note": "Alianza documentada contra la Triple Alianza.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-tlaxcala-triple",
+      "a": "f76-tlaxcala",
+      "b": "f76-triple-alianza",
+      "type": "Conflicto histórico",
+      "note": "Participación tlaxcalteca frente a la Triple Alianza.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cortes-caida",
+      "a": "f76-cortes",
+      "b": "f76-tenochtitlan-1521",
+      "type": "Participación histórica",
+      "note": "Conquista con contingentes indígenas aliados.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-tlaxcala-caida",
+      "a": "f76-tlaxcala",
+      "b": "f76-tenochtitlan-1521",
+      "type": "Participación histórica",
+      "note": "Participación en la toma de México-Tenochtitlan.",
+      "source": "https://lugares.inah.gob.mx/es/pagina-de-elemento/2315",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-diego-guadalupe",
+      "a": "f76-juan-diego",
+      "b": "f76-virgen-guadalupe",
+      "type": "Tradición religiosa",
+      "note": "Vínculo narrado por la tradición católica; no prueba de aparición sobrenatural.",
+      "source": "https://www.vatican.va/content/dam/wss/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_sp.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "atribuido",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-castro-albornoz",
+      "a": "f76-americo-castro",
+      "b": "f76-sanchez-albornoz",
+      "type": "Debate historiográfico",
+      "note": "Interpretaciones contrapuestas de la identidad histórica española.",
+      "source": "https://cultura.cervantes.es/burdeos/es/Claudio-S%C3%A1nchez-Albornoz-y-Am%C3%A9rico-Castro%3A-dos-interpretaciones-de-la-historia-de-Espa%C3%B1a/186548",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-levi-pedro",
+      "a": "f76-samuel-ha-levi",
+      "b": "f76-pedro-i-castilla",
+      "type": "Tesorero real",
+      "note": "Cargos en la corte de Pedro I.",
+      "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-levi-sinagoga",
+      "a": "f76-samuel-ha-levi",
+      "b": "f76-sinagoga-transito",
+      "type": "Mecenazgo",
+      "note": "Mandó erigir la sinagoga del Tránsito.",
+      "source": "https://www.cultura.gob.es/msefardi/museo/museoenmonumento.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-teresa-abuelo",
+      "a": "f76-teresa-jesus",
+      "b": "f76-juan-sanchez-toledo",
+      "type": "Parentesco",
+      "note": "Abuelo paterno converso.",
+      "source": "https://cvc.cervantes.es/el_rinconete/anteriores/enero_25/09012025_01.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-abuelo-inquisicion",
+      "a": "f76-juan-sanchez-toledo",
+      "b": "f76-inquisicion",
+      "type": "Condena histórica",
+      "note": "Condena de 1485 por judaizar.",
+      "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-isabel-decreto",
+      "a": "f76-isabel-i",
+      "b": "f76-expulsion-1492",
+      "type": "Decisión regia",
+      "note": "Decreto de expulsión de los judíos de 1492.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-fernando-decreto",
+      "a": "f76-fernando-ii",
+      "b": "f76-expulsion-1492",
+      "type": "Decisión regia",
+      "note": "Decreto de expulsión de los judíos de 1492.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-felipe-moriscos",
+      "a": "f76-felipe-iii",
+      "b": "f76-expulsion-1609",
+      "type": "Decisión regia",
+      "note": "Decisión de expulsión general de 1609.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901961",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cid-jimena",
+      "a": "f76-cid",
+      "b": "f76-jimena",
+      "type": "Matrimonio",
+      "note": "Matrimonio documentado por carta de arras de 19 de julio de 1074.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-jimena-valencia",
+      "a": "f76-jimena",
+      "b": "f76-valencia-medieval",
+      "type": "Gobierno histórico",
+      "note": "Señora de Valencia tras la muerte del Cid, 1099–1102.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-alfonso-jimena",
+      "a": "f76-alfonso-vi",
+      "b": "f76-jimena",
+      "type": "Evacuación de Valencia",
+      "note": "Alfonso VI dispuso la evacuación en mayo de 1102.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/158687",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cid-taifa",
+      "a": "f76-cid",
+      "b": "f76-taifa-zaragoza",
+      "type": "Servicio militar",
+      "note": "Servicio a monarcas de la taifa durante el destierro.",
+      "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cid-almutaman",
+      "a": "f76-cid",
+      "b": "f76-almutaman",
+      "type": "Servicio militar",
+      "note": "Servicio al rey Al-Mutamán, incluyendo la campaña de 1082.",
+      "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-decreto-sefardies",
+      "a": "f76-expulsion-1492",
+      "b": "f76-judios-sefardies",
+      "type": "Impacto histórico",
+      "note": "Expulsión de judíos que no se convirtieron; no todos partieron.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7307492",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-abuelo-converso",
+      "a": "f76-juan-sanchez-toledo",
+      "b": "f76-conversos",
+      "type": "Contexto biográfico",
+      "note": "Identificado como judío converso en fuente biográfica.",
+      "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
       "episodeId": "idealab-f76-mario-opazo",
       "confidence": "documentado",
       "claimStatus": "hecho-documentado"
