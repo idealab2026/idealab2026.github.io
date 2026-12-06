@@ -75,6 +75,7 @@ const spanishCourtExcerptSources=new Map([
  ["madrid-auto-2026-04-11-p1","https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf#page=1"]
 ]);
 const crossrefWorks=new Map([
+ ["./entity-media/crossref-doyle-historical-medical-care-2005.webp","10.1177/1478271520053501020"],
  ["./entity-media/crossref-biorxiv-shroud-prepublicacion-2026.webp","10.64898/2026.03.19.712852"],
  ["./entity-media/crossref-casabianca-2019.webp","10.1111/arcm.12467"],
  ["./entity-media/crossref-crossley-criterios-historicidad.webp","10.1093/acprof:oso/9780199570577.003.0003"],
@@ -104,6 +105,15 @@ const federalRecordSources=new Map([
  ["./entity-media/usaspending-credence-7200aa24n00001.webp",["https://api.usaspending.gov/api/v2/awards/CONT_AWD_7200AA24N00001_7200_47QRAD20DU108_4732/","USAspending · U.S. Department of the Treasury"]]
 ]);
 const factualReferenceSources=new Map([
+ ["./entity-media/bibliografia-tito-vivas-egipto.webp",["https://edicionesdelviento.es/es/inicio/283-guia-de-egipto-para-piramidologos-y-marcianos.html","Datos bibliográficos de Ediciones del Viento"]],
+ ["./entity-media/bibliografia-ivan-martinez-base.webp",["https://editorialbase.es/libros/450","Datos bibliográficos de Editorial Base"]],
+ ["./entity-media/bibliografia-luis-antequera-sekotia.webp",["https://grupoalmuzara.com/libro/9788419979155_ficha.pdf#page=1","Datos bibliográficos de Sekotia · Grupo Almuzara"]],
+ ["./entity-media/bibliografia-miguel-de-lys-almuzara.webp",["https://editorialalmuzara.com/libro/cultura-geek","Datos bibliográficos de Editorial Almuzara"]],
+ ["./entity-media/bibliografia-jose-maria-de-pablo-ciudadela.webp",["https://www.casadellibro.com/libro-la-cuarta-trama/9788415436737/15880552","Datos bibliográficos de Casa del Libro · Ciudadela"]],
+ ["./entity-media/bibliografia-las-saunas-catalogo.webp",["https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728","Datos bibliográficos de Casa del Libro"]],
+ ["./entity-media/forestalia-comunicado-20261120.webp",["https://forestalia.com/2026/11/20/comunicado/","Datos del comunicado de Forestalia"]],
+ ["./entity-media/asif-anexo-r5-donaciones-2018.webp",["https://www.asif.va/documenti/en/Regolamenti/EN-R5_Annex.pdf#page=15","Datos del anexo oficial de ASIF"]],
+ ["./entity-media/bibliografia-hartmann-pervitin-2021.webp",["https://wmm.pic-mediaserver.de/index.php?a=202111_wmm2021011_S404_Hartmann&f=artikel","Datos bibliográficos de Wehrmedizinische Monatsschrift"]],
  ["./entity-media/bibliografia-max-frei-1982.webp",["https://shroud.com/pdfs/ssi03part3.pdf","Datos bibliográficos de Shroud Spectrum International"]],
  ["./entity-media/ginebra-lucum-comunicado-20211213.webp",["https://justice.ge.ch/justice/media/2021-12/pj-mp-communique-avoirs-detenus-ancien-roi-Espagne-2021-12-13.pdf#page=1","Datos del Ministerio Público de Ginebra"]],
  ["./entity-media/inist-bryant-1148555.webp",["https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1148555","Datos bibliográficos de Inist-CNRS"]],
