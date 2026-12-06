@@ -106,6 +106,10 @@ for(const [id,item] of Object.entries(media)){
  const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
   item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const ceutaDelegation=credit.origin==="https://www.boe.es"&&
+  credit.pathname==="/buscar/pdf/2026/BOE-A-2026-18149-consolidado.pdf"&&page==="5"&&
+  item.image==="./entity-media/boe-a-2026-18149-delegacion-p5.webp"&&
+  item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&item.license==="Reutilización con atribución";
  const boeStc34=credit.origin==="https://www.boe.es"&&credit.pathname==="/boe/dias/1996/04/17/pdfs/T00003-00008.pdf"&&page==="1"&&
   /^\.\/entity-media\/boe-1996-04-17-t00003-00008-p1-(asensio|cronica)\.webp$/.test(item.image)&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
@@ -251,6 +255,9 @@ for(const [id,item] of Object.entries(media)){
   /^CELEX:[35][0-9]{4}(R|IP)[0-9]{4}$/.test(celex)&&
   item.image==="./entity-media/eur-lex-"+celex.slice(6).toLowerCase()+".webp"&&
   item.license==="Reutilización con atribución"&&item.author==="Unión Europea"&&Boolean(item.caption?.trim());
+ const euCharter=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/PDF/"&&
+  celex==="CELEX:12016P/TXT"&&page==="9"&&item.image==="./entity-media/eulex-carta-derechos-art19-p9.webp"&&
+  item.author==="Unión Europea"&&item.license==="Reutilización con atribución";
  const euBaud=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/eli/C/2026/2522/oj/eng/pdf"&&
   page==="1"&&item.image==="./entity-media/eur-lex-baud-consejo-t-169-26.webp"&&
   item.license==="Reutilización con atribución"&&item.author==="Unión Europea";
@@ -314,7 +321,12 @@ for(const [id,item] of Object.entries(media)){
  const blaschkeReport=credit.origin==="https://prologue.blogs.archives.gov"&&
   credit.pathname==="/hitlers-teeth-upper-jaw/"&&item.image==="./entity-media/nara-rg319-blaschke-1946.webp"&&
   item.author==="Ejército de los Estados Unidos · National Archives, RG 319";
- const federal=(blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const independentExpenditure=credit.origin==="https://www.govinfo.gov"&&
+  credit.pathname==="/content/pkg/CFR-2025-title11-vol1/pdf/CFR-2025-title11-vol1-sec100-16.pdf"&&page==="1"&&
+  item.image==="./entity-media/govinfo-cfr-title11-10016-p1.webp"&&item.author==="Office of the Federal Register · GovInfo";
+ const fecAdvisory=credit.origin==="https://www.fec.gov"&&credit.pathname==="/files/legal/aos/2010-11/AO-2010-11.pdf"&&
+  page==="1"&&item.image==="./entity-media/fec-dictamen-2010-11-p1.webp"&&item.author==="Federal Election Commission";
+ const federal=(independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -401,7 +413,14 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/consejodeministros/referencias/documents/2007/refc20070525.pdf"&&
   page==="22"&&item.image==="./entity-media/moncloa-yak42-2007-p22.webp"&&
   item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"&&item.license==="Reutilización con atribución";
- assert(commons||moncloaYak||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ const moncloaPress=credit.origin==="https://www.lamoncloa.gob.es"&&item.license==="Reutilización con atribución"&&(
+  (credit.pathname==="/consejodeministros/resumenes/Paginas/2022/100522-rp-cministros.aspx"&&
+   item.image==="./entity-media/moncloa-comparecencia-ccn-2022.webp"&&
+   item.author==="Pool Moncloa / Borja Puig de la Bellacasa · Origen de los datos: sitio web de lamoncloa.gob.es")||
+  (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
+   page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
+   item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
+ assert(commons||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
