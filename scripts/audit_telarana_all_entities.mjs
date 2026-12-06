@@ -62,6 +62,7 @@ const fecCommitteeFilings=new Map([
  ["fec-form1-c00770495","/pdf/840/202102249428874840/202102249428874840.pdf"]
 ]);
 const spanishCourtExcerptSources=new Map([
+ ["an-providencia-2022-06-27-p1","https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf#page=1"],
  ["ts-1000-2025-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
  ["ts-1000-2025-causa-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
  ["ts-418-2026-p1","https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf#page=1"],
@@ -362,9 +363,13 @@ for(const [id,item] of Object.entries(media)){
  const salemJuryWarrant=credit.origin==="https://digitalarchives.sec.state.ma.us"&&
   credit.pathname==="/uncategorised/SO_b5e39fab-01f1-4921-89ec-cfb5daf5b079/"&&
   item.image==="./entity-media/archivo-massachusetts-salem-oat-1692.webp";
+ const finke=credit.origin==="https://archive.org"&&
+  credit.pathname==="/download/papsttumundunte02finkgoog/papsttumundunte02finkgoog.pdf"&&page==="760"&&
+  /^\.\/entity-media\/archivo-finke-(guillaume-bos|arnaud-sabbatier)-323\.webp$/.test(item.image)&&
+  item.author==="Heinrich Finke · edición de 1907"&&item.provider==="Internet Archive";
  const spanishCourtExcerpt=item.provider==="Resolución judicial española · artículo 13 del TRLPI"&&
   credit.href===spanishCourtExcerptSources.get(item.image.match(/^\.\/entity-media\/([a-z0-9-]+)\.webp$/)?.[1]);
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||spanishCourtExcerpt)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||finke||spanishCourtExcerpt)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const ukCourt=credit.origin==="https://www.judiciary.uk"&&
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
