@@ -536,7 +536,7 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/mintpress-whitney-webb-firma-2019.webp"&&
   item.license==="CC BY-NC-SA 3.0"&&item.author==="Whitney Webb / MintPress News";
  const pubmedId=credit.pathname.match(/^\/([0-9]+)\/$/)?.[1];
- const renderedPubMed=["29989172","20234501","12717543","15825245","16574970","34733010","36923675","22390994","3512867"].includes(pubmedId)&&
+ const renderedPubMed=["29989172","20234501","12717543","15825245","16574970","34733010","36923675","22390994","3512867","30129604","18709075","23262596"].includes(pubmedId)&&
   item.image===`./entity-media/nlm-pubmed-${pubmedId}.webp`;
  const nlmBibliography=item.license==="Public domain"&&(
   (credit.origin==="https://www.ncbi.nlm.nih.gov"&&credit.pathname==="/nlmcatalog/100935363"&&
@@ -548,6 +548,10 @@ for(const [id,item] of Object.entries(media)){
  const gndAuthority=gndId&&credit.origin==="https://d-nb.info"&&credit.pathname===`/gnd/${gndId}`&&
   item.image===`./entity-media/dnb-gnd-${gndId.toLowerCase()}.webp`&&item.license==="CC0 1.0"&&
   item.author==="Deutsche Nationalbibliothek · Gemeinsame Normdatei";
+ const grec1807=id==="f48-gredos"&&credit.origin==="https://theosislibrary.com"&&
+  credit.pathname==="/library/verified-plato-critias-106"&&item.image==="./entity-media/bnf-grec1807-f145r.webp"&&
+  item.author==="Source gallica.bnf.fr / Bibliothèque nationale de France"&&
+  item.license==="Reutilización no comercial con atribución";
  const shamirErratum=credit.origin==="https://paperity.org"&&
   credit.pathname==="/p/124174893/erratum-to-a-burial-textile-from-the-first-century-ce-in-jerusalem-compared-to-roman"&&
   item.image==="./entity-media/shamir-2015-fe-erratas-corpus.webp"&&
@@ -561,8 +565,8 @@ for(const [id,item] of Object.entries(media)){
  const dgseDecree=credit.origin==="https://www.legifrance.gouv.fr"&&credit.pathname==="/jorf/id/JORFTEXT000000517072"&&
   item.image==="./entity-media/dila-dgse-decreto-1982.webp"&&item.license==="Licence Ouverte 2.0"&&
   item.author==="Direction de l’information légale et administrative (DILA)";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización (?:no comercial )?con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
