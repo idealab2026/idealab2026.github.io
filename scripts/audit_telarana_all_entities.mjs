@@ -90,6 +90,15 @@ for(const [id,item] of Object.entries(media)){
  const ngaId=credit.pathname.match(/^\/artworks\/([0-9]+)-[a-z0-9-]+$/)?.[1];
  const nga=credit.origin==="https://www.nga.gov"&&ngaId&&item.image.startsWith("./entity-media/nga-")&&item.image.endsWith("-"+ngaId+".webp");
  const openCollection=(met||nga)&&item.license==="CC0 1.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const munichFolio={"447":"223r","687":"342r"}[credit.searchParams.get("page")];
+ const munichManuscript=credit.origin==="https://www.digitale-sammlungen.de"&&
+  credit.pathname==="/en/view/bsb00003409"&&munichFolio&&
+  item.image===`./entity-media/bsb-cod-hebr-95-${munichFolio}.webp`&&item.license==="PDM 1.0"&&
+  item.author==="Salomón ben Sansón · Bayerische Staatsbibliothek, München";
+ const sallierFacsimile=credit.origin==="https://cplorg.contentdm.oclc.org"&&
+  credit.pathname==="/digital/collection/p4014coll9/id/5144/"&&
+  item.image==="./entity-media/cleveland-sallier-i-lamina-liii.webp"&&item.license==="PDM 1.0"&&
+  item.author==="E. A. Wallis Budge · British Museum · Cleveland Public Library Digital Gallery";
  const boeId=credit.searchParams.get("id")||"";
  const boe=credit.origin==="https://www.boe.es"&&credit.pathname==="/buscar/doc.php"&&
   /^BOE-[ATB]-[0-9]{4}-[0-9]+$/.test(boeId)&&
@@ -190,6 +199,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/borme/dias/2022/03/07/pdfs/BORME-A-2022-45-28.pdf"&&page==="43"&&
   item.image==="./entity-media/borme-aldama-apoderado-2022.webp"&&item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const bormeDolset=credit.origin==="https://www.boe.es"&&
+  credit.pathname==="/borme/dias/2008/05/28/pdfs/R16853-16854.pdf"&&page==="2"&&
+  item.image==="./entity-media/borme-dolset-zed-2008-p2.webp"&&item.license==="Reutilización con atribución"&&
+  item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const rijks=credit.origin==="https://id.rijksmuseum.nl"&&/^\/[0-9]+$/.test(credit.pathname)&&
   item.image.startsWith("./entity-media/rijksmuseum-")&&item.license==="Public domain";
  const articleId=credit.searchParams.get("id")||"";
@@ -215,6 +228,10 @@ for(const [id,item] of Object.entries(media)){
   /^\.\/entity-media\/frontiers-[a-z0-9-]+\.webp$/.test(item.image);
  const textileMicrograph=credit.origin==="https://doi.org"&&credit.pathname==="/10.1051/shsconf/20151500010"&&
   item.image==="./entity-media/shsconf-shamir-00010-f2.webp"&&item.author==="Orit Shamir";
+ const textileTable=credit.origin==="https://www.shs-conferences.org"&&
+  credit.pathname==="/articles/shsconf/pdf/2015/02/shsconf_atsi2014_00010.pdf"&&page==="9"&&
+  item.image==="./entity-media/shs-shamir-2015-en-gedi-tabla-1.webp"&&item.license==="CC BY 4.0"&&
+  item.author==="Orit Shamir · SHS Web of Conferences 15, 00010 (2015)";
  const textileStudy=credit.origin==="https://doi.org"&&(
   (credit.pathname==="/10.1051/shsconf/20151500008"&&item.image==="./entity-media/shsconf-barta-00008-portada.webp")||
   (credit.pathname==="/10.1051/shsconf/20151500007"&&item.image==="./entity-media/shsconf-sanchez-00007-portada.webp"));
@@ -253,7 +270,7 @@ for(const [id,item] of Object.entries(media)){
  const corkeWebster=credit.origin==="https://kclpure.kcl.ac.uk"&&
   credit.pathname==="/ws/portalfiles/portal/198570192/BY_WHOM_WERE_CORKE_WEBSTER_Publishedonline10January2023_GOLD_VoR_CC_BY_.pdf"&&
   page==="2"&&item.image==="./entity-media/oup-corke-webster-gtac041.webp"&&item.author==="James Corke-Webster";
- const article=galileeStudy||hatnubPaper||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const article=galileeStudy||hatnubPaper||textileTable||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -295,6 +312,9 @@ for(const [id,item] of Object.entries(media)){
  const fecExcerpt=credit.origin==="https://docquery.fec.gov"&&
   fecExcerptSources.get(fecExcerptName)===credit.pathname+credit.hash&&
   item.author==="Federal Election Commission"&&item.caption?.startsWith("Recorte del asiento federal");
+ const fecFundSummary=credit.origin==="https://docquery.fec.gov"&&
+  credit.pathname==="/pdf/276/202511189792631276/202511189792631276.pdf"&&page==="2"&&
+  item.image==="./entity-media/fec-jstreetfund-2025-octubre-p2.webp"&&item.author==="Federal Election Commission";
  const fecCommittee=credit.origin==="https://docquery.fec.gov"&&page==="1"&&
   fecCommitteeFilings.get(fecExcerptName)===credit.pathname&&item.author==="Federal Election Commission"&&
   item.caption?.startsWith("Recorte del encabezado y la denominación de ");
@@ -331,7 +351,7 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/govinfo-cfr-title11-10016-p1.webp"&&item.author==="Office of the Federal Register · GovInfo";
  const fecAdvisory=credit.origin==="https://www.fec.gov"&&credit.pathname==="/files/legal/aos/2010-11/AO-2010-11.pdf"&&
   page==="1"&&item.image==="./entity-media/fec-dictamen-2010-11-p1.webp"&&item.author==="Federal Election Commission";
- const federal=(independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const federal=(independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -436,7 +456,7 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
