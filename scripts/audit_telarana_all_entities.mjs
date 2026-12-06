@@ -445,7 +445,12 @@ for(const [id,item] of Object.entries(media)){
   item.author==="Heinrich Finke · edición de 1907"&&item.provider==="Internet Archive";
  const spanishCourtExcerpt=item.provider==="Resolución judicial española · artículo 13 del TRLPI"&&
   credit.href===spanishCourtExcerptSources.get(item.image.match(/^\.\/entity-media\/([a-z0-9-]+)\.webp$/)?.[1]);
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||romanClassics||finke||spanishCourtExcerpt)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const israelCourtDecision=credit.origin==="https://supremedecisions.court.gov.il"&&
+  credit.pathname==="/Home/Download"&&credit.searchParams.get("path")==="NetVerdicts/2026/6/29/2025-6-8136-40-2"&&
+  credit.searchParams.get("fileName")==="007780149f010000090037f6b23eb6f6"&&credit.searchParams.get("type")==="4"&&
+  page==="1"&&item.image==="./entity-media/archivo-tji-hcj-8136-31082-p1.webp"&&
+  item.author==="Tribunal Supremo de Israel"&&item.provider==="Resolución judicial israelí · artículo 6 de la Ley de Derecho de Autor";
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||romanClassics||finke||spanishCourtExcerpt||israelCourtDecision)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const ukCourt=credit.origin==="https://www.judiciary.uk"&&
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
