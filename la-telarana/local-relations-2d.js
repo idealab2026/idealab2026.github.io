@@ -242,8 +242,9 @@ function create(config){
    var col=i%columns,row=Math.floor(i/columns),x=160+col*320,layout=layouts[row];
    var group=groups[i],y=layout.nodeY;
    var mentionOnly=!!opts.isSourceMention&&item.edges.every(opts.isSourceMention);
-   var grade=mentionOnly?"mention":groupTier(item.edges);
-   var selected=state.selection&&state.selection.kind==="edge"&&item.edges.some(function(edge){return edge.id===state.selection.id});
+   var selectedEdge=state.selection&&state.selection.kind==="edge"&&item.edges.find(function(edge){return edge.id===state.selection.id});
+   var selected=!!selectedEdge;
+   var grade=mentionOnly?"mention":selected?relationTier(selectedEdge):groupTier(item.edges);
    var controlY=Math.max(centerTop+centerSize.height+10,layout.labelTop-8);
    var path=el("path",{d:"M 480 "+(centerTop+centerSize.height+6)+" C 480 "+controlY+" "+x+" "+controlY+" "+x+" "+(y-7),"class":"local-link "+grade+(selected?" is-selected":"")});
    path.appendChild(el("title",{},neighborhood.center.name+" ↔ "+item.node.name+" · "+item.edges.length+" relación(es): "+item.edges.map(relationLabel).join("; ")));
