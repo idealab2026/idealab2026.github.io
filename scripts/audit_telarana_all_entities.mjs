@@ -177,6 +177,9 @@ for(const [id,item] of Object.entries(media)){
   /^CELEX:[35][0-9]{4}(R|IP)[0-9]{4}$/.test(celex)&&
   item.image==="./entity-media/eur-lex-"+celex.slice(6).toLowerCase()+".webp"&&
   item.license==="Reutilización con atribución"&&item.author==="Unión Europea"&&Boolean(item.caption?.trim());
+ const euBaud=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/eli/C/2026/2522/oj/eng/pdf"&&
+  page==="1"&&item.image==="./entity-media/eur-lex-baud-consejo-t-169-26.webp"&&
+  item.license==="Reutilización con atribución"&&item.author==="Unión Europea";
  const whiteHouse=credit.origin==="https://www.whitehouse.gov"&&
   credit.pathname==="/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"&&
   item.image==="./entity-media/casa-blanca-nss-2025.webp";
@@ -272,7 +275,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
