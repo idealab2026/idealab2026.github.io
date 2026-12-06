@@ -105,6 +105,16 @@ const federalRecordSources=new Map([
  ["./entity-media/usaspending-credence-7200aa24n00001.webp",["https://api.usaspending.gov/api/v2/awards/CONT_AWD_7200AA24N00001_7200_47QRAD20DU108_4732/","USAspending · U.S. Department of the Treasury"]]
 ]);
 const factualReferenceSources=new Map([
+ ["./entity-media/jta-cukurs-despacho-19650308.webp",["https://www.jta.org/archive/nazi-involved-in-killing-jews-in-riga-found-dead-in-uruguay","Datos del archivo de Jewish Telegraphic Agency"]],
+ ["./entity-media/elpais-hemeroteca-abad-19890705.webp",["https://elpais.com/diario/1989/07/05/espana/615592817_850215.html","Datos de la hemeroteca de El País"]],
+ ["./entity-media/servimedia-hemeroteca-abad-19920307.webp",["https://www.servimedia.es/noticias/individuo-dispara-director-cronica-almeria/1410792909","Datos de la hemeroteca de Servimedia"]],
+ ["./entity-media/eldiario-comunicado-psoe-cadiz-20260605.webp",["https://www.eldiario.es/andalucia/cadiz/psoe-cadiz-sale-defensa-senador-propone-esposa-jueza-paz-cargo-honorifico_1_13278741.html","Datos de la publicación de elDiario.es"]],
+ ["./entity-media/f05-inventario-historico-reconciliacion.webp",["https://www.dondevantusimpuestos.com/datos/archivo-fuentes.json","Datos del archivo de fuentes de Dónde van tus impuestos"]],
+ ["./entity-media/memorias-pez-referencia-harpercollins.webp",["https://www.ingeniodecomunicacion.com/harper-collins/2100_una_historia_del_futuro/dosier_de_prensa-2100_una_historia_del_futuro.pdf#page=3","Datos del dosier editorial de HarperCollins Ibérica"]],
+ ["./entity-media/spyglass-scream-credito-productora.webp",["https://spyglassmediagroup.com/news/spyglass-media-group-partners-with-paramount-pictures-on-worldwide-distribution-of-scream","Datos del comunicado corporativo de Spyglass Media Group"]],
+ ["./entity-media/adria-sola-pastor-credito-una-palabra.webp",["https://adriasolapastor.com/","Datos de la web profesional de Adrià Solà Pastor"]],
+ ["./entity-media/bibliografia-ignacio-lopez-bru-11m.webp",["https://www.marcialpons.es/libros/las-cloacas-del-11-m/9788415819066/","Datos bibliográficos de Marcial Pons"]],
+ ["./entity-media/lunaticoin-credito-seudonimo.webp",["https://lunaticoin.blog/","Datos del sitio público de Lunaticoin"]],
  ["./entity-media/bo-marruecos-ley-13-21.webp",["https://www.sgg.gov.ma/BO/bo_fr/2021/BO_7010_fr.pdf#page=22","Secrétariat général du Gouvernement · Reino de Marruecos"]],
  ["./entity-media/moncloa-ceuta-nota-c10399.webp",["https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx","Datos de la publicación de La Moncloa"]],
  ["./entity-media/moncloa-ceuta-expediente-20260909.webp",["https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx","Datos de la publicación de La Moncloa"]],
