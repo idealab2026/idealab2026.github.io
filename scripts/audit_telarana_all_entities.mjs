@@ -113,6 +113,7 @@ for(const [id,item] of Object.entries(media)){
   item.license==="Public domain"&&item.author==="Pedro Juan de Zulueta y Ceballos · Archivo del Senado";
  const congressPhotoId=credit.searchParams.get("_fotonoticias_fotonId");
  const congressPhotoFile={
+  3572:"pedro-banos-congreso-2021",
   4314:"mocion-congreso-2023",
   4822:"francisco-martinez-congreso-2024",
   4874:"marcelino-martin-blas-congreso-2024",
@@ -138,6 +139,9 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/sites/default/files/assets/files/informacion-juridica/res_1239_de_26_diciembre_2023_adjudicacion.pdf"&&
   page==="1"&&item.image==="./entity-media/navarra-resolucion-belate-1239-2023-p1.webp"&&
   item.license==="Reutilización con atribución"&&item.author==="Gobierno de Navarra · Dirección General de Obras Públicas e Infraestructuras";
+ const pares=credit.origin==="https://pares.cultura.gob.es"&&credit.pathname==="/ParesBusquedas20/catalogo/description/12998084"&&
+  item.image==="./entity-media/pares-carta-marques-denia-1518.webp"&&item.license==="Reutilización con atribución"&&
+  item.author==="Ministerio de Cultura · Archivo General de Simancas · EST,LEG,5,319";
  const norwayReport=credit.origin==="https://www.regjeringen.no"&&
   credit.pathname==="/contentassets/dfe61a56c81946989cabf12f673e276d/no/pdfa/nou200020000006000dddpdfa.pdf"&&
   ["1","5","29"].includes(page)&&item.image===`./entity-media/archivo-noruega-nou-2000-6-p${page}.webp`&&
@@ -206,7 +210,11 @@ for(const [id,item] of Object.entries(media)){
   item.image===`./entity-media/estudio-caporizzo-cadiz-2024-p${page}.webp`;
  const kenDark=credit.origin==="https://doi.org"&&credit.pathname==="/10.1017/S0022046920002559"&&
   item.image==="./entity-media/cambridge-ken-dark-stones-2021.webp"&&item.author==="Ken Dark";
- const article=galileeStudy||((plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark)&&
+ const brock=credit.origin==="https://doi.org"&&credit.pathname==="/10.1017/S0075435821000344"&&
+  item.image==="./entity-media/cambridge-brock-tiber-figura-1.webp"&&item.author==="Andrea L. Brock";
+ const karapanagiotis=credit.origin==="https://www.mdpi.com"&&credit.pathname==="/2673-7248/5/1/8"&&
+  item.image==="./entity-media/textiles-karapanagiotis-5010008.webp"&&item.author==="Ioannis Karapanagiotis";
+ const article=galileeStudy||((plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -334,7 +342,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||gazette||boeHerrero||senate||senateSignature||congress||navarra||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
