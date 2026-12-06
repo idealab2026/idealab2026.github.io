@@ -77,23 +77,35 @@ const spanishCourtExcerptSources=new Map([
 const crossrefWorks=new Map([
  ["./entity-media/crossref-biorxiv-shroud-prepublicacion-2026.webp","10.64898/2026.03.19.712852"],
  ["./entity-media/crossref-casabianca-2019.webp","10.1111/arcm.12467"],
+ ["./entity-media/crossref-crossley-criterios-historicidad.webp","10.1093/acprof:oso/9780199570577.003.0003"],
+ ["./entity-media/crossref-damon-sindone-1989.webp","10.1038/337611a0"],
  ["./entity-media/crossref-dellapergola-poblacion-2024.webp","10.1007/978-3-032-15750-8_8"],
  ["./entity-media/crossref-di-lazzaro-2010.webp","10.2352/j.imagingsci.technol.2010.54.4.040302"],
  ["./entity-media/crossref-fichter-obispos-2019.webp","10.1093/oso/9780190920289.001.0001"],
+ ["./entity-media/crossref-guttmann-club-berna-2025.webp","10.1093/ehr/ceaf096"],
  ["./entity-media/crossref-heller-adler-1981.webp","10.1080/00085030.1981.10756882"],
  ["./entity-media/crossref-israel-law-review-refugiados-1948.webp","10.1017/s0021223717000280"],
+ ["./entity-media/crossref-jumper-shroud-optics-1980.webp","10.1364/ao.19.001909"],
  ["./entity-media/crossref-lopez-morell-parejo.webp","10.55509/ayer/1099"],
  ["./entity-media/crossref-massimo-vallerani-2009.webp","10.3280/hm2009-002002"],
  ["./entity-media/crossref-mccrone-1990.webp","10.1021/ar00171a004"],
+ ["./entity-media/crossref-mccrone-skirius-1980.webp","10.59082/zcuj8952"],
  ["./entity-media/crossref-nothaft-navidad-2012.webp","10.1017/s0009640712001941"],
  ["./entity-media/crossref-paracas-cavernas-2022.webp","10.1016/j.jasrep.2021.103264"],
- ["./entity-media/crossref-raymond-rogers-2005.webp","10.1016/j.tca.2004.09.029"]
+ ["./entity-media/crossref-raymond-rogers-2005.webp","10.1016/j.tca.2004.09.029"],
+ ["./entity-media/crossref-schmidt-josefo-jesus-2025.webp","10.1093/9780191957697.001.0001"]
 ]);
 const federalRecordSources=new Map([
  ["./entity-media/doj-carvajal-20250625.webp",["https://www.justice.gov/usao-sdny/pr/former-venezuelan-general-pleads-guilty-narco-terrorism-weapons-and-drug-trafficking","U.S. Department of Justice · U.S. Attorney for the Southern District of New York"]],
  ["./entity-media/doj-oig-informe-contra-1997.webp",["https://oig.justice.gov/sites/default/files/archive/special/9712/epilogue.htm","Office of the Inspector General · U.S. Department of Justice"]],
+ ["./entity-media/govinfo-designacion-al-qaida-1999.webp",["https://www.govinfo.gov/content/pkg/FR-1999-10-08/html/99-26565.htm","U.S. Department of State · Federal Register"]],
  ["./entity-media/govinfo-designacion-hizballah-1997.webp",["https://www.govinfo.gov/content/pkg/FR-1997-10-08/html/97-27030.htm","U.S. Department of State · Federal Register"]],
  ["./entity-media/usaspending-credence-7200aa24n00001.webp",["https://api.usaspending.gov/api/v2/awards/CONT_AWD_7200AA24N00001_7200_47QRAD20DU108_4732/","USAspending · U.S. Department of the Treasury"]]
+]);
+const factualReferenceSources=new Map([
+ ["./entity-media/bibliografia-max-frei-1982.webp",["https://shroud.com/pdfs/ssi03part3.pdf","Datos bibliográficos de Shroud Spectrum International"]],
+ ["./entity-media/ginebra-lucum-comunicado-20211213.webp",["https://justice.ge.ch/justice/media/2021-12/pj-mp-communique-avoirs-detenus-ancien-roi-Espagne-2021-12-13.pdf#page=1","Datos del Ministerio Público de Ginebra"]],
+ ["./entity-media/inist-bryant-1148555.webp",["https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1148555","Datos bibliográficos de Inist-CNRS"]]
 ]);
 const pewPages=new Map([
  ["9","pew-judios-estados-unidos-2020-p9"], ["71","pew-practicas-judias-2020-p71"],
@@ -615,7 +627,9 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/masinformacion/informes-de-interes/cultura_y_ocio/Habitos_lectura_compra_libros_Espana_2025"&&
   item.image==="./entity-media/transparencia-barometro-lectura-2025.webp"&&item.license==="Reutilización con atribución"&&
   item.author==="Origen de los datos: Portal de la Transparencia de la Administración General del Estado";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf||readingSurvey,"Falta una ficha pública de procedencia y licencia: "+id);
+ const factualReference=factualReferenceSources.get(item.image);
+ const factualMetadata=factualReference?.[0]===credit.href&&factualReference[1]===item.author&&item.license==="Public domain";
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf||readingSurvey||factualMetadata,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización (?:no comercial )?con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
