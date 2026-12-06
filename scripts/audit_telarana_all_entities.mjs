@@ -546,8 +546,17 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/p/124174893/erratum-to-a-burial-textile-from-the-first-century-ce-in-jerusalem-compared-to-roman"&&
   item.image==="./entity-media/shamir-2015-fe-erratas-corpus.webp"&&
   item.license==="CC BY 4.0"&&item.author==="Orit Shamir · EDP Sciences";
- assert(commons||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ const deepseekLogo=credit.origin==="https://github.com"&&credit.pathname==="/deepseek-ai/DeepSeek-V2/blob/main/figures/logo.svg"&&
+  item.image==="./entity-media/deepseek-logotipo-oficial.webp"&&item.license==="MIT"&&item.author==="DeepSeek"&&
+  fs.readFileSync(base+"./entity-media/deepseek-logotipo-licencia.txt","utf8").includes("Copyright (c) 2023 DeepSeek");
+ const gssLaw=credit.origin==="https://main.knesset.gov.il"&&credit.pathname==="/EN/about/history/Documents/kns15_GSS_eng.pdf"&&
+  page==="1"&&item.image==="./entity-media/knesset-ley-general-security-service-2002.webp"&&
+  item.license==="Public domain"&&item.author==="Knesset · Estado de Israel";
+ const dgseDecree=credit.origin==="https://www.legifrance.gouv.fr"&&credit.pathname==="/jorf/id/JORFTEXT000000517072"&&
+  item.image==="./entity-media/dila-dgse-decreto-1982.webp"&&item.license==="Licence Ouverte 2.0"&&
+  item.author==="Direction de l’information légale et administrative (DILA)";
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
