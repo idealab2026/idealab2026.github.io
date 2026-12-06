@@ -716,7 +716,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261206-articulos-y-archivos-abiertos"></script>
+<script src="./photo-catalog.js?v=20261206-resoluciones-y-boletines"></script>
 <script src="./person-biographies.js?v=20261117-f58-bios"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
@@ -1742,12 +1742,14 @@ p.append(img);
 var media=entityImage(obj),legacyPage=photoPages.get(obj.id);
 if(media||legacyPage){
  var cc=media&&/^CC (BY(?:-SA)?) ([1-4]\.\d)(?: ([a-z]+))?$/i.exec(media.license||"");
+ var licenseHref=cc?"https://creativecommons.org/licenses/"+cc[1].toLowerCase()+"/"+cc[2]+"/"+(cc[3]?cc[3].toLowerCase()+"/":""):null;
+ if(media?.license==="OJL 2.0")licenseHref="https://caselaw.nationalarchives.gov.uk/open-justice-licence/version/2";
  var credit=N("div",null,"photo-credit");
- var imageSource=N("a",media?[media.caption||"Imagen",media.author,media.provider||"Wikimedia Commons",cc?null:media.license].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons");
+ var imageSource=N("a",media?[media.caption||"Imagen",media.author,media.provider||"Wikimedia Commons",licenseHref?null:media.license].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons");
  imageSource.href=media?media.source:legacyPage;imageSource.target="_blank";imageSource.rel="noopener noreferrer";credit.append(imageSource);
- if(cc){
+ if(licenseHref){
   var licenseLink=N("a",media.license);
-  licenseLink.href="https://creativecommons.org/licenses/"+cc[1].toLowerCase()+"/"+cc[2]+"/"+(cc[3]?cc[3].toLowerCase()+"/":"");
+  licenseLink.href=licenseHref;
   licenseLink.target="_blank";licenseLink.rel="license noopener noreferrer";credit.append(" · ",licenseLink);
  }
  p.append(credit);
