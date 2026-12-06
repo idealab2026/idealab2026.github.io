@@ -105,6 +105,21 @@ const federalRecordSources=new Map([
  ["./entity-media/usaspending-credence-7200aa24n00001.webp",["https://api.usaspending.gov/api/v2/awards/CONT_AWD_7200AA24N00001_7200_47QRAD20DU108_4732/","USAspending · U.S. Department of the Treasury"]]
 ]);
 const factualReferenceSources=new Map([
+ ["./entity-media/bo-marruecos-ley-13-21.webp",["https://www.sgg.gov.ma/BO/bo_fr/2021/BO_7010_fr.pdf#page=22","Secrétariat général du Gouvernement · Reino de Marruecos"]],
+ ["./entity-media/moncloa-ceuta-nota-c10399.webp",["https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx","Datos de la publicación de La Moncloa"]],
+ ["./entity-media/moncloa-ceuta-expediente-20260909.webp",["https://www.lamoncloa.gob.es/consejodeministros/paginas/informes-y-comunicaciones-situacion-ceuta.aspx","Datos de la publicación de La Moncloa"]],
+ ["./entity-media/inversion-racional-episodio-68.webp",["https://www.inversionracional.com/podcast/lorenzo-ramirez-marzo-2025/","Datos de Inversión Racional"]],
+ ["./entity-media/inversion-racional-episodio-20240206.webp",["https://www.inversionracional.com/podcast/lorenzo-ramirez/","Datos de Inversión Racional"]],
+ ["./entity-media/inversion-racional-episodio-f20.webp",["https://www.youtube.com/watch?v=meEH-MaGn24","Datos públicos de Inversión Racional Podcast"]],
+ ["./entity-media/minimal-studio-design-talks-publicacion.webp",["https://www.youtube.com/watch?v=FVSBeP6L8lw","Datos de Minimal Studio · YouTube"]],
+ ["./entity-media/una-palabra-episodio-f75.webp",["https://www.youtube.com/watch?v=MDoOxMDOJDc","Datos públicos del canal Adrià Solà Pastor"]],
+ ["./entity-media/celtiberia-javier-torres-atlantida.webp",["https://www.celtiberia.net/es/biblioteca/?id=3063","Datos bibliográficos de Celtiberia.net"]],
+ ["./entity-media/seem-sanchez-oro-estudios-medievales.webp",["https://medievalistas.es/magia-y-mundo-urbano-en-castilla-durante-el-siglo-xiii/","Datos bibliográficos de la Sociedad Española de Estudios Medievales"]],
+ ["./entity-media/cocreadores-daniel-chapan-credito.webp",["https://www.cocreadores.com/rabino-daniel/","Datos de la ficha pública de Cocreadores"]],
+ ["./entity-media/alicia-sanz-credito-comunicacion.webp",["https://aliciasanzagency.com/","Datos de Alicia Sanz Agency"]],
+ ["./entity-media/cronica-libre-patricia-lopez-credito.webp",["https://www.cronicalibre.com/feminismo-y-sociedad/muere-patricia-lopez-periodista/","Datos de Crónica Libre"]],
+ ["./entity-media/inversion-racional-daniel-baeza-credito.webp",["https://www.inversionracional.com/podcast/daniel-baeza-septiembre-2025/","Datos de Inversión Racional"]],
+ ["./entity-media/alberto-iturralde-capital-radio-credito.webp",["https://www.capitalradio.es/audio/6a59e140c6b0e62290cbac98/144523419","Datos públicos de Capital Radio"]],
  ["./entity-media/bibliografia-tito-vivas-egipto.webp",["https://edicionesdelviento.es/es/inicio/283-guia-de-egipto-para-piramidologos-y-marcianos.html","Datos bibliográficos de Ediciones del Viento"]],
  ["./entity-media/bibliografia-ivan-martinez-base.webp",["https://editorialbase.es/libros/450","Datos bibliográficos de Editorial Base"]],
  ["./entity-media/bibliografia-luis-antequera-sekotia.webp",["https://grupoalmuzara.com/libro/9788419979155_ficha.pdf#page=1","Datos bibliográficos de Sekotia · Grupo Almuzara"]],
