@@ -10772,10 +10772,10 @@
       "verifiedParticipants": [
         "Mario Opazo"
       ],
-      "sourceNodesDocumented": 58,
-      "sourceRelationsDocumented": 83,
-      "documentaryChecks": 21,
-      "sourceTimelineVerifiedEventsCommitted": 9,
+      "sourceNodesDocumented": 95,
+      "sourceRelationsDocumented": 152,
+      "documentaryChecks": 38,
+      "sourceTimelineVerifiedEventsCommitted": 18,
       "timelineEventIds": [
         "study-f76-concilio-toledo-589",
         "study-f76-abu-bakr-632",
@@ -10785,15 +10785,27 @@
         "study-f76-jimena-valencia-1099",
         "study-f76-evacuacion-valencia-1102",
         "study-f76-abuelo-teresa-1485",
-        "study-f76-tenochtitlan-1521"
+        "study-f76-tenochtitlan-1521",
+        "study-f76-navas-cruzada-1212",
+        "study-f76-navas-1212",
+        "study-f76-berenguela-1217",
+        "study-f76-union-coronas-1230",
+        "study-f76-capitulaciones-granada-1491",
+        "study-f76-granada-1492",
+        "study-f76-imprenta-1493",
+        "study-f76-bando-moriscos-1609",
+        "study-f76-santa-sofia-2020"
       ],
       "crossSourceTimelineReferences": [
         "study-f01-ceuta-resolucion-pe-2021",
         "study-f57-decreto-granada-1492",
-        "study-f04-expulsion-moriscos-decision-1609"
+        "study-f04-expulsion-moriscos-decision-1609",
+        "study-f41-constantinopla-1453",
+        "study-f43-saqueo-constantinopla-1204",
+        "study-f41-lepanto-1571"
       ],
       "lastUpdated": "2026-12-06",
-      "qualityNotes": "267/802 fragmentos de Drive, hasta 33:49 exclusivo; SHA-256 integral y primer lote coincidentes; segundo lote 120 fragmentos. Audio sin cotejo. Pendientes cifras, genealogías y afirmaciones no acreditadas.",
+      "qualityNotes": "400/802 fragmentos de Drive hasta 51:17 exclusivo, tres lotes contiguos con hash individual y rangos conservados. Audio sin cotejo. No inferir amenazas colectivas ni guerras contemporáneas de conflictos históricos.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -10823,6 +10835,16 @@
             "endSec": 2029,
             "method": "Lectura directa secuencial de Drive y contraste independiente; SHA-256 de fragmentos unidos por LF sin salto final; hash integral y primer lote coinciden.",
             "findings": "Capítulos 11–15: conquista, alianzas indígenas, Guadalupe como tradición, debate Castro/Sánchez-Albornoz, arabización, traducciones toledanas, sefardíes, Pedro I y Samuel ha-Leví, Santa Teresa, expulsiones diferenciadas, Cid y Jimena. Separar hechos de tesis; pendientes cifras, genealogías, Luján y audio."
+          },
+          {
+            "start": 267,
+            "end": 400,
+            "sha256": "c188962ec87b30b61dd0fad6c02fd63385a2df6d1cc408edb90b9ccc4948b987",
+            "readAt": "2026-12-06",
+            "startSec": 2029,
+            "endSec": 3077,
+            "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y segundo lote comprobada.",
+            "findings": "Capítulos 16–18: Navas y cruzada pontificia, genealogía de Alfonso VIII, Luis IX, Granada y moriscos, 1204/1453, coexistencia otomana, Santa Sofía, Lepanto, Enderûn y devşirme, Cervantes, imprenta sefardí. Analogías contemporáneas no acreditadas."
           }
         ]
       },
@@ -10835,18 +10857,26 @@
         "reviewedRanges": [
           [
             0,
+            147
+          ],
+          [
+            147,
             267
+          ],
+          [
+            267,
+            400
           ]
         ],
-        "reviewedSegments": 267,
-        "textCoverage": 33.29,
+        "reviewedSegments": 400,
+        "textCoverage": 49.88,
         "lastReviewed": "2026-12-06",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 267,
+        "nextSegment": 400,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
-        "unresolved": "Citas primarias previas; cifras demográficas y arabismos, genealogías del Siglo de Oro, devoción de Luján, alcance de participación de Jimena en campañas; desde 33:49 (Navas de Tolosa) y audio."
+        "unresolved": "Pendientes previos; caballos de San Marcos, genealogías, cronología museística de Santa Sofía, postura francesa en Lepanto, cifras, testimonios personales y cotejo audio. Siguiente capítulo desde 51:17."
       }
     }
   ],
@@ -10854,9 +10884,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 564,
+    "committedVerifiedEvents": 573,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 431,
+    "fromSourceInReview": 440,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11536,7 +11566,16 @@
         "study-f76-jimena-valencia-1099",
         "study-f76-evacuacion-valencia-1102",
         "study-f76-abuelo-teresa-1485",
-        "study-f76-tenochtitlan-1521"
+        "study-f76-tenochtitlan-1521",
+        "study-f76-navas-cruzada-1212",
+        "study-f76-navas-1212",
+        "study-f76-berenguela-1217",
+        "study-f76-union-coronas-1230",
+        "study-f76-capitulaciones-granada-1491",
+        "study-f76-granada-1492",
+        "study-f76-imprenta-1493",
+        "study-f76-bando-moriscos-1609",
+        "study-f76-santa-sofia-2020"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",
@@ -30683,18 +30722,18 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 33,
+          "percent": 50,
           "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica",
           "audioVerified": false,
           "signals": {
-            "entities": 58,
-            "relations": 83,
+            "entities": 95,
+            "relations": 152,
             "biographies": 0,
-            "statements": 34,
-            "independentChecks": 21,
-            "verifiedTimelineEvents": 9,
+            "statements": 54,
+            "independentChecks": 38,
+            "verifiedTimelineEvents": 18,
             "captionSegments": 802,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -30708,20 +30747,28 @@
             "reviewedRanges": [
               [
                 0,
+                147
+              ],
+              [
+                147,
                 267
+              ],
+              [
+                267,
+                400
               ]
             ],
-            "reviewedSegments": 267,
-            "textCoverage": 33.29,
+            "reviewedSegments": 400,
+            "textCoverage": 49.88,
             "lastReviewed": "2026-12-06",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 267,
+            "nextSegment": 400,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "Citas primarias previas; cifras demográficas y arabismos, genealogías del Siglo de Oro, devoción de Luján, alcance de participación de Jimena en campañas; desde 33:49 (Navas de Tolosa) y audio."
+            "unresolved": "Pendientes previos; caballos de San Marcos, genealogías, cronología museística de Santa Sofía, postura francesa en Lepanto, cifras, testimonios personales y cotejo audio. Siguiente capítulo desde 51:17."
           },
-          "nextAction": "Continuar desde fragmento 267 (base cero), 33:49: Navas de Tolosa, Reconquista y capítulos posteriores."
+          "nextAction": "Continuar desde fragmento 400 (base cero), 51:17: cristianos perseguidos hoy, tolerancia y Viena."
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -30752,6 +30799,16 @@
               "endSec": 2029,
               "method": "Lectura directa secuencial de Drive y contraste independiente; SHA-256 de fragmentos unidos por LF sin salto final; hash integral y primer lote coinciden.",
               "findings": "Capítulos 11–15: conquista, alianzas indígenas, Guadalupe como tradición, debate Castro/Sánchez-Albornoz, arabización, traducciones toledanas, sefardíes, Pedro I y Samuel ha-Leví, Santa Teresa, expulsiones diferenciadas, Cid y Jimena. Separar hechos de tesis; pendientes cifras, genealogías, Luján y audio."
+            },
+            {
+              "start": 267,
+              "end": 400,
+              "sha256": "c188962ec87b30b61dd0fad6c02fd63385a2df6d1cc408edb90b9ccc4948b987",
+              "readAt": "2026-12-06",
+              "startSec": 2029,
+              "endSec": 3077,
+              "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y segundo lote comprobada.",
+              "findings": "Capítulos 16–18: Navas y cruzada pontificia, genealogía de Alfonso VIII, Luis IX, Granada y moriscos, 1204/1453, coexistencia otomana, Santa Sofía, Lepanto, Enderûn y devşirme, Cervantes, imprenta sefardí. Analogías contemporáneas no acreditadas."
             }
           ]
         }

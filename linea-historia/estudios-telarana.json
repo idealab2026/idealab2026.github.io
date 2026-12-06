@@ -4139,7 +4139,10 @@
           "f41-constantinopla",
           "f43-episodio",
           "f43-constantino-xi",
-          "f43-asedio-1453"
+          "f43-asedio-1453",
+          "f76-mehmed-ii",
+          "f76-caida-1453",
+          "f76-constantinopla"
         ],
         "methodologicalLimits": "Fecha contrastada independientemente del audio de ambas fuentes. Las circunstancias exactas de la muerte del emperador son inciertas.",
         "additionalSources": [
@@ -4183,7 +4186,10 @@
         "relatedTelarana": [
           "f41-episodio",
           "f41-lepanto",
-          "f41-liga-santa"
+          "f41-liga-santa",
+          "f76-lepanto-1571",
+          "f76-liga-santa",
+          "f76-juan-austria"
         ],
         "methodologicalLimits": "Se conserva y enriquece el registro histórico preexistente de Lepanto. Las cifras de bajas del vídeo no quedan verificadas por esta referencia."
       }
@@ -4385,7 +4391,9 @@
         "relatedTelarana": [
           "f43-episodio",
           "f43-cuarta-cruzada",
-          "f41-constantinopla"
+          "f41-constantinopla",
+          "f76-cuarta-cruzada",
+          "f76-constantinopla"
         ],
         "methodologicalLimits": "Se registra únicamente el año. El audio y la integridad de la transcripción siguen sin cotejar; no se validan las cifras o descripciones literarias del vídeo."
       }
@@ -16782,7 +16790,7 @@
         "relatedTelarana": [
           "f76-concilio-toledo-589"
         ],
-        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
+        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales. El episodio no sustituye la referencia histórica independiente."
       }
     },
     {
@@ -16791,7 +16799,7 @@
       "t": "Abu Bakr sucede a Mahoma e inicia el califato",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "Tras la muerte de Mahoma, Abu Bakr asume la dirección política y administrativa de la comunidad.",
+      "d": "Tras la muerte de Mahoma en 632, Abu Bakr asumió el liderazgo de la comunidad musulmana y fue el primer califa. Mahoma era profeta y dirigente, no califa en el sentido sucesorio posterior.",
       "g": [
         "Asia"
       ],
@@ -16810,7 +16818,7 @@
         "relatedTelarana": [
           "f76-abu-bakr"
         ],
-        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
+        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales. El episodio no sustituye la referencia histórica independiente."
       }
     },
     {
@@ -16819,7 +16827,7 @@
       "t": "Inicio de la conquista musulmana de la península ibérica",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "El Ministerio de Cultura sitúa el desembarco de Tariq y la derrota de Rodrigo en 711.",
+      "d": "El Ministerio de Cultura sitúa el desembarco de Tariq y la derrota de Rodrigo en 711, inicio de la conquista musulmana de la península; el dominio y sus límites evolucionaron durante siglos.",
       "g": [
         "Europa"
       ],
@@ -16838,7 +16846,7 @@
         "relatedTelarana": [
           "f76-conquista-711"
         ],
-        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales."
+        "methodologicalLimits": "No extrapolar hechos históricos a comunidades actuales. El episodio no sustituye la referencia histórica independiente."
       }
     },
     {
@@ -16847,7 +16855,7 @@
       "t": "Matrimonio de Rodrigo Díaz de Vivar y Jimena Díaz",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "La carta de arras de 19 de julio de 1074 acredita el matrimonio.",
+      "d": "La carta de arras fechada el 19 de julio de 1074 documenta el matrimonio de Rodrigo Díaz de Vivar con Jimena Díaz, vínculo dinástico y familiar acreditado en los registros de autoridad de PARES.",
       "g": [
         "Europa"
       ],
@@ -16906,7 +16914,7 @@
       "t": "Jimena Díaz asume el señorío de Valencia",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "A la muerte del Cid en 1099, Jimena quedó como señora de Valencia y de los territorios controlados por Rodrigo.",
+      "d": "Tras morir Rodrigo Díaz de Vivar en 1099, Jimena Díaz asumió el señorío de Valencia y los territorios controlados por Rodrigo hasta la evacuación ordenada por Alfonso VI en 1102.",
       "g": [
         "Europa"
       ],
@@ -16936,7 +16944,7 @@
       "t": "Evacuación de Valencia por disposición de Alfonso VI",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "En mayo de 1102 se evacuó Valencia; terminó el señorío de Jimena.",
+      "d": "En mayo de 1102 se evacuó Valencia por disposición de Alfonso VI, poniendo fin al señorío ejercido por Jimena Díaz desde la muerte de Rodrigo en 1099, según el registro archivístico.",
       "g": [
         "Europa"
       ],
@@ -16966,7 +16974,7 @@
       "t": "Condena inquisitorial de Juan Sánchez de Toledo",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "El abuelo converso de Santa Teresa fue condenado por la Inquisición de Toledo en 1485 acusado de judaizar.",
+      "d": "El abuelo paterno de Santa Teresa de Jesús, Juan Sánchez de Toledo, procedía de una familia conversa y fue condenado por la Inquisición toledana en 1485, acusado de judaizar.",
       "g": [
         "Europa"
       ],
@@ -16996,7 +17004,7 @@
       "t": "Caída de México-Tenochtitlan y Tlatelolco",
       "c": "Acontecimientos",
       "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
-      "d": "La derrota mexica en 1521 marca el inicio del periodo virreinal. La alianza indígena con los españoles fue decisiva.",
+      "d": "La derrota mexica en 1521 culminó con la caída de México-Tenochtitlan y Tlatelolco. En la conquista participaron españoles y numerosos aliados indígenas, incluidos los tlaxcaltecas; ello no elimina la posterior coerción colonial.",
       "g": [
         "América"
       ],
@@ -17019,6 +17027,280 @@
           "f76-triple-alianza"
         ],
         "methodologicalLimits": "El contraste acredita el hecho histórico, no las interpretaciones generales del episodio; audio no cotejado."
+      }
+    },
+    {
+      "id": "study-f76-navas-cruzada-1212",
+      "y": 1212.0819672131147,
+      "t": "Llamamiento de Inocencio III a la cruzada de 1212",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La Universidad de Navarra recoge el llamamiento pontificio dirigido a los obispos del sur de Francia para apoyar la campaña castellana contra los almohades.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1212-01-31",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html"
+        },
+        "relatedTelarana": [
+          "f76-inocencio-iii",
+          "f76-alfonso-viii",
+          "f76-almohades"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-navas-1212",
+      "y": 1212.5382513661202,
+      "t": "Batalla de las Navas de Tolosa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La coalición encabezada por Alfonso VIII de Castilla, con Pedro II de Aragón y Sancho VII de Navarra, venció al ejército almohade en julio de 1212, modificando el equilibrio territorial peninsular.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1212-07-16",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html"
+        },
+        "relatedTelarana": [
+          "f76-navas-1212",
+          "f76-alfonso-viii",
+          "f76-pedro-ii-aragon",
+          "f76-sancho-vii",
+          "f76-almohades"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-berenguela-1217",
+      "y": 1217,
+      "t": "Berenguela renuncia a la corona de Castilla en favor de Fernando III",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Tras la muerte de Enrique I, las Cortes reconocieron a Berenguela como heredera; renunció al trono en favor de su hijo Fernando III, que pasó a ser rey de Castilla en 1217.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1217",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46067"
+        },
+        "relatedTelarana": [
+          "f76-berenguela",
+          "f76-fernando-iii"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-union-coronas-1230",
+      "y": 1230,
+      "t": "Unión definitiva de las coronas de Castilla y León bajo Fernando III",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Fernando III, rey de Castilla desde 1217, accedió a la corona leonesa en 1230. PARES documenta la reunificación de las coronas castellana y leonesa bajo su reinado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1230",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886"
+        },
+        "relatedTelarana": [
+          "f76-fernando-iii",
+          "f76-berenguela"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-capitulaciones-granada-1491",
+      "y": 1491.8986301369864,
+      "t": "Capitulaciones para la entrega de Granada",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Los Reyes Católicos acordaron con los representantes de Boabdil las capitulaciones del 25 de noviembre de 1491. El Archivo Histórico de la Nobleza conserva su confirmación de diciembre de 1492.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1491-11-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398"
+        },
+        "relatedTelarana": [
+          "f76-granada-1492",
+          "f76-isabel-i",
+          "f76-fernando-ii",
+          "f76-boabdil"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-granada-1492",
+      "y": 1492,
+      "t": "Entrega de Granada a los Reyes Católicos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La entrega de la capital nazarí en 1492 puso fin al reino de Granada como poder político independiente; no supuso la desaparición inmediata de la población ni de las tradiciones musulmanas de la península.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1492",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://ejercito.defensa.gob.es/museo/HECHOS_HISTORICOS/HECHOS_HISTORICOS/07.16_julio._LA_BATALLA_DE_LAS_NAVAS_DE_TOLOSA.html"
+        },
+        "relatedTelarana": [
+          "f76-granada-1492",
+          "f76-isabel-i",
+          "f76-fernando-ii",
+          "f76-boabdil"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-imprenta-1493",
+      "y": 1493,
+      "t": "Primera imprenta hebrea de Constantinopla",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La tradición bibliográfica fecha en 1493 la impresión de Arba’a Turim por los hermanos ibn Nahmias, judíos procedentes de España; la fecha ha sido objeto de discusión historiográfica.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1493",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/"
+        },
+        "relatedTelarana": [
+          "f76-imprenta-1493",
+          "f76-david-nahmias",
+          "f76-samuel-nahmias",
+          "f76-arbaa-turim"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-bando-moriscos-1609",
+      "y": 1609.7232876712328,
+      "t": "Publicación del bando de expulsión de moriscos de Valencia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Archivo General de Simancas conserva el bando publicado en Valencia el 22 de septiembre de 1609 por el virrey Luis Carrillo de Toledo, dentro del proceso de expulsión general iniciado ese año.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1609-09-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12901108/imprimir"
+        },
+        "relatedTelarana": [
+          "f76-expulsion-1609",
+          "f76-moriscos",
+          "f76-felipe-iii"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-santa-sofia-2020",
+      "y": 2020.5218579234972,
+      "t": "Cambio de estatus de Santa Sofía en Estambul",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "UNESCO manifestó públicamente su preocupación por la decisión turca del 10 de julio de 2020 de cambiar el estatus del museo, integrante del conjunto histórico inscrito como Patrimonio Mundial.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2020-07-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.unesco.org/en/articles/unesco-statement-hagia-sophia-istanbul"
+        },
+        "relatedTelarana": [
+          "f76-santa-sofia",
+          "f76-constantinopla"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
       }
     }
   ]

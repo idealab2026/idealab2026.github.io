@@ -43,6 +43,16 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "endSec": 2029,
           "method": "Lectura directa secuencial de Drive y contraste independiente; SHA-256 de fragmentos unidos por LF sin salto final; hash integral y primer lote coinciden.",
           "findings": "Capítulos 11–15: conquista, alianzas indígenas, Guadalupe como tradición, debate Castro/Sánchez-Albornoz, arabización, traducciones toledanas, sefardíes, Pedro I y Samuel ha-Leví, Santa Teresa, expulsiones diferenciadas, Cid y Jimena. Separar hechos de tesis; pendientes cifras, genealogías, Luján y audio."
+        },
+        {
+          "start": 267,
+          "end": 400,
+          "sha256": "c188962ec87b30b61dd0fad6c02fd63385a2df6d1cc408edb90b9ccc4948b987",
+          "readAt": "2026-12-06",
+          "startSec": 2029,
+          "endSec": 3077,
+          "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y segundo lote comprobada.",
+          "findings": "Capítulos 16–18: Navas y cruzada pontificia, genealogía de Alfonso VIII, Luis IX, Granada y moriscos, 1204/1453, coexistencia otomana, Santa Sofía, Lepanto, Enderûn y devşirme, Cervantes, imprenta sefardí. Analogías contemporáneas no acreditadas."
         }
       ]
     },
@@ -55,18 +65,26 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "reviewedRanges": [
         [
           0,
+          147
+        ],
+        [
+          147,
           267
+        ],
+        [
+          267,
+          400
         ]
       ],
-      "reviewedSegments": 267,
-      "textCoverage": 33.29,
+      "reviewedSegments": 400,
+      "textCoverage": 49.88,
       "lastReviewed": "2026-12-06",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 267,
+      "nextSegment": 400,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
-      "unresolved": "Citas primarias previas; cifras demográficas y arabismos, genealogías del Siglo de Oro, devoción de Luján, alcance de participación de Jimena en campañas; desde 33:49 (Navas de Tolosa) y audio."
+      "unresolved": "Pendientes previos; caballos de San Marcos, genealogías, cronología museística de Santa Sofía, postura francesa en Lepanto, cifras, testimonios personales y cotejo audio. Siguiente capítulo desde 51:17."
     },
     "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio."
   },
@@ -451,6 +469,226 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.caminodelcid.org/cid-historia-leyenda/cid-historico",
           "status": "verificacion-externa",
           "text": "La biografía académica de Alberto Montaner documenta el servicio del Cid a los monarcas de Zaragoza y enfrentamientos con fuerzas cristianas y musulmanas. Las alianzas atravesaban fronteras religiosas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Navas de Tolosa y carácter de cruzada",
+          "timeSec": 2029,
+          "publishedAt": null,
+          "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alfonso VIII y la coalición",
+          "timeSec": 2101,
+          "publishedAt": null,
+          "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+          "status": "verificacion-externa",
+          "text": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Berenguela y Fernando III",
+          "timeSec": 2113,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46067",
+          "status": "verificacion-externa",
+          "text": "PARES documenta que Berenguela, hija de Alfonso VIII y Leonor de Inglaterra, fue madre de Fernando III y renunció a la corona castellana en su favor en 1217.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Blanca de Castilla y Luis IX",
+          "timeSec": 2120,
+          "publishedAt": null,
+          "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
+          "status": "verificacion-externa",
+          "text": "La biografía histórica de Blanca documenta su filiación con Alfonso VIII, su matrimonio con Luis VIII y la maternidad de Luis IX. Fernando III y Luis IX eran primos hermanos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Número de cruzadas de Luis IX",
+          "timeSec": 2157,
+          "publishedAt": null,
+          "source": "https://crusadesatlas.org/en/kisi/ix-louis",
+          "status": "verificacion-externa",
+          "text": "La transcripción dice tres. Luis IX encabezó la séptima y la octava cruzadas; la afirmación de tres no se acredita. Pendiente cotejo de audio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Fernando III y Andalucía",
+          "timeSec": 2166,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
+          "status": "verificacion-externa",
+          "text": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Final del reino nazarí",
+          "timeSec": 2236,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+          "status": "verificacion-externa",
+          "text": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Expulsión de moriscos",
+          "timeSec": 2253,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12898302/imprimir",
+          "status": "verificacion-externa",
+          "text": "La expulsión se decretó bajo Felipe III en 1609, con fases, diferencias regionales y excepciones. El temor a vínculos exteriores existió, pero no prueba una amenaza colectiva ni una falta universal de integración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista otomana de Constantinopla",
+          "timeSec": 2337,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cuarta Cruzada y saqueo",
+          "timeSec": 2436,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/es/essays/byzantium-ca-330-1453",
+          "status": "verificacion-externa",
+          "text": "El Met fecha la conquista latina en 1204, no 1214; el gobierno bizantino se restableció en 1261. El episodio muestra conflictos entre poderes cristianos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coexistencia otomana",
+          "timeSec": 2471,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Santa Sofía",
+          "timeSec": 2508,
+          "publishedAt": null,
+          "source": "https://www.unesco.org/en/articles/unesco-statement-hagia-sophia-istanbul",
+          "status": "verificacion-externa",
+          "text": "El Met confirma su conversión en mezquita en 1453. UNESCO documenta el cambio de estatus desde museo en julio de 2020; la datación exacta de la etapa museística queda pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Tradiciones cristianas de Asia Menor",
+          "timeSec": 2575,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2575s",
+          "status": "declaracion-atribuida",
+          "text": "Los relatos de protección milagrosa de Constantinopla, manto mariano y residencia de María pertenecen al ámbito de tradición religiosa; las afirmaciones concretas requieren fuentes críticas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Lepanto y la coalición",
+          "timeSec": 2652,
+          "publishedAt": null,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+          "status": "verificacion-externa",
+          "text": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Enderûn y devşirme",
+          "timeSec": 2766,
+          "publishedAt": null,
+          "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+          "status": "verificacion-externa",
+          "text": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cervantes en Argel",
+          "timeSec": 2740,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
+          "status": "verificacion-externa",
+          "text": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Francia y política otomana",
+          "timeSec": 2882,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2882s",
+          "status": "declaracion-atribuida",
+          "text": "Se menciona la política francesa de equilibrio con la potencia otomana. La postura concreta de Francia durante Lepanto requiere documentación diplomática específica.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Imprenta sefardí en el Imperio otomano",
+          "timeSec": 2955,
+          "publishedAt": null,
+          "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "David y Samuel ibn Nahmias",
+          "timeSec": 2975,
+          "publishedAt": null,
+          "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+          "status": "verificacion-externa",
+          "text": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Analogía entre conflictos históricos y Europa actual",
+          "timeSec": 3033,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3033s",
+          "status": "declaracion-atribuida",
+          "text": "La equivalencia entre guerras dinásticas y confesionales medievales y la inmigración o convivencia contemporánea es una tesis del invitado. No permite inferir una guerra continua ni amenazas por pertenencia religiosa.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -1825,6 +2063,894 @@ window.IDEA_TELARANA_F76_REVIEW = {
       ],
       "x": 6187,
       "y": 3643
+    },
+    {
+      "id": "f76-navas-1212",
+      "name": "Batalla de las Navas de Tolosa (1212)",
+      "kind": "Acontecimiento",
+      "subtitle": "Navas de Tolosa y carácter de cruzada",
+      "note": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+      "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Navas de Tolosa y carácter de cruzada",
+          "timeSec": 2029,
+          "publishedAt": null,
+          "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6850,
+      "y": 4400
+    },
+    {
+      "id": "f76-inocencio-iii",
+      "name": "Inocencio III",
+      "kind": "Persona",
+      "subtitle": "Navas de Tolosa y carácter de cruzada",
+      "note": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+      "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Navas de Tolosa y carácter de cruzada",
+          "timeSec": 2029,
+          "publishedAt": null,
+          "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4852,
+      "y": 5177
+    },
+    {
+      "id": "f76-alfonso-viii",
+      "name": "Alfonso VIII de Castilla",
+      "kind": "Persona",
+      "subtitle": "Alfonso VIII y la coalición",
+      "note": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+      "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alfonso VIII y la coalición",
+          "timeSec": 2101,
+          "publishedAt": null,
+          "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+          "status": "verificacion-externa",
+          "text": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5801,
+      "y": 3254
+    },
+    {
+      "id": "f76-pedro-ii-aragon",
+      "name": "Pedro II de Aragón",
+      "kind": "Persona",
+      "subtitle": "Alfonso VIII y la coalición",
+      "note": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+      "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alfonso VIII y la coalición",
+          "timeSec": 2101,
+          "publishedAt": null,
+          "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+          "status": "verificacion-externa",
+          "text": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6400,
+      "y": 5313
+    },
+    {
+      "id": "f76-sancho-vii",
+      "name": "Sancho VII de Navarra",
+      "kind": "Persona",
+      "subtitle": "Alfonso VIII y la coalición",
+      "note": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+      "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alfonso VIII y la coalición",
+          "timeSec": 2101,
+          "publishedAt": null,
+          "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+          "status": "verificacion-externa",
+          "text": "Cultura identifica a Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra en la victoria de 1212. El liderazgo castellano coexistió con intereses dinásticos diferentes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4568,
+      "y": 4200
+    },
+    {
+      "id": "f76-almohades",
+      "name": "Imperio almohade",
+      "kind": "Institución histórica",
+      "subtitle": "Navas de Tolosa y carácter de cruzada",
+      "note": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+      "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Navas de Tolosa y carácter de cruzada",
+          "timeSec": 2029,
+          "publishedAt": null,
+          "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Navarra documenta el llamamiento de Inocencio III de 31 de enero de 1212 y la batalla del 16 de julio, con participación castellana, navarra y aragonesa. No demuestra una sola guerra ininterrumpida durante ocho siglos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6670,
+      "y": 3783
+    },
+    {
+      "id": "f76-berenguela",
+      "name": "Berenguela de Castilla",
+      "kind": "Persona",
+      "subtitle": "Berenguela y Fernando III",
+      "note": "PARES documenta que Berenguela, hija de Alfonso VIII y Leonor de Inglaterra, fue madre de Fernando III y renunció a la corona castellana en su favor en 1217.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46067",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Berenguela y Fernando III",
+          "timeSec": 2113,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46067",
+          "status": "verificacion-externa",
+          "text": "PARES documenta que Berenguela, hija de Alfonso VIII y Leonor de Inglaterra, fue madre de Fernando III y renunció a la corona castellana en su favor en 1217.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5401,
+      "y": 5511
+    },
+    {
+      "id": "f76-fernando-iii",
+      "name": "Fernando III de Castilla y León",
+      "kind": "Persona",
+      "subtitle": "Fernando III y Andalucía",
+      "note": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Fernando III y Andalucía",
+          "timeSec": 2166,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
+          "status": "verificacion-externa",
+          "text": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5170,
+      "y": 3379
+    },
+    {
+      "id": "f76-blanca-castilla",
+      "name": "Blanca de Castilla",
+      "kind": "Persona",
+      "subtitle": "Blanca de Castilla y Luis IX",
+      "note": "La biografía histórica de Blanca documenta su filiación con Alfonso VIII, su matrimonio con Luis VIII y la maternidad de Luis IX. Fernando III y Luis IX eran primos hermanos.",
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Blanca de Castilla y Luis IX",
+          "timeSec": 2120,
+          "publishedAt": null,
+          "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
+          "status": "verificacion-externa",
+          "text": "La biografía histórica de Blanca documenta su filiación con Alfonso VIII, su matrimonio con Luis VIII y la maternidad de Luis IX. Fernando III y Luis IX eran primos hermanos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6780,
+      "y": 4794
+    },
+    {
+      "id": "f76-luis-ix",
+      "name": "Luis IX de Francia",
+      "kind": "Persona",
+      "subtitle": "Número de cruzadas de Luis IX",
+      "note": "La transcripción dice tres. Luis IX encabezó la séptima y la octava cruzadas; la afirmación de tres no se acredita. Pendiente cotejo de audio.",
+      "source": "https://crusadesatlas.org/en/kisi/ix-louis",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Número de cruzadas de Luis IX",
+          "timeSec": 2157,
+          "publishedAt": null,
+          "source": "https://crusadesatlas.org/en/kisi/ix-louis",
+          "status": "verificacion-externa",
+          "text": "La transcripción dice tres. Luis IX encabezó la séptima y la octava cruzadas; la afirmación de tres no se acredita. Pendiente cotejo de audio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4637,
+      "y": 4839
+    },
+    {
+      "id": "f76-blas-infante",
+      "name": "Blas Infante",
+      "kind": "Persona",
+      "subtitle": "Fernando III y Andalucía",
+      "note": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Fernando III y Andalucía",
+          "timeSec": 2166,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
+          "status": "verificacion-externa",
+          "text": "PARES registra la unificación castellano-leonesa y la expansión sobre Córdoba, Jaén y Sevilla. Llamarlo padre de Andalucía y contraponerlo a Blas Infante son valoraciones del invitado.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6187,
+      "y": 3358
+    },
+    {
+      "id": "f76-granada-1492",
+      "name": "Entrega de Granada (1492)",
+      "kind": "Acontecimiento",
+      "subtitle": "Final del reino nazarí",
+      "note": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Final del reino nazarí",
+          "timeSec": 2236,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+          "status": "verificacion-externa",
+          "text": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6044,
+      "y": 5497
+    },
+    {
+      "id": "f76-boabdil",
+      "name": "Boabdil",
+      "kind": "Persona",
+      "subtitle": "Final del reino nazarí",
+      "note": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Final del reino nazarí",
+          "timeSec": 2236,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+          "status": "verificacion-externa",
+          "text": "PARES conserva la confirmación de las capitulaciones acordadas el 25/11/1491 para la entrega de Granada. La toma de Granada en 1492 no significa desaparición de sus comunidades musulmanas.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4705,
+      "y": 3823
+    },
+    {
+      "id": "f76-moriscos",
+      "name": "Moriscos",
+      "kind": "Colectivo",
+      "subtitle": "Expulsión de moriscos",
+      "note": "La expulsión se decretó bajo Felipe III en 1609, con fases, diferencias regionales y excepciones. El temor a vínculos exteriores existió, pero no prueba una amenaza colectiva ni una falta universal de integración.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12898302/imprimir",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Expulsión de moriscos",
+          "timeSec": 2253,
+          "publishedAt": null,
+          "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12898302/imprimir",
+          "status": "verificacion-externa",
+          "text": "La expulsión se decretó bajo Felipe III en 1609, con fases, diferencias regionales y excepciones. El temor a vínculos exteriores existió, pero no prueba una amenaza colectiva ni una falta universal de integración.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6823,
+      "y": 4153
+    },
+    {
+      "id": "f76-imperio-otomano",
+      "name": "Imperio otomano",
+      "kind": "Institución histórica",
+      "subtitle": "Conquista otomana de Constantinopla",
+      "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista otomana de Constantinopla",
+          "timeSec": 2337,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5039,
+      "y": 5341
+    },
+    {
+      "id": "f76-mehmed-ii",
+      "name": "Mehmed II",
+      "kind": "Persona",
+      "subtitle": "Conquista otomana de Constantinopla",
+      "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista otomana de Constantinopla",
+          "timeSec": 2337,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5552,
+      "y": 3260
+    },
+    {
+      "id": "f76-bizancio",
+      "name": "Imperio bizantino",
+      "kind": "Institución histórica",
+      "subtitle": "Conquista otomana de Constantinopla",
+      "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista otomana de Constantinopla",
+          "timeSec": 2337,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6579,
+      "y": 5141
+    },
+    {
+      "id": "f76-constantinopla",
+      "name": "Constantinopla",
+      "kind": "Lugar",
+      "subtitle": "Conquista otomana de Constantinopla",
+      "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista otomana de Constantinopla",
+          "timeSec": 2337,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4551,
+      "y": 4448
+    },
+    {
+      "id": "f76-caida-1453",
+      "name": "Conquista otomana de Constantinopla (1453)",
+      "kind": "Acontecimiento",
+      "subtitle": "Conquista otomana de Constantinopla",
+      "note": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Conquista otomana de Constantinopla",
+          "timeSec": 2337,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "Mehmed II tomó Constantinopla en 1453, no 1853 como figura en un subtítulo. La ciudad se convirtió en capital otomana. No atribuir el error oral al invitado sin cotejar.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6515,
+      "y": 3589
+    },
+    {
+      "id": "f76-cuarta-cruzada",
+      "name": "Cuarta Cruzada",
+      "kind": "Acontecimiento",
+      "subtitle": "Cuarta Cruzada y saqueo",
+      "note": "El Met fecha la conquista latina en 1204, no 1214; el gobierno bizantino se restableció en 1261. El episodio muestra conflictos entre poderes cristianos.",
+      "source": "https://www.metmuseum.org/es/essays/byzantium-ca-330-1453",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cuarta Cruzada y saqueo",
+          "timeSec": 2436,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/es/essays/byzantium-ca-330-1453",
+          "status": "verificacion-externa",
+          "text": "El Met fecha la conquista latina en 1204, no 1214; el gobierno bizantino se restableció en 1261. El episodio muestra conflictos entre poderes cristianos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5647,
+      "y": 5549
+    },
+    {
+      "id": "f76-patriarcado",
+      "name": "Patriarcado ortodoxo de Constantinopla",
+      "kind": "Institución",
+      "subtitle": "Coexistencia otomana",
+      "note": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coexistencia otomana",
+          "timeSec": 2471,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4963,
+      "y": 3517
+    },
+    {
+      "id": "f76-santa-sofia",
+      "name": "Santa Sofía de Constantinopla",
+      "kind": "Lugar",
+      "subtitle": "Santa Sofía",
+      "note": "El Met confirma su conversión en mezquita en 1453. UNESCO documenta el cambio de estatus desde museo en julio de 2020; la datación exacta de la etapa museística queda pendiente.",
+      "source": "https://www.unesco.org/en/articles/unesco-statement-hagia-sophia-istanbul",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Santa Sofía",
+          "timeSec": 2508,
+          "publishedAt": null,
+          "source": "https://www.unesco.org/en/articles/unesco-statement-hagia-sophia-istanbul",
+          "status": "verificacion-externa",
+          "text": "El Met confirma su conversión en mezquita en 1453. UNESCO documenta el cambio de estatus desde museo en julio de 2020; la datación exacta de la etapa museística queda pendiente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6840,
+      "y": 4553
+    },
+    {
+      "id": "f76-bartolome-i",
+      "name": "Bartolomé I de Constantinopla",
+      "kind": "Persona",
+      "subtitle": "Coexistencia otomana",
+      "note": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Coexistencia otomana",
+          "timeSec": 2471,
+          "publishedAt": null,
+          "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+          "status": "verificacion-externa",
+          "text": "El Met documenta continuidad de privilegios de algunas iglesias y monasterios y cierto autogobierno ortodoxo. No equivale a igualdad jurídica moderna ni a ausencia de persecuciones.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4756,
+      "y": 5057
+    },
+    {
+      "id": "f76-lepanto-1571",
+      "name": "Batalla de Lepanto (1571)",
+      "kind": "Acontecimiento",
+      "subtitle": "Lepanto y la coalición",
+      "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Lepanto y la coalición",
+          "timeSec": 2652,
+          "publishedAt": null,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+          "status": "verificacion-externa",
+          "text": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5952,
+      "y": 3278
+    },
+    {
+      "id": "f76-liga-santa",
+      "name": "Liga Santa (1571)",
+      "kind": "Institución histórica",
+      "subtitle": "Lepanto y la coalición",
+      "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Lepanto y la coalición",
+          "timeSec": 2652,
+          "publishedAt": null,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+          "status": "verificacion-externa",
+          "text": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6272,
+      "y": 5398
+    },
+    {
+      "id": "f76-juan-austria",
+      "name": "Juan de Austria",
+      "kind": "Persona",
+      "subtitle": "Lepanto y la coalición",
+      "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Lepanto y la coalición",
+          "timeSec": 2652,
+          "publishedAt": null,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+          "status": "verificacion-externa",
+          "text": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4604,
+      "y": 4051
+    },
+    {
+      "id": "f76-venecia",
+      "name": "República de Venecia",
+      "kind": "Institución histórica",
+      "subtitle": "Lepanto y la coalición",
+      "note": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Lepanto y la coalición",
+          "timeSec": 2652,
+          "publishedAt": null,
+          "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+          "status": "verificacion-externa",
+          "text": "La Armada documenta en 1571 la victoria de una flota combinada bajo Juan de Austria y el freno al avance otomano hacia el Mediterráneo occidental. No fue una empresa exclusivamente española.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6744,
+      "y": 3918
+    },
+    {
+      "id": "f76-enderun",
+      "name": "Enderûn",
+      "kind": "Institución histórica",
+      "subtitle": "Enderûn y devşirme",
+      "note": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+      "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Enderûn y devşirme",
+          "timeSec": 2766,
+          "publishedAt": null,
+          "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+          "status": "verificacion-externa",
+          "text": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5256,
+      "y": 5461
+    },
+    {
+      "id": "f76-devsirme",
+      "name": "Devşirme",
+      "kind": "Concepto",
+      "subtitle": "Enderûn y devşirme",
+      "note": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+      "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Enderûn y devşirme",
+          "timeSec": 2766,
+          "publishedAt": null,
+          "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+          "status": "verificacion-externa",
+          "text": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5311,
+      "y": 3318
+    },
+    {
+      "id": "f76-topkapi",
+      "name": "Palacio de Topkapı",
+      "kind": "Lugar",
+      "subtitle": "Enderûn y devşirme",
+      "note": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+      "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Enderûn y devşirme",
+          "timeSec": 2766,
+          "publishedAt": null,
+          "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+          "status": "verificacion-externa",
+          "text": "Belleten documenta formación palatina de élites de diversos orígenes, incluidos hijos de nobleza bizantina y serbia y menores cristianos reclutados mediante devşirme; no fue simplemente escolarización voluntaria universal.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6718,
+      "y": 4935
+    },
+    {
+      "id": "f76-cervantes",
+      "name": "Miguel de Cervantes",
+      "kind": "Persona",
+      "subtitle": "Cervantes en Argel",
+      "note": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
+      "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cervantes en Argel",
+          "timeSec": 2740,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
+          "status": "verificacion-externa",
+          "text": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4588,
+      "y": 4693
+    },
+    {
+      "id": "f76-hassan-veneciano",
+      "name": "Hassan Veneciano",
+      "kind": "Persona",
+      "subtitle": "Cervantes en Argel",
+      "note": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
+      "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Cervantes en Argel",
+          "timeSec": 2740,
+          "publishedAt": null,
+          "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
+          "status": "verificacion-externa",
+          "text": "El Instituto Cervantes documenta el cautiverio en Argel bajo Hassan Veneciano. El origen personal del gobernante y detalles de su conversión requieren otra fuente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6322,
+      "y": 3433
+    },
+    {
+      "id": "f76-david-nahmias",
+      "name": "David ibn Nahmias",
+      "kind": "Persona",
+      "subtitle": "David y Samuel ibn Nahmias",
+      "note": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
+      "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "David y Samuel ibn Nahmias",
+          "timeSec": 2975,
+          "publishedAt": null,
+          "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+          "status": "verificacion-externa",
+          "text": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5895,
+      "y": 5533
+    },
+    {
+      "id": "f76-samuel-nahmias",
+      "name": "Samuel ibn Nahmias",
+      "kind": "Persona",
+      "subtitle": "David y Samuel ibn Nahmias",
+      "note": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
+      "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "David y Samuel ibn Nahmias",
+          "timeSec": 2975,
+          "publishedAt": null,
+          "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+          "status": "verificacion-externa",
+          "text": "Encyclopaedia Judaica identifica a los impresores hermanos procedentes de España, instalados en Constantinopla tras 1492; advierte de una controversia historiográfica sobre la fecha de 1493.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4791,
+      "y": 3696
+    },
+    {
+      "id": "f76-imprenta-1493",
+      "name": "Imprenta hebrea de Constantinopla (1493)",
+      "kind": "Acontecimiento",
+      "subtitle": "Imprenta sefardí en el Imperio otomano",
+      "note": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+      "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Imprenta sefardí en el Imperio otomano",
+          "timeSec": 2955,
+          "publishedAt": null,
+          "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6846,
+      "y": 4305
+    },
+    {
+      "id": "f76-bayezid-ii",
+      "name": "Bayezid II",
+      "kind": "Persona",
+      "subtitle": "Imprenta sefardí en el Imperio otomano",
+      "note": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+      "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Imprenta sefardí en el Imperio otomano",
+          "timeSec": 2955,
+          "publishedAt": null,
+          "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4919,
+      "y": 5244
+    },
+    {
+      "id": "f76-arbaa-turim",
+      "name": "Arba’a Turim",
+      "kind": "Obra",
+      "subtitle": "Imprenta sefardí en el Imperio otomano",
+      "note": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+      "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Imprenta sefardí en el Imperio otomano",
+          "timeSec": 2955,
+          "publishedAt": null,
+          "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+          "status": "verificacion-externa",
+          "text": "La Universidad de Washington documenta la primera impresión otomana, Arba’a Turim en Constantinopla en 1493, y otras imprentas judías. Las motivaciones personales del sultán no se deducen de ese hecho.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5705,
+      "y": 3250
     }
   ],
   "edges": [
@@ -2737,6 +3863,765 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "type": "Contexto biográfico",
       "note": "Identificado como judío converso en fuente biográfica.",
       "source": "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r7_alvarez/escuderos_02.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ref-navas-1212",
+      "a": "f76-episodio",
+      "b": "f76-navas-1212",
+      "type": "Referencia en la revisión",
+      "note": "Navas de Tolosa y carácter de cruzada",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2029s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-inocencio-iii",
+      "a": "f76-episodio",
+      "b": "f76-inocencio-iii",
+      "type": "Referencia en la revisión",
+      "note": "Navas de Tolosa y carácter de cruzada",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2029s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-alfonso-viii",
+      "a": "f76-episodio",
+      "b": "f76-alfonso-viii",
+      "type": "Referencia en la revisión",
+      "note": "Alfonso VIII y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2101s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-pedro-ii-aragon",
+      "a": "f76-episodio",
+      "b": "f76-pedro-ii-aragon",
+      "type": "Referencia en la revisión",
+      "note": "Alfonso VIII y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2101s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sancho-vii",
+      "a": "f76-episodio",
+      "b": "f76-sancho-vii",
+      "type": "Referencia en la revisión",
+      "note": "Alfonso VIII y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2101s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-almohades",
+      "a": "f76-episodio",
+      "b": "f76-almohades",
+      "type": "Referencia en la revisión",
+      "note": "Navas de Tolosa y carácter de cruzada",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2029s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-berenguela",
+      "a": "f76-episodio",
+      "b": "f76-berenguela",
+      "type": "Referencia en la revisión",
+      "note": "Berenguela y Fernando III",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2113s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-fernando-iii",
+      "a": "f76-episodio",
+      "b": "f76-fernando-iii",
+      "type": "Referencia en la revisión",
+      "note": "Fernando III y Andalucía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2166s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-blanca-castilla",
+      "a": "f76-episodio",
+      "b": "f76-blanca-castilla",
+      "type": "Referencia en la revisión",
+      "note": "Blanca de Castilla y Luis IX",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2120s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-luis-ix",
+      "a": "f76-episodio",
+      "b": "f76-luis-ix",
+      "type": "Referencia en la revisión",
+      "note": "Número de cruzadas de Luis IX",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2157s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-blas-infante",
+      "a": "f76-episodio",
+      "b": "f76-blas-infante",
+      "type": "Referencia en la revisión",
+      "note": "Fernando III y Andalucía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2166s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-granada-1492",
+      "a": "f76-episodio",
+      "b": "f76-granada-1492",
+      "type": "Referencia en la revisión",
+      "note": "Final del reino nazarí",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2236s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-boabdil",
+      "a": "f76-episodio",
+      "b": "f76-boabdil",
+      "type": "Referencia en la revisión",
+      "note": "Final del reino nazarí",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2236s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-moriscos",
+      "a": "f76-episodio",
+      "b": "f76-moriscos",
+      "type": "Referencia en la revisión",
+      "note": "Expulsión de moriscos",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2253s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-imperio-otomano",
+      "a": "f76-episodio",
+      "b": "f76-imperio-otomano",
+      "type": "Referencia en la revisión",
+      "note": "Conquista otomana de Constantinopla",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2337s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-mehmed-ii",
+      "a": "f76-episodio",
+      "b": "f76-mehmed-ii",
+      "type": "Referencia en la revisión",
+      "note": "Conquista otomana de Constantinopla",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2337s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-bizancio",
+      "a": "f76-episodio",
+      "b": "f76-bizancio",
+      "type": "Referencia en la revisión",
+      "note": "Conquista otomana de Constantinopla",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2337s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-constantinopla",
+      "a": "f76-episodio",
+      "b": "f76-constantinopla",
+      "type": "Referencia en la revisión",
+      "note": "Conquista otomana de Constantinopla",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2337s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-caida-1453",
+      "a": "f76-episodio",
+      "b": "f76-caida-1453",
+      "type": "Referencia en la revisión",
+      "note": "Conquista otomana de Constantinopla",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2337s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-cuarta-cruzada",
+      "a": "f76-episodio",
+      "b": "f76-cuarta-cruzada",
+      "type": "Referencia en la revisión",
+      "note": "Cuarta Cruzada y saqueo",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2436s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-patriarcado",
+      "a": "f76-episodio",
+      "b": "f76-patriarcado",
+      "type": "Referencia en la revisión",
+      "note": "Coexistencia otomana",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2471s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-santa-sofia",
+      "a": "f76-episodio",
+      "b": "f76-santa-sofia",
+      "type": "Referencia en la revisión",
+      "note": "Santa Sofía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2508s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-bartolome-i",
+      "a": "f76-episodio",
+      "b": "f76-bartolome-i",
+      "type": "Referencia en la revisión",
+      "note": "Coexistencia otomana",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2471s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-lepanto-1571",
+      "a": "f76-episodio",
+      "b": "f76-lepanto-1571",
+      "type": "Referencia en la revisión",
+      "note": "Lepanto y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2652s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-liga-santa",
+      "a": "f76-episodio",
+      "b": "f76-liga-santa",
+      "type": "Referencia en la revisión",
+      "note": "Lepanto y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2652s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-juan-austria",
+      "a": "f76-episodio",
+      "b": "f76-juan-austria",
+      "type": "Referencia en la revisión",
+      "note": "Lepanto y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2652s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-venecia",
+      "a": "f76-episodio",
+      "b": "f76-venecia",
+      "type": "Referencia en la revisión",
+      "note": "Lepanto y la coalición",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2652s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-enderun",
+      "a": "f76-episodio",
+      "b": "f76-enderun",
+      "type": "Referencia en la revisión",
+      "note": "Enderûn y devşirme",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2766s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-devsirme",
+      "a": "f76-episodio",
+      "b": "f76-devsirme",
+      "type": "Referencia en la revisión",
+      "note": "Enderûn y devşirme",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2766s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-topkapi",
+      "a": "f76-episodio",
+      "b": "f76-topkapi",
+      "type": "Referencia en la revisión",
+      "note": "Enderûn y devşirme",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2766s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-cervantes",
+      "a": "f76-episodio",
+      "b": "f76-cervantes",
+      "type": "Referencia en la revisión",
+      "note": "Cervantes en Argel",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2740s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-hassan-veneciano",
+      "a": "f76-episodio",
+      "b": "f76-hassan-veneciano",
+      "type": "Referencia en la revisión",
+      "note": "Cervantes en Argel",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2740s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-david-nahmias",
+      "a": "f76-episodio",
+      "b": "f76-david-nahmias",
+      "type": "Referencia en la revisión",
+      "note": "David y Samuel ibn Nahmias",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2975s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-samuel-nahmias",
+      "a": "f76-episodio",
+      "b": "f76-samuel-nahmias",
+      "type": "Referencia en la revisión",
+      "note": "David y Samuel ibn Nahmias",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2975s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-imprenta-1493",
+      "a": "f76-episodio",
+      "b": "f76-imprenta-1493",
+      "type": "Referencia en la revisión",
+      "note": "Imprenta sefardí en el Imperio otomano",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2955s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-bayezid-ii",
+      "a": "f76-episodio",
+      "b": "f76-bayezid-ii",
+      "type": "Referencia en la revisión",
+      "note": "Imprenta sefardí en el Imperio otomano",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2955s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-arbaa-turim",
+      "a": "f76-episodio",
+      "b": "f76-arbaa-turim",
+      "type": "Referencia en la revisión",
+      "note": "Imprenta sefardí en el Imperio otomano",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=2955s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-inocencio-nav",
+      "a": "f76-inocencio-iii",
+      "b": "f76-navas-1212",
+      "type": "Convocatoria de cruzada",
+      "note": "Llamamiento pontificio de 1212.",
+      "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-alf-nav",
+      "a": "f76-alfonso-viii",
+      "b": "f76-navas-1212",
+      "type": "Participación histórica",
+      "note": "Liderazgo de la coalición castellana.",
+      "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ped-nav",
+      "a": "f76-pedro-ii-aragon",
+      "b": "f76-navas-1212",
+      "type": "Participación histórica",
+      "note": "Participación aragonesa.",
+      "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-san-nav",
+      "a": "f76-sancho-vii",
+      "b": "f76-navas-1212",
+      "type": "Participación histórica",
+      "note": "Participación navarra.",
+      "source": "https://tesauros.cultura.gob.es/tesauros/contextosculturales/1040316.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-alm-nav",
+      "a": "f76-almohades",
+      "b": "f76-navas-1212",
+      "type": "Participación histórica",
+      "note": "Derrota de la coalición almohade.",
+      "source": "https://www.unav.es/biblioteca/fondoantiguo/hufaexp24/02a.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-alf-ber",
+      "a": "f76-alfonso-viii",
+      "b": "f76-berenguela",
+      "type": "Parentesco",
+      "note": "Padre e hija.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46067",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-alf-blanca",
+      "a": "f76-alfonso-viii",
+      "b": "f76-blanca-castilla",
+      "type": "Parentesco",
+      "note": "Padre e hija.",
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ber-fer",
+      "a": "f76-berenguela",
+      "b": "f76-fernando-iii",
+      "type": "Parentesco",
+      "note": "Madre e hijo.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/46886",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-blanca-luis",
+      "a": "f76-blanca-castilla",
+      "b": "f76-luis-ix",
+      "type": "Parentesco",
+      "note": "Madre e hijo.",
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-fer-luis",
+      "a": "f76-fernando-iii",
+      "b": "f76-luis-ix",
+      "type": "Parentesco",
+      "note": "Primos hermanos; hijos de las hermanas Berenguela y Blanca.",
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Blanche_of_Castile",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-isabel-granada",
+      "a": "f76-isabel-i",
+      "b": "f76-granada-1492",
+      "type": "Capitulaciones",
+      "note": "Acuerdo de entrega con representantes nazaríes.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-fernando-granada",
+      "a": "f76-fernando-ii",
+      "b": "f76-granada-1492",
+      "type": "Capitulaciones",
+      "note": "Acuerdo de entrega con representantes nazaríes.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-boabdil-granada",
+      "a": "f76-boabdil",
+      "b": "f76-granada-1492",
+      "type": "Capitulaciones",
+      "note": "Los representantes negociaron en nombre de Boabdil.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-moriscos-expulsion",
+      "a": "f76-moriscos",
+      "b": "f76-expulsion-1609",
+      "type": "Impacto histórico",
+      "note": "Expulsión en fases, con excepciones.",
+      "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12898302/imprimir",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-meh-1453",
+      "a": "f76-mehmed-ii",
+      "b": "f76-caida-1453",
+      "type": "Conquista histórica",
+      "note": "Conquista de Constantinopla en 1453.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-caida-bizancio",
+      "a": "f76-caida-1453",
+      "b": "f76-bizancio",
+      "type": "Fin político",
+      "note": "Caída de la capital bizantina.",
+      "source": "https://www.metmuseum.org/es/essays/byzantium-ca-330-1453",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-caida-ciudad",
+      "a": "f76-caida-1453",
+      "b": "f76-constantinopla",
+      "type": "Acontecimiento en lugar",
+      "note": "Conquista de la ciudad.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-meh-otomano",
+      "a": "f76-mehmed-ii",
+      "b": "f76-imperio-otomano",
+      "type": "Gobierno histórico",
+      "note": "Sultán otomano.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cuarta-ciudad",
+      "a": "f76-cuarta-cruzada",
+      "b": "f76-constantinopla",
+      "type": "Conquista histórica",
+      "note": "Ocupación latina desde 1204.",
+      "source": "https://www.metmuseum.org/es/essays/byzantium-ca-330-1453",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-meh-hagia",
+      "a": "f76-mehmed-ii",
+      "b": "f76-santa-sofia",
+      "type": "Transformación religiosa",
+      "note": "Conversión en mezquita imperial.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-patriarcado-otomano",
+      "a": "f76-patriarcado",
+      "b": "f76-imperio-otomano",
+      "type": "Continuidad institucional",
+      "note": "Continuidad parcial de instituciones ortodoxas bajo gobierno otomano.",
+      "source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-liga-lepanto",
+      "a": "f76-liga-santa",
+      "b": "f76-lepanto-1571",
+      "type": "Participación histórica",
+      "note": "Flota coaligada vencedora.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-juan-lepanto",
+      "a": "f76-juan-austria",
+      "b": "f76-lepanto-1571",
+      "type": "Mando histórico",
+      "note": "Comandó la armada combinada.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-otomano-lepanto",
+      "a": "f76-imperio-otomano",
+      "b": "f76-lepanto-1571",
+      "type": "Participación histórica",
+      "note": "Derrota naval otomana.",
+      "source": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/conocenosespeciales/prefLang-es/02dia-de-las-fuerzas-armadas--07dia-de-las-fuerzas-armadas-2012--01conoce-a-la-armada--00historiade-la-armada--02auge-y-declive-poder-naval-es",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ender-topkapi",
+      "a": "f76-enderun",
+      "b": "f76-topkapi",
+      "type": "Sede histórica",
+      "note": "Educación palatina.",
+      "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-dev-ender",
+      "a": "f76-devsirme",
+      "b": "f76-enderun",
+      "type": "Reclutamiento histórico",
+      "note": "Selección de algunos menores reclutados para formación palatina.",
+      "source": "https://www.belleten.gov.tr/eng/full-text/3806/eng",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cerv-hassan",
+      "a": "f76-cervantes",
+      "b": "f76-hassan-veneciano",
+      "type": "Cautiverio histórico",
+      "note": "Cautiverio de Cervantes en Argel bajo Hassan Veneciano.",
+      "source": "https://cultura.cervantes.es/argel/es/El-trauma-del-cautiverio-cristiano-en-la-Argel-de-Hassan-Veneciano/188950",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-david-print",
+      "a": "f76-david-nahmias",
+      "b": "f76-imprenta-1493",
+      "type": "Impresor",
+      "note": "Impresión hebrea en Constantinopla.",
+      "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-samuel-print",
+      "a": "f76-samuel-nahmias",
+      "b": "f76-imprenta-1493",
+      "type": "Impresor",
+      "note": "Impresión hebrea en Constantinopla.",
+      "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-david-samuel",
+      "a": "f76-david-nahmias",
+      "b": "f76-samuel-nahmias",
+      "type": "Parentesco y colaboración",
+      "note": "Hermanos impresores.",
+      "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nahhmias-ibn",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-print-turim",
+      "a": "f76-imprenta-1493",
+      "b": "f76-arbaa-turim",
+      "type": "Publicación",
+      "note": "Obra impresa en 1493.",
+      "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sef-print",
+      "a": "f76-judios-sefardies",
+      "b": "f76-imprenta-1493",
+      "type": "Contribución cultural",
+      "note": "Imprenta establecida por judíos procedentes de España.",
+      "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
       "episodeId": "idealab-f76-mario-opazo",
       "confidence": "documentado",
       "claimStatus": "hecho-documentado"
