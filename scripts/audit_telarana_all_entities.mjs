@@ -363,13 +363,18 @@ for(const [id,item] of Object.entries(media)){
  const salemJuryWarrant=credit.origin==="https://digitalarchives.sec.state.ma.us"&&
   credit.pathname==="/uncategorised/SO_b5e39fab-01f1-4921-89ec-cfb5daf5b079/"&&
   item.image==="./entity-media/archivo-massachusetts-salem-oat-1692.webp";
+ const romanClassics=credit.origin==="https://archive.org"&&item.provider==="Internet Archive"&&(
+  (credit.pathname==="/download/mtulliciceronis00maigoog/mtulliciceronis00maigoog.pdf"&&page==="245"&&
+   item.image==="./entity-media/archivo-ciceron-proletarios-174.webp"&&item.author==="Marco Tulio Cicerón · edición de Angelo Mai, 1822")||
+  (credit.pathname==="/download/dionysihalicarna04dioniala/dionysihalicarna04dioniala.pdf"&&page==="275"&&
+   item.image==="./entity-media/archivo-jacoby-dionisio-xv-259.webp"&&item.author==="Dionisio de Halicarnaso · edición de Karl Jacoby, 1905"));
  const finke=credit.origin==="https://archive.org"&&
   credit.pathname==="/download/papsttumundunte02finkgoog/papsttumundunte02finkgoog.pdf"&&page==="760"&&
   /^\.\/entity-media\/archivo-finke-(guillaume-bos|arnaud-sabbatier)-323\.webp$/.test(item.image)&&
   item.author==="Heinrich Finke · edición de 1907"&&item.provider==="Internet Archive";
  const spanishCourtExcerpt=item.provider==="Resolución judicial española · artículo 13 del TRLPI"&&
   credit.href===spanishCourtExcerptSources.get(item.image.match(/^\.\/entity-media\/([a-z0-9-]+)\.webp$/)?.[1]);
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||finke||spanishCourtExcerpt)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||romanClassics||finke||spanishCourtExcerpt)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const ukCourt=credit.origin==="https://www.judiciary.uk"&&
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
