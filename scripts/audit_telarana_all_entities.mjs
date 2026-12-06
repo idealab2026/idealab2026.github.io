@@ -62,6 +62,7 @@ const fecCommitteeFilings=new Map([
  ["fec-form1-c00770495","/pdf/840/202102249428874840/202102249428874840.pdf"]
 ]);
 const spanishCourtExcerptSources=new Map([
+ ["an-auto-2026-06-17-p1-tasacion","https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf#page=1"],
  ["an-auto-2026-06-17-p4","https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf#page=4"],
  ["an-providencia-2022-06-27-p1","https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf#page=1"],
  ["ts-1000-2025-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
@@ -552,6 +553,13 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/library/verified-plato-critias-106"&&item.image==="./entity-media/bnf-grec1807-f145r.webp"&&
   item.author==="Source gallica.bnf.fr / Bibliothèque nationale de France"&&
   item.license==="Reutilización no comercial con atribución";
+ const loQueSomosExtract=id==="f18-lorenzo"&&credit.origin==="https://loquesomos.es"&&
+  credit.pathname==="/desarmando-la-guerra-un-documental-de-montse-de-la-cal/"&&
+  item.image==="./entity-media/loquesomos-lorenzo-ramirez-participacion.webp"&&
+  item.author==="LoQueSomos · Redacción"&&item.license==="Reutilización no comercial con atribución";
+ const aiAntiquityByline=id==="f52-iban-martin"&&credit.origin==="https://ai-antiquity.org"&&
+  credit.pathname==="/index.php/ai/article/view/14"&&item.image==="./entity-media/ai-antiquity-iban-martin.webp"&&
+  item.author==="Iban Martín Prado"&&item.license==="CC BY-NC 4.0";
  const shamirErratum=credit.origin==="https://paperity.org"&&
   credit.pathname==="/p/124174893/erratum-to-a-burial-textile-from-the-first-century-ce-in-jerusalem-compared-to-roman"&&
   item.image==="./entity-media/shamir-2015-fe-erratas-corpus.webp"&&
@@ -565,7 +573,7 @@ for(const [id,item] of Object.entries(media)){
  const dgseDecree=credit.origin==="https://www.legifrance.gouv.fr"&&credit.pathname==="/jorf/id/JORFTEXT000000517072"&&
   item.image==="./entity-media/dila-dgse-decreto-1982.webp"&&item.license==="Licence Ouverte 2.0"&&
   item.author==="Direction de l’information légale et administrative (DILA)";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|MIT|Licence Ouverte 2\.0|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización (?:no comercial )?con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
