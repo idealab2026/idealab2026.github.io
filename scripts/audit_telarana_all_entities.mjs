@@ -159,7 +159,10 @@ for(const [id,item] of Object.entries(media)){
  const barcacciaCorrection=credit.pathname==="/articles/s41598-021-85973-1"&&item.image==="./entity-media/scientific-reports-barcaccia-correccion-85973.webp";
  const barcaccia=credit.origin==="https://www.nature.com"&&(barcacciaArticle||barcacciaCorrection)&&
   item.author==="Gianni Barcaccia y colaboradores"&&item.caption?.startsWith("Encabezado de");
- const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction||barcaccia)&&
+ const cadizSeaLevel=credit.origin==="https://rodin.uca.es"&&
+  credit.pathname==="/xmlui/bitstream/handle/10498/33771/OA_2024_0740.pdf"&&["1","9"].includes(page)&&
+  item.image===`./entity-media/estudio-caporizzo-cadiz-2024-p${page}.webp`;
+ const article=(plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||intCal20||sarRetraction||barcaccia||cadizSeaLevel)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
