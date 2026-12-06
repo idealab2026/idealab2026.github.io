@@ -62,6 +62,7 @@ const fecCommitteeFilings=new Map([
  ["fec-form1-c00770495","/pdf/840/202102249428874840/202102249428874840.pdf"]
 ]);
 const spanishCourtExcerptSources=new Map([
+ ["an-auto-2026-06-17-p4","https://www.elindependiente.com/wp-content/uploads/2026/06/Auto-rechaza-cautelares-Rodri%CC%81guez-Zapatero.pdf#page=4"],
  ["an-providencia-2022-06-27-p1","https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/JURISPRUDENCIA/2022-6-27%20Provid%20JCI%206%20archivo.pdf#page=1"],
  ["ts-1000-2025-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
  ["ts-1000-2025-causa-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
@@ -445,6 +446,10 @@ for(const [id,item] of Object.entries(media)){
   (page==="1"||page==="2")&&item.image===`./entity-media/uk-2025-ewhc-355-p${page}.webp`&&
   item.license==="OJL 2.0"&&item.author==="High Court of Justice / Crown copyright"&&
   item.caption?.endsWith("Contains information licensed under the Open Justice - Licence v2.0.");
+ const cnmvDelisting=credit.origin==="https://www.cnmv.es"&&
+  credit.pathname==="/webservices/verdocumento/ver"&&credit.searchParams.get("t")==="{ab5ea02b-da36-4497-b207-50f050aefb3a}"&&
+  page==="1"&&item.image==="./entity-media/cnmv-tubos-reunidos-3412-p1.webp"&&
+  item.author==="Comisión Nacional del Mercado de Valores"&&item.license==="Public domain";
  const ukParliamentQuote=credit.origin==="https://questions-statements.parliament.uk"&&
   credit.pathname==="/written-questions/detail/2018-11-27/196177"&&
   item.image==="./entity-media/parlamento-britanico-196177-extracto.webp"&&
@@ -476,7 +481,7 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||pewAmericanJews||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
