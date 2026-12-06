@@ -72,6 +72,11 @@ const spanishCourtExcerptSources=new Map([
  ["ts-auto-2025-02-04-p1","https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf#page=1"],
  ["madrid-auto-2026-04-11-p1","https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf#page=1"]
 ]);
+const pewPages=new Map([
+ ["9","pew-judios-estados-unidos-2020-p9"], ["71","pew-practicas-judias-2020-p71"],
+ ["161","pew-diversidad-politica-2020-p161"], ["171","pew-origen-judios-2020-p171"],
+ ["199","pew-bienestar-judios-2020-p199"]
+]);
 for(const [id,item] of Object.entries(media)){
  const node=idMap.get(id);
  assert(node,"La imagen apunta a una entidad inexistente: "+id);
@@ -413,6 +418,17 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/consejodeministros/referencias/documents/2007/refc20070525.pdf"&&
   page==="22"&&item.image==="./entity-media/moncloa-yak42-2007-p22.webp"&&
   item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"&&item.license==="Reutilización con atribución";
+ const pewAmericanJews=credit.origin==="https://www.pewresearch.org"&&
+  credit.pathname==="/wp-content/uploads/sites/20/2021/05/PF_05.11.21_Jewish.Americans.pdf"&&
+  pewPages.has(page)&&item.image===`./entity-media/${pewPages.get(page)}.webp`&&
+  item.author==="“Jewish Americans in 2020.” Pew Research Center, Washington, D.C. (May 11, 2021)"&&
+  item.license==="Reutilización con atribución";
+ const moncloaExtract=credit.origin==="https://www.lamoncloa.gob.es"&&
+  item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"&&item.license==="Reutilización con atribución"&&(
+   (credit.pathname==="/consejodeministros/ruedas/Documents/2020/03.11.2020%20%282%29.pdf"&&page==="5"&&
+    item.image==="./entity-media/moncloa-prestamos-air-europa-2020-p5.webp")||
+   (credit.pathname==="/consejodeministros/referencias/documents/2008/refc20080606.pdf"&&page==="37"&&
+    item.image==="./entity-media/moncloa-extradicion-alkassar-2008-p37.webp"));
  const moncloaPress=credit.origin==="https://www.lamoncloa.gob.es"&&item.license==="Reutilización con atribución"&&(
   (credit.pathname==="/consejodeministros/resumenes/Paginas/2022/100522-rp-cministros.aspx"&&
    item.image==="./entity-media/moncloa-comparecencia-ccn-2022.webp"&&
@@ -420,7 +436,7 @@ for(const [id,item] of Object.entries(media)){
   (credit.pathname==="/serviciosdeprensa/notasprensa/presidencia/Documents/2020/310520-Comparecencias%2520Coronavirus%252031%2520mayo.pdf"&&
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
- assert(commons||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||pewAmericanJews||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
