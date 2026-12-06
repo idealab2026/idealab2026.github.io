@@ -185,6 +185,11 @@ for(const [id,item] of Object.entries(media)){
  const galileeStudy=credit.origin==="https://hts.org.za"&&credit.pathname==="/index.php/hts/article/view/3398/8356"&&
   item.image==="./entity-media/hts-hakkinen-galilea-a3398.webp"&&item.author==="Sakari Häkkinen"&&item.license==="CC BY 2.0"&&
   item.caption?.startsWith("Recorte del título");
+ const fenstantonAsset={"8":"ingham","72":"duhig","79":"enterramiento-4926"}[page];
+ const fenstanton=credit.origin==="https://archaeologydataservice.ac.uk"&&
+  credit.pathname==="/catalogue/adsdata/arch-7045-1/dissemination/CRF2345_AlbionArchaeology_Fenstanton_archivereport_2021-80.pdf"&&
+  fenstantonAsset&&item.image===`./entity-media/ads-fenstanton-${fenstantonAsset}-p${page}.webp`&&
+  item.author==="Albion Archaeology"&&item.provider==="Archaeology Data Service · DOI 10.5284/1139489";
  const intCal20=credit.origin==="https://storre.stir.ac.uk"&&
   credit.pathname==="/bitstream/1893/30981/1/intcal20_northern_hemisphere_radiocarbon_age_calibration_curve_055_cal_kbp.pdf"&&
   page==="20"&&item.image==="./entity-media/radiocarbon-intcal20-fig4.webp"&&
@@ -201,7 +206,7 @@ for(const [id,item] of Object.entries(media)){
   item.image===`./entity-media/estudio-caporizzo-cadiz-2024-p${page}.webp`;
  const kenDark=credit.origin==="https://doi.org"&&credit.pathname==="/10.1017/S0022046920002559"&&
   item.image==="./entity-media/cambridge-ken-dark-stones-2021.webp"&&item.author==="Ken Dark";
- const article=galileeStudy||((plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||textileStudy||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark)&&
+ const article=galileeStudy||((plos||mdpi||retractedSar||nature||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -308,6 +313,9 @@ for(const [id,item] of Object.entries(media)){
   item.image.endsWith(`-${archivePage[2]}.webp`)&&item.provider.includes("Internet Archive");
  const agapius=credit.origin==="https://archive.org"&&credit.pathname==="/details/patrologiaorient07pariuoft/page/471/mode/1up"&&
   item.image==="./entity-media/archivo-agapio-testimonium-471.webp"&&item.provider==="Patrologia Orientalis VII · Internet Archive";
+ const patristicPage=credit.origin==="https://archive.org"&&item.provider.endsWith(" · Internet Archive")&&(
+  (credit.pathname==="/details/antenicenefather0001reva/page/244/mode/1up"&&item.image==="./entity-media/archivo-justino-dialogo-trifon-244.webp")||
+  (credit.pathname==="/details/sevenecumenicalc00perc/page/401/mode/1up"&&item.image==="./entity-media/archivo-percival-trullo-401.webp"));
  const artBible=credit.origin==="https://archive.org"&&credit.pathname==="/details/artbiblecomprisi00lond/page/n1125/mode/1up"&&
   item.image==="./entity-media/archivo-artbible-marcos-1125.webp"&&item.provider==="Internet Archive";
  const tacitus=credit.origin==="https://www.loc.gov"&&credit.pathname==="/resource/gdcebookspublic.2019452794/"&&
@@ -317,7 +325,7 @@ for(const [id,item] of Object.entries(media)){
  const chevalier=credit.origin==="https://archive.org"&&chevalierPage&&
   item.image===`./entity-media/archivo-chevalier-${chevalierPage==="n76"?"memorandum":"clemente"}-${chevalierPage}.webp`&&
   item.author?.endsWith("edición de Ulysse Chevalier")&&item.provider.includes("Internet Archive");
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||artBible||chevalier)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const ukCourt=credit.origin==="https://www.judiciary.uk"&&
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
