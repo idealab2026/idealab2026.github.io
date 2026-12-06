@@ -241,6 +241,14 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/articles/shsconf/pdf/2015/02/shsconf_atsi2014_00010.pdf"&&page==="9"&&
   item.image==="./entity-media/shs-shamir-2015-en-gedi-tabla-1.webp"&&item.license==="CC BY 4.0"&&
   item.author==="Orit Shamir · SHS Web of Conferences 15, 00010 (2015)";
+ const textileSeam=credit.origin==="https://www.shs-conferences.org"&&
+  credit.pathname==="/articles/shsconf/pdf/2015/02/shsconf_atsi2014_00010.pdf"&&page==="8"&&
+  item.image==="./entity-media/shs-shamir-00010-costuras-p8.webp"&&item.license==="CC BY 4.0"&&
+  item.author==="Orit Shamir · SHS Web of Conferences 15, 00010 (2015)";
+ const koenigHeading=credit.origin==="https://docserv.uni-duesseldorf.de"&&
+  credit.pathname==="/servlets/DerivateServlet/Derivate-74266/K%C3%B6nig_Some.pdf"&&page==="2"&&
+  item.image==="./entity-media/hhu-koenig-02959-6-p2.webp"&&item.license==="CC BY 4.0"&&
+  item.author==="Lisa König, Ronja Schmölders, Marcel Jühling, Alexandra Reckert, Anna Heger y Stefanie Ritz-Timme";
  const textileStudy=credit.origin==="https://doi.org"&&(
   (credit.pathname==="/10.1051/shsconf/20151500008"&&item.image==="./entity-media/shsconf-barta-00008-portada.webp")||
   (credit.pathname==="/10.1051/shsconf/20151500007"&&item.image==="./entity-media/shsconf-sanchez-00007-portada.webp"));
@@ -279,7 +287,7 @@ for(const [id,item] of Object.entries(media)){
  const corkeWebster=credit.origin==="https://kclpure.kcl.ac.uk"&&
   credit.pathname==="/ws/portalfiles/portal/198570192/BY_WHOM_WERE_CORKE_WEBSTER_Publishedonline10January2023_GOLD_VoR_CC_BY_.pdf"&&
   page==="2"&&item.image==="./entity-media/oup-corke-webster-gtac041.webp"&&item.author==="James Corke-Webster";
- const article=galileeStudy||hatnubPaper||wadiQuarry||textileTable||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const article=galileeStudy||hatnubPaper||wadiQuarry||textileTable||textileSeam||koenigHeading||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
