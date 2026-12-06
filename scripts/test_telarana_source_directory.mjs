@@ -172,7 +172,7 @@ assert(html.includes(f76Module)&&html.includes('"key":"IDEA_TELARANA_F76_REVIEW"
 vm.runInNewContext(fs.readFileSync(root+f76Module,"utf8"),context,{timeout:7000});
 const f76Graph=context.window.IDEA_TELARANA_F76_REVIEW;
 assert.equal(f76Graph.metadata.url,"https://www.youtube.com/watch?v=7fRs9ufDbE8");
-assert.equal(f76Graph.metadata.strictAudit.reviewedSegments,400);
+assert.equal(f76Graph.metadata.strictAudit.reviewedSegments,523);
 assert.equal(f76Graph.metadata.strictAudit.totalSegments,802);
-assert.equal(catalog.find(x=>x.order===76).progressV2.textCoverage,49.88);
+assert.equal(catalog.find(x=>x.order===76).progressV2.textCoverage,65.21);
 assert(f76Graph.edges.every(e=>f76Graph.nodes.some(n=>n.id===e.a)&&f76Graph.nodes.some(n=>n.id===e.b)));

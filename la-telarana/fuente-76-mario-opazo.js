@@ -53,6 +53,16 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "endSec": 3077,
           "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y segundo lote comprobada.",
           "findings": "Capítulos 16–18: Navas y cruzada pontificia, genealogía de Alfonso VIII, Luis IX, Granada y moriscos, 1204/1453, coexistencia otomana, Santa Sofía, Lepanto, Enderûn y devşirme, Cervantes, imprenta sefardí. Analogías contemporáneas no acreditadas."
+        },
+        {
+          "start": 400,
+          "end": 523,
+          "sha256": "612c1235266bb56a0a1dbaa8ecc1b4b0a2cd3d0795e3dba070333f735dbb6cb6",
+          "readAt": "2026-12-06",
+          "startSec": 3077,
+          "endSec": 4030,
+          "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y tercer lote comprobada.",
+          "findings": "Persecución religiosa, Nigeria y Egipto, CEE en Ceuta, Viena y coalición, islamización túrquica (hipótesis pendiente), transición egipcia 2011–2014, Qatar (financiación estatal), golpe turco, Intifada, declaración oficial de ministro emiratí; testimonios, acusaciones colectivas y citas virales no acreditados."
         }
       ]
     },
@@ -74,17 +84,21 @@ window.IDEA_TELARANA_F76_REVIEW = {
         [
           267,
           400
+        ],
+        [
+          400,
+          523
         ]
       ],
-      "reviewedSegments": 400,
-      "textCoverage": 49.88,
+      "reviewedSegments": 523,
+      "textCoverage": 65.21,
       "lastReviewed": "2026-12-06",
       "segmentIndex": "zero_based_half_open",
-      "nextSegment": 400,
+      "nextSegment": 523,
       "audioVerified": false,
       "fullEditorialQA": false,
       "strictComplete": false,
-      "unresolved": "Pendientes previos; caballos de San Marcos, genealogías, cronología museística de Santa Sofía, postura francesa en Lepanto, cifras, testimonios personales y cotejo audio. Siguiente capítulo desde 51:17."
+      "unresolved": "Pendientes previos; situación por países de Oriente Medio, citas virales completas, alegaciones de financiación extremista sin trazabilidad, prácticas culturales, testimonios personales, normas de banderas y frontera de Gaza; audio sin cotejo. Continuar desde 01:07:10."
     },
     "methodologicalNote": "Documento nativo privado de Drive creado desde RTF del usuario; fragmentos con inicio, no intervalos completos. Identificación del episodio corroborada por el catálogo de podcast; fecha exacta de publicación no verificada. Sin cotejo audio."
   },
@@ -689,6 +703,237 @@ window.IDEA_TELARANA_F76_REVIEW = {
           "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3033s",
           "status": "declaracion-atribuida",
           "text": "La equivalencia entre guerras dinásticas y confesionales medievales y la inmigración o convivencia contemporánea es una tesis del invitado. No permite inferir una guerra continua ni amenazas por pertenencia religiosa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Persecución religiosa en Nigeria",
+          "timeSec": 3077,
+          "publishedAt": null,
+          "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-nigeria",
+          "status": "verificacion-externa",
+          "text": "USCIRF documenta violencia de actores no estatales contra cristianos y musulmanes y deficiencias en la respuesta estatal. La calificación jurídica de genocidio no se deriva automáticamente de ello.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discriminación religiosa en Egipto",
+          "timeSec": 3100,
+          "publishedAt": null,
+          "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+          "status": "verificacion-externa",
+          "text": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Identidad y símbolos religiosos",
+          "timeSec": 3181,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3181s",
+          "status": "declaracion-atribuida",
+          "text": "El invitado sostiene que se está destruyendo la identidad cristiana desde dentro; no identifica pruebas de una coordinación ni un plan común. Registrar como tesis, no como relación causal acreditada.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Tolerancia y supuesta agenda coordinada",
+          "timeSec": 3246,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3246s",
+          "status": "declaracion-atribuida",
+          "text": "Valoración política del invitado sobre libertad religiosa, secularización y tolerancia. No permite inferir culpabilidad colectiva ni una agenda encubierta sin actores, documentos y mecanismos verificables.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Comunicado de la Conferencia Episcopal",
+          "timeSec": 3356,
+          "publishedAt": null,
+          "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+          "status": "verificacion-externa",
+          "text": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Odsiecz wiedeńska: socorro de Viena",
+          "timeSec": 3388,
+          "publishedAt": null,
+          "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+          "status": "verificacion-externa",
+          "text": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Participación de la husaria polaca",
+          "timeSec": 3397,
+          "publishedAt": null,
+          "source": "https://orka.sejm.gov.pl/proc7.nsf/uchwaly/1132_u.htm",
+          "status": "verificacion-externa",
+          "text": "El Sejm polaco destaca la aportación de la caballería polaca dentro de la coalición. La victoria no fue obra de un solo ejército.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Islamización de pueblos túrquicos",
+          "timeSec": 3426,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3426s",
+          "status": "declaracion-atribuida",
+          "text": "La relación causal que propone el invitado entre nomadismo, fecha de islamización, perros y gatos en mezquitas queda sin prueba específica. No generalizar a turcos, marroquíes ni musulmanes.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída del Imperio otomano y radicalismo",
+          "timeSec": 3533,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3533s",
+          "status": "declaracion-atribuida",
+          "text": "La hipótesis de que la supervivencia del Imperio habría evitado el radicalismo contemporáneo es contrafactual, no hecho verificable.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída de Hosni Mubarak",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt-0",
+          "status": "verificacion-externa",
+          "text": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Experiencias personales del invitado",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3582s",
+          "status": "declaracion-atribuida",
+          "text": "Afirma haber estado en El Cairo y haber colaborado en un proyecto con Madame Mubarak. No se aporta documento independiente sobre su presencia, identidad del proyecto ni vínculo personal; no registrar como relación sustantiva.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Elección y presidencia de Mohamed Morsi",
+          "timeSec": 3659,
+          "publishedAt": null,
+          "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+          "status": "verificacion-externa",
+          "text": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Crisis constitucional y caída de Morsi",
+          "timeSec": 3693,
+          "publishedAt": null,
+          "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
+          "status": "verificacion-externa",
+          "text": "El proyecto universitario sobre la revolución documenta la declaración constitucional de noviembre de 2012 y el derrocamiento militar del 3/07/2013 tras protestas multitudinarias.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Transición tras el golpe de 2013",
+          "timeSec": 3702,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt",
+          "status": "verificacion-externa",
+          "text": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alfabetización y comportamiento electoral",
+          "timeSec": 3742,
+          "publishedAt": null,
+          "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+          "status": "verificacion-externa",
+          "text": "La serie UNESCO/Banco Mundial mide alfabetización adulta, pero no permite afirmar que la mayoría de votantes fueran analfabetos ni atribuir causalmente el resultado electoral a esa variable.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Apoyo financiero de Qatar a Egipto",
+          "timeSec": 3761,
+          "publishedAt": null,
+          "source": "https://www.everycrsreport.com/reports/R43053.html",
+          "status": "verificacion-externa",
+          "text": "El informe CRS de 2013 recoge préstamos y depósitos qataríes anunciados al Estado egipcio. No acredita por sí solo transferencias a organizaciones extremistas europeas; se necesitan receptores, fechas, instrumentos y documentación específica.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Deterioro financiero tras Morsi",
+          "timeSec": 3761,
+          "publishedAt": null,
+          "source": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=82019",
+          "status": "verificacion-externa",
+          "text": "Reuters documentó el 19/09/2013 la devolución de un depósito qatarí de 2.000 millones de dólares tras fracasar la negociación para convertirlo en bonos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Intento de golpe en Turquía",
+          "timeSec": 3897,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-192804",
+          "status": "verificacion-externa",
+          "text": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Segunda Intifada",
+          "timeSec": 3904,
+          "publishedAt": null,
+          "source": "https://www.gov.il/en/pages/the-situation-on-the-eve-of-the-second-intifada",
+          "status": "verificacion-externa",
+          "text": "La cronología oficial israelí sitúa la Segunda Intifada entre 2000 y 2005, por lo que 2003 pertenece al periodo, no a su inicio. La presencia del entrevistado no se acredita; la fuente estatal tiene una perspectiva propia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Declaración de Abdullah bin Zayed",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        },
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Frontera egipcia con Gaza y banderas",
+          "timeSec": 3993,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3993s",
+          "status": "declaracion-atribuida",
+          "text": "Afirmaciones sobre prohibiciones de banderas palestinas y una barrera fronteriza. Pendientes de precisar jurisdicciones, fechas, normas y fuentes independientes. No atribuir una motivación colectiva a los palestinos.",
           "audioVerified": false,
           "minuteVerified": false
         }
@@ -2951,6 +3196,750 @@ window.IDEA_TELARANA_F76_REVIEW = {
       ],
       "x": 5705,
       "y": 3250
+    },
+    {
+      "id": "f76-uscirf",
+      "name": "USCIRF · Comisión de Libertad Religiosa de EE. UU.",
+      "kind": "Institución",
+      "subtitle": "Persecución religiosa en Nigeria",
+      "note": "USCIRF documenta violencia de actores no estatales contra cristianos y musulmanes y deficiencias en la respuesta estatal. La calificación jurídica de genocidio no se deriva automáticamente de ello.",
+      "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-nigeria",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Persecución religiosa en Nigeria",
+          "timeSec": 3077,
+          "publishedAt": null,
+          "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-nigeria",
+          "status": "verificacion-externa",
+          "text": "USCIRF documenta violencia de actores no estatales contra cristianos y musulmanes y deficiencias en la respuesta estatal. La calificación jurídica de genocidio no se deriva automáticamente de ello.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7100,
+      "y": 4400
+    },
+    {
+      "id": "f76-egipto",
+      "name": "Egipto",
+      "kind": "Estado",
+      "subtitle": "Discriminación religiosa en Egipto",
+      "note": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
+      "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discriminación religiosa en Egipto",
+          "timeSec": 3100,
+          "publishedAt": null,
+          "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+          "status": "verificacion-externa",
+          "text": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4668,
+      "y": 5346
+    },
+    {
+      "id": "f76-coptos",
+      "name": "Cristianos coptos",
+      "kind": "Colectivo",
+      "subtitle": "Discriminación religiosa en Egipto",
+      "note": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
+      "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Discriminación religiosa en Egipto",
+          "timeSec": 3100,
+          "publishedAt": null,
+          "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+          "status": "verificacion-externa",
+          "text": "USCIRF documenta restricciones estatales a la vida religiosa de cristianos coptos, judíos, bahaíes y otras minorías. No acredita que todos los cristianos carezcan de protección en todos los países de Oriente Medio.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5822,
+      "y": 3005
+    },
+    {
+      "id": "f76-conferencia-episcopal",
+      "name": "Conferencia Episcopal Española",
+      "kind": "Institución",
+      "subtitle": "Comunicado de la Conferencia Episcopal",
+      "note": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
+      "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Comunicado de la Conferencia Episcopal",
+          "timeSec": 3356,
+          "publishedAt": null,
+          "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+          "status": "verificacion-externa",
+          "text": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6552,
+      "y": 5511
+    },
+    {
+      "id": "f76-comunicado-ceuta-2021",
+      "name": "Comunicado episcopal sobre Ceuta y Melilla (2021)",
+      "kind": "Acontecimiento",
+      "subtitle": "Comunicado de la Conferencia Episcopal",
+      "note": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
+      "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Comunicado de la Conferencia Episcopal",
+          "timeSec": 3356,
+          "publishedAt": null,
+          "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+          "status": "verificacion-externa",
+          "text": "El Departamento de Migraciones de la CEE expresó preocupación por Ceuta y Melilla y condenó que los Estados instrumentalizaran políticamente a migrantes, además de pedir protección de menores. Calificarlo de lamentable es opinión.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4321,
+      "y": 4156
+    },
+    {
+      "id": "f76-viena-1683",
+      "name": "Batalla de Viena (1683)",
+      "kind": "Acontecimiento",
+      "subtitle": "Odsiecz wiedeńska: socorro de Viena",
+      "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Odsiecz wiedeńska: socorro de Viena",
+          "timeSec": 3388,
+          "publishedAt": null,
+          "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+          "status": "verificacion-externa",
+          "text": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6881,
+      "y": 3649
+    },
+    {
+      "id": "f76-sobieski",
+      "name": "Juan III Sobieski",
+      "kind": "Persona",
+      "subtitle": "Odsiecz wiedeńska: socorro de Viena",
+      "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Odsiecz wiedeńska: socorro de Viena",
+          "timeSec": 3388,
+          "publishedAt": null,
+          "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+          "status": "verificacion-externa",
+          "text": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5337,
+      "y": 5752
+    },
+    {
+      "id": "f76-leopoldo-i",
+      "name": "Leopoldo I de Habsburgo",
+      "kind": "Persona",
+      "subtitle": "Odsiecz wiedeńska: socorro de Viena",
+      "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Odsiecz wiedeńska: socorro de Viena",
+          "timeSec": 3388,
+          "publishedAt": null,
+          "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+          "status": "verificacion-externa",
+          "text": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5055,
+      "y": 3158
+    },
+    {
+      "id": "f76-kara-mustafa",
+      "name": "Kara Mustafa",
+      "kind": "Persona",
+      "subtitle": "Odsiecz wiedeńska: socorro de Viena",
+      "note": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Odsiecz wiedeńska: socorro de Viena",
+          "timeSec": 3388,
+          "publishedAt": null,
+          "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+          "status": "verificacion-externa",
+          "text": "El material educativo oficial polaco documenta la alianza de 1683 de Juan III Sobieski con Leopoldo I y la victoria del 12 de septiembre ante el ejército de Kara Mustafa. No equivale a una guerra religiosa contemporánea.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7015,
+      "y": 4880
+    },
+    {
+      "id": "f76-husaria",
+      "name": "Husaria polaca",
+      "kind": "Institución histórica",
+      "subtitle": "Participación de la husaria polaca",
+      "note": "El Sejm polaco destaca la aportación de la caballería polaca dentro de la coalición. La victoria no fue obra de un solo ejército.",
+      "source": "https://orka.sejm.gov.pl/proc7.nsf/uchwaly/1132_u.htm",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Participación de la husaria polaca",
+          "timeSec": 3397,
+          "publishedAt": null,
+          "source": "https://orka.sejm.gov.pl/proc7.nsf/uchwaly/1132_u.htm",
+          "status": "verificacion-externa",
+          "text": "El Sejm polaco destaca la aportación de la caballería polaca dentro de la coalición. La victoria no fue obra de un solo ejército.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4406,
+      "y": 4934
+    },
+    {
+      "id": "f76-mubarak",
+      "name": "Hosni Mubarak",
+      "kind": "Persona",
+      "subtitle": "Caída de Hosni Mubarak",
+      "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída de Hosni Mubarak",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt-0",
+          "status": "verificacion-externa",
+          "text": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6293,
+      "y": 3132
+    },
+    {
+      "id": "f76-primavera-arabe",
+      "name": "Primavera Árabe",
+      "kind": "Acontecimiento",
+      "subtitle": "Caída de Hosni Mubarak",
+      "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída de Hosni Mubarak",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt-0",
+          "status": "verificacion-externa",
+          "text": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6119,
+      "y": 5736
+    },
+    {
+      "id": "f76-tahrir",
+      "name": "Plaza de Tahrir",
+      "kind": "Lugar",
+      "subtitle": "Caída de Hosni Mubarak",
+      "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída de Hosni Mubarak",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt-0",
+          "status": "verificacion-externa",
+          "text": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4489,
+      "y": 3698
+    },
+    {
+      "id": "f76-revolucion-egipto-2011",
+      "name": "Revolución egipcia (2011)",
+      "kind": "Acontecimiento",
+      "subtitle": "Caída de Hosni Mubarak",
+      "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída de Hosni Mubarak",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt-0",
+          "status": "verificacion-externa",
+          "text": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7067,
+      "y": 4099
+    },
+    {
+      "id": "f76-scaf",
+      "name": "Consejo Supremo de las Fuerzas Armadas de Egipto",
+      "kind": "Institución",
+      "subtitle": "Caída de Hosni Mubarak",
+      "note": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Caída de Hosni Mubarak",
+          "timeSec": 3582,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt-0",
+          "status": "verificacion-externa",
+          "text": "Las protestas comenzaron el 25/01/2011 y Mubarak dimitió el 11/02/2011. El Consejo Supremo de las Fuerzas Armadas asumió la transición, no los Hermanos Musulmanes directamente.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4895,
+      "y": 5545
+    },
+    {
+      "id": "f76-morsi",
+      "name": "Mohamed Morsi",
+      "kind": "Persona",
+      "subtitle": "Elección y presidencia de Mohamed Morsi",
+      "note": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
+      "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Elección y presidencia de Mohamed Morsi",
+          "timeSec": 3659,
+          "publishedAt": null,
+          "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+          "status": "verificacion-externa",
+          "text": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5520,
+      "y": 3012
+    },
+    {
+      "id": "f76-hermanos-musulmanes",
+      "name": "Hermanos Musulmanes",
+      "kind": "Organización",
+      "subtitle": "Elección y presidencia de Mohamed Morsi",
+      "note": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
+      "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Elección y presidencia de Mohamed Morsi",
+          "timeSec": 3659,
+          "publishedAt": null,
+          "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+          "status": "verificacion-externa",
+          "text": "El servicio de información estatal egipcio registra la proclamación de la victoria el 24/06/2012 y la toma de posesión el 30/06/2012. El proceso de transición fue posterior a la dimisión de Mubarak.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6771,
+      "y": 5302
+    },
+    {
+      "id": "f76-golpe-egipto-2013",
+      "name": "Derrocamiento de Morsi (2013)",
+      "kind": "Acontecimiento",
+      "subtitle": "Crisis constitucional y caída de Morsi",
+      "note": "El proyecto universitario sobre la revolución documenta la declaración constitucional de noviembre de 2012 y el derrocamiento militar del 3/07/2013 tras protestas multitudinarias.",
+      "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Crisis constitucional y caída de Morsi",
+          "timeSec": 3693,
+          "publishedAt": null,
+          "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
+          "status": "verificacion-externa",
+          "text": "El proyecto universitario sobre la revolución documenta la declaración constitucional de noviembre de 2012 y el derrocamiento militar del 3/07/2013 tras protestas multitudinarias.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4301,
+      "y": 4458
+    },
+    {
+      "id": "f76-adli-mansur",
+      "name": "Adli Mansur",
+      "kind": "Persona",
+      "subtitle": "Transición tras el golpe de 2013",
+      "note": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
+      "source": "https://www.wilsoncenter.org/egypt",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Transición tras el golpe de 2013",
+          "timeSec": 3702,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt",
+          "status": "verificacion-externa",
+          "text": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6692,
+      "y": 3412
+    },
+    {
+      "id": "f76-al-sisi",
+      "name": "Abdel Fattah al-Sisi",
+      "kind": "Persona",
+      "subtitle": "Transición tras el golpe de 2013",
+      "note": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
+      "source": "https://www.wilsoncenter.org/egypt",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Transición tras el golpe de 2013",
+          "timeSec": 3702,
+          "publishedAt": null,
+          "source": "https://www.wilsoncenter.org/egypt",
+          "status": "verificacion-externa",
+          "text": "El Wilson Center registra el nombramiento interino de Adli Mansur y la elección de Al-Sisi en 2014. Distinguir protesta popular, golpe militar y posterior presidencia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5635,
+      "y": 5799
+    },
+    {
+      "id": "f76-qatar",
+      "name": "Qatar",
+      "kind": "Estado",
+      "subtitle": "Apoyo financiero de Qatar a Egipto",
+      "note": "El informe CRS de 2013 recoge préstamos y depósitos qataríes anunciados al Estado egipcio. No acredita por sí solo transferencias a organizaciones extremistas europeas; se necesitan receptores, fechas, instrumentos y documentación específica.",
+      "source": "https://www.everycrsreport.com/reports/R43053.html",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Apoyo financiero de Qatar a Egipto",
+          "timeSec": 3761,
+          "publishedAt": null,
+          "source": "https://www.everycrsreport.com/reports/R43053.html",
+          "status": "verificacion-externa",
+          "text": "El informe CRS de 2013 recoge préstamos y depósitos qataríes anunciados al Estado egipcio. No acredita por sí solo transferencias a organizaciones extremistas europeas; se necesitan receptores, fechas, instrumentos y documentación específica.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4803,
+      "y": 3325
+    },
+    {
+      "id": "f76-banco-central-egipto",
+      "name": "Banco Central de Egipto",
+      "kind": "Institución",
+      "subtitle": "Deterioro financiero tras Morsi",
+      "note": "Reuters documentó el 19/09/2013 la devolución de un depósito qatarí de 2.000 millones de dólares tras fracasar la negociación para convertirlo en bonos.",
+      "source": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=82019",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Deterioro financiero tras Morsi",
+          "timeSec": 3761,
+          "publishedAt": null,
+          "source": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=82019",
+          "status": "verificacion-externa",
+          "text": "Reuters documentó el 19/09/2013 la devolución de un depósito qatarí de 2.000 millones de dólares tras fracasar la negociación para convertirlo en bonos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 7088,
+      "y": 4587
+    },
+    {
+      "id": "f76-banco-mundial",
+      "name": "Banco Mundial",
+      "kind": "Institución",
+      "subtitle": "Alfabetización y comportamiento electoral",
+      "note": "La serie UNESCO/Banco Mundial mide alfabetización adulta, pero no permite afirmar que la mayoría de votantes fueran analfabetos ni atribuir causalmente el resultado electoral a esa variable.",
+      "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Alfabetización y comportamiento electoral",
+          "timeSec": 3742,
+          "publishedAt": null,
+          "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+          "status": "verificacion-externa",
+          "text": "La serie UNESCO/Banco Mundial mide alfabetización adulta, pero no permite afirmar que la mayoría de votantes fueran analfabetos ni atribuir causalmente el resultado electoral a esa variable.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4551,
+      "y": 5200
+    },
+    {
+      "id": "f76-turquia",
+      "name": "Turquía",
+      "kind": "Estado",
+      "subtitle": "Intento de golpe en Turquía",
+      "note": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+      "source": "https://hudoc.echr.coe.int/?i=001-192804",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Intento de golpe en Turquía",
+          "timeSec": 3897,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-192804",
+          "status": "verificacion-externa",
+          "text": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6007,
+      "y": 3034
+    },
+    {
+      "id": "f76-golpe-turquia-2016",
+      "name": "Intento de golpe en Turquía (2016)",
+      "kind": "Acontecimiento",
+      "subtitle": "Intento de golpe en Turquía",
+      "note": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+      "source": "https://hudoc.echr.coe.int/?i=001-192804",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Intento de golpe en Turquía",
+          "timeSec": 3897,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-192804",
+          "status": "verificacion-externa",
+          "text": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6396,
+      "y": 5615
+    },
+    {
+      "id": "f76-tedh",
+      "name": "Tribunal Europeo de Derechos Humanos",
+      "kind": "Institución",
+      "subtitle": "Intento de golpe en Turquía",
+      "note": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+      "source": "https://hudoc.echr.coe.int/?i=001-192804",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Intento de golpe en Turquía",
+          "timeSec": 3897,
+          "publishedAt": null,
+          "source": "https://hudoc.echr.coe.int/?i=001-192804",
+          "status": "verificacion-externa",
+          "text": "El TEDH reproduce la comunicación oficial turca sobre el intento de golpe del 15/07/2016 y las medidas posteriores. No verifica la presencia del entrevistado ni atribuye aquí responsabilidades individuales.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4366,
+      "y": 3975
+    },
+    {
+      "id": "f76-segunda-intifada",
+      "name": "Segunda Intifada (2000–2005)",
+      "kind": "Acontecimiento",
+      "subtitle": "Segunda Intifada",
+      "note": "La cronología oficial israelí sitúa la Segunda Intifada entre 2000 y 2005, por lo que 2003 pertenece al periodo, no a su inicio. La presencia del entrevistado no se acredita; la fuente estatal tiene una perspectiva propia.",
+      "source": "https://www.gov.il/en/pages/the-situation-on-the-eve-of-the-second-intifada",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Segunda Intifada",
+          "timeSec": 3904,
+          "publishedAt": null,
+          "source": "https://www.gov.il/en/pages/the-situation-on-the-eve-of-the-second-intifada",
+          "status": "verificacion-externa",
+          "text": "La cronología oficial israelí sitúa la Segunda Intifada entre 2000 y 2005, por lo que 2003 pertenece al periodo, no a su inicio. La presencia del entrevistado no se acredita; la fuente estatal tiene una perspectiva propia.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6971,
+      "y": 3813
+    },
+    {
+      "id": "f76-emiratos",
+      "name": "Emiratos Árabes Unidos",
+      "kind": "Estado",
+      "subtitle": "Declaración de Abdullah bin Zayed",
+      "note": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+      "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Declaración de Abdullah bin Zayed",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5160,
+      "y": 5692
+    },
+    {
+      "id": "f76-abdullah-bin-zayed",
+      "name": "Abdullah bin Zayed Al Nahyan",
+      "kind": "Persona",
+      "subtitle": "Declaración de Abdullah bin Zayed",
+      "note": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+      "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Declaración de Abdullah bin Zayed",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 5226,
+      "y": 3083
+    },
+    {
+      "id": "f76-foro-misk-2017",
+      "name": "Foro de alianzas digitales contra el extremismo (2017)",
+      "kind": "Acontecimiento",
+      "subtitle": "Declaración de Abdullah bin Zayed",
+      "note": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+      "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Declaración de Abdullah bin Zayed",
+          "timeSec": 3937,
+          "publishedAt": null,
+          "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+          "status": "verificacion-externa",
+          "text": "El Ministerio de Exteriores emiratí documenta el foro de mayo de 2017 y las palabras del entonces ministro de Exteriores acerca de extremistas procedentes de países europeos. No acredita toda la cita viral ni una predicción cuantitativa.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 6939,
+      "y": 5051
+    },
+    {
+      "id": "f76-gaza",
+      "name": "Franja de Gaza",
+      "kind": "Lugar",
+      "subtitle": "Frontera egipcia con Gaza y banderas",
+      "note": "Afirmaciones sobre prohibiciones de banderas palestinas y una barrera fronteriza. Pendientes de precisar jurisdicciones, fechas, normas y fuentes independientes. No atribuir una motivación colectiva a los palestinos.",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3993s",
+      "topic3d": "global",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f76-mario-opazo",
+          "title": "Frontera egipcia con Gaza y banderas",
+          "timeSec": 3993,
+          "publishedAt": null,
+          "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3993s",
+          "status": "declaracion-atribuida",
+          "text": "Afirmaciones sobre prohibiciones de banderas palestinas y una barrera fronteriza. Pendientes de precisar jurisdicciones, fechas, normas y fuentes independientes. No atribuir una motivación colectiva a los palestinos.",
+          "audioVerified": false,
+          "minuteVerified": false
+        }
+      ],
+      "x": 4346,
+      "y": 4757
     }
   ],
   "edges": [
@@ -4622,6 +5611,655 @@ window.IDEA_TELARANA_F76_REVIEW = {
       "type": "Contribución cultural",
       "note": "Imprenta establecida por judíos procedentes de España.",
       "source": "https://jewishstudies.washington.edu/sephardic-studies/how-librarians-can-bring-sephardic-figures-out-of-shadows/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-ref-uscirf",
+      "a": "f76-episodio",
+      "b": "f76-uscirf",
+      "type": "Referencia en la revisión",
+      "note": "Persecución religiosa en Nigeria",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3077s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-egipto",
+      "a": "f76-episodio",
+      "b": "f76-egipto",
+      "type": "Referencia en la revisión",
+      "note": "Discriminación religiosa en Egipto",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3100s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-coptos",
+      "a": "f76-episodio",
+      "b": "f76-coptos",
+      "type": "Referencia en la revisión",
+      "note": "Discriminación religiosa en Egipto",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3100s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-conferencia-episcopal",
+      "a": "f76-episodio",
+      "b": "f76-conferencia-episcopal",
+      "type": "Referencia en la revisión",
+      "note": "Comunicado de la Conferencia Episcopal",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3356s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-comunicado-ceuta-2021",
+      "a": "f76-episodio",
+      "b": "f76-comunicado-ceuta-2021",
+      "type": "Referencia en la revisión",
+      "note": "Comunicado de la Conferencia Episcopal",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3356s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-viena-1683",
+      "a": "f76-episodio",
+      "b": "f76-viena-1683",
+      "type": "Referencia en la revisión",
+      "note": "Odsiecz wiedeńska: socorro de Viena",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3388s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-sobieski",
+      "a": "f76-episodio",
+      "b": "f76-sobieski",
+      "type": "Referencia en la revisión",
+      "note": "Odsiecz wiedeńska: socorro de Viena",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3388s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-leopoldo-i",
+      "a": "f76-episodio",
+      "b": "f76-leopoldo-i",
+      "type": "Referencia en la revisión",
+      "note": "Odsiecz wiedeńska: socorro de Viena",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3388s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-kara-mustafa",
+      "a": "f76-episodio",
+      "b": "f76-kara-mustafa",
+      "type": "Referencia en la revisión",
+      "note": "Odsiecz wiedeńska: socorro de Viena",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3388s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-husaria",
+      "a": "f76-episodio",
+      "b": "f76-husaria",
+      "type": "Referencia en la revisión",
+      "note": "Participación de la husaria polaca",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3397s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-mubarak",
+      "a": "f76-episodio",
+      "b": "f76-mubarak",
+      "type": "Referencia en la revisión",
+      "note": "Caída de Hosni Mubarak",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3582s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-primavera-arabe",
+      "a": "f76-episodio",
+      "b": "f76-primavera-arabe",
+      "type": "Referencia en la revisión",
+      "note": "Caída de Hosni Mubarak",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3582s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-tahrir",
+      "a": "f76-episodio",
+      "b": "f76-tahrir",
+      "type": "Referencia en la revisión",
+      "note": "Caída de Hosni Mubarak",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3582s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-revolucion-egipto-2011",
+      "a": "f76-episodio",
+      "b": "f76-revolucion-egipto-2011",
+      "type": "Referencia en la revisión",
+      "note": "Caída de Hosni Mubarak",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3582s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-scaf",
+      "a": "f76-episodio",
+      "b": "f76-scaf",
+      "type": "Referencia en la revisión",
+      "note": "Caída de Hosni Mubarak",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3582s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-morsi",
+      "a": "f76-episodio",
+      "b": "f76-morsi",
+      "type": "Referencia en la revisión",
+      "note": "Elección y presidencia de Mohamed Morsi",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3659s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-hermanos-musulmanes",
+      "a": "f76-episodio",
+      "b": "f76-hermanos-musulmanes",
+      "type": "Referencia en la revisión",
+      "note": "Elección y presidencia de Mohamed Morsi",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3659s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-golpe-egipto-2013",
+      "a": "f76-episodio",
+      "b": "f76-golpe-egipto-2013",
+      "type": "Referencia en la revisión",
+      "note": "Crisis constitucional y caída de Morsi",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3693s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-adli-mansur",
+      "a": "f76-episodio",
+      "b": "f76-adli-mansur",
+      "type": "Referencia en la revisión",
+      "note": "Transición tras el golpe de 2013",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3702s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-al-sisi",
+      "a": "f76-episodio",
+      "b": "f76-al-sisi",
+      "type": "Referencia en la revisión",
+      "note": "Transición tras el golpe de 2013",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3702s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-qatar",
+      "a": "f76-episodio",
+      "b": "f76-qatar",
+      "type": "Referencia en la revisión",
+      "note": "Apoyo financiero de Qatar a Egipto",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3761s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-banco-central-egipto",
+      "a": "f76-episodio",
+      "b": "f76-banco-central-egipto",
+      "type": "Referencia en la revisión",
+      "note": "Deterioro financiero tras Morsi",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3761s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-banco-mundial",
+      "a": "f76-episodio",
+      "b": "f76-banco-mundial",
+      "type": "Referencia en la revisión",
+      "note": "Alfabetización y comportamiento electoral",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3742s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-turquia",
+      "a": "f76-episodio",
+      "b": "f76-turquia",
+      "type": "Referencia en la revisión",
+      "note": "Intento de golpe en Turquía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3897s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-golpe-turquia-2016",
+      "a": "f76-episodio",
+      "b": "f76-golpe-turquia-2016",
+      "type": "Referencia en la revisión",
+      "note": "Intento de golpe en Turquía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3897s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-tedh",
+      "a": "f76-episodio",
+      "b": "f76-tedh",
+      "type": "Referencia en la revisión",
+      "note": "Intento de golpe en Turquía",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3897s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-segunda-intifada",
+      "a": "f76-episodio",
+      "b": "f76-segunda-intifada",
+      "type": "Referencia en la revisión",
+      "note": "Segunda Intifada",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3904s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-emiratos",
+      "a": "f76-episodio",
+      "b": "f76-emiratos",
+      "type": "Referencia en la revisión",
+      "note": "Declaración de Abdullah bin Zayed",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3937s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-abdullah-bin-zayed",
+      "a": "f76-episodio",
+      "b": "f76-abdullah-bin-zayed",
+      "type": "Referencia en la revisión",
+      "note": "Declaración de Abdullah bin Zayed",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3937s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-foro-misk-2017",
+      "a": "f76-episodio",
+      "b": "f76-foro-misk-2017",
+      "type": "Referencia en la revisión",
+      "note": "Declaración de Abdullah bin Zayed",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3937s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-ref-gaza",
+      "a": "f76-episodio",
+      "b": "f76-gaza",
+      "type": "Referencia en la revisión",
+      "note": "Frontera egipcia con Gaza y banderas",
+      "source": "https://www.youtube.com/watch?v=7fRs9ufDbE8&t=3993s",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "referencia-editorial"
+    },
+    {
+      "id": "f76-uscirf-nigeria",
+      "a": "f76-uscirf",
+      "b": "f76-nigeria",
+      "type": "Informe de libertad religiosa",
+      "note": "Documentación de persecución y violencia religiosa.",
+      "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-nigeria",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-uscirf-egipto",
+      "a": "f76-uscirf",
+      "b": "f76-egipto",
+      "type": "Informe de libertad religiosa",
+      "note": "Documentación de restricciones a la libertad religiosa.",
+      "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-coptos-egipto",
+      "a": "f76-coptos",
+      "b": "f76-egipto",
+      "type": "Comunidad religiosa",
+      "note": "Minoría cristiana con presencia histórica en Egipto.",
+      "source": "https://www.uscirf.gov/news-room/releases-statements/uscirf-releases-report-religious-freedom-egypt",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-cee-comunicado",
+      "a": "f76-conferencia-episcopal",
+      "b": "f76-comunicado-ceuta-2021",
+      "type": "Comunicado institucional",
+      "note": "Condena de instrumentalización estatal de migrantes y petición de protección.",
+      "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-comunicado-crisis",
+      "a": "f76-comunicado-ceuta-2021",
+      "b": "f76-ceuta-2021",
+      "type": "Referencia institucional",
+      "note": "Reacción a la crisis fronteriza de mayo de 2021.",
+      "source": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sobieski-viena",
+      "a": "f76-sobieski",
+      "b": "f76-viena-1683",
+      "type": "Mando histórico",
+      "note": "Dirigió la coalición que socorrió Viena.",
+      "source": "https://orka.sejm.gov.pl/proc7.nsf/uchwaly/1132_u.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-leopoldo-sobieski",
+      "a": "f76-leopoldo-i",
+      "b": "f76-sobieski",
+      "type": "Alianza histórica",
+      "note": "Tratado de ayuda mutua de 1683.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-kara-viena",
+      "a": "f76-kara-mustafa",
+      "b": "f76-viena-1683",
+      "type": "Mando histórico",
+      "note": "Gran visir otomano en la campaña de Viena.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-husaria-viena",
+      "a": "f76-husaria",
+      "b": "f76-viena-1683",
+      "type": "Participación histórica",
+      "note": "Participación de caballería polaca.",
+      "source": "https://orka.sejm.gov.pl/proc7.nsf/uchwaly/1132_u.htm",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-otomano-viena",
+      "a": "f76-imperio-otomano",
+      "b": "f76-viena-1683",
+      "type": "Participación histórica",
+      "note": "Derrota otomana en Viena.",
+      "source": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-primavera-egipto",
+      "a": "f76-primavera-arabe",
+      "b": "f76-revolucion-egipto-2011",
+      "type": "Contexto histórico",
+      "note": "Revolución egipcia en el marco de las revueltas árabes.",
+      "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-tahrir-revolucion",
+      "a": "f76-tahrir",
+      "b": "f76-revolucion-egipto-2011",
+      "type": "Lugar histórico",
+      "note": "Centro de protestas de 2011.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-mubarak-revolucion",
+      "a": "f76-mubarak",
+      "b": "f76-revolucion-egipto-2011",
+      "type": "Dimisión",
+      "note": "Renuncia el 11 de febrero de 2011.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-scaf-egipto",
+      "a": "f76-scaf",
+      "b": "f76-egipto",
+      "type": "Gobierno transitorio",
+      "note": "Asume el poder tras la renuncia de Mubarak.",
+      "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-morsi-hermanos",
+      "a": "f76-morsi",
+      "b": "f76-hermanos-musulmanes",
+      "type": "Pertenencia política",
+      "note": "Morsi fue miembro de los Hermanos Musulmanes.",
+      "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-morsi-egipto",
+      "a": "f76-morsi",
+      "b": "f76-egipto",
+      "type": "Presidencia",
+      "note": "Presidente desde junio de 2012 hasta julio de 2013.",
+      "source": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sisi-golpe",
+      "a": "f76-al-sisi",
+      "b": "f76-golpe-egipto-2013",
+      "type": "Intervención militar",
+      "note": "Dirigió la intervención militar que depuso a Morsi.",
+      "source": "https://www.wilsoncenter.org/egypt",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-morsi-golpe",
+      "a": "f76-morsi",
+      "b": "f76-golpe-egipto-2013",
+      "type": "Destitución",
+      "note": "Depuesto por el ejército el 3 de julio de 2013.",
+      "source": "https://egyptrevolution2011.ac.uk/exhibits/show/overview/overview",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-mansur-golpe",
+      "a": "f76-adli-mansur",
+      "b": "f76-golpe-egipto-2013",
+      "type": "Presidencia interina",
+      "note": "Designado presidente interino tras la destitución.",
+      "source": "https://www.wilsoncenter.org/egypt",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-sisi-egipto",
+      "a": "f76-al-sisi",
+      "b": "f76-egipto",
+      "type": "Presidencia",
+      "note": "Electo presidente en 2014.",
+      "source": "https://www.wilsoncenter.org/egypt-0",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-qatar-egipto",
+      "a": "f76-qatar",
+      "b": "f76-egipto",
+      "type": "Apoyo financiero estatal",
+      "note": "Préstamos y depósitos anunciados al Estado egipcio, no prueba de redes extremistas.",
+      "source": "https://www.everycrsreport.com/reports/R43053.html",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-qatar-banco",
+      "a": "f76-qatar",
+      "b": "f76-banco-central-egipto",
+      "type": "Depósito financiero",
+      "note": "Depósito devuelto en septiembre de 2013.",
+      "source": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=82019",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-banco-mundial-egipto",
+      "a": "f76-banco-mundial",
+      "b": "f76-egipto",
+      "type": "Datos estadísticos",
+      "note": "Serie de alfabetización de adultos de UNESCO.",
+      "source": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=EG",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-turquia-golpe",
+      "a": "f76-turquia",
+      "b": "f76-golpe-turquia-2016",
+      "type": "Acontecimiento histórico",
+      "note": "Intento de golpe del 15 de julio de 2016.",
+      "source": "https://hudoc.echr.coe.int/?i=001-192804",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-erdogan-golpe",
+      "a": "f76-erdogan",
+      "b": "f76-golpe-turquia-2016",
+      "type": "Gobierno afectado",
+      "note": "Intento de derrocar al gobierno constitucional.",
+      "source": "https://hudoc.echr.coe.int/?i=001-192804",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-tedh-golpe",
+      "a": "f76-tedh",
+      "b": "f76-golpe-turquia-2016",
+      "type": "Documentación judicial",
+      "note": "Registro judicial de la comunicación del Gobierno turco.",
+      "source": "https://hudoc.echr.coe.int/?i=001-192804",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-abdullah-emiratos",
+      "a": "f76-abdullah-bin-zayed",
+      "b": "f76-emiratos",
+      "type": "Cargo ministerial",
+      "note": "Ministro de Exteriores y Cooperación Internacional en mayo de 2017.",
+      "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
+      "episodeId": "idealab-f76-mario-opazo",
+      "confidence": "documentado",
+      "claimStatus": "hecho-documentado"
+    },
+    {
+      "id": "f76-abdullah-foro",
+      "a": "f76-abdullah-bin-zayed",
+      "b": "f76-foro-misk-2017",
+      "type": "Intervención pública",
+      "note": "Declaraciones sobre cooperación antiextremista.",
+      "source": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2017/5/22/22-05-2017-UAE",
       "episodeId": "idealab-f76-mario-opazo",
       "confidence": "documentado",
       "claimStatus": "hecho-documentado"

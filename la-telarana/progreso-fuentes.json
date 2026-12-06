@@ -10772,10 +10772,10 @@
       "verifiedParticipants": [
         "Mario Opazo"
       ],
-      "sourceNodesDocumented": 95,
-      "sourceRelationsDocumented": 152,
-      "documentaryChecks": 38,
-      "sourceTimelineVerifiedEventsCommitted": 18,
+      "sourceNodesDocumented": 126,
+      "sourceRelationsDocumented": 211,
+      "documentaryChecks": 53,
+      "sourceTimelineVerifiedEventsCommitted": 29,
       "timelineEventIds": [
         "study-f76-concilio-toledo-589",
         "study-f76-abu-bakr-632",
@@ -10794,7 +10794,18 @@
         "study-f76-granada-1492",
         "study-f76-imprenta-1493",
         "study-f76-bando-moriscos-1609",
-        "study-f76-santa-sofia-2020"
+        "study-f76-santa-sofia-2020",
+        "study-f76-viena-1683",
+        "study-f76-protestas-egipto-2011",
+        "study-f76-mubarak-dimision-2011",
+        "study-f76-morsi-victoria-2012",
+        "study-f76-morsi-presidencia-2012",
+        "study-f76-morsi-declaracion-2012",
+        "study-f76-morsi-derrocamiento-2013",
+        "study-f76-egipto-qatar-2013",
+        "study-f76-sisi-eleccion-2014",
+        "study-f76-golpe-turquia-2016",
+        "study-f76-cee-ceuta-2021"
       ],
       "crossSourceTimelineReferences": [
         "study-f01-ceuta-resolucion-pe-2021",
@@ -10805,7 +10816,7 @@
         "study-f41-lepanto-1571"
       ],
       "lastUpdated": "2026-12-06",
-      "qualityNotes": "400/802 fragmentos de Drive hasta 51:17 exclusivo, tres lotes contiguos con hash individual y rangos conservados. Audio sin cotejo. No inferir amenazas colectivas ni guerras contemporáneas de conflictos históricos.",
+      "qualityNotes": "523/802 fragmentos de Drive hasta 01:07:10 exclusivo, cuatro lotes contiguos con hash individual y rangos conservados. Audio sin cotejo. No inferir amenazas colectivas ni financiación extremista de préstamos soberanos.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -10845,6 +10856,16 @@
             "endSec": 3077,
             "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y segundo lote comprobada.",
             "findings": "Capítulos 16–18: Navas y cruzada pontificia, genealogía de Alfonso VIII, Luis IX, Granada y moriscos, 1204/1453, coexistencia otomana, Santa Sofía, Lepanto, Enderûn y devşirme, Cervantes, imprenta sefardí. Analogías contemporáneas no acreditadas."
+          },
+          {
+            "start": 400,
+            "end": 523,
+            "sha256": "612c1235266bb56a0a1dbaa8ecc1b4b0a2cd3d0795e3dba070333f735dbb6cb6",
+            "readAt": "2026-12-06",
+            "startSec": 3077,
+            "endSec": 4030,
+            "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y tercer lote comprobada.",
+            "findings": "Persecución religiosa, Nigeria y Egipto, CEE en Ceuta, Viena y coalición, islamización túrquica (hipótesis pendiente), transición egipcia 2011–2014, Qatar (financiación estatal), golpe turco, Intifada, declaración oficial de ministro emiratí; testimonios, acusaciones colectivas y citas virales no acreditados."
           }
         ]
       },
@@ -10866,17 +10887,21 @@
           [
             267,
             400
+          ],
+          [
+            400,
+            523
           ]
         ],
-        "reviewedSegments": 400,
-        "textCoverage": 49.88,
+        "reviewedSegments": 523,
+        "textCoverage": 65.21,
         "lastReviewed": "2026-12-06",
         "segmentIndex": "zero_based_half_open",
-        "nextSegment": 400,
+        "nextSegment": 523,
         "audioVerified": false,
         "fullEditorialQA": false,
         "strictComplete": false,
-        "unresolved": "Pendientes previos; caballos de San Marcos, genealogías, cronología museística de Santa Sofía, postura francesa en Lepanto, cifras, testimonios personales y cotejo audio. Siguiente capítulo desde 51:17."
+        "unresolved": "Pendientes previos; situación por países de Oriente Medio, citas virales completas, alegaciones de financiación extremista sin trazabilidad, prácticas culturales, testimonios personales, normas de banderas y frontera de Gaza; audio sin cotejo. Continuar desde 01:07:10."
       }
     }
   ],
@@ -10884,9 +10909,9 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 573,
+    "committedVerifiedEvents": 584,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 440,
+    "fromSourceInReview": 451,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11575,7 +11600,18 @@
         "study-f76-granada-1492",
         "study-f76-imprenta-1493",
         "study-f76-bando-moriscos-1609",
-        "study-f76-santa-sofia-2020"
+        "study-f76-santa-sofia-2020",
+        "study-f76-viena-1683",
+        "study-f76-protestas-egipto-2011",
+        "study-f76-mubarak-dimision-2011",
+        "study-f76-morsi-victoria-2012",
+        "study-f76-morsi-presidencia-2012",
+        "study-f76-morsi-declaracion-2012",
+        "study-f76-morsi-derrocamiento-2013",
+        "study-f76-egipto-qatar-2013",
+        "study-f76-sisi-eleccion-2014",
+        "study-f76-golpe-turquia-2016",
+        "study-f76-cee-ceuta-2021"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",
@@ -30722,18 +30758,18 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 50,
+          "percent": 65,
           "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "confidence": "indice_editorial_heuristico_no_cobertura_semantica",
           "audioVerified": false,
           "signals": {
-            "entities": 95,
-            "relations": 152,
+            "entities": 126,
+            "relations": 211,
             "biographies": 0,
-            "statements": 54,
-            "independentChecks": 38,
-            "verifiedTimelineEvents": 18,
+            "statements": 75,
+            "independentChecks": 53,
+            "verifiedTimelineEvents": 29,
             "captionSegments": 802,
             "expectedEntities": 20,
             "expectedStatements": 42
@@ -30756,19 +30792,23 @@
               [
                 267,
                 400
+              ],
+              [
+                400,
+                523
               ]
             ],
-            "reviewedSegments": 400,
-            "textCoverage": 49.88,
+            "reviewedSegments": 523,
+            "textCoverage": 65.21,
             "lastReviewed": "2026-12-06",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 400,
+            "nextSegment": 523,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false,
-            "unresolved": "Pendientes previos; caballos de San Marcos, genealogías, cronología museística de Santa Sofía, postura francesa en Lepanto, cifras, testimonios personales y cotejo audio. Siguiente capítulo desde 51:17."
+            "unresolved": "Pendientes previos; situación por países de Oriente Medio, citas virales completas, alegaciones de financiación extremista sin trazabilidad, prácticas culturales, testimonios personales, normas de banderas y frontera de Gaza; audio sin cotejo. Continuar desde 01:07:10."
           },
-          "nextAction": "Continuar desde fragmento 400 (base cero), 51:17: cristianos perseguidos hoy, tolerancia y Viena."
+          "nextAction": "Continuar desde fragmento 523 (base cero), 01:07:10: drusos, comunidades de Jerusalén, conflicto israelí-palestino, Hamás y alegaciones de alianzas políticas."
         },
         "canonicalDriveReview": {
           "version": 1,
@@ -30809,6 +30849,16 @@
               "endSec": 3077,
               "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y segundo lote comprobada.",
               "findings": "Capítulos 16–18: Navas y cruzada pontificia, genealogía de Alfonso VIII, Luis IX, Granada y moriscos, 1204/1453, coexistencia otomana, Santa Sofía, Lepanto, Enderûn y devşirme, Cervantes, imprenta sefardí. Analogías contemporáneas no acreditadas."
+            },
+            {
+              "start": 400,
+              "end": 523,
+              "sha256": "612c1235266bb56a0a1dbaa8ecc1b4b0a2cd3d0795e3dba070333f735dbb6cb6",
+              "readAt": "2026-12-06",
+              "startSec": 3077,
+              "endSec": 4030,
+              "method": "Lectura directa secuencial de Drive y contraste externo; SHA-256 de fragmentos unidos por LF sin salto final; integridad de documento y tercer lote comprobada.",
+              "findings": "Persecución religiosa, Nigeria y Egipto, CEE en Ceuta, Viena y coalición, islamización túrquica (hipótesis pendiente), transición egipcia 2011–2014, Qatar (financiación estatal), golpe turco, Intifada, declaración oficial de ministro emiratí; testimonios, acusaciones colectivas y citas virales no acreditados."
             }
           ]
         }

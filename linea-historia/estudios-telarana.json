@@ -17302,6 +17302,343 @@
         ],
         "methodologicalLimits": "El contraste acredita el hecho histórico específico, no las analogías religiosas contemporáneas; audio y atribuciones pendientes de cotejo."
       }
+    },
+    {
+      "id": "study-f76-viena-1683",
+      "y": 1683.695890410959,
+      "t": "Batalla de Viena y derrota del ejército otomano",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La coalición liderada por Juan III Sobieski acudió en auxilio de Viena en virtud de su alianza con Leopoldo I y venció a las fuerzas otomanas comandadas por Kara Mustafa el 12 de septiembre de 1683.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1683-09-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://zpe.gov.pl/watek/LP6A43JBQH/29/a/odsiecz-wiedenska/D1VCFHD77"
+        },
+        "relatedTelarana": [
+          "f76-viena-1683",
+          "f76-sobieski",
+          "f76-leopoldo-i",
+          "f76-kara-mustafa",
+          "f76-husaria"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-protestas-egipto-2011",
+      "y": 2011.0657534246575,
+      "t": "Inicio de las protestas de la revolución egipcia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Las manifestaciones contra el régimen de Hosni Mubarak se iniciaron el 25 de enero de 2011, en el contexto de la Primavera Árabe, con reclamaciones de cambios políticos y fin de los abusos policiales.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2011-01-25",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.wilsoncenter.org/egypt-0"
+        },
+        "relatedTelarana": [
+          "f76-revolucion-egipto-2011",
+          "f76-primavera-arabe",
+          "f76-tahrir",
+          "f76-mubarak"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-mubarak-dimision-2011",
+      "y": 2011.1123287671232,
+      "t": "Dimisión de Hosni Mubarak",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Tras semanas de protestas, Hosni Mubarak renunció a la presidencia egipcia el 11 de febrero de 2011. El Consejo Supremo de las Fuerzas Armadas asumió el poder durante el periodo transitorio.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2011-02-11",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.wilsoncenter.org/egypt-0"
+        },
+        "relatedTelarana": [
+          "f76-mubarak",
+          "f76-revolucion-egipto-2011",
+          "f76-scaf"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-morsi-victoria-2012",
+      "y": 2012.4781420765028,
+      "t": "Proclamación de la victoria electoral de Mohamed Morsi",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "La comisión electoral egipcia anunció el 24 de junio de 2012 la victoria de Mohamed Morsi en la segunda vuelta presidencial, tras el periodo de transición militar posterior a la caída de Mubarak.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2012-06-24",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/"
+        },
+        "relatedTelarana": [
+          "f76-morsi",
+          "f76-hermanos-musulmanes",
+          "f76-egipto"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-morsi-presidencia-2012",
+      "y": 2012.4945355191257,
+      "t": "Mohamed Morsi asume la presidencia de Egipto",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Mohamed Morsi tomó posesión como presidente de Egipto el 30 de junio de 2012, poniendo fin a la fase de gobierno directo del Consejo Supremo de las Fuerzas Armadas iniciada en febrero de 2011.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2012-06-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://sis.gov.eg/en/egypt/history/egypts-history/modern-era/"
+        },
+        "relatedTelarana": [
+          "f76-morsi",
+          "f76-egipto",
+          "f76-scaf"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-morsi-declaracion-2012",
+      "y": 2012.8907103825136,
+      "t": "Declaración constitucional de Mohamed Morsi",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El presidente egipcio promulgó una declaración constitucional el 22 de noviembre de 2012 que amplió sus poderes y provocó oposición de sectores políticos y sociales, en un contexto de tensiones institucionales.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2012-11-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.wilsoncenter.org/egypt"
+        },
+        "relatedTelarana": [
+          "f76-morsi",
+          "f76-egipto"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-morsi-derrocamiento-2013",
+      "y": 2013.5013698630137,
+      "t": "Derrocamiento militar de Mohamed Morsi",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El ejército egipcio, liderado por Abdel Fattah al-Sisi, depuso al presidente Mohamed Morsi el 3 de julio de 2013 tras protestas masivas y anunció el nombramiento interino de Adli Mansur.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2013-07-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.wilsoncenter.org/egypt"
+        },
+        "relatedTelarana": [
+          "f76-golpe-egipto-2013",
+          "f76-al-sisi",
+          "f76-morsi",
+          "f76-adli-mansur"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-egipto-qatar-2013",
+      "y": 2013.7150684931507,
+      "t": "Egipto devuelve un depósito de Qatar de 2.000 millones de dólares",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "Reuters informó de la devolución del depósito qatarí por el Banco Central de Egipto tras fracasar las negociaciones para su conversión en bonos. Se trata de financiación estatal documentada, no prueba de financiación ilícita.",
+      "g": [
+        "África",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2013-09-19",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=82019"
+        },
+        "relatedTelarana": [
+          "f76-egipto",
+          "f76-qatar",
+          "f76-banco-central-egipto"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-sisi-eleccion-2014",
+      "y": 2014,
+      "t": "Elección presidencial de Abdel Fattah al-Sisi",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Wilson Center recoge las elecciones presidenciales celebradas en mayo de 2014 tras el periodo interino de Adli Mansur y la proclamación de Al-Sisi como vencedor de los comicios.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2014",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.wilsoncenter.org/egypt-0"
+        },
+        "relatedTelarana": [
+          "f76-al-sisi",
+          "f76-adli-mansur",
+          "f76-egipto"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-golpe-turquia-2016",
+      "y": 2016.535519125683,
+      "t": "Intento fallido de golpe de Estado en Turquía",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Tribunal Europeo de Derechos Humanos reproduce la notificación oficial sobre el intento de golpe del 15 de julio de 2016, dirigido contra el Gobierno y el orden constitucional turcos.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2016-07-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://hudoc.echr.coe.int/?i=001-192804"
+        },
+        "relatedTelarana": [
+          "f76-golpe-turquia-2016",
+          "f76-turquia",
+          "f76-erdogan",
+          "f76-tedh"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f76-cee-ceuta-2021",
+      "y": 2021.3753424657534,
+      "t": "Comunicado de la Conferencia Episcopal sobre Ceuta y Melilla",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 76 · contraste independiente",
+      "d": "El Departamento de Migraciones de la Conferencia Episcopal Española publicó un comunicado de preocupación por la crisis fronteriza, rechazó la instrumentalización estatal de migrantes y pidió proteger sus derechos.",
+      "g": [
+        "Europa",
+        "África"
+      ],
+      "investigation": {
+        "date": "2021-05-18",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 76,
+        "sourceType": "youtube",
+        "sourceTitle": "¿Puede OCCIDENTE CONVIVIR con el ISLAM? - Mario Opazo | Aladetres 209",
+        "sourceUrl": "https://www.youtube.com/watch?v=7fRs9ufDbE8",
+        "confirmedBy": {
+          "label": "Fuente documental independiente",
+          "url": "https://www.conferenciaepiscopal.es/nota-migraciones-ceuta-y-melilla/"
+        },
+        "relatedTelarana": [
+          "f76-comunicado-ceuta-2021",
+          "f76-conferencia-episcopal",
+          "f76-ceuta-2021"
+        ],
+        "methodologicalLimits": "El contraste acredita el hecho histórico específico, no todas las interpretaciones políticas ni testimonios personales del episodio. Audio pendiente de cotejo."
+      }
     }
   ]
 }
