@@ -130,6 +130,10 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/borme/dias/2010/01/25/pdfs/BORME-C-2010-1382.pdf"&&page==="1"&&
   item.image==="./entity-media/borme-c-2010-1382-p1.webp"&&item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const bormeAldama=credit.origin==="https://www.boe.es"&&
+  credit.pathname==="/borme/dias/2022/03/07/pdfs/BORME-A-2022-45-28.pdf"&&page==="43"&&
+  item.image==="./entity-media/borme-aldama-apoderado-2022.webp"&&item.license==="Reutilización con atribución"&&
+  item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const rijks=credit.origin==="https://id.rijksmuseum.nl"&&/^\/[0-9]+$/.test(credit.pathname)&&
   item.image.startsWith("./entity-media/rijksmuseum-")&&item.license==="Public domain";
  const articleId=credit.searchParams.get("id")||"";
@@ -206,7 +210,13 @@ for(const [id,item] of Object.entries(media)){
  const rossiniOpinion=credit.origin==="https://www.govinfo.gov"&&
   credit.pathname==="/content/pkg/USCOURTS-dcd-1_08-mj-00692/pdf/USCOURTS-dcd-1_08-mj-00692-0.pdf"&&page==="1"&&
   item.image==="./entity-media/govinfo-rossini-08-692-p1.webp"&&item.author==="U.S. District Court for the District of Columbia";
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion)&&
+ const dojUsaidReport=credit.pathname==="/criminal/media/1425226/dl"&&page==="52"&&
+  /^\.\/entity-media\/doj-usaid-(?:caso-resumen|watson|barnes|britt|young)-2025\.webp$/.test(item.image);
+ const dojApprioAgreement=credit.pathname==="/criminal/media/1413956/dl"&&page==="1"&&
+  item.image==="./entity-media/doj-usaid-apprio-2025.webp";
+ const dojUsaid=credit.origin==="https://www.justice.gov"&&(dojUsaidReport||dojApprioAgreement)&&
+  item.author==="U.S. Department of Justice · Criminal Division";
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion||dojUsaid)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -262,7 +272,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||bormeLiquidator||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
