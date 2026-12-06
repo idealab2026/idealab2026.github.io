@@ -61,6 +61,16 @@ const fecCommitteeFilings=new Map([
  ["fec-form1-c00693382","/pdf/621/202204159496707621/202204159496707621.pdf"],
  ["fec-form1-c00770495","/pdf/840/202102249428874840/202102249428874840.pdf"]
 ]);
+const spanishCourtExcerptSources=new Map([
+ ["ts-1000-2025-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
+ ["ts-1000-2025-causa-p1","https://www.elindependiente.com/wp-content/uploads/2025/12/2025-12-09-SENTENCIA-1000-2025-de-9-diciembre.pdf#page=1"],
+ ["ts-418-2026-p1","https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf#page=1"],
+ ["ts-418-2026-causa-p1","https://www.lavozdegalicia.es/default/2026/06/22/00171782125049535968338/Fichero/sentencia_caso_mascarillas_220626.pdf#page=1"],
+ ["ts-auto-2025-10-31-p1","https://www.elnacional.cat/uploads/s1/55/26/21/76/auto-31-10-25-psoe.pdf#page=1"],
+ ["ts-auto-2025-11-19-p6","https://s1.ppllstatics.com/rc/www/multimedia/2025/11/19/auto-libertad-cerdan.pdf#page=6"],
+ ["ts-auto-2025-02-04-p1","https://www.newtral.es/wp-content/uploads/2025/02/Auto-diligencias-causa-contratos-pandemia.pdf#page=1"],
+ ["madrid-auto-2026-04-11-p1","https://fuentesinformadas.com/wp-content/uploads/2026/04/AUTO-IMPUTACION-BEGONA-GOMEZ-11.04.2026.pdf#page=1"]
+]);
 for(const [id,item] of Object.entries(media)){
  const node=idMap.get(id);
  assert(node,"La imagen apunta a una entidad inexistente: "+id);
@@ -156,6 +166,12 @@ for(const [id,item] of Object.entries(media)){
   item.license==="Reutilización con atribución"&&
   item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
   /^Recorte de la edición del [0-9]{2}\/[0-9]{2}\/[0-9]{4} · (Asiento|Encabezado del asiento) [0-9]+$/.test(item.caption||"");
+ const bormeIssue=credit.pathname.match(/^\/borme\/dias\/([0-9]{4})\/([0-9]{2})\/([0-9]{2})\/pdfs\/(BORME-A-\1-[0-9]+-[0-9]+)\.pdf$/);
+ const bormeEntry=item.caption?.match(/\basiento ([0-9]+)\b/)?.[1];
+ const bormePdf=credit.origin==="https://www.boe.es"&&bormeIssue&&page&&bormeEntry&&
+  item.image===`./entity-media/${bormeIssue[4].toLowerCase()}-p${page}-${bormeEntry}.webp`&&
+  item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado"&&
+  item.caption.startsWith(`Recorte de la edición del ${bormeIssue[3]}/${bormeIssue[2]}/${bormeIssue[1]} · `);
  const bormeLiquidator=credit.origin==="https://www.boe.es"&&
   credit.pathname==="/borme/dias/2010/01/25/pdfs/BORME-C-2010-1382.pdf"&&page==="1"&&
   item.image==="./entity-media/borme-c-2010-1382-p1.webp"&&item.license==="Reutilización con atribución"&&
@@ -343,7 +359,9 @@ for(const [id,item] of Object.entries(media)){
  const salemJuryWarrant=credit.origin==="https://digitalarchives.sec.state.ma.us"&&
   credit.pathname==="/uncategorised/SO_b5e39fab-01f1-4921-89ec-cfb5daf5b079/"&&
   item.image==="./entity-media/archivo-massachusetts-salem-oat-1692.webp";
- const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
+ const spanishCourtExcerpt=item.provider==="Resolución judicial española · artículo 13 del TRLPI"&&
+  credit.href===spanishCourtExcerptSources.get(item.image.match(/^\.\/entity-media\/([a-z0-9-]+)\.webp$/)?.[1]);
+ const historical=(historicalPlate||vysePage||lucian||misson||upham||treaty||lausanne||unDocument||riJudiciary||abrahamAccords||archiveBook||agapius||patristicPage||artBible||chevalier||berghoeffer||salemJuryWarrant||spanishCourtExcerpt)&&item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const ukCourt=credit.origin==="https://www.judiciary.uk"&&
   credit.pathname==="/wp-content/uploads/2023/10/Zu-Sayn-Wittgenstein-Sayn-v-De-Borbon-Y-Borbon-judgment-060923.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/judicatura-uk-corinna-2023-ewhc-2478.webp"&&
@@ -356,7 +374,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
