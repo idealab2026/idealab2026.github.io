@@ -295,7 +295,11 @@ for(const [id,item] of Object.entries(media)){
  const corkeWebster=credit.origin==="https://kclpure.kcl.ac.uk"&&
   credit.pathname==="/ws/portalfiles/portal/198570192/BY_WHOM_WERE_CORKE_WEBSTER_Publishedonline10January2023_GOLD_VoR_CC_BY_.pdf"&&
   page==="2"&&item.image==="./entity-media/oup-corke-webster-gtac041.webp"&&item.author==="James Corke-Webster";
- const article=galileeStudy||hatnubPaper||wadiQuarry||textileTable||textileSeam||koenigHeading||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
+ const villamizarNote=credit.origin==="https://revistas.usal.es"&&
+  credit.pathname==="/uno/index.php/Studia_Historica/es/article/download/shhmo201941271101/21520/74321"&&page==="12"&&
+  item.image==="./entity-media/usal-perez-alvarez-villamizar-p82.webp"&&item.license==="CC BY-NC-SA 4.0"&&
+  item.author==="María José Pérez Álvarez";
+ const article=villamizarNote||galileeStudy||hatnubPaper||wadiQuarry||textileTable||textileSeam||koenigHeading||((corkeWebster||plos||mdpi||retractedSar||nature||natureSindoneHeading||springer||whiteSands||frontiers||textileMicrograph||textileStudy||fenstanton||intCal20||sarRetraction||barcaccia||cadizSeaLevel||kenDark||brock||karapanagiotis)&&
   item.license==="CC BY 4.0"&&Boolean(item.author?.trim()&&item.caption?.trim()));
  const celex=credit.searchParams.get("uri")||"";
  const eu=credit.origin==="https://eur-lex.europa.eu"&&credit.pathname==="/legal-content/ES/TXT/"&&
@@ -391,7 +395,11 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/transcripts/1-transcript-for-nmt-1-medical-case"&&credit.searchParams.get("seq")==="2318"&&
   item.image==="./entity-media/harvard-nmt01-brandt-1947-p2301.webp"&&
   item.author==="U.S. Military Tribunal I · Harvard Law School Library, Historical & Special Collections";
- const federal=(nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const dojAlKassarVerdict=credit.origin==="https://www.justice.gov"&&
+  credit.pathname==="/archive/usao/nys/pressreleases/November08/alkassarmorenoverdictpr%20.pdf"&&page==="1"&&
+  item.image==="./entity-media/doj-veredicto-al-kassar-2008.webp"&&
+  item.author==="U.S. Department of Justice · U.S. Attorney for the Southern District of New York";
+ const federal=(dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -516,7 +524,7 @@ for(const [id,item] of Object.entries(media)){
    page==="9"&&item.image==="./entity-media/moncloa-listado-medio-2020-p9.webp"&&
    item.author==="Origen de los datos: sitio web de lamoncloa.gob.es"));
  assert(commons||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
- assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
+ assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA|-NC(?:-SA)?)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|OJL 2\.0|OPL 3\.0|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
   const bytes=fs.readFileSync(base+item.image);
