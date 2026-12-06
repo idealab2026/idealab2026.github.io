@@ -54,6 +54,13 @@ const fecExcerptSources=new Map([
  ["fec-policy-reform-50m","/pdf/594/202604159862294594/202604159862294594.pdf#page=6"],
  ["fec-democracy-pac-jstreet-225m","/pdf/590/202602199834794590/202602199834794590.pdf#page=11"]
 ]);
+const fecCommitteeFilings=new Map([
+ ["fec-form1-c00797670","/pdf/673/202201219475070673/202201219475070673.pdf"],
+ ["fec-form1-c00799031","/pdf/432/202402129619760432/202402129619760432.pdf"],
+ ["fec-form1-c00815753","/pdf/565/202402089619719565/202402089619719565.pdf"],
+ ["fec-form1-c00693382","/pdf/621/202204159496707621/202204159496707621.pdf"],
+ ["fec-form1-c00770495","/pdf/840/202102249428874840/202102249428874840.pdf"]
+]);
 for(const [id,item] of Object.entries(media)){
  const node=idMap.get(id);
  assert(node,"La imagen apunta a una entidad inexistente: "+id);
@@ -88,6 +95,10 @@ for(const [id,item] of Object.entries(media)){
  const boeArchive=credit.origin==="https://www.boe.es"&&historicBoe&&page&&
   item.image===`./entity-media/boe-${historicBoe[1]}-${historicBoe[2]}-${historicBoe[3]}-${historicBoe[4].toLowerCase()}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
+ const gazetteRecord=credit.pathname.match(/^\/gazeta\/dias\/(1933\/09\/14|1934\/03\/06)\/pdfs\/(GMD-(?:1933-257|1934-65))\.pdf$/);
+ const gazette=credit.origin==="https://www.boe.es"&&gazetteRecord&&page&&
+  item.image===`./entity-media/boe-gaceta-${gazetteRecord[1].replaceAll("/","-")}-${gazetteRecord[2].toLowerCase()}-p${page}.webp`&&
+  item.license==="Reutilización con atribución"&&item.author==="Basado en datos de la Agencia Estatal Boletín Oficial del Estado";
  const boeHerrero=credit.origin==="https://www.boe.es"&&
   credit.pathname==="/boe/dias/1994/10/06/pdfs/B16596-16672.pdf"&&page==="1"&&
   item.image==="./entity-media/boe-herrero-antena-3-1994-p1.webp"&&
@@ -96,6 +107,10 @@ for(const [id,item] of Object.entries(media)){
  const senate=credit.origin==="https://www.senado.es"&&senateRecord&&page&&
   item.image===`./entity-media/senado-ds-c-${senateRecord[1]}-${senateRecord[2]}-p${page}.webp`&&
   item.license==="Reutilización con atribución"&&item.author==="Senado de España";
+ const senateSignature=credit.origin==="https://www.senado.es"&&
+  credit.pathname==="/web/conocersenado/senadohistoria/senado18341923/senadores/fichasenador/index.html"&&
+  credit.searchParams.get("id1")==="2915"&&item.image==="./entity-media/senado-zulueta-firma-2915.webp"&&
+  item.license==="Public domain"&&item.author==="Pedro Juan de Zulueta y Ceballos · Archivo del Senado";
  const congressPhotoId=credit.searchParams.get("_fotonoticias_fotonId");
  const congressPhotoFile={
   4314:"mocion-congreso-2023",
@@ -115,10 +130,14 @@ for(const [id,item] of Object.entries(media)){
   credit.hash==="#t=6"&&item.image==="./entity-media/congreso-barcenas-2017.webp"&&
   item.caption?.startsWith("Fotograma del 26/06/2017. ");
  const congressStraperlo=credit.pathname==="/docu/PHist/docs/07repu/apendice_7_al_249.pdf"&&
-  page==="1"&&item.image==="./entity-media/congreso-straperlo-1935-p1.webp"&&
+  {"1":["p1"],"2":["p2-gassa","p2-daniel","p2-aurelio"],"3":["p3-galante"]}[page]?.some(suffix=>item.image===`./entity-media/congreso-straperlo-1935-${suffix}.webp`)&&
   item.caption?.startsWith("Recorte de la edición oficial del 25/10/1935. ");
  const congress=(credit.origin==="https://www.congreso.es"&&(congressPhoto||congressExtract||congressStraperlo)||congressStill)&&
   item.license==="Reutilización con atribución"&&item.author==="Congreso de los Diputados";
+ const navarra=credit.origin==="https://gobiernoabierto.navarra.es"&&
+  credit.pathname==="/sites/default/files/assets/files/informacion-juridica/res_1239_de_26_diciembre_2023_adjudicacion.pdf"&&
+  page==="1"&&item.image==="./entity-media/navarra-resolucion-belate-1239-2023-p1.webp"&&
+  item.license==="Reutilización con atribución"&&item.author==="Gobierno de Navarra · Dirección General de Obras Públicas e Infraestructuras";
  const norwayReport=credit.origin==="https://www.regjeringen.no"&&
   credit.pathname==="/contentassets/dfe61a56c81946989cabf12f673e276d/no/pdfa/nou200020000006000dddpdfa.pdf"&&
   ["1","5","29"].includes(page)&&item.image===`./entity-media/archivo-noruega-nou-2000-6-p${page}.webp`&&
@@ -221,6 +240,9 @@ for(const [id,item] of Object.entries(media)){
  const fecExcerpt=credit.origin==="https://docquery.fec.gov"&&
   fecExcerptSources.get(fecExcerptName)===credit.pathname+credit.hash&&
   item.author==="Federal Election Commission"&&item.caption?.startsWith("Recorte del asiento federal");
+ const fecCommittee=credit.origin==="https://docquery.fec.gov"&&page==="1"&&
+  fecCommitteeFilings.get(fecExcerptName)===credit.pathname&&item.author==="Federal Election Commission"&&
+  item.caption?.startsWith("Recorte del encabezado y la denominación de ");
  const eisenhowerArchive=credit.origin==="https://www.eisenhowerlibrary.gov"&&
   credit.pathname==="/sites/default/files/research/online-documents/presidential-appointment-books/1956/april-1956.pdf"&&
   credit.hash==="#page=28"&&item.image==="./entity-media/archivo-eisenhower-artajo-1956-p28.webp"&&
@@ -246,7 +268,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/content/pkg/PPP-2000-book3/pdf/PPP-2000-book3-doc-pg2838.pdf"&&page==="1"&&
   item.image==="./entity-media/govinfo-clinton-israel-forum-2001.webp"&&
   item.author==="Oficina del Registro Federal / National Archives";
- const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
+ const federal=(whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
@@ -304,7 +326,7 @@ for(const [id,item] of Object.entries(media)){
   credit.pathname==="/government/uploads/system/uploads/attachment_data/file/1040994/conflict-stability-and-security-fund-annual-report-2020-2021.pdf"&&
   credit.hash==="#page=1"&&item.image==="./entity-media/govuk-cssf-informe-2020-21.webp"&&
   item.license==="OGL 3"&&item.author==="Gobierno del Reino Unido / Crown copyright";
- assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||boeHerrero||senate||congress||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(commons||museum||openCollection||boe||boeExtract||boePublicationPage||boeArchive||gazette||boeHerrero||senate||senateSignature||congress||navarra||borme||bormeLiquidator||bormeAldama||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukCssf,"Falta una ficha pública de procedencia y licencia: "+id);
  assert(/^(?:CC0(?: 1\.0)?|CC BY(?:-SA)? [1-4]\.\d(?: [A-Za-z]+)?|Public domain|PDM(?: 1\.0)?|OGL 3|Reutilización con atribución)$/i.test(item.license),"Licencia de imagen no admitida");
  if(!/^(?:CC0|PDM|Public domain)/i.test(item.license))assert(item.author?.trim(),"Falta atribución de la imagen de "+id);
  if(item.image.startsWith("./")){
