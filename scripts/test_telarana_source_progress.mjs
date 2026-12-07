@@ -1,4 +1,4 @@
-/* Registro editorial interno: inventario 76, controles dinámicos y privacidad. */
+/* Registro editorial interno: inventario 77, controles dinámicos y privacidad. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
 const feed=JSON.parse(fs.readFileSync("la-telarana/progreso-fuentes.json","utf8"));
@@ -9,10 +9,10 @@ const rows=feed.sourceCatalog.entries;
 const next=rows.find(e=>e.order===feed.nextSource?.order);
 assert(next && next.videoId===feed.nextSource.videoId,"La siguiente fuente no corresponde al catálogo");
 assert.equal(feed.originalCatalogTotal,33);
-assert.equal(feed.total,76);
-assert.equal(rows.length,76);
+assert.equal(feed.total,77);
+assert.equal(rows.length,77);
 const orders=new Set(rows.map(e=>e.order));
-assert.equal(orders.size,76,"Numeración duplicada");
+assert.equal(orders.size,77,"Numeración duplicada");
 const reviewed=new Set(feed.reviewed.map(e=>e.order));
 const inReview=new Set(feed.inReview.map(e=>e.order));
 assert.equal(reviewed.size,feed.reviewed.length);
@@ -21,11 +21,11 @@ for(const id of reviewed)assert(!inReview.has(id),"Fuente simultáneamente termi
 for(const id of [...reviewed,...inReview])assert(orders.has(id),"ID fuera del catálogo");
 assert.equal(feed.counts.reviewedPublished,reviewed.size);
 assert.equal(feed.counts.inReview,inReview.size);
-assert.equal(feed.counts.notStarted,76-reviewed.size-inReview.size);
-assert.equal(feed.counts.pending,76-reviewed.size);
+assert.equal(feed.counts.notStarted,77-reviewed.size-inReview.size);
+assert.equal(feed.counts.pending,77-reviewed.size);
 assert.equal(feed.counts.missingOriginalUrl,rows.filter(e=>!e.originalUrl).length);
 assert.equal(feed.counts.duplicateEntries,rows.filter(e=>e.duplicateOf!==null).length);
-assert.equal(feed.counts.uniqueSources,73);
+assert.equal(feed.counts.uniqueSources,74);
 assert.equal(feed.inventory.notebooks.length,8);
 assert.equal(feed.inventory.notebooks.reduce((n,x)=>n+x.count,0),67);
 assert.equal(feed.inventory.recoveredOriginalEntries,33);
@@ -138,7 +138,7 @@ assert(!page.includes('id="source-review-rows"')&&!page.includes('id="source-rev
 assert(!page.includes('progreso-fuentes.json')&&!page.includes('source-progress.js'));
 assert(!workflow.includes('cp la-telarana/progreso-fuentes.json dist/'));
 assert(!workflow.includes('cp la-telarana/source-progress.js dist/'));
-for(const name of ["fuente-18-epstein-lorenzo-editorial.js","fuente-21-orden-mundial-editorial.js","fuente-09-villarejo-revision.js","fuente-75-lorenzo-ramirez.js","fuente-76-mario-opazo.js"]){
+for(const name of ["fuente-18-epstein-lorenzo-editorial.js","fuente-21-orden-mundial-editorial.js","fuente-09-villarejo-revision.js","fuente-75-lorenzo-ramirez.js","fuente-76-mario-opazo.js","fuente-77-frattini-sabat.js"]){
  assert(page.includes(name),"Falta importar fuente: "+name);
  assert(workflow.includes("cp la-telarana/"+name),"Falta fuente en la distribución pública: "+name);
 }
@@ -163,4 +163,4 @@ for(const i of [8,26,27,28,29,30,31,75]){
 assert(inReview.has(31)&&page.includes('fuente-31-revision-inicial.js')&&
  workflow.includes('cp la-telarana/fuente-31-revision-inicial.js dist/'),
  "F31 debe figurar abierta y distribuida en Pages");
-console.log("OK: 76 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; textos controlados y seguimiento fuera del sitio");
+console.log("OK: 77 fuentes, "+reviewed.size+" revisadas, "+inReview.size+" en revisión; textos controlados y seguimiento fuera del sitio");

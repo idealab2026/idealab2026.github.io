@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06",
-  "scope": "Registro interno de 75 entradas, 72 fuentes distintas y tres duplicaciones de referencias. Cinco aportaciones manuales F70–F74 (Eric Frattini) tienen transcripciones completas en Google Docs con marcas temporales, leídas de vuelta, pero sin cotejo audiovisual. La web no publica esta tabla ni el texto completo de los documentos.",
-  "total": 76,
+  "updatedAt": "2026-12-07",
+  "scope": "Registro de 77 entradas, 74 fuentes distintas y tres referencias duplicadas. F77 incorpora una transcripción manual en Google Docs, lectura textual íntegra de 865 segmentos en cuatro lotes auditados y contraste documental. Audio y QA editorial integral pendientes. La web no publica esta tabla ni el texto completo de los documentos.",
+  "total": 77,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 70,
+    "inReview": 71,
     "notStarted": 3,
-    "pending": 73,
+    "pending": 74,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 73
+    "uniqueSources": 74
   },
   "reviewed": [
     {
@@ -10954,15 +10954,148 @@
         "strictComplete": false,
         "unresolved": "Cobertura textual completa 802/802. Pendientes cotejo audiovisual y QA integral; citas literales, alegaciones de financiación, amenazas, genealogías, testimonios personales y pronósticos sin corroboración específica. No declarar cierre estricto."
       }
+    },
+    {
+      "order": 77,
+      "videoId": "H44aL6VVKXk",
+      "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+      "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-77-frattini-sabat.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Eric Frattini",
+        "Uri Sabat"
+      ],
+      "sourceNodesDocumented": 97,
+      "sourceRelationsDocumented": 135,
+      "documentaryChecks": 82,
+      "sourceTimelineVerifiedEventsCommitted": 15,
+      "timelineEventIds": [
+        "study-f77-tobianski-1948",
+        "study-f77-mossad-fundacion-1949",
+        "study-f77-mossad-reorganizacion-1951",
+        "study-f77-clinton-parametros-2001",
+        "study-f77-barak-elecciones-2001",
+        "study-f77-fakhrizadeh-2020",
+        "study-f77-marruecos-israel-defensa-2021",
+        "study-f77-guerra-israel-iran-2025",
+        "study-f77-ataques-iran-2026",
+        "study-f77-gofman-nombramiento-2026",
+        "study-f77-acuerdo-groenlandia-2026",
+        "study-f77-nvidia-investigacion-2026",
+        "study-f77-atribucion-francia-2026",
+        "study-f77-singapur-aclaracion-2026",
+        "study-f77-cumbre-shenzhen-2026"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-vf150-munich-1972",
+        "study-f72-dispositivos-libano-septiembre-2024",
+        "study-f01-maduro-captura-2026",
+        "study-v2-ceuta-crisis-2026",
+        "a-4-2"
+      ],
+      "lastUpdated": "2026-12-07",
+      "qualityNotes": "865/865 segmentos de Drive, cuatro lotes contiguos con huella individual. Última marca textual 01:50:27; duración del vídeo 01:50:29, sin audio cotejado. Menciones editoriales, comprobaciones, atribuciones oficiales y alegaciones pendientes se distinguen. Los recuentos del módulo no equivalen a altas netas del grafo.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "5907d18065257444140881373480a4912a85f909d090026341a8ef40d5aae0cd",
+        "unit": "caption_segments",
+        "totalUnits": 865,
+        "readbackVerified": true,
+        "lastRead": "2026-12-07",
+        "batches": [
+          {
+            "start": 0,
+            "end": 142,
+            "sha256": "7f04e47a29025a8a4d6846bf9ea630e5b848780e814b6d2066885f6ea8abc691",
+            "readAt": "2026-12-07",
+            "startSec": 0,
+            "endSec": 1102,
+            "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+            "findings": "Introducción, perfil profesional y patrocinio; NVIDIA, Megaspeed y alegaciones de espionaje; rankings de servicios como opinión. Fundación del Mossad en 1949 y reorganización de 1951, Tobianski en 1948, primeros directores, reclutamiento y servicio militar. Se corrigen cronologías y se distingue investigación oficial de culpabilidad o autoría acreditada."
+          },
+          {
+            "start": 142,
+            "end": 349,
+            "sha256": "d67626c603b14ff73e6e2e25c9b7da69f4cc92a14fd413e500005bf744f816aa",
+            "readAt": "2026-12-07",
+            "startSec": 1102,
+            "endSec": 2710,
+            "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+            "findings": "Guerra del Golfo y ataques Scud; anécdotas de alertas, armas, infancia y televisión sin corroboración específica. Clinton, Barak y Arafat: cronología y aceptación de parámetros con reservas. Pegasus, hermanos Dezcallar, buscas de 2024 y Múnich: hechos documentados separados de detalles operativos, balances no acreditados y generalizaciones."
+          },
+          {
+            "start": 349,
+            "end": 505,
+            "sha256": "8a3da6caba6160610e19b229a74bfc4dabdac14eba0980d965f43940fda6cca4",
+            "readAt": "2026-12-07",
+            "startSec": 2710,
+            "endSec": 3869,
+            "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+            "findings": "Fakhrizadeh, asistencia de IA y control remoto; HUMINT y CIA; guerra de junio de 2025 y ataques de febrero de 2026 en Irán. Gofman, Ormuz, Shenzhen, Maduro, reunión petrolera, Crimea y Groenlandia. Fuentes oficiales, atribuciones y testimonios periodísticos distinguidos; no se acreditan pactos secretos, cifras de beneficios ni detalles operativos por asociación."
+          },
+          {
+            "start": 505,
+            "end": 865,
+            "sha256": "19fd68a1a07104f43c6a2f039970c9dba69012d4217f3ed95bbabca38cd6576f",
+            "readAt": "2026-12-07",
+            "startSec": 3869,
+            "endSec": 6627,
+            "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+            "findings": "Expediciones y autobiografía; Ceuta, Marruecos, Israel, normalización y armamento; organización de MI6, CNI, DGSE e inteligencia italiana; cibersabotaje en Francia y atribución gubernamental iraní. Correcciones de cifras, roles, flotas, siglas y fechas. Proyectos de aventura respaldados por promotores; financiación encubierta, intenciones y anécdotas quedan expresamente pendientes."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "5907d18065257444140881373480a4912a85f909d090026341a8ef40d5aae0cd",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 865,
+        "reviewedRanges": [
+          [
+            0,
+            142
+          ],
+          [
+            142,
+            349
+          ],
+          [
+            349,
+            505
+          ],
+          [
+            505,
+            865
+          ]
+        ],
+        "reviewedSegments": 865,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-07",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 865,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Lectura textual íntegra: 865/865 segmentos. Pendientes cotejo audiovisual y QA editorial integral, citas literales, testimonios personales, anuncio televisivo, financiación y supuestos detalles operativos sin prueba específica. No declarar cierre estricto ni verdad de todas las afirmaciones."
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 606,
+    "committedVerifiedEvents": 621,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 473,
+    "fromSourceInReview": 488,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11694,6 +11827,23 @@
         "study-vf150-mashal-1997",
         "study-vf150-yassin-2004",
         "study-vf150-rantisi-2004"
+      ],
+      "77": [
+        "study-f77-tobianski-1948",
+        "study-f77-mossad-fundacion-1949",
+        "study-f77-mossad-reorganizacion-1951",
+        "study-f77-clinton-parametros-2001",
+        "study-f77-barak-elecciones-2001",
+        "study-f77-fakhrizadeh-2020",
+        "study-f77-marruecos-israel-defensa-2021",
+        "study-f77-guerra-israel-iran-2025",
+        "study-f77-ataques-iran-2026",
+        "study-f77-gofman-nombramiento-2026",
+        "study-f77-acuerdo-groenlandia-2026",
+        "study-f77-nvidia-investigacion-2026",
+        "study-f77-atribucion-francia-2026",
+        "study-f77-singapur-aclaracion-2026",
+        "study-f77-cumbre-shenzhen-2026"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",
@@ -11809,8 +11959,8 @@
     "exclusionNote": "Otros 18 cuadernos Cultura (279 entradas) no se incorporan automáticamente a La Telaraña; son en su mayoría libros y materiales de proyectos distintos.",
     "duplicateRecords": 3,
     "uniqueNotebookSources": 64,
-    "extraVideos": 9,
-    "uniqueTotalIncludingExtras": 73,
+    "extraVideos": 10,
+    "uniqueTotalIncludingExtras": 74,
     "allTitlesRecovered": true,
     "entriesWithoutOriginalURL": 3,
     "metadataSource": "TSV de NotebookLM adjuntado por el usuario el 09/11/2026, validado 67/67",
@@ -11822,11 +11972,11 @@
       "82W2taMMsTo"
     ],
     "manualTranscriptionDocsCreated": 6,
-    "manualTranscriptionDocsReceived": 6
+    "manualTranscriptionDocsReceived": 7
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada (F34 duplicada en los enlaces del 13/11/2026); F70–F74: cinco nuevos vídeos aportados el 13/11/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026.",
     "entries": [
       {
         "order": 1,
@@ -30960,6 +31110,150 @@
               "endSec": 6135,
               "method": "Lectura directa secuencial de Drive y contraste externo de fuentes recuperadas; SHA-256 LF sin salto final; integridad de documento y quinto lote comprobada. Último timecode, no fin audiovisual certificado.",
               "findings": "Fecundidad y pronósticos, Fallaci, monarquía marroquí, migración y nacionalidad, Cataluña, integración, velo, Atatürk, TEDH, Ratisbona y aclaraciones, rechazo de cruzada militar y propuesta cultural. Cobertura textual íntegra; pendientes audio, citas y alegaciones no acreditadas."
+            }
+          ]
+        }
+      },
+      {
+        "order": 77,
+        "notebook": null,
+        "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk",
+        "originalUrl": "https://youtu.be/H44aL6VVKXk",
+        "videoId": "H44aL6VVKXk",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 6629,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-07",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 108472,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 865,
+          "manualChapters": 23,
+          "manualTranscriptReceived": true,
+          "manualTranscriptPending": false,
+          "timecodedTranscriptStoredInDrive": false,
+          "untimedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 865,
+          "timecodedTranscriptSha256": "5907d18065257444140881373480a4912a85f909d090026341a8ef40d5aae0cd",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 108472,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "audioVerified": false,
+          "signals": {
+            "entities": 97,
+            "relations": 135,
+            "biographies": 0,
+            "statements": 89,
+            "independentChecks": 82,
+            "verifiedTimelineEvents": 15,
+            "captionSegments": 865
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "5907d18065257444140881373480a4912a85f909d090026341a8ef40d5aae0cd",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 865,
+            "reviewedRanges": [
+              [
+                0,
+                142
+              ],
+              [
+                142,
+                349
+              ],
+              [
+                349,
+                505
+              ],
+              [
+                505,
+                865
+              ]
+            ],
+            "reviewedSegments": 865,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-07",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 865,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Lectura textual íntegra: 865/865 segmentos. Pendientes cotejo audiovisual y QA editorial integral, citas literales, testimonios personales, anuncio televisivo, financiación y supuestos detalles operativos sin prueba específica. No declarar cierre estricto ni verdad de todas las afirmaciones."
+          },
+          "nextAction": "Cotejar audio y nombres dudosos de ASR; QA integral y corroboración de alegaciones operativas, citas, anécdotas y cifras pendientes. Lectura textual terminada; revisión abierta."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "5907d18065257444140881373480a4912a85f909d090026341a8ef40d5aae0cd",
+          "unit": "caption_segments",
+          "totalUnits": 865,
+          "readbackVerified": true,
+          "lastRead": "2026-12-07",
+          "batches": [
+            {
+              "start": 0,
+              "end": 142,
+              "sha256": "7f04e47a29025a8a4d6846bf9ea630e5b848780e814b6d2066885f6ea8abc691",
+              "readAt": "2026-12-07",
+              "startSec": 0,
+              "endSec": 1102,
+              "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+              "findings": "Introducción, perfil profesional y patrocinio; NVIDIA, Megaspeed y alegaciones de espionaje; rankings de servicios como opinión. Fundación del Mossad en 1949 y reorganización de 1951, Tobianski en 1948, primeros directores, reclutamiento y servicio militar. Se corrigen cronologías y se distingue investigación oficial de culpabilidad o autoría acreditada."
+            },
+            {
+              "start": 142,
+              "end": 349,
+              "sha256": "d67626c603b14ff73e6e2e25c9b7da69f4cc92a14fd413e500005bf744f816aa",
+              "readAt": "2026-12-07",
+              "startSec": 1102,
+              "endSec": 2710,
+              "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+              "findings": "Guerra del Golfo y ataques Scud; anécdotas de alertas, armas, infancia y televisión sin corroboración específica. Clinton, Barak y Arafat: cronología y aceptación de parámetros con reservas. Pegasus, hermanos Dezcallar, buscas de 2024 y Múnich: hechos documentados separados de detalles operativos, balances no acreditados y generalizaciones."
+            },
+            {
+              "start": 349,
+              "end": 505,
+              "sha256": "8a3da6caba6160610e19b229a74bfc4dabdac14eba0980d965f43940fda6cca4",
+              "readAt": "2026-12-07",
+              "startSec": 2710,
+              "endSec": 3869,
+              "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+              "findings": "Fakhrizadeh, asistencia de IA y control remoto; HUMINT y CIA; guerra de junio de 2025 y ataques de febrero de 2026 en Irán. Gofman, Ormuz, Shenzhen, Maduro, reunión petrolera, Crimea y Groenlandia. Fuentes oficiales, atribuciones y testimonios periodísticos distinguidos; no se acreditan pactos secretos, cifras de beneficios ni detalles operativos por asociación."
+            },
+            {
+              "start": 505,
+              "end": 865,
+              "sha256": "19fd68a1a07104f43c6a2f039970c9dba69012d4217f3ed95bbabca38cd6576f",
+              "readAt": "2026-12-07",
+              "startSec": 3869,
+              "endSec": 6627,
+              "method": "Lectura directa secuencial del documento nativo de Google Drive y contraste independiente. SHA-256 del texto exacto; lote: líneas de segmentos unidas con LF sin salto final. Las marcas temporales no están cotejadas con el audio.",
+              "findings": "Expediciones y autobiografía; Ceuta, Marruecos, Israel, normalización y armamento; organización de MI6, CNI, DGSE e inteligencia italiana; cibersabotaje en Francia y atribución gubernamental iraní. Correcciones de cifras, roles, flotas, siglas y fechas. Proyectos de aventura respaldados por promotores; financiación encubierta, intenciones y anécdotas quedan expresamente pendientes."
             }
           ]
         }

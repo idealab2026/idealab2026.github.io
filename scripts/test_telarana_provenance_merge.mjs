@@ -50,6 +50,16 @@ assert.equal(duplicate.podcastNotes.length,1);
 assert.equal(duplicate.podcastNotes[0].audioVerified,false);
 assert.equal(duplicate.podcastNotes[0].transcriptSearch,"texto");
 
+// Una entidad muy documentada debe conservar las notas de una fuente nueva.
+const crowded={podcastNotes:Array.from({length:45},(_,i)=>({episodeId:"previa",timeSec:i,text:"Nota previa "+i}))};
+const additions=Array.from({length:60},(_,i)=>({episodeId:"nueva",timeSec:i,text:"Nota nueva "+i,audioVerified:false}));
+assert.equal(context.appendPodcastNotes(crowded,additions),60);
+assert.equal(crowded.podcastNotes.length,105,"No truncar la evidencia al superar 45 notas");
+assert.equal(crowded.podcastNotes.at(-1).text,"Nota nueva 59");
+assert.equal(crowded.podcastNotes.at(-1).audioVerified,false);
+assert.equal(context.appendPodcastNotes(crowded,additions),0,"La conservación de notas debe seguir siendo idempotente");
+assert.equal(crowded.podcastNotes.length,105);
+
 assert.equal(context.sanitizeIndependentBiography({
  text:"Una frase larga de biografía ".repeat(5),source:"https://www.youtube.com/watch?v=a"
 }),null,"Un vídeo no debe presentarse como fuente biográfica independiente");

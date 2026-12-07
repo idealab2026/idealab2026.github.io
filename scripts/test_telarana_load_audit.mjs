@@ -121,12 +121,12 @@ checkEvidence("f72-doc-pagers-hizbula",[
  ["idealab-f72","lebanon.un.org","hecho_verificado_independiente"],
  ["idealab-f73","lebanon.un.org","hecho_verificado_independiente"]
 ]);
-// Cada enlace documental usado en F69–F74 debe estar autorizado para abrirse.
+// Los enlaces documentales de F69–F74 y F77 deben poder abrirse en el panel.
 const hostsMatch=html.match(/var hosts=(\[[^;]+\]);/);
 assert(hostsMatch,"Falta la lista de dominios públicos admitidos");
 const allowedHosts=new Set(JSON.parse(hostsMatch[1]));
 for(const mod of [ctx.window.IDEA_TELARANA_PODCAST_150,
- ...[70,71,72,73,74].map(n=>ctx.window["IDEA_TELARANA_F"+n+"_REVIEW"])]){
+ ...[70,71,72,73,74,77].map(n=>ctx.window["IDEA_TELARANA_F"+n+"_REVIEW"])]){
  for(const item of [...mod.nodes,...mod.edges]){
   for(const url of [item.source,...(item.podcastNotes||[]).map(n=>n.source)]){
    if(!/^https:\/\//i.test(String(url||"")))continue;

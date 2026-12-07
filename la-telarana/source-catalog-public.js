@@ -1,4 +1,4 @@
-/* Catálogo público F01–F75: no incluye transcripciones, documentos privados ni URL internas; porcentaje editorial aproximado. */
+/* Catálogo público F01–F77: enlaces, participantes y cobertura textual auditada cuando existe; sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2213,6 +2213,40 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
         "active": true,
         "reviewedSegments": 802,
         "totalSegments": 802,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 77,
+    "title": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk",
+    "percent": 100,
+    "percentInherited": false,
+    "creator": "Uri Sabat · La Fórmula del Éxito",
+    "participants": [
+      "Eric Frattini",
+      "Uri Sabat"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 19,
+      "targetStatements": 31,
+      "targetReferences": 11,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 89,
+      "recordedChecks": 82,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 865,
+        "totalSegments": 865,
         "complete": false
       }
     }

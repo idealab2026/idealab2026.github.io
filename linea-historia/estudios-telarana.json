@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -1031,7 +1031,14 @@
           "vf150-septiembre-negro",
           "vf150-golda-meir"
         ],
-        "methodologicalLimits": "No atribuir actos posteriores de otros actores a los atacantes ni derivar autorías individuales adicionales del comentario del entrevistado."
+        "methodologicalLimits": "No atribuir actos posteriores de otros actores a los atacantes ni derivar autorías individuales adicionales del comentario del entrevistado.",
+        "otherSourceMentions": [
+          {
+            "sourceOrder": 77,
+            "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=2559s",
+            "note": "F77 aborda Múnich en 42:39–42:58. Se reutiliza el acontecimiento de 1972; no se convierten las posteriores represalias ni la identificación contextual de personas no nombradas en partes del mismo hecho. Audio del episodio pendiente de cotejo."
+          }
+        ]
       }
     },
     {
@@ -2919,6 +2926,11 @@
             "sourceOrder": 73,
             "sourceUrl": "https://www.youtube.com/watch?v=KxrKZU9T_6I&t=5005s",
             "note": "F73 analiza la misma operación desde 01:23:25; NO crear un acontecimiento duplicado."
+          },
+          {
+            "sourceOrder": 77,
+            "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=2314s",
+            "note": "F77 trata las explosiones en 38:34–42:04. La referencia remite a las oleadas del 17 y 18 de septiembre de 2024; no prueba por sí sola el nombre operativo, el método concreto de fabricación ni todas las cifras que ofrece el entrevistado. Audio del episodio pendiente de cotejo."
           }
         ]
       }
@@ -3603,7 +3615,20 @@
           "ce26-ceuta-crisis",
           "ce26-hipotesis-marruecos"
         ],
-        "methodologicalLimits": "Fecha de inicio 30/07/2026, crisis desarrollada también el 31/07/2026. La descripción del podcast no acredita ninguna operación clandestina."
+        "methodologicalLimits": "Fecha de inicio 30/07/2026, crisis desarrollada también el 31/07/2026. La descripción del podcast no acredita ninguna operación clandestina.",
+        "otherSourceMentions": [
+          {
+            "sourceOrder": 77,
+            "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=4328s",
+            "note": "F77 vuelve sobre la crisis desde 01:12:08. Se conserva el hito del 30–31 de julio de 2026. La comparecencia de Interior ofrece una estimación aproximada de 72.000 entradas, distinta de las 82.000 del relato; no acredita autoría israelí ni una orden clandestina del monarca marroquí. Audio del episodio pendiente de cotejo."
+          }
+        ],
+        "additionalSources": [
+          {
+            "label": "Congreso de los Diputados · comparecencia de Interior, 28/08/2026, DSCD-15-CO-611",
+            "url": "https://www.congreso.es/es/busqueda-de-publicaciones?_publicaciones_id_texto=%28DSCD-15-CO-611.CODI.%29&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+          }
+        ]
       }
     },
     {
@@ -8011,7 +8036,20 @@
           "cv26-maduro",
           "cv26-trump"
         ],
-        "methodologicalLimits": "Constancia del acontecimiento, no valoración de legalidad ni vínculo probado con procedimientos españoles."
+        "methodologicalLimits": "Constancia del acontecimiento, no valoración de legalidad ni vínculo probado con procedimientos españoles.",
+        "otherSourceMentions": [
+          {
+            "sourceOrder": 77,
+            "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=3610s",
+            "note": "F77 menciona la captura en 01:00:10–01:00:18. La notificación presidencial al Congreso confirma la operación del 3 de enero de 2026 y el traslado de Maduro y Cilia Flores; no acredita el beneficio económico de cuatrocientos mil millones atribuido al negocio petrolero. Audio del episodio pendiente de cotejo."
+          }
+        ],
+        "additionalSources": [
+          {
+            "label": "Presidencia de Estados Unidos · notificación al Congreso, H. Doc. 119–124",
+            "url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc124/pdf/CDOC-119hdoc124.pdf"
+          }
+        ]
       }
     },
     {
@@ -18295,6 +18333,505 @@
           "f76-emiratos"
         ],
         "methodologicalLimits": "Acredita la intervención y fecha, no la literalidad completa de la cita viral ni una predicción de conflictos. El audio de F76 permanece sin cotejo."
+      }
+    },
+    {
+      "id": "study-f77-tobianski-1948",
+      "y": 1948.4945355191257,
+      "t": "Ejecución errónea de Meir Tobianski tras un consejo de guerra sumario",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "El ingeniero y oficial israelí Meir Tobianski fue ejecutado el 30 de junio de 1948 tras un consejo de guerra sumario por una acusación de espionaje. Una investigación posterior reconoció su inocencia. La documentación del Ministerio de Defensa y de la fiscalía militar israelí permite fechar el hecho después de la proclamación del Estado de Israel.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1948-06-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=750s",
+        "confirmedBy": {
+          "label": "Ministerio de Defensa de Israel · memorial de Meir Tobianski",
+          "url": "https://www.izkor.gov.il/%D7%9E%D7%90%D7%99%D7%A8-%D7%98%D7%95%D7%91%D7%99%20%D7%98%D7%95%D7%91%D7%99%D7%A0%D7%A1%D7%A7%D7%99/en_c43e84c3341f1063af9f0dba7a556500/"
+        },
+        "relatedTelarana": [
+          "vf150-tobianski1948",
+          "vf150-meir-tobianski",
+          "vf150-exoneracion1949"
+        ],
+        "methodologicalLimits": "La acusación original no acredita que Tobianski fuera espía. No se establece que su ejecución causara por sí sola la fundación del Mossad. Audio del episodio pendiente de cotejo.",
+        "additionalSources": [
+          {
+            "label": "Fiscalía militar de las FDI · estudio sobre el caso Tobianski",
+            "url": "https://www.idf.il/media/qcsjlguq/1948-%D7%A4%D7%A8%D7%A9%D7%AA-%D7%98%D7%95%D7%91%D7%99%D7%90%D7%A0%D7%A1%D7%A7%D7%99-%D7%99%D7%95%D7%91%D7%9C-%D7%A9%D7%9E%D7%97%D7%99%D7%A1-3.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f77-mossad-fundacion-1949",
+      "y": 1949.9479452054795,
+      "t": "Fundación formal del organismo coordinador que dio origen al Mossad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "David Ben-Gurión aprobó la creación del organismo central de coordinación de inteligencia el 13 de diciembre de 1949. La historia institucional reproducida por el IICC identifica esta fecha como la fundación del Mossad. Reuven Shiloah fue su primer director, entre 1949 y 1952, según el registro oficial de directores.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1949-12-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=598s",
+        "confirmedBy": {
+          "label": "IICC · reproducción de la historia del sitio oficial del Mossad",
+          "url": "https://www.iicc.org.il/?art_category_id=11&article_id=52&item_id=1&module=articles"
+        },
+        "relatedTelarana": [
+          "vf150-creacion1949",
+          "vf150-mossad",
+          "vf150-david-ben-gurion",
+          "vf150-reuven-shiloah"
+        ],
+        "methodologicalLimits": "Corrige la fecha de diciembre de 1948 sugerida en la entrevista. La constitución de 1949 y la reorganización de marzo de 1951 son fases distintas. Audio del episodio pendiente de cotejo.",
+        "additionalSources": [
+          {
+            "label": "Mossad · registro oficial de directores",
+            "url": "https://www.mossad.gov.il/en/history"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f77-mossad-reorganizacion-1951",
+      "y": 1951.1616438356164,
+      "t": "Reorganización del Mossad bajo la dependencia del primer ministro",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "En marzo de 1951 se creó una autoridad central para la actividad de inteligencia exterior y el Mossad dejó la estructura del Ministerio de Exteriores para depender del primer ministro. La historia institucional sitúa esta reorganización como una etapa posterior a la fundación formal de diciembre de 1949.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1951-03",
+        "datePrecision": "mes",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=796s",
+        "confirmedBy": {
+          "label": "IICC · reproducción de la historia del sitio oficial del Mossad",
+          "url": "https://www.iicc.org.il/?art_category_id=11&article_id=52&item_id=1&module=articles"
+        },
+        "relatedTelarana": [
+          "vf150-reorganizacion1951",
+          "vf150-mossad",
+          "vf150-david-ben-gurion",
+          "vf150-reuven-shiloah"
+        ],
+        "methodologicalLimits": "El documento consultado acredita el mes, no un día concreto. Es contexto corrector de la cronología de la entrevista; el enlace a una entidad previa no aumenta esa precisión. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-clinton-parametros-2001",
+      "y": 2001.0054794520547,
+      "t": "La Casa Blanca comunica que Barak y Arafat aceptan con reservas los parámetros de Clinton",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "En la rueda de prensa del 3 de enero de 2001, el portavoz Jake Siewert afirmó que ambas partes habían aceptado las ideas del presidente Bill Clinton con reservas. La Casa Blanca señaló que quedaban discrepancias y trabajo por hacer antes de alcanzar un acuerdo.",
+      "g": [
+        "América",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2001-01-03",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=1873s",
+        "confirmedBy": {
+          "label": "Archivo de la Casa Blanca · rueda de prensa de Jake Siewert, 03/01/2001",
+          "url": "https://clintonwhitehouse4.archives.gov/library/hot_briefings/January_3_2001.html"
+        },
+        "relatedTelarana": [
+          "vf150-clinton-params-2000",
+          "vf150-bill-clinton",
+          "vf150-ehud-barak",
+          "vf150-yasser-arafat"
+        ],
+        "methodologicalLimits": "Se registra la comunicación oficial y su fecha, no la firma de un acuerdo de paz. Sirve de contexto corrector a la interpretación del episodio; aceptar con reservas no equivale a cerrar una negociación. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-barak-elecciones-2001",
+      "y": 2001.0986301369862,
+      "t": "Ariel Sharon derrota a Ehud Barak en la elección directa de primer ministro",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "La elección especial de primer ministro israelí se celebró el 6 de febrero de 2001. Ariel Sharon derrotó a Ehud Barak, como documentan la Comisión Electoral Central y la historia institucional de la Knéset.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2001-02-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=1849s",
+        "confirmedBy": {
+          "label": "Comisión Electoral Central de Israel · fechas históricas de elecciones",
+          "url": "https://www.gov.il/en/pages/election-committee-history"
+        },
+        "relatedTelarana": [
+          "vf150-ehud-barak",
+          "vf150-ariel-sharon"
+        ],
+        "methodologicalLimits": "La fecha corresponde a la votación, no a la formación del gobierno. Corrige el desplazamiento del episodio a 2002; el resultado electoral no demuestra una causa única del fracaso negociador. Audio del episodio pendiente de cotejo.",
+        "additionalSources": [
+          {
+            "label": "Knéset · biografía institucional de Ariel Sharon",
+            "url": "https://main.knesset.gov.il/EN/About/Pages/sharon.aspx"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f77-fakhrizadeh-2020",
+      "y": 2020.9043715846994,
+      "t": "Asesinato de Mohsen Fakhrizadeh en Absard",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "El científico nuclear iraní Mohsen Fakhrizadeh murió asesinado el 27 de noviembre de 2020 mientras viajaba por Absard, en la provincia de Teherán. El relator especial de Naciones Unidas documentó el asesinato en el párrafo 4 de su informe A/HRC/46/50.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2020-11-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=2804s",
+        "confirmedBy": {
+          "label": "ONU · relator especial sobre Irán, A/HRC/46/50, párrafo 4",
+          "url": "https://documents.un.org/doc/undoc/gen/g21/001/53/pdf/g2100153.pdf"
+        },
+        "relatedTelarana": [
+          "f73-asesinato-fakhrizadeh-2020",
+          "f73-mohsen-fakhrizadeh",
+          "f18-iran"
+        ],
+        "methodologicalLimits": "La fecha y la muerte están documentadas. El informe no prueba los detalles de la inteligencia artificial, el funcionamiento autónomo del arma ni todas las atribuciones operativas narradas en el episodio. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-marruecos-israel-defensa-2021",
+      "y": 2021.8958904109588,
+      "t": "Israel y Marruecos firman un memorando de cooperación en defensa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "Benny Gantz y Abdeltif Loudyi firmaron en Rabat el 24 de noviembre de 2021 un memorando de entendimiento en defensa. El comunicado de las Fuerzas Armadas Reales, difundido por MAP y SNRT, describe un marco para formación, intercambios, transferencia tecnológica y cooperación industrial. El Ministerio de Defensa israelí confirma posteriormente el acuerdo de noviembre de 2021.",
+      "g": [
+        "África",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2021-11-24",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=4745s",
+        "confirmedBy": {
+          "label": "Fuerzas Armadas Reales · comunicado difundido por MAP/SNRT el 24/11/2021",
+          "url": "https://www.snrtnews.com/fr/article/le-maroc-et-isra%C3%ABl-signent-un-m%C3%A9morandum-d%E2%80%99entente-dans-le-domaine-de-la-d%C3%A9fense"
+        },
+        "relatedTelarana": [
+          "f77-mou-israel-marruecos-2021",
+          "rv145-marruecos",
+          "f18-israel"
+        ],
+        "methodologicalLimits": "Es un acuerdo de cooperación distinto de la declaración trilateral de diciembre de 2020. Su existencia no demuestra contratos concretos de F-35, misiles, satélites o un sistema de defensa idéntico al israelí. Audio del episodio pendiente de cotejo.",
+        "additionalSources": [
+          {
+            "label": "Ministerio de Defensa de Israel · cooperación con Marruecos, 10/11/2026",
+            "url": "https://mod.gov.il/en/press-releases/press-room/israel-and-morocco-deepen-defense-cooperation-israel-mod-director-general-leads-delegation-to-morocco-to-strengthen-defense-ties"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f77-guerra-israel-iran-2025",
+      "y": 2025.4465753424658,
+      "t": "Inicio de la guerra entre Israel e Irán de junio de 2025",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "El 13 de junio de 2025 Israel inició una operación militar que incluyó ataques a instalaciones nucleares iraníes. El OIEA documenta ataques entre el 13 y el 24 de junio, con participación posterior de Estados Unidos, y la suspensión de sus actividades de verificación sobre el terreno por motivos de seguridad.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2025-06-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=3143s",
+        "confirmedBy": {
+          "label": "OIEA · informe GOV/2025/50, párrafos 8–11",
+          "url": "https://www.iaea.org/sites/default/files/documents/gov2025-50.pdf"
+        },
+        "relatedTelarana": [
+          "f62-iran2025",
+          "f18-israel",
+          "f18-iran"
+        ],
+        "methodologicalLimits": "La entrada se fecha por el inicio del periodo documentado, que termina el 24 de junio. No acredita conversaciones secretas, planes de asesinato vetados ni decisiones personales de los directores de inteligencia. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-ataques-iran-2026",
+      "y": 2026.158904109589,
+      "t": "Inicio de ataques estadounidenses e israelíes contra Irán y muerte de Alí Jameneí",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "Estados Unidos notificó al Congreso que sus fuerzas atacaron objetivos iraníes el 28 de febrero de 2026. La documentación oficial iraní comunicó el ataque contra Alí Jameneí ese día; la biblioteca del Consejo de la UE registró posteriormente su muerte en los ataques. El acontecimiento se distingue de la guerra de junio de 2025.",
+      "g": [
+        "Asia",
+        "América"
+      ],
+      "investigation": {
+        "date": "2026-02-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=3038s",
+        "confirmedBy": {
+          "label": "Presidencia de Estados Unidos · notificación al Congreso, H. Doc. 119–139",
+          "url": "https://www.govinfo.gov/content/pkg/CDOC-119hdoc139/pdf/CDOC-119hdoc139.pdf"
+        },
+        "relatedTelarana": [
+          "f35-ataques2026",
+          "vf150-ali-khamenei",
+          "f18-iran",
+          "f18-israel",
+          "on-donald-trump"
+        ],
+        "methodologicalLimits": "Las comunicaciones oficiales prueban el reconocimiento de la operación y la muerte, no todas las justificaciones de los gobiernos. No acreditan una reunión secreta previa, una lista de cincuenta víctimas ni una maniobra israelí desconocida para Estados Unidos. Audio del episodio pendiente de cotejo.",
+        "additionalSources": [
+          {
+            "label": "Representación de Irán ante la ONU · carta S/2026/109",
+            "url": "https://digitallibrary.un.org/record/4104578/files/S_2026_109-EN.pdf"
+          },
+          {
+            "label": "Biblioteca del Consejo de la UE · guía sobre Irán, 02/03/2026",
+            "url": "https://www.consilium.europa.eu/en/documents-publications/library/library-blog/posts/a-library-guide-on-iran/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f77-gofman-nombramiento-2026",
+      "y": 2026.4164383561645,
+      "t": "Entrada en vigor del nombramiento de Roman Gofman al frente del Mossad",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "La carta de nombramiento de Roman Gofman como director del Mossad establece efectos desde el 2 de junio de 2026 y un mandato de cinco años. La entrada registra esa fecha de efecto, diferenciada de los anuncios y trámites anteriores.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2026-06-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=3430s",
+        "confirmedBy": {
+          "label": "Oficina del primer ministro de Israel · carta de nombramiento de Roman Gofman",
+          "url": "https://www.gov.il/BlobFolder/news/spoke-mosad120426/he/Gov_Dec_roman120426.pdf"
+        },
+        "relatedTelarana": [
+          "vf150-gofman2026",
+          "vf150-roman-gofman",
+          "vf150-mossad"
+        ],
+        "methodologicalLimits": "El cargo institucional no permite atribuir personalmente a Gofman cada operación mencionada en la entrevista. La fecha usada es la de efectos expresamente consignada en la carta. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-acuerdo-groenlandia-2026",
+      "y": 2026.7232876712328,
+      "t": "Firma del acuerdo de defensa entre Groenlandia, Dinamarca y Estados Unidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "Jens-Frederik Nielsen, Mette Frederiksen y Donald Trump firmaron el 22 de septiembre de 2026, en la sede de la ONU en Nueva York, un acuerdo de defensa y seguridad en el Ártico y el Atlántico Norte. El comunicado danés afirma que respeta la soberanía e integridad territorial del Reino de Dinamarca y la autodeterminación del pueblo groenlandés.",
+      "g": [
+        "Europa",
+        "América"
+      ],
+      "investigation": {
+        "date": "2026-09-22",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=3740s",
+        "confirmedBy": {
+          "label": "Oficina del primer ministro de Dinamarca · acuerdo de Groenlandia, Dinamarca y Estados Unidos",
+          "url": "https://english.stm.dk/press/press-releases/agreement-between-greenland-denmark-and-the-united-states/"
+        },
+        "relatedTelarana": [
+          "f77-acuerdo-groenlandia-2026",
+          "on-donald-trump"
+        ],
+        "methodologicalLimits": "Se documenta la firma, no una anexión estadounidense ni la entrada en vigor, sujeta a procedimientos parlamentarios nacionales. El acuerdo no acredita beneficios privados ni una prohibición general de minería. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-nvidia-investigacion-2026",
+      "y": 2026.8520547945207,
+      "t": "El consejo de NVIDIA anuncia una investigación independiente sobre las informaciones relativas a Jensen Huang",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "El 8 de noviembre de 2026 el consejo de NVIDIA anunció una investigación independiente tras informaciones sobre un posible intento de inteligencia extranjera dirigido a su director ejecutivo, Jensen Huang. La investigación quedaba bajo un comité de consejeros independientes asistidos por asesores externos. El consejo declaró entonces que no tenía motivos para creer comprometidos la seguridad nacional o los secretos de la empresa.",
+      "g": [
+        "América",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2026-11-08",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=404s",
+        "confirmedBy": {
+          "label": "NVIDIA · comunicado de su consejo de administración, 08/11/2026",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/"
+        },
+        "relatedTelarana": [
+          "f77-nvidia-investigacion-2026",
+          "f75-nvidia"
+        ],
+        "methodologicalLimits": "El hecho documentado es el anuncio de la investigación. No establece espionaje del MSS, una filtración comprobada ni la transferencia de quinientos documentos. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-atribucion-francia-2026",
+      "y": 2026.854794520548,
+      "t": "Francia atribuye públicamente a Irán el sabotaje de sistemas de refrigeración comercial",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "El 9 de noviembre de 2026 el Ministerio de Exteriores francés atribuyó a la unidad Shahid Kaveh, vinculada al centro electrónico y cibernético de la Guardia Revolucionaria iraní, una campaña de sabotaje contra controladores de refrigeración. Según la declaración, los ataques afectaron a más de setecientos establecimientos durante la noche del 11 al 12 de octubre. Los servicios franceses publicaron también un informe técnico conjunto.",
+      "g": [
+        "Europa",
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2026-11-09",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=5889s",
+        "confirmedBy": {
+          "label": "France Diplomatie · declaración de atribución del 09/11/2026",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france"
+        },
+        "relatedTelarana": [
+          "f77-atribucion-francia-2026",
+          "f77-ciber-francia-2026",
+          "f77-shahid-kaveh",
+          "vf150-guardia-revolucionaria",
+          "f76-francia"
+        ],
+        "methodologicalLimits": "La fecha del hito es la publicación de la atribución oficial; la noche del ataque se conserva como contexto. Se registra la conclusión pública de las autoridades francesas, no una sentencia judicial ni una verificación independiente de toda su evidencia técnica. Audio del episodio pendiente de cotejo.",
+        "additionalSources": [
+          {
+            "label": "CERT-FR · informe conjunto CERTFR-2026-CTI-009",
+            "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009"
+          }
+        ]
+      }
+    },
+    {
+      "id": "study-f77-singapur-aclaracion-2026",
+      "y": 2026.86301369863,
+      "t": "Singapur publica su explicación sobre las investigaciones de Alice Huang y Megaspeed",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "El Ministerio del Interior de Singapur publicó el 12 de noviembre de 2026 que Alice Huang había sido investigada por posibles infracciones relacionadas con declaraciones sobre servidores, no por espionaje. Informó de una entrevista policial el 24 de junio de 2025 y de la devolución de su pasaporte y salida del país el 26 de febrero de 2026.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2026-11-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=339s",
+        "confirmedBy": {
+          "label": "Ministerio del Interior de Singapur · investigaciones sobre Alice Huang y Megaspeed",
+          "url": "https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/"
+        },
+        "relatedTelarana": [
+          "f77-singapur-aclaracion-2026"
+        ],
+        "methodologicalLimits": "Se fecha el comunicado, no el inicio de la investigación. El registro oficial contradice la fuga ante una detención por contraespionaje narrada en el episodio; no resuelve por sí solo investigaciones de otras jurisdicciones. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f77-cumbre-shenzhen-2026",
+      "y": 2026.8821917808218,
+      "t": "Reunión trilateral de Trump, Xi Jinping y Putin en Shenzhen",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 77 · contraste independiente",
+      "d": "Donald Trump, Xi Jinping y Vladímir Putin participaron en una reunión trilateral en Kylin Villa, Shenzhen, el 19 de noviembre de 2026. La galería oficial de la Casa Blanca identifica la fecha, los participantes y el lugar en las fotografías del encuentro.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2026-11-19",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 77,
+        "sourceType": "youtube",
+        "sourceTitle": "Así Actúan los Servicios Secretos que Manejan el Mundo: Mossad, la CIA y el MSS Chino #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=H44aL6VVKXk&t=3538s",
+        "confirmedBy": {
+          "label": "Casa Blanca · galería oficial de la visita a China, 18–19/11/2026",
+          "url": "https://www.whitehouse.gov/gallery/president-donald-j-trump-visits-china-november-18-19-2026/"
+        },
+        "relatedTelarana": [
+          "f77-cumbre-shenzhen-2026",
+          "on-donald-trump",
+          "f18-xi",
+          "f21-putin"
+        ],
+        "methodologicalLimits": "La existencia del encuentro no demuestra que sus participantes hablaran exclusivamente de negocios ni que acordaran beneficios privados o un reparto secreto de áreas de influencia. Audio del episodio pendiente de cotejo."
       }
     }
   ]
