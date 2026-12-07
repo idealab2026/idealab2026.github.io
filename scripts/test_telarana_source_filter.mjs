@@ -10,8 +10,8 @@ vm.runInNewContext(catalogCode,context,{timeout:3000});
 vm.runInNewContext(filterCode,context,{timeout:5000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const mod=context.window.IdeaLabSourceFilters;
-assert.equal(catalog.length,76,"Catálogo público sin las 76 fuentes esperadas");
-assert.equal(new Set(catalog.map(x=>x.order)).size,76);
+assert.equal(catalog.length,77,"Catálogo público sin las 77 fuentes esperadas");
+assert.equal(new Set(catalog.map(x=>x.order)).size,77);
 assert(catalog.every(x=>typeof x.title==="string"&&!/docs.google.com|drive.google.com|transcripci[oó]n privada/i.test(x.title)));
 assert.equal(mod.sourceForModule({key:"IDEA_TELARANA_PODCAST_150"}),"f69");
 assert.equal(mod.sourceForModule({key:"IDEA_TELARANA_F18_REVIEW",label:"Fuente 18"}),"f18");
@@ -202,4 +202,5 @@ assert(html.includes("sourceControls=window.IdeaLabSourceFilters.mount"));
 const inline=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]).filter(x=>x.includes("var DEMO="));
 assert.equal(inline.length,1,"Script inline principal único");
 new vm.Script(inline[0],{filename:"la-telarana/index.html",timeout:5000});
-console.log("OK: 76 fuentes, selección múltiple/ninguna/todas, provenance de nodos fusionados, no relaciones ajenas, cierre de ficha y sintaxis JS.");
+console.log("OK: 77 fuentes, selección múltiple/ninguna/todas, provenance de nodos fusionados, no relaciones ajenas, cierre de ficha y sintaxis JS.");
+
