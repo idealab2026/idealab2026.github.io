@@ -3,8 +3,8 @@
   "kind": "idealab-montecristo",
   "channelId": "UC_Z6Sw20aaDQYg49671pzzg",
   "channelUrl": "https://www.youtube.com/channel/UC_Z6Sw20aaDQYg49671pzzg",
-  "source": "YouTube public video metadata; chapter titles formatted by the Biblioteca de Montecristo",
-  "lastSynced": "2026-11-09",
+  "source": "YouTube public playlists; supplemented by initially verified vidIQ catalog",
+  "lastSynced": "2026-12-07",
   "books": [
     {
       "slug": "conde-montecristo",
@@ -480,6 +480,15 @@
           "date": "",
           "duration": null,
           "url": "https://www.youtube.com/watch?v=wiDqdxhIaDo"
+        },
+        {
+          "id": "IvHKCY7hbhU",
+          "number": null,
+          "title": "The Count of Monte Cristo — Chapter 73: The Promise",
+          "description": "",
+          "date": "",
+          "duration": null,
+          "url": "https://www.youtube.com/watch?v=IvHKCY7hbhU"
         }
       ],
       "amazonUrl": "https://www.amazon.es/s?i=stripbooks&k=El%20conde%20de%20Montecristo%20Alejandro%20Dumas"
