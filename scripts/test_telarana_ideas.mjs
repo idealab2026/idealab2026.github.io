@@ -16,9 +16,18 @@ assert(ideas.includes('aria-current="page"') && ideas.includes("Telaraña de ide
 assert(!ideas.includes("one-note-seed.js")&&!ideas.includes("graph-3d.js"),"La red de ideas no debe cargar el grafo de entidades");
 assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio modelo");
 assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
-assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="ideas-sources"')&&ideas.includes('id="source-filter"'),"Catálogo común y filtros de ideas requeridos");
-assert(ideas.includes('id="idea-graph"')&&ideas.includes('id="inspector"')&&ideas.includes('id="idea-list"'),"Faltan interacciones del mapa");
+assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="sources-directory"')&&ideas.includes('id="source-filter"'),"Catálogo común y filtros de ideas requeridos");
+assert(ideas.includes('id="network"')&&ideas.includes('id="inspector"')&&ideas.includes('id="gallery"'),"Faltan interacciones del mapa");
 assert(ideas.includes('id="search"')&&ideas.includes('id="kind"')&&ideas.includes('id="focus"'),"Faltan controles");
+
+
+const commonStyle=s=>s.match(/<style>([\s\S]*?)<\/style>/)?.[1];
+assert.equal(commonStyle(ideas),commonStyle(home),"El CSS del marco de ideas debe coincidir literalmente con el de entidades");
+for(const token of ['class="site-header"','class="site-header-inner"','class="site-identity"','class="site-nav"','class="telarana-branches"','class="top-controls"','class="toolbar"','class="workspace"','class="panel graph-panel"','class="panel inspector"','class="overview"','class="metric"','id="rankings-panel"','id="sources-directory"','id="mode"','id="zoom"','id="fullscreen"'])assert(ideas.includes(token)&&home.includes(token),"Marco común ausente: "+token);
+assert(ideas.includes("<h1>Telaraña <i>de ideas.</i></h1>"),"Nombre exacto de la red conceptual");
+assert(ideas.includes('href="../" class="site-nav-link">Entidades')&&ideas.includes('id="header-map" aria-current="page">Ideas'),"Navegación entre ambas redes");
+assert(ideas.includes("Ver listado de ideas")&&ideas.includes("Cuaderno de investigación"),"Terminología del marco");
+assert(!ideas.includes('class="mode-shell"')&&!ideas.includes('class="site-head"'),"No introducir una estética paralela");
 
 const scripts = [...ideas.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length,1,"El motor independiente debe tener un único script interno");
