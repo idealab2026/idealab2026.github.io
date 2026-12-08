@@ -15,7 +15,8 @@ assert(ideas.includes('href="../"') && ideas.includes("Telaraña de entidades"),
 assert(ideas.includes('aria-current="page"') && ideas.includes("Telaraña de ideas"),"Señalización de sección actual ausente");
 assert(!ideas.includes("one-note-seed.js")&&!ideas.includes("graph-3d.js"),"La red de ideas no debe cargar el grafo de entidades");
 assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio modelo");
-assert(ideas.includes("no hallazgos corroborados en las fuentes F01–F82"),"Advertencia epistemológica visible requerida");
+assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
+assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="ideas-sources"')&&ideas.includes('id="source-filter"'),"Catálogo común y filtros de ideas requeridos");
 assert(ideas.includes('id="idea-graph"')&&ideas.includes('id="inspector"')&&ideas.includes('id="idea-list"'),"Faltan interacciones del mapa");
 assert(ideas.includes('id="search"')&&ideas.includes('id="kind"')&&ideas.includes('id="focus"'),"Faltan controles");
 
@@ -54,6 +55,36 @@ for(const edge of graph.edges){
    "Relación con evidencia Fxx sin comprobación original: "+edge.id);
  }
 }
+
+vm.runInNewContext(fs.readFileSync("la-telarana/source-catalog-public.js","utf8"),context,{timeout:3000});
+const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
+const sourceId=s=>"F"+String(s.order).padStart(2,"0");
+const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
+assert(catalog.length>=82 && canonical.size>=79,"No se puede perder el catálogo de fuentes existente");
+const progress=graph.sourceProgress||{};
+const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
+for(const [id,p] of Object.entries(progress)){
+ assert(canonical.has(id),"El progreso de ideas debe pertenecer a una fuente canónica");
+ assert(p.source==="IDEA_LAB_DRIVE_CANONICAL"&&p.hashBasis==="texto_UTF8_devuelto_por_Drive"&&hash(p.sha256)&&p.readbackVerified===true,"Trazabilidad canónica requerida");
+ assert(["caption_segments","characters"].includes(p.unit)&&Number.isSafeInteger(p.totalUnits)&&p.totalUnits>0,"Unidad y total válidos");
+ let end=0;
+ for(const b of p.batches){
+  assert(b.start===end&&Number.isSafeInteger(b.end)&&b.end>b.start&&b.end<=p.totalUnits&&hash(b.sha256)&&/^\d{4}-\d{2}-\d{2}$/.test(b.readAt)&&b.method&&b.findings,"Lotes contiguos auditados");
+  end=b.end;
+ }
+}
+function checkReference(e){
+ assert(canonical.has(e.sourceId),"Referencia a fuente canónica inexistente");
+ const p=progress[e.sourceId];
+ assert(p&&e.anchor&&e.verifiedFromCanonical===true&&e.description&&e.readAt&&e.role,"Referencia textual sin procedencia ni función");
+ const r=p.unit==="caption_segments"?e.segmentRange:e.characterRange;
+ assert(Array.isArray(r)&&r.length===2&&Number.isSafeInteger(r[0])&&Number.isSafeInteger(r[1])&&r[0]>=0&&r[0]<r[1]&&r[1]<=p.batches.at(-1).end,"Pasaje fuera de la cobertura conceptual");
+}
+for(const n of graph.nodes)for(const e of n.evidence)checkReference(e);
+for(const e of graph.edges)for(const ref of e.evidence)checkReference(ref);
+assert(progress.F01?.batches?.at(-1)?.end>=302,"No perder el primer lote conceptual de F01");
+assert(graph.nodes.filter(n=>n.evidence.some(e=>e.sourceId==="F01")).length>=8,"No perder las ocho ideas del primer lote");
+
 assert(graph.nodes.some(n=>n.id==="idea-0001"&&n.status==="sin_contrastar"),"La tesis política inicial no puede presentarse como demostrada");
 assert(graph.nodes.some(n=>n.kind==="objecion"),"El grafo debe permitir objeciones");
 assert(graph.edges.some(e=>e.kind==="cuestiona"),"El grafo debe modelar contradicción o crítica");
