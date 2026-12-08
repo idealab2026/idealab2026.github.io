@@ -301,5 +301,24 @@ function mountTypes(opts){
  renderList();
  return {keys:keys,refresh:renderList,close:function(){open(false)},isFiltering:function(){return selected!==null}};
 }
-global.IdeaLabSourceFilters={scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,filterByTypes:filterByTypes,mountTypes:mountTypes};
+
+/* Un salto por aristas reales: compartir episodio no equivale a vínculo personal. */
+function filterBySelection(nodes,edges,selection){
+ if(!selection||!selection.id)return{nodes,edges};
+ const ids=new Set(nodes.map(n=>n.id));
+ if(selection.kind==="node"){
+  if(!ids.has(selection.id))return{nodes:[],edges:[]};
+  const direct=edges.filter(e=>(e.a===selection.id||e.b===selection.id)&&ids.has(e.a)&&ids.has(e.b));
+  const keep=new Set([selection.id]);
+  direct.forEach(e=>{keep.add(e.a);keep.add(e.b)});
+  return{nodes:nodes.filter(n=>keep.has(n.id)),edges:direct};
+ }
+ if(selection.kind==="edge"){
+  const edge=edges.find(e=>e.id===selection.id&&ids.has(e.a)&&ids.has(e.b));
+  return edge?{nodes:nodes.filter(n=>n.id===edge.a||n.id===edge.b),edges:[edge]}:{nodes:[],edges:[]};
+ }
+ return{nodes,edges};
+}
+
+global.IdeaLabSourceFilters={scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
 })(window);

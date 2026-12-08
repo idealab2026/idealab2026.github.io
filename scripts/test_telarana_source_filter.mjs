@@ -10,6 +10,20 @@ vm.runInNewContext(catalogCode,context,{timeout:3000});
 vm.runInNewContext(filterCode,context,{timeout:5000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const mod=context.window.IdeaLabSourceFilters;
+
+const people=[{id:"f",name:"Feijóo"},{id:"ep",name:"Fuente F80"},{id:"d",name:"Marcial Dorado"},{id:"pp",name:"Partido Popular"},{id:"other",name:"Otra persona mencionada"}];
+const links=[{id:"fe",a:"f",b:"ep"},{id:"eo",a:"ep",b:"other"},{id:"fd",a:"f",b:"d"},{id:"fp",a:"f",b:"pp"}];
+const focused=mod.filterBySelection(people,links,{kind:"node",id:"f"});
+assert.equal(focused.nodes.map(n=>n.id).sort().join(","),"d,ep,f,pp","Solo vecinos inmediatos");
+assert.equal(focused.edges.map(e=>e.id).sort().join(","),"fd,fe,fp");
+assert(!focused.nodes.some(n=>n.id==="other"),"Compartir episodio no crea relación personal");
+assert.equal(mod.filterBySelection(people,links,null).nodes.length,5,"Deseleccionar restaura el mapa completo");
+const focusEdge=mod.filterBySelection(people,links,{kind:"edge",id:"fd"});
+assert.equal(focusEdge.nodes.map(n=>n.id).sort().join(","),"d,f");
+assert.equal(focusEdge.edges.length,1);
+assert.equal(mod.filterBySelection(people,links,{kind:"node",id:"other"}).nodes.length,2);
+assert.equal(mod.filterBySelection(people,links,{kind:"node",id:"invalid"}).nodes.length,0);
+
 assert.equal(catalog.length,82,"Catálogo público sin las 82 fuentes esperadas");
 assert.equal(new Set(catalog.map(x=>x.order)).size,82);
 assert(catalog.every(x=>typeof x.title==="string"&&!/docs.google.com|drive.google.com|transcripci[oó]n privada/i.test(x.title)));
@@ -184,6 +198,8 @@ assert(html.includes('id="entity-type-filter-list"')&&html.includes('id="entity-
 assert(html.includes('typeControls=window.IdeaLabSourceFilters.mountTypes'));
 assert(html.includes('filterByTypes(shownData.nodes,shownData.edges,typeControls.keys())'));
 assert(html.includes('graph3d.setData(shownData.nodes,shownData.edges)'));
+assert(html.includes('filterBySelection(shownData.nodes,shownData.edges,selection)'),"Seleccionar debe filtrar a vecindario");
+assert(html.includes('searchableData=shownData'),"Buscar debe alcanzar al catálogo filtrado, no solo al vecindario");
 assert(html.includes('renderGraph(q)'));
 assert(html.includes('renderGallery(q)'));
 assert(/src="\.\/source-filter\.js\?v=[^"]+"/.test(html),"El filtro debe cargarse con versión de caché");

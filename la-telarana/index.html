@@ -753,18 +753,18 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
 <script src="./fuente-78-gisbert-gallego.js?v=20261208-f78-f79"></script>
 <script src="./fuente-79-vaquero-chapu.js?v=20261208-f78-f79"></script>
-<script src="./fuente-80-feijoo-jordi.js?v=20261208-electoral-f80"></script>
+<script src="./fuente-80-feijoo-jordi.js?v=20261208-f80-dorado1"></script>
 <script src="./fuente-81-sanchez-jordi.js?v=20261208-electoral-f81"></script>
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
 <script src="./source-catalog-public.js?v=20261208-f78-f79"></script>
-<script src="./source-filter.js?v=20261205-entidades"></script>
+<script src="./source-filter.js?v=20261208-filtro-vecindario1"></script>
 <script src="./source-directory.js?v=20261205-entidades"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
 <script>
 (function(){
 "use strict";
 var DEMO={nodes:[{id:"demo-a",name:"Persona A",kind:"Persona",subtitle:"Ejemplo",note:"Identidad ficticia de demostración",x:250,y:220},{id:"demo-b",name:"Persona B",kind:"Persona",subtitle:"Ejemplo",note:"Identidad ficticia de demostración",x:720,y:210},{id:"demo-c",name:"Organización X",kind:"Organización",subtitle:"Ejemplo",note:"Entidad ficticia",x:510,y:430}],edges:[{id:"demo-e1",a:"demo-a",b:"demo-c",type:"Colaboración",confidence:"documentado",note:"Relación ficticia de prueba"},{id:"demo-e2",a:"demo-b",b:"demo-c",type:"Vínculo por investigar",confidence:"hipotesis",note:"Hipótesis ficticia"}]};
-var data={nodes:[],edges:[]},demo=false,seedError=false,view="graph",selection=null,cam={x:0,y:0,s:1},drag=null;var CARD_W=200,CARD_H=120,edgeMode="focus",hoveredNodeId=null,dimensionMode="3d",layoutMode="orb",graph3d=null,localDiagram=null;var photoLookup=new Map(),photoPages=new Map();var sourceTracker=window.IdeaLabSourceFilters?window.IdeaLabSourceFilters.createTracker(window.IDEA_TELARANA_PUBLIC_SOURCES||[]):null,sourceControls=null,typeControls=null,sourceDirectory=null,shownData=data;
+var data={nodes:[],edges:[]},demo=false,seedError=false,view="graph",selection=null,cam={x:0,y:0,s:1},drag=null;var CARD_W=200,CARD_H=120,edgeMode="focus",hoveredNodeId=null,dimensionMode="3d",layoutMode="orb",graph3d=null,localDiagram=null;var photoLookup=new Map(),photoPages=new Map();var sourceTracker=window.IdeaLabSourceFilters?window.IdeaLabSourceFilters.createTracker(window.IDEA_TELARANA_PUBLIC_SOURCES||[]):null,sourceControls=null,typeControls=null,sourceDirectory=null,shownData=data,searchableData=null;
 var $=function(id){return document.getElementById(id)},N=function(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e},NS="http://www.w3.org/2000/svg";
 var S=function(tag,attr){var e=document.createElementNS(NS,tag);Object.keys(attr||{}).forEach(function(k){e.setAttribute(k,String(attr[k]))});return e};
 function sanitizePodcastNotes(value){
@@ -1018,7 +1018,7 @@ function mergeStudy(v){
  return {nodes:addedNodes,edges:addedEdges}
 }
 function fitVisibleGraph(){
- if(!shownData.nodes.length){cam={x:0,y:0,s:1};renderGraph($("search").value.trim().toLocaleLowerCase("es"));return}
+ if(!shownData.nodes.length){cam={x:0,y:0,s:1};renderGraph(selection?"":$("search").value.trim().toLocaleLowerCase("es"));return}
  var xs=shownData.nodes.map(function(n){return Number(n.x)||0}),ys=shownData.nodes.map(function(n){return Number(n.y)||0});
  var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs)+CARD_W,y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys)+CARD_H;
  var scale=Math.min(1.6,1000/Math.max(1,x1-x0),570/Math.max(1,y1-y0));
@@ -1215,12 +1215,13 @@ function setView(){var g=view==="graph";if(typeof syncProductHeader==="function"
 // Priorizar nombres; una mención en notas no debe eclipsar a la persona buscada.
 function searchCandidates(q){
  var key=normalizeEntityName(q);if(!key)return[];
- var names=shownData.nodes.filter(function(n){return normalizeEntityName(n.name).includes(key)});
+ var scope=(searchableData||data).nodes;
+ var names=scope.filter(function(n){return normalizeEntityName(n.name).includes(key)});
  if(names.length)return names.sort(function(a,b){
   var ak=normalizeEntityName(a.name),bk=normalizeEntityName(b.name);
   return Number(bk===key)-Number(ak===key)||Number(bk.startsWith(key))-Number(ak.startsWith(key))||a.name.localeCompare(b.name,"es");
  });
- return shownData.nodes.filter(function(n){return normalizeEntityName((n.subtitle||"")+" "+(n.note||"")).includes(key)}).slice(0,30);
+ return scope.filter(function(n){return normalizeEntityName((n.subtitle||"")+" "+(n.note||"")).includes(key)}).slice(0,30);
 }
 function searchNeighbourhood(q){
  if(!q)return null;
@@ -1242,7 +1243,7 @@ function focusOnSearchEntity(n){
 function renderSearchResults(q){
  var box=$("search-results");box.replaceChildren();box.classList.toggle("hidden",!q);if(!q)return;
  var matches=searchCandidates(q),head=N("div",null,"search-results-head"),title=N("span",matches.length+" resultado"+(matches.length===1?"":"s")+" para «"+q+"»");
- head.append(title);head.append(N("small",matches.length?"Selecciona una entidad para centrar el mapa":"Comprueba la búsqueda o actualiza la página"));
+ head.append(title);head.append(N("small",matches.length?"Selecciona una entidad para mostrar sus conexiones directas":"Comprueba la búsqueda o actualiza la página"));
  box.append(head);
  if(!matches.length){box.append(N("p","No existe una coincidencia en los datos cargados. Comprueba que utilizas la versión actualizada.","search-results-empty"));return}
  var cards=N("div",null,"search-results-list");
@@ -1259,12 +1260,16 @@ function render(){
  var q=$("search").value.toLocaleLowerCase("es").trim();
  shownData=sourceTracker&&sourceControls?sourceTracker.filter(data.nodes,data.edges,sourceControls.keys()):data;
  if(typeControls&&window.IdeaLabSourceFilters)shownData=window.IdeaLabSourceFilters.filterByTypes(shownData.nodes,shownData.edges,typeControls.keys());
+ searchableData=shownData;
+ if(view==="graph"&&selection&&window.IdeaLabSourceFilters)shownData=window.IdeaLabSourceFilters.filterBySelection(shownData.nodes,shownData.edges,selection);
  $("count-nodes").textContent=shownData.nodes.length;
  $("count-edges").textContent=shownData.edges.length;
  $("count-evidence").textContent=shownData.edges.filter(function(e){return !isSourceMentionEdge(e)&&e.claimStatus==="hecho_verificado_independiente"}).length;
  setView();renderSearchResults(q);
- if(dimensionMode==="3d"&&graph3d){graph3d.setData(shownData.nodes,shownData.edges);graph3d.setSelection(selection);graph3d.setQuery(q);graph3d.setEdgeMode(edgeMode)}
- else if(dimensionMode==="2d")renderGraph(q);
+ // Una vez seleccionada una entidad, la búsqueda no debe ocultar sus conexiones.
+ var mapQuery=selection?"":q;
+ if(dimensionMode==="3d"&&graph3d){graph3d.setData(shownData.nodes,shownData.edges);graph3d.setSelection(selection);graph3d.setQuery(mapQuery);graph3d.setEdgeMode(edgeMode)}
+ else if(dimensionMode==="2d")renderGraph(mapQuery);
  if(view!=="graph")renderGallery(q);
  if(localDiagram)localDiagram.update(shownData.nodes,shownData.edges,selection);
  $("local-jump").classList.toggle("hidden",!selection||!localDiagram);
@@ -1356,12 +1361,12 @@ function renderGraph(q){
   group.addEventListener("pointerenter",function(){hoveredNodeId=n.id;refreshEdgeFocus()});group.addEventListener("pointerleave",function(){if(hoveredNodeId===n.id)hoveredNodeId=null;refreshEdgeFocus()});
   // Tarjetas no editables: solo muestran la información al seleccionarlas.
   group.addEventListener("pointerdown",function(e){e.stopPropagation()});
-  group.addEventListener("click",function(e){e.stopPropagation();selection={kind:"node",id:n.id};inspect();render()});
+  group.addEventListener("click",function(e){e.stopPropagation();focusOnSearchEntity(n)});
   g.append(group);
  });
  refreshEdgeFocus();
 }
-function renderGallery(q){var gallery=$("gallery");gallery.replaceChildren();var list=shownData.nodes.filter(function(n){return !q||(n.name+" "+(n.note||"")).toLocaleLowerCase("es").includes(q)});list.forEach(function(n){var card=N("button",null,"gallery-card");var photo=displayPhoto(n);if(photo){var im=N("img");im.src=photo;im.alt=n.name;im.loading="lazy";im.onerror=function(){im.remove();card.prepend(N("div",iconForEntity(n),"ph"))};card.append(im)}else card.append(N("div",iconForEntity(n),"ph"));card.append(N("strong",n.name));card.append(N("small",n.subtitle||n.kind||""));card.addEventListener("click",function(){selection={kind:"node",id:n.id};inspect();render()});gallery.append(card)})}
+function renderGallery(q){var gallery=$("gallery");gallery.replaceChildren();var list=shownData.nodes.filter(function(n){return !q||(n.name+" "+(n.note||"")).toLocaleLowerCase("es").includes(q)});list.forEach(function(n){var card=N("button",null,"gallery-card");var photo=displayPhoto(n);if(photo){var im=N("img");im.src=photo;im.alt=n.name;im.loading="lazy";im.onerror=function(){im.remove();card.prepend(N("div",iconForEntity(n),"ph"))};card.append(im)}else card.append(N("div",iconForEntity(n),"ph"));card.append(N("strong",n.name));card.append(N("small",n.subtitle||n.kind||""));card.addEventListener("click",function(){focusOnSearchEntity(n)});gallery.append(card)})}
 function youtubeTimeLabel(sec){
  sec=Math.max(0,Math.floor(Number(sec)||0));
  var hh=Math.floor(sec/3600),mm=Math.floor((sec%3600)/60),ss=sec%60;
@@ -1753,7 +1758,7 @@ function showRelationshipEndpoints(panel,edge){
  [edge.a,edge.b].forEach(function(id){
   var node=getNode(id);if(!node)return;
   var btn=N("button",node.name);btn.type="button";
-  btn.addEventListener("click",function(){selection={kind:"node",id:id};inspect();render()});
+  btn.addEventListener("click",function(){focusOnSearchEntity(node)});
   section.append(btn)
  });
  panel.append(section)
@@ -2368,7 +2373,7 @@ if(window.IdeaLabGraph3D){
  graph3d=window.IdeaLabGraph3D.create({
   canvas:$("canvas3d"),tooltip:$("tooltip3d"),
   getPhoto:function(n){return displayPhoto(n)},getIcon:function(n){return iconForEntity(n)},
-  onSelect:function(hit){if(hit.kind==="theme"){$("theme3d").value=hit.id;graph3d.setTheme(hit.id);return}selection={kind:hit.kind,id:hit.id};inspect();render()}
+  onSelect:function(hit){if(hit.kind==="theme"){$("theme3d").value=hit.id;graph3d.setTheme(hit.id);return}if(hit.kind==="node"){var target=getNode(hit.id);if(target){focusOnSearchEntity(target);return}}selection={kind:hit.kind,id:hit.id};inspect();render()}
  });
 }
 // Permitir abrir desde un acontecimiento fechado de Línea de la Historia.

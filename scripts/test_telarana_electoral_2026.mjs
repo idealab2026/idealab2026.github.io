@@ -23,6 +23,16 @@ for(const d of files){
  assert(graph.nodes.some(x=>x.kind==="Fuente")&&graph.nodes.some(x=>x.name===graph.metadata.guest));
  const ids=new Set(graph.nodes.map(x=>x.id));assert.equal(ids.size,graph.nodes.length);
  assert(graph.edges.every(e=>ids.has(e.a)&&ids.has(e.b)));
+ if(d.n===80){
+  const pair=graph.edges.find(e=>e.id==="f80-rel-feijoo-marcial-dorado");
+  assert(pair&&pair.a==="f80-alberto-nunez-feijoo"&&pair.b==="f80-marcial-dorado");
+  assert.equal(pair.confidence,"documentado");
+  assert.equal(pair.claimStatus,"hecho_verificado_independiente");
+  assert(pair.source.includes("rtve.es/noticias/20130410/"));
+  assert(pair.note.includes("no acredita participación"));
+  assert.equal(graph.edges.length,34);
+  assert.equal(rec.analysisCoverage.signals.relations,34);
+ }
  assert(html.includes(d.file)&&html.includes('"key":"IDEA_TELARANA_F'+d.n+'_REVIEW"'));
  assert(manifest.includes("cp la-telarana/"+d.file+" dist/la-telarana/"+d.file));
  const entries=history.items.filter(x=>x.investigation?.sourceOrder===d.n);

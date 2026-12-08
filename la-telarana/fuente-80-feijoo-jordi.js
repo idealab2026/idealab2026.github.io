@@ -97,7 +97,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "status": "contraste-documental-del-contexto",
           "finding": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "sources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         },
         {
@@ -123,6 +123,18 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "status": "declaracion-atribuida",
           "finding": "Feijóo valora a Colau, Abascal y Sánchez en campaña; el alegato final se presenta como apelación electoral.",
           "sources": []
+        },
+        {
+          "id": "F80-DORADO-2013",
+          "title": "Trato social reconocido con Marcial Dorado; ausencia de prueba de complicidad delictiva",
+          "timeSec": 3436,
+          "segmentIndex": 484,
+          "status": "hecho_documentado_con_limites",
+          "finding": "Feijóo reconoció ante el Parlamento de Galicia en abril de 2013 encuentros y viajes de ocio con Marcial Dorado durante la década de 1990. La entrevista de Jordi Wild retoma ese episodio en el minuto 57:16. El hecho documentado es el trato social reconocido y las fotografías: no acredita participación de Feijóo en delitos de narcotráfico ni contratos irregulares.",
+          "sources": [
+            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+          ],
+          "audioVerified": false
         }
       ]
     }
@@ -313,7 +325,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -329,7 +341,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         },
         {
@@ -427,6 +439,30 @@ window.IDEA_TELARANA_F80_REVIEW = {
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=0s"
+        },
+        {
+          "episodeId": "idealab-f80-wild",
+          "title": "Feijóo–Marcial Dorado: trato social y viajes de ocio reconocidos",
+          "timeSec": 3436,
+          "publishedAt": "2026-11-13",
+          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "status": "hecho_documentado_con_limites",
+          "text": "Feijóo reconoció ante el Parlamento de Galicia en abril de 2013 encuentros y viajes de ocio con Marcial Dorado durante la década de 1990. La entrevista de Jordi Wild retoma ese episodio en el minuto 57:16. El hecho documentado es el trato social reconocido y las fotografías: no acredita participación de Feijóo en delitos de narcotráfico ni contratos irregulares.",
+          "speaker": "Feijóo responde a Jordi Wild · identificación por contexto textual, audio sin cotejar",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "Ancla de transcripción, sin cotejo audiovisual",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 484,
+            "timecode": "00:57:16",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3436s",
+          "corroboratingSources": [
+            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+          ]
         }
       ],
       "topic3d": "espana",
@@ -548,7 +584,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -564,7 +600,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -585,7 +621,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -601,7 +637,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -1014,6 +1050,30 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "corroboratingSources": [
             "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
           ]
+        },
+        {
+          "episodeId": "idealab-f80-wild",
+          "title": "Feijóo–Marcial Dorado: trato social y viajes de ocio reconocidos",
+          "timeSec": 3436,
+          "publishedAt": "2026-11-13",
+          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "status": "hecho_documentado_con_limites",
+          "text": "Feijóo reconoció ante el Parlamento de Galicia en abril de 2013 encuentros y viajes de ocio con Marcial Dorado durante la década de 1990. La entrevista de Jordi Wild retoma ese episodio en el minuto 57:16. El hecho documentado es el trato social reconocido y las fotografías: no acredita participación de Feijóo en delitos de narcotráfico ni contratos irregulares.",
+          "speaker": "Feijóo responde a Jordi Wild · identificación por contexto textual, audio sin cotejar",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "Ancla de transcripción, sin cotejo audiovisual",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 484,
+            "timecode": "00:57:16",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3436s",
+          "corroboratingSources": [
+            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+          ]
         }
       ],
       "topic3d": "espana",
@@ -1033,7 +1093,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1049,7 +1109,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -1070,7 +1130,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1086,7 +1146,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -1243,7 +1303,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1259,7 +1319,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -1280,7 +1340,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1296,7 +1356,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -1317,7 +1377,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1333,7 +1393,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ],
@@ -1563,7 +1623,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1579,7 +1639,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -1600,7 +1660,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -1616,7 +1676,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -2048,7 +2108,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -2064,7 +2124,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -2085,7 +2145,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -2101,7 +2161,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -2258,7 +2318,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -2274,7 +2334,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -2295,7 +2355,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -2311,7 +2371,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -2332,7 +2392,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "title": "Corrupción, Gürtel y los casos que afectan al PSOE y al PP",
           "timeSec": 3834,
           "publishedAt": "2026-11-13",
-          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "source": "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml",
           "status": "contraste-documental-del-contexto",
           "text": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen.",
           "speaker": "Jordi Wild y Alberto Núñez Feijóo (atribución individual pendiente de verificación auditiva)",
@@ -2348,7 +2408,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3834s",
           "corroboratingSources": [
-            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+            "https://www.rtve.es/noticias/20201014/tribunal-supremo-confirma-del-caso-guertel-ratifica-condena-pp-por-beneficiarse-trama/2045060.shtml"
           ]
         }
       ]
@@ -2554,6 +2614,43 @@ window.IDEA_TELARANA_F80_REVIEW = {
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=2956s"
+        }
+      ]
+    },
+    {
+      "id": "f80-rel-feijoo-marcial-dorado",
+      "a": "f80-alberto-nunez-feijoo",
+      "b": "f80-marcial-dorado",
+      "type": "Trato social y viajes de ocio reconocidos (años 90)",
+      "confidence": "documentado",
+      "note": "Feijóo reconoció ante el Parlamento de Galicia en abril de 2013 encuentros y viajes de ocio con Marcial Dorado durante la década de 1990. La entrevista de Jordi Wild retoma ese episodio en el minuto 57:16. El hecho documentado es el trato social reconocido y las fotografías: no acredita participación de Feijóo en delitos de narcotráfico ni contratos irregulares.",
+      "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+      "episodeId": "idealab-f80-wild",
+      "claimStatus": "hecho_verificado_independiente",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f80-wild",
+          "title": "Feijóo–Marcial Dorado: trato social y viajes de ocio reconocidos",
+          "timeSec": 3436,
+          "publishedAt": "2026-11-13",
+          "source": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml",
+          "status": "hecho_documentado_con_limites",
+          "text": "Feijóo reconoció ante el Parlamento de Galicia en abril de 2013 encuentros y viajes de ocio con Marcial Dorado durante la década de 1990. La entrevista de Jordi Wild retoma ese episodio en el minuto 57:16. El hecho documentado es el trato social reconocido y las fotografías: no acredita participación de Feijóo en delitos de narcotráfico ni contratos irregulares.",
+          "speaker": "Feijóo responde a Jordi Wild · identificación por contexto textual, audio sin cotejar",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "Ancla de transcripción, sin cotejo audiovisual",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 484,
+            "timecode": "00:57:16",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3436s",
+          "corroboratingSources": [
+            "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+          ]
         }
       ]
     }

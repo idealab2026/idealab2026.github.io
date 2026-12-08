@@ -11381,8 +11381,8 @@
         "Alberto Núñez Feijóo"
       ],
       "sourceNodesDocumented": 30,
-      "sourceRelationsDocumented": 33,
-      "documentaryChecks": 2,
+      "sourceRelationsDocumented": 34,
+      "documentaryChecks": 3,
       "sourceTimelineVerifiedEventsCommitted": 3,
       "timelineEventIds": [
         "study-f80-feijoo-xunta-2009",
@@ -11391,7 +11391,7 @@
       ],
       "crossSourceTimelineReferences": [],
       "lastUpdated": "2026-12-08",
-      "qualityNotes": "756 segmentos canónicos auditados en 12 lotes; 100% textual no implica exactitud del audio o verdad de las declaraciones.",
+      "qualityNotes": "756 segmentos canónicos auditados en 12 lotes; 100% textual no implica exactitud del audio o verdad de las declaraciones. En F80 se añade relación Feijóo–Marcial Dorado documentada exclusivamente como trato social y viajes de ocio, corroborada con RTVE 2013, no como participación criminal.",
       "canonicalDriveReview": {
         "version": 1,
         "source": "IDEA_LAB_DRIVE_CANONICAL",
@@ -32430,10 +32430,10 @@
           "audioVerified": false,
           "signals": {
             "entities": 30,
-            "relations": 33,
+            "relations": 34,
             "biographies": 0,
             "statements": 12,
-            "independentChecks": 2,
+            "independentChecks": 3,
             "verifiedTimelineEvents": 3,
             "captionSegments": 756
           },
