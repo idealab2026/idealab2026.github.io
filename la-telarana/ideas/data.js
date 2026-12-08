@@ -21,7 +21,21 @@ window.IDEALAB_IDEAS_GRAPH = {
         "exactQuote": false
       },
       "inquiry": "¿Qué casos concretos, agentes, intenciones y resultados sustentan esta atribución? ¿Se observa el mismo mecanismo en otras ideologías?",
-      "evidence": [],
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:59:36–01:00:44",
+          "segmentRange": [
+            1545,
+            1575
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "F02 vuelve a plantear la relación entre comunicación engañosa, miedo y control; no prueba atribución exclusiva a la izquierda."
+        }
+      ],
       "editorial": "Atribución ideológica pendiente de prueba. Recogida como tesis a investigar, no como hecho acreditado."
     },
     {
@@ -34,7 +48,21 @@ window.IDEALAB_IDEAS_GRAPH = {
       "origin": "desglose_editorial",
       "source": null,
       "inquiry": "Contrastar la literatura sobre framing, tamaño del efecto y condiciones en que desaparece.",
-      "evidence": [],
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:54:25–00:55:19",
+          "segmentRange": [
+            1400,
+            1425
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Analogía sobre discrepancia entre relato y observación, utilizada como encuadre discursivo."
+        }
+      ],
       "editorial": "Mecanismo candidato, todavía sin referencias documentales incorporadas a este grafo."
     },
     {
@@ -47,7 +75,21 @@ window.IDEALAB_IDEAS_GRAPH = {
       "origin": "desglose_editorial",
       "source": null,
       "inquiry": "Definir criterios de validez empírica y lógica para los casos estudiados.",
-      "evidence": [],
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:54:25–00:55:19",
+          "segmentRange": [
+            1400,
+            1425
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contraposición explícita entre lo que se cuenta y lo que se observa."
+        }
+      ],
       "editorial": "Distinción conceptual; no es una medición de opinión pública."
     },
     {
@@ -73,7 +115,21 @@ window.IDEALAB_IDEAS_GRAPH = {
       "origin": "contraste_editorial",
       "source": null,
       "inquiry": "Comparar ejemplos equivalentes entre corrientes y periodos, evitando seleccionar solo casos favorables.",
-      "evidence": [],
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:10:41–01:11:57",
+          "segmentRange": [
+            1840,
+            1875
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistado aborda el patriotismo y menciona actores de distinto signo; no constituye prueba comparativa."
+        }
+      ],
       "editorial": "Contrapregunta necesaria para no dar por probada una generalización."
     },
     {
@@ -86,7 +142,21 @@ window.IDEALAB_IDEAS_GRAPH = {
       "origin": "contraste_editorial",
       "source": null,
       "inquiry": "Definir operativamente la intención, el engaño y la evidencia requerida para atribuir manipulación.",
-      "evidence": [],
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:59:36–01:00:44",
+          "segmentRange": [
+            1545,
+            1575
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Tesis sobre propaganda y falsedades que requiere distinguirlas de comunicación política ordinaria."
+        }
+      ],
       "editorial": "Criterio para evaluar afirmaciones sin convertir las interpretaciones en hechos."
     },
     {
@@ -145,6 +215,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Autodescripción metafórica que contrapone el papel auxiliar y el protagonista."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:54:25–00:55:19",
+          "segmentRange": [
+            1400,
+            1425
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Uso de una metáfora humorística para construir un relato sobre percepción y realidad."
         }
       ],
       "editorial": "La metáfora está documentada en el texto; no acredita el papel real del entrevistado."
@@ -309,6 +392,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de reiteración de una imagen mediática."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:52:40–00:53:14",
+          "segmentRange": [
+            1350,
+            1365
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a la selección informativa de los medios; es una atribución no corroborada."
         }
       ],
       "editorial": "Relato de parte sin contraste. Editar no implica por sí mismo censura ni manipulación."
@@ -368,6 +464,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Describe la función de análisis y transmisión de información a un decisor."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:04:49–00:07:01",
+          "segmentRange": [
+            125,
+            175
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Cuestiona la selección de informes y la información puesta a disposición del órgano de control."
         }
       ],
       "editorial": "La relación es analítica; las acusaciones sobre actuaciones concretas no están corroboradas."
@@ -453,6 +562,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Distingue su valoración general de los profesionales de su crítica a incentivos jerárquicos."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:03:22–00:04:51",
+          "segmentRange": [
+            90,
+            125
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración positiva de profesionales frente a crítica de la dirección política."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:34:35–00:36:02",
+          "segmentRange": [
+            875,
+            910
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la distinción entre actuaciones individuales e instituciones."
         }
       ],
       "editorial": "Distinción conceptual atribuida al entrevistado; no valida sus acusaciones contra personas concretas."
@@ -663,6 +798,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su crítica al trato desigual y a la percepción de impunidad."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:33:49–00:34:37",
+          "segmentRange": [
+            855,
+            875
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Vuelve sobre una supuesta desigualdad de consecuencias de actuaciones."
         }
       ],
       "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
@@ -696,6 +844,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "El entrevistador distingue el servicio de inteligencia de sus responsables y cuestiona una presunta selección informativa por encima de los magistrados."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:05:52–00:07:01",
+          "segmentRange": [
+            150,
+            175
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Plantea una cuestión de comparecencia y control institucional, sin demostrar obstrucción."
         }
       ],
       "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
@@ -821,6 +982,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera el supuesto efecto ejemplarizante de la exposición pública."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:34:10–00:35:45",
+          "segmentRange": [
+            865,
+            900
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera una hipótesis de represalias contra quienes critican, sin corroborarla."
         }
       ],
       "editorial": "No se ha verificado que existiera una estrategia de represalia ni que produjera el efecto descrito."
@@ -959,6 +1133,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión posterior sobre la carga ideológica atribuida a símbolos nacionales."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:10:06–01:11:24",
+          "segmentRange": [
+            1825,
+            1860
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Repite la interpretación del término patriota como etiqueta valorativa."
         }
       ],
       "editorial": "La intervención acredita esa interpretación y reivindicación, no que exista una campaña lingüística ni que sea exclusiva de una ideología."
@@ -1064,6 +1251,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera que la crítica pretendía corregir decisiones, según su autodescripción."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:56:04–00:56:50",
+          "segmentRange": [
+            1450,
+            1470
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Retoma el deber de crítica y la independencia frente a incentivos de ascenso."
         }
       ],
       "editorial": "Es una justificación normativa y autobiográfica del entrevistado, no una certificación de sus actuaciones."
@@ -1110,6 +1310,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Nuevo pasaje que plantea límites y justificación de actuaciones de inteligencia; no se avalan actuaciones extrajudiciales."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:49:47–00:51:47",
+          "segmentRange": [
+            1275,
+            1325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Propone medidas de seguridad cuya legalidad requeriría evaluación independiente."
         }
       ],
       "editorial": "La objeción es editorial y no se atribuye al entrevistado. No se avalan actuaciones violentas ni se incorporan acusaciones sobre servicios concretos como hechos."
@@ -1321,6 +1534,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a una supuesta subordinación de la misión de inteligencia a la protección personal."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:31:51–01:32:53",
+          "segmentRange": [
+            2425,
+            2450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la crítica a la supuesta primacía del interés particular frente al general."
         }
       ],
       "editorial": "Se conserva la tesis general, sin dar por acreditada la atribución concreta."
@@ -1367,6 +1593,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Defiende una actitud preventiva y la exigencia de responsabilidades."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:11:07–00:13:12",
+          "segmentRange": [
+            275,
+            325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de supuestas advertencias no atendidas; no acredita informes ni decisiones."
         }
       ],
       "editorial": "Una advertencia retrospectivamente acertada no acredita por sí sola causalidad."
@@ -1466,6 +1705,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Rechazo expreso de la persecución por orientación sexual y defensa de la libertad personal."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:20:52–00:22:00",
+          "segmentRange": [
+            525,
+            550
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación de que las personas puedan expresar libremente su orientación, sin trasladar datos privados de terceros."
         }
       ],
       "editorial": "La postura normativa se registra sin certificar la experiencia autobiográfica."
@@ -1512,6 +1764,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre secretos personales como carga y vulnerabilidad."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:20:52–00:22:00",
+          "segmentRange": [
+            525,
+            550
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Repite la reflexión sobre estigma y clandestinidad; no confirma coacciones."
         }
       ],
       "editorial": "No se incorporan insinuaciones sobre la vida íntima de personas ni se confirma ningún chantaje."
@@ -1578,6 +1843,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de interferencia entre organismos por falta de comunicación y posterior coordinación."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:46:58–00:48:56",
+          "segmentRange": [
+            1200,
+            1250
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de rivalidad entre organismos, pendiente de corroboración."
         }
       ],
       "editorial": "No se acreditan las operaciones mencionadas."
@@ -1723,6 +2001,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera al cierre su explicación basada en la ausencia de consecuencias."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:33:49–00:34:37",
+          "segmentRange": [
+            855,
+            875
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera su tesis sobre ausencia de consecuencias y responsabilidad."
         }
       ],
       "editorial": "No se validan los importes ni las responsabilidades personales mencionadas."
@@ -1756,6 +2047,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraste entre fortaleza de la sociedad civil y percepción de desmovilización cívica."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:03:40–01:04:39",
+          "segmentRange": [
+            1650,
+            1675
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Destaca una movilización de solidaridad ciudadana en su interpretación."
         }
       ],
       "editorial": "La valoración comparativa es del entrevistado y no está medida."
@@ -1822,6 +2126,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de la prisión preventiva y su duración, según el relato."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:41:46–00:42:21",
+          "segmentRange": [
+            1060,
+            1075
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Repite su relato de duración de prisión preventiva."
         }
       ],
       "editorial": "No se determina aquí la legalidad de la prisión ni se equiparan acusaciones diferentes."
@@ -1888,6 +2205,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Petición de análisis causal y desacuerdo con la explicación atribuida a terceros."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:16:39–01:18:29",
+          "segmentRange": [
+            2000,
+            2050
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Formula dudas sobre un incidente de salud y solicita investigación causal; no se infiere intencionalidad."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -1921,6 +2251,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reivindicación del juez natural frente a cambios de instructor que el entrevistado interpreta como interesados."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:18:26–01:19:14",
+          "segmentRange": [
+            2050,
+            2075
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera su relato sobre el cambio de instructor y el juez natural."
         }
       ],
       "editorial": "El argumento normativo no acredita la alteración alegada de la asignación."
@@ -1967,6 +2310,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Hipótesis del entrevistado acerca de información cuya existencia se habría invocado como presión."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:23:02–00:25:05",
+          "segmentRange": [
+            575,
+            625
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la hipótesis de uso de información privada como presión, sin reproducir acusaciones."
         }
       ],
       "editorial": "No se imputan conductas a personas ni medios como hechos verificados."
@@ -2046,6 +2402,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a la posible invención de fuentes por incentivos económicos u organizativos."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:14:47–01:16:42",
+          "segmentRange": [
+            1950,
+            2000
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribuye incentivos a intermediarios de un conflicto habitacional; necesita evidencia independiente."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -2125,6 +2494,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión explícita sobre estudiar la historia para evitar errores."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:00:28–01:02:05",
+          "segmentRange": [
+            1570,
+            1610
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Vuelve a invocar la historia como instrumento de comprensión."
         }
       ],
       "editorial": "Una analogía histórica no sustituye la evidencia del caso presente."
@@ -2158,6 +2540,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraste entre valoración positiva general de profesionales y crítica a posibles incentivos del ascenso."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:55:16–00:56:50",
+          "segmentRange": [
+            1425,
+            1470
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Repite su tesis sobre ascensos y pérdida de independencia."
         }
       ],
       "editorial": "No se prueba que ascender implique perder independencia ni se da por cierta ninguna coacción."
@@ -2237,6 +2632,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato posterior que vuelve sobre el rechazo de advertencias incómodas."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:11:25–00:12:10",
+          "segmentRange": [
+            285,
+            300
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de rechazo de advertencias incómodas, sin corroborar la conducta."
         }
       ],
       "editorial": "No se valida el porcentaje de informes falsos que afirma el entrevistado."
@@ -2415,6 +2823,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Exposición de una hipótesis causal apoyada en intereses geopolíticos atribuidos, sin verificarla."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:12:50–01:14:10",
+          "segmentRange": [
+            1900,
+            1935
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpreta coincidencias y beneficio político como señales de planificación; no acreditan causalidad."
         }
       ],
       "editorial": "Objeción editorial; no avala la atribución de responsabilidades del entrevistado."
@@ -2474,6 +2895,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Formulación final de una expectativa sobre convocatoria electoral."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:28:59–00:29:58",
+          "segmentRange": [
+            725,
+            750
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconoce una expectativa anterior sobre acontecimientos electorales y formula una interpretación distinta."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:27:16–01:28:12",
+          "segmentRange": [
+            2300,
+            2325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Formula expectativas sobre acontecimientos futuros; registrar sin considerarlas aciertos."
         }
       ],
       "editorial": "No se certifica aquí ningún acierto ni se trata el pronóstico como acontecimiento futuro seguro."
@@ -2599,6 +3046,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento de rivalidad histórica y competencia regional entre Estados."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:09:59–00:10:51",
+          "segmentRange": [
+            245,
+            265
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación de competencia regional e intereses entre países."
         }
       ],
       "editorial": "La tesis de enemistad natural no se adopta como hecho; se incorpora una pregunta comparativa."
@@ -2645,6 +3105,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de divergencia de intereses nacionales en torno a información y cooperación."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:09:13–01:10:21",
+          "segmentRange": [
+            1800,
+            1830
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Compara la continuidad de acuerdos entre servicios de distintos países desde su experiencia declarada."
         }
       ],
       "editorial": "No se corroboran las operaciones ni los intereses concretos atribuidos."
@@ -2678,6 +3151,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación de gestos relativos a banderas y de su carga ideológica."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:10:06–01:11:01",
+          "segmentRange": [
+            1825,
+            1850
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la interpretación de símbolos nacionales como señales políticas."
         }
       ],
       "editorial": "No se prueba que un símbolo o gesto explique por sí solo decisiones internacionales."
@@ -2711,6 +3197,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraposición retórica entre discurso moderado y acciones, acompañada de una impresión personal."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:11:55–01:13:04",
+          "segmentRange": [
+            1875,
+            1905
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contrapone declaraciones públicas y conducta política según su valoración."
         }
       ],
       "editorial": "La caracterización personal no se valida; no se deduce intención engañosa del estilo discursivo."
@@ -2744,6 +3243,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reconocimiento expreso de que una impresión personal procede de intuición y experiencia."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:12:50–01:14:10",
+          "segmentRange": [
+            1900,
+            1935
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Formula inferencias a partir de su juicio personal sobre coincidencias."
         }
       ],
       "editorial": "La intuición no acredita rasgos psicológicos ni actuaciones concretas."
@@ -2777,6 +3289,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión autobiográfica sobre conciencia, prudencia, compromiso y consecuencias personales."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:56:04–00:56:50",
+          "segmentRange": [
+            1450,
+            1470
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera su metáfora sobre conciencia individual y costes de discrepar."
         }
       ],
       "editorial": "Es una valoración autobiográfica, no prueba de altruismo ni justificación de actuaciones."
@@ -2810,6 +3335,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Valoración del consenso de la transición y de la apertura a elecciones."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:30:29–01:31:30",
+          "segmentRange": [
+            2390,
+            2415
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa final del Estado de derecho y del desacuerdo sin enfrentamiento."
         }
       ],
       "editorial": "No se adopta como demostrada la generalización histórica del entrevistado."
@@ -2843,6 +3381,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a supuestos intercambios ligados a publicidad institucional."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:28:09–01:29:03",
+          "segmentRange": [
+            2325,
+            2350
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Cuestiona la financiación de un proyecto mediático; no acredita dependencia concreta."
         }
       ],
       "editorial": "No se acredita intercambio ilícito ni se deduce falta de independencia por recibir publicidad."
@@ -2922,6 +3473,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera que no ha visto la información cuya existencia discute."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:12:29–00:13:12",
+          "segmentRange": [
+            310,
+            325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribuye efectos políticos a información que afirma conocer de forma indirecta."
         }
       ],
       "editorial": "No se confirma la inexistencia de los materiales alegados ni una estrategia de presión."
@@ -2988,6 +3552,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Referencia a su interés por la distinción entre legalidad y legitimidad."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:18:26–01:19:14",
+          "segmentRange": [
+            2050,
+            2075
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Cuestiona el significado práctico de legalidad en su relato del procedimiento."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -3054,6 +3631,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a un entorno que no habría corregido a su superior y al servilismo cortesano."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:11:25–00:12:10",
+          "segmentRange": [
+            285,
+            300
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera una hipótesis de ausencia de recepción de críticas internas."
         }
       ],
       "editorial": "No se certifican las anécdotas ni las motivaciones personales mencionadas."
@@ -3087,6 +3677,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Propuesta personal sobre atribuciones constitucionales de la jefatura del Estado."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:57:57–00:59:51",
+          "segmentRange": [
+            1500,
+            1550
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discute equilibrio de poderes y cambios de reglas."
         }
       ],
       "editorial": "Es una propuesta normativa del entrevistado, no la descripción de una facultad actual."
@@ -3166,6 +3769,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reiteración final de su predicción."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:28:59–00:29:58",
+          "segmentRange": [
+            725,
+            750
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconsideración atribuida de expectativas electorales."
         }
       ],
       "editorial": "No se valida ninguna alegación sobre irregularidades electorales ni se afirma que pueda incumplirse legalmente el calendario."
@@ -3212,6 +3828,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su valoración comparativa del carisma."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:31:24–00:31:51",
+          "segmentRange": [
+            790,
+            805
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración de capacidad estratégica y resistencia de un dirigente, separable de su desempeño."
         }
       ],
       "editorial": "No se certifican rasgos personales ni superioridad objetiva de dirigentes."
@@ -3245,9 +3874,1432 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de interpretaciones contrapuestas de una protesta y búsqueda de respaldo político."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:21:50–01:23:37",
+          "segmentRange": [
+            2150,
+            2200
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presenta una movilización habitacional desde un encuadre crítico, sin demostrar dirección central."
         }
       ],
       "editorial": "No se confirma la interpretación de las autoridades ni el relato sobre los acontecimientos."
+    },
+    {
+      "id": "idea-0086",
+      "title": "Lealtad al Estado frente a lealtad al gobierno",
+      "statement": "El entrevistado distingue el servicio al interés general de la adhesión personal o política a quienes dirigen temporalmente las instituciones.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:03:48–00:04:51",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar deber de obediencia legal, neutralidad, responsabilidad profesional y controles democráticos.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:03:48–00:04:51",
+          "segmentRange": [
+            100,
+            125
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación de los profesionales como servidores del Estado, no de quien marca las directrices."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:27:58–00:29:02",
+          "segmentRange": [
+            700,
+            725
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distinción entre fidelidad institucional y alineamiento político atribuido."
+        }
+      ],
+      "editorial": "Es una posición normativa del entrevistado, no una constatación de deslealtades concretas."
+    },
+    {
+      "id": "idea-0087",
+      "title": "Atribución de responsabilidades bajo secreto profesional",
+      "statement": "Los participantes sostienen que puede resultar más fácil atribuir un fracaso a organismos cuyos profesionales tienen límites para defenderse públicamente. La tesis distingue la producción de inteligencia de la responsabilidad por decidir.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:10:50–00:12:10",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir informes, destinatarios, competencias, decisiones y capacidad de respuesta pública.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:10:50–00:12:10",
+          "segmentRange": [
+            265,
+            300
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre atribución pública de culpas a servicios que no pueden responder libremente."
+        }
+      ],
+      "editorial": "No se demuestra que los organismos hayan advertido de un incidente específico ni que exista connivencia."
+    },
+    {
+      "id": "idea-0088",
+      "title": "Desclasificación selectiva y transparencia",
+      "statement": "El entrevistado cuestiona si publicar una selección de documentos permite reconstruir adecuadamente qué información recibió un decisor. La cuestión es distinguir transparencia parcial de una rendición de cuentas suficiente.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:04:49–00:07:01",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar procedencia, fechas, inventario completo, criterios de selección y versiones disponibles.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:04:49–00:07:01",
+          "segmentRange": [
+            125,
+            175
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a una supuesta desclasificación parcial y a límites de comparecencia en un órgano de control."
+        }
+      ],
+      "editorial": "Las sospechas de falsificación o de exclusión intencionada no se incorporan como hechos."
+    },
+    {
+      "id": "idea-0089",
+      "title": "Asimetría de restricciones jurídicas en la competencia estatal",
+      "statement": "El entrevistado plantea que organismos de distintos países pueden actuar sujetos a controles y restricciones diferentes. Ello podría influir en sus posibilidades operativas.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:08:11–00:09:05",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar marcos jurídicos, supervisión y resultados, distinguiendo eficacia, legalidad y legitimidad.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:08:11–00:09:05",
+          "segmentRange": [
+            205,
+            225
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación explícita de controles y garantías entre servicios de inteligencia."
+        }
+      ],
+      "editorial": "No se valida la valoración comparativa de los países ni se justifica vulnerar derechos."
+    },
+    {
+      "id": "idea-0090",
+      "title": "Escala de los flujos y capacidad de inspección",
+      "statement": "El entrevistado señala la dificultad de inspeccionar exhaustivamente grandes volúmenes de mercancías. La idea es distinguir volumen total, capacidad de inspección y riesgo residual.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:09:42–00:10:38",
+        "exactQuote": false
+      },
+      "inquiry": "Obtener datos sobre volumen, recursos, objetivos de control y eficacia medida.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:09:42–00:10:38",
+          "segmentRange": [
+            240,
+            260
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre escala del tráfico de contenedores y límites de inspección."
+        }
+      ],
+      "editorial": "Los porcentajes mencionados no han sido contrastados; no se ofrecen técnicas de evasión."
+    },
+    {
+      "id": "idea-0091",
+      "title": "Infraestructura portuaria y competencia geoeconómica",
+      "statement": "El entrevistado presenta el desarrollo de los puertos como un componente de la competencia económica regional y de su relevancia estratégica.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:10:06–00:10:51",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar tráfico, conectividad, inversiones, especialización y evolución de cuotas de mercado.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:10:06–00:10:51",
+          "segmentRange": [
+            248,
+            265
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Vincula capacidad portuaria, tráfico comercial y competencia entre infraestructuras."
+        }
+      ],
+      "editorial": "La competencia comercial no prueba una finalidad política hostil ni las acusaciones asociadas."
+    },
+    {
+      "id": "idea-0092",
+      "title": "Confidencialidad y exposición indirecta de información",
+      "statement": "El relato plantea que el acceso a información sensible no depende únicamente de la seguridad de los sistemas formales, sino también de cómo se comparte información fuera de los canales autorizados.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:16:11–00:18:17",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar incidentes documentados, deberes de confidencialidad, finalidad y controles proporcionados.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:16:11–00:18:17",
+          "segmentRange": [
+            397,
+            450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una supuesta fuga y de la tensión entre privacidad y protección de información."
+        }
+      ],
+      "editorial": "Se conserva únicamente la cuestión general; se excluyen detalles privados y acusaciones personales no comprobadas."
+    },
+    {
+      "id": "idea-0093",
+      "title": "Analogía entre casos frente a demostración de equivalencia",
+      "statement": "Los participantes comparan alegaciones con otros escándalos conocidos y utilizan semejanzas narrativas para formular hipótesis. Una analogía permite plantear preguntas, no trasladar a otro caso hechos o responsabilidades acreditados en el primero.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:24:05–00:25:05",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar hechos, mecanismos y diferencias de cada caso antes de aceptar una analogía causal.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:24:05–00:25:05",
+          "segmentRange": [
+            600,
+            625
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación explícita entre dos conjuntos de alegaciones."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:57:57–00:59:51",
+          "segmentRange": [
+            1500,
+            1550
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Analogías políticas e históricas empleadas para interpretar acontecimientos contemporáneos."
+        }
+      ],
+      "editorial": "Objeción editorial; no se reproducen imputaciones ni datos personales de las comparaciones."
+    },
+    {
+      "id": "idea-0094",
+      "title": "Politización percibida y cohesión institucional",
+      "statement": "El entrevistado considera que la formación de facciones internas y la percepción de promociones por afinidad política pueden deteriorar la confianza y la comunicación profesional.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:27:58–00:29:12",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar criterios de nombramiento, comunicación interna y funcionamiento, evitando inferir adhesiones personales por el cargo.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:27:58–00:29:12",
+          "segmentRange": [
+            700,
+            730
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a una supuesta división interna y a las dudas que generaría."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:55:16–00:56:06",
+          "segmentRange": [
+            1425,
+            1450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relación atribuida entre ascensos, alineamiento y conducta institucional."
+        }
+      ],
+      "editorial": "No se demuestra que existan facciones organizadas ni nombramientos irregulares."
+    },
+    {
+      "id": "idea-0095",
+      "title": "Disuasión militar frente a funciones de orden público",
+      "statement": "El entrevistado distingue las funciones militares de disuasión y defensa de las tareas civiles de control del orden público. El diálogo también reconoce que pueden existir ámbitos de formación compartidos.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:29:56–00:31:27",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar competencias, autorizaciones, contexto y garantías de cada función.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:29:56–00:31:27",
+          "segmentRange": [
+            750,
+            790
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de las funciones diferenciadas de fuerzas militares y policiales."
+        }
+      ],
+      "editorial": "No se avalan actuaciones coercitivas concretas ni se reproducen propuestas operativas."
+    },
+    {
+      "id": "idea-0096",
+      "title": "Puertas giratorias y asimetrías de información",
+      "statement": "El entrevistado cuestiona el paso desde responsabilidades de inteligencia a la actividad privada en ámbitos estratégicos, por el posible acceso previo a información sensible.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:33:38–00:34:13",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar incompatibilidades, periodos aplicables, autorizaciones y obligaciones de confidencialidad.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:33:38–00:34:13",
+          "segmentRange": [
+            850,
+            866
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a una transición profesional y a las obligaciones que atribuye al cargo anterior."
+        }
+      ],
+      "editorial": "La inquietud no acredita infracción legal ni uso indebido de información en ningún caso."
+    },
+    {
+      "id": "idea-0097",
+      "title": "Normalización de escándalos y pérdida de sensibilidad pública",
+      "statement": "El entrevistado considera problemático que la repetición de acontecimientos percibidos como graves pueda convertir la sorpresa inicial en una aceptación rutinaria.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:36:02–00:36:36",
+        "exactQuote": false
+      },
+      "inquiry": "Medir cambios de atención, expectativas y reacción institucional a lo largo del tiempo.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:36:02–00:36:36",
+          "segmentRange": [
+            910,
+            925
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre habituación y normalización de situaciones calificadas de graves."
+        }
+      ],
+      "editorial": "La habituación es una hipótesis; no se valida la caracterización de los sucesos aludidos."
+    },
+    {
+      "id": "idea-0098",
+      "title": "Semejanza visual no equivale a prueba de identidad",
+      "statement": "La entrevista utiliza la semejanza entre fotografías como argumento en favor de una hipótesis personal. La objeción editorial distingue parecido percibido de evidencia identificativa fiable.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:38:20–00:38:51",
+        "exactQuote": false
+      },
+      "inquiry": "Exigir métodos fiables y documentación pertinente, con protección de la privacidad.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:38:20–00:38:51",
+          "segmentRange": [
+            975,
+            986
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Se invoca una comparación fotográfica como respaldo de una hipótesis no contrastada."
+        }
+      ],
+      "editorial": "Se omiten por completo las alegaciones personales y no se afirma ningún parentesco o identidad."
+    },
+    {
+      "id": "idea-0099",
+      "title": "Sucesión de liderazgo e incentivos de las élites",
+      "statement": "El entrevistado interpreta una eventual sucesión en la dirección de un Estado como un cambio capaz de alterar los intereses, posiciones y expectativas de continuidad de quienes integran su entorno de poder.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:39:57–00:41:19",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar reglas de sucesión, nombramientos, coaliciones y cambios institucionales documentados.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:39:57–00:41:19",
+          "segmentRange": [
+            1014,
+            1046
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del posible cambio de liderazgo y del temor a perder posiciones."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:46:01–00:47:00",
+          "segmentRange": [
+            1175,
+            1200
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera una hipótesis sobre incentivos de continuidad de determinados grupos."
+        }
+      ],
+      "editorial": "No se validan las atribuciones privadas ni se presume la intención de ninguna persona."
+    },
+    {
+      "id": "idea-0100",
+      "title": "Rentas de mercados ilícitos y riesgo de corrupción",
+      "statement": "El entrevistado sostiene que los elevados márgenes de los mercados ilegales pueden generar recursos e incentivos para corromper a quienes tienen responsabilidades de control.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:42:18–00:43:16",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar estimaciones económicas, expedientes y condiciones bajo las que se produce corrupción.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:42:18–00:43:16",
+          "segmentRange": [
+            1075,
+            1100
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre márgenes económicos, sobornos y dificultad de control."
+        }
+      ],
+      "editorial": "No se acreditan precios, cantidades, casos ni una participación institucional concreta."
+    },
+    {
+      "id": "idea-0101",
+      "title": "Prohibición frente a regulación de mercados de drogas",
+      "statement": "El entrevistado cuestiona la eficacia de la prohibición y plantea que los incentivos económicos del mercado ilegal pueden dificultar la reducción del daño. La cuestión es comparar alternativas de política pública.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:42:30–00:43:16",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar evidencia sobre salud pública, consumo, violencia, mercado ilegal, fiscalización y efectos distributivos.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:42:30–00:43:16",
+          "segmentRange": [
+            1080,
+            1100
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica explícita al enfoque prohibicionista y a los incentivos del mercado ilícito."
+        }
+      ],
+      "editorial": "Es una postura del entrevistado, no una recomendación ni una conclusión empírica sobre qué regulación funciona mejor."
+    },
+    {
+      "id": "idea-0102",
+      "title": "Encuadre de una crisis fronteriza como amenaza militar",
+      "statement": "Los participantes califican una crisis migratoria y fronteriza como una operación organizada. La cuestión conceptual es distinguir la descripción de hechos de su encuadre como amenaza militar o problema de seguridad.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños",
+        "location": "00:01:52–00:02:48",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar hechos, situación individual, documentos públicos y criterios alternativos de clasificación.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:01:52–00:02:48",
+          "segmentRange": [
+            50,
+            75
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación del libro y elección de un encuadre de conflicto fronterizo."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:50:43–00:52:41",
+          "segmentRange": [
+            1300,
+            1350
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación de hechos y cifras desde ese encuadre."
+        }
+      ],
+      "editorial": "No se afirma una operación militar ni se equipara a personas migrantes con combatientes."
+    },
+    {
+      "id": "idea-0103",
+      "title": "Medidas fronterizas, garantías y justificación jurídica",
+      "statement": "El entrevistado presenta una propuesta restrictiva como legal basándose en una interpretación jurisdiccional. La objeción distingue esa afirmación de una evaluación completa de las obligaciones aplicables y los derechos de cada persona.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "00:49:47–00:51:47",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar competencias, normativa aplicable, protección individual, proporcionalidad y garantías procesales.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:49:47–00:51:47",
+          "segmentRange": [
+            1275,
+            1325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación de una propuesta fronteriza y de su supuesta base legal."
+        }
+      ],
+      "editorial": "Objeción editorial: no se considera acreditada la legalidad ni se reproduce el plan propuesto."
+    },
+    {
+      "id": "idea-0104",
+      "title": "Cifras revisadas y transparencia de los datos",
+      "statement": "Los participantes cuestionan cambios en cifras comunicadas durante una crisis. La idea es distinguir una revisión estadística legítima de posibles deficiencias de transparencia o supresión deliberada de información.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:51:44–00:52:52",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir definiciones, fechas, cobertura, métodos, incertidumbre y revisiones oficiales.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:51:44–00:52:52",
+          "segmentRange": [
+            1325,
+            1355
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre cifras sucesivas, capacidad de medición y conocimiento público."
+        }
+      ],
+      "editorial": "Cambiar una cifra no demuestra por sí solo manipulación; no se validan las cifras de la entrevista."
+    },
+    {
+      "id": "idea-0105",
+      "title": "Movilización social y atribución de dirección central",
+      "statement": "Los participantes plantean que determinadas movilizaciones pueden ser aprovechadas o inducidas por actores políticos. La objeción es separar participación autónoma, coordinación observable y dirección central alegada.",
+      "kind": "objecion",
+      "domain": "Política",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:57:01–00:57:58",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar demandas, participantes, organización y evidencia independiente de coordinación.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:57:01–00:57:58",
+          "segmentRange": [
+            1475,
+            1500
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación de la movilización colectiva como posible instrumento político."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:21:50–01:23:37",
+          "segmentRange": [
+            2150,
+            2200
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de visibilidad y autenticidad percibida de una protesta."
+        }
+      ],
+      "editorial": "No se presume una manipulación centralizada ni se menosprecia la autonomía de los participantes."
+    },
+    {
+      "id": "idea-0106",
+      "title": "Erosión democrática mediante cambios legales",
+      "statement": "Los participantes sostienen que la alteración de reglas y contrapesos mediante instrumentos jurídicos puede constituir una vía de debilitamiento institucional. La tesis requiere comparar el diseño y los efectos reales de cada modificación.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:57:57–00:59:51",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar textos legales, procedimientos, límites, revisiones judiciales y efectos sobre el pluralismo.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:57:57–00:59:51",
+          "segmentRange": [
+            1500,
+            1550
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre reglas institucionales, leyes habilitantes y equilibrio de poderes."
+        }
+      ],
+      "editorial": "Las analogías históricas y las acusaciones contemporáneas no acreditan por sí solas erosión democrática."
+    },
+    {
+      "id": "idea-0107",
+      "title": "Legitimidad democrática de origen frente a ejercicio del poder",
+      "statement": "El diálogo distingue acceder al gobierno mediante procedimientos electorales de ejercerlo respetando posteriormente las restricciones y contrapesos democráticos.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "00:57:57–00:59:19",
+        "exactQuote": false
+      },
+      "inquiry": "Precisar criterios de legitimidad de origen, legalidad del ejercicio, alternancia y rendición de cuentas.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:57:57–00:59:19",
+          "segmentRange": [
+            1500,
+            1535
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación entre acceso electoral y cambios posteriores del equilibrio institucional."
+        }
+      ],
+      "editorial": "Se registra la distinción conceptual sin validar equiparaciones entre regímenes o dirigentes."
+    },
+    {
+      "id": "idea-0108",
+      "title": "Propaganda, falsedad y miedo como mecanismos de dominación",
+      "statement": "Los participantes reúnen falsedades, propaganda y miedo como posibles instrumentos de control autoritario. Es una tesis general sobre comunicación y poder que requiere contrastar mecanismos y atribuciones.",
+      "kind": "tesis",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Montaje inicial de la entrevista",
+        "location": "00:00:00–00:00:34",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir propaganda, falsedad verificable, comunicación partidista, coerción y efectos en la audiencia.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:00:00–00:00:34",
+          "segmentRange": [
+            0,
+            14
+          ],
+          "speaker": "Montaje inicial de la entrevista",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Síntesis en el montaje inicial de la tesis sobre propaganda y miedo."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "00:59:36–01:00:44",
+          "segmentRange": [
+            1545,
+            1575
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Desarrollo de la tesis en el diálogo."
+        }
+      ],
+      "editorial": "La formulación no acredita una estrategia concreta ni su exclusividad ideológica."
+    },
+    {
+      "id": "idea-0109",
+      "title": "Memoria pública y construcción política del pasado",
+      "statement": "El entrevistado cuestiona los relatos sobre conflictos históricos y las políticas de memoria desde una interpretación partidista del pasado. La idea es investigar cómo se seleccionan hechos y marcos interpretativos al elaborar memoria pública.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:00:41–01:02:36",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar historiografía, testimonios, documentación, políticas públicas y explicaciones competidoras.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:00:41–01:02:36",
+          "segmentRange": [
+            1575,
+            1625
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación histórica y crítica a la elaboración política de la memoria."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:11:55–01:13:04",
+          "segmentRange": [
+            1875,
+            1905
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera su interpretación de dictadura, transición y polarización."
+        }
+      ],
+      "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
+    },
+    {
+      "id": "idea-0110",
+      "title": "Costes humanos de la guerra y convivencia posterior",
+      "statement": "El entrevistado recuerda experiencias familiares de sufrimiento y sostiene que una guerra produce daños en todos los bandos. La reflexión vincula los costes humanos con la importancia de evitar la repetición del conflicto.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:01:27–01:02:15",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir memoria personal, hechos documentados, responsabilidades y consecuencias sociales.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:01:27–01:02:15",
+          "segmentRange": [
+            1595,
+            1615
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión general sobre sufrimiento y degradación humana en la guerra."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:30:29–01:31:18",
+          "segmentRange": [
+            2390,
+            2410
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación final de convivencia y desacuerdo sin enfrentamiento."
+        }
+      ],
+      "editorial": "No se reproduce violencia gráfica ni se equiparan responsabilidades históricas por reconocer daños humanos."
+    },
+    {
+      "id": "idea-0111",
+      "title": "Crisis como prueba de resiliencia estatal",
+      "statement": "El entrevistado utiliza la metáfora de una prueba de esfuerzo para valorar la capacidad de respuesta institucional ante una crisis.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:03:40–01:04:39",
+        "exactQuote": false
+      },
+      "inquiry": "Establecer indicadores previos de preparación, coordinación, respuesta, protección de derechos y aprendizaje.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:03:40–01:04:39",
+          "segmentRange": [
+            1650,
+            1675
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Define el episodio fronterizo como prueba de esfuerzo de las instituciones."
+        }
+      ],
+      "editorial": "La metáfora no determina la calificación real del desempeño institucional."
+    },
+    {
+      "id": "idea-0112",
+      "title": "Convivencia plural y cohesión social",
+      "statement": "El entrevistado presenta la convivencia entre distintas culturas y religiones en ciudades fronterizas como un valor social y una dimensión de la cohesión.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:03:40–01:04:39",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar indicadores de convivencia, inclusión, confianza y conflictos en distintas escalas.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:03:40–01:04:39",
+          "segmentRange": [
+            1650,
+            1675
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración de la solidaridad ciudadana y de la diversidad cultural y religiosa."
+        }
+      ],
+      "editorial": "Se registra una valoración positiva de la convivencia, no una medición de ausencia de conflictos."
+    },
+    {
+      "id": "idea-0113",
+      "title": "Interdependencia económica y relaciones entre Estados",
+      "statement": "El entrevistado identifica los vínculos comerciales, energéticos y de cooperación como factores relevantes en las relaciones internacionales.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:07:19–01:09:16",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar balances comerciales, infraestructuras, dependencia energética y costes recíprocos.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:07:19–01:09:16",
+          "segmentRange": [
+            1750,
+            1800
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de dependencias económicas y relaciones con socios internacionales."
+        }
+      ],
+      "editorial": "No se avalan propuestas coercitivas ni se confunde interdependencia con control unilateral."
+    },
+    {
+      "id": "idea-0114",
+      "title": "Coincidencias repetidas y sesgo de atribución intencional",
+      "statement": "El entrevistado recurre a una máxima que interpreta la acumulación de coincidencias como señal de acción deliberada. La objeción es que la repetición y el beneficio observado no demuestran causalidad sin un modelo y evidencia independientes.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños y José Manuel Villarejo",
+        "location": "01:12:50–01:14:10",
+        "exactQuote": false
+      },
+      "inquiry": "Definir universo de sucesos, tasas base, hipótesis alternativas y pruebas que permitan discriminar entre ellas.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:12:50–01:14:10",
+          "segmentRange": [
+            1900,
+            1935
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Invocación de una regla informal sobre casualidad y sospecha, aplicada a acontecimientos políticos."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:27:16–01:28:12",
+          "segmentRange": [
+            2300,
+            2325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Nueva inferencia a partir de oportunidad temporal y beneficio político atribuido."
+        }
+      ],
+      "editorial": "Objeción editorial; no se adopta la máxima como criterio válido para demostrar intención."
+    },
+    {
+      "id": "idea-0115",
+      "title": "Encuadre selectivo de los perjuicios habitacionales",
+      "statement": "El entrevistado compara la atención pública dedicada a distintos problemas de vivienda y sostiene que determinados casos de deudores hipotecarios merecen mayor consideración.",
+      "kind": "tesis",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:15:42–01:16:55",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar cobertura, gravedad, población afectada y datos de cada problema, sin enfrentar automáticamente a distintos colectivos.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:15:42–01:16:55",
+          "segmentRange": [
+            1975,
+            2005
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contraste entre distintos tipos de perjuicio habitacional y selección de casos."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:25:03–01:26:10",
+          "segmentRange": [
+            2240,
+            2270
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la prioridad que atribuye a hogares con dificultades hipotecarias."
+        }
+      ],
+      "editorial": "No se validan relatos personales ni la valoración de casos concretos."
+    },
+    {
+      "id": "idea-0116",
+      "title": "Oferta, demanda y regulación del mercado del alquiler",
+      "statement": "El entrevistado sostiene que las restricciones del mercado y una oferta insuficiente pueden contribuir a problemas de disponibilidad y precios, y propone facilitar la construcción.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:23:35–01:24:36",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar evidencia de precios, elasticidades, oferta, regulación y efectos distributivos.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:23:35–01:24:36",
+          "segmentRange": [
+            2200,
+            2228
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Formulación de una explicación basada en oferta, demanda, controles y construcción."
+        }
+      ],
+      "editorial": "Es una hipótesis económica atribuida; no se acredita un efecto concreto ni se descartan otros determinantes."
+    },
+    {
+      "id": "idea-0117",
+      "title": "Seguridad jurídica e incentivos de la oferta residencial",
+      "statement": "El entrevistado vincula la disposición de propietarios a alquilar con la percepción de seguridad jurídica y los riesgos asociados a sus contratos.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:24:28–01:25:27",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar datos de oferta, rentabilidad, protección de arrendadores y arrendatarios, ejecución contractual y otras variables.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:24:28–01:25:27",
+          "segmentRange": [
+            2225,
+            2250
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre incentivos a ofertar vivienda y percepción de riesgos contractuales."
+        }
+      ],
+      "editorial": "No se validan las cifras o generalizaciones de la entrevista."
+    },
+    {
+      "id": "idea-0118",
+      "title": "Protección de deudores e incentivos de rentabilidad financiera",
+      "statement": "El entrevistado defiende ofrecer alternativas a hogares con dificultades de pago y plantea que los incentivos ligados a resultados de gestión pueden influir en decisiones crediticias.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:25:14–01:26:10",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar políticas de refinanciación, capacidad de pago, resultados, normativa y costes para las partes.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:25:14–01:26:10",
+          "segmentRange": [
+            2245,
+            2270
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa de alternativas al desahucio y crítica a incentivos de resultados."
+        }
+      ],
+      "editorial": "No se afirma que determinadas entidades hayan actuado ilícitamente ni se prescribe una solución universal."
+    },
+    {
+      "id": "idea-0119",
+      "title": "Vivienda protegida y finalidad de la ayuda pública",
+      "statement": "El entrevistado presenta la vivienda de protección oficial como herramienta de oferta y cuestiona que ciertos usos o transmisiones puedan apartarse de su finalidad original.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:22:41–01:24:20",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar régimen de protección, plazos, elegibilidad, efectos y cumplimiento.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:22:41–01:24:20",
+          "segmentRange": [
+            2175,
+            2220
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre construcción de vivienda protegida, adjudicación y transmisiones."
+        }
+      ],
+      "editorial": "No se trasladan acusaciones personales; la licitud de cada transmisión depende de su régimen."
+    },
+    {
+      "id": "idea-0120",
+      "title": "Agenda mediática y desplazamiento de temas",
+      "statement": "El entrevistado interpreta la atención dedicada a un acontecimiento como posible desplazamiento de la cobertura de otros asuntos públicos. La idea distingue cambio de atención observado de intención de ocultación.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:27:16–01:28:12",
+        "exactQuote": false
+      },
+      "inquiry": "Medir cobertura temporal por asunto, relevancia informativa, decisiones editoriales y explicaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:27:16–01:28:12",
+          "segmentRange": [
+            2300,
+            2325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribuye a un acontecimiento un efecto de desplazamiento de otros temas de la agenda."
+        }
+      ],
+      "editorial": "La coincidencia temporal no acredita una operación deliberada de distracción."
+    },
+    {
+      "id": "idea-0121",
+      "title": "Memoria pública, horizonte temporal y atención política",
+      "statement": "El entrevistado sostiene que la atención a un acontecimiento puede disminuir con el tiempo y que la cercanía temporal afecta a su presencia en el debate público.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:27:16–01:28:12",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar series temporales de atención y encuestas, distinguiendo recuerdo, relevancia y causalidad.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:27:16–01:28:12",
+          "segmentRange": [
+            2300,
+            2325
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre memoria selectiva, duración de la atención y proximidad temporal."
+        }
+      ],
+      "editorial": "No se deriva de esta tesis una estrategia para influir en votantes ni se valida la explicación electoral concreta."
+    },
+    {
+      "id": "idea-0122",
+      "title": "Memoria percibida frente a exactitud del recuerdo",
+      "statement": "El entrevistado atribuye a un periodo de lectura y escritura una mejora de su capacidad de recuperar recuerdos. La objeción distingue experiencia subjetiva de exactitud verificable del testimonio.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "José Manuel Villarejo",
+        "location": "01:29:53–01:30:55",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar recuerdos con registros fechados y evidencia independiente; no inferir cambios clínicos de una autodescripción.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:29:53–01:30:55",
+          "segmentRange": [
+            2375,
+            2400
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato autobiográfico sobre lectura, escritura y memoria durante el encarcelamiento."
+        }
+      ],
+      "editorial": "Objeción editorial: la confianza en el recuerdo no demuestra que sea exacto ni permite una conclusión neurocientífica."
+    },
+    {
+      "id": "idea-0123",
+      "title": "Promoción de una fuente y corroboración independiente",
+      "statement": "La entrevista presenta y promociona un libro escrito por su invitado, que vuelve a exponer tesis del propio autor. La objeción metodológica es no contabilizar esa reiteración promocional como una confirmación independiente.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F02",
+        "title": "Elecciones 2026: EL ESCÁNDALO QUE PODRÍA SACUDIR ESPAÑA",
+        "author": "Pedro Baños",
+        "location": "00:01:52–00:03:02",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar dependencias entre libro, entrevistas, informantes y documentos de origen; buscar fuentes realmente independientes.",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:01:52–00:03:02",
+          "segmentRange": [
+            50,
+            80
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación del invitado y promoción de su libro."
+        },
+        {
+          "sourceId": "F02",
+          "anchor": "01:31:16–01:33:37",
+          "segmentRange": [
+            2410,
+            2475
+          ],
+          "speaker": "Pedro Baños y José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Cierre comercial y reiteración de la valoración positiva del material."
+        }
+      ],
+      "editorial": "Objeción editorial: no se presume mala fe por promocionar una obra. F01 y F02 comparten al entrevistado."
     }
   ],
   "edges": [
@@ -5115,6 +7167,872 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El encuadre de la protesta puede influir en la participación y la legitimidad percibida de la sociedad civil.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0182",
+      "from": "idea-0086",
+      "to": "idea-0026",
+      "kind": "precisa",
+      "note": "La crítica interna puede entenderse como parte de una lealtad institucional, no personal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0183",
+      "from": "idea-0086",
+      "to": "idea-0033",
+      "kind": "cuestiona",
+      "note": "Orientar la función pública a intereses particulares entra en tensión con servir al interés general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0184",
+      "from": "idea-0086",
+      "to": "idea-0075",
+      "kind": "relaciona",
+      "note": "Distinguir a quién se sirve ayuda a examinar la posible instrumentalización de agentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0185",
+      "from": "idea-0087",
+      "to": "idea-0043",
+      "kind": "relaciona",
+      "note": "Separar análisis y decisión permite distribuir responsabilidades sin inferirlas de un resultado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0186",
+      "from": "idea-0087",
+      "to": "idea-0010",
+      "kind": "relaciona",
+      "note": "La confidencialidad puede limitar la capacidad de respuesta pública, con independencia de la veracidad del relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0187",
+      "from": "idea-0087",
+      "to": "idea-0013",
+      "kind": "precisa",
+      "note": "Evaluar una institución requiere separar las actuaciones de profesionales, dirección y decisores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0188",
+      "from": "idea-0088",
+      "to": "idea-0012",
+      "kind": "ejemplifica",
+      "note": "Seleccionar qué documentos se publican es una modalidad de control de información.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:04:49–00:07:01",
+          "segmentRange": [
+            125,
+            175
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a una supuesta desclasificación parcial y a límites de comparecencia en un órgano de control."
+        }
+      ]
+    },
+    {
+      "id": "r-0189",
+      "from": "idea-0088",
+      "to": "idea-0059",
+      "kind": "relaciona",
+      "note": "La conservación de archivos y el acceso suficiente son condiciones diferentes de transparencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0190",
+      "from": "idea-0088",
+      "to": "idea-0016",
+      "kind": "requiere_prueba",
+      "note": "La autenticidad, cronología y completitud documental deben comprobarse antes de atribuir una selección engañosa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0191",
+      "from": "idea-0089",
+      "to": "idea-0027",
+      "kind": "matiza",
+      "note": "La existencia de restricciones jurídicas distintas no legitima eludirlas en nombre de la eficacia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0192",
+      "from": "idea-0089",
+      "to": "idea-0068",
+      "kind": "relaciona",
+      "note": "La cooperación entre organismos debe considerar diferencias de jurisdicción, finalidad y supervisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0193",
+      "from": "idea-0090",
+      "to": "idea-0043",
+      "kind": "relaciona",
+      "note": "La capacidad limitada de inspección exige distinguir observaciones disponibles de inferencias sobre el conjunto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0194",
+      "from": "idea-0090",
+      "to": "idea-0104",
+      "kind": "relaciona",
+      "note": "La cobertura de una observación condiciona la incertidumbre de las cifras obtenidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0195",
+      "from": "idea-0091",
+      "to": "idea-0113",
+      "kind": "precisa",
+      "note": "Las infraestructuras comerciales son una dimensión de la interdependencia económica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0196",
+      "from": "idea-0091",
+      "to": "idea-0067",
+      "kind": "matiza",
+      "note": "La competencia económica no demuestra una enemistad permanente ni una finalidad política hostil.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0197",
+      "from": "idea-0092",
+      "to": "idea-0048",
+      "kind": "relaciona",
+      "note": "La preservación y la confidencialidad de archivos son dimensiones de protección de información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0198",
+      "from": "idea-0092",
+      "to": "idea-0057",
+      "kind": "relaciona",
+      "note": "Compartir datos fuera de su finalidad prevista puede plantear problemas de confidencialidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0199",
+      "from": "idea-0092",
+      "to": "idea-0038",
+      "kind": "matiza",
+      "note": "La protección de información no justifica convertir características privadas en indicios de deslealtad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0200",
+      "from": "idea-0093",
+      "to": "idea-0063",
+      "kind": "precisa",
+      "note": "Las analogías permiten formular hipótesis; la equivalencia causal necesita pruebas adicionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0201",
+      "from": "idea-0093",
+      "to": "idea-0055",
+      "kind": "matiza",
+      "note": "Aprender de la historia requiere comprobar similitudes y diferencias, no trasladar automáticamente conclusiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0202",
+      "from": "idea-0093",
+      "to": "idea-0015",
+      "kind": "matiza",
+      "note": "Una comparación convincente no establece la verdad de los hechos comparados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0203",
+      "from": "idea-0094",
+      "to": "idea-0056",
+      "kind": "relaciona",
+      "note": "Los incentivos de carrera pueden contribuir a una percepción de alineamiento interno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0204",
+      "from": "idea-0094",
+      "to": "idea-0058",
+      "kind": "relaciona",
+      "note": "La percepción de politización puede afectar la comunicación de análisis discrepantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0205",
+      "from": "idea-0094",
+      "to": "idea-0040",
+      "kind": "relaciona",
+      "note": "La falta de confianza puede afectar la coordinación institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0206",
+      "from": "idea-0095",
+      "to": "idea-0041",
+      "kind": "relaciona",
+      "note": "La delimitación de funciones debe atender a los requisitos jurídicos de cada actuación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0207",
+      "from": "idea-0095",
+      "to": "idea-0027",
+      "kind": "precisa",
+      "note": "La eficacia operativa debe examinarse conjuntamente con límites y garantías.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0208",
+      "from": "idea-0096",
+      "to": "idea-0030",
+      "kind": "precisa",
+      "note": "Los cambios de empleo entre sector público y privado pueden plantear conflictos específicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0209",
+      "from": "idea-0096",
+      "to": "idea-0060",
+      "kind": "relaciona",
+      "note": "El acceso anterior a información sensible puede generar obligaciones de protección posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0210",
+      "from": "idea-0097",
+      "to": "idea-0036",
+      "kind": "relaciona",
+      "note": "La habituación a escándalos puede afectar expectativas de rendición de cuentas y confianza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0211",
+      "from": "idea-0097",
+      "to": "idea-0044",
+      "kind": "relaciona",
+      "note": "La ausencia percibida de consecuencias es una hipótesis explicativa de normalización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0212",
+      "from": "idea-0098",
+      "to": "idea-0003",
+      "kind": "ejemplifica",
+      "note": "El parecido visual es una percepción; la identidad exige evidencia independiente.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:38:20–00:38:51",
+          "segmentRange": [
+            975,
+            986
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Se invoca una comparación fotográfica como respaldo de una hipótesis no contrastada."
+        }
+      ]
+    },
+    {
+      "id": "r-0213",
+      "from": "idea-0098",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "Una inferencia de identidad no debe aceptarse sin métodos y documentos fiables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0214",
+      "from": "idea-0099",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "Cambiar el liderazgo puede modificar el acceso de los grupos a recursos y posiciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0215",
+      "from": "idea-0099",
+      "to": "idea-0032",
+      "kind": "relaciona",
+      "note": "La sucesión y los nombramientos son dimensiones distintas de la continuidad institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0216",
+      "from": "idea-0100",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "Las rentas económicas pueden convertirse en recursos de influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0217",
+      "from": "idea-0100",
+      "to": "idea-0044",
+      "kind": "relaciona",
+      "note": "La rendición de cuentas es relevante para estudiar incentivos a la corrupción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0218",
+      "from": "idea-0101",
+      "to": "idea-0100",
+      "kind": "relaciona",
+      "note": "La tesis regulatoria del entrevistado se apoya en una hipótesis sobre rentas ilícitas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0219",
+      "from": "idea-0101",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "Comparar políticas requiere evidencia de efectos y no solo un argumento económico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0220",
+      "from": "idea-0102",
+      "to": "idea-0002",
+      "kind": "ejemplifica",
+      "note": "La calificación de una crisis condiciona el marco con el que se interpretan los hechos.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "00:01:52–00:02:48",
+          "segmentRange": [
+            50,
+            75
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación del libro y elección de un encuadre de conflicto fronterizo."
+        }
+      ]
+    },
+    {
+      "id": "r-0221",
+      "from": "idea-0102",
+      "to": "idea-0004",
+      "kind": "relaciona",
+      "note": "Las etiquetas de seguridad pueden cambiar la percepción de un acontecimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0222",
+      "from": "idea-0102",
+      "to": "idea-0093",
+      "kind": "matiza",
+      "note": "La analogía con una operación militar no demuestra que una crisis tenga esa naturaleza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0223",
+      "from": "idea-0103",
+      "to": "idea-0027",
+      "kind": "relaciona",
+      "note": "Las medidas de seguridad están sujetas a límites y garantías jurídicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0224",
+      "from": "idea-0103",
+      "to": "idea-0078",
+      "kind": "precisa",
+      "note": "Afirmar que una propuesta es legal no resuelve su evaluación jurídica y normativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0225",
+      "from": "idea-0104",
+      "to": "idea-0012",
+      "kind": "relaciona",
+      "note": "La comunicación de datos forma parte de la selección de información disponible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0226",
+      "from": "idea-0104",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "Las revisiones numéricas deben cotejarse con definiciones, fechas y documentación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0227",
+      "from": "idea-0104",
+      "to": "idea-0015",
+      "kind": "matiza",
+      "note": "Una diferencia entre cifras no acredita por sí misma falsedad intencionada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0228",
+      "from": "idea-0105",
+      "to": "idea-0045",
+      "kind": "matiza",
+      "note": "La movilización autónoma de la sociedad civil no debe confundirse con dirección política alegada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0229",
+      "from": "idea-0105",
+      "to": "idea-0085",
+      "kind": "relaciona",
+      "note": "La atribución de motivos a una movilización forma parte de su encuadre.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0230",
+      "from": "idea-0105",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "Investigar coordinación exige distinguir incentivos individuales y dependencia organizativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0231",
+      "from": "idea-0106",
+      "to": "idea-0081",
+      "kind": "relaciona",
+      "note": "La alteración de reglas y el diseño de contrapesos son dimensiones de resiliencia democrática.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0232",
+      "from": "idea-0106",
+      "to": "idea-0082",
+      "kind": "relaciona",
+      "note": "El análisis debe atender tanto a normas formales como a su ejercicio efectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0233",
+      "from": "idea-0106",
+      "to": "idea-0093",
+      "kind": "requiere_prueba",
+      "note": "Las analogías con procesos históricos no sustituyen el análisis jurídico y factual contemporáneo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0234",
+      "from": "idea-0107",
+      "to": "idea-0078",
+      "kind": "precisa",
+      "note": "La legitimidad del acceso al poder y la del ejercicio son cuestiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0235",
+      "from": "idea-0107",
+      "to": "idea-0106",
+      "kind": "relaciona",
+      "note": "Cambiar los contrapesos puede afectar al ejercicio del poder con independencia de su origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0236",
+      "from": "idea-0108",
+      "to": "idea-0001",
+      "kind": "relaciona",
+      "note": "La tesis general sobre propaganda se conecta con la hipótesis lingüística inicial sin probar atribuciones ideológicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0237",
+      "from": "idea-0108",
+      "to": "idea-0025",
+      "kind": "precisa",
+      "note": "La relación entre miedo y poder aparece también en la tesis de control autoritario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0238",
+      "from": "idea-0108",
+      "to": "idea-0006",
+      "kind": "matiza",
+      "note": "La comunicación política y la persuasión no equivalen automáticamente a propaganda engañosa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0239",
+      "from": "idea-0109",
+      "to": "idea-0002",
+      "kind": "relaciona",
+      "note": "Seleccionar el marco histórico puede afectar la interpretación del pasado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0240",
+      "from": "idea-0109",
+      "to": "idea-0055",
+      "kind": "matiza",
+      "note": "La memoria como aprendizaje exige contrastar narrativas y documentación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0241",
+      "from": "idea-0109",
+      "to": "idea-0005",
+      "kind": "relaciona",
+      "note": "El uso partidista de marcos históricos debe compararse entre actores, sin presuponer exclusividad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0242",
+      "from": "idea-0110",
+      "to": "idea-0073",
+      "kind": "relaciona",
+      "note": "Reconocer el coste de los conflictos aporta una dimensión normativa al consenso democrático.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0243",
+      "from": "idea-0110",
+      "to": "idea-0112",
+      "kind": "relaciona",
+      "note": "La convivencia plural y la resolución pacífica de discrepancias son ideas complementarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0244",
+      "from": "idea-0111",
+      "to": "idea-0044",
+      "kind": "precisa",
+      "note": "Una prueba de resiliencia requiere indicadores de prevención, respuesta y aprendizaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0245",
+      "from": "idea-0111",
+      "to": "idea-0087",
+      "kind": "relaciona",
+      "note": "Evaluar el desempeño ante una crisis exige atribuir responsabilidades a partir de decisiones y competencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0246",
+      "from": "idea-0112",
+      "to": "idea-0045",
+      "kind": "relaciona",
+      "note": "La convivencia y el compromiso cívico forman parte de la cohesión social.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0247",
+      "from": "idea-0112",
+      "to": "idea-0102",
+      "kind": "matiza",
+      "note": "Un encuadre de seguridad no permite tratar la diversidad cultural como amenaza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0248",
+      "from": "idea-0113",
+      "to": "idea-0068",
+      "kind": "relaciona",
+      "note": "Las dependencias económicas y la cooperación informativa influyen de manera diferente en la autonomía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0249",
+      "from": "idea-0113",
+      "to": "idea-0067",
+      "kind": "matiza",
+      "note": "Los intereses recíprocos pueden coexistir con rivalidades y cambiar en el tiempo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0250",
+      "from": "idea-0114",
+      "to": "idea-0049",
+      "kind": "precisa",
+      "note": "La coincidencia no resuelve una investigación causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0251",
+      "from": "idea-0114",
+      "to": "idea-0063",
+      "kind": "cuestiona",
+      "note": "La oportunidad o el beneficio percibido no son pruebas de autoría.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0252",
+      "from": "idea-0114",
+      "to": "idea-0065",
+      "kind": "matiza",
+      "note": "La fecha de una divulgación puede ser relevante, pero no demuestra coordinación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0253",
+      "from": "idea-0115",
+      "to": "idea-0011",
+      "kind": "relaciona",
+      "note": "Seleccionar qué casos reciben cobertura influye en la información disponible para la audiencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0254",
+      "from": "idea-0115",
+      "to": "idea-0120",
+      "kind": "relaciona",
+      "note": "La selección de casos puede investigarse junto con la distribución de atención entre asuntos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0255",
+      "from": "idea-0116",
+      "to": "idea-0117",
+      "kind": "relaciona",
+      "note": "Los incentivos contractuales son uno de los posibles determinantes de la oferta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0256",
+      "from": "idea-0116",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "La relación entre regulación, oferta y precios requiere datos y comparación causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0257",
+      "from": "idea-0117",
+      "to": "idea-0078",
+      "kind": "relaciona",
+      "note": "La seguridad jurídica requiere distinguir garantías legales, cumplimiento y evaluación normativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0258",
+      "from": "idea-0118",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "La remuneración por resultados puede influir en incentivos de gestión, sin establecer una conducta concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0259",
+      "from": "idea-0118",
+      "to": "idea-0115",
+      "kind": "ejemplifica",
+      "note": "Las dificultades de pago hipotecario son uno de los perjuicios habitacionales señalados en el debate.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F02",
+          "anchor": "01:25:14–01:26:10",
+          "segmentRange": [
+            2245,
+            2270
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa de alternativas al desahucio y crítica a incentivos de resultados."
+        }
+      ]
+    },
+    {
+      "id": "r-0260",
+      "from": "idea-0119",
+      "to": "idea-0116",
+      "kind": "relaciona",
+      "note": "La vivienda protegida es una de las herramientas posibles de ampliación de oferta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0261",
+      "from": "idea-0119",
+      "to": "idea-0057",
+      "kind": "relaciona",
+      "note": "El principio de respetar la finalidad de una medida pública también se aplica al diseño de ayudas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0262",
+      "from": "idea-0120",
+      "to": "idea-0011",
+      "kind": "precisa",
+      "note": "El desplazamiento de atención se refiere a qué temas reciben cobertura, no solo al tratamiento de cada tema.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0263",
+      "from": "idea-0120",
+      "to": "idea-0065",
+      "kind": "relaciona",
+      "note": "El momento de divulgación y la atención relativa a los temas son dimensiones temporales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0264",
+      "from": "idea-0120",
+      "to": "idea-0114",
+      "kind": "requiere_prueba",
+      "note": "Atribuir intencionalidad a cambios de agenda exige algo más que coincidencia temporal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0265",
+      "from": "idea-0121",
+      "to": "idea-0120",
+      "kind": "relaciona",
+      "note": "La persistencia de atención puede influir en cuánto dura un cambio de agenda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0266",
+      "from": "idea-0121",
+      "to": "idea-0064",
+      "kind": "requiere_prueba",
+      "note": "Los efectos temporales sobre el debate deben medirse y evaluarse con predicciones fechadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0267",
+      "from": "idea-0122",
+      "to": "idea-0071",
+      "kind": "precisa",
+      "note": "La seguridad subjetiva en un recuerdo no sustituye evidencia sobre su exactitud.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0268",
+      "from": "idea-0122",
+      "to": "idea-0079",
+      "kind": "relaciona",
+      "note": "La reconstrucción retrospectiva exige separar información contemporánea y posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0269",
+      "from": "idea-0123",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "La corroboración necesita identificar documentos e informantes independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0270",
+      "from": "idea-0123",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "Los incentivos y relaciones entre productores de fuentes deben registrarse para evaluar su independencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0271",
+      "from": "idea-0123",
+      "to": "idea-0015",
+      "kind": "matiza",
+      "note": "La autoridad atribuida al invitado y la novedad promocionada no acreditan las tesis expuestas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -5195,6 +8113,53 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura conceptual textual completa: 4146/4146 segmentos. No implica contraste factual, verificación audiovisual, autenticación de testimonios ni exhaustividad absoluta de posibles interpretaciones.",
+      "completedAt": "2026-12-08"
+    },
+    "F02": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "d59caf5f23f821e7fb5284a35a7cc162cf0c8387231e8dccbffa6fb061472c16",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2487,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 650,
+          "sha256": "ac380e78a8608318786a32cc164da640a4a532397bab4e1085e1442931802cb2",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Consolidación de ideas repetidas de F01 y extracción de tesis, conceptos, mecanismos y objeciones. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Función pública y lealtad institucional, control de información, competencia estratégica, límites de inspección y evaluación de analogías. 11 ideas nuevas con primera referencia en este tramo. Las relaciones se consolidan al cierre."
+        },
+        {
+          "start": 650,
+          "end": 1300,
+          "sha256": "b295d9cef2608a234d3902db99e835b299db0ecd66af500bf33d622750dabc10",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Consolidación de ideas repetidas de F01 y extracción de tesis, conceptos, mecanismos y objeciones. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Cohesión interna, funciones de seguridad, puertas giratorias, incentivos de élites y rentas de mercados ilícitos; distinción entre semejanza y prueba. 9 ideas nuevas con primera referencia en este tramo. Las relaciones se consolidan al cierre."
+        },
+        {
+          "start": 1300,
+          "end": 1900,
+          "sha256": "c37f2d0d684e7d7c04e394ca3c598b928f1829966aa08aa01101140bd764d443",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Consolidación de ideas repetidas de F01 y extracción de tesis, conceptos, mecanismos y objeciones. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Encuadre de crisis, garantías jurídicas, transparencia de cifras, movilización, erosión democrática, propaganda, memoria, cohesión e interdependencia. 9 ideas nuevas con primera referencia en este tramo. Las relaciones se consolidan al cierre."
+        },
+        {
+          "start": 1900,
+          "end": 2487,
+          "sha256": "e2c8c409fe03ea5909eba5558cd83604650005c609bc43222766e05c4833a153",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Consolidación de ideas repetidas de F01 y extracción de tesis, conceptos, mecanismos y objeciones. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Inferencia causal, vivienda, agenda informativa, memoria y verificación de fuentes; cierre y promoción del libro. 9 ideas nuevas con primera referencia en este tramo. Las relaciones se consolidan al cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura conceptual textual completa: 2487/2487 segmentos. F01 y F02 comparten al entrevistado; la reiteración no es corroboración independiente. No implica contraste factual ni audiovisual. Se omiten alegaciones personales no corroboradas y detalles privados; se conservan los conceptos y objeciones pertinentes.",
       "completedAt": "2026-12-08"
     }
   }
