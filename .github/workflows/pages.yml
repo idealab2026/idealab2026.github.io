@@ -86,6 +86,8 @@ jobs:
         run: node scripts/test_telarana_brand_icon.mjs
       - name: Validar cabecera estilo España en Datos y menú móvil
         run: node scripts/test_telarana_observatorio_header.mjs
+      - name: Validar independencia, referencias y navegación de la Telaraña de ideas
+        run: node scripts/test_telarana_ideas.mjs
       - name: Validar desplazamiento del listado de entidades
         run: node scripts/test_telarana_entity_list_scroll.mjs
       - name: Validar paleta oscura y contraste de cabecera
@@ -335,6 +337,12 @@ jobs:
           test -s dist/la-telarana/icon.svg
           cp la-telarana/logo-idea-lab-dark.svg dist/la-telarana/logo-idea-lab-dark.svg
           test -s dist/la-telarana/logo-idea-lab-dark.svg
+          # Segunda red independiente. Solo se exportan HTML y datos editoriales públicos.
+          mkdir -p dist/la-telarana/ideas
+          cp la-telarana/ideas/index.html la-telarana/ideas/data.js dist/la-telarana/ideas/
+          test -s dist/la-telarana/ideas/index.html
+          test -s dist/la-telarana/ideas/data.js
+          node --check dist/la-telarana/ideas/data.js
           cp la-telarana/one-note-seed.js dist/la-telarana/one-note-seed.js
           cp la-telarana/podcast-vaquero-150.js dist/la-telarana/podcast-vaquero-150.js
           cp la-telarana/investigacion-frattini-contexto.js dist/la-telarana/investigacion-frattini-contexto.js
