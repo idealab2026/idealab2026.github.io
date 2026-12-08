@@ -139,7 +139,7 @@ window.IDEA_TELARANA_REDES_POLITICAS_VERIFICADAS = {
       "subtitle": "Partido político español",
       "note": "Alberto Ruiz-Gallardón fue dirigente del PP, pero dejó sus cargos políticos en 2014: su participación en una fundación desde 2016 no demuestra participación o financiación del PP.",
       "source": "https://www.rtve.es/noticias/20140923/gallardon-dice-adios-a-politica-no-poder-sacar-adelante-reforma-del-aborto/1016990.shtml",
-      "topic3d": "global",
+      "topic3d": "espana",
       "x": 8620,
       "y": 2180
     },
@@ -161,7 +161,7 @@ window.IDEA_TELARANA_REDES_POLITICAS_VERIFICADAS = {
       "subtitle": "Partido político español",
       "note": "Girauta fue elegido eurodiputado por Vox en 2024. Su remuneración profesional anterior por ACOM no prueba que ACOM financiase a Vox.",
       "source": "https://www.europarl.europa.eu/meps/es/125052/JUAN%2BCARLOS_GIRAUTA%2BVIDAL/history/10",
-      "topic3d": "global",
+      "topic3d": "espana",
       "x": 9140,
       "y": 1900
     }

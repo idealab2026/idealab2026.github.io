@@ -13,6 +13,21 @@ global:"donald-trump jd-vance marco-rubio felipe-gonzalez emmanuel-macron peter-
 };
 const tagged={};for(const [topic,names] of Object.entries(groups))for(const slug of names.split(" ")){tagged["on-"+slug]=topic;tagged["vf150-"+slug]=topic}
 const clip=(n,a,b)=>Math.max(a,Math.min(b,n));
+// Identidad y jurisdicción prevalecen sobre etiquetas antiguas heredadas al
+// fusionar fuentes. No inferir el tema de una persona por acusaciones en sus notas.
+function classifyTopic(n){
+ if(!n)return "global";
+ const normalized=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+ const name=normalized(n.name),kind=normalized(n.kind),subtitle=normalized(n.subtitle);
+ const spanishParty=/^(?:partido popular(?: pp| espana)?|pp|psoe|partido socialista obrero espanol|vox|podemos|sumar|ciudadanos|eh bildu|junts per catalunya)$/;
+ const spanishCase=/^caso (?:gurtel|koldo|kitchen|noos|ere(?: de andalucia)?)$/;
+ if(spanishParty.test(name)||spanishCase.test(name)||
+    (kind==="partido politico"&&/\bespanol\b/.test(subtitle)))return "espana";
+ if(n.topic3d&&topics.some(t=>t[0]===n.topic3d))return n.topic3d;
+ if(tagged[n.id])return tagged[n.id];
+ const text=(String(n.name||"")+" "+String(n.subtitle||"")).toLowerCase();
+ return /mossad|inteligenc|espionaj|secreto/.test(text)?"inteligencia":/israel|iran|palestin|hamás|hamas|egipt/.test(text)?"oriente":/españ|congreso|gobierno español/.test(text)?"espana":/nazi|guerra mundial/.test(text)?"historia":/tecnol|software|digital/.test(text)?"tecnologia":/banc|financ|invers/.test(text)?"finanzas":"global";
+}
 function make(options){
  const canvas=options.canvas,ctx=canvas.getContext("2d"),hint=options.tooltip;
  let nodes=[],edges=[],pos=new Map(),selection=null,hover=null,mode="focus",theme="todos",search="",yaw=-.45,pitch=.24,basePitch=.24,zoom=1,panX=0,panY=0,w=1000,h=700,dpr=1,drag=null,down=new Map(),hits=[],edgeHits=[],bandHits=[],cached=new Map(),queued=false,hoverEdge=null;
@@ -22,12 +37,7 @@ function make(options){
  const layouts=[{id:"orb",label:"Orbe 3D"},{id:"cloud",label:"Nube 3D"},{id:"galaxy",label:"Galaxia 3D"},{id:"orbs",label:"Orbes separados"},{id:"web",label:"Telaraña 3D"},{id:"brain",label:"Cerebro 3D"}];
  let extent=1080;
  const index=new Map(),PI=Math.PI;
- function group(n){
-  if(n&&n.topic3d&&topics.some(t=>t[0]===n.topic3d))return n.topic3d;
-  if(tagged[n.id])return tagged[n.id];
-  const s=(n.name+" "+(n.subtitle||"")+" "+(n.note||"")).toLowerCase();
-  return /mossad|inteligenc|espionaj|secreto/.test(s)?"inteligencia":/israel|iran|palestin|hamás|hamas|egipt/.test(s)?"oriente":/españ|congreso|gobierno español/.test(s)?"espana":/nazi|guerra mundial/.test(s)?"historia":/tecnol|software|digital/.test(s)?"tecnologia":/banc|financ|invers/.test(s)?"finanzas":"global";
- }
+ const group=classifyTopic;
  // Orbe 3D: sectores temáticos dinámicos con centros repartidos por una esfera mediante
  // una espiral de Fibonacci; las posiciones son deterministas e idempotentes.
  const ORB_RADIUS=1080,GOLDEN_ANGLE=PI*(3-Math.sqrt(5));
@@ -683,7 +693,7 @@ function make(options){
    if(id!==hover||lineId!==hoverEdge){hover=id;hoverEdge=lineId;if(found)markInteraction();redraw()}
    hint.hidden=!found;
    if(found){
-    if(id){hint.textContent=index.get(id)?.name||""}
+    if(id){const n=index.get(id),topic=topics.find(t=>t[0]===group(n));hint.textContent=(n?.name||"Entidad")+" · "+(topic?.[1]||"Sin clasificar")}
     else if(found.kind==="theme"){hint.textContent="Explorar tema: "+(topics.find(t=>t[0]===found.id)?.[1]||found.id)}
     else{const e=edges.find(e=>e.id===lineId);hint.textContent=e?(index.get(e.a)?.name||"Entidad")+" ↔ "+(index.get(e.b)?.name||"Entidad")+" · "+e.type:"Relación"}
     hint.style.left=clip(p.x+15,0,w-260)+"px";hint.style.top=clip(p.y-15,0,h-65)+"px";
@@ -766,5 +776,5 @@ function make(options){
   isMotionEnabled(){return motionEnabled},redraw
  };
 }
-window.IdeaLabGraph3D={create:make,topics:topics.map(t=>({id:t[0],label:t[1]}))};
+window.IdeaLabGraph3D={create:make,topics:topics.map(t=>({id:t[0],label:t[1]})),classifyTopic};
 })();

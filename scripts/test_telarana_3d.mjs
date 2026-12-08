@@ -28,6 +28,27 @@ assert.equal(Graph.topics.length,8);
 assert.equal(Graph.topics.find(x=>x.id==="iglesia")?.label,"Iglesia y Vaticano","Falta sector Vaticano");
 assert.equal(Graph.topics.find(x=>x.id==='historia')?.label,'Historia','la categoría no debe nombrarse Historia y nazismo');
 
+const topicCases=[
+ [{id:"rd26-pp",name:"Partido Popular",kind:"Partido político",subtitle:"Partido político español",topic3d:"global"},"espana"],
+ [{id:"cv26-pp",name:"Partido Popular (PP)",kind:"Organización",topic3d:"historia"},"espana"],
+ [{id:"f05-pp",name:"Partido Popular (España)",kind:"Organización",topic3d:"politica"},"espana"],
+ [{id:"f80-caso-gurtel",name:"Caso Gürtel",kind:"Proceso judicial",topic3d:"historia"},"espana"],
+ [{id:"rd26-vox",name:"Vox",kind:"Partido político",subtitle:"Partido político español",topic3d:"global"},"espana"],
+ [{id:"psoe",name:"PSOE",kind:"Organización",topic3d:"global"},"espana"],
+ [{id:"epp",name:"Partido Popular Europeo",kind:"Organización",topic3d:"global"},"global"],
+ [{id:"historic",name:"Batalla de Stalingrado",kind:"Acontecimiento",topic3d:"historia"},"historia"]
+];
+for(const [entity,expected] of topicCases)
+ assert.equal(Graph.classifyTopic(entity),expected,"Tema 3D incorrecto: "+entity.name);
+const f80Code=fs.readFileSync("la-telarana/fuente-80-feijoo-jordi.js","utf8");
+const f80Context={window:{}};vm.runInNewContext(f80Code,f80Context);
+for(const name of ["Caso Gürtel","Partido Popular"]){
+ const entity=f80Context.window.IDEA_TELARANA_F80_REVIEW.nodes.find(n=>n.name===name);
+ assert(entity,"F80 debe contener "+name);
+ assert.equal(Graph.classifyTopic(entity),"espana","F80 debe ubicar "+name+" en España");
+}
+
+
 function flush(t){
  time=t;
  const pending=frames.splice(0);
