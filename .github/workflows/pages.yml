@@ -412,6 +412,8 @@ jobs:
           cp la-telarana/fuente-75-lorenzo-ramirez.js dist/la-telarana/fuente-75-lorenzo-ramirez.js
           cp la-telarana/fuente-76-mario-opazo.js dist/la-telarana/fuente-76-mario-opazo.js
           cp la-telarana/fuente-77-frattini-sabat.js dist/la-telarana/fuente-77-frattini-sabat.js
+          cp la-telarana/fuente-78-gisbert-gallego.js dist/la-telarana/fuente-78-gisbert-gallego.js
+          cp la-telarana/fuente-79-vaquero-chapu.js dist/la-telarana/fuente-79-vaquero-chapu.js
           cp la-telarana/photo-catalog.js dist/la-telarana/photo-catalog.js
           mkdir -p dist/la-telarana/entity-media
           cp la-telarana/entity-media/*.webp dist/la-telarana/entity-media/
@@ -493,6 +495,8 @@ jobs:
           node --check dist/la-telarana/fuente-75-lorenzo-ramirez.js
           node --check dist/la-telarana/fuente-76-mario-opazo.js
           node --check dist/la-telarana/fuente-77-frattini-sabat.js
+          node --check dist/la-telarana/fuente-78-gisbert-gallego.js
+          node --check dist/la-telarana/fuente-79-vaquero-chapu.js
           test -s dist/la-telarana/investigacion-frattini-contexto.js
           node --check dist/la-telarana/investigacion-frattini-contexto.js
           grep -q "IDEA_TELARANA_FRATTINI_EXTERNAL" dist/la-telarana/investigacion-frattini-contexto.js

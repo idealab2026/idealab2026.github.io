@@ -2250,5 +2250,73 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
         "complete": false
       }
     }
+  },
+  {
+    "order": 78,
+    "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+    "duplicateOf": null,
+    "type": "youtube",
+    "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68",
+    "percent": 100,
+    "percentInherited": false,
+    "creator": "Rubén Gisbert",
+    "participants": [
+      "Rubén Gisbert",
+      "Pedro Gallego"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 22,
+      "targetStatements": 38,
+      "targetReferences": 13,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 49,
+      "recordedChecks": 18,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 845,
+        "totalSegments": 845,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 79,
+    "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+    "percent": 100,
+    "percentInherited": false,
+    "creator": "Vaquero Podcast",
+    "participants": [
+      "Roberto Vaquero",
+      "Chapu Apaolaza"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 14,
+      "targetStatements": 23,
+      "targetReferences": 8,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 55,
+      "recordedChecks": 14,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 577,
+        "totalSegments": 577,
+        "complete": false
+      }
+    }
   }
 ];

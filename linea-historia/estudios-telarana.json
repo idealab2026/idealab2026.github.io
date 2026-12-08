@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -18832,6 +18832,452 @@
           "f21-putin"
         ],
         "methodologicalLimits": "La existencia del encuentro no demuestra que sus participantes hablaran exclusivamente de negocios ni que acordaran beneficios privados o un reparto secreto de áreas de influencia. Audio del episodio pendiente de cotejo."
+      }
+    },
+    {
+      "id": "study-f78-declaracion-derechos-1789",
+      "y": 1789.6493150684933,
+      "t": "Declaración francesa de los Derechos del Hombre y del Ciudadano",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "La declaración francesa de 1789 formula derechos y principios constitucionales. Su artículo 16 relaciona la constitución con la garantía de derechos y la separación de poderes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1789-08-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=4760s",
+        "confirmedBy": {
+          "label": "Légifrance · Declaración de 1789",
+          "url": "https://www.legifrance.gouv.fr/contenu/menu/droit-national-en-vigueur/constitution/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+        },
+        "relatedTelarana": [
+          "f78-declaracion-1789"
+        ],
+        "methodologicalLimits": "El hito documenta el texto histórico. Su aplicación al caso español de 1978 es una interpretación, no una decisión jurídica de esta declaración."
+      }
+    },
+    {
+      "id": "study-f78-bill-of-rights-1791",
+      "y": 1791.9534246575342,
+      "t": "Ratificación del Bill of Rights de Estados Unidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "Las diez primeras enmiendas de la Constitución estadounidense fueron ratificadas el 15 de diciembre de 1791. National Archives conserva su texto y sitúa estas garantías dentro de la Constitución.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1791-12-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=2833s",
+        "confirmedBy": {
+          "label": "National Archives · Bill of Rights",
+          "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+        },
+        "relatedTelarana": [
+          "f78-bill-of-rights"
+        ],
+        "methodologicalLimits": "Corrige la caracterización del vídeo como derechos situados fuera de la Constitución. La Declaración de Independencia es un documento diferente."
+      }
+    },
+    {
+      "id": "study-f78-grundgesetz-1949",
+      "y": 1949.3890410958904,
+      "t": "Promulgación de la Ley Fundamental de Alemania",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "La Ley Fundamental fue promulgada el 23 de mayo de 1949. El Bundestag explica la denominación provisional por la división de Alemania y la perspectiva de reunificación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1949-05-23",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=4687s",
+        "confirmedBy": {
+          "label": "Bundestag · promulgación de la Ley Fundamental",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/1949-05-23-grundgesetz-641776"
+        },
+        "relatedTelarana": [
+          "f78-ley-fundamental",
+          "f78-carlo-schmid"
+        ],
+        "methodologicalLimits": "El nombre y su contexto histórico no permiten concluir que Alemania carezca de constitución. Carlo Schmid no debe confundirse con Carl Schmitt."
+      }
+    },
+    {
+      "id": "study-f78-elecciones-constituyentes-1977",
+      "y": 1977.4520547945206,
+      "t": "Elecciones de las Cortes que elaboraron la Constitución española",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "Las elecciones del 15 de junio de 1977 dieron lugar al nuevo Congreso y Senado que desarrollaron el proceso constitucional. Estas Cortes se distinguen de las que habían aprobado la Reforma Política en 1976.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1977-06-15",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=1582s",
+        "confirmedBy": {
+          "label": "Congreso · Constitución de 1978 y proceso constituyente",
+          "url": "https://www.congreso.es/es/cem/const1978"
+        },
+        "relatedTelarana": [
+          "rv145-congreso",
+          "f78-reforma-politica",
+          "ce26-constitucion-1978"
+        ],
+        "methodologicalLimits": "El hito acredita el cambio de cámaras. No resuelve por sí solo la discusión doctrinal sobre mandato constituyente, representación o legitimidad."
+      }
+    },
+    {
+      "id": "study-f78-ponencia-constitucional-1977",
+      "y": 1977.5808219178082,
+      "t": "Elección de la ponencia constitucional de siete integrantes",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "La Comisión de Asuntos Constitucionales y Libertades Públicas del Congreso eligió el 1 de agosto de 1977 una ponencia de siete integrantes para redactar el anteproyecto constitucional.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1977-08-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=2206s",
+        "confirmedBy": {
+          "label": "Congreso · actas de la ponencia constitucional",
+          "url": "https://www.congreso.es/constitucion/ficheros/actas/actas.pdf"
+        },
+        "relatedTelarana": [
+          "f78-ponencia-1977",
+          "rv145-congreso"
+        ],
+        "methodologicalLimits": "Las actas acreditan composición y trabajo institucional. No prueban ni descartan por sí solas cada negociación informal narrada por los participantes."
+      }
+    },
+    {
+      "id": "study-f78-anteproyecto-1978",
+      "y": 1978.0109589041097,
+      "t": "Publicación del anteproyecto de Constitución española",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "El anteproyecto constitucional elaborado por la ponencia se publicó en el Boletín Oficial de las Cortes el 5 de enero de 1978, antes de las fases posteriores de debate y aprobación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1978-01-05",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=1717s",
+        "confirmedBy": {
+          "label": "Congreso · actas y publicación del anteproyecto",
+          "url": "https://www.congreso.es/constitucion/ficheros/actas/actas.pdf"
+        },
+        "relatedTelarana": [
+          "f78-ponencia-1977",
+          "ce26-constitucion-1978"
+        ],
+        "methodologicalLimits": "Esta publicación no valida los detalles sobre una filtración previa, su número de artículos o las reacciones personales descritas en el vídeo."
+      }
+    },
+    {
+      "id": "study-f78-referendum-constitucion-1978",
+      "y": 1978.9287671232876,
+      "t": "Referéndum de ratificación de la Constitución española",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "El 6 de diciembre de 1978 se celebró el referéndum de ratificación de la Constitución. La fecha recordada en la apertura del vídeo corresponde a esa votación, dentro de un procedimiento con otras fases y fechas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1978-12-06",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=25s",
+        "confirmedBy": {
+          "label": "Congreso · proceso constitucional de 1978",
+          "url": "https://www.congreso.es/es/cem/const1978"
+        },
+        "relatedTelarana": [
+          "ce26-constitucion-1978"
+        ],
+        "methodologicalLimits": "El resultado y la fecha de un referéndum no convierten en hechos las valoraciones sobre sus efectos sociales o la calidad del sistema político."
+      }
+    },
+    {
+      "id": "study-f78-constitucion-vigencia-1978",
+      "y": 1978.9917808219177,
+      "t": "Publicación y entrada en vigor de la Constitución española",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "La Constitución española se publicó en el BOE el 29 de diciembre de 1978 y entró en vigor ese mismo día conforme a su disposición final. Es la fecha de vigencia jurídica, diferente de la del referéndum.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1978-12-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=1517s",
+        "confirmedBy": {
+          "label": "BOE · Constitución española",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        "relatedTelarana": [
+          "ce26-constitucion-1978"
+        ],
+        "methodologicalLimits": "El hito registra la vigencia legal. La tesis de los entrevistados de que el texto no merece el nombre de constitución pertenece a su concepción doctrinal."
+      }
+    },
+    {
+      "id": "study-f78-stc-48-2003",
+      "y": 2003.1917808219177,
+      "t": "STC 48/2003 sobre partidos políticos y democracia militante",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "El Tribunal Constitucional resolvió el recurso contra la Ley Orgánica de partidos políticos mediante la STC 48/2003. Distinguió la sujeción jurídica de la adhesión ideológica y examinó los límites de la actividad partidista.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2003-03-12",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=2665s",
+        "confirmedBy": {
+          "label": "Tribunal Constitucional · STC 48/2003",
+          "url": "https://hj.tribunalconstitucional.es/es-ES/Resolucion/Show/4823"
+        },
+        "relatedTelarana": [
+          "rv145-tc",
+          "f78-stc-48-2003"
+        ],
+        "methodologicalLimits": "La doctrina no da inmunidad a conductas ilícitas ni convierte cualquier tesis política en una descripción jurídicamente correcta del sistema."
+      }
+    },
+    {
+      "id": "study-f78-batasuna-disolucion-2003",
+      "y": 2003.2328767123288,
+      "t": "Ilegalización y disolución de Herri Batasuna, Euskal Herritarrok y Batasuna",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 78 · contraste independiente",
+      "d": "La Sala Especial del Tribunal Supremo declaró ilegales y disolvió los tres partidos el 27 de marzo de 2003. La STC 6/2004 reproduce el fallo y estudia después el recurso de amparo de Herri Batasuna.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2003-03-27",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 78,
+        "sourceType": "youtube",
+        "sourceTitle": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68&t=2750s",
+        "confirmedBy": {
+          "label": "Tribunal Constitucional · antecedentes de la STC 6/2004",
+          "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/5011"
+        },
+        "relatedTelarana": [
+          "f78-herri-batasuna",
+          "rv145-tc"
+        ],
+        "methodologicalLimits": "La fuente citada permite corregir la fecha del vídeo: 2004 corresponde a una resolución de amparo posterior, no a la disolución inicial."
+      }
+    },
+    {
+      "id": "study-f79-manuel-vital-47-1978",
+      "y": 1978.345205479452,
+      "t": "Manuel Vital lleva el autobús 47 a Torre Baró",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F79 · contexto documental",
+      "d": "TMB documenta que Manuel Vital desvió el autobús que conducía hasta Torre Baró para mostrar que el transporte podía llegar al barrio. La acción reclamaba un servicio que aún no tenía esa conexión regular.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "1978-05-07",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 79,
+        "sourceTitle": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "confirmedBy": {
+          "label": "TMB · historia de Torre Baró",
+          "url": "https://noticies.tmb.cat/historia/naranjitos-primers-autobusos-que-oficialment-van-arribar-torre-baro"
+        },
+        "relatedTelarana": [
+          "f79-manuel-vital",
+          "f79-torre-baro"
+        ],
+        "methodologicalLimits": "Identificación documental de un protagonista no nombrado literalmente en F79. El acto reivindicativo no equivale al inicio del servicio regular ni verifica el reportaje político posterior del invitado."
+      }
+    },
+    {
+      "id": "study-f79-asiron-pamplona-2023",
+      "y": 2023.9890410958903,
+      "t": "Joseba Asiron vuelve a la alcaldía de Pamplona",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F79 · contexto documental",
+      "d": "El Ayuntamiento informa de la elección de Asiron, de EH Bildu, tras la moción de censura a Cristina Ibarrola. La apoyaron EH Bildu, los socialistas municipales, Geroa Bai y el Grupo Mixto.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2023-12-28",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 79,
+        "sourceTitle": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "confirmedBy": {
+          "label": "Ayuntamiento de Pamplona · moción de censura",
+          "url": "https://www.pamplona.es/actualidad/noticias/joseba-asiron-eh-bildu-nuevo-alcalde-de-pamplona"
+        },
+        "relatedTelarana": [
+          "f79-joseba-asiron",
+          "f79-pamplona",
+          "f79-eh-bildu",
+          "cv26-psoe"
+        ],
+        "methodologicalLimits": "La fuente acredita un acto institucional y sus apoyos. No demuestra equivalencia penal entre partidos y ETA, ni aprobación de violencia o complicidad de cada votante."
+      }
+    },
+    {
+      "id": "study-f79-sanchez-continuidad-2024",
+      "y": 2024.3251366120219,
+      "t": "Sánchez anuncia su continuidad tras los días de reflexión",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F79 · contexto documental",
+      "d": "La transcripción institucional de Moncloa recoge la decisión pública de Pedro Sánchez de continuar al frente del Gobierno después del periodo de reflexión anunciado en su carta a la ciudadanía.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2024-04-29",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 79,
+        "sourceTitle": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "confirmedBy": {
+          "label": "La Moncloa · declaración institucional",
+          "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2024/20240429-declaracion-institucional.aspx?mode=Dark"
+        },
+        "relatedTelarana": [
+          "on-pedro-sanchez",
+          "ce26-espana-gobierno"
+        ],
+        "methodologicalLimits": "Se registra la decisión anunciada. El discurso es fuente primaria sobre lo que dijo el presidente, no una prueba independiente de sus motivos personales o de las acusaciones analizadas en el podcast."
+      }
+    },
+    {
+      "id": "study-f79-smer-pes-2025",
+      "y": 2025.7917808219179,
+      "t": "El congreso del PES confirma la expulsión de SMER",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F79 · contexto documental",
+      "d": "El Partido de los Socialistas Europeos comunicó que su congreso en Ámsterdam confirmó la expulsión del partido eslovaco SMER. El episodio alude a esa ruptura al hablar de Robert Fico.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "SVK"
+      ],
+      "investigation": {
+        "date": "2025-10-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 79,
+        "sourceTitle": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "confirmedBy": {
+          "label": "PES · comunicación de su congreso",
+          "url": "https://pes.eu/pes/pes-congress-the-future-will-not-wait-nor-will-the-people-of-europe/"
+        },
+        "relatedTelarana": [
+          "f79-smer",
+          "f79-pes",
+          "f79-robert-fico"
+        ],
+        "methodologicalLimits": "El documento partidista confirma la decisión sobre SMER. No es una expulsión personal de Fico ni prueba que las causas generales atribuidas en la conversación expliquen todos los casos de disidencia política."
+      }
+    },
+    {
+      "id": "study-f79-sanchez-dimision-psoe-2026",
+      "y": 2026.9123287671232,
+      "t": "Sánchez anuncia su dimisión como líder del PSOE y renuncia al acta",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F79 · contexto documental",
+      "d": "La cobertura directa de EFE recoge el anuncio de Sánchez en Ferraz de dejar la secretaría general del PSOE y no recoger el acta de diputado tras las elecciones. El cese y la continuidad del Gobierno en funciones constan separadamente en el BOE.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2026-11-30",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 79,
+        "sourceTitle": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "confirmedBy": {
+          "label": "EFE · cobertura de la comparecencia de Sánchez",
+          "url": "https://efe.com/espana/2026-11-30/pedro-sanchez-dimision-secretario-general-psoe/"
+        },
+        "relatedTelarana": [
+          "on-pedro-sanchez",
+          "cv26-psoe",
+          "f79-acto-dimision-psoe-2026"
+        ],
+        "methodologicalLimits": "Se documenta el anuncio político mediante cobertura periodística directa. No prueba motivaciones judiciales ni pactos de protección; tampoco equivale a una investidura ya realizada del siguiente presidente."
       }
     }
   ]

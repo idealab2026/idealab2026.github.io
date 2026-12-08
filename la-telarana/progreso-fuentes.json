@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "scope": "Registro de 77 entradas, 74 fuentes distintas y tres referencias duplicadas. F77 incorpora una transcripción manual en Google Docs, lectura textual íntegra de 865 segmentos en cuatro lotes auditados y contraste documental. Audio y QA editorial integral pendientes. La web no publica esta tabla ni el texto completo de los documentos.",
-  "total": 77,
+  "total": 79,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 71,
+    "inReview": 73,
     "notStarted": 3,
-    "pending": 74,
+    "pending": 76,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 74
+    "uniqueSources": 76
   },
   "reviewed": [
     {
@@ -11087,15 +11087,291 @@
         "strictComplete": false,
         "unresolved": "Lectura textual íntegra: 865/865 segmentos. Pendientes cotejo audiovisual y QA editorial integral, citas literales, testimonios personales, anuncio televisivo, financiación y supuestos detalles operativos sin prueba específica. No declarar cierre estricto ni verdad de todas las afirmaciones."
       }
+    },
+    {
+      "order": 78,
+      "videoId": "W1jY-KjZF68",
+      "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+      "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-78-gisbert-gallego.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Rubén Gisbert",
+        "Pedro Gallego"
+      ],
+      "sourceNodesDocumented": 109,
+      "sourceRelationsDocumented": 120,
+      "documentaryChecks": 18,
+      "sourceTimelineVerifiedEventsCommitted": 10,
+      "timelineEventIds": [
+        "study-f78-declaracion-derechos-1789",
+        "study-f78-bill-of-rights-1791",
+        "study-f78-grundgesetz-1949",
+        "study-f78-elecciones-constituyentes-1977",
+        "study-f78-ponencia-constitucional-1977",
+        "study-f78-anteproyecto-1978",
+        "study-f78-referendum-constitucion-1978",
+        "study-f78-constitucion-vigencia-1978",
+        "study-f78-stc-48-2003",
+        "study-f78-batasuna-disolucion-2003"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-f01-reforma-politica-cortes-1976",
+        "study-f01-reforma-politica-referendum-1976",
+        "study-f01-reforma-politica-ley-1977",
+        "study-f03-indultos-1998"
+      ],
+      "lastUpdated": "2026-12-08",
+      "qualityNotes": "845/845 segmentos de Drive, cuatro lotes contiguos con huella RAW y revalidación directa. Última marca 01:47:08; duración desconocida. Las menciones no acreditan relaciones sustantivas. Controles externos separados de opiniones y pendientes. Audio y QA editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "05fe5ac9403bd95d3907434389a09cd903f89eefc59d97ed5cb028e37e605ee1",
+        "unit": "caption_segments",
+        "totalUnits": 845,
+        "readbackVerified": true,
+        "lastRead": "2026-12-08",
+        "batches": [
+          {
+            "start": 0,
+            "end": 200,
+            "sha256": "309282710bbe3ff7f52a1e8465a5920acf3f5bda0f0e58a78907b7f0835bcf18",
+            "readAt": "2026-12-08",
+            "startSec": 0,
+            "endSec": 1513,
+            "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+            "findings": "Introducción, elecciones y pronósticos PP–Vox; corrección de los escaños de Vox en 2019. Alegaciones sobre financiación, influencias extranjeras, GAL y CESID separadas de hechos probados. Indultos parciales documentados; referencias cinematográficas distinguidas."
+          },
+          {
+            "start": 200,
+            "end": 400,
+            "sha256": "ec682c884b5166c08a57f86557628f1a4694fc9d2d237f47ee029374d47b0d91",
+            "readAt": "2026-12-08",
+            "startSec": 1513,
+            "endSec": 3033,
+            "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+            "findings": "Tesis constitucional, Reforma Política, nuevas Cortes de 1977 y ponencia. Nombres de los siete ponentes normalizados con actas. Citas y pacto informal pendientes. Doctrina de democracia militante, fecha de disolución de Batasuna, Bill of Rights y comparación alemana contrastados."
+          },
+          {
+            "start": 400,
+            "end": 600,
+            "sha256": "97bb29238e2b30a2fc1e2d3b30a45119a371249bb6dd0d9740f5a872e2d0d65a",
+            "readAt": "2026-12-08",
+            "startSec": 3033,
+            "endSec": 4601,
+            "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+            "findings": "Nación cultural y material; referencias a Schmitt, Fichte, Herder y Ortega. Artículo 2 separado de su interpretación política. Junta histórica y movimiento contemporáneo distinguidos. Relatos sobre monarquía, aliados, Trevijano y Guinea Ecuatorial conservados como testimonios."
+          },
+          {
+            "start": 600,
+            "end": 845,
+            "sha256": "f9ab2afd3ec813166cab451cff7cd78e49f7063e6e69f9102b87cb659eca76f9",
+            "readAt": "2026-12-08",
+            "startSec": 4601,
+            "endSec": 6428,
+            "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+            "findings": "Carlo Schmid desambiguado de Carl Schmitt; contexto de la Ley Fundamental. Identidad del profesor Miguel Roca no resuelta. Reforma, artículo 168 y estrategia política; MCRC y fundación separados. Audiencia, petición de apoyo y felicitación musical también leídas; no se convierten en hechos verificados."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "05fe5ac9403bd95d3907434389a09cd903f89eefc59d97ed5cb028e37e605ee1",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 845,
+        "reviewedRanges": [
+          [
+            0,
+            200
+          ],
+          [
+            200,
+            400
+          ],
+          [
+            400,
+            600
+          ],
+          [
+            600,
+            845
+          ]
+        ],
+        "reviewedSegments": 845,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-08",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 845,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Lectura textual íntegra: 845/845 segmentos. Audio, citas literales, identidades ambiguas y QA editorial integral pendientes. No se han acreditado las alegaciones financieras, de control exterior, crímenes o pactos secretos. Última marca de texto 01:47:08; duración del vídeo no verificada."
+      }
+    },
+    {
+      "order": 79,
+      "videoId": "_pBANlW-Gqs",
+      "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+      "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-79-vaquero-chapu.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Roberto Vaquero",
+        "Chapu Apaolaza"
+      ],
+      "sourceNodesDocumented": 73,
+      "sourceRelationsDocumented": 84,
+      "documentaryChecks": 14,
+      "sourceTimelineVerifiedEventsCommitted": 5,
+      "timelineEventIds": [
+        "study-f79-manuel-vital-47-1978",
+        "study-f79-asiron-pamplona-2023",
+        "study-f79-sanchez-continuidad-2024",
+        "study-f79-smer-pes-2025",
+        "study-f79-sanchez-dimision-psoe-2026"
+      ],
+      "crossSourceTimelineReferences": [
+        "study-f01-carta-sanchez-2024",
+        "study-f01-sanchez-cese-2026",
+        "study-f03-conde-pumpido-2023"
+      ],
+      "lastUpdated": "2026-12-08",
+      "qualityNotes": "577/577 segmentos leídos en seis lotes con hash RAW. Última marca 01:07:19; duración del vídeo 01:07:24. Menciones, preguntas, hipótesis, testimonios, publicidad y hechos documentales diferenciados. Los recuentos del módulo no equivalen a altas netas del grafo. Audio y QA integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "0e9e28ed45621e080e8a83c27696cc511a0875a215e04345c41026e8ad9ee838",
+        "unit": "caption_segments",
+        "totalUnits": 577,
+        "readbackVerified": true,
+        "lastRead": "2026-12-08",
+        "batches": [
+          {
+            "start": 0,
+            "end": 100,
+            "sha256": "704fd5791c7f7839f9076eeb50042f0c9acd5d4d0ba84b1a21d12511e6ca936f",
+            "readAt": "2026-12-08",
+            "startSec": 5,
+            "endSec": 710,
+            "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+            "findings": "Presentación, resultado electoral, dimisión partidista y Gobierno en funciones. Preguntas sobre protección y aforamiento separadas de hechos. Inmigración, Melilla y financiación iraní quedan sin corroboración específica. Escenarios PP–Vox, sucesión del PSOE, referencias culturales y cifras de campaña tratados con sus límites."
+          },
+          {
+            "start": 100,
+            "end": 200,
+            "sha256": "5988fec656b29ef8537b3f9e1418de4aa272154c0f4dd4aa728766d4c5f7e103",
+            "readAt": "2026-12-08",
+            "startSec": 719,
+            "endSec": 1420,
+            "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+            "findings": "Vivienda y coherencia política; anuncio de Alicia Sanz. Comparaciones psicológicas sin diagnóstico. Tribunal Constitucional y Estatuto Fiscal contrastados, diferenciando ley de anteproyecto. Violencia e identidad vasca; alcaldía de Pamplona documentada. Sospechas sobre Bono no convertidas en hechos."
+          },
+          {
+            "start": 200,
+            "end": 300,
+            "sha256": "1d1388af8013a76fde7d39e68378cafce0bef0844650b87a7e0d718e22eeec2e",
+            "readAt": "2026-12-08",
+            "startSec": 1429,
+            "endSec": 2121,
+            "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+            "findings": "Caso David Sánchez diferenciado de Pedro y de pronósticos sobre Begoña Gómez. Trayectoria de Chapu contrastada en medios propios; mensaje de intermediario no corroborado. Declaración de continuidad de abril de 2024 verificada. Sucesión y fragmentación de la izquierda como análisis; cita de Otegi pendiente."
+          },
+          {
+            "start": 300,
+            "end": 400,
+            "sha256": "4c1b4afaf92a87e25b925b94a54073f7c66a5c59f52e6860334ba2a29705c484",
+            "readAt": "2026-12-08",
+            "startSec": 2128,
+            "endSec": 2805,
+            "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+            "findings": "Opiniones sobre identidad e inmigración, resultados PP–Vox y futuro de Alvise. Lecturas de la entrevista de Broncano y de supuesta coordinación sin pacto acreditado. Contraste constitucional y civil sobre nacionalidad. Anuncio de café separado. Cifras migratorias europeas pendientes."
+          },
+          {
+            "start": 400,
+            "end": 500,
+            "sha256": "dca2ce8ca082469694ea9c5d5cf052738a15ffc21943045620fda361e3a946dd",
+            "readAt": "2026-12-08",
+            "startSec": 2808,
+            "endSec": 3512,
+            "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+            "findings": "Argumentos sobre identidad y cosmopolitismo; SMER/PES confirmado con fuente del partido europeo, sin equivaler a expulsión individual de Fico. Juicios sobre Mayo del 68, género y moral como opiniones. Desplazamiento por terrorismo sin cifras certificadas. Identidades ASR inciertas y campamento no elevados a culpabilidad. Historia de Manuel Vital resuelta documentalmente."
+          },
+          {
+            "start": 500,
+            "end": 577,
+            "sha256": "4789895343d80e86373f35d652375cef33a6121df934f2707aef4460ecce5bf7",
+            "readAt": "2026-12-08",
+            "startSec": 3519,
+            "endSec": 4039,
+            "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+            "findings": "Cifras de desplazamiento y agresiones a periodistas sin expediente verificado. Txeroki resuelto por fuente histórica; liberación, empleo y coacciones recientes pendientes. García Sertucha con contexto periodístico histórico, acompañante ambiguo sin identificar. Testimonio de Andoain, acusaciones del campamento y opiniones de juventud/redes diferenciadas. Despedida incluida hasta 1:07:19."
+          }
+        ]
+      },
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "0e9e28ed45621e080e8a83c27696cc511a0875a215e04345c41026e8ad9ee838",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 577,
+        "reviewedRanges": [
+          [
+            0,
+            100
+          ],
+          [
+            100,
+            200
+          ],
+          [
+            200,
+            300
+          ],
+          [
+            300,
+            400
+          ],
+          [
+            400,
+            500
+          ],
+          [
+            500,
+            577
+          ]
+        ],
+        "reviewedSegments": 577,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-08",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 577,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false,
+        "unresolved": "Lectura textual completa de 577/577 segmentos. Pendientes cotejo de audio y atribución individual de voces, grafías ASR ambiguas, literalidad de citas, cifras electorales y migratorias, mensajes privados y testimonios, alegaciones de financiación o delitos y QA editorial integral. No confundir 100% de lectura con verdad del relato o cierre estricto."
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 621,
+    "committedVerifiedEvents": 636,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 488,
+    "fromSourceInReview": 503,
     "publishedInPages": true,
     "eventsBySource": {
       "1": [
@@ -11819,15 +12095,6 @@
         "study-f76-constitucion-marruecos-2011",
         "study-f76-tweeps-2017"
       ],
-      "pendiente-de-numero-frattini-150": [
-        "study-vf150-eichmann-1960",
-        "study-vf150-munich-1972",
-        "study-vf150-lillehammer-1973",
-        "study-vf150-salameh-1979",
-        "study-vf150-mashal-1997",
-        "study-vf150-yassin-2004",
-        "study-vf150-rantisi-2004"
-      ],
       "77": [
         "study-f77-tobianski-1948",
         "study-f77-mossad-fundacion-1949",
@@ -11844,6 +12111,34 @@
         "study-f77-atribucion-francia-2026",
         "study-f77-singapur-aclaracion-2026",
         "study-f77-cumbre-shenzhen-2026"
+      ],
+      "78": [
+        "study-f78-declaracion-derechos-1789",
+        "study-f78-bill-of-rights-1791",
+        "study-f78-grundgesetz-1949",
+        "study-f78-elecciones-constituyentes-1977",
+        "study-f78-ponencia-constitucional-1977",
+        "study-f78-anteproyecto-1978",
+        "study-f78-referendum-constitucion-1978",
+        "study-f78-constitucion-vigencia-1978",
+        "study-f78-stc-48-2003",
+        "study-f78-batasuna-disolucion-2003"
+      ],
+      "79": [
+        "study-f79-manuel-vital-47-1978",
+        "study-f79-asiron-pamplona-2023",
+        "study-f79-sanchez-continuidad-2024",
+        "study-f79-smer-pes-2025",
+        "study-f79-sanchez-dimision-psoe-2026"
+      ],
+      "pendiente-de-numero-frattini-150": [
+        "study-vf150-eichmann-1960",
+        "study-vf150-munich-1972",
+        "study-vf150-lillehammer-1973",
+        "study-vf150-salameh-1979",
+        "study-vf150-mashal-1997",
+        "study-vf150-yassin-2004",
+        "study-vf150-rantisi-2004"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",
@@ -11959,8 +12254,8 @@
     "exclusionNote": "Otros 18 cuadernos Cultura (279 entradas) no se incorporan automáticamente a La Telaraña; son en su mayoría libros y materiales de proyectos distintos.",
     "duplicateRecords": 3,
     "uniqueNotebookSources": 64,
-    "extraVideos": 10,
-    "uniqueTotalIncludingExtras": 74,
+    "extraVideos": 12,
+    "uniqueTotalIncludingExtras": 76,
     "allTitlesRecovered": true,
     "entriesWithoutOriginalURL": 3,
     "metadataSource": "TSV de NotebookLM adjuntado por el usuario el 09/11/2026, validado 67/67",
@@ -11971,12 +12266,12 @@
       "KxrKZU9T_6I",
       "82W2taMMsTo"
     ],
-    "manualTranscriptionDocsCreated": 6,
-    "manualTranscriptionDocsReceived": 7
+    "manualTranscriptionDocsCreated": 8,
+    "manualTranscriptionDocsReceived": 9
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026.",
     "entries": [
       {
         "order": 1,
@@ -31257,6 +31552,320 @@
             }
           ]
         }
+      },
+      {
+        "order": 78,
+        "notebook": null,
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "sourceUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68",
+        "originalUrl": "https://www.youtube.com/watch?v=W1jY-KjZF68",
+        "videoId": "W1jY-KjZF68",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": null,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-08",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 131663,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 845,
+          "manualTranscriptReceived": true,
+          "manualTranscriptPending": false,
+          "timecodedTranscriptStoredInDrive": false,
+          "untimedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 845,
+          "timecodedTranscriptSha256": "05fe5ac9403bd95d3907434389a09cd903f89eefc59d97ed5cb028e37e605ee1",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 131663,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "audioVerified": false,
+          "signals": {
+            "entities": 109,
+            "relations": 120,
+            "biographies": 0,
+            "statements": 49,
+            "independentChecks": 18,
+            "verifiedTimelineEvents": 10,
+            "captionSegments": 845
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "05fe5ac9403bd95d3907434389a09cd903f89eefc59d97ed5cb028e37e605ee1",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 845,
+            "reviewedRanges": [
+              [
+                0,
+                200
+              ],
+              [
+                200,
+                400
+              ],
+              [
+                400,
+                600
+              ],
+              [
+                600,
+                845
+              ]
+            ],
+            "reviewedSegments": 845,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-08",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 845,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Lectura textual íntegra: 845/845 segmentos. Audio, citas literales, identidades ambiguas y QA editorial integral pendientes. No se han acreditado las alegaciones financieras, de control exterior, crímenes o pactos secretos. Última marca de texto 01:47:08; duración del vídeo no verificada."
+          },
+          "nextAction": "Cotejar audio, citas y nombres dudosos; verificar las alegaciones pendientes y completar QA editorial. La lectura textual ha concluido; la revisión permanece abierta."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "05fe5ac9403bd95d3907434389a09cd903f89eefc59d97ed5cb028e37e605ee1",
+          "unit": "caption_segments",
+          "totalUnits": 845,
+          "readbackVerified": true,
+          "lastRead": "2026-12-08",
+          "batches": [
+            {
+              "start": 0,
+              "end": 200,
+              "sha256": "309282710bbe3ff7f52a1e8465a5920acf3f5bda0f0e58a78907b7f0835bcf18",
+              "readAt": "2026-12-08",
+              "startSec": 0,
+              "endSec": 1513,
+              "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+              "findings": "Introducción, elecciones y pronósticos PP–Vox; corrección de los escaños de Vox en 2019. Alegaciones sobre financiación, influencias extranjeras, GAL y CESID separadas de hechos probados. Indultos parciales documentados; referencias cinematográficas distinguidas."
+            },
+            {
+              "start": 200,
+              "end": 400,
+              "sha256": "ec682c884b5166c08a57f86557628f1a4694fc9d2d237f47ee029374d47b0d91",
+              "readAt": "2026-12-08",
+              "startSec": 1513,
+              "endSec": 3033,
+              "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+              "findings": "Tesis constitucional, Reforma Política, nuevas Cortes de 1977 y ponencia. Nombres de los siete ponentes normalizados con actas. Citas y pacto informal pendientes. Doctrina de democracia militante, fecha de disolución de Batasuna, Bill of Rights y comparación alemana contrastados."
+            },
+            {
+              "start": 400,
+              "end": 600,
+              "sha256": "97bb29238e2b30a2fc1e2d3b30a45119a371249bb6dd0d9740f5a872e2d0d65a",
+              "readAt": "2026-12-08",
+              "startSec": 3033,
+              "endSec": 4601,
+              "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+              "findings": "Nación cultural y material; referencias a Schmitt, Fichte, Herder y Ortega. Artículo 2 separado de su interpretación política. Junta histórica y movimiento contemporáneo distinguidos. Relatos sobre monarquía, aliados, Trevijano y Guinea Ecuatorial conservados como testimonios."
+            },
+            {
+              "start": 600,
+              "end": 845,
+              "sha256": "f9ab2afd3ec813166cab451cff7cd78e49f7063e6e69f9102b87cb659eca76f9",
+              "readAt": "2026-12-08",
+              "startSec": 4601,
+              "endSec": 6428,
+              "method": "Documento canónico abierto directamente en Drive; lectura secuencial íntegra y revalidación directa del mismo texto para este lote. Hash del lote: líneas RAW de segmentos unidas con LF, sin LF final; se conservan etiquetas de accesibilidad. Localizadores sin cotejo de audio.",
+              "findings": "Carlo Schmid desambiguado de Carl Schmitt; contexto de la Ley Fundamental. Identidad del profesor Miguel Roca no resuelta. Reforma, artículo 168 y estrategia política; MCRC y fundación separados. Audiencia, petición de apoyo y felicitación musical también leídas; no se convierten en hechos verificados."
+            }
+          ]
+        }
+      },
+      {
+        "order": 79,
+        "notebook": null,
+        "title": "EMPIEZA LA GUERRA SUCIA DENTRO DEL PSOE: ASÍ SON LAS TRAICIONES | Chapu #167",
+        "sourceUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "originalUrl": "https://www.youtube.com/watch?v=_pBANlW-Gqs",
+        "videoId": "_pBANlW-Gqs",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 4044,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-08",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 78012,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 577,
+          "manualTranscriptReceived": true,
+          "manualTranscriptPending": false,
+          "timecodedTranscriptStoredInDrive": false,
+          "untimedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 577,
+          "timecodedTranscriptSha256": "0e9e28ed45621e080e8a83c27696cc511a0875a215e04345c41026e8ad9ee838",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 78012,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "audioVerified": false,
+          "signals": {
+            "entities": 73,
+            "relations": 84,
+            "biographies": 4,
+            "statements": 55,
+            "independentChecks": 14,
+            "verifiedTimelineEvents": 5,
+            "captionSegments": 577
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "0e9e28ed45621e080e8a83c27696cc511a0875a215e04345c41026e8ad9ee838",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 577,
+            "reviewedRanges": [
+              [
+                0,
+                100
+              ],
+              [
+                100,
+                200
+              ],
+              [
+                200,
+                300
+              ],
+              [
+                300,
+                400
+              ],
+              [
+                400,
+                500
+              ],
+              [
+                500,
+                577
+              ]
+            ],
+            "reviewedSegments": 577,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-08",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 577,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Lectura textual completa de 577/577 segmentos. Pendientes cotejo de audio y atribución individual de voces, grafías ASR ambiguas, literalidad de citas, cifras electorales y migratorias, mensajes privados y testimonios, alegaciones de financiación o delitos y QA editorial integral. No confundir 100% de lectura con verdad del relato o cierre estricto."
+          },
+          "nextAction": "Cotejar audio y nombres ASR, comprobar acusaciones y cifras específicas y completar QA editorial. La lectura textual ha terminado y la revisión estricta sigue abierta."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "0e9e28ed45621e080e8a83c27696cc511a0875a215e04345c41026e8ad9ee838",
+          "unit": "caption_segments",
+          "totalUnits": 577,
+          "readbackVerified": true,
+          "lastRead": "2026-12-08",
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "704fd5791c7f7839f9076eeb50042f0c9acd5d4d0ba84b1a21d12511e6ca936f",
+              "readAt": "2026-12-08",
+              "startSec": 5,
+              "endSec": 710,
+              "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+              "findings": "Presentación, resultado electoral, dimisión partidista y Gobierno en funciones. Preguntas sobre protección y aforamiento separadas de hechos. Inmigración, Melilla y financiación iraní quedan sin corroboración específica. Escenarios PP–Vox, sucesión del PSOE, referencias culturales y cifras de campaña tratados con sus límites."
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "5988fec656b29ef8537b3f9e1418de4aa272154c0f4dd4aa728766d4c5f7e103",
+              "readAt": "2026-12-08",
+              "startSec": 719,
+              "endSec": 1420,
+              "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+              "findings": "Vivienda y coherencia política; anuncio de Alicia Sanz. Comparaciones psicológicas sin diagnóstico. Tribunal Constitucional y Estatuto Fiscal contrastados, diferenciando ley de anteproyecto. Violencia e identidad vasca; alcaldía de Pamplona documentada. Sospechas sobre Bono no convertidas en hechos."
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "1d1388af8013a76fde7d39e68378cafce0bef0844650b87a7e0d718e22eeec2e",
+              "readAt": "2026-12-08",
+              "startSec": 1429,
+              "endSec": 2121,
+              "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+              "findings": "Caso David Sánchez diferenciado de Pedro y de pronósticos sobre Begoña Gómez. Trayectoria de Chapu contrastada en medios propios; mensaje de intermediario no corroborado. Declaración de continuidad de abril de 2024 verificada. Sucesión y fragmentación de la izquierda como análisis; cita de Otegi pendiente."
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "4c1b4afaf92a87e25b925b94a54073f7c66a5c59f52e6860334ba2a29705c484",
+              "readAt": "2026-12-08",
+              "startSec": 2128,
+              "endSec": 2805,
+              "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+              "findings": "Opiniones sobre identidad e inmigración, resultados PP–Vox y futuro de Alvise. Lecturas de la entrevista de Broncano y de supuesta coordinación sin pacto acreditado. Contraste constitucional y civil sobre nacionalidad. Anuncio de café separado. Cifras migratorias europeas pendientes."
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "dca2ce8ca082469694ea9c5d5cf052738a15ffc21943045620fda361e3a946dd",
+              "readAt": "2026-12-08",
+              "startSec": 2808,
+              "endSec": 3512,
+              "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+              "findings": "Argumentos sobre identidad y cosmopolitismo; SMER/PES confirmado con fuente del partido europeo, sin equivaler a expulsión individual de Fico. Juicios sobre Mayo del 68, género y moral como opiniones. Desplazamiento por terrorismo sin cifras certificadas. Identidades ASR inciertas y campamento no elevados a culpabilidad. Historia de Manuel Vital resuelta documentalmente."
+            },
+            {
+              "start": 500,
+              "end": 577,
+              "sha256": "4789895343d80e86373f35d652375cef33a6121df934f2707aef4460ecce5bf7",
+              "readAt": "2026-12-08",
+              "startSec": 3519,
+              "endSec": 4039,
+              "method": "Lectura completa secuencial y relectura desde una respuesta directa de get_document de Drive por cada lote; las seis respuestas conservan idéntica revisión y texto canónico. Huella del lote sobre líneas RAW incluidas sus etiquetas de accesibilidad, unidas con LF sin salto final; sin normalización. Localizadores sin cotejo audiovisual.",
+              "findings": "Cifras de desplazamiento y agresiones a periodistas sin expediente verificado. Txeroki resuelto por fuente histórica; liberación, empleo y coacciones recientes pendientes. García Sertucha con contexto periodístico histórico, acompañante ambiguo sin identificar. Testimonio de Andoain, acusaciones del campamento y opiniones de juventud/redes diferenciadas. Despedida incluida hasta 1:07:19."
+            }
+          ]
+        }
       }
     ]
   },
@@ -31391,6 +32000,17 @@
         69
       ],
       "policy": "Keep untimed NotebookLM text distinct from timecoded transcripts; do not promote source allegations to verified facts; do not mark editorial review complete when text is merely recovered."
+    },
+    "latestIngestion": {
+      "asOf": "2026-12-08",
+      "sourceOrders": [
+        78,
+        79
+      ],
+      "transcriptsArchivedBeforeAnalysis": true,
+      "storage": "native_Google_Docs_in_canonical_folder",
+      "readbackVerified": true,
+      "audioVerified": false
     }
   },
   "editorialQualityAudit": {
