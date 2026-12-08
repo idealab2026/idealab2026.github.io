@@ -599,12 +599,23 @@ body.graph-expanded{overflow:hidden}
  .site-header .header-telarana-icon{width:34px;height:34px;flex-basis:34px;margin-left:0}
  #graph-panel,#rankings-panel,#sources-directory,#gallery{scroll-margin-top:75px}
 }
+
+/* Navegación principal: entidades e ideas son dos grafos separados, no tipos de nodo. */
+.telarana-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:0 0 29px}
+.telarana-branch{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:145px;border:1px solid #536a7b;border-radius:13px;background:linear-gradient(125deg,#203448,#162836);padding:19px 22px;transition:border-color .15s,background .15s}
+.telarana-branch.is-current{border:2px solid #e3aa69;background:linear-gradient(125deg,#2c3c4b,#1d2b37)}
+.telarana-branch:hover,.telarana-branch:focus-visible{border-color:#e3aa69;background:#293b4b}
+.telarana-branch .branch-index{font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;color:#e4b47c;font-weight:840}
+.telarana-branch strong{color:#f3f6fa;font:500 clamp(1.23rem,1.9vw,1.75rem)/1.18 Georgia,serif}
+.telarana-branch small{color:#b6c8d6;font-size:.81rem;line-height:1.55}
+.telarana-branch .branch-action{color:#f7d8ac;font-size:.74rem;font-weight:780;margin-top:auto}
+@media(max-width:650px){.telarana-branches{grid-template-columns:1fr;gap:9px;margin-bottom:22px}.telarana-branch{min-height:116px;padding:13px 15px;gap:5px}}
 </style></head><body><header class="site-header" id="site-header"><div class="site-header-inner">
 <div class="site-identity"><a href="#graph-panel" class="site-name" id="header-map-home" aria-label="La Telaraña · Mapa relacional">La Telaraña</a>
 <div class="site-product"><span>Un producto de</span><a href="/" title="IDEA LAB · Todos los proyectos"><img src="./logo-idea-lab-dark.svg" width="112" height="27" alt="IDEA LAB"></a></div></div>
 <button type="button" class="site-menu-toggle" id="header-menu-toggle" aria-controls="site-nav" aria-expanded="false">Menú <span aria-hidden="true">☰</span></button>
 <nav class="site-nav" id="site-nav" aria-label="Navegación principal de La Telaraña">
-<a href="#graph-panel" class="site-nav-link is-current" id="header-map" aria-current="page">Mapa relacional</a>
+<a href="#graph-panel" class="site-nav-link is-current" id="header-map" aria-current="page">Entidades</a><a href="./ideas/" class="site-nav-link">Ideas</a>
 <button type="button" class="site-nav-link" id="header-rankings" aria-controls="rankings-panel" aria-expanded="false">Rankings</button>
 <button type="button" class="site-nav-link" id="header-sources" aria-controls="sources-directory" aria-expanded="false">Fuentes</button>
 <button type="button" class="site-nav-link" id="header-photos" aria-controls="gallery" aria-pressed="false">Listado de entidades</button>
@@ -613,7 +624,7 @@ body.graph-expanded{overflow:hidden}
 </nav>
 <img class="header-telarana-icon" src="./icon.svg" width="48" height="48" alt="Emblema de La Telaraña">
 </div></header>
-<main><span class="eyebrow">Análisis de vínculos · laboratorio visual</span><h1>La <i>Telaraña.</i></h1><p class="lead">Personas, organizaciones, acontecimientos y relaciones en un mismo mapa de investigación. Cada conexión debe distinguir entre una relación documentada, un indicio y una hipótesis. La proximidad visual no implica culpabilidad ni relación causal.</p>
+<main><section class="telarana-branches" id="telarana-redes" aria-label="Dos espacios de La Telaraña"><a class="telarana-branch is-current" href="#graph-panel" aria-current="page"><span class="branch-index">01 · Red de entidades</span><strong>Telaraña de entidades</strong><small>Personas, organizaciones, acontecimientos, fuentes y relaciones documentales.</small><span class="branch-action">Explorar entidades ↓</span></a><a class="telarana-branch" href="./ideas/"><span class="branch-index">02 · Red conceptual independiente</span><strong>Telaraña de ideas</strong><small>Ideas, argumentos, mecanismos, objeciones y contradicciones entre fuentes.</small><span class="branch-action">Explorar ideas ↗</span></a></section><span class="eyebrow">Análisis de vínculos · laboratorio visual</span><h1>La Telaraña <i>de entidades.</i></h1><p class="lead">Personas, organizaciones, acontecimientos y relaciones en un mismo mapa de investigación. Cada conexión debe distinguir entre una relación documentada, un indicio y una hipótesis. La proximidad visual no implica culpabilidad ni relación causal.</p>
 <div class="top-controls" role="group" aria-label="Navegación y búsqueda de La Telaraña">
 <div class="toolbar"><button class="btn" id="mode" aria-controls="gallery">Ver listado de entidades</button><input class="search" type="search" id="search" placeholder="Buscar personas, instituciones o notas…" aria-label="Buscar entidades"></div>
 <button type="button" class="top-controls-tab" id="rankings-toggle" aria-controls="rankings-panel" aria-expanded="false">Rankings</button>
