@@ -243,6 +243,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de condiciones de entrevista y discrepancia sobre la edición."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:21:35–00:21:58",
+          "segmentRange": [
+            617,
+            629
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una intervención televisiva en directo y de una supuesta clausura posterior del programa; sin acreditación causal."
         }
       ],
       "editorial": "Relato de parte sin contraste. Editar no implica por sí mismo censura ni manipulación."
@@ -276,6 +289,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Afirmaciones sobre interrupción de revisión de archivos y selección de información remitida."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:15:23–00:15:40",
+          "segmentRange": [
+            434,
+            442
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistador cuestiona una supuesta selección de información por encima de los magistrados."
         }
       ],
       "editorial": "La relación es analítica; las acusaciones sobre actuaciones concretas no están corroboradas."
@@ -322,6 +348,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera que conductas individuales no representan al conjunto de la institución."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:15:12–00:15:25",
+          "segmentRange": [
+            426,
+            434
+          ],
+          "speaker": "Pedro Baños, con asentimiento de José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistador separa expresamente su crítica de la valoración general de los profesionales del servicio de inteligencia."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:15:38–00:16:02",
+          "segmentRange": [
+            442,
+            453
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistado reitera su valoración positiva de los profesionales del servicio, diferenciándolos de la crítica a una persona."
         }
       ],
       "editorial": "Distinción conceptual atribuida al entrevistado; no valida sus acusaciones contra personas concretas."
@@ -401,9 +453,444 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Pregunta que presupone el respaldo de terceros a un dirigente."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:13:04–00:13:16",
+          "segmentRange": [
+            366,
+            371
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "ejemplo_discursivo",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Uso de una imagen retórica de tres códigos penales para expresar una acusación de desigualdad de trato."
         }
       ],
       "editorial": "Observación del discurso; no demuestra intención de manipular ni confirma las proposiciones del montaje."
+    },
+    {
+      "id": "idea-0016",
+      "title": "Cadena de custodia y autenticidad de las pruebas",
+      "statement": "El entrevistado sostiene que el origen, la integridad y la posible edición de un material deben examinarse antes de atribuirle valor probatorio. La cadena de custodia es el mecanismo que invoca para hacerlo.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:13:24–00:14:13",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar las reglas de admisión, los registros de custodia y los informes periciales. Separar autenticidad material, admisibilidad procesal y verdad de lo que afirma una grabación.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:13:24–00:14:13",
+          "segmentRange": [
+            377,
+            398
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación de la verificación del origen, posibles ediciones y cadena de custodia de materiales aportados al procedimiento."
+        }
+      ],
+      "editorial": "La fuente acredita el argumento formulado, no una ruptura concreta de custodia. Una grabación auténtica tampoco garantiza que las afirmaciones que contiene sean verdaderas."
+    },
+    {
+      "id": "idea-0017",
+      "title": "Igualdad ante la ley y aplicación selectiva",
+      "statement": "Villarejo denuncia una aplicación del derecho penal que, según su relato, variaría según la posición o afinidad de las personas. Resume esa crítica mediante la imagen retórica de tres códigos penales.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:13:04–00:13:22",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar expedientes comparables, tipos penales, resoluciones, circunstancias procesales y resultados, controlando diferencias jurídicamente relevantes.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:13:04–00:13:22",
+          "segmentRange": [
+            366,
+            375
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Formulación de la crítica a un supuesto trato penal diferenciado, con una metáfora de tres códigos."
+        }
+      ],
+      "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
+    },
+    {
+      "id": "idea-0018",
+      "title": "Independencia judicial frente al poder de inteligencia",
+      "statement": "El entrevistador plantea como problema democrático que responsables de inteligencia pudieran decidir qué información conocen los magistrados y qué actuaciones se impulsan. La idea es distinguir colaboración informativa de subordinación indebida del criterio judicial.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "Pedro Baños, con asentimiento del entrevistado",
+        "location": "00:15:12–00:15:40",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar el marco de competencias, órdenes, decisiones judiciales y mecanismos de supervisión. No confundir restricciones legalmente previstas con interferencia ilícita.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:15:12–00:15:40",
+          "segmentRange": [
+            426,
+            442
+          ],
+          "speaker": "Pedro Baños, con asentimiento del entrevistado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistador distingue el servicio de inteligencia de sus responsables y cuestiona una presunta selección informativa por encima de los magistrados."
+        }
+      ],
+      "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
+    },
+    {
+      "id": "idea-0019",
+      "title": "Coherencia de criterios al valorar una fuente",
+      "statement": "El entrevistado objeta que una institución pueda cuestionar la conducta de un informante en un procedimiento y utilizar material procedente de él en otro. La cuestión conceptual es si ambos criterios se aplican coherentemente.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:14:11–00:15:01",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar objetos procesales, decisiones, fundamentos y condiciones de admisión. ¿Existe una contradicción real o se están evaluando cuestiones distintas?",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:14:11–00:15:01",
+          "segmentRange": [
+            398,
+            420
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a lo que el entrevistado considera decisiones contradictorias respecto de la misma procedencia probatoria."
+        }
+      ],
+      "editorial": "No hay contradicción lógica automática: investigar a una persona no invalida necesariamente todas las pruebas que aporte. El caso concreto no se ha corroborado."
+    },
+    {
+      "id": "idea-0020",
+      "title": "Mérito profesional y responsabilidad jurídica",
+      "statement": "En el relato del entrevistado, un alegato fiscal distinguía su eventual servicio de inteligencia de las objeciones sobre su enriquecimiento. Esto plantea que los méritos de un servicio público no resuelven por sí solos la responsabilidad por conductas concretas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo, relatando un alegato fiscal",
+        "location": "00:17:00–00:17:23",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar el alegato original y las resoluciones; separar las actuaciones acreditadas, su autorización y cualquier responsabilidad jurídica.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:17:00–00:17:23",
+          "segmentRange": [
+            484,
+            493
+          ],
+          "speaker": "José Manuel Villarejo, relatando un alegato fiscal",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato atribuido por Villarejo a un alegato fiscal: reconocimiento de determinados servicios y objeción al enriquecimiento."
+        }
+      ],
+      "editorial": "No se ha comprobado el alegato ni se prejuzga la legalidad de ninguna conducta. Es una distinción analítica extraída de un relato de parte."
+    },
+    {
+      "id": "idea-0021",
+      "title": "Castigo ejemplarizante como mecanismo de disuasión",
+      "statement": "El entrevistado interpreta su exposición pública como un supuesto escarmiento dirigido a desalentar que otras personas cuestionen a quienes ejercen autoridad.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo y Pedro Baños",
+        "location": "00:18:38–00:18:56",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el origen de las decisiones, la intención atribuida y cualquier efecto disuasorio sobre terceros; distinguir consecuencias legítimas de represalias.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:18:38–00:18:56",
+          "segmentRange": [
+            534,
+            542
+          ],
+          "speaker": "José Manuel Villarejo y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del entrevistado y reformulación del entrevistador acerca de un supuesto castigo público ejemplarizante."
+        }
+      ],
+      "editorial": "No se ha verificado que existiera una estrategia de represalia ni que produjera el efecto descrito."
+    },
+    {
+      "id": "idea-0022",
+      "title": "Proteger una institución corrigiendo sus errores",
+      "statement": "Villarejo defiende que proteger la monarquía no consiste en encubrir errores de sus representantes, sino en corregirlos. También afirma que la unidad de España debe situarse por encima de los intereses personales del monarca. Se distingue así la institución de la persona que ocupa el cargo.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:20:35–00:20:55",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar esta tesis normativa con casos de rendición de cuentas y protección institucional. Separar su formulación de las acusaciones patrimoniales concretas incluidas en el relato.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:20:35–00:20:55",
+          "segmentRange": [
+            590,
+            598
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa expresa de la corrección de errores como forma de protección institucional."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:21:22–00:21:33",
+          "segmentRange": [
+            611,
+            615
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Afirmación de prioridad de la unidad nacional sobre la persona del monarca."
+        }
+      ],
+      "editorial": "Es una postura del entrevistado; las acusaciones que utiliza como contexto no se incorporan como hechos acreditados."
+    },
+    {
+      "id": "idea-0023",
+      "title": "Límites del control informativo en la era digital",
+      "statement": "El entrevistado cuestiona que, en la época de internet, una autoridad pudiera controlar completamente sus archivos. La idea abre la investigación sobre cómo la disponibilidad y circulación de información condicionan el poder de control.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:19:33–00:19:47",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar qué datos eran accesibles, quién tenía control material y qué mecanismos de copia o difusión existían, sin inferir su existencia de la afirmación.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:19:33–00:19:47",
+          "segmentRange": [
+            561,
+            566
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Duda expresada sobre la posibilidad de controlar todos los archivos en la era de internet."
+        }
+      ],
+      "editorial": "El pasaje no demuestra que los archivos estuvieran difundidos ni que el control digital fuera imposible."
+    },
+    {
+      "id": "idea-0024",
+      "title": "Patriotismo como etiqueta valorativa",
+      "statement": "Villarejo afirma que el término «patriota» puede utilizarse de forma despectiva en el debate público. A la vez reivindica el patriotismo de los servidores públicos, con independencia de si son de izquierda o de derecha.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:22:09–00:22:34",
+        "exactQuote": false
+      },
+      "inquiry": "Recopilar usos concretos del término, contexto, autoría, intención y recepción; comparar distintas corrientes políticas y distinguir crítica a conductas de descalificación mediante etiquetas.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:22:09–00:22:34",
+          "segmentRange": [
+            637,
+            648
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "ejemplo_discursivo",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ejemplo discursivo de una etiqueta que el entrevistado interpreta como insulto y cuya valoración intenta invertir."
+        }
+      ],
+      "editorial": "La intervención acredita esa interpretación y reivindicación, no que exista una campaña lingüística ni que sea exclusiva de una ideología."
+    },
+    {
+      "id": "idea-0025",
+      "title": "El miedo como mecanismo del poder",
+      "statement": "El entrevistado sostiene, mediante una frase que atribuye a Séneca, que el poder de una persona sobre otra depende del miedo que esta sienta. Se trata de una tesis sobre la dependencia psicológica y la obediencia, no de una definición exhaustiva del poder.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:22:32–00:23:05",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar la atribución textual a Séneca por separado. Comparar el mecanismo del miedo con otras bases del poder: autoridad legal, recursos, dependencia y legitimidad.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:22:32–00:23:05",
+          "segmentRange": [
+            648,
+            664
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Aforismo atribuido por el entrevistado a Séneca y aplicado a su propio relato de confrontación con la autoridad."
+        }
+      ],
+      "editorial": "La atribución clásica y la eficacia del mecanismo no se han corroborado. La ausencia de miedo no elimina necesariamente las capacidades materiales o jurídicas de una autoridad."
+    },
+    {
+      "id": "idea-0026",
+      "title": "Deber de crítica dentro del servicio público",
+      "statement": "Villarejo presenta la crítica interna como parte de su obligación profesional: aunque exista diferencia jerárquica, sostiene que los servidores públicos comparten una finalidad y deben señalar aquello que consideran erróneo, incluso cuando resulte costoso.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:20:24–00:20:42",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir deberes legales, procedimientos de alerta, crítica legítima, conflictos de interés y conductas concretas. Evaluar los costes de informar sobre errores sin aceptar automáticamente la autodescripción del entrevistado.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:20:24–00:20:42",
+          "segmentRange": [
+            584,
+            592
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre la misión común de servidores públicos con distinta jerarquía."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:23:02–00:23:31",
+          "segmentRange": [
+            664,
+            675
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa del compromiso y de los informes críticos frente a la comodidad de callar."
+        }
+      ],
+      "editorial": "Es una justificación normativa y autobiográfica del entrevistado, no una certificación de sus actuaciones."
+    },
+    {
+      "id": "idea-0027",
+      "title": "Seguridad del Estado y límites del Estado de derecho",
+      "statement": "El entrevistado llega a presentar la violencia extrajudicial como un criterio de eficacia de los servicios de inteligencia. Su afirmación suscita una objeción editorial distinta: la eficacia operativa no basta para justificar el uso del poder estatal fuera de sus límites jurídicos.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F01",
+        "title": "El Sistema al desnudo: Las revelaciones que sacuden España",
+        "author": "José Manuel Villarejo",
+        "location": "00:18:22–00:18:41",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar el marco jurídico y los controles democráticos de la inteligencia. Diferenciar capacidad operativa, licitud, necesidad y responsabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:18:22–00:18:41",
+          "segmentRange": [
+            525,
+            534
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El pasaje contiene una defensa de actuaciones extrajudiciales violentas como parte de la eficacia atribuida a los servicios de inteligencia; no se verifican sus afirmaciones sobre prácticas reales."
+        }
+      ],
+      "editorial": "La objeción es editorial y no se atribuye al entrevistado. No se avalan actuaciones violentas ni se incorporan acusaciones sobre servicios concretos como hechos."
     }
   ],
   "edges": [
@@ -659,6 +1146,341 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Distinguir casos individuales de fallos sistémicos exige datos comparables.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0023",
+      "from": "idea-0016",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "La trazabilidad y la integridad son requisitos adicionales de la evidencia primaria.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:13:24–00:14:13",
+          "segmentRange": [
+            377,
+            398
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación de la verificación del origen, posibles ediciones y cadena de custodia de materiales aportados al procedimiento."
+        }
+      ]
+    },
+    {
+      "id": "r-0024",
+      "from": "idea-0016",
+      "to": "idea-0009",
+      "kind": "relaciona",
+      "note": "Acceder al material permite discutir su origen, autenticidad e integridad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0025",
+      "from": "idea-0016",
+      "to": "idea-0003",
+      "kind": "matiza",
+      "note": "La autenticidad del soporte no demuestra por sí sola la verdad de las declaraciones que contiene.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0026",
+      "from": "idea-0017",
+      "to": "idea-0009",
+      "kind": "relaciona",
+      "note": "El trato procesal igualitario incluye examinar si las garantías de defensa se aplican bajo criterios comparables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0027",
+      "from": "idea-0017",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "La selección discriminatoria debe demostrarse con casos comparables, no con la metáfora de tres códigos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0028",
+      "from": "idea-0018",
+      "to": "idea-0012",
+      "kind": "precisa",
+      "note": "El supuesto control de qué materiales recibe un magistrado concreta el mecanismo de selección informativa en una institución.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:15:12–00:15:40",
+          "segmentRange": [
+            426,
+            442
+          ],
+          "speaker": "Pedro Baños, con asentimiento del entrevistado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistador distingue el servicio de inteligencia de sus responsables y cuestiona una presunta selección informativa por encima de los magistrados."
+        }
+      ]
+    },
+    {
+      "id": "r-0029",
+      "from": "idea-0018",
+      "to": "idea-0010",
+      "kind": "matiza",
+      "note": "El secreto legítimo puede limitar información; ello no convierte automáticamente toda limitación en interferencia judicial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0030",
+      "from": "idea-0018",
+      "to": "idea-0017",
+      "kind": "relaciona",
+      "note": "Una eventual injerencia en decisiones judiciales sería relevante para investigar la aplicación selectiva de la ley, sin presuponer que haya ocurrido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0031",
+      "from": "idea-0019",
+      "to": "idea-0016",
+      "kind": "relaciona",
+      "note": "La consistencia de criterios exige examinar cómo se determina la autenticidad y el valor del material en cada procedimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0032",
+      "from": "idea-0019",
+      "to": "idea-0015",
+      "kind": "matiza",
+      "note": "Una inconsistencia presentada retóricamente como evidente todavía requiere comparar los fundamentos de las dos decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0033",
+      "from": "idea-0020",
+      "to": "idea-0013",
+      "kind": "precisa",
+      "note": "La valoración de una institución o de los servicios prestados no elimina la evaluación individual de conductas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0034",
+      "from": "idea-0020",
+      "to": "idea-0008",
+      "kind": "matiza",
+      "note": "La autodescripción como servidor subordinado no resuelve las posibles responsabilidades propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0035",
+      "from": "idea-0021",
+      "to": "idea-0014",
+      "kind": "relaciona",
+      "note": "Los costes y la exposición pública de un procedimiento podrían ser relevantes al estudiar disuasión; no permiten inferir por sí solos una represalia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0036",
+      "from": "idea-0021",
+      "to": "idea-0025",
+      "kind": "relaciona",
+      "note": "La tesis del escarmiento atribuye al miedo de terceros un posible efecto disuasorio.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:18:38–00:18:56",
+          "segmentRange": [
+            534,
+            542
+          ],
+          "speaker": "José Manuel Villarejo y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del entrevistado y reformulación del entrevistador acerca de un supuesto castigo público ejemplarizante."
+        }
+      ]
+    },
+    {
+      "id": "r-0037",
+      "from": "idea-0021",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "La finalidad disuasoria y la intención de castigar requieren pruebas independientes del relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0038",
+      "from": "idea-0022",
+      "to": "idea-0013",
+      "kind": "precisa",
+      "note": "La protección de una institución no se identifica necesariamente con la defensa de cada persona que la representa.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:20:35–00:20:55",
+          "segmentRange": [
+            590,
+            598
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa expresa de la corrección de errores como forma de protección institucional."
+        },
+        {
+          "sourceId": "F01",
+          "anchor": "00:21:22–00:21:33",
+          "segmentRange": [
+            611,
+            615
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Afirmación de prioridad de la unidad nacional sobre la persona del monarca."
+        }
+      ]
+    },
+    {
+      "id": "r-0039",
+      "from": "idea-0022",
+      "to": "idea-0026",
+      "kind": "relaciona",
+      "note": "El deber de señalar errores es compatible con la tesis de que corregirlos protege a la institución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0040",
+      "from": "idea-0023",
+      "to": "idea-0012",
+      "kind": "matiza",
+      "note": "La disponibilidad de información fuera del control de un actor puede limitar la selección informativa; aquí sigue pendiente verificar el caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0041",
+      "from": "idea-0023",
+      "to": "idea-0011",
+      "kind": "relaciona",
+      "note": "Controlar archivos y controlar la edición pública son mecanismos diferentes de control informativo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0042",
+      "from": "idea-0024",
+      "to": "idea-0004",
+      "kind": "ejemplifica",
+      "note": "El uso despectivo atribuido a «patriota» y la respuesta reivindicativa ilustran una disputa por la valoración de una etiqueta.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F01",
+          "anchor": "00:22:09–00:22:34",
+          "segmentRange": [
+            637,
+            648
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "ejemplo_discursivo",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ejemplo discursivo de una etiqueta que el entrevistado interpreta como insulto y cuya valoración intenta invertir."
+        }
+      ]
+    },
+    {
+      "id": "r-0043",
+      "from": "idea-0024",
+      "to": "idea-0002",
+      "kind": "relaciona",
+      "note": "Una etiqueta valorativa puede encuadrar al interlocutor y condicionar cómo se interpreta su discurso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0044",
+      "from": "idea-0024",
+      "to": "idea-0005",
+      "kind": "matiza",
+      "note": "La propia reivindicación menciona servidores públicos de izquierda y derecha; no establece qué ideología utiliza más la descalificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0045",
+      "from": "idea-0024",
+      "to": "idea-0001",
+      "kind": "matiza",
+      "note": "El caso permite investigar la hipótesis lingüística inicial, pero no demuestra una estrategia exclusiva ni coordinada de la izquierda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0046",
+      "from": "idea-0025",
+      "to": "idea-0026",
+      "kind": "relaciona",
+      "note": "El entrevistado contrapone el miedo a la autoridad y el compromiso de formular críticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0047",
+      "from": "idea-0025",
+      "to": "idea-0021",
+      "kind": "cuestiona",
+      "note": "La resistencia individual al miedo limita una explicación que identifique toda autoridad o toda disuasión con ese único mecanismo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0048",
+      "from": "idea-0026",
+      "to": "idea-0013",
+      "kind": "precisa",
+      "note": "Es posible ejercer crítica profesional dentro de una institución sin rechazar su legitimidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0049",
+      "from": "idea-0027",
+      "to": "idea-0018",
+      "kind": "relaciona",
+      "note": "Los límites jurídicos y la supervisión judicial son dimensiones complementarias del control democrático de la inteligencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0050",
+      "from": "idea-0027",
+      "to": "idea-0020",
+      "kind": "relaciona",
+      "note": "La eficacia o los servicios prestados no sustituyen la evaluación jurídica de actuaciones concretas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -679,6 +1501,14 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-08",
           "method": "Lectura directa de los subtítulos canónicos de Drive y revisión conceptual consecutiva, sin cotejo audiovisual.",
           "findings": "Ocho proposiciones o mecanismos extraídos con atribución textual; catorce relaciones conceptuales. No se verificaron las acusaciones ni los hechos alegados."
+        },
+        {
+          "start": 302,
+          "end": 675,
+          "sha256": "826d91fd1d6d512092fd68526b0feef1ef8410a32c043a12dac1670e0acc332d",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa del TXT canónico de Drive y revisión conceptual consecutiva. Hash completo y primer lote verificados. Subtítulos no cotejados con audio; intervinientes atribuidos por los turnos del diálogo.",
+          "findings": "12 ideas nuevas, 28 relaciones conceptuales y cinco referencias adicionales a cuatro ideas existentes. Tesis, argumentos y objeción editorial separados de hechos no contrastados. Próximo índice: 675."
         }
       ]
     }
