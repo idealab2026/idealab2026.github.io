@@ -26,3 +26,10 @@
 - 7 ideas, 8 relaciones conceptuales. La tesis inicial sobre lenguaje político y atribución a la izquierda es una **hipótesis de lectura sin localización bibliográfica**.
 - **0 evidencias Fxx enlazadas** inicialmente. La extracción retrospectiva de ideas de todas las fuentes ya analizadas no se ha ejecutado. No representar el grafo como si ya la hubiera realizado.
 - La web es de consulta pública. Los cambios persistentes se hacen en el repositorio de IDEA LAB; no existe un editor web con guardado.
+
+## Análisis secuencial de ideas — desde 08-12-2026
+- El catálogo de ideas consume el catálogo público de fuentes común (../source-catalog-public.js). Las entradas duplicadas heredan el avance de su fuente canónica. No mantener dos catálogos divergentes ni copiar el porcentaje de entidades.
+- Guardar cobertura conceptual en data.js, campo sourceProgress por ID Fxx, independientemente de progreso-fuentes.json. Usar lectura canónica de Drive, hash SHA-256 del texto UTF-8 y lotes contiguos semiabiertos; calcular el porcentaje como suma de unidades revisadas / total de unidades. En TXT minutado, el hash de lote se calcula con las líneas de segmentos unidas con LF sin LF final.
+- Completar F01 antes de empezar F02, y así sucesivamente por orden canónico. Al continuar, retomar el último índice end auditado, verificar el hash y el total del original; no repetir lotes ni avanzar sin lectura efectiva. Si cambia el original, reconciliar antes de proseguir. El cierre del texto no equivale a contraste audiovisual o factual.
+- Las referencias de ideas y relaciones incluyen sourceId, anchor, segmentRange o characterRange, readAt, role, description, verifiedFromCanonical y, si está identificado, speaker. La atribución textual no valida la tesis; los ejemplos discursivos tampoco acreditan intención. No publicar la transcripción ni los identificadores privados.
+- Primer lote auditado: F01 [0,302) de 4146 segmentos, 7,28 % (hasta 00:10:46), 8 ideas nuevas y 14 relaciones conceptuales. Siguiente índice: 302. El grafo de entidades y su progreso no se modifican.
