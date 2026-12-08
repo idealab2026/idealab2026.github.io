@@ -34,6 +34,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "F02 vuelve a plantear la relación entre comunicación engañosa, miedo y control; no prueba atribución exclusiva a la izquierda."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:28:51–00:29:38",
+          "segmentRange": [
+            990,
+            1020
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre transferencia de marcos discursivos entre organizaciones; no acredita exclusividad de manipulación ideológica."
         }
       ],
       "editorial": "Atribución ideológica pendiente de prueba. Recogida como tesis a investigar, no como hecho acreditado."
@@ -61,6 +74,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Analogía sobre discrepancia entre relato y observación, utilizada como encuadre discursivo."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:08:42–00:09:40",
+          "segmentRange": [
+            275,
+            302
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contraste entre distintas descripciones de una actividad en el debate público."
         }
       ],
       "editorial": "Mecanismo candidato, todavía sin referencias documentales incorporadas a este grafo."
@@ -88,6 +114,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraposición explícita entre lo que se cuenta y lo que se observa."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:53:01–00:54:24",
+          "segmentRange": [
+            1825,
+            1875
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distingue oratoria y acuerdo con las ideas de quien habla."
         }
       ],
       "editorial": "Distinción conceptual; no es una medición de opinión pública."
@@ -102,7 +141,21 @@ window.IDEALAB_IDEAS_GRAPH = {
       "origin": "desglose_editorial",
       "source": null,
       "inquiry": "Necesitamos ejemplos fechados, formulación original y alternativa, contexto y evidencia de recepción.",
-      "evidence": [],
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:05:34–00:06:09",
+          "segmentRange": [
+            175,
+            195
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ejemplo de uso de etiquetas despectivas en un relato sobre afinidades personales; sin validar la etiqueta."
+        }
+      ],
       "editorial": "Pregunta de investigación, no resultado demostrado."
     },
     {
@@ -128,6 +181,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "El entrevistado aborda el patriotismo y menciona actores de distinto signo; no constituye prueba comparativa."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:09:03–00:09:40",
+          "segmentRange": [
+            285,
+            302
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistado afirma que determinadas prácticas no se limitarían a una corriente, sin aportar comparación comprobada."
         }
       ],
       "editorial": "Contrapregunta necesaria para no dar por probada una generalización."
@@ -155,6 +221,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Tesis sobre propaganda y falsedades que requiere distinguirlas de comunicación política ordinaria."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:05:04–01:07:03",
+          "segmentRange": [
+            2280,
+            2350
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre distinguir opiniones, errores y afirmaciones contrastables."
         }
       ],
       "editorial": "Criterio para evaluar afirmaciones sin convertir las interpretaciones en hechos."
@@ -182,6 +261,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "El entrevistador presenta el material para que la audiencia formule su propia conclusión; el cierre no equivale a verificación."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:06:19–01:07:03",
+          "segmentRange": [
+            2325,
+            2350
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación de documentación y fuentes primarias."
         }
       ],
       "editorial": "Requisito metodológico, no prueba de una tesis concreta."
@@ -405,6 +497,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a la selección informativa de los medios; es una atribución no corroborada."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:37:48–00:38:35",
+          "segmentRange": [
+            1300,
+            1325
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de prudencia editorial respecto de una institución."
         }
       ],
       "editorial": "Relato de parte sin contraste. Editar no implica por sí mismo censura ni manipulación."
@@ -477,6 +582,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Cuestiona la selección de informes y la información puesta a disposición del órgano de control."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:23:03–00:23:41",
+          "segmentRange": [
+            775,
+            800
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribuye a cambios de agenda el desplazamiento de otros temas, sin corroborar intención."
         }
       ],
       "editorial": "La relación es analítica; las acusaciones sobre actuaciones concretas no están corroboradas."
@@ -588,6 +706,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la distinción entre actuaciones individuales e instituciones."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:59:55–01:01:07",
+          "segmentRange": [
+            2075,
+            2120
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distingue agentes concretos y decisiones institucionales."
         }
       ],
       "editorial": "Distinción conceptual atribuida al entrevistado; no valida sus acusaciones contra personas concretas."
@@ -634,6 +765,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la carga que atribuye a la multiplicidad de procedimientos."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:04:58–01:05:25",
+          "segmentRange": [
+            2275,
+            2290
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre duración esperada de procesos y costes percibidos."
         }
       ],
       "editorial": "Las cifras y circunstancias concretas son declaraciones de parte, no hechos aquí verificados."
@@ -706,6 +850,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraste entre expresiones categóricas de certeza y crítica posterior a sesgos de información."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:05:04–01:07:38",
+          "segmentRange": [
+            2280,
+            2375
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconoce errores, exageraciones y necesidad de trabajar con fuentes imperfectas."
         }
       ],
       "editorial": "Observación del discurso; no demuestra intención de manipular ni confirma las proposiciones del montaje."
@@ -752,6 +909,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discute la autenticidad y posibilidad de escuchar una grabación alegada."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:16:56–00:17:46",
+          "segmentRange": [
+            550,
+            580
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de conservación de registros para acreditar declaraciones."
         }
       ],
       "editorial": "La fuente acredita el argumento formulado, no una ruptura concreta de custodia. Una grabación auténtica tampoco garantiza que las afirmaciones que contiene sean verdaderas."
@@ -811,6 +981,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Vuelve sobre una supuesta desigualdad de consecuencias de actuaciones."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:48:18–00:49:29",
+          "segmentRange": [
+            1660,
+            1700
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis sobre intereses internos y expectativas de responsabilidad jurídica."
         }
       ],
       "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
@@ -857,6 +1040,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Plantea una cuestión de comparecencia y control institucional, sin demostrar obstrucción."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:50:00–00:51:06",
+          "segmentRange": [
+            1720,
+            1755
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de expectativas sobre decisiones judiciales y recursos, sin verificar influencia."
         }
       ],
       "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
@@ -936,6 +1132,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su autodescripción sobre separación de funciones; sin acreditarla."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:59:55–01:01:07",
+          "segmentRange": [
+            2075,
+            2120
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Examina responsabilidad del agente y de quien ordena la actuación."
         }
       ],
       "editorial": "No se ha comprobado el alegato ni se prejuzga la legalidad de ninguna conducta. Es una distinción analítica extraída de un relato de parte."
@@ -995,6 +1204,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera una hipótesis de represalias contra quienes critican, sin corroborarla."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:42:18–00:43:39",
+          "segmentRange": [
+            1450,
+            1500
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relatos de intimidación de periodistas, sin identificar responsables ni detalles operativos."
         }
       ],
       "editorial": "No se ha verificado que existiera una estrategia de represalia ni que produjera el efecto descrito."
@@ -1054,6 +1276,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Retoma la necesidad de corregir errores de quienes representan una institución."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:38:26–00:39:25",
+          "segmentRange": [
+            1320,
+            1355
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre reputación y consecuencias institucionales de la cobertura pública."
         }
       ],
       "editorial": "Es una postura del entrevistado; las acusaciones que utiliza como contexto no se incorporan como hechos acreditados."
@@ -1087,6 +1322,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Duda expresada sobre la posibilidad de controlar todos los archivos en la era de internet."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:19:07–00:19:46",
+          "segmentRange": [
+            632,
+            650
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre conversión digital de archivos y persistencia de información."
         }
       ],
       "editorial": "El pasaje no demuestra que los archivos estuvieran difundidos ni que el control digital fuera imposible."
@@ -1146,6 +1394,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Repite la interpretación del término patriota como etiqueta valorativa."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:30:43–00:31:06",
+          "segmentRange": [
+            1065,
+            1078
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de discursos identitarios y legitimación política."
         }
       ],
       "editorial": "La intervención acredita esa interpretación y reivindicación, no que exista una campaña lingüística ni que sea exclusiva de una ideología."
@@ -1192,6 +1453,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Vuelve sobre la experiencia subjetiva del miedo."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:05:27–00:06:10",
+          "segmentRange": [
+            172,
+            196
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de advertencias sobre posibles represalias al publicar."
         }
       ],
       "editorial": "La atribución clásica y la eficacia del mecanismo no se han corroborado. La ausencia de miedo no elimina necesariamente las capacidades materiales o jurídicas de una autoridad."
@@ -1264,6 +1538,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Retoma el deber de crítica y la independencia frente a incentivos de ascenso."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:00:33–01:01:55",
+          "segmentRange": [
+            2100,
+            2150
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa de la posibilidad de que agentes o informantes expliquen sus actuaciones."
         }
       ],
       "editorial": "Es una justificación normativa y autobiográfica del entrevistado, no una certificación de sus actuaciones."
@@ -1323,6 +1610,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Propone medidas de seguridad cuya legalidad requeriría evaluación independiente."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:55:54–00:58:32",
+          "segmentRange": [
+            1925,
+            2025
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Debate sobre responsabilidad, eficacia y licitud de actuaciones estatales, sin avalar violencia."
         }
       ],
       "editorial": "La objeción es editorial y no se atribuye al entrevistado. No se avalan actuaciones violentas ni se incorporan acusaciones sobre servicios concretos como hechos."
@@ -1435,6 +1735,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la distinción entre actividad de inteligencia y funciones policiales convencionales."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:06:44–00:08:02",
+          "segmentRange": [
+            216,
+            254
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de supuesto intercambio entre actividad privada y función regulatoria; sin acreditarlo."
         }
       ],
       "editorial": "La distinción es alegada; no acredita la inexistencia de conflictos de interés."
@@ -1547,6 +1860,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la crítica a la supuesta primacía del interés particular frente al general."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:59:55–01:01:07",
+          "segmentRange": [
+            2075,
+            2120
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica al uso de recursos institucionales y a la atribución de responsabilidad."
         }
       ],
       "editorial": "Se conserva la tesis general, sin dar por acreditada la atribución concreta."
@@ -1639,6 +1965,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Inferencia a partir de magnitudes financieras y una supuesta garantía, seguida de una interpretación no corroborada."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:25:05–00:26:28",
+          "segmentRange": [
+            850,
+            900
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Inferencias financieras a partir de actividad económica y supuestas inversiones, sin verificar cifras ni operaciones."
         }
       ],
       "editorial": "Una operación grande o una sociedad con poco capital no prueba por sí sola una infracción."
@@ -1718,6 +2057,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reivindicación de que las personas puedan expresar libremente su orientación, sin trasladar datos privados de terceros."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:24:04–00:24:45",
+          "segmentRange": [
+            815,
+            835
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre cambios de normas sociales y reducción de clandestinidad."
         }
       ],
       "editorial": "La postura normativa se registra sin certificar la experiencia autobiográfica."
@@ -1777,6 +2129,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Repite la reflexión sobre estigma y clandestinidad; no confirma coacciones."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:24:04–00:24:45",
+          "segmentRange": [
+            815,
+            835
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relación atribuida entre estigma y demanda de espacios privados."
         }
       ],
       "editorial": "No se incorporan insinuaciones sobre la vida íntima de personas ni se confirma ningún chantaje."
@@ -1810,6 +2175,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de captación incidental de información más allá de los objetivos declarados."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:07:23–00:08:42",
+          "segmentRange": [
+            235,
+            274
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de captación de información privada y límites de vigilancia; sin describir procedimientos."
         }
       ],
       "editorial": "La objeción editorial no da por cierta ninguna vigilancia concreta ni describe métodos de captación."
@@ -1856,6 +2234,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de rivalidad entre organismos, pendiente de corroboración."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:08:02–00:08:42",
+          "segmentRange": [
+            255,
+            274
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de interferencia entre organismos por falta de coordinación."
         }
       ],
       "editorial": "No se acreditan las operaciones mencionadas."
@@ -1922,6 +2313,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Valoración de una supuesta decisión de limitar una investigación en atención a consecuencias políticas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:59:55–01:01:00",
+          "segmentRange": [
+            2075,
+            2115
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de razón de Estado y responsabilidad de instituciones y agentes."
         }
       ],
       "editorial": "No se avala detener investigaciones por conveniencia partidista; las motivaciones y hechos alegados no se han probado."
@@ -2060,6 +2464,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Destaca una movilización de solidaridad ciudadana en su interpretación."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:28:45–01:28:59",
+          "segmentRange": [
+            3120,
+            3130
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración crítica de la capacidad de movilización cívica."
         }
       ],
       "editorial": "La valoración comparativa es del entrevistado y no está medida."
@@ -2218,6 +2635,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Formula dudas sobre un incidente de salud y solicita investigación causal; no se infiere intencionalidad."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:03:35–01:04:25",
+          "segmentRange": [
+            2220,
+            2250
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Repetición de una interpretación de un incidente de salud; no confirma la causa."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -2323,6 +2753,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la hipótesis de uso de información privada como presión, sin reproducir acusaciones."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:11:05–00:11:43",
+          "segmentRange": [
+            350,
+            375
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera una hipótesis de presión mediante información; se omiten alegaciones personales."
         }
       ],
       "editorial": "No se imputan conductas a personas ni medios como hechos verificados."
@@ -2415,6 +2858,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribuye incentivos a intermediarios de un conflicto habitacional; necesita evidencia independiente."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:05:40–01:06:21",
+          "segmentRange": [
+            2300,
+            2325
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconocimiento expreso de incentivos y sesgos de quienes aportan testimonios."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -2461,6 +2917,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Vuelve sobre la imagen pública y el papel de los medios."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:01:36–01:02:34",
+          "segmentRange": [
+            2140,
+            2175
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de reputación percibida de una fuente y cobertura mediática."
         }
       ],
       "editorial": "La reiteración relatada no prueba una intención editorial común ni su efecto causal."
@@ -2507,6 +2976,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Vuelve a invocar la historia como instrumento de comprensión."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:21:52–00:23:03",
+          "segmentRange": [
+            730,
+            775
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de memoria histórica y cambio de interpretación generacional."
         }
       ],
       "editorial": "Una analogía histórica no sustituye la evidencia del caso presente."
@@ -2553,6 +3035,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Repite su tesis sobre ascensos y pérdida de independencia."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:53:38–00:55:22",
+          "segmentRange": [
+            1850,
+            1905
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre ascenso partidista, formación y trayectoria profesional."
         }
       ],
       "editorial": "No se prueba que ascender implique perder independencia ni se da por cierta ninguna coacción."
@@ -2586,6 +3081,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Diferencia entre finalidad inicial de supervisión alegada y utilización posterior de registros."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:10:16–00:11:06",
+          "segmentRange": [
+            324,
+            350
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis de uso posterior de información con una finalidad distinta; no se verifica."
         }
       ],
       "editorial": "No se certifican la existencia, condiciones ni uso concreto de los registros."
@@ -2921,6 +3429,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Formula expectativas sobre acontecimientos futuros; registrar sin considerarlas aciertos."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:20:36–00:22:13",
+          "segmentRange": [
+            680,
+            745
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Expectativas políticas futuras que deben tratarse como pronósticos no verificados."
         }
       ],
       "editorial": "No se certifica aquí ningún acierto ni se trata el pronóstico como acontecimiento futuro seguro."
@@ -2967,6 +3488,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Pregunta explícita sobre por qué se divulgaría una información en ese momento."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:23:03–00:23:41",
+          "segmentRange": [
+            775,
+            800
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación atribuida del momento de cobertura de distintos asuntos."
         }
       ],
       "editorial": "El calendario de una divulgación no prueba coordinación, intención ni contenido de la información alegada."
@@ -3059,6 +3593,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación de competencia regional e intereses entre países."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:29:31–01:30:16",
+          "segmentRange": [
+            3150,
+            3180
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración de rivalidades y dependencias internacionales."
         }
       ],
       "editorial": "La tesis de enemistad natural no se adopta como hecho; se incorpora una pregunta comparativa."
@@ -3164,6 +3711,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la interpretación de símbolos nacionales como señales políticas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:30:08–01:30:48",
+          "segmentRange": [
+            3175,
+            3200
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión del significado atribuido a símbolos nacionales y acuerdos políticos."
         }
       ],
       "editorial": "No se prueba que un símbolo o gesto explique por sí solo decisiones internacionales."
@@ -3210,6 +3770,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contrapone declaraciones públicas y conducta política según su valoración."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:28:59–00:29:45",
+          "segmentRange": [
+            995,
+            1025
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de diferencias de imagen pública y competencia entre organizaciones."
         }
       ],
       "editorial": "La caracterización personal no se valida; no se deduce intención engañosa del estilo discursivo."
@@ -3256,6 +3829,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Formula inferencias a partir de su juicio personal sobre coincidencias."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:12:10–00:12:41",
+          "segmentRange": [
+            390,
+            405
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Admite no haber observado directamente materiales sobre los que formula conjeturas."
         }
       ],
       "editorial": "La intuición no acredita rasgos psicológicos ni actuaciones concretas."
@@ -3302,6 +3888,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su metáfora sobre conciencia individual y costes de discrepar."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:04:23–01:05:07",
+          "segmentRange": [
+            2250,
+            2280
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre disposición a asumir costes y afrontar problemas."
         }
       ],
       "editorial": "Es una valoración autobiográfica, no prueba de altruismo ni justificación de actuaciones."
@@ -3348,6 +3947,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Defensa final del Estado de derecho y del desacuerdo sin enfrentamiento."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:22:18–00:23:03",
+          "segmentRange": [
+            750,
+            775
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración de la convivencia alcanzada en la transición y de la polarización posterior."
         }
       ],
       "editorial": "No se adopta como demostrada la generalización histórica del entrevistado."
@@ -3427,6 +4039,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre sentirse utilizado y sobre divergencia entre objetivos de una operación y motivaciones atribuidas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:59:55–01:01:07",
+          "segmentRange": [
+            2075,
+            2120
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de agentes que reciben encargos de autoridades."
         }
       ],
       "editorial": "No se prueba instrumentalización concreta; el argumento no elimina responsabilidad individual."
@@ -3486,6 +4111,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribuye efectos políticos a información que afirma conocer de forma indirecta."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:16:56–00:17:40",
+          "segmentRange": [
+            550,
+            575
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre el valor percibido de conservar registros no publicados."
         }
       ],
       "editorial": "No se confirma la inexistencia de los materiales alegados ni una estrategia de presión."
@@ -3519,6 +4157,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribuye poder interno a quien distribuye recursos económicos."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:02:12–00:02:57",
+          "segmentRange": [
+            75,
+            95
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis de acceso a posiciones mediante pertenencia a círculos informales."
         }
       ],
       "editorial": "No se acreditan las cantidades o conductas ilícitas relatadas."
@@ -3565,6 +4216,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Cuestiona el significado práctico de legalidad en su relato del procedimiento."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:00:16–01:01:00",
+          "segmentRange": [
+            2090,
+            2115
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de justificación y responsabilidad de actuaciones de Estado."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -3690,6 +4354,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discute equilibrio de poderes y cambios de reglas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:40:11–00:40:59",
+          "segmentRange": [
+            1380,
+            1405
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre alcance de competencias de una institución constitucional."
         }
       ],
       "editorial": "Es una propuesta normativa del entrevistado, no la descripción de una facultad actual."
@@ -3723,6 +4400,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre reglas institucionales y dependencia operativa de jueces y fiscales."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:39:18–00:40:59",
+          "segmentRange": [
+            1350,
+            1405
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contraste entre rango y posibilidad efectiva de actuación."
         }
       ],
       "editorial": "No se adoptan las interpretaciones del entrevistado sobre presupuesto, elecciones o cumplimiento de resoluciones."
@@ -3782,6 +4472,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reconsideración atribuida de expectativas electorales."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:24:00–01:24:42",
+          "segmentRange": [
+            2950,
+            2975
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis sobre oportunidad política y calendario electoral, sin adoptar interpretaciones legales."
         }
       ],
       "editorial": "No se valida ninguna alegación sobre irregularidades electorales ni se afirma que pueda incumplirse legalmente el calendario."
@@ -3841,6 +4544,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Valoración de capacidad estratégica y resistencia de un dirigente, separable de su desempeño."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:53:09–00:55:12",
+          "segmentRange": [
+            1830,
+            1900
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación de habilidades retóricas de perfiles políticos."
         }
       ],
       "editorial": "No se certifican rasgos personales ni superioridad objetiva de dirigentes."
@@ -4223,6 +4939,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relación atribuida entre ascensos, alineamiento y conducta institucional."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:43:20–00:44:17",
+          "segmentRange": [
+            1490,
+            1520
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Alegación de división interna institucional, sin acreditar facciones."
         }
       ],
       "editorial": "No se demuestra que existan facciones organizadas ni nombramientos irregulares."
@@ -4434,6 +5163,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre márgenes económicos, sobornos y dificultad de control."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:25:05–00:26:28",
+          "segmentRange": [
+            850,
+            900
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Tesis sobre rentas de actividades ilícitas y recursos económicos, sin incorporar cifras o acusaciones."
         }
       ],
       "editorial": "No se acreditan precios, cantidades, casos ni una participación institucional concreta."
@@ -4513,6 +5255,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación de hechos y cifras desde ese encuadre."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:24:00–01:24:42",
+          "segmentRange": [
+            2950,
+            2975
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reiteración de un encuadre de crisis fronteriza como actuación organizada; no se acredita."
         }
       ],
       "editorial": "No se afirma una operación militar ni se equipara a personas migrantes con combatientes."
@@ -4579,6 +5334,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre cifras sucesivas, capacidad de medición y conocimiento público."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:25:04–01:25:31",
+          "segmentRange": [
+            2990,
+            3005
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Cifras atribuidas a una crisis, sin medición independiente."
         }
       ],
       "editorial": "Cambiar una cifra no demuestra por sí solo manipulación; no se validan las cifras de la entrevista."
@@ -4783,6 +5551,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su interpretación de dictadura, transición y polarización."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:21:52–00:23:41",
+          "segmentRange": [
+            730,
+            800
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación de memoria histórica y competencia por la atención política."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -4928,6 +5709,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de dependencias económicas y relaciones con socios internacionales."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:29:31–01:30:16",
+          "segmentRange": [
+            3150,
+            3180
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre relaciones económicas entre Estados, sin avalar medidas coercitivas."
         }
       ],
       "editorial": "No se avalan propuestas coercitivas ni se confunde interdependencia con control unilateral."
@@ -4974,6 +5768,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Nueva inferencia a partir de oportunidad temporal y beneficio político atribuido."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:00:45–00:01:21",
+          "segmentRange": [
+            25,
+            40
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Inferencia inicial a partir de un beneficio político percibido, sin prueba causal."
         }
       ],
       "editorial": "Objeción editorial; no se adopta la máxima como criterio válido para demostrar intención."
@@ -5185,6 +5992,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribuye a un acontecimiento un efecto de desplazamiento de otros temas de la agenda."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:23:03–00:23:41",
+          "segmentRange": [
+            775,
+            800
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Tesis sobre desplazamiento de temas en el debate público."
         }
       ],
       "editorial": "La coincidencia temporal no acredita una operación deliberada de distracción."
@@ -5218,6 +6038,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre memoria selectiva, duración de la atención y proximidad temporal."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:21:52–00:23:03",
+          "segmentRange": [
+            730,
+            775
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre cambios temporales en la atención a cuestiones históricas."
         }
       ],
       "editorial": "No se deriva de esta tesis una estrategia para influir en votantes ni se valida la explicación electoral concreta."
@@ -5251,6 +6084,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato autobiográfico sobre lectura, escritura y memoria durante el encarcelamiento."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:55:10–00:55:41",
+          "segmentRange": [
+            1900,
+            1915
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión general sobre memoria y práctica, no medición clínica."
         }
       ],
       "editorial": "Objeción editorial: la confianza en el recuerdo no demuestra que sea exacto ni permite una conclusión neurocientífica."
@@ -5297,9 +6143,1622 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Cierre comercial y reiteración de la valoración positiva del material."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:01:09–00:01:56",
+          "segmentRange": [
+            36,
+            65
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación de libros y colaboración editorial con el entrevistado de F01 y F02."
         }
       ],
       "editorial": "Objeción editorial: no se presume mala fe por promocionar una obra. F01 y F02 comparten al entrevistado."
+    },
+    {
+      "id": "idea-0124",
+      "title": "Redes informales y promoción dentro de organizaciones",
+      "statement": "El entrevistado propone que la pertenencia a círculos informales puede facilitar el acceso a posiciones de influencia y dificultar el ascenso de quienes quedan fuera. El mecanismo a investigar es el patronazgo, no las características personales de los integrantes.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:01:48–00:02:57",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar nombramientos, procedimientos de selección, cualificaciones, afinidades y evidencia de intercambio de favores.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:01:48–00:02:57",
+          "segmentRange": [
+            62,
+            95
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre pertenencia a un círculo informal y posibilidades de ascenso."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:03:17–00:03:54",
+          "segmentRange": [
+            108,
+            125
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera que la pertenencia a redes condicionaría el acceso a la estructura organizativa."
+        }
+      ],
+      "editorial": "No se valida la existencia de las redes concretas ni se utiliza la orientación sexual como indicador de afiliación, conducta o influencia."
+    },
+    {
+      "id": "idea-0125",
+      "title": "Afinidad personal frente a evidencia de coordinación",
+      "statement": "El invitado agrupa a personas según características y relaciones que les atribuye para inferir la existencia de una red de poder. La objeción editorial separa la pertenencia a una categoría, la relación interpersonal y la coordinación observable.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:02:12–00:02:57",
+        "exactQuote": false
+      },
+      "inquiry": "Exigir actos coordinados, decisiones, vínculos comprobables y una alternativa de comparación; no inferir redes a partir de atributos privados.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:02:12–00:02:57",
+          "segmentRange": [
+            75,
+            95
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Inferencia de una red de influencia a partir de afinidades personales atribuidas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:15:22–00:16:05",
+          "segmentRange": [
+            500,
+            525
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Agrupación de posiciones políticas y relaciones personales alegadas como argumento."
+        }
+      ],
+      "editorial": "No se publican las alegaciones íntimas ni se respalda la existencia de un colectivo organizado por orientación sexual."
+    },
+    {
+      "id": "idea-0126",
+      "title": "Captura regulatoria mediante intercambios de favores",
+      "statement": "El entrevistado relata un supuesto intercambio entre operadores privados y responsables públicos en el que beneficios regulatorios habrían sido vinculados a colaboración informativa. La hipótesis general examina si una relación de intercambio desvía la aplicación de reglas.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:06:44–00:08:02",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar expedientes de inspección, normas aplicables, decisiones y evidencia del supuesto intercambio.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:06:44–00:08:02",
+          "segmentRange": [
+            216,
+            254
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de un supuesto acuerdo que alteraría inspecciones y sanciones a cambio de colaboración."
+        }
+      ],
+      "editorial": "No se acredita el acuerdo ni se reproducen detalles sobre vigilancia o personas privadas."
+    },
+    {
+      "id": "idea-0127",
+      "title": "Estandarización moral y aplicación desigual de normas",
+      "statement": "Los participantes contrastan determinadas declaraciones morales públicas con comportamientos que atribuyen a quienes las enuncian. El concepto distingue una incoherencia normativa demostrable de la simple discrepancia entre vida privada y expectativas sociales.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:07:53–00:08:54",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar compromisos públicos, normas, actuaciones relevantes y criterios aplicados a casos comparables.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:07:53–00:08:54",
+          "segmentRange": [
+            250,
+            280
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contraste entre afirmaciones morales y prácticas atribuidas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:54:39–00:55:22",
+          "segmentRange": [
+            1885,
+            1905
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre discrepancias percibidas entre propuestas distributivas y preferencias propias."
+        }
+      ],
+      "editorial": "La vida privada lícita no acredita hipocresía ni falta de integridad; las alegaciones de la fuente no se corroboran."
+    },
+    {
+      "id": "idea-0128",
+      "title": "Testimonio indirecto y declaración de incertidumbre",
+      "statement": "El invitado reconoce que algunas informaciones le fueron transmitidas por terceros y que no las ha observado directamente. El valor de un testimonio depende de distinguir experiencia directa, referencia indirecta e inferencia.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:12:10–00:12:41",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar quién observó qué, cadena de transmisión, independencia y acceso al material original.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:12:10–00:12:41",
+          "segmentRange": [
+            390,
+            405
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistado declara expresamente no haber visto determinados materiales y desconocer si es cierta la información recibida."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:34:39–00:35:30",
+          "segmentRange": [
+            1200,
+            1225
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre testimonios de terceros y posibles sesgos de sus motivaciones."
+        }
+      ],
+      "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
+    },
+    {
+      "id": "idea-0129",
+      "title": "Ausencia de denuncia no equivale a verificación",
+      "statement": "Los participantes interpretan que la falta de acciones judiciales contra una publicación podría respaldar lo publicado. La objeción distingue silencio, decisión de no litigar y demostración positiva de los hechos.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:16:39–00:17:40",
+        "exactQuote": false
+      },
+      "inquiry": "Investigar hechos mediante documentos y testimonios independientes; considerar costes, prioridades y otras explicaciones de no litigar.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:16:39–00:17:40",
+          "segmentRange": [
+            540,
+            575
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Pregunta sobre por qué no se han interpuesto determinadas denuncias y respuesta del entrevistado."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:57:47–00:58:32",
+          "segmentRange": [
+            2000,
+            2025
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la ausencia de denuncias como argumento de credibilidad."
+        }
+      ],
+      "editorial": "No denunciar no constituye admisión ni prueba de veracidad."
+    },
+    {
+      "id": "idea-0130",
+      "title": "Conservación de registros como garantía periodística",
+      "statement": "El entrevistado defiende guardar la documentación que respalda una publicación y relata haber recurrido a un registro cuando se cuestionó una declaración publicada.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:16:56–00:17:46",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar autenticidad, contexto, permisos, integridad del registro y criterios de publicación.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:16:56–00:17:46",
+          "segmentRange": [
+            550,
+            580
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre conservación de pruebas de declaraciones para responder a una impugnación."
+        }
+      ],
+      "editorial": "Conservar documentos no autoriza automáticamente su uso ni convierte cualquier relato en verdadero."
+    },
+    {
+      "id": "idea-0131",
+      "title": "Digitalización de archivos y persistencia informativa",
+      "statement": "La entrevista plantea que convertir registros físicos en digitales altera su facilidad de conservación, duplicación y recuperación.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:19:07–00:19:46",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir existencia acreditada de los archivos, formatos, cadena de custodia y régimen de acceso.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:19:07–00:19:46",
+          "segmentRange": [
+            632,
+            650
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de digitalización de archivos y facilidad de almacenamiento."
+        }
+      ],
+      "editorial": "No se confirma que existan archivos concretos ni se describen técnicas de captación o distribución."
+    },
+    {
+      "id": "idea-0132",
+      "title": "Transferencia de marcos ideológicos y cooptación partidista",
+      "statement": "Los interlocutores interpretan que una organización política puede incorporar elementos del discurso de una organización competidora, atraer a sus integrantes y redefinir el espacio que ambas disputan.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:28:51–00:29:48",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar programas, discursos, cambios organizativos, trayectorias y resultados sin presuponer una estrategia centralizada.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:28:51–00:29:48",
+          "segmentRange": [
+            990,
+            1027
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de la supuesta apropiación de un marco discursivo y su relación con la competencia partidista."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:29:51–00:31:01",
+          "segmentRange": [
+            1030,
+            1075
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis sobre incorporación de antiguos competidores y evolución de espacios políticos."
+        }
+      ],
+      "editorial": "La similitud programática y los cambios de afiliación no demuestran por sí mismos cooptación intencionada."
+    },
+    {
+      "id": "idea-0133",
+      "title": "Fragmentación del espacio político y concentración de influencia",
+      "statement": "El diálogo relaciona la división de organizaciones competidoras con una posible concentración relativa de poder en otra organización. La interpretación distingue fragmentación observada de su eventual inducción estratégica.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:29:19–00:30:07",
+        "exactQuote": false
+      },
+      "inquiry": "Medir fragmentación, acuerdos, competencia, causas internas y externas; examinar explicaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:29:19–00:30:07",
+          "segmentRange": [
+            1008,
+            1040
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relación atribuida entre división de organizaciones y ventajas para una organización competidora."
+        }
+      ],
+      "editorial": "No se prueba que un actor haya provocado deliberadamente las divisiones descritas."
+    },
+    {
+      "id": "idea-0134",
+      "title": "Identidad política generacional y persistencia de lealtades",
+      "statement": "Los interlocutores plantean que determinadas generaciones pueden mantener una identificación política estable incluso sin dependencia económica directa del actor político al que apoyan.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:23:39–00:24:20",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar encuestas longitudinales, cohortes, educación, ideología y cambios de contexto; no generalizar experiencias de conocidos.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:23:39–00:24:20",
+          "segmentRange": [
+            800,
+            822
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de lealtades políticas percibidas en distintos grupos de edad."
+        }
+      ],
+      "editorial": "No hay medición en la entrevista de la distribución real de preferencias por edad."
+    },
+    {
+      "id": "idea-0135",
+      "title": "Reacción identitaria frente a mensajes políticos reiterados",
+      "statement": "El diálogo sugiere que la repetición de críticas contra una identidad o símbolo puede provocar en algunas personas una reacción de oposición e identificación con aquello que se critica.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:21:52–00:23:03",
+        "exactQuote": false
+      },
+      "inquiry": "Medir exposición, actitudes previas, mecanismos de reactancia y diferencias de generación.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:21:52–00:23:03",
+          "segmentRange": [
+            730,
+            775
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del surgimiento de identificaciones políticas como reacción a un discurso reiterado."
+        }
+      ],
+      "editorial": "No se valida la prevalencia de esa reacción ni se legitima un régimen histórico por describir una identificación."
+    },
+    {
+      "id": "idea-0136",
+      "title": "Cambio de normas sociales y transformación de modelos de negocio",
+      "statement": "Los participantes relacionan cambios de aceptación social con la desaparición o transformación de servicios comerciales que antes respondían a la clandestinidad o a necesidades específicas.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:24:04–00:24:51",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar datos históricos de actividad económica, normativa y preferencias de consumidores.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:24:04–00:24:51",
+          "segmentRange": [
+            815,
+            840
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre evolución social y cambio de demanda de determinados servicios."
+        }
+      ],
+      "editorial": "No se adoptan las generalizaciones sobre orientación sexual o prácticas íntimas expuestas en la entrevista."
+    },
+    {
+      "id": "idea-0137",
+      "title": "Titularidad formal y control económico efectivo",
+      "statement": "La entrevista plantea que la titularidad registral de una empresa y la identidad de quienes obtienen sus beneficios pueden no coincidir. La cuestión exige distinguir administración, propiedad y beneficiario efectivo.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:26:27–00:27:06",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar registros mercantiles, cuentas, contratos y cadena de propiedad antes de atribuir control real.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:26:27–00:27:06",
+          "segmentRange": [
+            900,
+            925
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis sobre cambios de titularidad y administración de negocios."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:27:05–00:27:53",
+          "segmentRange": [
+            925,
+            951
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre atribución de responsabilidades y funciones contables."
+        }
+      ],
+      "editorial": "No se acredita titularidad oculta, delito financiero ni responsabilidad de personas concretas."
+    },
+    {
+      "id": "idea-0138",
+      "title": "Atractivo del poder frente a coste de exposición",
+      "statement": "Los participantes reflexionan sobre por qué la perspectiva de alcanzar o conservar influencia política puede llevar a aceptar costes de notoriedad pública y exposición personal.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:27:52–00:28:31",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir incentivos materiales, ambición, vocación y costes personales mediante evidencia de decisiones reales.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:27:52–00:28:31",
+          "segmentRange": [
+            951,
+            975
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre atractivo del poder y coste de exposición pública."
+        }
+      ],
+      "editorial": "No se infieren motivaciones íntimas de ninguna persona a partir de la reflexión general."
+    },
+    {
+      "id": "idea-0139",
+      "title": "Privacidad de cargos públicos y relevancia institucional",
+      "statement": "La entrevista dedica parte de su contenido a la vida privada de miembros de instituciones públicas. La objeción editorial separa lo que es relevante para el desempeño de una función pública de aquello que solo pertenece a la esfera personal.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:31:31–00:33:58",
+        "exactQuote": false
+      },
+      "inquiry": "Definir interés público, proporcionalidad, deber de verificación y límites de privacidad, sin convertir rumores en material factual.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:31:31–00:33:58",
+          "segmentRange": [
+            1090,
+            1175
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre vida privada y expectativas sociales asociadas a la monarquía."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:37:48–00:38:35",
+          "segmentRange": [
+            1300,
+            1325
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre protocolo y cobertura periodística institucional."
+        }
+      ],
+      "editorial": "Se omiten nombres y alegaciones íntimas; una característica personal no demuestra una conducta institucional."
+    },
+    {
+      "id": "idea-0140",
+      "title": "Inferencias biográficas no justificadas a partir de la crianza",
+      "statement": "El entrevistado utiliza conjeturas sobre experiencias familiares para explicar características personales de un tercero. La objeción distingue una historia retrospectiva plausible para el narrador de una explicación causal apoyada en evidencia.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:31:50–00:32:44",
+        "exactQuote": false
+      },
+      "inquiry": "Exigir evidencia pertinente y considerar explicaciones alternativas; evitar estereotipos y atribuciones sobre terceros.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:31:50–00:32:44",
+          "segmentRange": [
+            1100,
+            1125
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Explicación biográfica especulativa basada en circunstancias de crianza atribuidas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:33:57–00:34:24",
+          "segmentRange": [
+            1175,
+            1190
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reiteración de una inferencia personal a partir de circunstancias no verificadas."
+        }
+      ],
+      "editorial": "No se reproduce la característica privada atribuida ni se presenta la explicación especulativa como válida."
+    },
+    {
+      "id": "idea-0141",
+      "title": "Protocolo público y legitimidad percibida de la monarquía",
+      "statement": "Los participantes distinguen la dimensión ceremonial e institucional de la monarquía de su reputación pública. Sostienen que cambios en la cobertura y en la imagen pueden afectar su fuerza percibida.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:37:48–00:39:25",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar funciones constitucionales, encuestas, cobertura mediática y acontecimientos documentados.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:37:48–00:39:25",
+          "segmentRange": [
+            1300,
+            1355
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre protocolo, prensa y pérdida de fuerza atribuida a cambios de imagen."
+        }
+      ],
+      "editorial": "No se deduce el apoyo real a la institución de las valoraciones de los entrevistados."
+    },
+    {
+      "id": "idea-0142",
+      "title": "Autocensura y protección editorial de instituciones",
+      "statement": "El invitado recuerda presiones o recomendaciones de prudencia al publicar informaciones sobre instituciones con prestigio y capacidad de influencia. La idea distingue presión externa, autocensura y decisiones editoriales justificadas.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:38:05–00:38:35",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar políticas editoriales, registros de decisiones, relevancia pública y razones expresas de no publicación.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:38:05–00:38:35",
+          "segmentRange": [
+            1308,
+            1325
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre tratamiento de informaciones relativas a la monarquía y recomendaciones editoriales."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:35:35–00:36:53",
+          "segmentRange": [
+            1230,
+            1270
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de dudas y conversaciones previas a publicar una obra."
+        }
+      ],
+      "editorial": "No se demuestra que existiera una prohibición coordinada ni se valida el contenido de las publicaciones."
+    },
+    {
+      "id": "idea-0143",
+      "title": "Autoridad simbólica frente a capacidad efectiva de decisión",
+      "statement": "Los participantes cuestionan la distancia entre rango, protocolo y capacidad efectiva para decidir o movilizar recursos de una institución.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:39:18–00:40:59",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar competencias constitucionales y administrativas, atribuciones formales y decisiones acreditadas.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:39:18–00:40:59",
+          "segmentRange": [
+            1350,
+            1405
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre capacidad de actuación, autorizaciones y jerarquía."
+        }
+      ],
+      "editorial": "No se valida el relato particular ni la interpretación jurídica de los interlocutores."
+    },
+    {
+      "id": "idea-0144",
+      "title": "Intimidación y continuidad del periodismo de investigación",
+      "statement": "El entrevistado relata amenazas y daños a su medio como obstáculos al ejercicio periodístico; también explica que, según su relato, continuó publicando mediante otros recursos.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:42:18–00:43:39",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar denuncias, resoluciones, hemeroteca y medidas de protección; examinar cómo afectan las amenazas a la libertad de prensa.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:42:18–00:43:39",
+          "segmentRange": [
+            1450,
+            1500
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de presiones y amenazas a periodistas, sin incorporar detalles violentos."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:10:37–01:11:29",
+          "segmentRange": [
+            2475,
+            2508
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de intimidación y continuidad de la publicación tras daños materiales."
+        }
+      ],
+      "editorial": "Testimonio autobiográfico no corroborado. No se identifican responsables ni se reproducen detalles de los ataques."
+    },
+    {
+      "id": "idea-0145",
+      "title": "Publicación como incentivo para recibir nuevas fuentes",
+      "statement": "El entrevistado relata que tras publicar una obra otras personas se acercaron a proporcionarle información. El mecanismo propone que la visibilidad de una investigación puede modificar la disponibilidad de testimonios.",
+      "kind": "mecanismo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "00:45:49–00:46:33",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir selección de informantes, motivaciones, independencia y posibilidad de corroboración.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:45:49–00:46:33",
+          "segmentRange": [
+            1575,
+            1600
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de recepción de nuevas fuentes después de una publicación."
+        }
+      ],
+      "editorial": "Un mayor número de testimonios no equivale a una mayor fiabilidad."
+    },
+    {
+      "id": "idea-0146",
+      "title": "Continuidad dinástica e incentivos institucionales",
+      "statement": "Los participantes plantean que la necesidad de continuidad sucesoria puede generar expectativas institucionales sobre decisiones familiares de quienes ocupan cargos hereditarios.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:32:43–00:33:58",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar normas sucesorias, prácticas históricas y límites entre autonomía personal e interés institucional.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:32:43–00:33:58",
+          "segmentRange": [
+            1125,
+            1175
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión general sobre matrimonios dinásticos y continuidad hereditaria."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:46:31–00:47:14",
+          "segmentRange": [
+            1600,
+            1625
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Invocación explícita de la continuidad de la monarquía."
+        }
+      ],
+      "editorial": "No se incorporan especulaciones sobre matrimonios o vidas privadas contemporáneas."
+    },
+    {
+      "id": "idea-0147",
+      "title": "Selección de dirigentes y autoprotección de élites",
+      "statement": "El invitado interpreta una decisión de liderazgo partidista como resultado de temores de miembros de la organización ante una posible exigencia de responsabilidades. Se registra la hipótesis general de selección de dirigentes en función de intereses de continuidad.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:47:58–00:49:29",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar actas, testimonios independientes, reglas, apoyos y otras explicaciones del resultado.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:47:58–00:49:29",
+          "segmentRange": [
+            1650,
+            1700
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Explicación atribuida sobre incentivos internos en una elección de liderazgo."
+        }
+      ],
+      "editorial": "No se demuestra que el resultado obedeciera a un acuerdo de autoprotección."
+    },
+    {
+      "id": "idea-0148",
+      "title": "Debate parlamentario y respuesta a argumentos reales",
+      "statement": "Los interlocutores critican la utilización de intervenciones preparadas que no responden a los argumentos finalmente expuestos por el adversario. La idea distingue recitar una respuesta y debatir efectivamente.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:51:39–00:52:24",
+        "exactQuote": false
+      },
+      "inquiry": "Cotejar transcripciones completas y distinguir preparación legítima, escucha y capacidad de adaptación.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:51:39–00:52:24",
+          "segmentRange": [
+            1775,
+            1805
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una intervención parlamentaria que los participantes interpretan como respuesta a un discurso distinto."
+        }
+      ],
+      "editorial": "No se confirma la anécdota concreta ni se extrapola a todo el Parlamento."
+    },
+    {
+      "id": "idea-0149",
+      "title": "Oratoria política frente a acuerdo ideológico",
+      "statement": "Los interlocutores reconocen la capacidad oratoria que atribuyen a dirigentes con los que no comparten necesariamente las ideas. Distinguen habilidad retórica, contenido argumental y adhesión política.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:53:01–00:54:24",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar discursos por estructura, claridad, evidencia y capacidad de refutación; separar mérito retórico de validez.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:53:01–00:54:24",
+          "segmentRange": [
+            1825,
+            1875
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración de oratoria con reconocimiento explícito de desacuerdo político."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:54:22–00:55:12",
+          "segmentRange": [
+            1875,
+            1900
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación de estilos oratorios de distintas corrientes."
+        }
+      ],
+      "editorial": "La valoración de oradores es subjetiva y no acredita la corrección de sus tesis."
+    },
+    {
+      "id": "idea-0150",
+      "title": "Profesionalización política y experiencia externa",
+      "statement": "Los interlocutores contraponen trayectorias de quienes entran tempranamente en estructuras partidistas a las de profesionales que pasan temporalmente por la política, y cuestionan los incentivos de ambas vías de selección.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:52:17–00:53:10",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar trayectorias, formación, selección interna, desempeño y mecanismos de responsabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:52:17–00:53:10",
+          "segmentRange": [
+            1800,
+            1830
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración de trayectorias profesionales y participación temporal en política."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:53:38–00:55:22",
+          "segmentRange": [
+            1850,
+            1905
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Crítica a formación, promoción y habilidades de dirigentes."
+        }
+      ],
+      "editorial": "No se establece superioridad universal de ningún origen profesional ni se validan juicios individuales."
+    },
+    {
+      "id": "idea-0151",
+      "title": "Responsabilidad de mandos frente a responsabilidad del ejecutor",
+      "statement": "Los participantes sostienen que no basta examinar al agente que ejecuta una actuación: deben investigarse también las decisiones, herramientas y autoridades que la encargan.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "00:59:55–01:01:07",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir competencias, órdenes, deberes de control y responsabilidad individual e institucional.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:59:55–01:01:07",
+          "segmentRange": [
+            2075,
+            2120
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre examinar decisiones estatales y herramientas institucionales, no solo a quienes las ejecutan."
+        }
+      ],
+      "editorial": "La orden de un superior no exime automáticamente al ejecutor de responsabilidad jurídica."
+    },
+    {
+      "id": "idea-0152",
+      "title": "Interés informativo frente a infalibilidad de una fuente",
+      "statement": "El diálogo defiende que una fuente puede aportar información investigable aunque algunas de sus afirmaciones sean erróneas o subjetivas. Su utilidad depende de contrastar cada proposición, no de aceptar el conjunto de un relato.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:05:04–01:06:31",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar cada afirmación, procedencia, método, tasa de errores y corroboración independiente; no asumir porcentajes de acierto sin calibración.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:05:04–01:06:31",
+          "segmentRange": [
+            2280,
+            2330
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión explícita sobre fuentes que pueden equivocarse, exagerar o estar sesgadas."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:06:19–01:07:38",
+          "segmentRange": [
+            2325,
+            2375
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defensa del interés periodístico de testimonios parcialmente fiables, condicionada al trabajo de investigación."
+        }
+      ],
+      "editorial": "Los porcentajes hipotéticos del diálogo no son estimaciones demostradas de la fiabilidad de ninguna fuente."
+    },
+    {
+      "id": "idea-0153",
+      "title": "Rencor, incentivos y distorsión testimonial",
+      "statement": "Los interlocutores reconocen que conflictos personales, intereses o instrucciones pueden influir en lo que una persona cuenta y en su grado de exageración.",
+      "kind": "mecanismo",
+      "domain": "Epistemología",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:05:40–01:06:21",
+        "exactQuote": false
+      },
+      "inquiry": "Separar motivación atribuida de evidencia, comparar versiones y detectar cambios del relato.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:05:40–01:06:21",
+          "segmentRange": [
+            2300,
+            2325
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconocimiento expreso de posibles distorsiones por resentimiento, intereses o instrucciones."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "00:34:57–00:35:30",
+          "segmentRange": [
+            1210,
+            1225
+          ],
+          "speaker": "Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El entrevistador plantea la posibilidad de exageración por resentimiento."
+        }
+      ],
+      "editorial": "Tener un interés o un conflicto no demuestra falsedad de cada afirmación."
+    },
+    {
+      "id": "idea-0154",
+      "title": "Periodismo de investigación frente a opinión",
+      "statement": "Los participantes distinguen elaborar información a partir de fuentes primarias de emitir opiniones sin un trabajo de documentación suficiente.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:06:19–01:07:03",
+        "exactQuote": false
+      },
+      "inquiry": "Exigir referencias localizables, procedimiento de contraste y separación entre hechos, interpretación y opinión.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:06:19–01:07:03",
+          "segmentRange": [
+            2325,
+            2350
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reivindicación explícita de fuentes primarias y diferencia entre periodismo y opinión."
+        }
+      ],
+      "editorial": "La autodescripción como periodista o investigador no garantiza que el método se cumpla."
+    },
+    {
+      "id": "idea-0155",
+      "title": "Exposición de una fuente como posible respuesta al aislamiento",
+      "statement": "El diálogo interpreta que la pérdida de seguridad, posición o perspectivas de una persona puede modificar sus incentivos para revelar información que antes reservaba.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:02:26–01:03:49",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar cronología, declaraciones previas, decisiones y explicaciones alternativas; distinguir relato autobiográfico de causa demostrada.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:02:26–01:03:49",
+          "segmentRange": [
+            2170,
+            2228
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis sobre cambios de incentivos ante un conflicto personal e institucional."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:04:23–01:05:07",
+          "segmentRange": [
+            2250,
+            2280
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre costes percibidos y resistencia a consecuencias futuras."
+        }
+      ],
+      "editorial": "No se confirman las acusaciones sobre persecución ni se avala presionar a una fuente."
+    },
+    {
+      "id": "idea-0156",
+      "title": "Experiencias adversas y percepción posterior del riesgo",
+      "statement": "Los participantes sostienen que experiencias difíciles pueden cambiar la manera de afrontar problemas posteriores. La idea distingue adaptación percibida y efectos reales de experiencias adversas.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:04:23–01:05:07",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar evidencia sobre adaptación, resiliencia y efectos adversos sin asumir que el sufrimiento fortalece siempre.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:04:23–01:05:07",
+          "segmentRange": [
+            2250,
+            2280
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión autobiográfica sobre resistencia, edad y percepción de problemas."
+        }
+      ],
+      "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
+    },
+    {
+      "id": "idea-0157",
+      "title": "Intimidación de testigos y disponibilidad de evidencia",
+      "statement": "El invitado relata que personas que podrían aportar información dejan de hacerlo por temor a consecuencias. La hipótesis distingue inexistencia de evidencia, inaccesibilidad y silencio por presión.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "01:10:37–01:11:07",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar declaraciones originales, medidas de protección, cronología y causas de ausencia de testimonio.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:10:37–01:11:07",
+          "segmentRange": [
+            2475,
+            2490
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una supuesta retractación de una testigo."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:18:23–01:19:16",
+          "segmentRange": [
+            2750,
+            2785
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de dificultades para conseguir testigos de una actuación intimidatoria."
+        }
+      ],
+      "editorial": "La ausencia de un testigo no demuestra por sí misma intimidación; no se atribuyen delitos concretos."
+    },
+    {
+      "id": "idea-0158",
+      "title": "Reputación dentro de subculturas y significado de la notoriedad",
+      "statement": "El entrevistado relata que ciertas personas privadas de libertad interpretaban aparecer en un archivo periodístico como señal de notoriedad. La idea plantea que un mismo reconocimiento público puede tener distinto significado según el grupo de referencia.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad",
+        "location": "01:08:02–01:09:32",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar testimonios y estudiar normas del grupo, incentivos reputacionales y sesgo de selección.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:08:02–01:09:32",
+          "segmentRange": [
+            2390,
+            2445
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Anécdotas sobre reacciones ante el registro periodístico de hechos atribuidos a internos."
+        }
+      ],
+      "editorial": "No se reproduce información identificativa o detalles de delitos relatados; la anécdota no permite generalizar."
+    },
+    {
+      "id": "idea-0159",
+      "title": "Transformación digital del modelo de negocio de la prensa",
+      "statement": "Los interlocutores relacionan la difusión digital, la rapidez de caducidad de noticias y cambios de hábitos de consumo con la viabilidad económica de la prensa diaria impresa.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:21:14–01:22:10",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar circulación, publicidad, suscripciones, costes y consumo de distintos soportes.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:21:14–01:22:10",
+          "segmentRange": [
+            2850,
+            2880
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de transición digital de la prensa y cambios de hábitos de lectura."
+        }
+      ],
+      "editorial": "No se verifica aquí que el papel carezca de viabilidad ni las tendencias de lectura mencionadas."
+    },
+    {
+      "id": "idea-0160",
+      "title": "Preferencias de soporte y complementariedad entre papel y digital",
+      "statement": "Los participantes distinguen conveniencia de almacenamiento y transporte de libros digitales de la experiencia táctil y otras preferencias asociadas al libro impreso. Plantean que los formatos pueden coexistir.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:21:59–01:23:39",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar ventas representativas, tipos de lector y contexto de uso; distinguir experiencia personal de tendencia de mercado.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:21:59–01:23:39",
+          "segmentRange": [
+            2875,
+            2935
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación de preferencias de lectura, conveniencia y ventas declaradas."
+        }
+      ],
+      "editorial": "Los porcentajes de venta del entrevistado son autodeclarados y no se extrapolan al mercado."
+    },
+    {
+      "id": "idea-0161",
+      "title": "Incentivos de coalición y supervivencia electoral de socios",
+      "statement": "Los interlocutores sostienen que el apoyo a una coalición puede generar tensiones con las expectativas electorales de organizaciones menores y modificar sus incentivos a continuar colaborando.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:24:40–01:25:13",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar resultados electorales, encuestas, acuerdos y decisiones de las organizaciones en el tiempo.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:24:40–01:25:13",
+          "segmentRange": [
+            2975,
+            2995
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Hipótesis sobre continuidad de apoyos y costes electorales de socios de gobierno."
+        }
+      ],
+      "editorial": "No se valida ninguna predicción concreta sobre el futuro de una organización."
+    },
+    {
+      "id": "idea-0162",
+      "title": "Hipótesis de crisis y protección de servicios esenciales",
+      "statement": "La entrevista plantea preocupaciones sobre continuidad de servicios públicos durante una crisis fronteriza. La idea general es evaluar resiliencia, planificación y protección de la población ante interrupciones.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:25:04–01:26:03",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar evaluaciones oficiales de riesgos, continuidad, medidas de protección y escenarios de emergencia.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:25:04–01:26:03",
+          "segmentRange": [
+            2990,
+            3025
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de riesgos percibidos para infraestructuras y servicios esenciales."
+        },
+        {
+          "sourceId": "F03",
+          "anchor": "01:26:37–01:27:49",
+          "segmentRange": [
+            3050,
+            3090
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de continuidad de servicios y protección, sin reproducir detalles de vulnerabilidades."
+        }
+      ],
+      "editorial": "No se incorporan ubicaciones, vulnerabilidades concretas, métodos de ataque ni acusaciones contra personas migrantes."
+    },
+    {
+      "id": "idea-0163",
+      "title": "Consistencia en los criterios de atribución de una crisis",
+      "statement": "Los interlocutores cuestionan la aceptación o descarte de hipótesis de atribución sin evidencia suficiente. La regla analítica exige aplicar el mismo estándar de prueba a todas las explicaciones, incluidas las preferidas por quienes hablan.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:28:07–01:28:51",
+        "exactQuote": false
+      },
+      "inquiry": "Definir hipótesis competidoras y exigir evidencia positiva, verificable y comparable para cada una.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:28:07–01:28:51",
+          "segmentRange": [
+            3100,
+            3125
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión explícita sobre necesidad de investigar y de presentar evidencia para atribuir acontecimientos."
+        }
+      ],
+      "editorial": "La crítica al estándar de otra persona no acredita la hipótesis alternativa del entrevistado."
+    },
+    {
+      "id": "idea-0164",
+      "title": "Capacidad militar y voluntad de combatir como dimensiones distintas",
+      "statement": "Los participantes distinguen capacidades materiales y tecnológicas de factores humanos al discutir fuerzas armadas. La idea requiere evaluar estos componentes con indicadores independientes, no con estereotipos sobre nacionalidades.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F03",
+        "title": "Vaquero Podcast #145 — Entrevista a Joaquín Abad",
+        "author": "Joaquín Abad y Roberto Vaquero",
+        "location": "01:28:50–01:29:32",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar información agregada sobre preparación, recursos, cohesión, entrenamiento y condiciones institucionales.",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:28:50–01:29:32",
+          "segmentRange": [
+            3125,
+            3150
+          ],
+          "speaker": "Joaquín Abad y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión general de factores materiales y humanos de capacidad militar."
+        }
+      ],
+      "editorial": "No se adoptan descalificaciones colectivas ni se ofrecen detalles operativos o recomendaciones militares."
     }
   ],
   "edges": [
@@ -8033,6 +10492,772 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La autoridad atribuida al invitado y la novedad promocionada no acreditan las tesis expuestas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0272",
+      "from": "idea-0124",
+      "to": "idea-0056",
+      "kind": "relaciona",
+      "note": "El patronazgo es un posible mecanismo de incentivos asociados al ascenso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0273",
+      "from": "idea-0124",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "El acceso a posiciones y recursos puede generar relaciones de dependencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0274",
+      "from": "idea-0125",
+      "to": "idea-0124",
+      "kind": "matiza",
+      "note": "La existencia de patronazgo debe probarse con conductas y decisiones, no con características personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0275",
+      "from": "idea-0125",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "Atribuir coordinación exige vínculos verificables y criterios de contraste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0276",
+      "from": "idea-0126",
+      "to": "idea-0033",
+      "kind": "ejemplifica",
+      "note": "Un intercambio que desvíe funciones regulatorias sería un caso de captura de una misión pública, si se acredita.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "00:06:44–00:08:02",
+          "segmentRange": [
+            216,
+            254
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de un supuesto acuerdo que alteraría inspecciones y sanciones a cambio de colaboración."
+        }
+      ]
+    },
+    {
+      "id": "r-0277",
+      "from": "idea-0126",
+      "to": "idea-0030",
+      "kind": "relaciona",
+      "note": "Las relaciones entre intereses privados y autoridad pública requieren identificar posibles conflictos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0278",
+      "from": "idea-0127",
+      "to": "idea-0070",
+      "kind": "precisa",
+      "note": "La incoherencia debe evaluarse entre declaraciones y conductas pertinentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0279",
+      "from": "idea-0127",
+      "to": "idea-0139",
+      "kind": "matiza",
+      "note": "La esfera privada lícita no constituye por sí misma incoherencia pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0280",
+      "from": "idea-0128",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "La cadena de transmisión y el grado de acceso directo forman parte de la trazabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0281",
+      "from": "idea-0128",
+      "to": "idea-0015",
+      "kind": "matiza",
+      "note": "La seguridad con que se transmite una información no transforma un relato indirecto en observación directa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0282",
+      "from": "idea-0129",
+      "to": "idea-0015",
+      "kind": "cuestiona",
+      "note": "El silencio de terceros no sustituye una demostración positiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0283",
+      "from": "idea-0129",
+      "to": "idea-0128",
+      "kind": "relaciona",
+      "note": "Ni la ausencia de litigio ni el testimonio indirecto bastan para verificar una afirmación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0284",
+      "from": "idea-0130",
+      "to": "idea-0016",
+      "kind": "precisa",
+      "note": "La conservación de registros es una dimensión de la integridad documental.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0285",
+      "from": "idea-0130",
+      "to": "idea-0154",
+      "kind": "relaciona",
+      "note": "El respaldo documental permite distinguir investigación de mera opinión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0286",
+      "from": "idea-0131",
+      "to": "idea-0023",
+      "kind": "precisa",
+      "note": "La digitalización puede modificar las condiciones de control y disponibilidad de información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0287",
+      "from": "idea-0131",
+      "to": "idea-0048",
+      "kind": "relaciona",
+      "note": "La persistencia de archivos requiere condiciones de custodia y acceso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0288",
+      "from": "idea-0132",
+      "to": "idea-0002",
+      "kind": "relaciona",
+      "note": "La incorporación de marcos discursivos es una dimensión de competencia política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0289",
+      "from": "idea-0132",
+      "to": "idea-0133",
+      "kind": "relaciona",
+      "note": "Cooptación y fragmentación pueden coexistir, pero requieren distinguir mecanismos causales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0290",
+      "from": "idea-0133",
+      "to": "idea-0099",
+      "kind": "relaciona",
+      "note": "La distribución de poder entre grupos cambia los incentivos de sus integrantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0291",
+      "from": "idea-0133",
+      "to": "idea-0161",
+      "kind": "relaciona",
+      "note": "La fragmentación modifica las opciones de cooperación y competencia de socios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0292",
+      "from": "idea-0134",
+      "to": "idea-0045",
+      "kind": "relaciona",
+      "note": "La persistencia de identidades políticas puede influir en participación y organización cívica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0293",
+      "from": "idea-0134",
+      "to": "idea-0135",
+      "kind": "relaciona",
+      "note": "La reacción a mensajes puede variar según la identidad previa y la cohorte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0294",
+      "from": "idea-0135",
+      "to": "idea-0002",
+      "kind": "relaciona",
+      "note": "El efecto de un encuadre puede ser contrario a la intención atribuida al emisor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0295",
+      "from": "idea-0135",
+      "to": "idea-0108",
+      "kind": "matiza",
+      "note": "La recepción de propaganda no es automática y puede generar reacciones de oposición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0296",
+      "from": "idea-0136",
+      "to": "idea-0038",
+      "kind": "relaciona",
+      "note": "Cambiar las normas sociales puede modificar necesidades y vulnerabilidades asociadas al estigma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0297",
+      "from": "idea-0136",
+      "to": "idea-0159",
+      "kind": "relaciona",
+      "note": "La evolución de hábitos y preferencias es relevante para comprender cambios de demanda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0298",
+      "from": "idea-0137",
+      "to": "idea-0035",
+      "kind": "precisa",
+      "note": "La titularidad registral y el beneficio económico deben contrastarse documentalmente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0299",
+      "from": "idea-0137",
+      "to": "idea-0061",
+      "kind": "relaciona",
+      "note": "Identificar intermediarios y beneficiarios es parte de la trazabilidad de flujos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0300",
+      "from": "idea-0138",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "El acceso al poder puede ofrecer recursos e influencia, junto con costes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0301",
+      "from": "idea-0138",
+      "to": "idea-0072",
+      "kind": "relaciona",
+      "note": "La motivación política debe distinguirse de los costes personales que las decisiones generan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0302",
+      "from": "idea-0139",
+      "to": "idea-0037",
+      "kind": "precisa",
+      "note": "La privacidad y autonomía personal siguen siendo relevantes al evaluar el interés público.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0303",
+      "from": "idea-0139",
+      "to": "idea-0051",
+      "kind": "matiza",
+      "note": "Disponer de información personal no implica que su difusión tenga justificación pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0304",
+      "from": "idea-0140",
+      "to": "idea-0071",
+      "kind": "cuestiona",
+      "note": "Una impresión biográfica no establece una explicación causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0305",
+      "from": "idea-0140",
+      "to": "idea-0125",
+      "kind": "relaciona",
+      "note": "Inferir rasgos o conductas a partir de atributos privados puede introducir sesgos en la investigación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0306",
+      "from": "idea-0141",
+      "to": "idea-0022",
+      "kind": "relaciona",
+      "note": "La legitimidad institucional puede verse afectada por conductas o percepciones, que deben distinguirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0307",
+      "from": "idea-0141",
+      "to": "idea-0054",
+      "kind": "relaciona",
+      "note": "La cobertura puede influir en la imagen pública sin determinar por sí sola el apoyo real.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0308",
+      "from": "idea-0142",
+      "to": "idea-0011",
+      "kind": "precisa",
+      "note": "La autocensura y las presiones son posibles mecanismos de selección editorial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0309",
+      "from": "idea-0142",
+      "to": "idea-0139",
+      "kind": "matiza",
+      "note": "No publicar información íntima también puede responder a criterios legítimos de privacidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0310",
+      "from": "idea-0143",
+      "to": "idea-0082",
+      "kind": "precisa",
+      "note": "Rango formal y capacidad material de ejecutar decisiones son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0311",
+      "from": "idea-0143",
+      "to": "idea-0081",
+      "kind": "relaciona",
+      "note": "Los debates sobre facultades constitucionales deben distinguir funciones simbólicas y competencias jurídicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0312",
+      "from": "idea-0144",
+      "to": "idea-0021",
+      "kind": "relaciona",
+      "note": "Las amenazas pueden funcionar como mecanismos de disuasión frente a la publicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0313",
+      "from": "idea-0144",
+      "to": "idea-0142",
+      "kind": "relaciona",
+      "note": "La percepción de riesgo puede influir en decisiones editoriales, sin probar su causa concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0314",
+      "from": "idea-0145",
+      "to": "idea-0128",
+      "kind": "relaciona",
+      "note": "La aparición de informantes exige examinar acceso directo y cadena de transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0315",
+      "from": "idea-0145",
+      "to": "idea-0123",
+      "kind": "matiza",
+      "note": "Recibir más relatos después de una publicación no garantiza su independencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0316",
+      "from": "idea-0146",
+      "to": "idea-0099",
+      "kind": "precisa",
+      "note": "Las reglas hereditarias son una modalidad específica de continuidad y sucesión institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0317",
+      "from": "idea-0146",
+      "to": "idea-0139",
+      "kind": "relaciona",
+      "note": "Las expectativas de continuidad no eliminan la autonomía ni la privacidad de las personas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0318",
+      "from": "idea-0147",
+      "to": "idea-0099",
+      "kind": "relaciona",
+      "note": "La elección de liderazgo puede modificar expectativas de continuidad de distintos grupos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0319",
+      "from": "idea-0147",
+      "to": "idea-0017",
+      "kind": "relaciona",
+      "note": "La hipótesis de autoprotección exige examinar igualdad de responsabilidad y decisiones acreditadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0320",
+      "from": "idea-0148",
+      "to": "idea-0058",
+      "kind": "relaciona",
+      "note": "Preparar respuestas a información esperada puede dificultar procesar argumentos inesperados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0321",
+      "from": "idea-0148",
+      "to": "idea-0003",
+      "kind": "precisa",
+      "note": "El debate debe evaluar la proposición efectivamente formulada, no su representación previa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0322",
+      "from": "idea-0149",
+      "to": "idea-0084",
+      "kind": "precisa",
+      "note": "El mérito oratorio es distinto de la adhesión y de la competencia de gobierno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0323",
+      "from": "idea-0149",
+      "to": "idea-0003",
+      "kind": "matiza",
+      "note": "La persuasión retórica no establece validez lógica o factual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0324",
+      "from": "idea-0150",
+      "to": "idea-0056",
+      "kind": "relaciona",
+      "note": "Los modelos de promoción pueden generar distintos incentivos de carrera.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0325",
+      "from": "idea-0150",
+      "to": "idea-0084",
+      "kind": "matiza",
+      "note": "Capacidad discursiva y trayectoria profesional no bastan para determinar desempeño.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0326",
+      "from": "idea-0151",
+      "to": "idea-0075",
+      "kind": "precisa",
+      "note": "La instrumentalización atribuida de agentes exige examinar quién ordena, ejecuta y supervisa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0327",
+      "from": "idea-0151",
+      "to": "idea-0020",
+      "kind": "matiza",
+      "note": "Examinar mandos no sustituye la evaluación de la responsabilidad individual del ejecutor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0328",
+      "from": "idea-0151",
+      "to": "idea-0027",
+      "kind": "relaciona",
+      "note": "El control de actuaciones del Estado requiere examinar tanto decisiones como ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0329",
+      "from": "idea-0152",
+      "to": "idea-0128",
+      "kind": "relaciona",
+      "note": "El interés de una fuente no elimina la necesidad de identificar el origen de cada dato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0330",
+      "from": "idea-0152",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "Evaluar una fuente exige comprobar afirmaciones individualmente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0331",
+      "from": "idea-0152",
+      "to": "idea-0123",
+      "kind": "matiza",
+      "note": "La coincidencia de relatos no demuestra fiabilidad si dependen de material compartido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0332",
+      "from": "idea-0153",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "Los incentivos personales son factores que pueden afectar la fiabilidad de una fuente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0333",
+      "from": "idea-0153",
+      "to": "idea-0079",
+      "kind": "relaciona",
+      "note": "Las interpretaciones de acontecimientos anteriores pueden cambiar con intereses y recuerdos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0334",
+      "from": "idea-0154",
+      "to": "idea-0043",
+      "kind": "relaciona",
+      "note": "Transformar datos en información útil exige distinguir análisis, evidencia y opinión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0335",
+      "from": "idea-0154",
+      "to": "idea-0015",
+      "kind": "cuestiona",
+      "note": "Una valoración categórica sin documentación no sustituye investigación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0336",
+      "from": "idea-0155",
+      "to": "idea-0021",
+      "kind": "matiza",
+      "note": "El supuesto efecto disuasorio de una presión puede resultar distinto del esperado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0337",
+      "from": "idea-0155",
+      "to": "idea-0065",
+      "kind": "relaciona",
+      "note": "Cambios en incentivos de una fuente pueden influir en cuándo decide divulgar información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0338",
+      "from": "idea-0156",
+      "to": "idea-0028",
+      "kind": "precisa",
+      "note": "La experiencia previa puede ser relevante para comprender cómo una persona percibe y gestiona el miedo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0339",
+      "from": "idea-0156",
+      "to": "idea-0072",
+      "kind": "relaciona",
+      "note": "La adaptación percibida puede influir en la disposición a aceptar costes personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0340",
+      "from": "idea-0157",
+      "to": "idea-0025",
+      "kind": "ejemplifica",
+      "note": "El temor a consecuencias es una hipótesis para investigar el silencio de posibles testigos.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F03",
+          "anchor": "01:10:37–01:11:07",
+          "segmentRange": [
+            2475,
+            2490
+          ],
+          "speaker": "Joaquín Abad",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una supuesta retractación de una testigo."
+        }
+      ]
+    },
+    {
+      "id": "r-0341",
+      "from": "idea-0157",
+      "to": "idea-0009",
+      "kind": "relaciona",
+      "note": "La disponibilidad de testimonios afecta las posibilidades de conocer y discutir pruebas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0342",
+      "from": "idea-0158",
+      "to": "idea-0054",
+      "kind": "matiza",
+      "note": "La misma notoriedad puede interpretarse como descrédito o reconocimiento según el grupo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0343",
+      "from": "idea-0158",
+      "to": "idea-0003",
+      "kind": "relaciona",
+      "note": "La valoración social de una imagen no establece la verdad de los hechos atribuidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0344",
+      "from": "idea-0159",
+      "to": "idea-0074",
+      "kind": "relaciona",
+      "note": "Los modelos de ingresos de medios condicionan las hipótesis sobre independencia editorial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0345",
+      "from": "idea-0159",
+      "to": "idea-0160",
+      "kind": "relaciona",
+      "note": "Los hábitos de consumo y las propiedades de los soportes influyen de manera distinta en su demanda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0346",
+      "from": "idea-0160",
+      "to": "idea-0136",
+      "kind": "relaciona",
+      "note": "La evolución de preferencias puede generar sustitución o coexistencia de productos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0347",
+      "from": "idea-0161",
+      "to": "idea-0083",
+      "kind": "relaciona",
+      "note": "Las expectativas electorales afectan decisiones de oportunidad y cooperación política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0348",
+      "from": "idea-0162",
+      "to": "idea-0111",
+      "kind": "precisa",
+      "note": "La continuidad de servicios esenciales es una dimensión de resiliencia estatal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0349",
+      "from": "idea-0162",
+      "to": "idea-0103",
+      "kind": "relaciona",
+      "note": "La protección de la población durante una crisis debe incorporar garantías jurídicas y proporcionalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0350",
+      "from": "idea-0163",
+      "to": "idea-0114",
+      "kind": "precisa",
+      "note": "La atribución exige criterios de prueba simétricos y examen de hipótesis alternativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0351",
+      "from": "idea-0163",
+      "to": "idea-0063",
+      "kind": "matiza",
+      "note": "Desacreditar una explicación no demuestra automáticamente otra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0352",
+      "from": "idea-0164",
+      "to": "idea-0089",
+      "kind": "relaciona",
+      "note": "La capacidad institucional comprende recursos, preparación y restricciones, que deben evaluarse separadamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0353",
+      "from": "idea-0164",
+      "to": "idea-0095",
+      "kind": "relaciona",
+      "note": "La capacidad material no determina por sí sola el marco de funciones o el uso legítimo de fuerzas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -8160,6 +11385,61 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura conceptual textual completa: 2487/2487 segmentos. F01 y F02 comparten al entrevistado; la reiteración no es corroboración independiente. No implica contraste factual ni audiovisual. Se omiten alegaciones personales no corroboradas y detalles privados; se conservan los conceptos y objeciones pertinentes.",
+      "completedAt": "2026-12-08"
+    },
+    "F03": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "af1858d7821e26e9f7e88cb8fcb303f0766386b314f79846cdcd24ec2fd46e5a",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 3224,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 650,
+          "sha256": "a387e28f5ffa0efdb90a502d7141e063328250a40c21e210ec86b60d1bfb9266",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue contenido atribuido, mecanismos analíticos y objeciones editoriales. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Redes informales y patronazgo, atribuciones no verificadas, captura regulatoria, fiabilidad de relatos indirectos, documentación periodística y archivos. 8 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 650,
+          "end": 1300,
+          "sha256": "df9ce7ab77b1c386ddcdedea83539a77102c38ea6e76e3733b404cf2dc7e9e7a",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue contenido atribuido, mecanismos analíticos y objeciones editoriales. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Transferencia de marcos y fragmentación partidista, lealtades generacionales, evolución social, propiedad efectiva, privacidad y objeciones a inferencias biográficas. 10 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 1300,
+          "end": 1950,
+          "sha256": "47a5c16f1262aafe10f55b884b6bba100e1692120ed44c74324e10d72a7e4626",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue contenido atribuido, mecanismos analíticos y objeciones editoriales. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Imagen institucional, autocensura, competencias, intimidación, recepción de fuentes, sucesión, selección de liderazgo, debate y oratoria. 9 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 1950,
+          "end": 2600,
+          "sha256": "85c7d162e127cf97fa835b5e1010e262739fd36678d02e6323881c8ddc628771",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue contenido atribuido, mecanismos analíticos y objeciones editoriales. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Razón de Estado, responsabilidad de mandos, incentivos y fiabilidad testimonial, distinción investigación/opinión, resiliencia percibida, presión sobre la prensa y testigos. 8 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 2600,
+          "end": 3224,
+          "sha256": "4a87f3c4c647271d52ebb4a3512cd35737a68dbd270f2494e44c70bef4d9fb8b",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue contenido atribuido, mecanismos analíticos y objeciones editoriales. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Intimidación y disponibilidad de testimonios, cambios en soportes informativos, coaliciones, resiliencia de servicios y criterios de atribución; cierre de entrevista. 6 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura conceptual textual completa: 3224/3224 segmentos. El invitado declara colaboración editorial con el entrevistado de F01 y F02; las coincidencias pueden tener una procedencia común. Se excluyen acusaciones personales no comprobadas, datos íntimos, estereotipos y detalles operativos violentos. El porcentaje mide revisión del texto, no comprobación factual o exhaustividad de posibles interpretaciones.",
       "completedAt": "2026-12-08"
     }
   }
