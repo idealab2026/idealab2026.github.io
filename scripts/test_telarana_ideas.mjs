@@ -13,7 +13,8 @@ assert(home.includes("Telaraña de entidades") && home.includes("Telaraña de id
 assert(home.includes('href="./ideas/"'),"Falta enlace de entidades a ideas");
 assert(ideas.includes('href="../"') && ideas.includes("Telaraña de entidades"),"Debe poderse volver a entidades");
 assert(ideas.includes('aria-current="page"') && ideas.includes("Telaraña de ideas"),"Señalización de sección actual ausente");
-assert(!ideas.includes("one-note-seed.js")&&!ideas.includes("graph-3d.js"),"La red de ideas no debe cargar el grafo de entidades");
+assert(!ideas.includes("one-note-seed.js")&&!ideas.includes("layout-seed-v2.js"),"La red de ideas no debe cargar datos de entidades");
+assert(ideas.includes('src="../graph-3d.js?'),"Las dos redes deben compartir el motor 3D, no sus datos");
 assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio modelo");
 assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
 assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="sources-directory"')&&ideas.includes('id="source-filter"'),"Catálogo común y filtros de ideas requeridos");
@@ -104,3 +105,57 @@ assert(pages.includes("cp la-telarana/ideas/index.html la-telarana/ideas/data.js
 assert(pages.includes("test -s dist/la-telarana/ideas/index.html"),
  "La publicación debe exigir la presencia de la página");
 console.log("OK: 2 grafos independientes, "+graph.nodes.length+" ideas, "+graph.edges.length+" relaciones; sin evidencia inventada y distribución autorizada.");
+
+
+// Paridad de representaciones y ejecución del motor compartido con datos reales de ideas.
+const layouts=["orb","cloud","galaxy","orbs","web","brain","2d"];
+for(const layout of layouts){
+ assert(home.includes('<option value="'+layout+'">')&&ideas.includes('<option value="'+layout+'">'),"Falta representación "+layout);
+}
+for(const token of ['id="stage3d"','id="canvas3d"','id="tooltip3d"','id="dimension-toggle"','id="motion3d"','id="layout-graph"'])assert(ideas.includes(token),"Control visual ausente: "+token);
+assert(scripts[0][1].includes("conceptualRelations:true")&&scripts[0][1].includes('nodePlural:"ideas"'),"Semántica de relaciones e ideas debe ser explícita");
+let time=0,frames=[],rings=[],lastArc=null,dashes=[],labels=[],events={};
+const env={window:{matchMedia:()=>({matches:false})},document:{hidden:false},performance:{now:()=>time},requestAnimationFrame:fn=>{frames.push(fn);return frames.length},ResizeObserver:class{observe(){}},devicePixelRatio:1,Image:class{}};
+vm.runInNewContext(fs.readFileSync("la-telarana/graph-3d.js","utf8"),env);
+const domains=[...new Set(graph.nodes.map(n=>n.domain||"Sin clasificar"))].slice(0,7);
+const palette=["#76d0ec","#e6b978","#b9a3ea","#ec8f89","#d4bbef","#8bdbbd","#bbd68c","#e6ad91"];
+const groups=domains.map((d,i)=>["d"+i,d,palette[i]]);
+groups.push(["other","Otros ámbitos",palette[7]]);
+const groupByDomain=new Map(groups.map(t=>[t[1],t[0]])),tints=new Set(palette);
+const ctx=new Proxy({},{
+ get(target,key){
+  if(key==="createRadialGradient")return()=>({addColorStop(){}});
+  if(key==="beginPath")return()=>{lastArc=null};
+  if(key==="arc")return(x,y,r)=>{lastArc={x,y,r}};
+  if(key==="stroke")return()=>{if(lastArc&&tints.has(target.strokeStyle))rings.push(lastArc);lastArc=null};
+  if(key==="measureText")return s=>({width:String(s).length*7});
+  if(key==="fillText")return s=>labels.push(String(s));
+  if(key==="setLineDash")return a=>{if(a.length)dashes.push(a.join(","))};
+  if(key==="setTransform")return()=>{rings=[];dashes=[];labels=[]};
+  return()=>{};
+ },set(target,key,value){target[key]=value;return true}
+});
+const canvas={getContext:()=>ctx,getBoundingClientRect:()=>({width:1280,height:720,left:0,top:0}),addEventListener:(n,fn)=>{events[n]=fn},closest:()=>null,setPointerCapture(){},style:{}};
+const tooltip={hidden:true,style:{},textContent:""},selected=[];
+const viz=env.window.IdeaLabGraph3D.create({canvas,tooltip,topics:groups,classifyTopic:n=>groupByDomain.get(n.domain)||"other",nodePlural:"ideas",nodeSingular:"Idea",conceptualRelations:true,onSelect:x=>selected.push(x)});
+const nodes=graph.nodes.map(n=>({id:n.id,name:n.title,kind:n.kind,domain:n.domain,subtitle:n.domain,note:n.statement}));
+const edges=graph.edges.map(e=>({id:e.id,a:e.from,b:e.to,type:e.kind,conceptKind:e.kind}));
+function flush(){time+=60;const pending=frames.splice(0);pending.forEach(fn=>fn(time))}
+viz.setMotion(false);viz.setData(nodes,edges);viz.fit();flush();
+for(const mode of layouts.slice(0,-1)){
+ assert(viz.setLayout(mode));viz.fit();flush();
+ assert.equal(viz.getLayout(),mode);
+ assert.equal(rings.length,nodes.length,"Todas las ideas deben aparecer en "+mode);
+ assert(rings.every(p=>Number.isFinite(p.x)&&Number.isFinite(p.y)&&p.x>=0&&p.x<=1280&&p.y>=0&&p.y<=720),"Encuadre de "+mode);
+ assert(labels.some(s=>s===("Todas las comunidades · "+nodes.length+" ideas")),"Rótulo de ideas en "+mode);
+ assert(!labels.some(s=>s.includes(" entidades")),"No reutilizar etiquetas de entidades");
+ assert(dashes.includes("6,6")&&dashes.includes("3,5"),"Objeciones y requisitos de prueba deben conservar trazos distintos");
+ assert(viz.focusNode(nodes[0].id));viz.setSelection({kind:"node",id:nodes[0].id});flush();
+ viz.setSelection(null);viz.reset();flush();
+}
+const f01ids=new Set(graph.nodes.filter(n=>(n.evidence||[]).some(e=>e.sourceId==="F01")).map(n=>n.id));
+const f01nodes=nodes.filter(n=>f01ids.has(n.id)),f01edges=edges.filter(e=>f01ids.has(e.a)&&f01ids.has(e.b));
+viz.setData(f01nodes,f01edges);viz.setLayout("orb");viz.fit();flush();assert.equal(rings.length,f01nodes.length,"Filtro por fuente debe eliminar el resto de nodos del orbe");
+viz.setData([],[]);flush();assert.equal(rings.length,0);assert(labels.includes("Sin ideas con estos filtros"));
+assert.equal(viz.setMotion(true),true);assert.equal(viz.setMotion(false),false);
+console.log("OK: seis geometrías 3D del grafo de ideas, filtro, cámara y semántica conceptual");

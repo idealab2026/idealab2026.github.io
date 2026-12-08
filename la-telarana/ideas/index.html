@@ -666,20 +666,23 @@ body.graph-expanded{overflow:hidden}
 </div><p class="sources-dir-count" id="sources-dir-count" aria-live="polite"></p></div></details>
 
 <div class="workspace"><div class="graph-stack"><section class="panel graph-panel" id="graph-panel" aria-label="Mapa conceptual de ideas">
-<span class="graph-label" id="view-title">Mapa conceptual 2D</span>
+<span class="graph-label" id="view-title">Mapa conceptual 3D</span>
 <div id="three-toolbar" class="three-toolbar">
 <label for="theme">Tema <select id="theme" aria-label="Filtrar por tema"><option value="all">Todos los temas</option></select></label>
 <label for="kind">Tipos <select id="kind" aria-label="Filtrar por tipo de idea"><option value="all">Todos</option><option value="tesis">Tesis</option><option value="mecanismo">Mecanismos</option><option value="concepto">Conceptos</option><option value="objecion">Objeciones</option><option value="metodo">Método</option></select></label>
 <label for="source-filter">Fuentes <select id="source-filter" aria-label="Filtrar ideas por fuente"><option value="all">Todas</option><option value="reading">Nota de lectura y marco inicial</option></select></label>
+<button type="button" id="motion3d" aria-pressed="true" title="Pausar o reanudar la rotación suave">⏸ Giro</button><select id="dimension-toggle" aria-label="Representación del mapa" title="Elegir representación del mapa"><option value="orb">Orbe 3D</option><option value="cloud">Nube 3D</option><option value="galaxy">Galaxia 3D</option><option value="orbs">Orbes separados</option><option value="web">Telaraña 3D</option><option value="brain">Cerebro 3D</option><option value="2d">Vista 2D</option></select>
 </div>
-<svg xmlns="http://www.w3.org/2000/svg" id="network" viewBox="-520 -390 1040 780" role="group" aria-label="Grafo interactivo de ideas y relaciones conceptuales"></svg>
+<svg xmlns="http://www.w3.org/2000/svg" id="network" class="hidden" viewBox="-520 -390 1040 780" role="group" aria-label="Grafo interactivo de ideas y relaciones conceptuales"></svg>
+<div id="stage3d" class="stage3d"><canvas id="canvas3d" role="img" aria-label="Mapa tridimensional de ideas y relaciones conceptuales. Usa la vista 2D o el listado para navegar con el teclado."></canvas><div id="tooltip3d" class="tooltip3d" hidden></div></div>
 <div id="gallery" class="gallery hidden" role="region" aria-label="Listado de ideas" tabindex="0"></div>
-<div id="zoom" class="zoom"><button id="zoom-in" type="button" title="Ampliar">+</button><button id="zoom-out" type="button" title="Reducir">−</button><button id="zoom-reset" type="button" title="Ajustar el grafo al panel">Ajustar</button><button id="focus" type="button" aria-pressed="false">Conexiones: todas</button><button id="reset" type="button">Restablecer</button><button id="fullscreen" type="button" aria-pressed="false">⛶ Pantalla completa</button></div>
+<div id="zoom" class="zoom"><button id="zoom-in" type="button" title="Ampliar">+</button><button id="zoom-out" type="button" title="Reducir">−</button><button id="zoom-reset" type="button" title="Ajustar el grafo al panel">Ajustar</button><button id="layout-graph" type="button" title="Reorganizar la representación">Organizar</button><button id="focus" type="button" aria-pressed="false">Conexiones: todas</button><button id="reset" type="button">Restablecer</button><button id="fullscreen" type="button" aria-pressed="false">⛶ Pantalla completa</button></div>
 <div id="legend" class="legend" aria-label="Tipos de vínculos conceptuales"><span class="concept-legend">Relación conceptual</span><span class="objection-legend">Cuestiona o matiza</span><span class="prerequisite-legend">Exige contraste</span></div>
 </section><p id="graph-count" class="minor" aria-live="polite"></p></div>
 <aside class="panel inspector" id="inspector" aria-label="Información de la idea seleccionada"><button type="button" id="inspector-drawer-close" class="inspector-drawer-close" aria-label="Deseleccionar idea o relación" title="Cerrar ficha" hidden>×</button><span class="sectionlabel">Cuaderno de investigación</span><div class="overview"><div class="metric"><b id="stat-ideas">0</b><span>Ideas</span></div><div class="metric"><b id="stat-links">0</b><span>Enlaces totales</span></div><div class="metric"><b id="stat-evidence">0</b><span>Con referencias</span></div></div><div id="details" aria-live="polite"></div></aside></div>
 <p class="privacy"><strong>Privacidad:</strong> La Telaraña es una consulta pública de solo lectura. Las ideas, sus relaciones y el progreso de análisis conceptual se cargan desde archivos de IDEA LAB, independientemente de los datos de entidades. Las referencias a fuentes documentan argumentos y testimonios, no hechos corroborados. La nota de lectura inicial sigue pendiente de identificación bibliográfica.</p>
 </main>
+<script src="../graph-3d.js?v=20261208-ideas-shared"></script>
 <script src="../source-catalog-public.js"></script>
 <script src="./data.js?v=20261208-f01-302"></script>
 <script>
@@ -691,6 +694,8 @@ var byId=new Map(nodes.map(function(n){return[n.id,n]}));
 var $=id=>document.getElementById(id);
 var svg=$("network"),inspector=$("details"),panel=$("graph-panel"),aside=$("inspector"),theme=$("theme");
 var zoom=1,pan={x:0,y:0},bounds={w:1040,h:780},listMode=false,rankMode="ideas",expanded=false,edgeSelection=null;
+var graph3d=null,representation="orb",needsFit3d=true,lastSignature3d="";
+var representationLabels={orb:"Mapa conceptual 3D",cloud:"Nube conceptual 3D",galaxy:"Galaxia conceptual 3D",orbs:"Orbes separados 3D",web:"Telaraña conceptual 3D",brain:"Cerebro conceptual 3D","2d":"Mapa conceptual 2D"};
 var search=document.getElementById("search"),kind=document.getElementById("kind"),focus=document.getElementById("focus"),list=document.getElementById("gallery");
 var state={selected:null,search:"",kind:"all",source:"all",theme:"all",focus:false};
 var catalog=window.IDEA_TELARANA_PUBLIC_SOURCES||[],progress=data.sourceProgress||{},sourceFilter=document.getElementById("source-filter");
@@ -714,12 +719,75 @@ function selectedNeighbours(){var set=new Set([state.selected]);validEdges.forEa
 function select(id){if(id&&!byId.has(id))return;edgeSelection=null;state.selected=id;render();if(id&&!expanded&&window.matchMedia("(max-width:1070px)").matches)aside.scrollIntoView({behavior:"smooth",block:"nearest"})}
 function selectRelation(id){edgeSelection=id;state.selected=null;render()}
 function applyCamera(){var w=bounds.w/zoom,h=bounds.h/zoom;svg.setAttribute("viewBox",(pan.x-w/2)+" "+(pan.y-h/2)+" "+w+" "+h)}
-function resetCamera(){zoom=1;pan={x:0,y:0};applyCamera()}
+function resetCamera(){zoom=1;pan={x:0,y:0};applyCamera();needsFit3d=true}
+function is3d(){return representation!=="2d"&&!!graph3d}
+function fitCurrent(){if(is3d()){graph3d.fit();needsFit3d=false}else{resetCamera();applyCamera()}}
+// El motor comparte geometría, gestos y encuadre con entidades; no comparte
+// ni nodos, ni relaciones, ni criterios de verdad.
+function init3d(){
+ if(!window.IdeaLabGraph3D)return;
+ const palette=["#76d0ec","#e6b978","#b9a3ea","#ec8f89","#d4bbef","#8bdbbd","#bbd68c","#e6ad91"];
+ const counts=new Map();
+ nodes.forEach(n=>{const d=n.domain||"Sin clasificar";counts.set(d,(counts.get(d)||0)+1)});
+ const domains=[...counts.keys()].sort((a,b)=>counts.get(b)-counts.get(a)||a.localeCompare(b,"es"));
+ // El cerebro del motor común tiene ocho zonas temáticas. Agrupar el exceso
+ // en Otros ámbitos, sin perder el filtro individual del dominio original.
+ const primary=domains.length>8?domains.slice(0,7):domains;
+ const domainTopics=primary.map((d,i)=>["idea-domain-"+i,d,palette[i]]);
+ if(domains.length>8||!domainTopics.length)domainTopics.push(["idea-other","Otros ámbitos",palette[7]]);
+ const domainByLabel=new Map(domainTopics.map(t=>[t[1],t[0]]));
+ const topicById=new Map(domainTopics.map(t=>[t[0],t[1]]));
+ graph3d=window.IdeaLabGraph3D.create({
+  canvas:$("canvas3d"),tooltip:$("tooltip3d"),topics:domainTopics,
+  classifyTopic:n=>domainByLabel.get(n.domain||"Sin clasificar")||"idea-other",
+  nodePlural:"ideas",nodeSingular:"Idea",conceptualRelations:true,
+  getIcon:n=>({tesis:"T",mecanismo:"M",concepto:"C",objecion:"O",metodo:"P"}[n.kind]||"●"),
+  onSelect:hit=>{
+   if(hit.kind==="node")select(hit.id);
+   else if(hit.kind==="edge")selectRelation(hit.id);
+   else if(hit.kind==="theme"){
+    const label=topicById.get(hit.id);
+    // Otros ámbitos es una agrupación visual, no un dominio inventado.
+    if(!label||hit.id==="idea-other"){state.theme="all";theme.value="all"}
+    else{state.theme=state.theme===label?"all":label;theme.value=state.theme}
+    state.selected=null;edgeSelection=null;resetCamera();render();
+   }
+  }
+ });
+}
+function draw3d(candidates){
+ const shownIds=new Set(candidates.map(n=>n.id));
+ const links=validEdges.filter(e=>shownIds.has(e.from)&&shownIds.has(e.to));
+ const signature=candidates.map(n=>n.id).join("|")+"#"+links.map(e=>e.id).join("|");
+ if(signature!==lastSignature3d){
+  graph3d.setData(candidates.map(n=>({id:n.id,name:n.title,kind:n.kind,domain:n.domain,subtitle:n.domain||"",note:n.statement})),
+   links.map(e=>({id:e.id,a:e.from,b:e.to,type:edgeText[e.kind]||e.kind,conceptKind:e.kind})));
+  lastSignature3d=signature;needsFit3d=true;
+ }
+ graph3d.setSelection(edgeSelection?{kind:"edge",id:edgeSelection}:state.selected?{kind:"node",id:state.selected}:null);
+ graph3d.setEdgeMode(state.focus?"focus":"all");
+ $("graph-count").textContent=candidates.length+" ideas visibles · "+links.length+" relaciones conceptuales";
+ if(needsFit3d){graph3d.fit();needsFit3d=false}
+ graph3d.redraw();
+}
+function updateMotionButton(){
+ const b=$("motion3d"),on=!!graph3d?.isMotionEnabled();
+ b.disabled=!is3d();b.textContent=on?"⏸ Giro":"▶ Giro";b.setAttribute("aria-pressed",String(on));
+}
+function changeRepresentation(next){
+ if(!(next in representationLabels))return;
+ representation=next;
+ if(is3d()){graph3d.setLayout(next);needsFit3d=true}
+ else{resetCamera()}
+ setList(false);render();updateMotionButton();
+}
 function draw(){
- svg.replaceChildren();
- if(!nodes.length){svg.appendChild(svgEl("text",{x:0,y:0,"text-anchor":"middle",fill:"#bbcad5"})).textContent="No hay ideas registradas";return}
  var filtered=nodes.filter(available),neighbour=selectedNeighbours(),focusActive=state.focus&&state.selected;
  var candidates=focusActive?filtered.filter(function(n){return neighbour.has(n.id)}):filtered;
+ // El conjunto filtrado es idéntico en todas las representaciones.
+ if(is3d()&&!listMode){draw3d(candidates);return}
+ svg.replaceChildren();
+ if(!nodes.length){svg.appendChild(svgEl("text",{x:0,y:0,"text-anchor":"middle",fill:"#bbcad5"})).textContent="No hay ideas registradas";return}
  var shown=candidates.slice(0,60);if(state.selected&&!shown.some(function(n){return n.id===state.selected})){var selected=byId.get(state.selected);if(selected&&candidates.includes(selected))shown=[selected,...shown.slice(0,59)]}
  var columns=Math.min(4,Math.max(1,Math.ceil(Math.sqrt(shown.length)))),rows=Math.max(1,Math.ceil(shown.length/columns)),dx=240,dy=134;
  var width=columns*dx+80,height=rows*dy+150;bounds={w:width,h:height};applyCamera();
@@ -790,7 +858,7 @@ function drawSearch(){
  var container=$("search-results");container.replaceChildren();container.classList.toggle("hidden",!state.search.trim());if(!state.search.trim())return;
  var found=nodes.filter(available),head=dom("div","search-results-head","Ideas coincidentes · "+found.length),row=dom("div","search-results-list");container.appendChild(head);container.appendChild(row);
  if(!found.length)row.appendChild(dom("span","search-results-empty","Sin coincidencias"));
- found.slice(0,24).forEach(n=>{var b=dom("button","search-result"+(n.id===state.selected?" is-selected":""));b.type="button";b.appendChild(dom("span","search-result-badge",(n.title||"?").charAt(0)));var t=dom("span");t.appendChild(dom("strong","search-result-name",n.title));t.appendChild(dom("small","search-result-sub",(category[n.kind]||n.kind)+" · "+n.domain));b.appendChild(t);b.addEventListener("click",()=>{state.search="";search.value="";state.focus=true;select(n.id)});row.appendChild(b)});
+ found.slice(0,24).forEach(n=>{var b=dom("button","search-result"+(n.id===state.selected?" is-selected":""));b.type="button";b.appendChild(dom("span","search-result-badge",(n.title||"?").charAt(0)));var t=dom("span");t.appendChild(dom("strong","search-result-name",n.title));t.appendChild(dom("small","search-result-sub",(category[n.kind]||n.kind)+" · "+n.domain));b.appendChild(t);b.addEventListener("click",()=>{state.search="";search.value="";state.focus=true;select(n.id);if(is3d()&&!listMode)graph3d.focusNode(n.id)});row.appendChild(b)});
 }
 function coverage(id){var p=progress[id];if(!p||!p.totalUnits)return 0;var end=(p.batches||[]).reduce(function(x,b){return x+(b.end-b.start)},0);return Math.round(10000*end/p.totalUnits)/100}
 
@@ -824,7 +892,14 @@ function syncHeader(){
  $("header-photos").setAttribute("aria-pressed",String(listMode));$("header-map").classList.toggle("is-current",!r&&!s&&!listMode);if(!r&&!s&&!listMode)$("header-map").setAttribute("aria-current","page");else $("header-map").removeAttribute("aria-current");
 }
 function setList(on){
- listMode=!!on;panel.classList.toggle("entity-list-view",listMode);svg.classList.toggle("hidden",listMode);list.classList.toggle("hidden",!listMode);$("three-toolbar").classList.toggle("hidden",listMode);$("zoom").classList.toggle("hidden",listMode);$("legend").classList.toggle("hidden",listMode);$("mode").textContent=listMode?"Ver mapa conceptual":"Ver listado de ideas";$("mode").setAttribute("aria-pressed",String(listMode));$("view-title").textContent=listMode?"Listado de ideas":"Mapa conceptual 2D";syncHeader();if(listMode)drawList();
+ const wasList=listMode;
+ listMode=!!on;panel.classList.toggle("entity-list-view",listMode);
+ svg.classList.toggle("hidden",listMode||is3d());$("stage3d").classList.toggle("hidden",listMode||!is3d());
+ list.classList.toggle("hidden",!listMode);$("three-toolbar").classList.toggle("hidden",listMode);$("zoom").classList.toggle("hidden",listMode);$("legend").classList.toggle("hidden",listMode);
+ $("mode").textContent=listMode?"Ver mapa conceptual":"Ver listado de ideas";$("mode").setAttribute("aria-pressed",String(listMode));
+ $("view-title").textContent=listMode?"Listado de ideas":representationLabels[is3d()?representation:"2d"];
+ $("dimension-toggle").value=is3d()?representation:"2d";
+ syncHeader();updateMotionButton();if(listMode)drawList();else if(wasList){needsFit3d=true;draw()}
 }
 function drawRankings(){
  var limit=Number($("rank-limit").value)||10,refOnly=$("rank-scope").value==="all",allEdges=validEdges.filter(e=>!refOnly||(e.evidence||[]).length),rows=[];
@@ -838,10 +913,10 @@ function setHeaderMenu(open){$("site-nav").classList.toggle("is-open",open);$("h
 function syncFullscreen(){
  var on=document.fullscreenElement===panel||panel.classList.contains("is-fullscreen");expanded=on;document.body.classList.toggle("graph-expanded",on);
  if(on&&aside.parentElement!==panel)panel.appendChild(aside);else if(!on&&aside.parentElement===panel)document.querySelector(".workspace").appendChild(aside);
- panel.classList.toggle("drawer-open",on&&!!(state.selected||edgeSelection));$("fullscreen").textContent=on?"⛶ Salir de pantalla completa":"⛶ Pantalla completa";$("fullscreen").setAttribute("aria-pressed",String(on));
+ panel.classList.toggle("drawer-open",on&&!!(state.selected||edgeSelection));$("fullscreen").textContent=on?"⛶ Salir de pantalla completa":"⛶ Pantalla completa";$("fullscreen").setAttribute("aria-pressed",String(on));if(is3d()){needsFit3d=true;draw()}
 }
 async function toggleFullscreen(){if(expanded){if(document.fullscreenElement===panel&&document.exitFullscreen)await document.exitFullscreen();panel.classList.remove("is-fullscreen");syncFullscreen()}else{if(panel.requestFullscreen){try{await panel.requestFullscreen()}catch(e){panel.classList.add("is-fullscreen")}}else panel.classList.add("is-fullscreen");syncFullscreen()}}
-function zoomBy(f){zoom=Math.max(.35,Math.min(5,zoom*f));applyCamera()}
+function zoomBy(f){if(is3d()){graph3d.zoom(f);return}zoom=Math.max(.35,Math.min(5,zoom*f));applyCamera()}
 var drag=null;
 svg.addEventListener("pointerdown",e=>{if(e.target.closest?.(".node,.edge-hit"))return;drag={x:e.clientX,y:e.clientY,px:pan.x,py:pan.y};svg.setPointerCapture?.(e.pointerId);svg.classList.add("is-panning")});
 svg.addEventListener("pointermove",e=>{if(!drag)return;var rect=svg.getBoundingClientRect(),scale=Math.max(bounds.w/zoom/Math.max(1,rect.width),bounds.h/zoom/Math.max(1,rect.height));pan={x:drag.px-(e.clientX-drag.x)*scale,y:drag.py-(e.clientY-drag.y)*scale};applyCamera()});
@@ -868,8 +943,12 @@ $("header-menu-toggle").addEventListener("click",()=>setHeaderMenu($("header-men
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){setHeaderMenu(false);if(panel.classList.contains("is-fullscreen"))toggleFullscreen();else if(state.selected||edgeSelection)select(null)}});
 $("rank-entities-tab").addEventListener("click",()=>{rankMode="ideas";drawRankings()});$("rank-relations-tab").addEventListener("click",()=>{rankMode="relations";drawRankings()});
 ["rank-limit","rank-scope"].forEach(id=>$(id).addEventListener("change",drawRankings));
-$("zoom-in").addEventListener("click",()=>zoomBy(1.2));$("zoom-out").addEventListener("click",()=>zoomBy(1/1.2));$("zoom-reset").addEventListener("click",resetCamera);
+$("zoom-in").addEventListener("click",()=>zoomBy(1.2));$("zoom-out").addEventListener("click",()=>zoomBy(1/1.2));$("zoom-reset").addEventListener("click",fitCurrent);
+$("layout-graph").addEventListener("click",()=>{if(is3d())graph3d.organize();else{resetCamera();draw()}});
+$("dimension-toggle").addEventListener("change",()=>changeRepresentation($("dimension-toggle").value));
+$("motion3d").addEventListener("click",()=>{if(graph3d&&is3d()){graph3d.setMotion(!graph3d.isMotionEnabled());updateMotionButton()}});
 $("fullscreen").addEventListener("click",toggleFullscreen);document.addEventListener("fullscreenchange",syncFullscreen);$("inspector-drawer-close").addEventListener("click",()=>select(null));
-drawSources();drawRankings();render();syncHeader();
+init3d();if(!graph3d){representation="2d";Array.from($("dimension-toggle").options).forEach(o=>{if(o.value!=="2d")o.disabled=true})}
+setList(false);drawSources();drawRankings();render();syncHeader();
 })();
 </script></body></html>

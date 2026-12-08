@@ -28,7 +28,13 @@ function classifyTopic(n){
  const text=(String(n.name||"")+" "+String(n.subtitle||"")).toLowerCase();
  return /mossad|inteligenc|espionaj|secreto/.test(text)?"inteligencia":/israel|iran|palestin|hamás|hamas|egipt/.test(text)?"oriente":/españ|congreso|gobierno español/.test(text)?"espana":/nazi|guerra mundial/.test(text)?"historia":/tecnol|software|digital/.test(text)?"tecnologia":/banc|financ|invers/.test(text)?"finanzas":"global";
 }
+const defaultTopics=topics;
 function make(options){
+ // El motor es compartido: cada grafo aporta su propia clasificación y semántica.
+ // Las opciones ausentes conservan exactamente el comportamiento de entidades.
+ const topics=Array.isArray(options.topics)&&options.topics.length?options.topics:defaultTopics;
+ const nodePlural=options.nodePlural||"entidades",nodeSingular=options.nodeSingular||"Entidad";
+ const conceptualRelations=options.conceptualRelations===true;
  const canvas=options.canvas,ctx=canvas.getContext("2d"),hint=options.tooltip;
  let nodes=[],edges=[],pos=new Map(),selection=null,hover=null,mode="focus",theme="todos",search="",yaw=-.45,pitch=.24,basePitch=.24,zoom=1,panX=0,panY=0,w=1000,h=700,dpr=1,drag=null,down=new Map(),hits=[],edgeHits=[],bandHits=[],cached=new Map(),queued=false,hoverEdge=null;
  let motionEnabled=!(typeof window.matchMedia==="function"&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -37,7 +43,9 @@ function make(options){
  const layouts=[{id:"orb",label:"Orbe 3D"},{id:"cloud",label:"Nube 3D"},{id:"galaxy",label:"Galaxia 3D"},{id:"orbs",label:"Orbes separados"},{id:"web",label:"Telaraña 3D"},{id:"brain",label:"Cerebro 3D"}];
  let extent=1080;
  const index=new Map(),PI=Math.PI;
- const group=classifyTopic;
+ const group=typeof options.classifyTopic==="function"?n=>{
+  const id=options.classifyTopic(n);return topics.some(t=>t[0]===id)?id:topics[topics.length-1][0];
+ }:classifyTopic;
  // Orbe 3D: sectores temáticos dinámicos con centros repartidos por una esfera mediante
  // una espiral de Fibonacci; las posiciones son deterministas e idempotentes.
  const ORB_RADIUS=1080,GOLDEN_ANGLE=PI*(3-Math.sqrt(5));
@@ -122,7 +130,7 @@ function make(options){
     if(!subset.length)continue;
     const i=topics.findIndex(t=>t[0]===name),theta=-PI/2+i*2*PI/topics.length;
     const radius=clip(110+7.5*Math.sqrt(subset.length),145,355)+clip((Math.sqrt(subset.length)-10)*6,0,180);
-    const zone=brainZones[i];
+    const zone=brainZones[i%brainZones.length];
     const centre=representation==="orbs"?orbCentres.get(name):representation==="brain"?{x:zone[0],y:zone[1],z:zone[2]}:{x:690*Math.cos(theta),y:690*Math.sin(theta),z:0};
     caps.set(name,{centre,count:subset.length,radius});
     subset.forEach((node,j)=>{
@@ -491,7 +499,7 @@ function make(options){
    ctx.strokeStyle=color(t.tint,t.active?.9:.65);ctx.lineWidth=t.active?1.7:1;ctx.stroke();
    ctx.textAlign="left";ctx.textBaseline="top";
    ctx.fillStyle=t.tint;ctx.font="700 12px system-ui";ctx.fillText(t.label,px+9,py+6,bw-18);
-   ctx.fillStyle="#a9bbca";ctx.font="600 10px system-ui";ctx.fillText(t.members.length+" entidades",px+9,py+23);
+   ctx.fillStyle="#a9bbca";ctx.font="600 10px system-ui";ctx.fillText(t.members.length+" "+nodePlural,px+9,py+23);
    ctx.restore();bandHits.push({id:t.id,x:px,y:py,w:bw,h:bh});
   }
  }
@@ -513,6 +521,7 @@ function make(options){
   const seeds=new Set(matched.map(n=>n.id)),displayed=new Set(seeds);
   if(queryKey)edges.forEach(e=>{if(seeds.has(e.a)||seeds.has(e.b)){displayed.add(e.a);displayed.add(e.b)}});
   const visible=queryKey?nodes.filter(n=>displayed.has(n.id)):nodes.slice();
+  if(conceptualRelations&&!visible.length){hits=[];edgeHits=[];bandHits=[];ctx.fillStyle="#a1adbe";ctx.font="600 15px system-ui";ctx.textAlign="center";ctx.fillText("Sin ideas con estos filtros",w/2,h/2);return}
   drawBackdrop(visible);
   const pr=new Map(visible.map(n=>[n.id,proj(pos.get(n.id)||{x:0,y:0,z:0})]));
   separateProjection(pr,visible);
@@ -528,7 +537,7 @@ function make(options){
    alpha*=depthFade;if(selected||hot)alpha=1;
    // Conservar el aspecto anterior del grafo; solo la arista seleccionada usa el color de evidencia.
    const evidenceInk=e.confidence==="documentado"?"#f2c48b":e.confidence==="indicio"?"#f59a48":"#bd96f4";
-   const ink=selected?evidenceInk:hot?"#ffd48f":linked?"#f2c48b":same?topics.find(t=>t[0]===theme)[2]:e.confidence==="hipotesis"?"#e6a37f":"#9ac3dc";
+   const ink=conceptualRelations?(selected||hot||linked?"#e3aa69":"#b5c0cf"):(selected?evidenceInk:hot?"#ffd48f":linked?"#f2c48b":same?topics.find(t=>t[0]===theme)[2]:e.confidence==="hipotesis"?"#e6a37f":"#9ac3dc");
    // Arco suave cercano a la superficie de la esfera: apariencia neuronal.
    const p1=pos.get(e.a),p2=pos.get(e.b),joint=unit({
     x:p1.x+p2.x,y:p1.y+p2.y,z:p1.z+p2.z});
@@ -547,7 +556,8 @@ function make(options){
    ctx.lineWidth=selected?3.8:hot?3:linked?2.6:same?2:1.3;
    ctx.strokeStyle=color(ink,alpha);ctx.shadowColor=ink;
    ctx.shadowBlur=selected||hot||linked?9:0;
-   if(selected&&e.confidence==="indicio")ctx.setLineDash([2,5]);
+   if(conceptualRelations){ctx.setLineDash(e.conceptKind==="cuestiona"||e.conceptKind==="matiza"?[6,6]:e.conceptKind==="requiere_prueba"||e.conceptKind==="permite_contrastar"?[3,5]:[]);}
+    else if(selected&&e.confidence==="indicio")ctx.setLineDash([2,5]);
    else if(selected&&e.confidence!=="documentado")ctx.setLineDash([8,7]);
    else if(e.confidence==="hipotesis")ctx.setLineDash([3,7]);
    ctx.stroke();ctx.shadowBlur=0;ctx.setLineDash([]);
@@ -603,7 +613,7 @@ function make(options){
   // En móvil la barra de controles ocupa una segunda fila; reservarle espacio.
   const headerY=w<=600?90:75;
   ctx.textAlign="left";ctx.textBaseline="alphabetic";ctx.fillStyle="#d2e1ee";ctx.font="600 12px system-ui";
-  ctx.fillText(title+" · "+(theme==="todos"?nodes.length:nodes.filter(n=>group(n)===theme).length)+" entidades",16,headerY);
+  ctx.fillText(title+" · "+(theme==="todos"?nodes.length:nodes.filter(n=>group(n)===theme).length)+" "+nodePlural,16,headerY);
   ctx.fillStyle="#93aabf";ctx.font="11px system-ui";ctx.fillText("Arrastra para rotar · dos dedos para mover · zoom con pellizco o + / −",16,headerY+18);
  }
  function fitView(){
@@ -693,9 +703,9 @@ function make(options){
    if(id!==hover||lineId!==hoverEdge){hover=id;hoverEdge=lineId;if(found)markInteraction();redraw()}
    hint.hidden=!found;
    if(found){
-    if(id){const n=index.get(id),topic=topics.find(t=>t[0]===group(n));hint.textContent=(n?.name||"Entidad")+" · "+(topic?.[1]||"Sin clasificar")}
+    if(id){const n=index.get(id),topic=topics.find(t=>t[0]===group(n));hint.textContent=(n?.name||nodeSingular)+" · "+(topic?.[1]||"Sin clasificar")}
     else if(found.kind==="theme"){hint.textContent="Explorar tema: "+(topics.find(t=>t[0]===found.id)?.[1]||found.id)}
-    else{const e=edges.find(e=>e.id===lineId);hint.textContent=e?(index.get(e.a)?.name||"Entidad")+" ↔ "+(index.get(e.b)?.name||"Entidad")+" · "+e.type:"Relación"}
+    else{const e=edges.find(e=>e.id===lineId);hint.textContent=e?(index.get(e.a)?.name||nodeSingular)+(conceptualRelations?" → ":" ↔ ")+(index.get(e.b)?.name||nodeSingular)+" · "+e.type:"Relación"}
     hint.style.left=clip(p.x+15,0,w-260)+"px";hint.style.top=clip(p.y-15,0,h-65)+"px";
    }
    canvas.style.cursor=found?"pointer":"grab";
