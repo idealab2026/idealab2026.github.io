@@ -19,14 +19,8 @@ function buildNeighborhood(nodes,edges,centerId,includeMentions,isSourceMention)
  });
  return {center:center,neighbors:neighbors,totalEdges:totalEdges,excludedMentions:excludedMentions};
 }
-/* Filtrado local por clase de entidad. El centro del esquema se mantiene visible
-   y las instituciones/organizaciones se agrupan bajo una sola categoría. */
-function entityType(node){
- var kind=String(node&&node.kind||"Otro").trim();
- if(!kind)return "Otro";
- if(/^(instituci[oó]n|organizaci[oó]n|organismo|agencia)(?:$|\s)/i.test(kind))return "Institución / organización";
- return kind;
-}
+/* Clasificación compartida con el mapa principal; el centro sigue visible. */
+function entityType(node){return global.IdeaLabSourceFilters.entityType(node)}
 function filterNeighborhoodByTypes(neighborhood,excludedTypes){
  if(!neighborhood.center||!excludedTypes||!excludedTypes.size)return neighborhood;
  var neighbors=neighborhood.neighbors.filter(function(item){return !excludedTypes.has(entityType(item.node))});

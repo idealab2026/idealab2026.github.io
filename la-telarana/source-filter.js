@@ -228,15 +228,26 @@ function mount(opts){
  return {keys:keys,isFiltering:function(){return selected!==null},refresh:renderList,close:function(){open(false)}};
 }
 /* Filtro de tipos del MAPA PRINCIPAL (3D, 2D y listado). No sustituye el filtro del esquema local. */
+var ENTITY_TYPES=Object.freeze(["Persona","Institución / organización","Empresa","País","Lugar","Fuente","Acontecimiento","Proceso / actuación","Norma / acuerdo","Declaración","Hipótesis / alegación","Tema","Colectivo","Objeto / tecnología","Otro"]);
 function entityType(node){
- var raw=String(node&&node.kind||"Otro").trim()||"Otro",kind=norm(raw);
- if(/^(institucion|instituciones|organizacion|organizaciones|organismos?|agencias?|institutos?)$/.test(kind))return "Institución / organización";
- // El campo "kind" original distingue varias clases de MATERIAL FUENTE:
- // p. ej. F07 The Wild Project #312 tiene kind="Publicación" y F30 kind="Fuente".
- // Para el filtro, todos los registros documentales/audiovisuales son "Fuente".
- // NO cambiar node.kind: se conserva el subtipo original en las fichas.
- if(/^(fuente(?: .+)?|publicacion(?: .+)?|documento(?: .+)?|estudio(?: .+)?|texto(?: .+)?|obra(?: .+)?|libro(?: .+)?|articulo(?: .+)?|informe(?: .+)?|episodio(?: .+)?|entrevista(?: .+)?|podcast(?: .+)?|programa de (?:radio|television)|grabacion(?: .+)?|video(?: .+)?|reportaje(?: .+)?)$/.test(kind))return "Fuente";
- return raw;
+ var kind=norm(node&&node.kind);
+ // Tipos documentales conservan el subtipo original en node.kind.
+ if(/^(persona(?:s)?|personaje|magistrado|operador tecnico presunto)(?: |$)/.test(kind))return "Persona";
+ if(/^(empresa(?:s)?|sociedad mercantil|corporacion|multinacional|banco|compania|entidad empresarial)(?: |$)/.test(kind))return "Empresa";
+ if(/^(institucion(?:es)?|organizacion(?:es)?|organismos?|agencias?|institutos?|entidad religiosa|entidad financiera|tribunal|dicasterio|organo|comision|comite|unidad militar|unidad denominacion atribuida|medios de comunicacion|medio de comunicacion|partido politico|servicio de inteligencia|universidad|fundacion|asociacion|sindicato)(?: |$)/.test(kind))return "Institución / organización";
+ if(/^(pais(?:es)?|estado(?:s)?|nacion|imperio|reino|estado nacion)(?: |$)/.test(kind))return "País";
+ if(/^(lugar(?:es)?|territorio|region|ciudad|localidad|provincia|continente|zona geografica|ubicacion|yacimiento|sitio arqueologico|instalacion|edificio|monumento|estructura geografica|accidente geografico|rio|mar|montana|isla)(?: |$)/.test(kind))return "Lugar";
+ if(/^(fuente|publicacion|documento|documentacion|estudio|texto|obra|libro|articulo|informe|episodio|entrevista|podcast|programa de (?:radio|television)|grabacion|video|reportaje|archivo|correspondencia|comunicado|memoria de la fiscalia|noticia|reproduccion de resolucion judicial|registro|carta|manuscrito|inscripcion)(?: |$)/.test(kind))return "Fuente";
+ if(/^(hipotesis|alegacion|acusacion|sospecha|conjetura|teoria no corroborada|aviso de inteligencia alegado)(?: |$)/.test(kind))return "Hipótesis / alegación";
+ if(/^(declaracion|afirmacion|testimonio|relato|comunicacion|advertencia|recomendacion|conclusion institucional|informacion empresarial)(?: |$)/.test(kind))return "Declaración";
+ if(/^(norma|normativa|ley|decreto|reglamento|marco juridico|tratado|acuerdos?|contrato|resolucion|sentencia|convenio|constitucion|politica publica|protocolo|directiva|regulacion|acto administrativo)(?: |$)/.test(kind))return "Norma / acuerdo";
+ if(/^(acontecimiento|evento|hecho|periodo|epoca|etapa|conflicto|guerra|batalla|revolucion|crisis|eleccion|resultado electoral|reunion|cumbre|atentado|hallazgo arqueologico|descubrimiento|suceso|hito)(?: |$)/.test(kind))return "Acontecimiento";
+ if(/^(procedimiento|proceso|actuacion|actualizacion procesal|investigacion|operacion|proyecto|trama|expediente|efecto procesal|causa|analisis|evaluacion|contraste|secuencia|fallo|hallazgo de auditoria|hallazgo institucional|alcance de investigacion|trayectoria|movimiento investigado)(?: |$)/.test(kind))return "Proceso / actuación";
+ if(/^(colectivo|grupo|comunidad|civilizacion|pueblo|etnia|dinastia|familia|red|movimiento|tribu|poblacion)(?: |$)/.test(kind))return "Colectivo";
+ if(/^(objeto|tecnologia|tecnica|metodo|herramienta|instrumento|producto|activo|fideicomiso|fondo|vehiculo financiero|evidencia forense|pieza|farmaco|animal|artefacto|reliquia|recurso|material|sistema tecnico|arma|especie|infraestructura)(?: |$)/.test(kind))return "Objeto / tecnología";
+ if(/^(tema|concepto|termino|problema|contexto|corriente|religion|tradicion|rito|mito|ideologia|doctrina|indicador|comparacion|fenomeno|teoria|modelo|disciplina|principio|practica|estrategia|sistema|cuestion)(?: |$)/.test(kind))return "Tema";
+ // Cerrado incluso cuando una fuente futura introduce un subtipo desconocido.
+ return "Otro";
 }
 function filterByTypes(nodes,edges,selected){
  if(selected===null||selected===undefined)return {nodes:nodes||[],edges:edges||[]};
@@ -251,7 +262,7 @@ function mountTypes(opts){
  function entries(){
   var counts=new Map();
   (data().nodes||[]).forEach(function(node){var type=entityType(node);counts.set(type,(counts.get(type)||0)+1)});
-  var leading=["Persona","Institución / organización","Fuente","Lugar","País","Acontecimiento"];
+  var leading=ENTITY_TYPES;
   return Array.from(counts,function(pair){return {name:pair[0],count:pair[1]}}).sort(function(a,b){
    var x=leading.indexOf(a.name),y=leading.indexOf(b.name);
    return x>=0||y>=0?(x<0?1:y<0?-1:x-y):a.name.localeCompare(b.name,"es")
@@ -280,9 +291,9 @@ function mountTypes(opts){
    var total=document.createElement("small");total.textContent=choice.count+" entidad"+(choice.count===1?"":"es");
    caption.appendChild(name);caption.appendChild(total);label.appendChild(check);label.appendChild(caption);
    check.addEventListener("change",function(){
-    if(selected===null)selected=new Set(choices.map(function(item){return item.name}));
+    if(selected===null)selected=new Set(ENTITY_TYPES);
     if(this.checked)selected.add(choice.name);else selected.delete(choice.name);
-    if(choices.every(function(item){return selected.has(item.name)}))selected=null;
+    if(ENTITY_TYPES.every(function(type){return selected.has(type)}))selected=null;
     opts.onChange();renderList()
    });
    list.appendChild(label);
@@ -320,5 +331,5 @@ function filterBySelection(nodes,edges,selection){
  return{nodes,edges};
 }
 
-global.IdeaLabSourceFilters={scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
+global.IdeaLabSourceFilters={scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
 })(window);

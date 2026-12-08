@@ -10,3 +10,7 @@
 - Antes de publicar: sincronizar grafo, cronología y progreso, ejecutar validaciones, comprobar despliegue. Si Drive no se puede leer, declarar bloqueo y mantener porcentaje.
 
 Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizaciones. La validación CI verifica consistencia y exige el registro de procedencia; no puede comprobar por sí sola que una lectura humana o de agente haya ocurrido ni acceder al Drive privado.
+
+## Taxonomía de entidades (08-12-2026)
+- Los tipos generales del grafo y del esquema local son una taxonomía cerrada de 15 categorías como máximo, definida en `source-filter.js` (`entityTypes` y `entityType`). No generar nuevos tipos generales por fuente.
+- Conservar `node.kind` como subtipo documental original; no modificar identificadores, relaciones, evidencia, ni procedencia para agrupar entidades. Los subtipos nuevos se asignan a una categoría existente; los no reconocidos quedan en `Otro` hasta su revisión. La categoría no determina el nivel de evidencia ni implica que una hipótesis o alegación sea un hecho.

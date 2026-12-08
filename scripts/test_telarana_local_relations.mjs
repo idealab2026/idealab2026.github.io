@@ -19,6 +19,7 @@ class FakeElement{
  dispatch(name,arg={}){assert(this.listeners[name],"No listener "+name);this.listeners[name].call(this,arg)}
 }
 const document={createElementNS:(ns,tag)=>{assert.equal(ns,"http://www.w3.org/2000/svg");return new FakeElement(tag)},createElement:tag=>new FakeElement(tag)};
+vm.runInNewContext(fs.readFileSync("la-telarana/source-filter.js","utf8"),{window,document,Map,Set,Array,String,Math},{timeout:10000});
 vm.runInNewContext(script,{window,document,Map,Set,Array,String,Math}, {timeout:10000});
 const service=window.IdeaLabLocalRelations;
 assert(service?.buildNeighborhood&&service?.create&&service.PAGE_SIZE===12);
@@ -245,6 +246,7 @@ typePanel.update(typeNodes,typeEdges,{kind:"node",id:"type-root"});
 assert.equal(typeOptions.typeOptions.children.length,4,"Agrupar Organización e Institución sin perder personas ni fuentes");
 assert.equal(service.entityType({kind:"Organización"}),"Institución / organización");
 assert.equal(service.entityType({kind:"Institución"}),"Institución / organización");
+for(const kind of ["Procedimiento civil","Proceso geológico","Documento oficial","Persona anonimizada","Tipo nuevo","Hipótesis histórica","Institución militar"])assert.equal(service.entityType({kind}),window.IdeaLabSourceFilters.entityType({kind}),"La clasificación local y global debe ser idéntica");
 assert(typeOptions.typeSummary.textContent.includes("todos"));
 assert.equal(visibleTypeCards().length,5,"Centro más vecinos sustantivos; menciones inicialmente ocultas");
 typeOptions.typeNone.dispatch("click");

@@ -143,6 +143,106 @@ assert(source07.nodes.some(n=>n.id==="twp312-episode"&&n.kind==="Publicación"),
  "No mutar el tipo original de la fuente");
 assert.equal(mod.entityType({kind:"Fuente"}),"Fuente");
 assert.equal(mod.entityType({kind:"País"}),"País");
+// Taxonomía cerrada y estable: la incorporación de subtipos no amplía el selector.
+const expectedGroups={
+ "Persona": [
+  "Persona anonimizada",
+  "Magistrado",
+  "Personaje"
+ ],
+ "Institución / organización": [
+  "Institución judicial",
+  "Organización criminal",
+  "Órgano parlamentario",
+  "Tribunal",
+  "Unidad militar"
+ ],
+ "Empresa": [
+  "Empresa"
+ ],
+ "País": [
+  "Estado",
+  "País"
+ ],
+ "Lugar": [
+  "Lugar",
+  "Territorio",
+  "Instalación"
+ ],
+ "Fuente": [
+  "Documento financiero oficial",
+  "Publicación",
+  "Episodio",
+  "Estudio",
+  "Obra",
+  "Archivo audiovisual",
+  "Informe de fiscalización"
+ ],
+ "Acontecimiento": [
+  "Evento",
+  "Período",
+  "Resultado electoral oficial"
+ ],
+ "Proceso / actuación": [
+  "Procedimiento",
+  "Procedimiento civil",
+  "Procedimiento judicial",
+  "Proceso geológico",
+  "Proceso histórico",
+  "Actuación procesal referida",
+  "Operación financiera",
+  "Investigación periodística"
+ ],
+ "Norma / acuerdo": [
+  "Norma",
+  "Marco jurídico",
+  "Resolución judicial referida por prensa",
+  "Política pública"
+ ],
+ "Declaración": [
+  "Declaración judicial referida por prensa",
+  "Afirmación de entrevista",
+  "Testimonio periodístico"
+ ],
+ "Hipótesis / alegación": [
+  "Hipótesis histórica",
+  "Alegación no verificada"
+ ],
+ "Tema": [
+  "Problema institucional",
+  "Concepto religioso",
+  "Religión"
+ ],
+ "Colectivo": [
+  "Grupo social",
+  "Civilización",
+  "Colectivo profesional militar"
+ ],
+ "Objeto / tecnología": [
+  "Objeto",
+  "Técnica de intrusión",
+  "Método",
+  "Producto",
+  "Animal"
+ ],
+ "Otro": [
+  "Tipo futuro no previsto",
+  ""
+ ]
+};
+assert.equal(mod.entityTypes.length,15);
+assert.equal(new Set(mod.entityTypes).size,15);
+for(const [category,kinds] of Object.entries(expectedGroups)){
+ for(const kind of kinds)assert.equal(mod.entityType({kind}),category,kind);
+}
+const allRawKinds=new Set();
+for(const file of fs.readdirSync("la-telarana").filter(name=>name.endsWith(".js"))){
+ const code=fs.readFileSync("la-telarana/"+file,"utf8");
+ for(const match of code.matchAll(/(?:["']?kind["']?)\s*:\s*["']([^"'\n]+)["']/g))allRawKinds.add(match[1]);
+}
+const allCategories=new Set([...allRawKinds].map(kind=>mod.entityType({kind})));
+assert(allCategories.size<=15,"El catálogo completo no puede crear más de 15 tipos");
+assert([...allCategories].every(category=>mod.entityTypes.includes(category)));
 const allTypes=mod.filterByTypes(typeNodes,typeEdges,null);
 assert.equal(allTypes.nodes.length,6);assert.equal(allTypes.edges.length,5);
 const onlyPerson=mod.filterByTypes(typeNodes,typeEdges,new Set(["Persona"]));
