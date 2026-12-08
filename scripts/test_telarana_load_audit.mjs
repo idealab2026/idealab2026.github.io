@@ -140,6 +140,14 @@ const summary=audit.reduce((n,r)=>n+r.added,0);
 assert.equal(summary,ctx.data.nodes.length,"Las altas de cada etapa no cuadran con el total");
 const ids=new Set(ctx.data.nodes.map(n=>n.id));
 assert.equal(ids.size,ctx.data.nodes.length,"Identificadores de entidad duplicados");
+const dorado=ctx.data.nodes.find(n=>n.name==="Marcial Dorado");
+assert(dorado&&dorado.verifiedBiography?.text.includes("23486/12"),"Falta biografía judicial independiente de Dorado");
+assert.equal(ctx.data.nodes.filter(n=>n.name==="Marcial Dorado").length,1,"Dorado no debe duplicarse");
+const doradoContext=ctx.window.IDEA_TELARANA_DORADO_CONTEXT;
+assert(doradoContext&&doradoContext.metadata.sourceOrder===null,"Contraste independiente de F80");
+assert(doradoContext.edges.every(e=>e.source.startsWith("https://")&&e.episodeId===doradoContext.metadata.id));
+assert(ctx.data.edges.filter(e=>e.a===dorado.id||e.b===dorado.id).length>=12,"Faltan relaciones documentales de Dorado");
+assert(audit.some(r=>r.label==="Marcial Dorado · contexto documental independiente"&&r.available),"Falta carga de la investigación de Dorado");
 assert(ctx.data.edges.every(e=>ids.has(e.a)&&ids.has(e.b)),"Existen relaciones huérfanas");
 console.log("AUDITORÍA DE ENTIDADES");
 for(const r of audit){

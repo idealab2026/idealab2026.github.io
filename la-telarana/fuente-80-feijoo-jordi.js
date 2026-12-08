@@ -1023,7 +1023,7 @@ window.IDEA_TELARANA_F80_REVIEW = {
       "id": "f80-marcial-dorado",
       "name": "Marcial Dorado",
       "kind": "Persona",
-      "subtitle": "Participante o persona citada en F80",
+      "subtitle": "Antiguo contrabandista gallego condenado por narcotráfico, cohecho y blanqueo",
       "note": "La mención en el diálogo documenta contexto y no demuestra acuerdos, complicidad o causalidad.",
       "source": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=3436s",
       "podcastNotes": [
@@ -1078,7 +1078,12 @@ window.IDEA_TELARANA_F80_REVIEW = {
       ],
       "topic3d": "espana",
       "x": 23710,
-      "y": 1415
+      "y": 1415,
+      "verifiedBiography": {
+        "text": "Marcial Dorado Baúlde, nacido en Pontevedra en 1950, fue empresario vinculado al contrabando de tabaco en Galicia. El expediente oficial Dorado Baúlde c. España (demanda 23486/12) acredita su detención el 6 de noviembre de 2003, la condena de la Audiencia Nacional a diez años de prisión por tráfico de drogas el 16 de noviembre de 2009, la desestimación de su recurso por el Tribunal Supremo el 12 de abril de 2011 y la inadmisión de su amparo por el Tribunal Constitucional el 28 de septiembre de 2011. El TEDH declaró inadmisible su demanda el 1 de septiembre de 2015. Su historial incluye asimismo condenas por cohecho y blanqueo, desarrolladas por separado en las relaciones documentales de esta ficha. El trato social con Alberto Núñez Feijóo durante los años noventa, reconocido públicamente, no acredita participación de este último en delitos de Dorado.",
+        "source": "https://www.mjusticia.gob.es/va/AreaInternacional/TribunalEuropeo/Documents/1292427611175-Decisi%C3%B3n_DORADO_BAULDE_c._ESPA%C3%91A_0.pdf",
+        "sourceTitle": "TEDH · Dorado Baúlde c. España, demanda 23486/12 (01/09/2015)"
+      }
     },
     {
       "id": "f80-mariano-rajoy",

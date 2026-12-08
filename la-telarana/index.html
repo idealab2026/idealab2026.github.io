@@ -754,7 +754,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-77-frattini-sabat.js?v=20261207-f77-2"></script>
 <script src="./fuente-78-gisbert-gallego.js?v=20261208-f78-f79"></script>
 <script src="./fuente-79-vaquero-chapu.js?v=20261208-f78-f79"></script>
-<script src="./fuente-80-feijoo-jordi.js?v=20261208-f80-dorado1"></script>
+<script src="./fuente-80-feijoo-jordi.js?v=20261208-dorado-biografia2"></script>
+<script src="./marcial-dorado-contexto-20261208.js?v=20261208-1"></script>
 <script src="./fuente-81-sanchez-jordi.js?v=20261208-electoral-f81"></script>
 <script src="./fuente-82-colau-jordi.js?v=20261208-electoral-f82"></script>
 <script src="./source-catalog-public.js?v=20261208-f78-f79"></script>
@@ -1150,6 +1151,7 @@ function load(){
   var doc=window[m.key];
   auditLoadStep(m.label,function(){mergeNewEpisode(doc)},Boolean(doc),typeof sourceTracker!=="undefined"&&sourceTracker?sourceTracker.sourceForModule(m):null,doc);
  });
+ auditLoadStep("Marcial Dorado · contexto documental independiente",function(){mergeNewEpisode(window.IDEA_TELARANA_DORADO_CONTEXT)},Boolean(window.IDEA_TELARANA_DORADO_CONTEXT),"extra:dorado-contexto",window.IDEA_TELARANA_DORADO_CONTEXT);
  seedError=!data.nodes.length;
  showLoadAudit();
 }

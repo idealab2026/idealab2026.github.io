@@ -417,6 +417,7 @@ jobs:
           cp la-telarana/fuente-78-gisbert-gallego.js dist/la-telarana/fuente-78-gisbert-gallego.js
           cp la-telarana/fuente-79-vaquero-chapu.js dist/la-telarana/fuente-79-vaquero-chapu.js
           cp la-telarana/fuente-80-feijoo-jordi.js dist/la-telarana/fuente-80-feijoo-jordi.js
+          cp la-telarana/marcial-dorado-contexto-20261208.js dist/la-telarana/marcial-dorado-contexto-20261208.js
           cp la-telarana/fuente-81-sanchez-jordi.js dist/la-telarana/fuente-81-sanchez-jordi.js
           cp la-telarana/fuente-82-colau-jordi.js dist/la-telarana/fuente-82-colau-jordi.js
           cp la-telarana/photo-catalog.js dist/la-telarana/photo-catalog.js
@@ -503,6 +504,7 @@ jobs:
           node --check dist/la-telarana/fuente-78-gisbert-gallego.js
           node --check dist/la-telarana/fuente-79-vaquero-chapu.js
           node --check dist/la-telarana/fuente-80-feijoo-jordi.js
+          node --check dist/la-telarana/marcial-dorado-contexto-20261208.js
           node --check dist/la-telarana/fuente-81-sanchez-jordi.js
           node --check dist/la-telarana/fuente-82-colau-jordi.js
           test -s dist/la-telarana/investigacion-frattini-contexto.js
