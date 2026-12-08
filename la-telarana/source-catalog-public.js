@@ -1,4 +1,4 @@
-/* Catálogo público F01–F77: enlaces, participantes y cobertura textual auditada cuando existe; sin transcripciones ni documentos privados. */
+/* Catálogo público F01–F82: enlaces, participantes y cobertura textual auditada cuando existe; sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2315,6 +2315,108 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
         "active": true,
         "reviewedSegments": 577,
         "totalSegments": 577,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 80,
+    "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+    "percent": 100,
+    "percentInherited": false,
+    "creator": "The Wild Project · Jordi Wild",
+    "participants": [
+      "Jordi Wild",
+      "Alberto Núñez Feijóo"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 19,
+      "targetStatements": 32,
+      "targetReferences": 11,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 12,
+      "recordedChecks": 2,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 756,
+        "totalSegments": 756,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 81,
+    "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+    "percent": 100,
+    "percentInherited": false,
+    "creator": "The Wild Project · Jordi Wild",
+    "participants": [
+      "Jordi Wild",
+      "Pedro Sánchez"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 26,
+      "targetStatements": 45,
+      "targetReferences": 15,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 12,
+      "recordedChecks": 2,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 935,
+        "totalSegments": 935,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 82,
+    "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=-ESmAhdixfo",
+    "percent": 100,
+    "percentInherited": false,
+    "creator": "The Wild Project · Jordi Wild",
+    "participants": [
+      "Jordi Wild",
+      "Ada Colau"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 33,
+      "targetStatements": 57,
+      "targetReferences": 19,
+      "textCoverage": 100,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 14,
+      "recordedChecks": 2,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 1149,
+        "totalSegments": 1149,
         "complete": false
       }
     }

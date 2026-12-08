@@ -2,15 +2,15 @@
   "version": 2,
   "updatedAt": "2026-12-08",
   "scope": "Registro de 77 entradas, 74 fuentes distintas y tres referencias duplicadas. F77 incorpora una transcripción manual en Google Docs, lectura textual íntegra de 865 segmentos en cuatro lotes auditados y contraste documental. Audio y QA editorial integral pendientes. La web no publica esta tabla ni el texto completo de los documentos.",
-  "total": 79,
+  "total": 82,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 73,
+    "inReview": 76,
     "notStarted": 3,
-    "pending": 76,
+    "pending": 79,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 76
+    "uniqueSources": 79
   },
   "reviewed": [
     {
@@ -11363,16 +11363,518 @@
         "strictComplete": false,
         "unresolved": "Lectura textual completa de 577/577 segmentos. Pendientes cotejo de audio y atribución individual de voces, grafías ASR ambiguas, literalidad de citas, cifras electorales y migratorias, mensajes privados y testimonios, alegaciones de financiación o delitos y QA editorial integral. No confundir 100% de lectura con verdad del relato o cierre estricto."
       }
+    },
+    {
+      "order": 80,
+      "videoId": "1YlGArMx_N4",
+      "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+      "sourceUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-80-feijoo-jordi.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Jordi Wild",
+        "Alberto Núñez Feijóo"
+      ],
+      "sourceNodesDocumented": 30,
+      "sourceRelationsDocumented": 33,
+      "documentaryChecks": 2,
+      "sourceTimelineVerifiedEventsCommitted": 3,
+      "timelineEventIds": [
+        "study-f80-feijoo-xunta-2009",
+        "study-f80-feijoo-fotos-dorado-2013",
+        "study-f80-feijoo-presidencia-pp-2022"
+      ],
+      "crossSourceTimelineReferences": [],
+      "lastUpdated": "2026-12-08",
+      "qualityNotes": "756 segmentos canónicos auditados en 12 lotes; 100% textual no implica exactitud del audio o verdad de las declaraciones.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "0cf4ee1203ae86bf174e36df502a8af453be30b593055d7b77660bf04059eae1",
+        "unit": "caption_segments",
+        "totalUnits": 756,
+        "readbackVerified": true,
+        "lastRead": "2026-12-08",
+        "batches": [
+          {
+            "start": 0,
+            "end": 37,
+            "sha256": "e6ee44fd25645fc05411dd071255d0763513a430374d4e0e6a487778cf1538cb",
+            "readAt": "2026-12-08",
+            "startSec": 0,
+            "endSec": 265,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 1: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Jordi Wild presenta el formato de entrevistas a candidatos, los verificadores y la invitación que Santiago Abascal no aceptó."
+          },
+          {
+            "start": 37,
+            "end": 161,
+            "sha256": "cb9c8a933b7da9268400a874f2b8527ac9e54d4889dd967aae1ec8fa35c621e6",
+            "readAt": "2026-12-08",
+            "startSec": 273,
+            "endSec": 1157,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 2: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Feijóo analiza PP y Vox, los pactos posibles y la polarización; no se confunden predicciones de coalición con acuerdos ya suscritos."
+          },
+          {
+            "start": 161,
+            "end": 246,
+            "sha256": "c926f1e3b9e0411ef0f72aebeb1090e2a69cb0b53d77092c48debe4a6cf3508e",
+            "readAt": "2026-12-08",
+            "startSec": 1161,
+            "endSec": 1722,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 3: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Feijóo promete revalorizar pensiones y relaciona su sostenibilidad con crecimiento y absentismo; los ahorros y porcentajes alegados requieren estadísticas primarias."
+          },
+          {
+            "start": 246,
+            "end": 283,
+            "sha256": "48afb3133f03e8b2246abc4b239e318fdca4ecfa0ac02127fcdbfe18c3f59d30",
+            "readAt": "2026-12-08",
+            "startSec": 1731,
+            "endSec": 1988,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 4: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Propuestas electorales para autónomos, cotizaciones e IRPF; no implican una modificación ya aprobada de normas fiscales."
+          },
+          {
+            "start": 283,
+            "end": 349,
+            "sha256": "84e5c872ec140f97b1fc7f123ae39b7f322e1872d8c5fc2a063363e0f37aea33",
+            "readAt": "2026-12-08",
+            "startSec": 1997,
+            "endSec": 2459,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 5: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Deuda pública gallega y española y compromisos de gasto en defensa: las comparaciones numéricas exigen fechas, perímetros contables y series homogéneas."
+          },
+          {
+            "start": 349,
+            "end": 415,
+            "sha256": "9d175fef987542e6ce1a1545361b06f49f8d97dd58fe917bbf48d3b60a72b161",
+            "readAt": "2026-12-08",
+            "startSec": 2467,
+            "endSec": 2948,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 6: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Feijóo critica al Gobierno por la crisis de Ceuta y plantea actuación fronteriza y diplomática; no se acreditan supuestas filtraciones u ocultaciones de informes del CNI."
+          },
+          {
+            "start": 415,
+            "end": 484,
+            "sha256": "44cee13d1daa253ac1694472f632549a30aa90fe10cefe3aae1426e619f85bfb",
+            "readAt": "2026-12-08",
+            "startSec": 2956,
+            "endSec": 3431,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 7: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Debate migratorio, ingreso mínimo vital, integración y expulsiones; se separan propuestas de cifras y alegaciones no contrastadas."
+          },
+          {
+            "start": 484,
+            "end": 544,
+            "sha256": "a1b5da071b53ef9539328586e6da7ee3f5f3cfb5719c0d07acce4e98bf24d20a",
+            "readAt": "2026-12-08",
+            "startSec": 3436,
+            "endSec": 3830,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 8: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Feijóo explica la relación social pasada con Marcial Dorado; RTVE documenta su reconocimiento en 2013, no una participación en delitos del narcotráfico."
+          },
+          {
+            "start": 544,
+            "end": 617,
+            "sha256": "383afd51a18dae5bfcc11e790bf3df25277c480f29bf541d5e1477d7bd1a56a7",
+            "readAt": "2026-12-08",
+            "startSec": 3834,
+            "endSec": 4349,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 9: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen."
+          },
+          {
+            "start": 617,
+            "end": 668,
+            "sha256": "36259bac2ee3f650f38f64cbec66b9d7d3bc4f8df404fcb586dc929bd2feb85c",
+            "readAt": "2026-12-08",
+            "startSec": 4357,
+            "endSec": 4691,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 10: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Feijóo responde sobre Ayuso, dirección del PP y costes de instalaciones institucionales; los rumores de luchas internas no se afirman como hechos."
+          },
+          {
+            "start": 668,
+            "end": 704,
+            "sha256": "1d34c298486bda2e55fc7d9095bda2185e328ef5d54e3f4920db4b39041269d3",
+            "readAt": "2026-12-08",
+            "startSec": 4696,
+            "endSec": 4936,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 11: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Inglés, servicio militar y relaciones con Trump/OTAN; opiniones y compromisos internacionales, no decisiones ejecutadas."
+          },
+          {
+            "start": 704,
+            "end": 756,
+            "sha256": "fd2dc6c99a12a41ce478b16f379bc0259b31a8867aa1a7f1f87bfbf97b1f1bca",
+            "readAt": "2026-12-08",
+            "startSec": 4939,
+            "endSec": 5298,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 12: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Feijóo valora a Colau, Abascal y Sánchez en campaña; el alegato final se presenta como apelación electoral."
+          }
+        ]
+      }
+    },
+    {
+      "order": 81,
+      "videoId": "mStOFBvToUI",
+      "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+      "sourceUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-81-sanchez-jordi.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Jordi Wild",
+        "Pedro Sánchez"
+      ],
+      "sourceNodesDocumented": 36,
+      "sourceRelationsDocumented": 39,
+      "documentaryChecks": 2,
+      "sourceTimelineVerifiedEventsCommitted": 3,
+      "timelineEventIds": [
+        "study-f81-mocion-censura-2018",
+        "study-f81-sanchez-rd-nombramiento-2018",
+        "study-f81-ley-vivienda-vigencia-2023"
+      ],
+      "crossSourceTimelineReferences": [],
+      "lastUpdated": "2026-12-08",
+      "qualityNotes": "935 segmentos canónicos auditados en 12 lotes; 100% textual no implica exactitud del audio o verdad de las declaraciones.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "8e3f4f2606b9fd312c50a41bc3c1d6800683cd47a04fe55d2d75e24fe9cc0aa4",
+        "unit": "caption_segments",
+        "totalUnits": 935,
+        "readbackVerified": true,
+        "lastRead": "2026-12-08",
+        "batches": [
+          {
+            "start": 0,
+            "end": 28,
+            "sha256": "a77ac0e25d3c2fde091bd1efdf23124c14ca745c8a9d42e4c4c574794d56016a",
+            "readAt": "2026-12-08",
+            "startSec": 0,
+            "endSec": 214,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 1: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Jordi Wild explica el formato compartido y contextualiza el escrutinio al candidato que ha encabezado el Gobierno."
+          },
+          {
+            "start": 28,
+            "end": 61,
+            "sha256": "831a1f51e5479815344d144c169421f6d95393c4b67cecf630f2b4ac06715319",
+            "readAt": "2026-12-08",
+            "startSec": 218,
+            "endSec": 450,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 2: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Sánchez atribuye su continuidad en política a razones de servicio público y justicia social: motivación personal autodeclarada."
+          },
+          {
+            "start": 61,
+            "end": 114,
+            "sha256": "e888a55a6ef93b298be1be192459f15e8a1b883fe518bf6b939b0c7f09ef58b8",
+            "readAt": "2026-12-08",
+            "startSec": 453,
+            "endSec": 837,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 3: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Debate sobre insultos y polarización entre bloques políticos; juicios de valor separados de hechos verificables."
+          },
+          {
+            "start": 114,
+            "end": 234,
+            "sha256": "edeb5b0c6cc7b1a7c47b38e6e6c25f4597bb7d61adac5860141e3aa63d6a04ca",
+            "readAt": "2026-12-08",
+            "startSec": 844,
+            "endSec": 1730,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 4: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Responsabilidades políticas por accidentes ferroviarios de 2026, ADIF y el Ministerio de Transportes: causas técnicas y judiciales no establecidas por la entrevista."
+          },
+          {
+            "start": 234,
+            "end": 421,
+            "sha256": "a2a9a65ac78f79f5674adf53b6c5c53cac147351a97adaaa56e4697fb45990b3",
+            "readAt": "2026-12-08",
+            "startSec": 1738,
+            "endSec": 3083,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 5: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Sánchez defiende la actuación en Ceuta y la diplomacia con Marruecos; las afirmaciones sobre alertas de inteligencia y responsabilidad exigen expediente independiente."
+          },
+          {
+            "start": 421,
+            "end": 550,
+            "sha256": "ec9d993b4f8da7560f9cd3f26f837d8a06d978876e4adb3b0d31b568848608d7",
+            "readAt": "2026-12-08",
+            "startSec": 3091,
+            "endSec": 4034,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 6: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Debate sobre inmigración, integración y demografía; cifras y proyecciones pendientes de series primarias y método."
+          },
+          {
+            "start": 550,
+            "end": 654,
+            "sha256": "8cb59bf0e4269d072c1ba2c540ed0b49aeaed61b766b5302f58b1616423b31ff",
+            "readAt": "2026-12-08",
+            "startSec": 4040,
+            "endSec": 4778,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 7: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Sánchez responde sobre Ábalos, Koldo y Cerdán y dice desconocer conductas personales; es una versión de parte que no resuelve causas judiciales ni acredita culpabilidad de otras personas."
+          },
+          {
+            "start": 654,
+            "end": 700,
+            "sha256": "11c14c6afd6ce0825a8dc2ca0aa573d1fa07a863d973127b10159351bb4404e3",
+            "readAt": "2026-12-08",
+            "startSec": 4785,
+            "endSec": 5071,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 8: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Leire Díez, Zapatero y Plus Ultra: preguntas y explicaciones del entrevistado, no prueba de delitos, órdenes políticas o tráfico de influencias."
+          },
+          {
+            "start": 700,
+            "end": 790,
+            "sha256": "4891b06e42783f3291bedd9a7bfc129f90be904dcbba6f832a0c7ca4a3c8612e",
+            "readAt": "2026-12-08",
+            "startSec": 5073,
+            "endSec": 5719,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 9: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Vivienda: Sánchez reivindica presupuestos y construcción, reconoce dificultades; la Ley 12/2023 es comprobable, su impacto causal requiere evaluación independiente."
+          },
+          {
+            "start": 790,
+            "end": 901,
+            "sha256": "e6161ef2afdea0b40965c08ca75b6bf1f16b3a925bcb2cb0fff47b46bc7e57f8",
+            "readAt": "2026-12-08",
+            "startSec": 5721,
+            "endSec": 6536,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 10: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Amnistía, relación con Bildu y cambios de posición, con discrepancias entre entrevistador y candidato; la vigencia legal se distingue de valoraciones políticas."
+          },
+          {
+            "start": 901,
+            "end": 925,
+            "sha256": "fab5236d922c612098753f737ed6eb0c07451a6728a1057e3f260676951b2445",
+            "readAt": "2026-12-08",
+            "startSec": 6543,
+            "endSec": 6654,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 11: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Sánchez valora a sus rivales, Colau, Feijóo y Abascal; son opiniones electorales atribuidas."
+          },
+          {
+            "start": 925,
+            "end": 935,
+            "sha256": "069336e53f1bff0873a49834d74e91bfb73d72522cd8320ec97237a2422078ab",
+            "readAt": "2026-12-08",
+            "startSec": 6664,
+            "endSec": 6721,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 12: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Alegato final de campaña; los pronósticos sobre rivales internacionales no son hechos comprobados."
+          }
+        ]
+      }
+    },
+    {
+      "order": 82,
+      "videoId": "-ESmAhdixfo",
+      "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+      "sourceUrl": "https://www.youtube.com/watch?v=-ESmAhdixfo",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "sourcePrimaryModule": "la-telarana/fuente-82-colau-jordi.js",
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Jordi Wild",
+        "Ada Colau"
+      ],
+      "sourceNodesDocumented": 36,
+      "sourceRelationsDocumented": 39,
+      "documentaryChecks": 2,
+      "sourceTimelineVerifiedEventsCommitted": 2,
+      "timelineEventIds": [
+        "study-f82-colau-alcaldesa-2015",
+        "study-f82-collboni-alcalde-2023"
+      ],
+      "crossSourceTimelineReferences": [],
+      "lastUpdated": "2026-12-08",
+      "qualityNotes": "1149 segmentos canónicos auditados en 14 lotes; 100% textual no implica exactitud del audio o verdad de las declaraciones.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "c2c5f50e668d58dcd6992189d24862c9d86f65d7d3b52e8c1c1d288bbb2ebcc0",
+        "unit": "caption_segments",
+        "totalUnits": 1149,
+        "readbackVerified": true,
+        "lastRead": "2026-12-08",
+        "batches": [
+          {
+            "start": 0,
+            "end": 11,
+            "sha256": "bf4243e6ddabb8b65bd71316a5b477775cb82c51ec27b7b1bf8b19cba1487fc3",
+            "readAt": "2026-12-08",
+            "startSec": 0,
+            "endSec": 79,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 1: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Jordi Wild explica el formato común, los verificadores y la ausencia de Santiago Abascal en la serie."
+          },
+          {
+            "start": 11,
+            "end": 39,
+            "sha256": "14dfba7cf1618a48eaa954dd438074b8ae56568d860cc2d3a1a21b33c07282cc",
+            "readAt": "2026-12-08",
+            "startSec": 83,
+            "endSec": 265,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 2: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Colau presenta su candidatura y razones personales para acudir al programa; testimonio propio."
+          },
+          {
+            "start": 39,
+            "end": 73,
+            "sha256": "72cb50f79a43564801f1c0146162049ad8da871bde0b384975d3556936df08d8",
+            "readAt": "2026-12-08",
+            "startSec": 273,
+            "endSec": 502,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 3: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Discusión de X/Twitter, algoritmos y grandes empresas; las atribuciones causales sobre polarización son opiniones a contrastar."
+          },
+          {
+            "start": 73,
+            "end": 147,
+            "sha256": "e9256450c1e9072c33f1a7bb80f5260c41a8c321769a96b4257828bc1e8b15b5",
+            "readAt": "2026-12-08",
+            "startSec": 509,
+            "endSec": 994,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 4: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Colau reconoce que volvió a la política después de manifestar en 2025 que no contemplaba elecciones; justificación personal de ese cambio."
+          },
+          {
+            "start": 147,
+            "end": 194,
+            "sha256": "819613684cbd3b4e90cc4bbcc3d36818594416f4f9f2b0ca55ac54a52370c40e",
+            "readAt": "2026-12-08",
+            "startSec": 1002,
+            "endSec": 1296,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 5: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Frente Amplio y Podemos: Colau admite la falta de unidad plena y expone las decisiones de una coalición; número de partidos como dato pendiente de comprobación."
+          },
+          {
+            "start": 194,
+            "end": 317,
+            "sha256": "a4723c80569bf6472db89d338a1df7bc12b51f80d4c76789d7d72d0de9e8ff7a",
+            "readAt": "2026-12-08",
+            "startSec": 1303,
+            "endSec": 2181,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 6: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Debate sobre el PSOE, Sumar y exigencias de responsabilidad; el respaldo condicionado a otro gobierno es escenario electoral, no acuerdo."
+          },
+          {
+            "start": 317,
+            "end": 410,
+            "sha256": "f51775d0fc8a025980dd15ab7811f7979a962ea10685cca09732de42111264bd",
+            "readAt": "2026-12-08",
+            "startSec": 2186,
+            "endSec": 2860,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 7: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Crítica a la gestión de accidentes ferroviarios; las causas técnicas y responsabilidades se dejan a las investigaciones."
+          },
+          {
+            "start": 410,
+            "end": 541,
+            "sha256": "cdca4386f655f6d26791c9816851a18fb8505251fed7733a85d45a81cc311f39",
+            "readAt": "2026-12-08",
+            "startSec": 2864,
+            "endSec": 3763,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 8: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Colau examina Ceuta, las devoluciones y la relación con Marruecos; distingue población y gobierno de ese país."
+          },
+          {
+            "start": 541,
+            "end": 677,
+            "sha256": "f9258c4b1c0fa2683d7f591ef235e5c5a1a52371f277782d434135b63fc8da85",
+            "readAt": "2026-12-08",
+            "startSec": 3769,
+            "endSec": 4762,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 9: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Inmigración y convivencia: sostiene la igualdad ante la ley y la integración; no generaliza acusaciones a individuos."
+          },
+          {
+            "start": 677,
+            "end": 735,
+            "sha256": "fed1643434544edeef848a8e24237aaa630d8240adecd3281b355bcdde7505b1",
+            "readAt": "2026-12-08",
+            "startSec": 4767,
+            "endSec": 5154,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 10: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Demografía: proyecciones y porcentajes atribuidos al INE requieren cotejo de tablas originales; nacionalidad y lugar de nacimiento no son equivalentes."
+          },
+          {
+            "start": 735,
+            "end": 836,
+            "sha256": "bd3958ba63c583fc853f0ef7809860ee28a407851a1af6751bb67236aeeda129",
+            "readAt": "2026-12-08",
+            "startSec": 5164,
+            "endSec": 5858,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 11: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Balance de su alcaldía de Barcelona, delincuencia y opinión ciudadana; las encuestas y cifras necesitan series municipales homogéneas."
+          },
+          {
+            "start": 836,
+            "end": 880,
+            "sha256": "4028c0ce2f7a61a2da6ec9879ecbb836f62d081d6816adcec1ff245c0b5a66a5",
+            "readAt": "2026-12-08",
+            "startSec": 5861,
+            "endSec": 6175,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 12: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Propone vivienda pública, regular alquileres y expropiación con compensación; son propuestas, no decisiones ejecutadas."
+          },
+          {
+            "start": 880,
+            "end": 969,
+            "sha256": "06fc3f0479f8958c23f38f75f6a01e65c1793db6f66d897d40d8675f76e801fc",
+            "readAt": "2026-12-08",
+            "startSec": 6181,
+            "endSec": 6814,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 13: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Discute ocupación, vulnerabilidad, pequeños propietarios e impagos; distinguir figuras penales y civiles distintas."
+          },
+          {
+            "start": 969,
+            "end": 1149,
+            "sha256": "c7356947900cf52e7c9d6fd620144b9be1bb4b51d74844abbe45ec9a480febd0",
+            "readAt": "2026-12-08",
+            "startSec": 6823,
+            "endSec": 8049,
+            "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 14: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+            "findings": "Opiniones sobre Trump, Israel, flotilla, bases de EEUU y rivales; no deben convertirse en acciones de gobierno."
+          }
+        ]
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 636,
+    "committedVerifiedEvents": 644,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 503,
-    "publishedInPages": true,
+    "fromSourceInReview": 511,
+    "publishedInPages": false,
     "eventsBySource": {
       "1": [
         "study-v1-carrero-1973",
@@ -12131,6 +12633,20 @@
         "study-f79-smer-pes-2025",
         "study-f79-sanchez-dimision-psoe-2026"
       ],
+      "80": [
+        "study-f80-feijoo-xunta-2009",
+        "study-f80-feijoo-fotos-dorado-2013",
+        "study-f80-feijoo-presidencia-pp-2022"
+      ],
+      "81": [
+        "study-f81-mocion-censura-2018",
+        "study-f81-sanchez-rd-nombramiento-2018",
+        "study-f81-ley-vivienda-vigencia-2023"
+      ],
+      "82": [
+        "study-f82-colau-alcaldesa-2015",
+        "study-f82-collboni-alcalde-2023"
+      ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",
         "study-vf150-munich-1972",
@@ -12271,7 +12787,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026.",
     "entries": [
       {
         "order": 1,
@@ -31866,6 +32382,799 @@
             }
           ]
         }
+      },
+      {
+        "order": 80,
+        "notebook": null,
+        "title": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "sourceUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+        "originalUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+        "videoId": "1YlGArMx_N4",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 5298,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-08",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 111964,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 756,
+          "manualTranscriptReceived": true,
+          "manualTranscriptPending": false,
+          "timecodedTranscriptStoredInDrive": false,
+          "untimedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 756,
+          "timecodedTranscriptSha256": "0cf4ee1203ae86bf174e36df502a8af453be30b593055d7b77660bf04059eae1",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 111964,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "audioVerified": false,
+          "signals": {
+            "entities": 30,
+            "relations": 33,
+            "biographies": 0,
+            "statements": 12,
+            "independentChecks": 2,
+            "verifiedTimelineEvents": 3,
+            "captionSegments": 756
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "0cf4ee1203ae86bf174e36df502a8af453be30b593055d7b77660bf04059eae1",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 756,
+            "reviewedRanges": [
+              [
+                0,
+                37
+              ],
+              [
+                37,
+                161
+              ],
+              [
+                161,
+                246
+              ],
+              [
+                246,
+                283
+              ],
+              [
+                283,
+                349
+              ],
+              [
+                349,
+                415
+              ],
+              [
+                415,
+                484
+              ],
+              [
+                484,
+                544
+              ],
+              [
+                544,
+                617
+              ],
+              [
+                617,
+                668
+              ],
+              [
+                668,
+                704
+              ],
+              [
+                704,
+                756
+              ]
+            ],
+            "reviewedSegments": 756,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-08",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 756,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Textual: 756/756 segmentos. Pendiente cotejo audiovisual, atribución individual de voces, auditoría de datos numéricos, judiciales y QA editorial integral."
+          },
+          "nextAction": "Contrastar cifras y alegaciones pendientes con fuentes primarias; cotejar audio y finalizar QA integral."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "0cf4ee1203ae86bf174e36df502a8af453be30b593055d7b77660bf04059eae1",
+          "unit": "caption_segments",
+          "totalUnits": 756,
+          "readbackVerified": true,
+          "lastRead": "2026-12-08",
+          "batches": [
+            {
+              "start": 0,
+              "end": 37,
+              "sha256": "e6ee44fd25645fc05411dd071255d0763513a430374d4e0e6a487778cf1538cb",
+              "readAt": "2026-12-08",
+              "startSec": 0,
+              "endSec": 265,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 1: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Jordi Wild presenta el formato de entrevistas a candidatos, los verificadores y la invitación que Santiago Abascal no aceptó."
+            },
+            {
+              "start": 37,
+              "end": 161,
+              "sha256": "cb9c8a933b7da9268400a874f2b8527ac9e54d4889dd967aae1ec8fa35c621e6",
+              "readAt": "2026-12-08",
+              "startSec": 273,
+              "endSec": 1157,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 2: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Feijóo analiza PP y Vox, los pactos posibles y la polarización; no se confunden predicciones de coalición con acuerdos ya suscritos."
+            },
+            {
+              "start": 161,
+              "end": 246,
+              "sha256": "c926f1e3b9e0411ef0f72aebeb1090e2a69cb0b53d77092c48debe4a6cf3508e",
+              "readAt": "2026-12-08",
+              "startSec": 1161,
+              "endSec": 1722,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 3: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Feijóo promete revalorizar pensiones y relaciona su sostenibilidad con crecimiento y absentismo; los ahorros y porcentajes alegados requieren estadísticas primarias."
+            },
+            {
+              "start": 246,
+              "end": 283,
+              "sha256": "48afb3133f03e8b2246abc4b239e318fdca4ecfa0ac02127fcdbfe18c3f59d30",
+              "readAt": "2026-12-08",
+              "startSec": 1731,
+              "endSec": 1988,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 4: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Propuestas electorales para autónomos, cotizaciones e IRPF; no implican una modificación ya aprobada de normas fiscales."
+            },
+            {
+              "start": 283,
+              "end": 349,
+              "sha256": "84e5c872ec140f97b1fc7f123ae39b7f322e1872d8c5fc2a063363e0f37aea33",
+              "readAt": "2026-12-08",
+              "startSec": 1997,
+              "endSec": 2459,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 5: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Deuda pública gallega y española y compromisos de gasto en defensa: las comparaciones numéricas exigen fechas, perímetros contables y series homogéneas."
+            },
+            {
+              "start": 349,
+              "end": 415,
+              "sha256": "9d175fef987542e6ce1a1545361b06f49f8d97dd58fe917bbf48d3b60a72b161",
+              "readAt": "2026-12-08",
+              "startSec": 2467,
+              "endSec": 2948,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 6: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Feijóo critica al Gobierno por la crisis de Ceuta y plantea actuación fronteriza y diplomática; no se acreditan supuestas filtraciones u ocultaciones de informes del CNI."
+            },
+            {
+              "start": 415,
+              "end": 484,
+              "sha256": "44cee13d1daa253ac1694472f632549a30aa90fe10cefe3aae1426e619f85bfb",
+              "readAt": "2026-12-08",
+              "startSec": 2956,
+              "endSec": 3431,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 7: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Debate migratorio, ingreso mínimo vital, integración y expulsiones; se separan propuestas de cifras y alegaciones no contrastadas."
+            },
+            {
+              "start": 484,
+              "end": 544,
+              "sha256": "a1b5da071b53ef9539328586e6da7ee3f5f3cfb5719c0d07acce4e98bf24d20a",
+              "readAt": "2026-12-08",
+              "startSec": 3436,
+              "endSec": 3830,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 8: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Feijóo explica la relación social pasada con Marcial Dorado; RTVE documenta su reconocimiento en 2013, no una participación en delitos del narcotráfico."
+            },
+            {
+              "start": 544,
+              "end": 617,
+              "sha256": "383afd51a18dae5bfcc11e790bf3df25277c480f29bf541d5e1477d7bd1a56a7",
+              "readAt": "2026-12-08",
+              "startSec": 3834,
+              "endSec": 4349,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 9: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Debate de Gürtel y causas relativas al PSOE; la responsabilidad civil del PP y la situación judicial particular de terceros se distinguen."
+            },
+            {
+              "start": 617,
+              "end": 668,
+              "sha256": "36259bac2ee3f650f38f64cbec66b9d7d3bc4f8df404fcb586dc929bd2feb85c",
+              "readAt": "2026-12-08",
+              "startSec": 4357,
+              "endSec": 4691,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 10: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Feijóo responde sobre Ayuso, dirección del PP y costes de instalaciones institucionales; los rumores de luchas internas no se afirman como hechos."
+            },
+            {
+              "start": 668,
+              "end": 704,
+              "sha256": "1d34c298486bda2e55fc7d9095bda2185e328ef5d54e3f4920db4b39041269d3",
+              "readAt": "2026-12-08",
+              "startSec": 4696,
+              "endSec": 4936,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 11: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Inglés, servicio militar y relaciones con Trump/OTAN; opiniones y compromisos internacionales, no decisiones ejecutadas."
+            },
+            {
+              "start": 704,
+              "end": 756,
+              "sha256": "fd2dc6c99a12a41ce478b16f379bc0259b31a8867aa1a7f1f87bfbf97b1f1bca",
+              "readAt": "2026-12-08",
+              "startSec": 4939,
+              "endSec": 5298,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 12: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Feijóo valora a Colau, Abascal y Sánchez en campaña; el alegato final se presenta como apelación electoral."
+            }
+          ]
+        }
+      },
+      {
+        "order": 81,
+        "notebook": null,
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "sourceUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+        "originalUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+        "videoId": "mStOFBvToUI",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 6721,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-08",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 155021,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 935,
+          "manualTranscriptReceived": true,
+          "manualTranscriptPending": false,
+          "timecodedTranscriptStoredInDrive": false,
+          "untimedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 935,
+          "timecodedTranscriptSha256": "8e3f4f2606b9fd312c50a41bc3c1d6800683cd47a04fe55d2d75e24fe9cc0aa4",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 155021,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "audioVerified": false,
+          "signals": {
+            "entities": 36,
+            "relations": 39,
+            "biographies": 0,
+            "statements": 12,
+            "independentChecks": 2,
+            "verifiedTimelineEvents": 3,
+            "captionSegments": 935
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "8e3f4f2606b9fd312c50a41bc3c1d6800683cd47a04fe55d2d75e24fe9cc0aa4",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 935,
+            "reviewedRanges": [
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                61
+              ],
+              [
+                61,
+                114
+              ],
+              [
+                114,
+                234
+              ],
+              [
+                234,
+                421
+              ],
+              [
+                421,
+                550
+              ],
+              [
+                550,
+                654
+              ],
+              [
+                654,
+                700
+              ],
+              [
+                700,
+                790
+              ],
+              [
+                790,
+                901
+              ],
+              [
+                901,
+                925
+              ],
+              [
+                925,
+                935
+              ]
+            ],
+            "reviewedSegments": 935,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-08",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 935,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Textual: 935/935 segmentos. Pendiente cotejo audiovisual, atribución individual de voces, auditoría de datos numéricos, judiciales y QA editorial integral."
+          },
+          "nextAction": "Contrastar cifras y alegaciones pendientes con fuentes primarias; cotejar audio y finalizar QA integral."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "8e3f4f2606b9fd312c50a41bc3c1d6800683cd47a04fe55d2d75e24fe9cc0aa4",
+          "unit": "caption_segments",
+          "totalUnits": 935,
+          "readbackVerified": true,
+          "lastRead": "2026-12-08",
+          "batches": [
+            {
+              "start": 0,
+              "end": 28,
+              "sha256": "a77ac0e25d3c2fde091bd1efdf23124c14ca745c8a9d42e4c4c574794d56016a",
+              "readAt": "2026-12-08",
+              "startSec": 0,
+              "endSec": 214,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 1: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Jordi Wild explica el formato compartido y contextualiza el escrutinio al candidato que ha encabezado el Gobierno."
+            },
+            {
+              "start": 28,
+              "end": 61,
+              "sha256": "831a1f51e5479815344d144c169421f6d95393c4b67cecf630f2b4ac06715319",
+              "readAt": "2026-12-08",
+              "startSec": 218,
+              "endSec": 450,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 2: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Sánchez atribuye su continuidad en política a razones de servicio público y justicia social: motivación personal autodeclarada."
+            },
+            {
+              "start": 61,
+              "end": 114,
+              "sha256": "e888a55a6ef93b298be1be192459f15e8a1b883fe518bf6b939b0c7f09ef58b8",
+              "readAt": "2026-12-08",
+              "startSec": 453,
+              "endSec": 837,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 3: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Debate sobre insultos y polarización entre bloques políticos; juicios de valor separados de hechos verificables."
+            },
+            {
+              "start": 114,
+              "end": 234,
+              "sha256": "edeb5b0c6cc7b1a7c47b38e6e6c25f4597bb7d61adac5860141e3aa63d6a04ca",
+              "readAt": "2026-12-08",
+              "startSec": 844,
+              "endSec": 1730,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 4: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Responsabilidades políticas por accidentes ferroviarios de 2026, ADIF y el Ministerio de Transportes: causas técnicas y judiciales no establecidas por la entrevista."
+            },
+            {
+              "start": 234,
+              "end": 421,
+              "sha256": "a2a9a65ac78f79f5674adf53b6c5c53cac147351a97adaaa56e4697fb45990b3",
+              "readAt": "2026-12-08",
+              "startSec": 1738,
+              "endSec": 3083,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 5: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Sánchez defiende la actuación en Ceuta y la diplomacia con Marruecos; las afirmaciones sobre alertas de inteligencia y responsabilidad exigen expediente independiente."
+            },
+            {
+              "start": 421,
+              "end": 550,
+              "sha256": "ec9d993b4f8da7560f9cd3f26f837d8a06d978876e4adb3b0d31b568848608d7",
+              "readAt": "2026-12-08",
+              "startSec": 3091,
+              "endSec": 4034,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 6: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Debate sobre inmigración, integración y demografía; cifras y proyecciones pendientes de series primarias y método."
+            },
+            {
+              "start": 550,
+              "end": 654,
+              "sha256": "8cb59bf0e4269d072c1ba2c540ed0b49aeaed61b766b5302f58b1616423b31ff",
+              "readAt": "2026-12-08",
+              "startSec": 4040,
+              "endSec": 4778,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 7: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Sánchez responde sobre Ábalos, Koldo y Cerdán y dice desconocer conductas personales; es una versión de parte que no resuelve causas judiciales ni acredita culpabilidad de otras personas."
+            },
+            {
+              "start": 654,
+              "end": 700,
+              "sha256": "11c14c6afd6ce0825a8dc2ca0aa573d1fa07a863d973127b10159351bb4404e3",
+              "readAt": "2026-12-08",
+              "startSec": 4785,
+              "endSec": 5071,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 8: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Leire Díez, Zapatero y Plus Ultra: preguntas y explicaciones del entrevistado, no prueba de delitos, órdenes políticas o tráfico de influencias."
+            },
+            {
+              "start": 700,
+              "end": 790,
+              "sha256": "4891b06e42783f3291bedd9a7bfc129f90be904dcbba6f832a0c7ca4a3c8612e",
+              "readAt": "2026-12-08",
+              "startSec": 5073,
+              "endSec": 5719,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 9: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Vivienda: Sánchez reivindica presupuestos y construcción, reconoce dificultades; la Ley 12/2023 es comprobable, su impacto causal requiere evaluación independiente."
+            },
+            {
+              "start": 790,
+              "end": 901,
+              "sha256": "e6161ef2afdea0b40965c08ca75b6bf1f16b3a925bcb2cb0fff47b46bc7e57f8",
+              "readAt": "2026-12-08",
+              "startSec": 5721,
+              "endSec": 6536,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 10: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Amnistía, relación con Bildu y cambios de posición, con discrepancias entre entrevistador y candidato; la vigencia legal se distingue de valoraciones políticas."
+            },
+            {
+              "start": 901,
+              "end": 925,
+              "sha256": "fab5236d922c612098753f737ed6eb0c07451a6728a1057e3f260676951b2445",
+              "readAt": "2026-12-08",
+              "startSec": 6543,
+              "endSec": 6654,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 11: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Sánchez valora a sus rivales, Colau, Feijóo y Abascal; son opiniones electorales atribuidas."
+            },
+            {
+              "start": 925,
+              "end": 935,
+              "sha256": "069336e53f1bff0873a49834d74e91bfb73d72522cd8320ec97237a2422078ab",
+              "readAt": "2026-12-08",
+              "startSec": 6664,
+              "endSec": 6721,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 12: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Alegato final de campaña; los pronósticos sobre rivales internacionales no son hechos comprobados."
+            }
+          ]
+        }
+      },
+      {
+        "order": 82,
+        "notebook": null,
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "sourceUrl": "https://www.youtube.com/watch?v=-ESmAhdixfo",
+        "originalUrl": "https://www.youtube.com/watch?v=-ESmAhdixfo",
+        "videoId": "-ESmAhdixfo",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "en_revision",
+        "reviewComplete": false,
+        "episodeDurationSeconds": 8049,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": true,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": true,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-08",
+          "driveReadbackVerified": true,
+          "transcriptCharactersReadBack": 196467,
+          "manualTranscriptTimecodedInNativeDoc": true,
+          "manualTimestampMarkers": 1149,
+          "manualTranscriptReceived": true,
+          "manualTranscriptPending": false,
+          "timecodedTranscriptStoredInDrive": false,
+          "untimedTranscriptStoredInDrive": false,
+          "timecodedTranscriptFormat": "native_Google_Doc_with_timestamped_caption_starts",
+          "timecodedTranscriptSegments": 1149,
+          "timecodedTranscriptSha256": "c2c5f50e668d58dcd6992189d24862c9d86f65d7d3b52e8c1c1d288bbb2ebcc0",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptCharactersReadBack": 196467,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
+          "readyForDeepReview": true,
+          "confidence": "cobertura_textual_medida_por_segmentos_de_Drive",
+          "audioVerified": false,
+          "signals": {
+            "entities": 36,
+            "relations": 39,
+            "biographies": 0,
+            "statements": 14,
+            "independentChecks": 2,
+            "verifiedTimelineEvents": 2,
+            "captionSegments": 1149
+          },
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "c2c5f50e668d58dcd6992189d24862c9d86f65d7d3b52e8c1c1d288bbb2ebcc0",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1149,
+            "reviewedRanges": [
+              [
+                0,
+                11
+              ],
+              [
+                11,
+                39
+              ],
+              [
+                39,
+                73
+              ],
+              [
+                73,
+                147
+              ],
+              [
+                147,
+                194
+              ],
+              [
+                194,
+                317
+              ],
+              [
+                317,
+                410
+              ],
+              [
+                410,
+                541
+              ],
+              [
+                541,
+                677
+              ],
+              [
+                677,
+                735
+              ],
+              [
+                735,
+                836
+              ],
+              [
+                836,
+                880
+              ],
+              [
+                880,
+                969
+              ],
+              [
+                969,
+                1149
+              ]
+            ],
+            "reviewedSegments": 1149,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-08",
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 1149,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false,
+            "unresolved": "Textual: 1149/1149 segmentos. Pendiente cotejo audiovisual, atribución individual de voces, auditoría de datos numéricos, judiciales y QA editorial integral."
+          },
+          "nextAction": "Contrastar cifras y alegaciones pendientes con fuentes primarias; cotejar audio y finalizar QA integral."
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "c2c5f50e668d58dcd6992189d24862c9d86f65d7d3b52e8c1c1d288bbb2ebcc0",
+          "unit": "caption_segments",
+          "totalUnits": 1149,
+          "readbackVerified": true,
+          "lastRead": "2026-12-08",
+          "batches": [
+            {
+              "start": 0,
+              "end": 11,
+              "sha256": "bf4243e6ddabb8b65bd71316a5b477775cb82c51ec27b7b1bf8b19cba1487fc3",
+              "readAt": "2026-12-08",
+              "startSec": 0,
+              "endSec": 79,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 1: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Jordi Wild explica el formato común, los verificadores y la ausencia de Santiago Abascal en la serie."
+            },
+            {
+              "start": 11,
+              "end": 39,
+              "sha256": "14dfba7cf1618a48eaa954dd438074b8ae56568d860cc2d3a1a21b33c07282cc",
+              "readAt": "2026-12-08",
+              "startSec": 83,
+              "endSec": 265,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 2: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Colau presenta su candidatura y razones personales para acudir al programa; testimonio propio."
+            },
+            {
+              "start": 39,
+              "end": 73,
+              "sha256": "72cb50f79a43564801f1c0146162049ad8da871bde0b384975d3556936df08d8",
+              "readAt": "2026-12-08",
+              "startSec": 273,
+              "endSec": 502,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 3: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Discusión de X/Twitter, algoritmos y grandes empresas; las atribuciones causales sobre polarización son opiniones a contrastar."
+            },
+            {
+              "start": 73,
+              "end": 147,
+              "sha256": "e9256450c1e9072c33f1a7bb80f5260c41a8c321769a96b4257828bc1e8b15b5",
+              "readAt": "2026-12-08",
+              "startSec": 509,
+              "endSec": 994,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 4: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Colau reconoce que volvió a la política después de manifestar en 2025 que no contemplaba elecciones; justificación personal de ese cambio."
+            },
+            {
+              "start": 147,
+              "end": 194,
+              "sha256": "819613684cbd3b4e90cc4bbcc3d36818594416f4f9f2b0ca55ac54a52370c40e",
+              "readAt": "2026-12-08",
+              "startSec": 1002,
+              "endSec": 1296,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 5: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Frente Amplio y Podemos: Colau admite la falta de unidad plena y expone las decisiones de una coalición; número de partidos como dato pendiente de comprobación."
+            },
+            {
+              "start": 194,
+              "end": 317,
+              "sha256": "a4723c80569bf6472db89d338a1df7bc12b51f80d4c76789d7d72d0de9e8ff7a",
+              "readAt": "2026-12-08",
+              "startSec": 1303,
+              "endSec": 2181,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 6: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Debate sobre el PSOE, Sumar y exigencias de responsabilidad; el respaldo condicionado a otro gobierno es escenario electoral, no acuerdo."
+            },
+            {
+              "start": 317,
+              "end": 410,
+              "sha256": "f51775d0fc8a025980dd15ab7811f7979a962ea10685cca09732de42111264bd",
+              "readAt": "2026-12-08",
+              "startSec": 2186,
+              "endSec": 2860,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 7: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Crítica a la gestión de accidentes ferroviarios; las causas técnicas y responsabilidades se dejan a las investigaciones."
+            },
+            {
+              "start": 410,
+              "end": 541,
+              "sha256": "cdca4386f655f6d26791c9816851a18fb8505251fed7733a85d45a81cc311f39",
+              "readAt": "2026-12-08",
+              "startSec": 2864,
+              "endSec": 3763,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 8: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Colau examina Ceuta, las devoluciones y la relación con Marruecos; distingue población y gobierno de ese país."
+            },
+            {
+              "start": 541,
+              "end": 677,
+              "sha256": "f9258c4b1c0fa2683d7f591ef235e5c5a1a52371f277782d434135b63fc8da85",
+              "readAt": "2026-12-08",
+              "startSec": 3769,
+              "endSec": 4762,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 9: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Inmigración y convivencia: sostiene la igualdad ante la ley y la integración; no generaliza acusaciones a individuos."
+            },
+            {
+              "start": 677,
+              "end": 735,
+              "sha256": "fed1643434544edeef848a8e24237aaa630d8240adecd3281b355bcdde7505b1",
+              "readAt": "2026-12-08",
+              "startSec": 4767,
+              "endSec": 5154,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 10: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Demografía: proyecciones y porcentajes atribuidos al INE requieren cotejo de tablas originales; nacionalidad y lugar de nacimiento no son equivalentes."
+            },
+            {
+              "start": 735,
+              "end": 836,
+              "sha256": "bd3958ba63c583fc853f0ef7809860ee28a407851a1af6751bb67236aeeda129",
+              "readAt": "2026-12-08",
+              "startSec": 5164,
+              "endSec": 5858,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 11: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Balance de su alcaldía de Barcelona, delincuencia y opinión ciudadana; las encuestas y cifras necesitan series municipales homogéneas."
+            },
+            {
+              "start": 836,
+              "end": 880,
+              "sha256": "4028c0ce2f7a61a2da6ec9879ecbb836f62d081d6816adcec1ff245c0b5a66a5",
+              "readAt": "2026-12-08",
+              "startSec": 5861,
+              "endSec": 6175,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 12: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Propone vivienda pública, regular alquileres y expropiación con compensación; son propuestas, no decisiones ejecutadas."
+            },
+            {
+              "start": 880,
+              "end": 969,
+              "sha256": "06fc3f0479f8958c23f38f75f6a01e65c1793db6f66d897d40d8675f76e801fc",
+              "readAt": "2026-12-08",
+              "startSec": 6181,
+              "endSec": 6814,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 13: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Discute ocupación, vulnerabilidad, pequeños propietarios e impagos; distinguir figuras penales y civiles distintas."
+            },
+            {
+              "start": 969,
+              "end": 1149,
+              "sha256": "c7356947900cf52e7c9d6fd620144b9be1bb4b51d74844abbe45ec9a480febd0",
+              "readAt": "2026-12-08",
+              "startSec": 6823,
+              "endSec": 8049,
+              "method": "Lectura directa secuencial de documento canónico de Drive, capítulo 14: SHA-256 de segmentos RAW unidos por LF sin salto final; sin cotejo del audio.",
+              "findings": "Opiniones sobre Trump, Israel, flotilla, bases de EEUU y rivales; no deben convertirse en acciones de gobierno."
+            }
+          ]
+        }
       }
     ]
   },
@@ -32004,13 +33313,15 @@
     "latestIngestion": {
       "asOf": "2026-12-08",
       "sourceOrders": [
-        78,
-        79
+        80,
+        81,
+        82
       ],
       "transcriptsArchivedBeforeAnalysis": true,
       "storage": "native_Google_Docs_in_canonical_folder",
       "readbackVerified": true,
-      "audioVerified": false
+      "audioVerified": false,
+      "editorialQAPending": true
     }
   },
   "editorialQualityAudit": {
@@ -32611,7 +33922,7 @@
       "withUntimedCaptionTextOnly": 34,
       "withNoText": 0,
       "reviewAudioVerified": 0,
-      "withManualTimecodedGoogleDocs": 5
+      "withManualTimecodedGoogleDocs": 8
     },
     "untimedTextBacklog": [
       {

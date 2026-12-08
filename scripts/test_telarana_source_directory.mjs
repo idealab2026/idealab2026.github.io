@@ -22,10 +22,10 @@ vm.runInNewContext(directoryJs,context,{timeout:7000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const tracker=context.window.IdeaLabSourceFilters.createTracker(catalog);
 const table=context.window.IdeaLabSourceDirectory;
-assert.equal(catalog.length,79,"Hay que conservar las 79 entradas de catálogo");
-assert.equal(new Set(catalog.map(s=>s.order)).size,79);
+assert.equal(catalog.length,82,"Hay que conservar las 79 entradas de catálogo");
+assert.equal(new Set(catalog.map(s=>s.order)).size,82);
 assert(catalog.every(s=>Number.isInteger(s.percent)&&s.percent>=0&&s.percent<=100),"Porcentaje no válido");
-assert.equal(catalog.filter(s=>!!s.sourceUrl).length,77,"Hay dos entradas sin URL pública verificable");
+assert.equal(catalog.filter(s=>!!s.sourceUrl).length,80,"Hay dos entradas sin URL pública verificable");
 assert(catalog.every(s=>!s.sourceUrl||(/^https?:\/\//i.test(s.sourceUrl)&&!/(docs\.google\.com|drive\.google\.com|notebooklm\.google\.com)/i.test(s.sourceUrl))),"No publicar Docs privados");
 assert.equal(catalog.find(s=>s.order===69).percent,61);
 assert.equal(catalog.find(s=>s.order===69).creator,"Vaquero Podcast");
@@ -165,7 +165,7 @@ for(const token of [
 ])assert(html.includes(token),"Falta integración de "+token);
 assert(html.includes("scrollbar-width:thin"),"La barra se debe desplazar en horizontal sin crear segunda línea");
 assert(html.indexOf('id="sources-directory"')<html.indexOf('id="graph-panel"'),"Apartado Fuentes debe ser accesible antes del mapa");
-console.log("OK: 79 fuentes, 77 URLs públicas, 3 duplicados trazados, porcentajes, participantes, tabla y toolbar de una fila.");
+console.log("OK: 82 fuentes, 80 URLs públicas, 3 duplicados trazados, porcentajes, participantes, tabla y toolbar de una fila.");
 
 const f76Module="fuente-76-mario-opazo.js";
 assert(html.includes(f76Module)&&html.includes('"key":"IDEA_TELARANA_F76_REVIEW"'));

@@ -19279,6 +19279,263 @@
         ],
         "methodologicalLimits": "Se documenta el anuncio político mediante cobertura periodística directa. No prueba motivaciones judiciales ni pactos de protección; tampoco equivale a una investidura ya realizada del siguiente presidente."
       }
+    },
+    {
+      "id": "study-f80-feijoo-xunta-2009",
+      "y": 2009.2904109589042,
+      "t": "Feijóo nombrado presidente de la Xunta de Galicia",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F80 · contraste documental",
+      "d": "RD 630/2009 registra el nombramiento tras la elección parlamentaria; no evalúa los resultados de su gestión.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2009-04-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 80,
+        "sourceTitle": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "sourceUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 630/2009",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2009-6487&lang=es"
+        },
+        "relatedTelarana": [
+          "f80-episodio",
+          "f80-alberto-nunez-feijoo",
+          "f80-xunta-de-galicia"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f80-feijoo-fotos-dorado-2013",
+      "y": 2013.2712328767122,
+      "t": "Feijóo explica en el Parlamento gallego sus fotografías con Marcial Dorado",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F80 · contraste documental",
+      "d": "RTVE documenta su reconocimiento de relación de ocio pasada y sus disculpas. El hecho no demuestra participación suya en narcotráfico.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2013-04-10",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 80,
+        "sourceTitle": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "sourceUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+        "confirmedBy": {
+          "label": "RTVE · declaración pública 10/04/2013",
+          "url": "https://www.rtve.es/noticias/20130410/feijoo-reconoce-viajo-con-marcial-dorado-a-picos-europa-tenerife-baleares-portugal/635480.shtml"
+        },
+        "relatedTelarana": [
+          "f80-episodio",
+          "f80-alberto-nunez-feijoo",
+          "f80-marcial-dorado"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f80-feijoo-presidencia-pp-2022",
+      "y": 2022.2493150684932,
+      "t": "Feijóo elegido presidente del Partido Popular",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F80 · contraste documental",
+      "d": "La historia institucional del PP documenta el Congreso Extraordinario de Sevilla de abril de 2022.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2022-04-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 80,
+        "sourceTitle": "The Wild Project #392 · Jordi Wild entrevista a Alberto Núñez Feijóo",
+        "sourceUrl": "https://www.youtube.com/watch?v=1YlGArMx_N4",
+        "confirmedBy": {
+          "label": "PP · historia de congresos",
+          "url": "https://www.pp.es/historia/"
+        },
+        "relatedTelarana": [
+          "f80-episodio",
+          "f80-alberto-nunez-feijoo",
+          "f80-partido-popular"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f81-mocion-censura-2018",
+      "y": 2018.4136986301369,
+      "t": "El Congreso aprueba la moción de censura de Sánchez a Rajoy",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F81 · contraste documental",
+      "d": "El Congreso certifica 180 votos favorables, 169 contrarios y una abstención; Sánchez quedó investido.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2018-06-01",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 81,
+        "sourceTitle": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "sourceUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+        "confirmedBy": {
+          "label": "Congreso · moción de censura de 2018",
+          "url": "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=28789&p_p_id=notasprensa&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+        },
+        "relatedTelarana": [
+          "f81-episodio",
+          "f81-pedro-sanchez",
+          "f81-mariano-rajoy"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f81-sanchez-rd-nombramiento-2018",
+      "y": 2018.4164383561645,
+      "t": "Se publica el nombramiento de Sánchez como presidente del Gobierno",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F81 · contraste documental",
+      "d": "El RD 354/2018, firmado el 1 de junio y publicado el 2, nombra formalmente a Sánchez. Es distinto de la votación de investidura.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2018-06-02",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 81,
+        "sourceTitle": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "sourceUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 354/2018",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-2018-7400&lang=es"
+        },
+        "relatedTelarana": [
+          "f81-episodio",
+          "f81-pedro-sanchez",
+          "f81-gobierno-de-espana"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f81-ley-vivienda-vigencia-2023",
+      "y": 2023.3972602739725,
+      "t": "Entra en vigor la Ley 12/2023 por el derecho a la vivienda",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F81 · contraste documental",
+      "d": "El BOE registra la publicación y entrada en vigor con salvedades. La existencia de la norma no prueba su impacto causal en alquileres.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2023-05-26",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 81,
+        "sourceTitle": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "sourceUrl": "https://www.youtube.com/watch?v=mStOFBvToUI",
+        "confirmedBy": {
+          "label": "BOE · Ley 12/2023",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203"
+        },
+        "relatedTelarana": [
+          "f81-episodio",
+          "f81-ley-12-2023-por-el-derecho-a-la-vivienda",
+          "f81-pedro-sanchez"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f82-colau-alcaldesa-2015",
+      "y": 2015.4465753424658,
+      "t": "Ada Colau es investida alcaldesa de Barcelona",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F82 · contraste documental",
+      "d": "EFE documenta su investidura con 21 votos de 41 concejales; no implica una valoración de su gestión.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2015-06-13",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 82,
+        "sourceTitle": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "sourceUrl": "https://www.youtube.com/watch?v=-ESmAhdixfo",
+        "confirmedBy": {
+          "label": "EFE · investidura de Colau",
+          "url": "https://www.ondacero.es/noticias/espana/ada-colau-investida-alcaldesa-barcelona-apoyo-bcomu-erc-psc-cup_20150613557c54670cf2e29180b5ded1.html"
+        },
+        "relatedTelarana": [
+          "f82-episodio",
+          "f82-ada-colau",
+          "f82-ayuntamiento-de-barcelona"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
+    },
+    {
+      "id": "study-f82-collboni-alcalde-2023",
+      "y": 2023.4575342465753,
+      "t": "Jaume Collboni sucede a Ada Colau como alcalde de Barcelona",
+      "c": "Acontecimientos",
+      "s": "IDEA LAB · F82 · contraste documental",
+      "d": "EFE documenta su elección con los votos de PSC, comunes y PP. Un apoyo de investidura no implica pertenencia de esos partidos al gobierno.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "date": "2023-06-17",
+        "datePrecision": "día",
+        "status": "hecho_documentado",
+        "sourceOrder": 82,
+        "sourceTitle": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "sourceUrl": "https://www.youtube.com/watch?v=-ESmAhdixfo",
+        "confirmedBy": {
+          "label": "EFE · elección de Collboni",
+          "url": "https://efe.com/espana/2023-06-17/collboni-alcalde-barcelona/"
+        },
+        "relatedTelarana": [
+          "f82-episodio",
+          "f82-jaume-collboni",
+          "f82-ayuntamiento-de-barcelona",
+          "f82-ada-colau"
+        ],
+        "methodologicalLimits": "Hito contrastado por una fuente documental independiente. No avala juicios políticos, predicciones ni acusaciones del podcast."
+      }
     }
   ]
 }
