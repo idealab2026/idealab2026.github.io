@@ -10,7 +10,7 @@ const sha=createHash("sha256").update(snapshot).digest("hex");
 const manifest={schema:"idealab.dataset.snapshot.v1",dataset_id:"biblioteca.catalog.metadata",
  owner_project:"Biblioteca de Montecristo",canonical_source:"https://idealab2026.github.io/biblioteca-montecristo/catalogo.json",
  source_schema:"idealab.biblioteca.metadata.v1",quality:"metadata_only_without_descriptions",
- records:182,sha256:sha,snapshot:`snapshots/${sha}.json`};
+ records:projected.books.length+projected.books.reduce((n,b)=>n+b.chapters.length,0),sha256:sha,snapshot:`snapshots/${sha}.json`};
 const mocked=({body=snapshot,meta=manifest}={})=>async url=>{
  const x=url.includes("manifest.json")?meta:body;
  return x===null?new Response("",{status:503}):new Response(Buffer.isBuffer(x)?x:JSON.stringify(x),{status:200});
@@ -19,8 +19,8 @@ const mocked=({body=snapshot,meta=manifest}={})=>async url=>{
 test("usa metadatos centrales y conserva descripciones originales",async()=>{
  const chosen=await adapter.select(source,mocked(),webcrypto.subtle);
  assert.equal(chosen.origin,"central_verified");
- assert.equal(chosen.catalog.books.length,9);
- assert.equal(chosen.catalog.books.reduce((n,b)=>n+b.chapters.length,0),173);
+ assert.equal(chosen.catalog.books.length,source.books.length);
+ assert.equal(chosen.catalog.books.reduce((n,b)=>n+b.chapters.length,0),source.books.reduce((n,b)=>n+b.chapters.length,0));
  assert.deepEqual(chosen.catalog,source);
 });
 test("mantiene el productor cuando hay diferencia o fuente central dañada",async()=>{
@@ -28,6 +28,7 @@ test("mantiene el productor cuando hay diferencia o fuente central dañada",asyn
  assert.equal((await adapter.select(changed,mocked(),webcrypto.subtle)).origin,"producer_fallback");
  assert.equal((await adapter.select(source,mocked({body:Buffer.from("{}")}),webcrypto.subtle)).origin,"producer_fallback");
  assert.equal((await adapter.select(source,mocked({meta:null}),webcrypto.subtle)).origin,"producer_fallback");
+ assert.equal((await adapter.select(source,mocked({meta:{...manifest,records:manifest.records-1}}),webcrypto.subtle)).origin,"producer_fallback");
 });
 test("contrasta las fuentes públicas reales durante la sincronización",{
  skip:process.env.BIBLIOTECA_PUBLIC_PROBE!=="1"

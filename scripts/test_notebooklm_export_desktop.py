@@ -46,6 +46,7 @@ class ExportTests(unittest.TestCase):
         self.assertNotIn("?", unsafe)
 
     def test_local_originals_and_inventory_without_publishing(self):
+        expected_videos = sum(len(book["chapters"]) for book in CAT["books"])
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp)
             originals = p / "Pendientes"
@@ -72,7 +73,7 @@ class ExportTests(unittest.TestCase):
                     catalog=CAT, converter=fake_convert, verbose=False)
                 self.assertEqual(result["exported_videos"], 1)
                 self.assertEqual(result["exported_generals"], 1)
-                self.assertEqual(result["total_videos"], 173)
+                self.assertEqual(result["total_videos"], expected_videos)
                 self.assertFalse(result["errors"])
                 self.assertEqual(len(called), 2)
                 result2 = e.export_known(state, p / "Originales NotebookLM",
@@ -81,7 +82,7 @@ class ExportTests(unittest.TestCase):
                 self.assertEqual(result2["exported_videos"], 1)
                 with Path(result["inventory"]).open(encoding="utf-8-sig", newline="") as stream:
                     lines = list(csv.DictReader(stream))
-                self.assertEqual(len(lines), 173)
+                self.assertEqual(len(lines), expected_videos)
                 self.assertEqual(sum(r["NotebookLM"] == "Exportada JPG" for r in lines), 1)
                 self.assertFalse(any(r["ChatGPT"] != "Pendiente" for r in lines))
                 self.assertTrue(any("Infografias generales" in str(x) for x in called))

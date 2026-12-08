@@ -170,7 +170,7 @@ class MapCatalogTests(unittest.TestCase):
     def test_catalog_has_all_eight_additional_books(self):
         self.assertEqual(len(CAT["books"]), 9)
         self.assertEqual(set(m.ALIASES), set(BOOKS) - {"conde-montecristo"})
-        self.assertEqual(sum(len(x["chapters"]) for x in CAT["books"]), 173)
+        self.assertEqual(sum(len(x["chapters"]) for x in CAT["books"]), 174)
 
 
 if __name__ == "__main__":
