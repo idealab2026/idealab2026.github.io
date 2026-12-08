@@ -87,6 +87,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraste entre distintas descripciones de una actividad en el debate público."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:28–00:19:17",
+          "segmentRange": [
+            500,
+            550
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de reformulación de una crítica como amenaza a un gobernante."
         }
       ],
       "editorial": "Mecanismo candidato, todavía sin referencias documentales incorporadas a este grafo."
@@ -127,6 +140,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Distingue oratoria y acuerdo con las ideas de quien habla."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:37–01:20:03",
+          "segmentRange": [
+            2210,
+            2250
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distingue oratoria y actuaciones atribuidas a un dirigente."
         }
       ],
       "editorial": "Distinción conceptual; no es una medición de opinión pública."
@@ -154,6 +180,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Ejemplo de uso de etiquetas despectivas en un relato sobre afinidades personales; sin validar la etiqueta."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:58:52–00:59:39",
+          "segmentRange": [
+            1658,
+            1680
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de la copla popular como representación social de la corrupción atribuida a Lerma."
         }
       ],
       "editorial": "Pregunta de investigación, no resultado demostrado."
@@ -234,6 +273,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre distinguir opiniones, errores y afirmaciones contrastables."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:32–01:20:03",
+          "segmentRange": [
+            2208,
+            2250
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La valoración de un discurso persuasivo requiere separar forma y contenido, según el debate."
         }
       ],
       "editorial": "Criterio para evaluar afirmaciones sin convertir las interpretaciones en hechos."
@@ -274,6 +326,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reivindicación de documentación y fuentes primarias."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:02–00:39:57",
+          "segmentRange": [
+            1100,
+            1125
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La historiadora identifica actas municipales y un proceso como base documental de un relato."
         }
       ],
       "editorial": "Requisito metodológico, no prueba de una tesis concreta."
@@ -320,6 +385,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Uso de una metáfora humorística para construir un relato sobre percepción y realidad."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:07:31–00:08:29",
+          "segmentRange": [
+            215,
+            240
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Recitación de una versión popular de las cuentas del Gran Capitán como recurso retórico; no se afirma autenticidad documental."
         }
       ],
       "editorial": "La metáfora está documentada en el texto; no acredita el papel real del entrevistado."
@@ -595,6 +673,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribuye a cambios de agenda el desplazamiento de otros temas, sin corroborar intención."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:28–00:18:15",
+          "segmentRange": [
+            500,
+            520
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre acceso desigual al rey y tratamiento de información por su secretario."
         }
       ],
       "editorial": "La relación es analítica; las acusaciones sobre actuaciones concretas no están corroboradas."
@@ -719,6 +810,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Distingue agentes concretos y decisiones institucionales."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:04:34–01:05:35",
+          "segmentRange": [
+            1820,
+            1850
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Los interlocutores distinguen su valoración de un descendiente de los hechos atribuidos a antepasados."
         }
       ],
       "editorial": "Distinción conceptual atribuida al entrevistado; no valida sus acusaciones contra personas concretas."
@@ -778,6 +882,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre duración esperada de procesos y costes percibidos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:22:51–00:23:48",
+          "segmentRange": [
+            650,
+            675
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de prolongación de un procedimiento por diferencias jurisdiccionales."
         }
       ],
       "editorial": "Las cifras y circunstancias concretas son declaraciones de parte, no hechos aquí verificados."
@@ -863,6 +980,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reconoce errores, exageraciones y necesidad de trabajar con fuentes imperfectas."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:12:07–01:12:39",
+          "segmentRange": [
+            2035,
+            2050
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Propuesta de perfil general de corrupción que requeriría criterios y evidencia, no solo coincidencias narrativas."
         }
       ],
       "editorial": "Observación del discurso; no demuestra intención de manipular ni confirma las proposiciones del montaje."
@@ -994,6 +1124,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Hipótesis sobre intereses internos y expectativas de responsabilidad jurídica."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:06:29–00:07:33",
+          "segmentRange": [
+            185,
+            215
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre fiscalización desigual."
         }
       ],
       "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
@@ -1053,6 +1196,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de expectativas sobre decisiones judiciales y recursos, sin verificar influencia."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:37:41–00:38:35",
+          "segmentRange": [
+            1060,
+            1085
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de posible conflicto de interés en la dirección de una investigación."
         }
       ],
       "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
@@ -1145,6 +1301,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Examina responsabilidad del agente y de quien ordena la actuación."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:06:29–00:07:33",
+          "segmentRange": [
+            185,
+            215
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distingue méritos de un militar y exigencia legítima de cuentas."
         }
       ],
       "editorial": "No se ha comprobado el alegato ni se prejuzga la legalidad de ninguna conducta. Es una distinción analítica extraída de un relato de parte."
@@ -1217,6 +1386,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relatos de intimidación de periodistas, sin identificar responsables ni detalles operativos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:38:24–00:39:13",
+          "segmentRange": [
+            1080,
+            1105
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre represalias contra personas que denuncian corrupción."
         }
       ],
       "editorial": "No se ha verificado que existiera una estrategia de represalia ni que produjera el efecto descrito."
@@ -1289,6 +1471,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre reputación y consecuencias institucionales de la cobertura pública."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:48:49–00:49:43",
+          "segmentRange": [
+            1375,
+            1400
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de advertencias de la reina sobre una persona próxima al gobernante."
         }
       ],
       "editorial": "Es una postura del entrevistado; las acusaciones que utiliza como contexto no se incorporan como hechos acreditados."
@@ -1466,6 +1661,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de advertencias sobre posibles represalias al publicar."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:04:17–00:05:02",
+          "segmentRange": [
+            125,
+            145
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Vincula abuso de poder y temor a contradecir a quienes lo ejercen."
         }
       ],
       "editorial": "La atribución clásica y la eficacia del mecanismo no se han corroborado. La ausencia de miedo no elimina necesariamente las capacidades materiales o jurídicas de una autoridad."
@@ -1551,6 +1759,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Defensa de la posibilidad de que agentes o informantes expliquen sus actuaciones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:32:40–00:34:42",
+          "segmentRange": [
+            925,
+            975
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una crítica interna sobre destino de recursos públicos."
         }
       ],
       "editorial": "Es una justificación normativa y autobiográfica del entrevistado, no una certificación de sus actuaciones."
@@ -1748,6 +1969,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de supuesto intercambio entre actividad privada y función regulatoria; sin acreditarlo."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:54:07–00:57:37",
+          "segmentRange": [
+            1535,
+            1625
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de decisiones públicas con supuestos efectos patrimoniales privados."
         }
       ],
       "editorial": "La distinción es alegada; no acredita la inexistencia de conflictos de interés."
@@ -1873,6 +2107,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica al uso de recursos institucionales y a la atribución de responsabilidad."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:47:29–00:48:04",
+          "segmentRange": [
+            1338,
+            1355
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpreta la red de nombramientos como subordinación de funciones a intereses particulares."
         }
       ],
       "editorial": "Se conserva la tesis general, sin dar por acreditada la atribución concreta."
@@ -1932,6 +2179,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de supuestas advertencias no atendidas; no acredita informes ni decisiones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:48:49–00:49:43",
+          "segmentRange": [
+            1375,
+            1400
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de advertencias desatendidas sobre supuestas irregularidades."
         }
       ],
       "editorial": "Una advertencia retrospectivamente acertada no acredita por sí sola causalidad."
@@ -1978,6 +2238,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Inferencias financieras a partir de actividad económica y supuestas inversiones, sin verificar cifras ni operaciones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:00:33–01:01:10",
+          "segmentRange": [
+            1708,
+            1725
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Mención de estimaciones de riqueza histórica y equivalencias que requieren comprobar metodología."
         }
       ],
       "editorial": "Una operación grande o una sociedad con poco capital no prueba por sí sola una infracción."
@@ -2011,6 +2284,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relación entre la impresión de estar por encima de la ley y la confianza pública."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:00:31–00:01:13",
+          "segmentRange": [
+            15,
+            35
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Plantea una habituación social a la percepción de corrupción."
         }
       ],
       "editorial": "La hipótesis sobre confianza no demuestra que los casos aludidos hayan sido impunes."
@@ -2418,6 +2704,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su tesis sobre ausencia de consecuencias y responsabilidad."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:32:40–00:34:42",
+          "segmentRange": [
+            925,
+            975
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Vincula exigencia de responsabilidades y uso de impuestos para sus fines."
         }
       ],
       "editorial": "No se validan los importes ni las responsabilidades personales mencionadas."
@@ -2648,6 +2947,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Repetición de una interpretación de un incidente de salud; no confirma la causa."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:15:31–01:16:16",
+          "segmentRange": [
+            2125,
+            2145
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La historiadora reconoce versiones divergentes sobre el beneficio de un dirigente en el estraperlo."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -2766,6 +3078,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera una hipótesis de presión mediante información; se omiten alegaciones personales."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:25:05–00:25:31",
+          "segmentRange": [
+            715,
+            725
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre el valor de información obtenida por quien tuvo acceso a una autoridad."
         }
       ],
       "editorial": "No se imputan conductas a personas ni medios como hechos verificados."
@@ -2871,6 +3196,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reconocimiento expreso de incentivos y sesgos de quienes aportan testimonios."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:17:06–01:18:14",
+          "segmentRange": [
+            2168,
+            2198
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de discrepancias entre participantes y reclamos de beneficios."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -2930,6 +3268,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de reputación percibida de una fuente y cobertura mediática."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:58:52–00:59:39",
+          "segmentRange": [
+            1658,
+            1680
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La copla popular funciona como ejemplo de una representación reputacional."
         }
       ],
       "editorial": "La reiteración relatada no prueba una intención editorial común ni su efecto causal."
@@ -2989,6 +3340,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de memoria histórica y cambio de interpretación generacional."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:02–00:39:24",
+          "segmentRange": [
+            1100,
+            1110
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Defiende utilizar episodios históricos como aprendizaje."
         }
       ],
       "editorial": "Una analogía histórica no sustituye la evidencia del caso presente."
@@ -3048,6 +3412,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre ascenso partidista, formación y trayectoria profesional."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:04:03–01:04:58",
+          "segmentRange": [
+            1805,
+            1830
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpreta ascensos y nombramientos en relación con vínculos personales."
         }
       ],
       "editorial": "No se prueba que ascender implique perder independencia ni se da por cierta ninguna coacción."
@@ -3153,6 +3530,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de rechazo de advertencias incómodas, sin corroborar la conducta."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:48:59–00:49:43",
+          "segmentRange": [
+            1380,
+            1400
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Describe la interpretación de un gobernante que favorece información congruente con su confianza personal."
         }
       ],
       "editorial": "No se valida el porcentaje de informes falsos que afirma el entrevistado."
@@ -3199,6 +3589,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de niveles de acceso a archivos y preocupación por el destino de documentación."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:02–00:39:40",
+          "segmentRange": [
+            1100,
+            1118
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Mención de la conservación de actas y actuaciones que permitirían investigar un episodio."
         }
       ],
       "editorial": "No se confirma que se destruyeran archivos concretos ni la motivación alegada."
@@ -3232,6 +3635,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre notas privadas, clasificación oficial y medidas de protección."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:05:32–01:06:32",
+          "segmentRange": [
+            1850,
+            1875
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de fondos de destino reservado y necesidad de comprender su finalidad."
         }
       ],
       "editorial": "La distinción conceptual no establece que las notas concretas fueran privadas o no clasificadas."
@@ -3265,6 +3681,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de diferencias entre importe total y pago final en una contratación, y de información documental."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:32:40–00:33:46",
+          "segmentRange": [
+            925,
+            950
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de recaudación y transferencias con supuestas pérdidas intermedias."
         }
       ],
       "editorial": "La diferencia de importes no prueba por sí sola corrupción ni se validan las cifras."
@@ -3547,6 +3976,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Expone la diferencia entre efectos personales y reputación del país."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:27:15–00:28:31",
+          "segmentRange": [
+            775,
+            810
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de efectos reputacionales internacionales atribuidos a narrativas históricas."
         }
       ],
       "editorial": "La tesis no valida los escenarios o actuaciones internacionales narrados."
@@ -3606,6 +4048,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Valoración de rivalidades y dependencias internacionales."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:24:15–00:24:57",
+          "segmentRange": [
+            690,
+            710
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Caracterización histórica de rivalidades internacionales que debe distinguirse de intereses permanentes."
         }
       ],
       "editorial": "La tesis de enemistad natural no se adopta como hecho; se incorpora una pregunta comparativa."
@@ -3783,6 +4238,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de diferencias de imagen pública y competencia entre organizaciones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:48–01:20:18",
+          "segmentRange": [
+            2215,
+            2255
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contrasta reivindicaciones populares con comportamientos atribuidos al dirigente."
         }
       ],
       "editorial": "La caracterización personal no se valida; no se deduce intención engañosa del estilo discursivo."
@@ -3842,6 +4310,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Admite no haber observado directamente materiales sobre los que formula conjeturas."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:53:00–00:53:48",
+          "segmentRange": [
+            1500,
+            1525
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de intuición profesional basada en experiencias, no medición comparativa."
         }
       ],
       "editorial": "La intuición no acredita rasgos psicológicos ni actuaciones concretas."
@@ -3901,6 +4382,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre disposición a asumir costes y afrontar problemas."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:40:05–00:42:15",
+          "segmentRange": [
+            1130,
+            1190
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de reflexión moral y confesión retrospectiva de un personaje."
         }
       ],
       "editorial": "Es una valoración autobiográfica, no prueba de altruismo ni justificación de actuaciones."
@@ -4052,6 +4546,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de agentes que reciben encargos de autoridades."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:51:38–00:52:44",
+          "segmentRange": [
+            1455,
+            1490
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de colaboradores a quienes se encargarían actuaciones y se atribuirían responsabilidades."
         }
       ],
       "editorial": "No se prueba instrumentalización concreta; el argumento no elimina responsabilidad individual."
@@ -4170,6 +4677,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Hipótesis de acceso a posiciones mediante pertenencia a círculos informales."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:15:41–00:16:23",
+          "segmentRange": [
+            450,
+            468
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de redes jerárquicas sostenidas por distribución de favores."
         }
       ],
       "editorial": "No se acreditan las cantidades o conductas ilícitas relatadas."
@@ -4229,6 +4749,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de justificación y responsabilidad de actuaciones de Estado."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:58:33–00:59:31",
+          "segmentRange": [
+            1650,
+            1677
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de privilegios eclesiásticos y valoración moral de su uso."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -4308,6 +4841,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera una hipótesis de ausencia de recepción de críticas internas."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:48:49–00:49:43",
+          "segmentRange": [
+            1375,
+            1400
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de dificultades para comunicar críticas al entorno de confianza del rey."
         }
       ],
       "editorial": "No se certifican las anécdotas ni las motivaciones personales mencionadas."
@@ -4413,6 +4959,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Contraste entre rango y posibilidad efectiva de actuación."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:45:13–00:45:56",
+          "segmentRange": [
+            1275,
+            1295
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distinción entre titularidad regia y ejercicio efectivo del gobierno."
         }
       ],
       "editorial": "No se adoptan las interpretaciones del entrevistado sobre presupuesto, elecciones o cumplimiento de resoluciones."
@@ -4557,6 +5116,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Comparación de habilidades retóricas de perfiles políticos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:37–01:19:32",
+          "segmentRange": [
+            2210,
+            2235
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribución de gran capacidad oratoria y de liderazgo a un político histórico."
         }
       ],
       "editorial": "No se certifican rasgos personales ni superioridad objetiva de dirigentes."
@@ -4649,6 +5221,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Distinción entre fidelidad institucional y alineamiento político atribuido."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:05:11–00:06:08",
+          "segmentRange": [
+            150,
+            175
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Valoración del servicio de un militar a la Corona y al país."
         }
       ],
       "editorial": "Es una posición normativa del entrevistado, no una constatación de deslealtades concretas."
@@ -4715,6 +5300,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a una supuesta desclasificación parcial y a límites de comparecencia en un órgano de control."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:05:32–01:06:32",
+          "segmentRange": [
+            1850,
+            1875
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Pregunta por la finalidad y supervisión de partidas de gasto reservado."
         }
       ],
       "editorial": "Las sospechas de falsificación o de exclusión intencionada no se incorporan como hechos."
@@ -4893,6 +5491,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Analogías políticas e históricas empleadas para interpretar acontecimientos contemporáneos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:22:14–00:23:48",
+          "segmentRange": [
+            633,
+            675
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Analogía expresa entre conflictos jurídicos históricos e instituciones contemporáneas."
         }
       ],
       "editorial": "Objeción editorial; no se reproducen imputaciones ni datos personales de las comparaciones."
@@ -5051,6 +5662,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre habituación y normalización de situaciones calificadas de graves."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:00:31–00:00:53",
+          "segmentRange": [
+            15,
+            25
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Tesis inicial de normalización percibida de escándalos."
         }
       ],
       "editorial": "La habituación es una hipótesis; no se valida la caracterización de los sucesos aludidos."
@@ -5130,6 +5754,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera una hipótesis sobre incentivos de continuidad de determinados grupos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:59:36–01:00:29",
+          "segmentRange": [
+            1680,
+            1705
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de cambios de apoyos y caída de un dirigente de corte."
         }
       ],
       "editorial": "No se validan las atribuciones privadas ni se presume la intención de ninguna persona."
@@ -5176,6 +5813,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Tesis sobre rentas de actividades ilícitas y recursos económicos, sin incorporar cifras o acusaciones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:06:30–01:07:49",
+          "segmentRange": [
+            1875,
+            1910
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de beneficios económicos asociados a actividades de explotación ilícita."
         }
       ],
       "editorial": "No se acreditan precios, cantidades, casos ni una participación institucional concreta."
@@ -5347,6 +5997,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Cifras atribuidas a una crisis, sin medición independiente."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:51:28–00:51:48",
+          "segmentRange": [
+            1450,
+            1460
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Estimación retrospectiva de una proporción de PIB cuya metodología no consta."
         }
       ],
       "editorial": "Cambiar una cifra no demuestra por sí solo manipulación; no se validan las cifras de la entrevista."
@@ -5564,6 +6227,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación de memoria histórica y competencia por la atención política."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:26:52–00:28:21",
+          "segmentRange": [
+            765,
+            805
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del origen y persistencia de narrativas sobre la historia española."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -5676,6 +6352,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Valoración de la solidaridad ciudadana y de la diversidad cultural y religiosa."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:50:26–00:51:11",
+          "segmentRange": [
+            1420,
+            1440
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre convivencia, actividad productiva y exclusión histórica."
         }
       ],
       "editorial": "Se registra una valoración positiva de la convivencia, no una medición de ausencia de conflictos."
@@ -5860,6 +6549,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Formulación de una explicación basada en oferta, demanda, controles y construcción."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:56:14–00:57:37",
+          "segmentRange": [
+            1590,
+            1625
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de cambios de demanda de vivienda tras desplazamientos de la corte."
         }
       ],
       "editorial": "Es una hipótesis económica atribuida; no se acredita un efecto concreto ni se descartan otros determinantes."
@@ -6156,6 +6858,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Presentación de libros y colaboración editorial con el entrevistado de F01 y F02."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:01:13–00:02:13",
+          "segmentRange": [
+            36,
+            65
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación laudatoria de la invitada; su autoridad profesional no sustituye referencias originales."
         }
       ],
       "editorial": "Objeción editorial: no se presume mala fe por promocionar una obra. F01 y F02 comparten al entrevistado."
@@ -6202,6 +6917,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera que la pertenencia a redes condicionaría el acceso a la estructura organizativa."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:15:41–00:16:23",
+          "segmentRange": [
+            450,
+            468
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Describe una red histórica de intereses y patronazgo."
         }
       ],
       "editorial": "No se valida la existencia de las redes concretas ni se utiliza la orientación sexual como indicador de afiliación, conducta o influencia."
@@ -6248,6 +6976,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Agrupación de posiciones políticas y relaciones personales alegadas como argumento."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:47:29–00:48:04",
+          "segmentRange": [
+            1338,
+            1355
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de vínculos familiares y puestos que exige contrastar decisiones y méritos."
         }
       ],
       "editorial": "No se publican las alegaciones íntimas ni se respalda la existencia de un colectivo organizado por orientación sexual."
@@ -6281,6 +7022,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de un supuesto acuerdo que alteraría inspecciones y sanciones a cambio de colaboración."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:16:27–01:17:25",
+          "segmentRange": [
+            2150,
+            2175
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de supuesto favorecimiento de una actividad regulada y de intervención inspectora posterior."
         }
       ],
       "editorial": "No se acredita el acuerdo ni se reproducen detalles sobre vigilancia o personas privadas."
@@ -6327,6 +7081,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre discrepancias percibidas entre propuestas distributivas y preferencias propias."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:48–01:20:18",
+          "segmentRange": [
+            2215,
+            2255
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contrapone valores públicos y comportamientos atribuidos a un dirigente."
         }
       ],
       "editorial": "La vida privada lícita no acredita hipocresía ni falta de integridad; las alegaciones de la fuente no se corroboran."
@@ -6373,6 +7140,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre testimonios de terceros y posibles sesgos de sus motivaciones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:02–00:39:57",
+          "segmentRange": [
+            1100,
+            1125
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La historiadora refiere documentación que no se incorpora literalmente a la entrevista."
         }
       ],
       "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
@@ -6709,6 +7489,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre atribución de responsabilidades y funciones contables."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:54:52–00:57:41",
+          "segmentRange": [
+            1555,
+            1627
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de operaciones patrimoniales cuyo control efectivo y precios deben acreditarse."
         }
       ],
       "editorial": "No se acredita titularidad oculta, delito financiero ni responsabilidad de personas concretas."
@@ -6867,6 +7660,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre protocolo, prensa y pérdida de fuerza atribuida a cambios de imagen."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:10:28–01:11:11",
+          "segmentRange": [
+            1985,
+            2005
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relaciona conductas atribuidas a la familia regia con pérdida de legitimidad institucional."
         }
       ],
       "editorial": "No se deduce el apoyo real a la institución de las valoraciones de los entrevistados."
@@ -6946,6 +7752,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre capacidad de actuación, autorizaciones y jerarquía."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:45:13–00:45:56",
+          "segmentRange": [
+            1275,
+            1295
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ejemplo relatado de separación entre posición formal y capacidad de ejercer poder."
         }
       ],
       "editorial": "No se valida el relato particular ni la interpretación jurídica de los interlocutores."
@@ -7104,6 +7923,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Explicación atribuida sobre incentivos internos en una elección de liderazgo."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:13:20–00:14:51",
+          "segmentRange": [
+            380,
+            425
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de continuidad y liderazgo de facciones cortesanas."
         }
       ],
       "editorial": "No se demuestra que el resultado obedeciera a un acuerdo de autoprotección."
@@ -7183,6 +8015,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Comparación de estilos oratorios de distintas corrientes."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:37–01:19:32",
+          "segmentRange": [
+            2210,
+            2235
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconoce la capacidad oratoria de un dirigente al que critica."
         }
       ],
       "editorial": "La valoración de oradores es subjetiva y no acredita la corrección de sus tesis."
@@ -7229,6 +8074,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a formación, promoción y habilidades de dirigentes."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:47:04–00:47:55",
+          "segmentRange": [
+            1325,
+            1350
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contrasta formación académica, rango nobiliario y capacidad política atribuida."
         }
       ],
       "editorial": "No se establece superioridad universal de ningún origen profesional ni se validan juicios individuales."
@@ -7262,6 +8120,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre examinar decisiones estatales y herramientas institucionales, no solo a quienes las ejecutan."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:51:38–00:52:44",
+          "segmentRange": [
+            1455,
+            1490
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de responsabilidad de dirigentes y de quienes ejecutan tareas."
         }
       ],
       "editorial": "La orden de un superior no exime automáticamente al ejecutor de responsabilidad jurídica."
@@ -7354,6 +8225,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "El entrevistador plantea la posibilidad de exageración por resentimiento."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:11:03–00:11:28",
+          "segmentRange": [
+            315,
+            325
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribuye motivaciones personales a relatos históricos posteriores; hipótesis no corroborada."
         }
       ],
       "editorial": "Tener un interés o un conflicto no demuestra falsedad de cada afirmación."
@@ -7387,6 +8271,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reivindicación explícita de fuentes primarias y diferencia entre periodismo y opinión."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:02–00:39:45",
+          "segmentRange": [
+            1100,
+            1120
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Invoca documentación municipal y procesal como fundamento del relato."
         }
       ],
       "editorial": "La autodescripción como periodista o investigador no garantiza que el método se cumpla."
@@ -7512,6 +8409,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de dificultades para conseguir testigos de una actuación intimidatoria."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:38:02–00:39:57",
+          "segmentRange": [
+            1070,
+            1125
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de dificultades para investigar irregularidades y obtener reparación."
         }
       ],
       "editorial": "La ausencia de un testigo no demuestra por sí misma intimidación; no se atribuyen delitos concretos."
@@ -7723,6 +8633,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión explícita sobre necesidad de investigar y de presentar evidencia para atribuir acontecimientos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:15:31–01:16:16",
+          "segmentRange": [
+            2125,
+            2145
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reconoce dos versiones de una atribución de beneficio; exige examinar evidencia comparable."
         }
       ],
       "editorial": "La crítica al estándar de otra persona no acredita la hipótesis alternativa del entrevistado."
@@ -7759,6 +8682,1683 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "No se adoptan descalificaciones colectivas ni se ofrecen detalles operativos o recomendaciones militares."
+    },
+    {
+      "id": "idea-0165",
+      "title": "Patrones históricos de corrupción y sesgo de selección",
+      "statement": "Los interlocutores sostienen que determinados mecanismos de abuso del poder reaparecen a lo largo de la historia. La objeción metodológica distingue recurrencia de mecanismos, frecuencia de corrupción y selección de ejemplos llamativos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Pedro Baños",
+        "location": "00:00:31–00:01:13",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar casos de corrupción y controles eficaces, periodos, definiciones, instituciones y disponibilidad de registros.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:00:31–00:01:13",
+          "segmentRange": [
+            15,
+            35
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Apertura sobre corrupción a lo largo de la historia y percepción de continuidad."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:03:26–00:05:02",
+          "segmentRange": [
+            100,
+            145
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La historiadora explica que ha seleccionado unos pocos casos entre muchos y propone patrones comunes."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:11:18–01:12:39",
+          "segmentRange": [
+            2010,
+            2050
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Retoma la continuidad histórica y la propuesta de identificar un patrón."
+        }
+      ],
+      "editorial": "Una selección de episodios no permite estimar una tasa histórica ni demostrar que una sociedad no haya cambiado."
+    },
+    {
+      "id": "idea-0166",
+      "title": "Poder, oportunidades y abuso de autoridad",
+      "statement": "La conversación plantea que acceder a una posición de poder puede ampliar las oportunidades de abuso de determinadas personas y revelar conductas que antes no eran observables.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:04:06–00:05:02",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar cambios de conducta, oportunidades, incentivos y controles antes y después del acceso a cargos.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:04:06–00:05:02",
+          "segmentRange": [
+            120,
+            145
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre el comportamiento de algunas personas cuando acceden a puestos de poder."
+        }
+      ],
+      "editorial": "No se afirma que la corrupción sea innata ni que el poder corrompa necesariamente a todos."
+    },
+    {
+      "id": "idea-0167",
+      "title": "Fiscalización selectiva como instrumento de poder",
+      "statement": "La historiadora interpreta la exigencia de cuentas al Gran Capitán como un caso en que una fiscalización legítima en principio pudo aplicarse de forma desigual por razones personales.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:06:29–00:07:33",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar documentación contable, criterios aplicados a otros responsables y contexto de la fiscalización.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:06:29–00:07:33",
+          "segmentRange": [
+            185,
+            215
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distingue la exigencia legítima de cuentas de la minuciosidad diferencial atribuida al monarca."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:08:00–00:08:44",
+          "segmentRange": [
+            228,
+            247
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpreta el episodio como un ejemplo de exigencia de cuentas desigual."
+        }
+      ],
+      "editorial": "La interpretación histórica de las motivaciones no está verificada; la versión popular de las cuentas se presenta como tradición relatada."
+    },
+    {
+      "id": "idea-0168",
+      "title": "Mérito del subordinado como amenaza percibida al superior",
+      "statement": "Los participantes sostienen que un gobernante puede percibir el prestigio o la capacidad de un colaborador sobresaliente como amenaza a su propia posición, incluso si el colaborador actúa lealmente.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:05:33–00:06:20",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir conflicto real de competencias, lealtad, amenaza percibida y reconstrucción retrospectiva de motivaciones.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:05:33–00:06:20",
+          "segmentRange": [
+            160,
+            180
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La historiadora introduce los celos atribuidos al superior."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:09:22–00:10:46",
+          "segmentRange": [
+            266,
+            305
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión explícita sobre mérito, prestigio, temor a rivales y pérdida de apoyo."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:16:25–00:17:42",
+          "segmentRange": [
+            470,
+            505
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Aplica la interpretación a otro ejemplo de la monarquía hispánica."
+        }
+      ],
+      "editorial": "No se prueba que los gobernantes citados actuaran por celos ni se atribuyen rasgos psicológicos como hechos."
+    },
+    {
+      "id": "idea-0169",
+      "title": "Pérdida de protección tras el ascenso del protegido",
+      "statement": "El entrevistador plantea que un actor puede apartar a quien contribuyó a su ascenso cuando percibe que esa persona podría favorecer a un competidor o limitar su autonomía.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Pedro Baños",
+        "location": "00:10:01–00:10:46",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar trayectorias, cambios de relaciones, decisiones y causas alternativas de la ruptura.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:10:01–00:10:46",
+          "segmentRange": [
+            285,
+            305
+          ],
+          "speaker": "Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Tesis del entrevistador sobre apartar a quienes contribuyeron al ascenso del dirigente."
+        }
+      ],
+      "editorial": "Es una generalización del entrevistador; no demuestra una pauta universal ni motivos de dirigentes concretos."
+    },
+    {
+      "id": "idea-0170",
+      "title": "Facciones de poder y divergencia estratégica",
+      "statement": "La historiadora describe facciones cortesanas diferenciadas por patronazgo y posiciones respecto de conflictos exteriores. La idea distingue competencia por influencia de desacuerdo sustantivo sobre estrategia.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:13:20–00:14:51",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar correspondencia, decisiones y variaciones de posición de cada actor en el contexto histórico.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:13:20–00:14:51",
+          "segmentRange": [
+            380,
+            425
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de facciones cortesanas, liderazgo y posiciones sobre política exterior."
+        }
+      ],
+      "editorial": "Las etiquetas de facción simplifican la realidad; no equivalen sin más a partidos contemporáneos."
+    },
+    {
+      "id": "idea-0171",
+      "title": "Desviación de fondos a través de intermediarios públicos",
+      "statement": "El relato histórico presenta el acceso de intermediarios a recursos de la Corona como una posible oportunidad de apropiación privada. La cuestión es distinguir asignación, custodia, transferencia y destino efectivo de los fondos.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:14:48–00:15:35",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar libros de cuentas, órdenes de pago, recibos y flujos reales.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:14:48–00:15:35",
+          "segmentRange": [
+            425,
+            445
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre apropiación atribuida a un secretario que intermediaba en flujos de recursos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:28–00:17:56",
+          "segmentRange": [
+            500,
+            512
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Alude a problemas de llegada de fondos a su destino."
+        }
+      ],
+      "editorial": "La anécdota sobre proporciones de reparto no es un dato contable verificado."
+    },
+    {
+      "id": "idea-0172",
+      "title": "Clientelismo piramidal y distribución recíproca de favores",
+      "statement": "La historiadora describe una red jerárquica en la que el acceso a posiciones, protección y recursos depende de vínculos de favor, con apoyos que pueden heredarse de un patrón político anterior.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:15:41–00:16:23",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar nombramientos, beneficios, intercambios, niveles de dependencia y continuidad de los vínculos.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:15:41–00:16:23",
+          "segmentRange": [
+            450,
+            468
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción explícita de una red piramidal de intereses y favores."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:47:29–00:48:04",
+          "segmentRange": [
+            1338,
+            1355
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera el modelo de redes clientelares y distribución de puestos."
+        }
+      ],
+      "editorial": "La estructura piramidal es una interpretación de los casos expuestos, no un grafo de relaciones históricas comprobadas."
+    },
+    {
+      "id": "idea-0173",
+      "title": "Control de acceso al gobernante como fuente de influencia",
+      "statement": "El relato de la corte plantea que quien ocupa una posición de acceso privilegiado puede influir en qué personas y qué informaciones llegan al gobernante, incluso sin ser titular último de la autoridad.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:17:24–00:18:05",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir canales de acceso, correspondencia, procedimientos de decisión y alternativas de información.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:24–00:18:05",
+          "segmentRange": [
+            498,
+            515
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de dificultades de acceso al rey y del relato que recibe."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:45:45–00:47:05",
+          "segmentRange": [
+            1290,
+            1325
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre cercanía personal y conocimiento de las preferencias del gobernante."
+        }
+      ],
+      "editorial": "La hipótesis no acredita manipulación de decisiones concretas."
+    },
+    {
+      "id": "idea-0174",
+      "title": "Inversión de la acusación y deslegitimación del denunciante",
+      "statement": "La historiadora interpreta que un responsable cuestionado puede intentar transformar la crítica contra su actuación en una sospecha sobre la lealtad de quien le cuestiona.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:17:28–00:19:40",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar la denuncia original, los argumentos de respuesta y la evidencia utilizada para desplazar la responsabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:28–00:19:40",
+          "segmentRange": [
+            500,
+            560
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre inversión de la acusación y presentación de un conflicto como amenaza al gobernante."
+        }
+      ],
+      "editorial": "No se adopta la interpretación histórica como causalidad probada."
+    },
+    {
+      "id": "idea-0175",
+      "title": "Perfil psicológico supuesto frente a evidencia de corrupción",
+      "statement": "Los interlocutores sugieren que algunos casos históricos comparten rasgos de personalidad. La objeción editorial separa hipótesis sobre incentivos y conducta de la atribución retrospectiva de rasgos clínicos o de culpabilidad.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:17:51–00:18:45",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar comportamientos documentados, comparaciones no sesgadas y límites de inferir personalidad a partir de relatos históricos.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:51–00:18:45",
+          "segmentRange": [
+            510,
+            535
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribución de patrones psicológicos a personajes históricos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:11:59–01:12:39",
+          "segmentRange": [
+            2030,
+            2050
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Propuesta de identificar un perfil psicológico común de responsables de corrupción."
+        }
+      ],
+      "editorial": "No se diagnostican personas ni se convierte un rasgo de personalidad en indicador suficiente de corrupción."
+    },
+    {
+      "id": "idea-0176",
+      "title": "Pluralidad jurisdiccional y elección interesada del fuero",
+      "statement": "La historiadora describe un conflicto histórico entre jurisdicciones y plantea que sus diferencias podían influir en las posibilidades de defensa y en el desarrollo de los procedimientos.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:22:14–00:23:48",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar normas históricas, jurisdicciones, competencias y decisiones del caso; distinguir garantías legítimas de su posible utilización interesada.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:22:14–00:23:48",
+          "segmentRange": [
+            633,
+            675
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre diferencias de fueros y prolongación de un procedimiento."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:23:55–00:24:27",
+          "segmentRange": [
+            680,
+            695
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre la fuerza de los fueros y la respuesta del poder central."
+        }
+      ],
+      "editorial": "No equivale a afirmar que los fueros históricos y los aforamientos actuales sean la misma institución."
+    },
+    {
+      "id": "idea-0177",
+      "title": "Privilegios jurisdiccionales y límites de la rendición de cuentas",
+      "statement": "La conversación utiliza la protección vinculada a distintas posiciones y dignidades como ejemplo de la tensión entre reglas jurisdiccionales específicas e igualdad de exigencia jurídica.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:42:46–00:44:02",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar las reglas de inmunidad de cada época y el alcance real de la jurisdicción sobre los hechos.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:42:46–00:44:02",
+          "segmentRange": [
+            1205,
+            1240
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Introducción del caso de Lerma mediante la comparación con privilegios jurisdiccionales."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:58:10–00:59:34",
+          "segmentRange": [
+            1640,
+            1678
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato del acceso al cardenalato y de la protección eclesiástica que la historiadora le atribuye."
+        }
+      ],
+      "editorial": "No se confirma el efecto jurídico concreto descrito ni se considera equivalente a la figura contemporánea del aforamiento."
+    },
+    {
+      "id": "idea-0178",
+      "title": "Anacronismo institucional en las analogías históricas",
+      "statement": "Los participantes utilizan términos actuales para explicar procedimientos, cargos y relaciones del pasado. La cuestión metodológica es conservar el valor pedagógico de la analogía sin convertirla en identidad jurídica, institucional o causal.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:22:14–00:23:48",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar las instituciones de origen, sus reglas, su contexto y las diferencias con las figuras contemporáneas.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:22:14–00:23:48",
+          "segmentRange": [
+            633,
+            675
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación explícita de fueros históricos con aforamiento y amnistía."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:24:34–00:25:07",
+          "segmentRange": [
+            700,
+            715
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Paralelismo retórico entre episodios históricos y contemporáneos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:31:41–00:32:42",
+          "segmentRange": [
+            900,
+            925
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Explicación de cargos municipales antiguos mediante términos actuales."
+        }
+      ],
+      "editorial": "Los paralelismos de la entrevista son interpretaciones; no demuestran equivalencia institucional."
+    },
+    {
+      "id": "idea-0179",
+      "title": "Información privilegiada y valor estratégico de una fuente desplazada",
+      "statement": "El relato de Antonio Pérez plantea que el conocimiento obtenido en una posición de confianza puede conservar valor estratégico cuando su titular pierde el cargo o se desplaza a otro Estado.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:24:50–00:25:31",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar procedencia, contenido, acceso, decisiones posteriores y valoración por los receptores.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:24:50–00:25:31",
+          "segmentRange": [
+            707,
+            725
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre el valor informativo del conocimiento previo de un antiguo secretario."
+        }
+      ],
+      "editorial": "Se recoge el mecanismo general sin incorporar propuestas operativas, atribuciones militares no corroboradas ni detalles de ataques."
+    },
+    {
+      "id": "idea-0180",
+      "title": "Credibilidad de un informante con lealtades cambiantes",
+      "statement": "La historiadora plantea que un posible receptor de información puede desconfiar de una fuente precisamente porque interpreta que ha cambiado de lealtad anteriormente.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:25:41–00:26:10",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar incentivos, independencia, consistencia y corroboración del contenido, no solo reputación o lealtad atribuida.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:25:41–00:26:10",
+          "segmentRange": [
+            731,
+            745
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del rechazo de una fuente por temor a que cambie de lealtad nuevamente."
+        }
+      ],
+      "editorial": "La desconfianza atribuida no confirma hechos ni motivaciones de actores históricos."
+    },
+    {
+      "id": "idea-0181",
+      "title": "Relatos de conflicto y persistencia transgeneracional de la reputación",
+      "statement": "Los participantes atribuyen a relatos difundidos durante conflictos históricos efectos duraderos sobre la imagen internacional y la autopercepción de un país. La tesis exige distinguir origen, difusión y recepción de narrativas posteriores.",
+      "kind": "tesis",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla y Pedro Baños",
+        "location": "00:26:52–00:28:21",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar cronología de textos, circulación, recepción y pluralidad de interpretaciones; examinar también documentación contraria.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:26:52–00:28:21",
+          "segmentRange": [
+            765,
+            805
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre las Relaciones de Antonio Pérez y su supuesto papel en narrativas antiespañolas posteriores."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:28:33–00:29:36",
+          "segmentRange": [
+            812,
+            840
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación de relatos sobre diferentes imperios y su legado."
+        }
+      ],
+      "editorial": "No se acredita un origen único de la llamada leyenda negra ni se adopta una valoración general de los imperios."
+    },
+    {
+      "id": "idea-0182",
+      "title": "Desvío fiscal y coste social de la corrupción",
+      "statement": "La historiadora presenta el uso de impuestos para fines particulares como un perjuicio a quienes los pagan y a los servicios o necesidades que debían financiarse. El caso relatado de Villamizar vincula la crítica a la malversación con escasez y necesidades sociales.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:32:40–00:34:42",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar actas, recaudación, transferencias, gasto y necesidades atendidas o desatendidas.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:32:40–00:34:42",
+          "segmentRange": [
+            925,
+            975
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una intervención municipal que reclama destinar los impuestos a su finalidad y señala cargas sociales."
+        }
+      ],
+      "editorial": "No se toman como cifras verificadas las proporciones ilustrativas de la entrevista."
+    },
+    {
+      "id": "idea-0183",
+      "title": "Oligarquías locales y acceso hereditario a cargos",
+      "statement": "La historiadora describe una estructura municipal histórica en que determinadas familias concentraban posiciones de gobierno. El concepto distingue mecanismos de acceso al cargo y representación efectiva.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:31:41–00:32:42",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar ordenanzas, nombramientos, transmisión de oficios y grado de participación local.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:31:41–00:32:42",
+          "segmentRange": [
+            900,
+            925
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación entre elección contemporánea y acceso familiar a regimientos históricos."
+        }
+      ],
+      "editorial": "La equivalencia con cargos actuales es aproximativa; no se presupone que todo titular de un oficio familiar fuera corrupto."
+    },
+    {
+      "id": "idea-0184",
+      "title": "Investigación bajo conflicto de interés",
+      "statement": "El relato histórico presenta una situación en la que quienes serían objeto de una investigación pretenden participar en su dirección. La idea es separar supervisión independiente y autocontrol de un actor interesado.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:37:36–00:38:35",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar expedientes, competencias, recusaciones, controles y evidencia de intervención.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:37:36–00:38:35",
+          "segmentRange": [
+            1058,
+            1085
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una propuesta de investigación por personas a las que la historiadora atribuye responsabilidad."
+        }
+      ],
+      "editorial": "No se establece responsabilidad por participar en una investigación; requiere examinar el conflicto concreto."
+    },
+    {
+      "id": "idea-0185",
+      "title": "Protección de denunciantes frente a represalias internas",
+      "statement": "Los participantes vinculan la denuncia de corrupción dentro de una organización con posibles represalias y costes sociales para quien señala irregularidades. La tesis permite estudiar protección de alertadores y canales independientes.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:34:40–00:35:28",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar denuncias, decisiones, consecuencias, mecanismos de protección y represalias demostradas.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:34:40–00:35:28",
+          "segmentRange": [
+            975,
+            998
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de reacción hostil contra un regidor que denuncia la apropiación de recursos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:38:24–00:39:20",
+          "segmentRange": [
+            1080,
+            1108
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Comparación de costes sufridos por quienes denuncian corrupción dentro de un grupo."
+        }
+      ],
+      "editorial": "No se universaliza la analogía entre épocas ni se incorporan detalles violentos."
+    },
+    {
+      "id": "idea-0186",
+      "title": "Persistencia de víctimas y acceso efectivo a la justicia",
+      "statement": "La historiadora relata que la viuda de un regidor emprendió durante años actuaciones para obtener justicia. El caso ilustra la diferencia entre reconocer formalmente una vía de reclamación y poder obtener reparación efectiva.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:39:02–00:39:57",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar el expediente, sus fechas, resoluciones, consecuencias y costes para quien reclama.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:02–00:39:57",
+          "segmentRange": [
+            1100,
+            1125
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de una reclamación sostenida durante años y mención de actas y actuaciones."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:41:42–00:42:49",
+          "segmentRange": [
+            1175,
+            1205
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Atribuye la obtención de justicia a la persistencia de la reclamación y a nuevos testimonios."
+        }
+      ],
+      "editorial": "El desenlace narrado no se considera documentalmente comprobado; no se adoptan responsabilidades hereditarias sin revisar el marco jurídico."
+    },
+    {
+      "id": "idea-0187",
+      "title": "Confesión retrospectiva y corroboración documental",
+      "statement": "El relato incorpora una confesión escrita atribuida a un participante en hechos anteriores. La idea distingue valor histórico de una confesión, motivaciones de su autor y corroboración con documentos contemporáneos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:39:55–00:41:03",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar el texto original, datación, autenticidad, contexto, correspondencia con actas y expediente judicial.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:39:55–00:41:03",
+          "segmentRange": [
+            1125,
+            1155
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Introducción de un supuesto relato escrito retrospectivo y de sus circunstancias."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:41:32–00:42:36",
+          "segmentRange": [
+            1170,
+            1200
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Se atribuye valor probatorio al testimonio en el desenlace posterior."
+        }
+      ],
+      "editorial": "Una confesión relatada en una entrevista no equivale al documento original ni prueba todos sus detalles."
+    },
+    {
+      "id": "idea-0188",
+      "title": "Legitimidad titular y ejercicio efectivo del gobierno",
+      "statement": "La historiadora distingue la legitimidad que atribuye a Juana de Castilla de la capacidad de ejercer el gobierno durante su reclusión, aludiendo a fórmulas documentales que conservarían su posición formal.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:44:01–00:45:15",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar títulos, instrumentos jurídicos, documentación oficial y competencias reales.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:44:01–00:45:15",
+          "segmentRange": [
+            1240,
+            1275
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre apartamiento del gobierno y custodia de la titular."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:45:13–00:45:56",
+          "segmentRange": [
+            1275,
+            1295
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distinción entre titularidad legítima y ejercicio del poder."
+        }
+      ],
+      "editorial": "No se da por probada la explicación clínica o personal del relato ni la interpretación jurídica de todas las fórmulas."
+    },
+    {
+      "id": "idea-0189",
+      "title": "Dependencia afectiva del decisor y sesgo de confianza",
+      "statement": "En la exposición sobre Lerma, la historiadora interpreta que una relación de confianza personal puede hacer que un gobernante descarte advertencias sobre alguien cercano. La tesis se refiere a sesgo de confianza y debilidad de los controles.",
+      "kind": "mecanismo",
+      "domain": "Epistemología",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:46:06–00:47:05",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar advertencias, respuestas, documentación y otros motivos de las decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:46:06–00:47:05",
+          "segmentRange": [
+            1300,
+            1325
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reflexión sobre soledad del gobernante y posibles intereses de su entorno."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:48:49–00:49:43",
+          "segmentRange": [
+            1375,
+            1400
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de advertencias desatendidas y explicación basada en amistad y confianza."
+        }
+      ],
+      "editorial": "No se diagnostica a los personajes históricos ni se demuestra una motivación psicológica concreta."
+    },
+    {
+      "id": "idea-0190",
+      "title": "Nepotismo frente a selección por mérito",
+      "statement": "La historiadora atribuye a Lerma una red de colocación de familiares y posteriormente describe otros ascensos que interpreta como favorecimiento personal. La idea diferencia vínculos familiares y patronazgo de procedimientos verificables de selección por mérito.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:47:04–00:48:04",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar nombramientos, cualificaciones, criterios aplicables, competencias y beneficios recíprocos.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:47:04–00:48:04",
+          "segmentRange": [
+            1325,
+            1355
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de colocación de familiares y contraste con formación de otros políticos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:04:03–01:04:58",
+          "segmentRange": [
+            1805,
+            1830
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de nombramientos y ascensos vinculados a relaciones familiares."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:14:33–01:15:33",
+          "segmentRange": [
+            2100,
+            2125
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión del papel de familiares en una red de favores."
+        }
+      ],
+      "editorial": "El parentesco por sí solo no prueba nepotismo ni falta de méritos."
+    },
+    {
+      "id": "idea-0191",
+      "title": "Acumulación privada frente a sostenibilidad de las finanzas públicas",
+      "statement": "La historiadora contrasta el enriquecimiento que atribuye a un valido con la fragilidad financiera de la Corona. La hipótesis es estudiar conjuntamente apropiación privada, capacidad fiscal y obligaciones de gasto.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:49:40–00:50:41",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar magnitudes fiscales, patrimonio, deuda y metodología de estimaciones económicas históricas.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:49:40–00:50:41",
+          "segmentRange": [
+            1400,
+            1425
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión de dificultades fiscales y obligaciones de gasto."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:51:21–00:52:06",
+          "segmentRange": [
+            1445,
+            1470
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Contraste entre enriquecimiento del gobernante de facto y dificultades de la Hacienda."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:00:33–01:01:10",
+          "segmentRange": [
+            1708,
+            1725
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera estimaciones retrospectivas de riqueza."
+        }
+      ],
+      "editorial": "Las cifras y equivalencias monetarias o de PIB de la entrevista no se consideran validadas."
+    },
+    {
+      "id": "idea-0192",
+      "title": "Exclusión de población y pérdida de capacidad económica",
+      "statement": "La historiadora cuestiona la expulsión de los moriscos por sus costes sobre la actividad agrícola y los ingresos de la Corona. La idea examina los efectos económicos y sociales de políticas de exclusión.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:49:40–00:50:08",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar datos demográficos, fiscales y productivos, condiciones regionales y contexto histórico.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:49:40–00:50:08",
+          "segmentRange": [
+            1400,
+            1410
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presenta la expulsión como una decisión perjudicial para la Hacienda."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:50:26–00:51:30",
+          "segmentRange": [
+            1420,
+            1450
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumenta sobre actividad productiva, rentas e impuestos."
+        }
+      ],
+      "editorial": "No se ofrece una estimación causal validada ni se reduce el debate histórico a su dimensión económica."
+    },
+    {
+      "id": "idea-0193",
+      "title": "Traslado de responsabilidad hacia colaboradores prescindibles",
+      "statement": "La historiadora describe una interpretación de la red de Lerma según la cual sus responsables podían atribuir problemas a colaboradores inferiores para conservar la posición del dirigente principal.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla y Pedro Baños",
+        "location": "00:51:38–00:52:44",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir órdenes, decisiones, expedientes y responsabilidad individual de cada participante.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:51:38–00:52:44",
+          "segmentRange": [
+            1455,
+            1490
+          ],
+          "speaker": "Margarita Torres Sevilla y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de encargos a subordinados y atribución sucesiva de responsabilidades cuando se cuestionaba la red."
+        }
+      ],
+      "editorial": "La atribución de una estrategia coordinada exige evidencia histórica independiente."
+    },
+    {
+      "id": "idea-0194",
+      "title": "Decisiones públicas y revalorización privada de activos",
+      "statement": "La historiadora interpreta los traslados de la corte entre Madrid y Valladolid como decisiones cuyos efectos inmobiliarios habrían beneficiado a quien poseía activos en las ciudades afectadas. La idea es el conflicto entre decisión pública e interés patrimonial.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:54:07–00:56:03",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar fechas, titularidades, precios, decisiones administrativas, comparables de mercado y causalidad.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:54:07–00:56:03",
+          "segmentRange": [
+            1535,
+            1585
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato del traslado de la corte y operaciones inmobiliarias atribuidas a Lerma."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "00:56:25–00:57:41",
+          "segmentRange": [
+            1595,
+            1627
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de la vuelta a Madrid y de una segunda revalorización patrimonial."
+        }
+      ],
+      "editorial": "Se recoge la interpretación de la entrevista; las proporciones de propiedad, precios y beneficios no se dan por acreditadas."
+    },
+    {
+      "id": "idea-0195",
+      "title": "Capacidad de absorción urbana ante cambios de demanda",
+      "statement": "En el relato del traslado de la corte, la historiadora señala que un fuerte aumento de población y necesidades de abastecimiento podía sobrepasar las capacidades de una ciudad.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:56:08–00:56:56",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar población, oferta inmobiliaria, precios, infraestructura y abastecimiento de la época.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:56:08–00:56:56",
+          "segmentRange": [
+            1588,
+            1608
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento sobre necesidades logísticas y de abastecimiento asociadas al desplazamiento de población."
+        }
+      ],
+      "editorial": "La cifra de personas desplazadas y la valoración del colapso se registran como relato no verificado."
+    },
+    {
+      "id": "idea-0196",
+      "title": "Donaciones y búsqueda de respaldo institucional",
+      "statement": "La historiadora interpreta determinadas fundaciones y donaciones religiosas como posibles medios de obtener apoyo de una institución cuando otros grupos de poder son hostiles.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "00:55:49–00:56:33",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar documentación patrimonial, correspondencia, objetivos religiosos y resultados de las relaciones institucionales.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:55:49–00:56:33",
+          "segmentRange": [
+            1580,
+            1598
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación de donaciones y fundaciones como búsqueda de respaldo."
+        }
+      ],
+      "editorial": "Una donación no prueba compra de voluntades ni motivación instrumental."
+    },
+    {
+      "id": "idea-0197",
+      "title": "Opacidad de fondos reservados y control del gasto",
+      "statement": "La historiadora describe el denominado bolsillo secreto como una partida cuya finalidad y destino eran poco transparentes, y le atribuye usos particulares. El concepto distingue confidencialidad legítima de ausencia de fiscalización.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:05:32–01:06:32",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar cuentas, normas, autorizaciones, mecanismos de supervisión y usos documentados.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:05:32–01:06:32",
+          "segmentRange": [
+            1850,
+            1875
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Presentación del concepto de bolsillo secreto y preguntas sobre su destino."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:07:46–01:08:45",
+          "segmentRange": [
+            1908,
+            1935
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de usos de recursos y críticas a su opacidad."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:09:14–01:10:30",
+          "segmentRange": [
+            1950,
+            1985
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la hipótesis de beneficios particulares y redes de intereses."
+        }
+      ],
+      "editorial": "No se adoptan los usos específicos atribuidos sin documentación; la existencia de una partida reservada no implica corrupción."
+    },
+    {
+      "id": "idea-0198",
+      "title": "Información privilegiada y acceso desigual a oportunidades económicas",
+      "statement": "La historiadora vincula la proximidad al poder político con la posibilidad de conocer decisiones económicas antes que otros actores, aludiendo a negocios de infraestructuras.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:07:38–01:08:24",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar decisiones, cronología, concesiones, acceso a información y resultados económicos.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:07:38–01:08:24",
+          "segmentRange": [
+            1905,
+            1925
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Argumento explícito sobre información privilegiada, influencia y oportunidades ferroviarias."
+        }
+      ],
+      "editorial": "No se acredita tráfico de influencias o beneficiarios específicos."
+    },
+    {
+      "id": "idea-0199",
+      "title": "Rentabilidad económica frente a dignidad y derechos humanos",
+      "statement": "La historiadora diferencia el enriquecimiento lícito del beneficio obtenido mediante explotación de seres humanos y utiliza el relato del tráfico de esclavos como límite moral de la actividad económica.",
+      "kind": "tesis",
+      "domain": "Epistemología",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:06:30–01:07:49",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir valoración normativa, documentación histórica, prohibiciones de cada época y prácticas efectivamente acreditadas.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:06:30–01:07:49",
+          "segmentRange": [
+            1875,
+            1910
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Rechazo expreso de la explotación y del beneficio basado en tráfico de seres humanos."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:10:19–01:11:02",
+          "segmentRange": [
+            1980,
+            2000
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Reitera la gravedad moral de dicha explotación."
+        }
+      ],
+      "editorial": "No se verifican aquí las fechas jurídicas ni las responsabilidades particulares que afirma el relato."
+    },
+    {
+      "id": "idea-0200",
+      "title": "Responsabilidad por tolerar irregularidades",
+      "statement": "La historiadora distingue entre ejecutar personalmente una conducta irregular y permitirla, pese a disponer de capacidad y deber de control. La idea permite estudiar responsabilidad por omisión.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:08:23–01:09:20",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar deberes de control, conocimiento, capacidad de intervención, decisiones y consecuencias.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:08:23–01:09:20",
+          "segmentRange": [
+            1925,
+            1953
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Distingue la responsabilidad atribuida a quien realiza conductas de la de quien las tolera."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:10:34–01:11:11",
+          "segmentRange": [
+            1988,
+            2005
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relaciona la pérdida de legitimidad institucional con decisiones y tolerancia atribuidas."
+        }
+      ],
+      "editorial": "No se establece responsabilidad jurídica individual por omisión sin probar sus elementos."
+    },
+    {
+      "id": "idea-0201",
+      "title": "Permiso administrativo frente a cumplimiento sustantivo",
+      "statement": "En el relato del estraperlo, la historiadora describe cómo una actividad que contaba supuestamente con autorizaciones fue objeto de intervención por irregularidades. El concepto distingue posesión de permisos y cumplimiento real de normas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:16:38–01:17:32",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar autorizaciones, requisitos sustantivos, actuaciones inspectoras y decisiones de las autoridades.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:16:38–01:17:32",
+          "segmentRange": [
+            2155,
+            2178
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de actuación policial pese a permisos administrativos atribuidos."
+        }
+      ],
+      "editorial": "No se valida aquí la legalidad concreta de los permisos ni los detalles del caso."
+    },
+    {
+      "id": "idea-0202",
+      "title": "Ruptura de alianzas ilícitas y aparición de información",
+      "statement": "En la interpretación del estraperlo, el conflicto entre quienes habrían participado en un acuerdo de favores genera comunicaciones y denuncias que contribuyen a sacar a la luz la conducta alegada.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:17:06–01:18:20",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar correspondencia, denuncias, expedientes y cronología; distinguir revelación interesada de veracidad del contenido.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:17:06–01:18:20",
+          "segmentRange": [
+            2168,
+            2200
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato de reclamaciones de un participante después de la intervención policial."
+        },
+        {
+          "sourceId": "F04",
+          "anchor": "01:20:26–01:21:20",
+          "segmentRange": [
+            2260,
+            2284
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Interpretación del desenlace político tras la denuncia de irregularidades."
+        }
+      ],
+      "editorial": "Las reclamaciones de un participante pueden ser relevantes sin constituir prueba independiente suficiente."
+    },
+    {
+      "id": "idea-0203",
+      "title": "Discurso de representación popular y congruencia distributiva",
+      "statement": "La historiadora interpreta que un dirigente puede presentarse como defensor de grupos desfavorecidos mientras adopta conductas que considera incongruentes con ese discurso. La cuestión es evaluar compromisos, políticas y distribución efectiva de beneficios.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F04",
+        "title": "La cara oculta de la Historia - El duque de Lerma y la corrupción política en España",
+        "author": "Margarita Torres Sevilla",
+        "location": "01:18:32–01:20:18",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar promesas, políticas, beneficiarios, recursos y resultados; no inferir hipocresía únicamente a partir de preferencias de consumo.",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "01:18:32–01:20:18",
+          "segmentRange": [
+            2208,
+            2255
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Discusión sobre oratoria, demandas sociales, estilo de vida y uso político del periodismo."
+        }
+      ],
+      "editorial": "La valoración histórica es de los participantes; no se equipara automáticamente nivel de vida con incoherencia política."
     }
   ],
   "edges": [
@@ -11258,6 +13858,907 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La capacidad material no determina por sí sola el marco de funciones o el uso legítimo de fuerzas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0354",
+      "from": "idea-0165",
+      "to": "idea-0055",
+      "kind": "matiza",
+      "note": "Aprender de la historia requiere comparar casos y no solo seleccionar ejemplos de fracaso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0355",
+      "from": "idea-0165",
+      "to": "idea-0097",
+      "kind": "relaciona",
+      "note": "La percepción de recurrencia de escándalos es distinta de su frecuencia histórica demostrada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0356",
+      "from": "idea-0165",
+      "to": "idea-0178",
+      "kind": "relaciona",
+      "note": "La comparación de patrones exige controlar diferencias institucionales entre épocas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0357",
+      "from": "idea-0166",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "El control de recursos amplía oportunidades e incentivos que deben distinguirse del abuso probado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0358",
+      "from": "idea-0166",
+      "to": "idea-0044",
+      "kind": "relaciona",
+      "note": "Los controles y las consecuencias pueden modificar las oportunidades de abuso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0359",
+      "from": "idea-0167",
+      "to": "idea-0017",
+      "kind": "precisa",
+      "note": "La aplicación desigual de controles es un mecanismo específico de posible trato selectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0360",
+      "from": "idea-0167",
+      "to": "idea-0016",
+      "kind": "relaciona",
+      "note": "La fiscalización necesita registros comprobables y criterios consistentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0361",
+      "from": "idea-0168",
+      "to": "idea-0056",
+      "kind": "relaciona",
+      "note": "El prestigio y los incentivos de carrera pueden alterar relaciones jerárquicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0362",
+      "from": "idea-0168",
+      "to": "idea-0080",
+      "kind": "relaciona",
+      "note": "Percibir a un colaborador como amenaza puede reducir la disponibilidad de crítica independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0363",
+      "from": "idea-0168",
+      "to": "idea-0169",
+      "kind": "relaciona",
+      "note": "El temor a competidores es una hipótesis sobre el apartamiento de antiguos apoyos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0364",
+      "from": "idea-0169",
+      "to": "idea-0099",
+      "kind": "relaciona",
+      "note": "Cambiar la posición del dirigente puede alterar los incentivos de sus apoyos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0365",
+      "from": "idea-0169",
+      "to": "idea-0075",
+      "kind": "matiza",
+      "note": "La colaboración previa no acredita por sí sola una utilización deliberada del colaborador.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0366",
+      "from": "idea-0170",
+      "to": "idea-0094",
+      "kind": "precisa",
+      "note": "La facción política puede combinar intereses de promoción y divergencias estratégicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0367",
+      "from": "idea-0170",
+      "to": "idea-0133",
+      "kind": "relaciona",
+      "note": "La competencia entre grupos y la concentración de influencia son dimensiones distintas de su organización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0368",
+      "from": "idea-0171",
+      "to": "idea-0061",
+      "kind": "precisa",
+      "note": "Identificar intermediarios y destino efectivo es necesario para fiscalizar fondos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0369",
+      "from": "idea-0171",
+      "to": "idea-0182",
+      "kind": "relaciona",
+      "note": "Una desviación acreditada reduciría recursos disponibles para los fines públicos previstos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0370",
+      "from": "idea-0172",
+      "to": "idea-0124",
+      "kind": "precisa",
+      "note": "El modelo piramidal es una modalidad específica de patronazgo y redes informales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0371",
+      "from": "idea-0172",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "Distribuir recursos y favores puede generar dependencia respecto de un patrón.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0372",
+      "from": "idea-0172",
+      "to": "idea-0190",
+      "kind": "relaciona",
+      "note": "El nepotismo puede integrar una estructura clientelar, sin que todo clientelismo sea familiar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0373",
+      "from": "idea-0173",
+      "to": "idea-0012",
+      "kind": "precisa",
+      "note": "El control de acceso al decisor es una modalidad de selección de información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0374",
+      "from": "idea-0173",
+      "to": "idea-0058",
+      "kind": "relaciona",
+      "note": "El acceso desigual a información puede reforzar sesgos de confirmación jerárquicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0375",
+      "from": "idea-0173",
+      "to": "idea-0189",
+      "kind": "relaciona",
+      "note": "La confianza personal puede reforzar la posición de quien controla el acceso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0376",
+      "from": "idea-0174",
+      "to": "idea-0002",
+      "kind": "ejemplifica",
+      "note": "Reformular una crítica como amenaza es un posible mecanismo de encuadre discursivo.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:17:28–00:19:40",
+          "segmentRange": [
+            500,
+            560
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato sobre inversión de la acusación y presentación de un conflicto como amenaza al gobernante."
+        }
+      ]
+    },
+    {
+      "id": "r-0377",
+      "from": "idea-0174",
+      "to": "idea-0021",
+      "kind": "relaciona",
+      "note": "Deslegitimar al denunciante puede aumentar el coste percibido de denunciar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0378",
+      "from": "idea-0174",
+      "to": "idea-0085",
+      "kind": "relaciona",
+      "note": "Transformar la crítica en amenaza modifica el marco interpretativo de la disidencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0379",
+      "from": "idea-0175",
+      "to": "idea-0071",
+      "kind": "cuestiona",
+      "note": "La interpretación intuitiva de rasgos psicológicos no acredita corrupción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0380",
+      "from": "idea-0175",
+      "to": "idea-0165",
+      "kind": "relaciona",
+      "note": "Construir perfiles a partir de casos seleccionados puede producir patrones aparentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0381",
+      "from": "idea-0176",
+      "to": "idea-0050",
+      "kind": "relaciona",
+      "note": "Las reglas de competencia y jurisdicción influyen en la identificación del órgano que resuelve.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0382",
+      "from": "idea-0176",
+      "to": "idea-0177",
+      "kind": "relaciona",
+      "note": "Jurisdicción diferenciada e inmunidad son conceptos que deben distinguirse jurídicamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0383",
+      "from": "idea-0177",
+      "to": "idea-0017",
+      "kind": "relaciona",
+      "note": "Los privilegios procesales plantean preguntas sobre igualdad de trato y rendición de cuentas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0384",
+      "from": "idea-0177",
+      "to": "idea-0078",
+      "kind": "precisa",
+      "note": "El alcance formal de una protección jurídica no resuelve su justificación normativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0385",
+      "from": "idea-0178",
+      "to": "idea-0093",
+      "kind": "precisa",
+      "note": "La comparación histórica requiere justificar equivalencias institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0386",
+      "from": "idea-0178",
+      "to": "idea-0055",
+      "kind": "matiza",
+      "note": "La utilidad pedagógica de una analogía no acredita que el presente reproduzca el pasado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0387",
+      "from": "idea-0179",
+      "to": "idea-0092",
+      "kind": "relaciona",
+      "note": "El conocimiento adquirido en un cargo puede seguir planteando obligaciones de confidencialidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0388",
+      "from": "idea-0179",
+      "to": "idea-0068",
+      "kind": "relaciona",
+      "note": "El valor de la información es relevante para estudiar relaciones de inteligencia entre Estados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0389",
+      "from": "idea-0180",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "La fiabilidad de una fuente exige valorar incentivos y posibles dependencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0390",
+      "from": "idea-0180",
+      "to": "idea-0152",
+      "kind": "matiza",
+      "note": "La reputación o lealtad atribuida no sustituye la evaluación individual de afirmaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0391",
+      "from": "idea-0181",
+      "to": "idea-0109",
+      "kind": "precisa",
+      "note": "La construcción del relato histórico incluye transmisión y recepción en generaciones posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0392",
+      "from": "idea-0181",
+      "to": "idea-0054",
+      "kind": "relaciona",
+      "note": "La persistencia de narrativas y la formación de reputación pueden reforzarse mutuamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0393",
+      "from": "idea-0181",
+      "to": "idea-0067",
+      "kind": "matiza",
+      "note": "Los relatos de rivalidad no demuestran intereses inmutables de Estados actuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0394",
+      "from": "idea-0182",
+      "to": "idea-0044",
+      "kind": "precisa",
+      "note": "La rendición de cuentas fiscales incluye valorar los perjuicios para los destinatarios del gasto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0395",
+      "from": "idea-0182",
+      "to": "idea-0191",
+      "kind": "relaciona",
+      "note": "El desvío de recursos puede agravar dificultades fiscales, cuya causalidad debe medirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0396",
+      "from": "idea-0183",
+      "to": "idea-0124",
+      "kind": "relaciona",
+      "note": "Las reglas históricas de acceso a cargos pueden facilitar concentración de influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0397",
+      "from": "idea-0183",
+      "to": "idea-0190",
+      "kind": "matiza",
+      "note": "Un régimen histórico de transmisión de cargos no equivale automáticamente a una infracción de normas actuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0398",
+      "from": "idea-0184",
+      "to": "idea-0018",
+      "kind": "precisa",
+      "note": "La independencia de quien investiga es una condición distinta de la independencia de quien juzga.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0399",
+      "from": "idea-0184",
+      "to": "idea-0030",
+      "kind": "relaciona",
+      "note": "Intereses particulares en una investigación pueden generar conflictos de funciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0400",
+      "from": "idea-0184",
+      "to": "idea-0019",
+      "kind": "relaciona",
+      "note": "La evaluación coherente de evidencia exige examinar quién la selecciona y bajo qué intereses.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0401",
+      "from": "idea-0185",
+      "to": "idea-0026",
+      "kind": "relaciona",
+      "note": "El deber de crítica necesita canales y protección para quien advierte irregularidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0402",
+      "from": "idea-0185",
+      "to": "idea-0021",
+      "kind": "precisa",
+      "note": "La represalia interna es un caso específico de coste disuasorio que requiere acreditación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0403",
+      "from": "idea-0185",
+      "to": "idea-0157",
+      "kind": "relaciona",
+      "note": "La protección de informantes y testigos contribuye a la disponibilidad de evidencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0404",
+      "from": "idea-0186",
+      "to": "idea-0014",
+      "kind": "relaciona",
+      "note": "La duración de procedimientos afecta los costes de ejercer derechos y reclamar justicia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0405",
+      "from": "idea-0186",
+      "to": "idea-0082",
+      "kind": "precisa",
+      "note": "La capacidad efectiva de obtener reparación es distinta del reconocimiento formal de un derecho.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0406",
+      "from": "idea-0186",
+      "to": "idea-0187",
+      "kind": "relaciona",
+      "note": "El acceso a testimonios y documentos puede modificar las posibilidades de una reclamación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0407",
+      "from": "idea-0187",
+      "to": "idea-0128",
+      "kind": "precisa",
+      "note": "Una confesión debe distinguirse del relato indirecto de quien dice haberla consultado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0408",
+      "from": "idea-0187",
+      "to": "idea-0016",
+      "kind": "relaciona",
+      "note": "Autenticar el documento y corroborar su contenido son evaluaciones complementarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0409",
+      "from": "idea-0187",
+      "to": "idea-0122",
+      "kind": "matiza",
+      "note": "La reconstrucción retrospectiva requiere contrastar memoria y registros contemporáneos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0410",
+      "from": "idea-0188",
+      "to": "idea-0143",
+      "kind": "precisa",
+      "note": "La titularidad de un cargo y la capacidad efectiva de decidir pueden divergir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0411",
+      "from": "idea-0188",
+      "to": "idea-0078",
+      "kind": "relaciona",
+      "note": "La legitimidad de una posición no es idéntica a su ejercicio material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0412",
+      "from": "idea-0189",
+      "to": "idea-0058",
+      "kind": "relaciona",
+      "note": "La confianza personal puede ser una fuente de sesgo en la recepción de advertencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0413",
+      "from": "idea-0189",
+      "to": "idea-0034",
+      "kind": "relaciona",
+      "note": "Desatender críticas sobre personas cercanas puede contribuir a acumulación de riesgos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0414",
+      "from": "idea-0189",
+      "to": "idea-0173",
+      "kind": "precisa",
+      "note": "El acceso personal al gobernante puede operar conjuntamente con el sesgo de confianza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0415",
+      "from": "idea-0190",
+      "to": "idea-0124",
+      "kind": "precisa",
+      "note": "La preferencia por familiares es una modalidad de favoritismo que exige contrastar mérito y reglas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0416",
+      "from": "idea-0190",
+      "to": "idea-0150",
+      "kind": "relaciona",
+      "note": "Los procedimientos de selección condicionan la formación y el acceso de profesionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0417",
+      "from": "idea-0190",
+      "to": "idea-0056",
+      "kind": "relaciona",
+      "note": "Promociones e incentivos jerárquicos pueden alterar la percepción de independencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0418",
+      "from": "idea-0191",
+      "to": "idea-0035",
+      "kind": "requiere_prueba",
+      "note": "Comparar patrimonio privado y finanzas públicas exige magnitudes y criterios contables fiables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0419",
+      "from": "idea-0191",
+      "to": "idea-0182",
+      "kind": "relaciona",
+      "note": "La sostenibilidad fiscal condiciona la capacidad de atender necesidades públicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0420",
+      "from": "idea-0192",
+      "to": "idea-0112",
+      "kind": "relaciona",
+      "note": "La convivencia plural y la participación económica son dimensiones distintas de inclusión social.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0421",
+      "from": "idea-0192",
+      "to": "idea-0191",
+      "kind": "relaciona",
+      "note": "Los cambios de población activa y base fiscal pueden afectar las finanzas públicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0422",
+      "from": "idea-0193",
+      "to": "idea-0087",
+      "kind": "precisa",
+      "note": "Desplazar responsabilidad a colaboradores puede distorsionar la atribución de decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0423",
+      "from": "idea-0193",
+      "to": "idea-0151",
+      "kind": "relaciona",
+      "note": "La responsabilidad debe examinarse en mandos y ejecutores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0424",
+      "from": "idea-0193",
+      "to": "idea-0062",
+      "kind": "relaciona",
+      "note": "Ocultar decisiones o desplazar culpas puede dificultar la reconstrucción causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0425",
+      "from": "idea-0194",
+      "to": "idea-0030",
+      "kind": "ejemplifica",
+      "note": "La titularidad de activos afectados por decisiones públicas plantea un posible conflicto patrimonial.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F04",
+          "anchor": "00:54:07–00:56:03",
+          "segmentRange": [
+            1535,
+            1585
+          ],
+          "speaker": "Margarita Torres Sevilla",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Relato del traslado de la corte y operaciones inmobiliarias atribuidas a Lerma."
+        }
+      ]
+    },
+    {
+      "id": "r-0426",
+      "from": "idea-0194",
+      "to": "idea-0198",
+      "kind": "relaciona",
+      "note": "El acceso anticipado a decisiones y la influencia sobre ellas son ventajas económicas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0427",
+      "from": "idea-0194",
+      "to": "idea-0137",
+      "kind": "requiere_prueba",
+      "note": "El beneficio patrimonial alegado exige verificar titularidad y control efectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0428",
+      "from": "idea-0194",
+      "to": "idea-0195",
+      "kind": "relaciona",
+      "note": "Cambios de demanda urbana pueden modificar precios y rentas de los activos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0429",
+      "from": "idea-0195",
+      "to": "idea-0116",
+      "kind": "relaciona",
+      "note": "Un cambio brusco de demanda es relevante para evaluar oferta y precios residenciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0430",
+      "from": "idea-0195",
+      "to": "idea-0111",
+      "kind": "relaciona",
+      "note": "Abastecimiento y capacidad de absorción son dimensiones de resiliencia ante cambios institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0431",
+      "from": "idea-0196",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "Una donación puede generar hipótesis sobre intercambio de recursos y apoyo, sin probarlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0432",
+      "from": "idea-0196",
+      "to": "idea-0141",
+      "kind": "relaciona",
+      "note": "Buscar respaldo institucional y obtener legitimidad pública son mecanismos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0433",
+      "from": "idea-0197",
+      "to": "idea-0010",
+      "kind": "matiza",
+      "note": "Reservar información no elimina la necesidad de controles adecuados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0434",
+      "from": "idea-0197",
+      "to": "idea-0061",
+      "kind": "precisa",
+      "note": "La fiscalización del gasto requiere mecanismos compatibles con el régimen de reserva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0435",
+      "from": "idea-0197",
+      "to": "idea-0033",
+      "kind": "relaciona",
+      "note": "La desviación de partidas reservadas sería una forma de captura de una misión pública si se acreditara.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0436",
+      "from": "idea-0198",
+      "to": "idea-0035",
+      "kind": "relaciona",
+      "note": "La ventaja informativa debe distinguirse de un beneficio económico simplemente observado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0437",
+      "from": "idea-0198",
+      "to": "idea-0096",
+      "kind": "relaciona",
+      "note": "El acceso previo a información sensible puede crear ventajas desiguales en el sector privado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0438",
+      "from": "idea-0199",
+      "to": "idea-0078",
+      "kind": "relaciona",
+      "note": "La legalidad formal y la evaluación moral de una actividad son cuestiones diferenciadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0439",
+      "from": "idea-0199",
+      "to": "idea-0101",
+      "kind": "matiza",
+      "note": "La rentabilidad de un mercado no resuelve por sí sola la evaluación de sus efectos sociales y humanos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0440",
+      "from": "idea-0200",
+      "to": "idea-0151",
+      "kind": "precisa",
+      "note": "La atribución de responsabilidad puede requerir evaluar actuación y omisión según el deber de control.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0441",
+      "from": "idea-0200",
+      "to": "idea-0044",
+      "kind": "relaciona",
+      "note": "La rendición de cuentas incluye comprobar qué medidas se adoptaron ante irregularidades conocidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0442",
+      "from": "idea-0200",
+      "to": "idea-0013",
+      "kind": "relaciona",
+      "note": "La responsabilidad individual y de supervisión debe distinguirse de la legitimidad general de una institución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0443",
+      "from": "idea-0201",
+      "to": "idea-0078",
+      "kind": "precisa",
+      "note": "Disponer de un permiso no determina el cumplimiento de todas las normas ni la legitimidad de la actuación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0444",
+      "from": "idea-0201",
+      "to": "idea-0126",
+      "kind": "relaciona",
+      "note": "La posible captura regulatoria debe examinarse también en la ejecución de controles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0445",
+      "from": "idea-0202",
+      "to": "idea-0153",
+      "kind": "relaciona",
+      "note": "Un conflicto entre participantes puede cambiar incentivos para revelar información y sesgar su relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0446",
+      "from": "idea-0202",
+      "to": "idea-0128",
+      "kind": "relaciona",
+      "note": "Las comunicaciones de participantes deben contrastarse con registros originales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0447",
+      "from": "idea-0202",
+      "to": "idea-0155",
+      "kind": "relaciona",
+      "note": "Cambios en intereses y apoyos pueden modificar la decisión de divulgar información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0448",
+      "from": "idea-0203",
+      "to": "idea-0070",
+      "kind": "precisa",
+      "note": "La congruencia del discurso político debe evaluarse frente a políticas y conducta pertinentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0449",
+      "from": "idea-0203",
+      "to": "idea-0149",
+      "kind": "matiza",
+      "note": "La capacidad oratoria no garantiza coherencia distributiva ni validez de las propuestas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0450",
+      "from": "idea-0203",
+      "to": "idea-0003",
+      "kind": "relaciona",
+      "note": "La identificación pública con un grupo no demuestra resultados efectivos en favor de ese grupo.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -11440,6 +14941,53 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura conceptual textual completa: 3224/3224 segmentos. El invitado declara colaboración editorial con el entrevistado de F01 y F02; las coincidencias pueden tener una procedencia común. Se excluyen acusaciones personales no comprobadas, datos íntimos, estereotipos y detalles operativos violentos. El porcentaje mide revisión del texto, no comprobación factual o exhaustividad de posibles interpretaciones.",
+      "completedAt": "2026-12-08"
+    },
+    "F04": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "74ef4bbbed1dc25adb9d7d4c9a51eca801af60e531be0540d2e871ab2eb9ecdd",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2347,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "be5c7081cf21fa5545ceec82cd5dc4527efe565cb6816fbd53182c1474041b32",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue la interpretación histórica atribuida de la objeción editorial; no se consulta ni sustituye por documentación externa. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Corrupción y recurrencia histórica; fiscalización selectiva, prestigio de subordinados, facciones, clientelismo, control informativo e inversión de acusaciones. 11 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "d6ac990876f2eec0c4f126d796e32138e1bd793a6b9953cdd6f42e37103cb93b",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue la interpretación histórica atribuida de la objeción editorial; no se consulta ni sustituye por documentación externa. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Fueros y jurisdicciones, analogías entre épocas, valor de información, narrativas históricas, fiscalidad, conflicto de interés, denunciantes y reparación. 11 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "6de6c181879eadf6125b00c53beb61b99c29e6f7519155bdceb5c5a34dac589f",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue la interpretación histórica atribuida de la objeción editorial; no se consulta ni sustituye por documentación externa. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Lerma: legitimidad y ejercicio del poder, sesgo de confianza, nepotismo, finanzas públicas, exclusión, intermediarios, mercado inmobiliario y protección jurisdiccional. 10 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        },
+        {
+          "start": 1800,
+          "end": 2347,
+          "sha256": "657eda7e47e6ecbfb0843c5ff0401717ae03160bacc39df37b7a198dc8ca36ef",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive y consolidación conceptual. Se distingue la interpretación histórica atribuida de la objeción editorial; no se consulta ni sustituye por documentación externa. Sin cotejo audiovisual ni verificación factual.",
+          "findings": "Fondos reservados, información privilegiada, dignidad humana, responsabilidad por omisión, estraperlo, inspección, revelaciones interesadas y congruencia de discursos; cierre de entrevista. 7 ideas nuevas con primera referencia en este tramo. Relaciones consolidadas al cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura conceptual textual completa: 2347/2347 segmentos. Entrevista de divulgación histórica, no consulta de documentos originales. Los subtítulos presentan posibles errores de reconocimiento en nombres, ordinales, fechas y cifras; no se normalizan silenciosamente ni se dan por verificados. Las analogías contemporáneas y las estimaciones requieren contraste independiente. Se preserva la interpretación atribuida y se excluyen detalles operativos violentos.",
       "completedAt": "2026-12-08"
     }
   }
