@@ -20,6 +20,8 @@ main{max-width:1750px;margin:auto;padding:clamp(17px,2.8vw,42px)}.kicker{color:v
 .list-box{margin-top:17px;overflow:hidden}.list-title{padding:16px 18px;font-size:.88rem;font-weight:750;border-bottom:1px solid var(--stroke)}.idea-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:9px;padding:13px}.idea-list button{display:grid;gap:8px;text-align:left;border:1px solid #435b70;background:#172b3a;color:#ecf3f9;padding:14px;border-radius:9px;min-height:107px}.idea-list button:hover,.idea-list button[aria-current="true"]{border-color:var(--gold)}.idea-list small{font-size:.72rem;color:#b1c7d6}.idea-list .empty-list{color:var(--muted);font-size:.83rem;padding:17px}.footer{border-top:1px solid var(--stroke);margin-top:35px;padding:20px 0 8px;color:var(--muted);font-size:.72rem}
 @media(max-width:1020px){.work{grid-template-columns:1fr}.inspector{position:static;max-height:none}.mode-card{min-height:110px}}
 @media(max-width:640px){.site-right{gap:9px}.site-right .back-label{display:none}.site-right img{width:73px}.mode-shell{grid-template-columns:1fr;gap:9px}.mode-card{min-height:85px;padding:12px 15px}.mode-card small{margin-top:3px}.panel-head{flex-wrap:wrap}#idea-graph{min-height:360px}.stat{flex:1 1 90px;min-width:0;padding:9px}.controls label{width:100%}}
+
+.source-panel{border:1px solid var(--stroke);border-radius:11px;background:var(--panel);margin:0 0 15px;overflow:hidden}.source-panel summary{cursor:pointer;padding:15px 19px;font-size:.86rem;font-weight:750;color:#efd0a0}.source-panel summary span{color:var(--muted);font-weight:500;margin-left:10px;font-size:.76rem}.source-body{padding:0 15px 14px}.source-body p{color:var(--muted);font-size:.77rem}.source-body input{width:min(100%,400px);background:#10202d;border:1px solid #536a7b;border-radius:8px;color:var(--text);padding:9px 12px;margin:6px 0 12px}.source-table-wrap{overflow:auto;max-height:430px;border:1px solid var(--stroke);border-radius:8px}.source-table{border-collapse:collapse;min-width:650px;width:100%;font-size:.76rem}.source-table th,.source-table td{padding:11px;text-align:left;border-bottom:1px solid var(--stroke);vertical-align:middle}.source-table th{position:sticky;top:0;background:#23394a;color:#e5c597;z-index:1}.source-table td:first-child{color:#efc393;font-weight:750}.source-table button{background:#203748;color:#d9ecf8;border:1px solid #536b80;border-radius:6px;text-align:left;padding:6px 8px}.source-table a,.citation-link{color:#a7d6ef;text-decoration:underline;text-underline-offset:3px}.source-bar{height:5px;width:90px;background:#34495b;border-radius:4px;margin-top:5px;overflow:hidden}.source-bar i{display:block;height:100%;background:#c9a46e}.source-table small{display:block;color:var(--muted)}.citation-item{border-left:2px solid #6b95ad;padding:8px 10px;margin:8px 0;background:#162835;border-radius:0 5px 5px 0}.citation-item p{margin:4px 0;font-size:.75rem}.citation-item strong{display:block;font-size:.74rem;color:#c5e0ed}.graph-footer strong{color:var(--gold)}.node-title{pointer-events:none}
 </style>
 </head>
 <body>
@@ -32,15 +34,17 @@ main{max-width:1750px;margin:auto;padding:clamp(17px,2.8vw,42px)}.kicker{color:v
 <span class="kicker">IDEA LAB · Grafo conceptual independiente</span>
 <h1>La Telaraña <em>de las Ideas.</em></h1>
 <p class="intro">Un mapa de afirmaciones, conceptos, mecanismos, objeciones y preguntas. Cada relación explica <strong>cómo se conectan dos ideas</strong>, sin convertir esa conexión en evidencia de que ambas sean ciertas. Comparte referencias documentales con la investigación de entidades, pero mantiene un grafo propio.</p>
-<p class="note"><strong>Investigación inicial.</strong> La primera tesis procede de una nota de lectura, todavía sin libro, autor ni página identificados. Sus conexiones son descomposiciones y preguntas analíticas, <strong>no hallazgos corroborados en las fuentes F01–F82</strong>.</p>
+<p class="note"><strong>Investigación inicial.</strong> La primera tesis de lectura sigue pendiente de identificación bibliográfica. El análisis de fuentes empieza por F01, con cobertura independiente de entidades. Las referencias localizadas acreditan que una idea aparece en el texto, no su veracidad ni la comprobación del audio.</p>
 <div class="stats" role="group" aria-label="Resumen del grafo">
 <div class="stat"><strong id="stat-ideas">0</strong><span>Ideas registradas</span></div>
 <div class="stat"><strong id="stat-links">0</strong><span>Relaciones conceptuales</span></div>
-<div class="stat"><strong id="stat-evidence">0</strong><span>Ideas con evidencia vinculada</span></div>
-</div>
+<div class="stat"><strong id="stat-evidence">0</strong><span>Ideas con referencias a fuentes</span></div>
+<div class="stat"><strong id="stat-sources">0</strong><span>Fuentes únicas al 100 %</span></div></div>
+<details class="source-panel" id="ideas-sources"><summary>Fuentes · análisis de ideas <span id="sources-summary"></span></summary><div class="source-body"><p>Catálogo común con la red de entidades. El porcentaje solo mide segmentos o caracteres revisados buscando ideas. Los duplicados heredan el progreso canónico y no cuentan dos veces.</p><input id="source-query" type="search" placeholder="Buscar por fuente, título o participante…" aria-label="Buscar fuentes"><div class="source-table-wrap" tabindex="0"><table class="source-table"><thead><tr><th>Fuente</th><th>Título / procedencia</th><th>% ideas analizadas</th><th>Ideas vinculadas</th><th>Texto original</th></tr></thead><tbody id="sources-body"></tbody></table></div></div></details>
 <div class="controls">
 <input type="search" id="search" placeholder="Buscar idea, tesis, concepto…" aria-label="Buscar en la red de ideas">
 <label for="kind">Tipo</label><select id="kind" aria-label="Filtrar por tipo de idea"><option value="all">Todos</option><option value="tesis">Tesis</option><option value="mecanismo">Mecanismos</option><option value="concepto">Conceptos</option><option value="objecion">Objeciones</option><option value="metodo">Método</option></select>
+<label for="source-filter">Fuente</label><select id="source-filter" aria-label="Filtrar ideas por fuente"><option value="all">Todas las fuentes</option><option value="reading">Nota de lectura y marco inicial</option></select>
 <button id="focus" type="button" aria-pressed="false" title="Resaltar únicamente las conexiones directas de la idea seleccionada">Conexiones: todas</button>
 <button id="reset" type="button">Restablecer</button>
 </div>
@@ -48,14 +52,15 @@ main{max-width:1750px;margin:auto;padding:clamp(17px,2.8vw,42px)}.kicker{color:v
 <section class="graph-box" aria-label="Grafo de ideas">
 <div class="panel-head"><strong>Mapa de ideas y argumentos</strong><span>Selecciona un nodo para examinar su formulación y relaciones</span></div>
 <svg xmlns="http://www.w3.org/2000/svg" id="idea-graph" viewBox="-520 -390 1040 780" role="group" aria-label="Grafo interactivo de tesis, mecanismos, objeciones y pruebas"></svg>
-<div class="graph-footer"><div class="legend"><span><i></i>Relación conceptual</span><span class="q"><i></i>Cuestiona o matiza</span><span class="m"><i></i>Exige contraste</span></div>Las líneas indican conexiones analíticas, nunca verificación de hechos. Su forma y color no codifican certeza.</div>
+<div class="graph-footer"><div class="legend"><span><i></i>Relación conceptual</span><span class="q"><i></i>Cuestiona o matiza</span><span class="m"><i></i>Exige contraste</span></div><span id="graph-count"></span> Las líneas indican conexiones analíticas, nunca verificación de hechos. Su forma y color no codifican certeza.</div>
 </section>
 <aside class="inspector" id="inspector" aria-live="polite" aria-label="Ficha de la idea seleccionada"></aside>
 </div>
 <section class="list-box" aria-label="Catálogo de ideas"><div class="list-title">Ideas registradas <span id="visible-count" style="color:#a7bac9;font-size:.75rem;font-weight:500"></span></div><div class="idea-list" id="idea-list"></div></section>
 <p class="footer">Este espacio es público y de solo lectura. Las incorporaciones requieren editar los archivos de investigación de IDEA LAB. Las futuras conexiones con fuentes Fxx deberán identificar el pasaje original, su ubicación, procedencia y estado de contraste, conforme al protocolo de La Telaraña.</p>
 </main>
-<script src="./data.js?v=20261208-1"></script>
+<script src="../source-catalog-public.js"></script>
+<script src="./data.js?v=20261208-f01-302"></script>
 <script>
 (function(){
 "use strict";
@@ -64,7 +69,11 @@ var nodes=Array.isArray(data.nodes)?data.nodes:[],edges=Array.isArray(data.edges
 var byId=new Map(nodes.map(function(n){return[n.id,n]}));
 var svg=document.getElementById("idea-graph"),inspector=document.getElementById("inspector");
 var search=document.getElementById("search"),kind=document.getElementById("kind"),focus=document.getElementById("focus"),list=document.getElementById("idea-list");
-var state={selected:null,search:"",kind:"all",focus:false};
+var state={selected:null,search:"",kind:"all",source:"all",focus:false};
+var catalog=window.IDEA_TELARANA_PUBLIC_SOURCES||[],progress=data.sourceProgress||{},sourceFilter=document.getElementById("source-filter");
+var sourceId=function(s){return "F"+String(s.order).padStart(2,"0")};
+var canonicalId=function(s){return s.duplicateOf?"F"+String(s.duplicateOf).padStart(2,"0"):sourceId(s)};
+var sourceById=new Map(catalog.map(function(s){return[sourceId(s),s]}));
 var NS="http://www.w3.org/2000/svg";
 var category={tesis:"Tesis",mecanismo:"Mecanismo",concepto:"Concepto",objecion:"Objeción",metodo:"Método"};
 var status={sin_contrastar:"Sin contrastar",marco_analitico:"Marco analítico",pregunta:"Pregunta abierta",criterio:"Criterio metodológico"};
@@ -73,27 +82,32 @@ function dom(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=c
 function svgEl(tag,attrs){var e=document.createElementNS(NS,tag);Object.keys(attrs||{}).forEach(function(k){e.setAttribute(k,attrs[k])});return e}
 function clean(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
 function words(s,max){var a=String(s).split(/\s+/),out=[""];a.forEach(function(word){var i=out.length-1;if((out[i]+" "+word).trim().length>max&&out[i])out.push(word);else out[i]=(out[i]+" "+word).trim()});return out.slice(0,3)}
-var pre={ "idea-0001":[0,0],"idea-0002":[-285,-120],"idea-0003":[0,-245],"idea-0004":[-300,185],"idea-0005":[295,-155],"idea-0006":[300,185],"idea-0007":[0,255]};
-function position(n,index){if(pre[n.id])return pre[n.id];var theta=index*2.399963,ring=230+Math.sqrt(index)*38;return[Math.cos(theta)*ring,Math.sin(theta)*ring]}
-var pos=new Map(nodes.map(function(n,i){return[n.id,position(n,i)]}));
+var pos=new Map();
 var validEdges=edges.filter(function(e){return byId.has(e.from)&&byId.has(e.to)&&e.from!==e.to});
 function related(a,b){return validEdges.some(function(e){return(e.from===a&&e.to===b)||(e.from===b&&e.to===a)})}
-function available(n){return (state.kind==="all"||n.kind===state.kind)&&(!state.search||clean([n.title,n.statement,n.domain,n.inquiry].join(" ")).includes(clean(state.search)))}
+function sourcesFor(n){return new Set([n.source?.sourceId,...(n.evidence||[]).map(function(e){return e.sourceId})].filter(Boolean))}
+function available(n){var refs=sourcesFor(n);return (state.kind==="all"||n.kind===state.kind)&&(state.source==="all"||(state.source==="reading"?!refs.size:refs.has(state.source)))&&(!state.search||clean([n.title,n.statement,n.domain,n.inquiry,...refs].join(" ")).includes(clean(state.search)))}
 function selectedNeighbours(){var set=new Set([state.selected]);validEdges.forEach(function(e){if(e.from===state.selected)set.add(e.to);if(e.to===state.selected)set.add(e.from)});return set}
 function select(id){state.selected=id;render();if(window.matchMedia("(max-width:1020px)").matches&&id)inspector.scrollIntoView({behavior:"smooth",block:"nearest"})}
 function draw(){
  svg.replaceChildren();
  if(!nodes.length){svg.appendChild(svgEl("text",{x:0,y:0,"text-anchor":"middle",fill:"#bbcad5"})).textContent="No hay ideas registradas";return}
- var visible=new Set(nodes.filter(available).map(function(n){return n.id}));
- var neighbour=selectedNeighbours(),focusActive=state.focus&&state.selected;
+ var filtered=nodes.filter(available),neighbour=selectedNeighbours(),focusActive=state.focus&&state.selected;
+ var candidates=focusActive?filtered.filter(function(n){return neighbour.has(n.id)}):filtered;
+ var shown=candidates.slice(0,60);if(state.selected&&!shown.some(function(n){return n.id===state.selected})){var selected=byId.get(state.selected);if(selected&&candidates.includes(selected))shown=[selected,...shown.slice(0,59)]}
+ var columns=Math.min(4,Math.max(1,Math.ceil(Math.sqrt(shown.length)))),rows=Math.max(1,Math.ceil(shown.length/columns)),dx=240,dy=134;
+ var width=columns*dx+40,height=rows*dy+70;svg.setAttribute("viewBox",(-width/2)+" "+(-height/2)+" "+width+" "+height);
+ pos=new Map(shown.map(function(n,i){return[n.id,[(i%columns-(columns-1)/2)*dx,(Math.floor(i/columns)-(rows-1)/2)*dy]]}));
+ var visible=new Set(shown.map(function(n){return n.id}));document.getElementById("graph-count").textContent=shown.length+" ideas visibles de "+candidates.length+(candidates.length>60?" (usa filtros para explorar el resto). ":" · ");
+ if(!shown.length){svg.appendChild(svgEl("text",{x:0,y:0,"text-anchor":"middle",fill:"#bbcad5"})).textContent="Sin ideas con estos filtros";return}
  validEdges.forEach(function(edge){
   var a=pos.get(edge.from),b=pos.get(edge.to);if(!a||!b)return;
   var dim=!visible.has(edge.from)||!visible.has(edge.to)||(focusActive&&!(edge.from===state.selected||edge.to===state.selected));
   var obj=svgEl("line",{x1:a[0],y1:a[1],x2:b[0],y2:b[1],class:"edge"+((edge.kind==="cuestiona"||edge.kind==="matiza")?" objection":edge.kind==="requiere_prueba"?" prereq":"")+(dim?" muted":((edge.from===state.selected||edge.to===state.selected)?" active":""))});
   var title=svgEl("title");title.textContent=(edgeText[edge.kind]||edge.kind)+": "+byId.get(edge.from).title+" — "+byId.get(edge.to).title+". "+edge.note;obj.appendChild(title);svg.appendChild(obj);
  });
- nodes.forEach(function(n){
-  var point=pos.get(n.id),shown=visible.has(n.id),dim=!shown||(focusActive&&!neighbour.has(n.id));
+ shown.forEach(function(n){
+  var point=pos.get(n.id),dim=false;
   var classes="idea-node"+(n.id===state.selected?" selected":"")+(dim?" muted":"")+(n.kind==="objecion"?" objection":n.kind==="metodo"?" method":n.status==="pregunta"?" question":"");
   var g=svgEl("g",{transform:"translate("+point[0]+","+point[1]+")",class:classes,role:"button",tabindex:"0","aria-label":n.title+", "+(category[n.kind]||n.kind)+", "+(status[n.status]||n.status)});
   var rect=svgEl("rect",{x:-105,y:-40,width:210,height:80,rx:11});g.appendChild(rect);
@@ -112,7 +126,7 @@ function drawInspector(){
   inspector.appendChild(dom("span","mini-label","Cuaderno de ideas"));
   inspector.appendChild(dom("h2",null,"Selecciona una idea"));
   inspector.appendChild(dom("p","muted","Pulsa cualquier nodo o ficha del listado para ver la formulación, las objeciones, la procedencia y las conexiones."));
-  inspector.appendChild(dom("p","muted","Las relaciones todavía son conceptuales; el grafo no contiene verificaciones documentales asociadas."));
+  inspector.appendChild(dom("p","muted","Las referencias documentan la atribución textual. Los argumentos y su validez requieren contraste independiente."));
   return;
  }
  var n=byId.get(state.selected);inspector.appendChild(dom("span","mini-label",(category[n.kind]||n.kind)+" · "+(status[n.status]||n.status)));
@@ -120,7 +134,9 @@ function drawInspector(){
  inspector.appendChild(dom("p",null,n.statement));
  inspector.appendChild(prop("Ámbito",n.domain||"Por determinar"));
  inspector.appendChild(prop("Procedencia",n.source?.title?String(n.source.title)+" · "+(n.source.author||"autor pendiente")+" · "+(n.source.location||"localización pendiente"):n.source?.label||"Desglose conceptual editorial, no atribuido a una fuente externa"));
- inspector.appendChild(prop("Referencias verificadas",n.evidence?.length?String(n.evidence.length)+" referencias registradas":"Ninguna: no se ha contrastado en transcripciones ni documentos primarios"));
+ inspector.appendChild(dom("h3",null,"Referencias y atribución · "+(n.evidence||[]).length));
+ if(!n.evidence?.length)inspector.appendChild(dom("p","muted","Sin referencias documentales localizadas todavía."));
+ (n.evidence||[]).forEach(function(e){var item=dom("div","citation-item"),s=sourceById.get(e.sourceId);item.appendChild(dom("strong",null,e.sourceId+" · "+e.anchor+" · "+(e.speaker||"Interviniente pendiente")));item.appendChild(dom("p",null,e.description||"Referencia textual"));item.appendChild(dom("p","muted",e.verifiedFromCanonical?"Pasaje localizado en texto canónico; no equivale a hecho corroborado.":"Pendiente de lectura canónica."));if(s?.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var a=dom("a","citation-link","Ver fuente original");a.href=s.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";item.appendChild(a)}inspector.appendChild(item)});
  inspector.appendChild(prop("Qué hay que comprobar",n.inquiry||"Sin pregunta de contraste registrada"));
  if(n.editorial)inspector.appendChild(prop("Precaución",n.editorial));
  var es=validEdges.filter(function(e){return e.from===n.id||e.to===n.id});
@@ -140,14 +156,25 @@ function drawList(){
   btn.addEventListener("click",function(){select(n.id)});list.appendChild(btn)
  });
 }
+function coverage(id){var p=progress[id];if(!p||!p.totalUnits)return 0;var end=(p.batches||[]).reduce(function(x,b){return x+(b.end-b.start)},0);return Math.round(10000*end/p.totalUnits)/100}
+function selectSource(id){state.source=id;sourceFilter.value=id;state.selected=null;state.focus=false;render()}
+function drawSources(){var query=clean(document.getElementById("source-query").value),body=document.getElementById("sources-body");body.replaceChildren();var unique=catalog.filter(function(s){return !s.duplicateOf}),done=unique.filter(function(s){return coverage(sourceId(s))===100}).length,started=unique.filter(function(s){return coverage(sourceId(s))>0}).length;document.getElementById("stat-sources").textContent=done+" / "+unique.length;document.getElementById("sources-summary").textContent=catalog.length+" entradas · "+unique.length+" únicas · "+started+" iniciadas · "+done+" completas";
+ catalog.filter(function(s){return !query||clean([sourceId(s),s.title,s.creator,(s.participants||[]).join(" ")].join(" ")).includes(query)}).forEach(function(s){var tr=dom("tr"),id=canonicalId(s),p=coverage(id),count=nodes.filter(function(n){return sourcesFor(n).has(id)}).length;
+ tr.appendChild(dom("td",null,sourceId(s)));var title=dom("td"),button=dom("button",null,s.title);button.type="button";button.addEventListener("click",function(){selectSource(id)});title.appendChild(button);if(s.duplicateOf)title.appendChild(dom("small",null,"Duplicado de "+id));else if(s.creator)title.appendChild(dom("small",null,s.creator));tr.appendChild(title);
+ var cell=dom("td");cell.appendChild(dom("strong",null,p.toLocaleString("es-ES",{maximumFractionDigits:2})+" %"));var bar=dom("div","source-bar"),fill=dom("i");fill.style.width=p+"%";bar.appendChild(fill);cell.appendChild(bar);if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+" unidades"));tr.appendChild(cell);tr.appendChild(dom("td",null,count));var original=dom("td");if(s.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var link=dom("a",null,"Abrir ↗");link.href=s.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";original.appendChild(link)}else original.textContent="—";tr.appendChild(original);body.appendChild(tr)})
+}
 function render(){draw();drawInspector();drawList();focus.textContent=state.focus?"Conexiones: foco":"Conexiones: todas";focus.setAttribute("aria-pressed",String(state.focus))}
+catalog.filter(function(s){return !s.duplicateOf}).forEach(function(s){var o=dom("option",null,sourceId(s)+" · "+s.title);o.value=sourceId(s);sourceFilter.appendChild(o)});
+sourceFilter.addEventListener("change",function(){selectSource(sourceFilter.value)});
+document.getElementById("source-query").addEventListener("input",drawSources);
+drawSources();
 document.getElementById("stat-ideas").textContent=nodes.length;
 document.getElementById("stat-links").textContent=validEdges.length;
 document.getElementById("stat-evidence").textContent=nodes.filter(function(n){return Array.isArray(n.evidence)&&n.evidence.length>0}).length;
 search.addEventListener("input",function(){state.search=search.value;render()});
 kind.addEventListener("change",function(){state.kind=kind.value;render()});
 focus.addEventListener("click",function(){state.focus=!state.focus;render()});
-document.getElementById("reset").addEventListener("click",function(){search.value="";kind.value="all";state={selected:null,search:"",kind:"all",focus:false};render()});
+document.getElementById("reset").addEventListener("click",function(){search.value="";kind.value="all";sourceFilter.value="all";state={selected:null,search:"",kind:"all",source:"all",focus:false};render()});
 render();
 })();
 </script>
