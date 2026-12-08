@@ -395,7 +395,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=6664s"
         }
-      ]
+      ],
+      "x": 24500,
+      "y": 800
     },
     {
       "id": "f81-pedro-sanchez",
@@ -427,7 +429,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 800
     },
     {
       "id": "f81-jordi-wild",
@@ -459,7 +463,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 800
     },
     {
       "id": "f81-gobierno-de-espana",
@@ -491,7 +497,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=218s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 800
     },
     {
       "id": "f81-psoe",
@@ -523,7 +531,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 800
     },
     {
       "id": "f81-partido-popular",
@@ -555,7 +565,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=6543s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 1005
     },
     {
       "id": "f81-alberto-nunez-feijoo",
@@ -587,7 +599,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=6543s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 1005
     },
     {
       "id": "f81-ada-colau",
@@ -622,7 +636,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 1005
     },
     {
       "id": "f81-vox",
@@ -654,7 +670,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=6543s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 1005
     },
     {
       "id": "f81-santiago-abascal",
@@ -686,7 +704,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=6543s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 1005
     },
     {
       "id": "f81-mariano-rajoy",
@@ -721,7 +741,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 1210
     },
     {
       "id": "f81-oscar-puente",
@@ -753,7 +775,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=844s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 1210
     },
     {
       "id": "f81-adif",
@@ -785,7 +809,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=844s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 1210
     },
     {
       "id": "f81-renfe",
@@ -817,7 +843,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=844s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 1210
     },
     {
       "id": "f81-accidentes-ferroviarios-de-2026",
@@ -849,7 +877,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=844s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 1210
     },
     {
       "id": "f81-ceuta",
@@ -881,7 +911,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=1738s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 1415
     },
     {
       "id": "f81-marruecos",
@@ -913,7 +945,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=1738s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 1415
     },
     {
       "id": "f81-cni",
@@ -945,7 +979,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=1738s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 1415
     },
     {
       "id": "f81-regularizacion-de-extranjeros",
@@ -977,7 +1013,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=3091s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 1415
     },
     {
       "id": "f81-seguridad-social",
@@ -1009,7 +1047,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=3091s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 1415
     },
     {
       "id": "f81-jose-luis-abalos",
@@ -1041,7 +1081,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4040s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 1620
     },
     {
       "id": "f81-koldo-garcia",
@@ -1073,7 +1115,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4040s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 1620
     },
     {
       "id": "f81-santos-cerdan",
@@ -1105,7 +1149,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4040s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 1620
     },
     {
       "id": "f81-leire-diez",
@@ -1137,7 +1183,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4785s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 1620
     },
     {
       "id": "f81-jose-luis-rodriguez-zapatero",
@@ -1169,7 +1217,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4785s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 1620
     },
     {
       "id": "f81-plus-ultra-lineas-aereas",
@@ -1201,7 +1251,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4785s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 1825
     },
     {
       "id": "f81-sepi",
@@ -1233,7 +1285,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=4785s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 1825
     },
     {
       "id": "f81-ley-12-2023-por-el-derecho-a-la-vivienda",
@@ -1268,7 +1322,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 1825
     },
     {
       "id": "f81-vivienda-publica",
@@ -1303,7 +1359,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 1825
     },
     {
       "id": "f81-ley-organica-1-2024-de-amnistia",
@@ -1338,7 +1396,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 1825
     },
     {
       "id": "f81-eh-bildu",
@@ -1373,7 +1433,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 2030
     },
     {
       "id": "f81-pablo-iglesias",
@@ -1408,7 +1470,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24870,
+      "y": 2030
     },
     {
       "id": "f81-podemos",
@@ -1443,7 +1507,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25240,
+      "y": 2030
     },
     {
       "id": "f81-donald-trump",
@@ -1475,7 +1541,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=6664s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25610,
+      "y": 2030
     },
     {
       "id": "f81-ivan-munoz",
@@ -1507,7 +1575,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 25980,
+      "y": 2030
     },
     {
       "id": "f81-javier-collado",
@@ -1539,7 +1609,9 @@ window.IDEA_TELARANA_F81_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=mStOFBvToUI&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24500,
+      "y": 2235
     }
   ],
   "edges": [

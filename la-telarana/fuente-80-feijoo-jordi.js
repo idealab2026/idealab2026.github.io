@@ -395,7 +395,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=4939s"
         }
-      ]
+      ],
+      "x": 22600,
+      "y": 800
     },
     {
       "id": "f80-alberto-nunez-feijoo",
@@ -427,7 +429,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22970,
+      "y": 800
     },
     {
       "id": "f80-jordi-wild",
@@ -459,7 +463,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23340,
+      "y": 800
     },
     {
       "id": "f80-partido-popular",
@@ -491,7 +497,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=273s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23710,
+      "y": 800
     },
     {
       "id": "f80-vox",
@@ -523,7 +531,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=273s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24080,
+      "y": 800
     },
     {
       "id": "f80-pedro-sanchez",
@@ -558,7 +568,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22600,
+      "y": 1005
     },
     {
       "id": "f80-psoe",
@@ -593,7 +605,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22970,
+      "y": 1005
     },
     {
       "id": "f80-santiago-abascal",
@@ -625,7 +639,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=273s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23340,
+      "y": 1005
     },
     {
       "id": "f80-ada-colau",
@@ -657,7 +673,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=4939s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23710,
+      "y": 1005
     },
     {
       "id": "f80-xunta-de-galicia",
@@ -689,7 +707,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=1997s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24080,
+      "y": 1005
     },
     {
       "id": "f80-sistema-publico-de-pensiones",
@@ -721,7 +741,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=1161s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22600,
+      "y": 1210
     },
     {
       "id": "f80-autonomos",
@@ -753,7 +775,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=1731s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22970,
+      "y": 1210
     },
     {
       "id": "f80-seguridad-social",
@@ -785,7 +809,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=1161s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23340,
+      "y": 1210
     },
     {
       "id": "f80-otan",
@@ -817,7 +843,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=1997s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23710,
+      "y": 1210
     },
     {
       "id": "f80-ceuta",
@@ -849,7 +877,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=2467s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24080,
+      "y": 1210
     },
     {
       "id": "f80-marruecos",
@@ -881,7 +911,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=2467s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22600,
+      "y": 1415
     },
     {
       "id": "f80-cni",
@@ -913,7 +945,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=2467s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22970,
+      "y": 1415
     },
     {
       "id": "f80-ingreso-minimo-vital",
@@ -945,7 +979,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=2956s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23340,
+      "y": 1415
     },
     {
       "id": "f80-marcial-dorado",
@@ -980,7 +1016,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23710,
+      "y": 1415
     },
     {
       "id": "f80-mariano-rajoy",
@@ -1015,7 +1053,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24080,
+      "y": 1415
     },
     {
       "id": "f80-caso-gurtel",
@@ -1050,7 +1090,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22600,
+      "y": 1620
     },
     {
       "id": "f80-isabel-diaz-ayuso",
@@ -1082,7 +1124,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=4357s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22970,
+      "y": 1620
     },
     {
       "id": "f80-donald-trump",
@@ -1114,7 +1158,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=4696s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23340,
+      "y": 1620
     },
     {
       "id": "f80-union-europea",
@@ -1146,7 +1192,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=1997s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23710,
+      "y": 1620
     },
     {
       "id": "f80-felipe-gonzalez",
@@ -1178,7 +1226,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=273s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24080,
+      "y": 1620
     },
     {
       "id": "f80-koldo-garcia",
@@ -1213,7 +1263,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22600,
+      "y": 1825
     },
     {
       "id": "f80-jose-luis-abalos",
@@ -1248,7 +1300,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 22970,
+      "y": 1825
     },
     {
       "id": "f80-santos-cerdan",
@@ -1283,7 +1337,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           ]
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23340,
+      "y": 1825
     },
     {
       "id": "f80-ivan-munoz",
@@ -1315,7 +1371,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 23710,
+      "y": 1825
     },
     {
       "id": "f80-javier-collado",
@@ -1347,7 +1405,9 @@ window.IDEA_TELARANA_F80_REVIEW = {
           "transcriptSource": "https://www.youtube.com/watch?v=1YlGArMx_N4&t=0s"
         }
       ],
-      "topic3d": "espana"
+      "topic3d": "espana",
+      "x": 24080,
+      "y": 1825
     }
   ],
   "edges": [
