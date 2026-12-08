@@ -47,6 +47,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre transferencia de marcos discursivos entre organizaciones; no acredita exclusividad de manipulación ideológica."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
         }
       ],
       "editorial": "Atribución ideológica pendiente de prueba. Recogida como tesis a investigar, no como hecho acreditado."
@@ -100,6 +113,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de reformulación de una crítica como amenaza a un gobernante."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
         }
       ],
       "editorial": "Mecanismo candidato, todavía sin referencias documentales incorporadas a este grafo."
@@ -153,6 +179,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Distingue oratoria y actuaciones atribuidas a un dirigente."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
         }
       ],
       "editorial": "Distinción conceptual; no es una medición de opinión pública."
@@ -193,6 +232,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de la copla popular como representación social de la corrupción atribuida a Lerma."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Directorio completo de 131 filas, con estado, causas y tipos de delito atribuidos por el editor."
         }
       ],
       "editorial": "Pregunta de investigación, no resultado demostrado."
@@ -233,6 +285,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "El entrevistado afirma que determinadas prácticas no se limitarían a una corriente, sin aportar comparación comprobada."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
         }
       ],
       "editorial": "Contrapregunta necesaria para no dar por probada una generalización."
@@ -286,6 +351,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La valoración de un discurso persuasivo requiere separar forma y contenido, según el debate."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
         }
       ],
       "editorial": "Criterio para evaluar afirmaciones sin convertir las interpretaciones en hechos."
@@ -339,6 +417,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La historiadora identifica actas municipales y un proceso como base documental de un relato."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6733–7389 (fin excluido)",
+          "characterRange": [
+            6733,
+            7389
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Se identifica documentación judicial que debería recuperarse para el contraste."
         }
       ],
       "editorial": "Requisito metodológico, no prueba de una tesis concreta."
@@ -588,6 +679,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de prudencia editorial respecto de una institución."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
         }
       ],
       "editorial": "Relato de parte sin contraste. Editar no implica por sí mismo censura ni manipulación."
@@ -686,6 +790,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato sobre acceso desigual al rey y tratamiento de información por su secretario."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9288–9866 (fin excluido)",
+          "characterRange": [
+            9288,
+            9866
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha describe una investigación sobre información financiera y rastreo de pagos."
         }
       ],
       "editorial": "La relación es analítica; las acusaciones sobre actuaciones concretas no están corroboradas."
@@ -823,6 +940,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Los interlocutores distinguen su valoración de un descendiente de los hechos atribuidos a antepasados."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 8303–9287 (fin excluido)",
+          "characterRange": [
+            8303,
+            9287
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha distingue el alcance de una pieza respecto de personas relacionadas con la causa principal."
         }
       ],
       "editorial": "Distinción conceptual atribuida al entrevistado; no valida sus acusaciones contra personas concretas."
@@ -993,6 +1123,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Propuesta de perfil general de corrupción que requeriría criterios y evidencia, no solo coincidencias narrativas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
         }
       ],
       "editorial": "Observación del discurso; no demuestra intención de manipular ni confirma las proposiciones del montaje."
@@ -1137,6 +1280,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre fiscalización desigual."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 7390–7787 (fin excluido)",
+          "characterRange": [
+            7390,
+            7787
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "El editor explica una jurisdicción particular por la condición de aforado."
         }
       ],
       "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
@@ -1209,6 +1365,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de posible conflicto de interés en la dirección de una investigación."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 4192–4610 (fin excluido)",
+          "characterRange": [
+            4192,
+            4610
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha atribuye a una investigación el examen de una posible interferencia judicial."
         }
       ],
       "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
@@ -1242,6 +1411,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Crítica a lo que el entrevistado considera decisiones contradictorias respecto de la misma procedencia probatoria."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
         }
       ],
       "editorial": "No hay contradicción lógica automática: investigar a una persona no invalida necesariamente todas las pruebas que aporte. El caso concreto no se ha corroborado."
@@ -1982,6 +2164,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de decisiones públicas con supuestos efectos patrimoniales privados."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 1484–1949 (fin excluido)",
+          "characterRange": [
+            1484,
+            1949
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha presenta una investigación sobre posible utilización de una posición para favorecer intereses particulares."
         }
       ],
       "editorial": "La distinción es alegada; no acredita la inexistencia de conflictos de interés."
@@ -2120,6 +2315,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpreta la red de nombramientos como subordinación de funciones a intereses particulares."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 4611–5032 (fin excluido)",
+          "characterRange": [
+            4611,
+            5032
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha plantea presuntas irregularidades en decisiones de adjudicación."
         }
       ],
       "editorial": "Se conserva la tesis general, sin dar por acreditada la atribución concreta."
@@ -2251,6 +2459,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Mención de estimaciones de riqueza histórica y equivalencias que requieren comprobar metodología."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3760–4191 (fin excluido)",
+          "characterRange": [
+            3760,
+            4191
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La recopilación formula una cifra de fraude fiscal pendiente de comprobación documental."
         }
       ],
       "editorial": "Una operación grande o una sociedad con poco capital no prueba por sí sola una infracción."
@@ -2717,6 +2938,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Vincula exigencia de responsabilidades y uso de impuestos para sus fines."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9867–10546 (fin excluido)",
+          "characterRange": [
+            9867,
+            10546
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha presenta una investigación sobre gestión de alertas y respuesta institucional."
         }
       ],
       "editorial": "No se validan los importes ni las responsabilidades personales mencionadas."
@@ -3091,6 +3325,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre el valor de información obtenida por quien tuvo acceso a una autoridad."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 4192–4610 (fin excluido)",
+          "characterRange": [
+            4192,
+            4610
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha alude a supuestas actuaciones de descrédito y presión, no verificadas."
         }
       ],
       "editorial": "No se imputan conductas a personas ni medios como hechos verificados."
@@ -3209,6 +3456,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de discrepancias entre participantes y reclamos de beneficios."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 11243–12345 (fin excluido)",
+          "characterRange": [
+            11243,
+            12345
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Listado editorial de tipos penales y recuentos."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -3471,6 +3731,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Hipótesis de uso posterior de información con una finalidad distinta; no se verifica."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 973–1483 (fin excluido)",
+          "characterRange": [
+            973,
+            1483
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha relata una atribución de divulgación de comunicaciones confidenciales."
         }
       ],
       "editorial": "No se certifican la existencia, condiciones ni uso concreto de los registros."
@@ -3694,6 +3967,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de recaudación y transferencias con supuestas pérdidas intermedias."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 10547–11241 (fin excluido)",
+          "characterRange": [
+            10547,
+            11241
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha presenta una investigación de pagos presuntamente carentes de contrato."
         }
       ],
       "editorial": "La diferencia de importes no prueba por sí sola corrupción ni se validan las cifras."
@@ -4762,6 +5048,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de privilegios eclesiásticos y valoración moral de su uso."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -4972,6 +5271,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Distinción entre titularidad regia y ejercicio efectivo del gobierno."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6733–7389 (fin excluido)",
+          "characterRange": [
+            6733,
+            7389
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha alude a actuaciones judiciales para requerir información y documentación."
         }
       ],
       "editorial": "No se adoptan las interpretaciones del entrevistado sobre presupuesto, elecciones o cumplimiento de resoluciones."
@@ -5504,6 +5816,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Analogía expresa entre conflictos jurídicos históricos e instituciones contemporáneas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 729–11243 (fin excluido)",
+          "characterRange": [
+            729,
+            11243
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Las tarjetas describen causas de naturaleza diferente agrupadas por el editor."
         }
       ],
       "editorial": "Objeción editorial; no se reproducen imputaciones ni datos personales de las comparaciones."
@@ -5826,6 +6151,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de beneficios económicos asociados a actividades de explotación ilícita."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3760–4191 (fin excluido)",
+          "characterRange": [
+            3760,
+            4191
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha formula alegaciones de actividad económica ilícita y posible riesgo de corrupción."
         }
       ],
       "editorial": "No se acreditan precios, cantidades, casos ni una participación institucional concreta."
@@ -6010,6 +6348,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Estimación retrospectiva de una proporción de PIB cuya metodología no consta."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Recuento interno: 131 filas, 141 asociaciones persona–causa declaradas, 8 filas con más de una causa; 114 investigados, 15 condenados y 2 procesados según el campo de estado. No verifica los estados judiciales."
         }
       ],
       "editorial": "Cambiar una cifra no demuestra por sí solo manipulación; no se validan las cifras de la entrevista."
@@ -6240,6 +6591,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación del origen y persistencia de narrativas sobre la historia española."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -6470,6 +6834,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Inferencia inicial a partir de un beneficio político percibido, sin prueba causal."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9867–10546 (fin excluido)",
+          "characterRange": [
+            9867,
+            10546
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La página describe una causa por una crisis fronteriza; su inclusión no acredita planificación o causalidad."
         }
       ],
       "editorial": "Objeción editorial; no se adopta la máxima como criterio válido para demostrar intención."
@@ -6871,6 +7248,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Presentación laudatoria de la invitada; su autoridad profesional no sustituye referencias originales."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 8303–9287 (fin excluido)",
+          "characterRange": [
+            8303,
+            9287
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha identifica referencias secundarias a informes y actuaciones que requieren consulta independiente."
         }
       ],
       "editorial": "Objeción editorial: no se presume mala fe por promocionar una obra. F01 y F02 comparten al entrevistado."
@@ -6930,6 +7320,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Describe una red histórica de intereses y patronazgo."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 1950–2434 (fin excluido)",
+          "characterRange": [
+            1950,
+            2434
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha formula una investigación sobre criterios de contratación y una posible designación vinculada al parentesco."
         }
       ],
       "editorial": "No se valida la existencia de las redes concretas ni se utiliza la orientación sexual como indicador de afiliación, conducta o influencia."
@@ -6989,6 +7392,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de vínculos familiares y puestos que exige contrastar decisiones y méritos."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Directorio completo de 131 filas, con estado, causas y tipos de delito atribuidos por el editor."
         }
       ],
       "editorial": "No se publican las alegaciones íntimas ni se respalda la existencia de un colectivo organizado por orientación sexual."
@@ -7035,6 +7451,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de supuesto favorecimiento de una actividad regulada y de intervención inspectora posterior."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6186–6732 (fin excluido)",
+          "characterRange": [
+            6186,
+            6732
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha atribuye a una investigación posibles comisiones a cambio de facilitar relaciones con la administración."
         }
       ],
       "editorial": "No se acredita el acuerdo ni se reproducen detalles sobre vigilancia o personas privadas."
@@ -7153,6 +7582,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La historiadora refiere documentación que no se incorpora literalmente a la entrevista."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6733–7389 (fin excluido)",
+          "characterRange": [
+            6733,
+            7389
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La web relata el contenido y requerimientos de un auto, sin sustituir el auto original."
         }
       ],
       "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
@@ -7502,6 +7944,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de operaciones patrimoniales cuyo control efectivo y precios deben acreditarse."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3760–4191 (fin excluido)",
+          "characterRange": [
+            3760,
+            4191
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha describe una investigación que abarca varias sociedades."
         }
       ],
       "editorial": "No se acredita titularidad oculta, delito financiero ni responsabilidad de personas concretas."
@@ -8133,6 +8588,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión de responsabilidad de dirigentes y de quienes ejecutan tareas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9867–10546 (fin excluido)",
+          "characterRange": [
+            9867,
+            10546
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha presenta una investigación de posibles responsabilidades por decisiones y respuesta institucional."
         }
       ],
       "editorial": "La orden de un superior no exime automáticamente al ejecutor de responsabilidad jurídica."
@@ -8738,6 +9206,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Retoma la continuidad histórica y la propuesta de identificar un patrón."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
         }
       ],
       "editorial": "Una selección de episodios no permite estimar una tasa histórica ni demostrar que una sociedad no haya cambiado."
@@ -8988,6 +9469,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Alude a problemas de llegada de fondos a su destino."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 10547–11241 (fin excluido)",
+          "characterRange": [
+            10547,
+            11241
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La descripción editorial de pagos plantea la necesidad de reconstruir su finalidad y autorización."
         }
       ],
       "editorial": "La anécdota sobre proporciones de reparto no es un dato contable verificado."
@@ -9034,6 +9528,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera el modelo de redes clientelares y distribución de puestos."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6186–6732 (fin excluido)",
+          "characterRange": [
+            6186,
+            6732
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha presenta supuestos intercambios de favores e intermediación en acceso a la administración."
         }
       ],
       "editorial": "La estructura piramidal es una interpretación de los casos expuestos, no un grafo de relaciones históricas comprobadas."
@@ -9205,6 +9712,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre la fuerza de los fueros y la respuesta del poder central."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 7390–7787 (fin excluido)",
+          "characterRange": [
+            7390,
+            7787
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha atribuye la competencia de un tribunal a una condición de aforamiento."
         }
       ],
       "editorial": "No equivale a afirmar que los fueros históricos y los aforamientos actuales sean la misma institución."
@@ -9251,6 +9771,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato del acceso al cardenalato y de la protección eclesiástica que la historiadora le atribuye."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 7390–7787 (fin excluido)",
+          "characterRange": [
+            7390,
+            7787
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ejemplo editorial de jurisdicción específica; no permite inferir impunidad."
         }
       ],
       "editorial": "No se confirma el efecto jurídico concreto descrito ni se considera equivalente a la figura contemporánea del aforamiento."
@@ -9455,6 +9988,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de una intervención municipal que reclama destinar los impuestos a su finalidad y señala cargas sociales."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3760–4191 (fin excluido)",
+          "characterRange": [
+            3760,
+            4191
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La fuente atribuye un importe de fraude fiscal que, de acreditarse, sería relevante para el análisis del perjuicio público."
         }
       ],
       "editorial": "No se toman como cifras verificadas las proporciones ilustrativas de la entrevista."
@@ -9810,6 +10356,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión del papel de familiares en una red de favores."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 1950–2434 (fin excluido)",
+          "characterRange": [
+            1950,
+            2434
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha plantea una cuestión sobre selección por mérito frente a supuesto favorecimiento familiar."
         }
       ],
       "editorial": "El parentesco por sí solo no prueba nepotismo ni falta de méritos."
@@ -9994,6 +10553,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de la vuelta a Madrid y de una segunda revalorización patrimonial."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 5744–6185 (fin excluido)",
+          "characterRange": [
+            5744,
+            6185
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha aborda posibles decisiones administrativas con efectos sobre intereses patrimoniales."
         }
       ],
       "editorial": "Se recoge la interpretación de la entrevista; las proporciones de propiedad, precios y beneficios no se dan por acreditadas."
@@ -10119,6 +10691,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera la hipótesis de beneficios particulares y redes de intereses."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3352–3759 (fin excluido)",
+          "characterRange": [
+            3352,
+            3759
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La descripción de posibles pagos bajo investigación plantea una cuestión de trazabilidad y supervisión."
         }
       ],
       "editorial": "No se adoptan los usos específicos atribuidos sin documentación; la existencia de una partida reservada no implica corrupción."
@@ -10152,6 +10737,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento explícito sobre información privilegiada, influencia y oportunidades ferroviarias."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 5033–5743 (fin excluido)",
+          "characterRange": [
+            5033,
+            5743
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha presenta una investigación de supuestas influencias en una operación de apoyo empresarial."
         }
       ],
       "editorial": "No se acredita tráfico de influencias o beneficiarios específicos."
@@ -10244,6 +10842,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relaciona la pérdida de legitimidad institucional con decisiones y tolerancia atribuidas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9867–10546 (fin excluido)",
+          "characterRange": [
+            9867,
+            10546
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha formula una investigación de responsabilidades por gestión de alertas."
         }
       ],
       "editorial": "No se establece responsabilidad jurídica individual por omisión sin probar sus elementos."
@@ -10277,6 +10888,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de actuación policial pese a permisos administrativos atribuidos."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 5744–6185 (fin excluido)",
+          "characterRange": [
+            5744,
+            6185
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha distingue una concesión administrativa de las posibles irregularidades investigadas."
         }
       ],
       "editorial": "No se valida aquí la legalidad concreta de los permisos ni los detalles del caso."
@@ -10359,6 +10983,985 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "La valoración histórica es de los participantes; no se equipara automáticamente nivel de vida con incoherencia política."
+    },
+    {
+      "id": "idea-0204",
+      "title": "Situación procesal y presunción de inocencia",
+      "statement": "La fuente clasifica personas como investigadas, procesadas o condenadas. Es necesario distinguir cada situación, el grado de firmeza de una resolución y el procedimiento al que corresponde, sin convertir una investigación en una declaración de culpabilidad.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 0–729 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar las resoluciones originales de cada causa y fecha de corte; comprobar el estado, los hechos atribuidos y la firmeza por separado.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Directorio completo de 131 filas, con estado, causas y tipos de delito atribuidos por el editor."
+        }
+      ],
+      "editorial": "La portada contiene un aviso, pero sus formulaciones sobre condenas y firmeza no sustituyen la comprobación jurídica individual. La lista se trata como una clasificación editorial, no como certificación de antecedentes."
+    },
+    {
+      "id": "idea-0205",
+      "title": "Estado procesal por persona y causa",
+      "statement": "Un único estado asignado a cada persona puede ocultar diferencias entre procedimientos: una persona puede figurar con una condena en una causa y con una investigación abierta en otra. La unidad de evaluación debe distinguir cada asociación persona–causa.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 17015–48854 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Normalizar la información por persona, procedimiento, fase, resolución, fecha y firmeza; evitar extender una condena a otros hechos.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Recuento interno: 131 filas, 141 asociaciones persona–causa declaradas, 8 filas con más de una causa; 114 investigados, 15 condenados y 2 procesados según el campo de estado. No verifica los estados judiciales."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17674–18297 (fin excluido)",
+          "characterRange": [
+            17674,
+            18297
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ejemplo editorial de una ficha que combina una condena atribuida con otras investigaciones pendientes."
+        }
+      ],
+      "editorial": "La copia contiene 141 asociaciones declaradas en el campo causa, correspondientes a 131 filas; las notas de algunas fichas mencionan otras causas, por lo que 141 no es un recuento exhaustivo de procedimientos individuales."
+    },
+    {
+      "id": "idea-0206",
+      "title": "Unidad estadística y deduplicación de imputaciones",
+      "statement": "El recuento de menciones de tipos penales no coincide necesariamente con el de personas distintas. En la copia de F05, una ficha repite cohecho: el total publicado de 30 coincide con menciones, mientras que al deduplicar por ficha se obtienen 29.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 11243–12345 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Definir si se cuentan personas únicas, asociaciones persona–delito, menciones o imputaciones en distintas causas; conservar claves y reglas de deduplicación.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 11243–12345 (fin excluido)",
+          "characterRange": [
+            11243,
+            12345
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Listado editorial de tipos penales y recuentos."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 24777–25350 (fin excluido)",
+          "characterRange": [
+            24777,
+            25350
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "En esta ficha se repite literalmente la etiqueta cohecho; el recuento sin duplicados por fila es 29 personas y el recuento de menciones es 30."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Recuento interno: 131 filas, 141 asociaciones persona–causa declaradas, 8 filas con más de una causa; 114 investigados, 15 condenados y 2 procesados según el campo de estado. No verifica los estados judiciales."
+        }
+      ],
+      "editorial": "Resultado de una auditoría aritmética interna, no una revisión de los delitos atribuidos ni de los expedientes judiciales."
+    },
+    {
+      "id": "idea-0207",
+      "title": "Máximo penal teórico frente a pena efectiva",
+      "statement": "F05 suma máximos teóricos de penas, solicitudes y otras partidas para presentar un horizonte agregado. La suma publicada es reproducible, pero no equivale a condena, pronóstico, tiempo efectivo de cumplimiento ni medida directa de culpabilidad.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 12345–17015 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Reproducir el cálculo por persona, causa, tipo penal, grado, concurso, firmeza y reglas aplicables; separar máximos de peticiones y condenas.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 13850–17015 (fin excluido)",
+          "characterRange": [
+            13850,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Las 27 filas cuantificadas del desglose suman aritméticamente 2.444; la corrección de los sumandos y su compatibilidad jurídica no están verificadas."
+        }
+      ],
+      "editorial": "Se ha verificado solo la suma interna de las cifras impresas. No se validan el baremo legal, los hechos ni la expectativa de penas."
+    },
+    {
+      "id": "idea-0208",
+      "title": "Coherencia de versiones en conjuntos de datos judiciales",
+      "statement": "Una publicación puede conservar cifras y descripciones de distintas actualizaciones. F05 enumera 19 causas pero una tarjeta conserva una referencia a doce; el texto del horizonte penal menciona 97 personas mientras el directorio y otro apartado indican 131.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 0–729 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Asignar fecha de corte y versión a cada dato; reconciliar discrepancias sin corregir silenciosamente el original.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 973–1483 (fin excluido)",
+          "characterRange": [
+            973,
+            1483
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La tarjeta contiene una referencia a doce casos que no coincide con los diecinueve del encabezado."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Recuento interno: 131 filas, 141 asociaciones persona–causa declaradas, 8 filas con más de una causa; 114 investigados, 15 condenados y 2 procesados según el campo de estado. No verifica los estados judiciales."
+        }
+      ],
+      "editorial": "La incoherencia interna está localizada en la copia archivada; no se presume la causa de la discrepancia ni la intención del editor."
+    },
+    {
+      "id": "idea-0209",
+      "title": "Trazabilidad judicial por afirmación y resolución",
+      "statement": "La web indica tribunales, causas, algunos números de diligencias y descripciones editoriales, pero la ficha recopilatoria no equivale al documento original que acredita cada actuación. El contraste debe alcanzar la proposición individual.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 6733–7389 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar la resolución o documento pertinente, fecha, órgano y pasaje exacto; distinguir fuente primaria de resumen secundario.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6733–7389 (fin excluido)",
+          "characterRange": [
+            6733,
+            7389
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La tarjeta identifica un auto y documentación requerida por un juzgado."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 8303–9287 (fin excluido)",
+          "characterRange": [
+            8303,
+            9287
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha identifica diligencias, órganos y una apertura de pieza según el editor."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Directorio completo de 131 filas, con estado, causas y tipos de delito atribuidos por el editor."
+        }
+      ],
+      "editorial": "No se ha abierto ni validado ninguna resolución judicial externa en esta iteración."
+    },
+    {
+      "id": "idea-0210",
+      "title": "Etiquetas incriminatorias frente a clasificación procesal",
+      "statement": "Algunas fichas emplean denominaciones que atribuyen una función dentro de una trama mientras el campo de estado indica investigación. La denominación narrativa y la situación procesal son variables distintas.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 17015–48854 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar etiquetas con el contenido de resoluciones, identificar valoraciones editoriales y utilizar descripciones neutrales cuando no exista acreditación suficiente.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Directorio completo de 131 filas, con estado, causas y tipos de delito atribuidos por el editor."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
+        }
+      ],
+      "editorial": "La observación se refiere al lenguaje de la página; no se reproducen los calificativos personales ni se atribuye intención manipuladora al editor."
+    },
+    {
+      "id": "idea-0211",
+      "title": "Contratación de emergencia y controles de integridad",
+      "statement": "Una contratación pública realizada en condiciones de urgencia puede requerir procedimientos y tiempos distintos de los ordinarios. F05 presenta investigaciones vinculadas a contratos de emergencia y a posibles contraprestaciones ilícitas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 2435–2957 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar expedientes, régimen de emergencia, motivación de decisiones, precios, entregas, fiscalización y posibles irregularidades acreditadas.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 2435–2957 (fin excluido)",
+          "characterRange": [
+            2435,
+            2957
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción editorial de investigaciones sobre adquisiciones de emergencia e intermediarios."
+        }
+      ],
+      "editorial": "La utilización de contratación de emergencia no constituye por sí misma indicio de delito. No se valida ninguna atribución concreta."
+    },
+    {
+      "id": "idea-0212",
+      "title": "Competencia en licitaciones y riesgo de adjudicación dirigida",
+      "statement": "F05 recopila investigaciones sobre posibles irregularidades en adjudicaciones de contratos. El mecanismo a examinar es si las condiciones, evaluación y decisiones de una licitación limitan injustificadamente la competencia.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 2958–3351 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar pliegos, criterios, ofertas, puntuaciones, actas, modificaciones y explicaciones alternativas de la adjudicación.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 2958–3351 (fin excluido)",
+          "characterRange": [
+            2958,
+            3351
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha sobre contratos de obra pública presuntamente adjudicados irregularmente."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 4611–5032 (fin excluido)",
+          "characterRange": [
+            4611,
+            5032
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha sobre posibles licitaciones dirigidas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 8303–9287 (fin excluido)",
+          "characterRange": [
+            8303,
+            9287
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha que menciona la evaluación de ofertas en una contratación financiada con recursos europeos."
+        }
+      ],
+      "editorial": "La coincidencia entre adjudicatarios, personas investigadas o expedientes no prueba por sí sola amaño."
+    },
+    {
+      "id": "idea-0213",
+      "title": "Financiación política y trazabilidad de recursos",
+      "statement": "F05 presenta piezas judiciales que, según su editor, investigan pagos y movimientos financieros relacionados con financiación política. La idea es distinguir recursos de origen identificado, su registro, destino y cumplimiento de las reglas aplicables.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 3352–3759 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar registros contables, autorizaciones, cuentas, origen y destino, y normativa del periodo pertinente.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3352–3759 (fin excluido)",
+          "characterRange": [
+            3352,
+            3759
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción editorial de una investigación sobre posible financiación irregular."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9288–9866 (fin excluido)",
+          "characterRange": [
+            9288,
+            9866
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha sobre rastreo de cuentas y pagos en una pieza separada."
+        }
+      ],
+      "editorial": "No se verifica financiación ilícita, la existencia de pagos concretos ni su atribución a una organización."
+    },
+    {
+      "id": "idea-0214",
+      "title": "Rescates empresariales y justificación del interés público",
+      "statement": "F05 incluye investigaciones sobre operaciones públicas de apoyo financiero a empresas. El concepto distingue la finalidad pública de un rescate de su elegibilidad, evaluación de riesgo, proceso de decisión y ejecución.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 5033–5743 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar criterios de elegibilidad, análisis económico, actas, posibles conflictos de interés, condiciones y seguimiento de los fondos.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 5033–5743 (fin excluido)",
+          "characterRange": [
+            5033,
+            5743
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha editorial de investigación relativa a una operación de apoyo financiero."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 6733–7389 (fin excluido)",
+          "characterRange": [
+            6733,
+            7389
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha que menciona la solicitud de expediente, actas y comunicaciones sobre otro rescate."
+        }
+      ],
+      "editorial": "El rescate de una empresa no demuestra trato de favor; las operaciones y alegaciones de la página no se consideran verificadas."
+    },
+    {
+      "id": "idea-0215",
+      "title": "Atribución de riesgo fiscal por sociedad y ejercicio",
+      "statement": "La fuente agrupa alegaciones fiscales relativas a diversas sociedades y ejercicios. Para evaluar el riesgo y la responsabilidad hay que distinguir sujeto obligado, periodo, importe, actuación y documento que acredita cada atribución.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 3760–4191 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar obligaciones, periodos, documentación contable, importes y resoluciones sin sumar indiscriminadamente hechos de distintos sujetos.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 3760–4191 (fin excluido)",
+          "characterRange": [
+            3760,
+            4191
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de una investigación fiscal que abarcaría varias sociedades y ejercicios."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
+        }
+      ],
+      "editorial": "No se acepta la cifra de fraude publicada ni se describen técnicas de evasión o de ocultación de fondos."
+    },
+    {
+      "id": "idea-0216",
+      "title": "Crítica pública a la justicia frente a interferencia ilícita",
+      "statement": "F05 presenta investigaciones sobre posibles actuaciones coordinadas destinadas a desacreditar o interferir en órganos judiciales. Es necesario distinguir crítica pública legítima, falsedad, presión y conductas de obstrucción que puedan acreditarse.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 4192–4610 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar actos concretos, autores, pruebas de coordinación, finalidad y efecto, y contrastar el marco jurídico.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 4192–4610 (fin excluido)",
+          "characterRange": [
+            4192,
+            4610
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha editorial sobre una supuesta operación de descrédito e interferencia."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 9288–9866 (fin excluido)",
+          "characterRange": [
+            9288,
+            9866
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha de investigación financiera vinculada a las alegaciones anteriores."
+        }
+      ],
+      "editorial": "No se afirma que exista una campaña coordinada ni que criticar una decisión judicial constituya obstrucción."
+    },
+    {
+      "id": "idea-0217",
+      "title": "Confidencialidad de comunicaciones procesales",
+      "statement": "F05 incluye referencias a causas relacionadas con revelación de datos reservados y secretos. La idea examina cómo el acceso, la finalidad de uso y la divulgación de comunicaciones procesales pueden afectar derechos y confianza institucional.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 973–1483 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar deber de reserva, autorizaciones, acceso, contenido de las resoluciones y alcance de responsabilidades.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 973–1483 (fin excluido)",
+          "characterRange": [
+            973,
+            1483
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha sobre una sentencia que el editor atribuye a revelación de datos reservados en comunicaciones vinculadas a un procedimiento."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 7390–7787 (fin excluido)",
+          "characterRange": [
+            7390,
+            7787
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha sobre investigación por una presunta revelación de secretos."
+        }
+      ],
+      "editorial": "La fuente atribuye distintas situaciones procesales; no se comprueba su contenido ni firmeza en esta revisión."
+    },
+    {
+      "id": "idea-0218",
+      "title": "Control multinivel de fondos y contratación pública",
+      "statement": "F05 identifica en una ficha la intervención de varios órganos de investigación y el examen de ofertas financiadas con recursos europeos. La idea es distinguir controles del organismo gestor, fiscalización nacional y supervisión de fondos supranacionales.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 8303–9287 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar competencias, flujos de información, informes, decisiones y alcance de cada nivel de control.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 8303–9287 (fin excluido)",
+          "characterRange": [
+            8303,
+            9287
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha que vincula una contratación financiada con fondos europeos con revisión de ofertas e intervención de órganos de investigación."
+        }
+      ],
+      "editorial": "La intervención de un órgano supervisor no acredita automáticamente una irregularidad."
+    },
+    {
+      "id": "idea-0219",
+      "title": "Pago, soporte contractual y prestación efectiva",
+      "statement": "F05 incluye una pieza descrita como investigación de pagos sin contrato. La evaluación debe distinguir autorización del gasto, soporte contractual, realidad de la prestación, importe y responsabilidad.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 10547–11241 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar contratos, facturas, acreditación de prestaciones, autorizaciones, régimen de contratación y resoluciones.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 10547–11241 (fin excluido)",
+          "characterRange": [
+            10547,
+            11241
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Descripción de una investigación sobre pagos que el editor califica como realizados sin contrato."
+        }
+      ],
+      "editorial": "No se afirma que se haya producido un pago ilícito ni que falte una prestación por ausencia de un documento en una recopilación."
+    },
+    {
+      "id": "idea-0220",
+      "title": "Discrecionalidad administrativa y concesión de licencias",
+      "statement": "F05 presenta investigaciones sobre posibles irregularidades en autorizaciones de proyectos energéticos. El mecanismo a evaluar es la distinción entre ejercicio legítimo de potestades administrativas y trato de favor acreditado.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_secundaria",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 5744–6185 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar requisitos, criterios, informes técnicos, plazos, decisiones, expedientes similares y pruebas de posibles intercambios indebidos.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 5744–6185 (fin excluido)",
+          "characterRange": [
+            5744,
+            6185
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Ficha editorial de investigación relativa a licencias administrativas y supuestas contraprestaciones."
+        }
+      ],
+      "editorial": "Conceder una licencia o mantener una relación profesional no demuestra un soborno."
+    },
+    {
+      "id": "idea-0221",
+      "title": "Magnitudes sancionadoras no equivalentes",
+      "statement": "La propia página distingue tipos penales con inhabilitación, multa o prisión, e incluye situaciones con solicitudes de penas y condenas. Un indicador centrado en años de prisión no mide por sí mismo la totalidad de las consecuencias jurídicas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 12345–17015 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Separar privación de libertad, multas, inhabilitación, consecuencias patrimoniales y situación procesal; justificar reglas de agregación.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 37756–38275 (fin excluido)",
+          "characterRange": [
+            37756,
+            38275
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "La ficha atribuye a una resolución multa e inhabilitación, expresamente sin prisión."
+        }
+      ],
+      "editorial": "Las clases de sanción se describen según el texto; el baremo requiere revisión de las normas y resoluciones aplicables."
+    },
+    {
+      "id": "idea-0222",
+      "title": "Selección del universo y comparación de corrupción política",
+      "statement": "La recopilación declara un ámbito centrado en un partido, el Gobierno y su entorno. No proporciona una muestra simétrica de otras organizaciones ni denominadores comparables que permitan inferir prevalencia relativa de corrupción política.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 0–729 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Definir criterios de inclusión, periodos, exposición a decisiones públicas, unidades comparables y fuentes equivalentes para cualquier comparación entre actores.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 729–11243 (fin excluido)",
+          "characterRange": [
+            729,
+            11243
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Catálogo de causas seleccionadas por el editor dentro del ámbito declarado."
+        }
+      ],
+      "editorial": "Limitar el ámbito de una recopilación es legítimo; no permite por sí solo conclusiones sobre superioridad, exclusividad o frecuencia relativa de corrupción."
+    },
+    {
+      "id": "idea-0223",
+      "title": "Saliencia visual de indicadores y encuadre cuantitativo",
+      "statement": "La página destaca en su portada una cifra agregada de años de prisión junto a recuentos de causas, personas y tipos penales. La selección y prominencia de indicadores puede influir en la interpretación de una investigación incluso cuando las cifras llevan advertencias.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 0–729 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar prominencia, denominaciones, avisos, lectura de usuarios y comprensión de la naturaleza de cada indicador.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
+        }
+      ],
+      "editorial": "Se observa la presentación textual archivada y la existencia del aviso; no se ha medido el efecto sobre lectores ni atribuido intención manipuladora."
+    },
+    {
+      "id": "idea-0224",
+      "title": "Consolidación de casos y piezas separadas sin inferir una trama única",
+      "statement": "La página agrupa causas principales y piezas separadas, algunas con personas o tipos penales coincidentes. Consolidarlas facilita navegar información, pero no demuestra que todos los procedimientos formen una única organización o compartan los mismos hechos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F05",
+        "title": "Mapa de la corrupción del PSOE",
+        "author": "Editor de F05",
+        "location": "Caracteres 729–11243 (fin excluido)",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir identificadores de causa y pieza, relación procesal documentada, hechos, periodos y actores; exigir evidencia de conexión sustantiva.",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 729–11243 (fin excluido)",
+          "characterRange": [
+            729,
+            11243
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Catálogo de causas y piezas principales y separadas."
+        },
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "auditoria_interna",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Recuento interno: 131 filas, 141 asociaciones persona–causa declaradas, 8 filas con más de una causa; 114 investigados, 15 condenados y 2 procesados según el campo de estado. No verifica los estados judiciales."
+        }
+      ],
+      "editorial": "La pertenencia a una misma recopilación o la coincidencia de etiquetas no demuestra una red delictiva única."
     }
   ],
   "edges": [
@@ -14759,6 +16362,534 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La identificación pública con un grupo no demuestra resultados efectivos en favor de ese grupo.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0451",
+      "from": "idea-0204",
+      "to": "idea-0015",
+      "kind": "matiza",
+      "note": "La intensidad narrativa no sustituye una resolución ni la comprobación de su estado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0452",
+      "from": "idea-0204",
+      "to": "idea-0017",
+      "kind": "relaciona",
+      "note": "La igualdad de exigencia jurídica incluye evitar atribuir culpabilidad por una investigación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0453",
+      "from": "idea-0205",
+      "to": "idea-0204",
+      "kind": "precisa",
+      "note": "La presunción y la situación procesal deben examinarse para cada causa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0454",
+      "from": "idea-0205",
+      "to": "idea-0206",
+      "kind": "relaciona",
+      "note": "El estado por procedimiento exige una unidad estadística explícita.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0455",
+      "from": "idea-0205",
+      "to": "idea-0224",
+      "kind": "relaciona",
+      "note": "Distinguir casos y piezas evita trasladar estados procesales entre actuaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0456",
+      "from": "idea-0206",
+      "to": "idea-0104",
+      "kind": "precisa",
+      "note": "Una discrepancia en un recuento puede proceder de diferencias de unidad o duplicados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0457",
+      "from": "idea-0206",
+      "to": "idea-0207",
+      "kind": "relaciona",
+      "note": "Una suma penal necesita definir las unidades que se acumulan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0458",
+      "from": "idea-0207",
+      "to": "idea-0003",
+      "kind": "ejemplifica",
+      "note": "Una magnitud aritmética puede ser válida como suma pero no como estimación de condenas.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 12345–17015 (fin excluido)",
+          "characterRange": [
+            12345,
+            17015
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Exposición de condenas, solicitudes y máximos teóricos; aviso, baremo y desglose."
+        }
+      ]
+    },
+    {
+      "id": "r-0459",
+      "from": "idea-0207",
+      "to": "idea-0221",
+      "kind": "relaciona",
+      "note": "Los máximos de prisión no representan otras clases de sanción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0460",
+      "from": "idea-0207",
+      "to": "idea-0209",
+      "kind": "requiere_prueba",
+      "note": "La validez jurídica del cálculo exige las disposiciones y resoluciones correspondientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0461",
+      "from": "idea-0208",
+      "to": "idea-0104",
+      "kind": "precisa",
+      "note": "Comparar versiones y fechas ayuda a explicar cifras divergentes sin suponer engaño.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0462",
+      "from": "idea-0208",
+      "to": "idea-0206",
+      "kind": "relaciona",
+      "note": "La reconciliación de recuentos requiere versiones y unidades homogéneas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0463",
+      "from": "idea-0209",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "Localizar las resoluciones originales es una aplicación de la exigencia de evidencia primaria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0464",
+      "from": "idea-0209",
+      "to": "idea-0128",
+      "kind": "relaciona",
+      "note": "Una recopilación secundaria y el documento judicial original tienen funciones probatorias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0465",
+      "from": "idea-0209",
+      "to": "idea-0204",
+      "kind": "requiere_prueba",
+      "note": "Determinar la situación procesal requiere revisar resoluciones fechadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0466",
+      "from": "idea-0210",
+      "to": "idea-0004",
+      "kind": "ejemplifica",
+      "note": "Las denominaciones valorativas pueden condicionar la lectura de un estado procesal.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 17015–48854 (fin excluido)",
+          "characterRange": [
+            17015,
+            48854
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Directorio completo de 131 filas, con estado, causas y tipos de delito atribuidos por el editor."
+        }
+      ]
+    },
+    {
+      "id": "r-0467",
+      "from": "idea-0210",
+      "to": "idea-0204",
+      "kind": "matiza",
+      "note": "Una etiqueta narrativa no modifica la situación jurídica acreditada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0468",
+      "from": "idea-0210",
+      "to": "idea-0006",
+      "kind": "matiza",
+      "note": "Describir una etiqueta no acredita una intención de manipulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0469",
+      "from": "idea-0211",
+      "to": "idea-0212",
+      "kind": "relaciona",
+      "note": "Los procedimientos de urgencia deben evaluarse según reglas y controles aplicables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0470",
+      "from": "idea-0211",
+      "to": "idea-0061",
+      "kind": "precisa",
+      "note": "La trazabilidad del gasto público sigue siendo relevante al examinar adquisiciones urgentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0471",
+      "from": "idea-0212",
+      "to": "idea-0126",
+      "kind": "relaciona",
+      "note": "Una adjudicación dirigida sería una modalidad de desviación regulatoria si se acreditara.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0472",
+      "from": "idea-0212",
+      "to": "idea-0218",
+      "kind": "relaciona",
+      "note": "La evaluación de ofertas puede estar sometida a controles de distintos organismos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0473",
+      "from": "idea-0212",
+      "to": "idea-0190",
+      "kind": "relaciona",
+      "note": "La evaluación de criterios de selección es común a procedimientos de contratación y nombramiento, sin equipararlos jurídicamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0474",
+      "from": "idea-0213",
+      "to": "idea-0197",
+      "kind": "relaciona",
+      "note": "La opacidad de recursos puede dificultar su fiscalización, aunque el régimen de financiación política sea distinto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0475",
+      "from": "idea-0213",
+      "to": "idea-0061",
+      "kind": "precisa",
+      "note": "Trazar el origen y el destino del dinero permite evaluar las atribuciones financieras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0476",
+      "from": "idea-0214",
+      "to": "idea-0030",
+      "kind": "relaciona",
+      "note": "Los rescates pueden generar conflictos de interés que deben examinarse documentalmente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0477",
+      "from": "idea-0214",
+      "to": "idea-0198",
+      "kind": "relaciona",
+      "note": "El acceso desigual a información puede ser relevante para analizar decisiones de apoyo financiero.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0478",
+      "from": "idea-0214",
+      "to": "idea-0219",
+      "kind": "relaciona",
+      "note": "El seguimiento del apoyo exige comprobar soporte, condiciones y uso de recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0479",
+      "from": "idea-0215",
+      "to": "idea-0137",
+      "kind": "relaciona",
+      "note": "La identidad de los sujetos y la titularidad efectiva son relevantes para atribuir hechos financieros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0480",
+      "from": "idea-0215",
+      "to": "idea-0035",
+      "kind": "precisa",
+      "note": "Identificar periodos, importes y sujetos evita inferencias contables no justificadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0481",
+      "from": "idea-0215",
+      "to": "idea-0206",
+      "kind": "relaciona",
+      "note": "Contar delitos por ejercicio no equivale a contar personas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0482",
+      "from": "idea-0216",
+      "to": "idea-0018",
+      "kind": "precisa",
+      "note": "La independencia judicial requiere distinguir discrepancia legítima de interferencias acreditadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0483",
+      "from": "idea-0216",
+      "to": "idea-0174",
+      "kind": "relaciona",
+      "note": "Deslegitimar a quien investiga puede constituir una hipótesis de presión, no un hecho probado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0484",
+      "from": "idea-0216",
+      "to": "idea-0144",
+      "kind": "matiza",
+      "note": "Las restricciones de conducta deben diferenciarse de la protección de la libertad de expresión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0485",
+      "from": "idea-0217",
+      "to": "idea-0092",
+      "kind": "precisa",
+      "note": "Las comunicaciones procesales son un contexto específico de confidencialidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0486",
+      "from": "idea-0217",
+      "to": "idea-0057",
+      "kind": "relaciona",
+      "note": "El acceso legítimo a un dato no autoriza automáticamente cualquier reutilización o divulgación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0487",
+      "from": "idea-0218",
+      "to": "idea-0040",
+      "kind": "relaciona",
+      "note": "Los distintos niveles de control requieren delimitar competencias y coordinación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0488",
+      "from": "idea-0218",
+      "to": "idea-0184",
+      "kind": "relaciona",
+      "note": "Un mecanismo de supervisión debe evaluarse también por su independencia y conflictos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0489",
+      "from": "idea-0219",
+      "to": "idea-0061",
+      "kind": "precisa",
+      "note": "La fiscalización exige relacionar pagos con autorización y prestación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0490",
+      "from": "idea-0219",
+      "to": "idea-0201",
+      "kind": "relaciona",
+      "note": "Disponer de documentación formal y cumplir requisitos sustantivos son evaluaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0491",
+      "from": "idea-0220",
+      "to": "idea-0126",
+      "kind": "precisa",
+      "note": "La concesión de licencias es un contexto específico de riesgo de captura regulatoria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0492",
+      "from": "idea-0220",
+      "to": "idea-0201",
+      "kind": "relaciona",
+      "note": "Una autorización no prueba por sí sola que se hayan satisfecho todos los requisitos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0493",
+      "from": "idea-0221",
+      "to": "idea-0207",
+      "kind": "matiza",
+      "note": "Una métrica de prisión excluye consecuencias jurídicas de naturaleza diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0494",
+      "from": "idea-0221",
+      "to": "idea-0078",
+      "kind": "relaciona",
+      "note": "La valoración de una conducta no se reduce a la magnitud de una pena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0495",
+      "from": "idea-0222",
+      "to": "idea-0005",
+      "kind": "precisa",
+      "note": "Una recopilación centrada en un actor no permite determinar exclusividad ideológica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0496",
+      "from": "idea-0222",
+      "to": "idea-0165",
+      "kind": "relaciona",
+      "note": "Inferir prevalencia desde una selección de ejemplos puede introducir sesgo de selección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0497",
+      "from": "idea-0222",
+      "to": "idea-0206",
+      "kind": "requiere_prueba",
+      "note": "Comparar tasas exige unidades homogéneas y denominadores pertinentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0498",
+      "from": "idea-0223",
+      "to": "idea-0001",
+      "kind": "relaciona",
+      "note": "El encuadre por indicadores es un mecanismo general pertinente para la hipótesis lingüística inicial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0499",
+      "from": "idea-0223",
+      "to": "idea-0002",
+      "kind": "precisa",
+      "note": "El encuadre puede producirse también mediante la selección de magnitudes destacadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0500",
+      "from": "idea-0223",
+      "to": "idea-0207",
+      "kind": "ejemplifica",
+      "note": "Destacar la suma de máximos puede facilitar una lectura que confunda exposición teórica y pena real, aunque el texto contenga avisos.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F05",
+          "anchor": "Caracteres 0–729 (fin excluido)",
+          "characterRange": [
+            0,
+            729
+          ],
+          "speaker": "Editor de F05",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-08",
+          "description": "Portada, recuentos generales y aviso editorial sobre causas y condenas."
+        }
+      ]
+    },
+    {
+      "id": "r-0501",
+      "from": "idea-0223",
+      "to": "idea-0210",
+      "kind": "relaciona",
+      "note": "Etiquetas y cifras agregadas son recursos distintos de presentación de información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0502",
+      "from": "idea-0224",
+      "to": "idea-0125",
+      "kind": "matiza",
+      "note": "La pertenencia a un directorio no demuestra coordinación entre las personas incluidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0503",
+      "from": "idea-0224",
+      "to": "idea-0205",
+      "kind": "precisa",
+      "note": "La separación entre causas y piezas permite conservar la situación propia de cada procedimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0504",
+      "from": "idea-0224",
+      "to": "idea-0093",
+      "kind": "relaciona",
+      "note": "La coincidencia de hechos alegados en diferentes casos no demuestra equivalencia ni identidad causal.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -14988,6 +17119,53 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura conceptual textual completa: 2347/2347 segmentos. Entrevista de divulgación histórica, no consulta de documentos originales. Los subtítulos presentan posibles errores de reconocimiento en nombres, ordinales, fechas y cifras; no se normalizan silenciosamente ni se dan por verificados. Las analogías contemporáneas y las estimaciones requieren contraste independiente. Se preserva la interpretación atribuida y se excluyen detalles operativos violentos.",
+      "completedAt": "2026-12-08"
+    },
+    "F05": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "834368fac7df2871b84be32d21e01c7b4d94d53b129aa4ed4996b478a002900d",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 48854,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 729,
+          "sha256": "be738f4a4e88293fb240aece536c888e77182a3763cf7f010efc75770e610268",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT auditable archivado en Drive (captura web de 2026-12-05). Rangos de caracteres UTF-16 de JavaScript, semiabiertos; hashes del texto UTF-8 correspondiente. Revisión conceptual y, donde procede, recálculo aritmético interno. No se sustituye por la web actual ni se verifican expedientes judiciales externos.",
+          "findings": "Portada, ámbito editorial, advertencias, magnitudes destacadas y límites de inferencia."
+        },
+        {
+          "start": 729,
+          "end": 11243,
+          "sha256": "5cb1c97a10c00bfb75317d5b0ba47621c2132f80853809f32f8f7b5ddf6d9038",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT auditable archivado en Drive (captura web de 2026-12-05). Rangos de caracteres UTF-16 de JavaScript, semiabiertos; hashes del texto UTF-8 correspondiente. Revisión conceptual y, donde procede, recálculo aritmético interno. No se sustituye por la web actual ni se verifican expedientes judiciales externos.",
+          "findings": "Lectura de las 19 tarjetas de causas: contratación, controles, financiación, rescates, licencias, fiscalidad, confidencialidad e interferencias alegadas."
+        },
+        {
+          "start": 11243,
+          "end": 17015,
+          "sha256": "511e0cea2c8a9aab8b98aefe166e5621d778c70ebc0f6793e9682c6573f58ee3",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT auditable archivado en Drive (captura web de 2026-12-05). Rangos de caracteres UTF-16 de JavaScript, semiabiertos; hashes del texto UTF-8 correspondiente. Revisión conceptual y, donde procede, recálculo aritmético interno. No se sustituye por la web actual ni se verifican expedientes judiciales externos.",
+          "findings": "Lectura del listado de 25 tipos penales y del horizonte penal; recalculada la suma de 27 filas (2444), identificadas diferencias de universos y unidades."
+        },
+        {
+          "start": 17015,
+          "end": 48854,
+          "sha256": "cc45b05a321ddc42f6e60bdc397f43b1ca09996f3c6093eab1059fe7b760ec94",
+          "readAt": "2026-12-08",
+          "method": "Lectura directa consecutiva del TXT auditable archivado en Drive (captura web de 2026-12-05). Rangos de caracteres UTF-16 de JavaScript, semiabiertos; hashes del texto UTF-8 correspondiente. Revisión conceptual y, donde procede, recálculo aritmético interno. No se sustituye por la web actual ni se verifican expedientes judiciales externos.",
+          "findings": "Lectura de las 131 fichas completas: recuento de estados declarados, 141 asociaciones del campo causa y 8 fichas multicausa; deduplicación de tipos penales por fila y detección de una etiqueta repetida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura textual completa del extracto web archivado el 2026-12-05: 48854 unidades UTF-16. No acredita integridad del HTML o de recursos dinámicos no incluidos en la captura, actualidad procesal, resoluciones, baremos legales ni veracidad de imputaciones. Se verifican aritmética y recuentos internos únicamente. Las 131 filas no representan culpabilidad. Incoherencias internas: referencias a doce y diecinueve causas; 97 y 131 personas; cohecho 30 menciones frente a 29 filas únicas. El texto se conserva sin correcciones silenciosas. La suma aritmética de 2444 no es previsión de pena.",
       "completedAt": "2026-12-08"
     }
   }
