@@ -21,9 +21,9 @@ function buildNeighborhood(nodes,edges,centerId,includeMentions,isSourceMention)
 }
 /* Clasificación compartida con el mapa principal; el centro sigue visible. */
 function entityType(node){return global.IdeaLabSourceFilters.entityType(node)}
-function filterNeighborhoodByTypes(neighborhood,excludedTypes){
+function filterNeighborhoodByTypes(neighborhood,excludedTypes,getNodeType){
  if(!neighborhood.center||!excludedTypes||!excludedTypes.size)return neighborhood;
- var neighbors=neighborhood.neighbors.filter(function(item){return !excludedTypes.has(entityType(item.node))});
+ var neighbors=neighborhood.neighbors.filter(function(item){return !excludedTypes.has((getNodeType||entityType)(item.node))});
  return {center:neighborhood.center,neighbors:neighbors,totalEdges:neighbors.reduce(function(sum,item){return sum+item.edges.length},0),
   excludedMentions:neighborhood.excludedMentions};
 }
@@ -34,9 +34,9 @@ function relationTier(edge){
  if(confidence==="indicio")return "indication";
  return "source";
 }
-function groupTier(edges){
- var grades=new Set((edges||[]).map(relationTier));
- return grades.size===1?Array.from(grades)[0]:"mixed";
+function groupTier(edges,getTier,mixedTier){
+ var grades=new Set((edges||[]).map(getTier||relationTier));
+ return grades.size===1?Array.from(grades)[0]:(mixedTier||"mixed");
 }
 function el(name,attrs,text){
  var item=document.createElementNS(SVG_NS,name);
@@ -101,9 +101,10 @@ function cardMetrics(node,center){
  var height=Math.max(center?82:90,68+(title.length-1)*16+(subtitle.length-1)*15);
  return {width:center?270:244,height:height,title:title,subtitle:subtitle};
 }
-function drawCard(svg,node,x,y,center,selected,onSelect,metrics){
+function drawCard(svg,node,x,y,center,selected,onSelect,metrics,nodeSingular){
  var size=metrics||cardMetrics(node,center),width=size.width,height=size.height;
- var g=buttonGroup((center?"Entidad central: ":"Abrir entidad: ")+node.name,function(){onSelect(node.id)});
+ var noun=nodeSingular||"entidad";
+ var g=buttonGroup((center?noun.charAt(0).toUpperCase()+noun.slice(1)+" central: ":"Abrir "+noun+": ")+node.name,function(){onSelect(node.id)});
  g.setAttribute("class","local-node"+(center?" is-center":"")+(selected?" is-selected":""));
  g.appendChild(el("rect",{x:x-width/2,y:y,width:width,height:height,rx:12}));
  g.appendChild(el("circle",{cx:x-width/2+23,cy:y+27,r:12,"class":"local-avatar"}));
@@ -120,6 +121,11 @@ function drawCard(svg,node,x,y,center,selected,onSelect,metrics){
 }
 function create(config){
  var opts=config||{},panel=opts.panel,svg=opts.svg;
+ var nodeType=opts.getNodeType||entityType,tier=opts.getRelationTier||relationTier;
+ var labelFor=opts.formatRelationLabel||relationLabel;
+ var singular=opts.nodeSingular||"entidad",plural=opts.nodePlural||"entidades",capitalPlural=plural.charAt(0).toUpperCase()+plural.slice(1);
+ var allNeighbors=opts.allNeighbors===true;
+ function filterTypes(neighborhood,excluded){return filterNeighborhoodByTypes(neighborhood,excluded,nodeType)}
  if(!panel||!svg)throw Error("Panel o SVG de relaciones inmediatas ausente");
  var state={nodes:[],edges:[],selection:null,centerId:null,page:0,includeMentions:false,
   autoMentions:false,mentionsExplicit:false,excludedTypes:new Set(),typeSignature:""};
@@ -127,16 +133,16 @@ function create(config){
   if(state.mentionsExplicit||!state.centerId)return;
   var base=buildNeighborhood(state.nodes,state.edges,state.centerId,false,opts.isSourceMention);
   var all=buildNeighborhood(state.nodes,state.edges,state.centerId,true,opts.isSourceMention);
-  var filteredBase=filterNeighborhoodByTypes(base,state.excludedTypes);
-  var filteredAll=filterNeighborhoodByTypes(all,state.excludedTypes);
+  var filteredBase=filterTypes(base,state.excludedTypes);
+  var filteredAll=filterTypes(all,state.excludedTypes);
   state.autoMentions=filteredBase.totalEdges===0&&filteredAll.totalEdges>0;
   state.includeMentions=state.autoMentions;
-  opts.mentions.checked=state.includeMentions;
+  if(opts.mentions)opts.mentions.checked=state.includeMentions;
  }
  function buildTypeChoices(allDirect){
   var counts=new Map();
   allDirect.neighbors.forEach(function(item){
-   var kind=entityType(item.node);counts.set(kind,(counts.get(kind)||0)+1);
+   var kind=nodeType(item.node);counts.set(kind,(counts.get(kind)||0)+1);
   });
   var priority=["Persona","Fuente","Institución / organización"];
   var kinds=Array.from(counts.keys()).sort(function(a,b){
@@ -182,27 +188,27 @@ function create(config){
   var substantiveAll=buildNeighborhood(state.nodes,state.edges,state.centerId,false,opts.isSourceMention);
   var allDirectAll=buildNeighborhood(state.nodes,state.edges,state.centerId,true,opts.isSourceMention);
   panel.hidden=!allDirectAll.center;
-  if(!allDirectAll.center)return;
+  if(!allDirectAll.center){svg.replaceChildren();return;}
   var typeSelection=buildTypeChoices(allDirectAll);
-  var substantive=filterNeighborhoodByTypes(substantiveAll,state.excludedTypes);
-  var allDirect=filterNeighborhoodByTypes(allDirectAll,state.excludedTypes);
+  var substantive=filterTypes(substantiveAll,state.excludedTypes);
+  var allDirect=filterTypes(allDirectAll,state.excludedTypes);
   var neighborhood=state.includeMentions?allDirect:substantive;
-  var neighbors=neighborhood.neighbors,maxPage=Math.max(0,Math.ceil(neighbors.length/PAGE_SIZE)-1);
+  var neighbors=neighborhood.neighbors,pageSize=allNeighbors?Math.max(1,neighbors.length):PAGE_SIZE,maxPage=Math.max(0,Math.ceil(neighbors.length/pageSize)-1);
   state.page=Math.min(maxPage,Math.max(0,state.page));
-  var pageItems=neighbors.slice(state.page*PAGE_SIZE,(state.page+1)*PAGE_SIZE);
+  var pageItems=neighbors.slice(state.page*pageSize,(state.page+1)*pageSize);
   opts.heading.textContent=neighborhood.center.name;
   var onlyMentions=substantive.totalEdges===0&&allDirect.totalEdges>0;
   var excludedMentions=Math.max(0,allDirect.totalEdges-substantive.totalEdges);
   opts.summary.textContent=typeSelection.available&&!typeSelection.selected?
-   "0 vecinos directos · selecciona al menos un tipo de entidad.":
+   "0 vecinos directos · selecciona al menos un tipo de "+singular+".":
    onlyMentions?
    (state.includeMentions?
     allDirect.totalEdges+" menciones en fuentes · sin vínculos sustantivos registrados. La mención no demuestra una relación personal.":
     allDirect.totalEdges+" menciones ocultas · activa «Incluir menciones en fuentes» para ver el esquema."):
-   (neighbors.length+" vecinos directos · "+neighborhood.totalEdges+" relaciones"+
+   (neighbors.length+" vecinos directos · "+neighborhood.totalEdges+" relaciones"+(opts.conceptualRelations?" conceptuales":"")+
     (!state.includeMentions&&excludedMentions?" · "+excludedMentions+" menciones excluidas":""));
-  var start=state.page*PAGE_SIZE+1,end=Math.min(neighbors.length,(state.page+1)*PAGE_SIZE);
-  opts.pageLabel.textContent=neighbors.length?"Entidades "+start+"–"+end+" de "+neighbors.length:"Sin relaciones inmediatas visibles";
+  var start=state.page*pageSize+1,end=Math.min(neighbors.length,(state.page+1)*pageSize);
+  opts.pageLabel.textContent=neighbors.length?(allNeighbors?capitalPlural+" vecinas: "+neighbors.length:capitalPlural+" "+start+"–"+end+" de "+neighbors.length):"Sin relaciones inmediatas visibles";
   opts.prev.disabled=state.page===0;
   opts.next.disabled=state.page>=maxPage;
   svg.replaceChildren();
@@ -213,7 +219,7 @@ function create(config){
   var nextLabelTop=Math.max(135,centerTop+centerSize.height+21);
   var groups=pageItems.map(function(item){
    var badges=item.edges.map(function(edge){
-    var label=relationLabel(edge),textLines=wrapRelationLabel(label,28);
+    var label=labelFor(edge,state.centerId),textLines=wrapRelationLabel(label,28);
     return {edge:edge,label:label,lines:textLines,height:Math.max(31,14+textLines.length*16)};
    });
    return {badges:badges,height:badges.reduce(function(total,badge,i){return total+badge.height+(i?6:0)},0),card:cardMetrics(item.node,false)};
@@ -230,7 +236,7 @@ function create(config){
   svg.setAttribute("viewBox","0 0 960 "+height);
   // La altura intrínseca debe coincidir con viewBox: evita un SVG alto y vacío por preserveAspectRatio.
   svg.setAttribute("height",String(height));
-  svg.setAttribute("aria-label","Esquema 2D de "+neighborhood.center.name+": "+neighbors.length+" entidades vecinas directas");
+  svg.setAttribute("aria-label","Esquema 2D de "+neighborhood.center.name+": "+neighbors.length+" "+plural+" vecinas directas");
   var paths=el("g",{"class":"local-links"});svg.appendChild(paths);
   pageItems.forEach(function(item,i){
    var col=i%columns,row=Math.floor(i/columns),x=160+col*320,layout=layouts[row];
@@ -238,15 +244,15 @@ function create(config){
    var mentionOnly=!!opts.isSourceMention&&item.edges.every(opts.isSourceMention);
    var selectedEdge=state.selection&&state.selection.kind==="edge"&&item.edges.find(function(edge){return edge.id===state.selection.id});
    var selected=!!selectedEdge;
-   var grade=mentionOnly?"mention":selected?relationTier(selectedEdge):groupTier(item.edges);
+   var grade=mentionOnly?"mention":selected?tier(selectedEdge):groupTier(item.edges,tier,opts.mixedTier);
    var controlY=Math.max(centerTop+centerSize.height+10,layout.labelTop-8);
    var path=el("path",{d:"M 480 "+(centerTop+centerSize.height+6)+" C 480 "+controlY+" "+x+" "+controlY+" "+x+" "+(y-7),"class":"local-link "+grade+(selected?" is-selected":"")});
-   path.appendChild(el("title",{},neighborhood.center.name+" ↔ "+item.node.name+" · "+item.edges.length+" relación(es): "+item.edges.map(relationLabel).join("; ")));
+   path.appendChild(el("title",{},neighborhood.center.name+" ↔ "+item.node.name+" · "+item.edges.length+" relación(es): "+item.edges.map(function(edge){return labelFor(edge,state.centerId)}).join("; ")));
    paths.appendChild(path);
    var nextY=layout.labelTop+(layout.labelHeight-group.height)/2;
    group.badges.forEach(function(entry){
     var edge=entry.edge;
-    var edgeGrade=mentionOnly?"mention":relationTier(edge);
+    var edgeGrade=mentionOnly?"mention":tier(edge);
     var edgeSelected=state.selection&&state.selection.kind==="edge"&&state.selection.id===edge.id;
     var badges=buttonGroup("Abrir relación completa entre "+neighborhood.center.name+" y "+item.node.name+": "+entry.label,function(){
      if(opts.onSelectEdge)opts.onSelectEdge(edge.id);
@@ -256,22 +262,22 @@ function create(config){
     entry.lines.forEach(function(line,lineNo){
      badges.appendChild(el("text",{x:x,y:nextY+19+lineNo*16,"text-anchor":"middle"},line));
     });
-    badges.appendChild(el("title",{},entry.label+" · "+(edge.claimStatus||edge.confidence||"sin clasificación")));
+    badges.appendChild(el("title",{},entry.label+" · "+(opts.conceptualRelations?"relación conceptual; no implica veracidad":(edge.claimStatus||edge.confidence||"sin clasificación"))));
     svg.appendChild(badges);
     nextY+=entry.height+6;
    });
   });
-  drawCard(svg,neighborhood.center,480,centerTop,true,false,function(){},centerSize);
+  drawCard(svg,neighborhood.center,480,centerTop,true,false,function(id){if(opts.onSelectCenter)opts.onSelectCenter(id)},centerSize,singular);
   pageItems.forEach(function(item,i){
    drawCard(svg,item.node,160+(i%columns)*320,layouts[Math.floor(i/columns)].nodeY,false,false,function(id){
     if(opts.onSelectNode)opts.onSelectNode(id);
-   },groups[i].card);
+   },groups[i].card,singular);
   });
   if(!pageItems.length){
    svg.appendChild(el("text",{x:480,y:165,"text-anchor":"middle","class":"local-empty"},
-    typeSelection.available&&!typeSelection.selected?"Selecciona uno o varios tipos de entidad en el filtro.":
+    typeSelection.available&&!typeSelection.selected?"Selecciona uno o varios tipos de "+singular+" en el filtro.":
     allDirect.totalEdges?"Marca «Incluir menciones» para mostrar las fuentes.":
-    allDirectAll.totalEdges?"Ninguna entidad del tipo seleccionado entre los vecinos directos.":
+    allDirectAll.totalEdges?"Ninguna "+singular+" del tipo seleccionado entre los vecinos directos.":
     "No hay conexiones registradas para este nodo."));
   }
  }
@@ -292,15 +298,19 @@ function create(config){
    autoConfigureMentions(); // menciones visibles si los tipos elegidos solo presentan ese vínculo
    panel.classList.remove("is-collapsed");opts.minimize.setAttribute("aria-expanded","true");opts.minimize.textContent="− Contraer";
   }
+  if(opts.conceptualRelations&&selection.kind==="edge"){
+   var chosenEdge=state.edges.find(function(e){return e.id===selection.id});
+   if(chosenEdge){var neighbor=state.nodes.find(function(n){return n.id===(chosenEdge.a===state.centerId?chosenEdge.b:chosenEdge.a)});if(neighbor)state.excludedTypes.delete(nodeType(neighbor));}
+  }
   draw();
  }
- opts.mentions.addEventListener("change",function(){state.includeMentions=!!this.checked;state.autoMentions=false;state.mentionsExplicit=true;state.page=0;draw()});
+ if(opts.mentions)opts.mentions.addEventListener("change",function(){state.includeMentions=!!this.checked;state.autoMentions=false;state.mentionsExplicit=true;state.page=0;draw()});
  if(opts.typeAll)opts.typeAll.addEventListener("click",function(){
   state.excludedTypes.clear();state.page=0;autoConfigureMentions();draw();
  });
  if(opts.typeNone)opts.typeNone.addEventListener("click",function(){
   var all=buildNeighborhood(state.nodes,state.edges,state.centerId,true,opts.isSourceMention);
-  all.neighbors.forEach(function(item){state.excludedTypes.add(entityType(item.node))});
+  all.neighbors.forEach(function(item){state.excludedTypes.add(nodeType(item.node))});
   state.page=0;autoConfigureMentions();draw();
  });
  opts.prev.addEventListener("click",function(){state.page--;draw()});
