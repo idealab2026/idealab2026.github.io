@@ -98,7 +98,7 @@ function draw(){
   var g=svgEl("g",{transform:"translate("+point[0]+","+point[1]+")",class:classes,role:"button",tabindex:"0","aria-label":n.title+", "+(category[n.kind]||n.kind)+", "+(status[n.status]||n.status)});
   var rect=svgEl("rect",{x:-105,y:-40,width:210,height:80,rx:11});g.appendChild(rect);
   var type=svgEl("text",{x:0,y:-20,"text-anchor":"middle",class:"node-kind"});type.textContent=category[n.kind]||n.kind;g.appendChild(type);
-  words(n.title,26).slice(0,2).forEach(function(line,i){var label=svgEl("text",{x:0,y:(i===0?1:18),"text-anchor":"middle",class:"node-title"});label.textContent=line;g.appendChild(label)});
+  words(n.title,24).slice(0,3).forEach(function(line,i){var label=svgEl("text",{x:0,y:(1+i*16),"text-anchor":"middle",class:"node-title"});label.textContent=line;g.appendChild(label)});
   var hint=svgEl("title");hint.textContent=n.title+" · "+(status[n.status]||n.status);g.appendChild(hint);
   g.addEventListener("click",function(){select(n.id)});
   g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();select(n.id)}});
