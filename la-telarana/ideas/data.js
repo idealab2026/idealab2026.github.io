@@ -388,6 +388,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Los interlocutores discuten la elección de términos para describir conductas coercitivas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:56:29–00:58:05",
+          "segmentRange": [
+            1500,
+            1540
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe representaciones y etiquetas degradantes del adversario; se excluye su contenido gráfico."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:22:48–02:24:18",
+          "segmentRange": [
+            3800,
+            3840
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Critica el uso de etiquetas descalificadoras como sustituto del intercambio de argumentos."
         }
       ],
       "editorial": "Pregunta de investigación, no resultado demostrado."
@@ -4019,6 +4045,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Propone examinar patrimonio, ingresos y operaciones; las alegaciones no se verifican aquí."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:52:01–01:53:33",
+          "segmentRange": [
+            2960,
+            3000
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute criterios de valoración de activos y su tratamiento contable; falta cotejo de inventarios."
         }
       ],
       "editorial": "Una operación grande o una sociedad con poco capital no prueba por sí sola una infracción."
@@ -4444,6 +4483,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata una supuesta falta de coordinación entre organismos; no se certifican hechos concretos ni procedimientos operativos."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:10:21–01:11:52",
+          "segmentRange": [
+            1860,
+            1900
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye diferencias de resultado a coordinación organizativa; no se reproduce orientación militar."
         }
       ],
       "editorial": "No se acreditan las operaciones mencionadas."
@@ -5222,6 +5274,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula atribuciones causales sobre incidentes de infraestructura; no se adopta ninguna sin informes técnicos."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:20:08–00:22:16",
+          "segmentRange": [
+            540,
+            600
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone una explicación del origen de la guerra, no demostrada por esta lectura."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:38:35–01:41:03",
+          "segmentRange": [
+            2600,
+            2660
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye parte de daños a factores posteriores; no se valida la explicación ni se reproducen detalles operativos."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -5653,6 +5731,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Razona que pagar por información puede incentivar la oferta de contenidos poco fiables."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:41:47–01:45:05",
+          "segmentRange": [
+            2680,
+            2760
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye motivaciones políticas a una fuente periodística; requiere documentación independiente."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -6659,6 +6750,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye motivaciones energéticas a decisiones de política exterior; no se prueba causalidad."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:14:01–01:16:58",
+          "segmentRange": [
+            1960,
+            2040
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye distintos motivos estratégicos al apoyo exterior; no se verifican documentos citados."
         }
       ],
       "editorial": "Objeción editorial; no avala la atribución de responsabilidades del entrevistado."
@@ -6887,6 +6991,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula un pronóstico electoral; requiere horizonte, criterios de evaluación y contraste posterior."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:09:18–02:10:38",
+          "segmentRange": [
+            3420,
+            3460
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute expectativas retrospectivas sobre desenlaces; requieren documentación contemporánea."
         }
       ],
       "editorial": "No se certifica aquí ningún acierto ni se trata el pronóstico como acontecimiento futuro seguro."
@@ -7044,6 +7161,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Plantea una valoración de la imagen y posición exterior de España respecto de otros países."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:25:18–01:26:54",
+          "segmentRange": [
+            2260,
+            2300
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta consecuencias diplomáticas de noticias sobre violencia; episodio citado no corroborado."
         }
       ],
       "editorial": "La tesis no valida los escenarios o actuaciones internacionales narrados."
@@ -7364,6 +7494,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta presencia y ausencia institucional en una recepción pública; la motivación no está demostrada."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:00:02–02:03:22",
+          "segmentRange": [
+            3180,
+            3260
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta efectos simbólicos de decisiones históricas; no se divulgan detalles operativos."
         }
       ],
       "editorial": "No se prueba que un símbolo o gesto explique por sí solo decisiones internacionales."
@@ -7756,6 +7899,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende la alternancia entre opciones democráticas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:16:21–00:17:44",
+          "segmentRange": [
+            440,
+            480
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue marco constitucional compartido de uso excluyente del texto."
         }
       ],
       "editorial": "No se adopta como demostrada la generalización histórica del entrevistado."
@@ -8324,6 +8480,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue valoración histórica y evaluación de conductas concretas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:19:19–00:20:56",
+          "segmentRange": [
+            520,
+            560
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende una posición normativa sobre legitimidad de una sublevación; se mantiene separada de hechos comprobados."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -9456,6 +9625,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Critica analogías con episodios históricos anteriores; la comparabilidad requiere criterios explícitos."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:13:35–00:16:22",
+          "segmentRange": [
+            360,
+            440
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una interpretación del origen del conflicto que requiere contraste con otras explicaciones históricas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:14:09–02:17:02",
+          "segmentRange": [
+            3560,
+            3640
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Utiliza analogías entre desempeños de mandos históricos; no demuestran equivalencia."
         }
       ],
       "editorial": "Objeción editorial; no se reproducen imputaciones ni datos personales de las comparaciones."
@@ -10183,6 +10378,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca estadísticas para comparar fenómenos sociales, sin aportar datos verificables."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:11:14–00:13:37",
+          "segmentRange": [
+            300,
+            360
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce incertidumbre documental sobre estimaciones históricas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:40:10–01:41:49",
+          "segmentRange": [
+            2640,
+            2680
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone cifras basadas en identificación nominal; la cobertura de las fuentes permanece sin verificar."
         }
       ],
       "editorial": "Cambiar una cifra no demuestra por sí solo manipulación; no se validan las cifras de la entrevista."
@@ -10275,6 +10496,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende división de poderes y critica concentración atribuida; sin verificar afirmaciones."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:04:28–00:05:14",
+          "segmentRange": [
+            120,
+            140
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona el efecto de leyes sobre memoria; requiere texto normativo, aplicación y casos concretos."
         }
       ],
       "editorial": "Las analogías históricas y las acusaciones contemporáneas no acreditan por sí solas erosión democrática."
@@ -10321,6 +10555,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue opinión sobre gobernantes de la necesidad de comprender resultados electorales."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:14:55–00:16:22",
+          "segmentRange": [
+            400,
+            440
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute la legitimidad que atribuye a determinados actores frente a la alternancia."
         }
       ],
       "editorial": "Se registra la distinción conceptual sin validar equiparaciones entre regímenes o dirigentes."
@@ -10380,6 +10627,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Tesis general sobre el relato político que no acredita una estrategia ideológica exclusiva."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:56:29–00:58:05",
+          "segmentRange": [
+            1500,
+            1540
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye función legitimadora a propaganda; el vínculo causal específico queda por comprobar."
         }
       ],
       "editorial": "La formulación no acredita una estrategia concreta ni su exclusividad ideológica."
@@ -10504,6 +10764,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta percepciones actuales de amenaza como herencias históricas; no se confirma esa explicación causal."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:02:19–00:03:03",
+          "segmentRange": [
+            60,
+            80
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistado atribuye restricciones del debate histórico a normas sociales e institucionales; falta medir su alcance."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:07:32–00:09:51",
+          "segmentRange": [
+            200,
+            260
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Sostiene una interpretación sobre el uso contemporáneo de memorias de guerra, sin corroborar motivaciones."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -10563,6 +10849,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende igual valor de la vida de niños y civiles sin distinción."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:05:55–00:09:51",
+          "segmentRange": [
+            160,
+            260
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata acercamientos al terminar la guerra como ilustración de reconciliación; episodio pendiente de cotejo."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:58:03–01:02:00",
+          "segmentRange": [
+            1540,
+            1640
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce violencia y pérdidas culturales y humanas; se excluyen detalles íntimos y comparaciones de gravedad no verificadas."
         }
       ],
       "editorial": "No se reproduce violencia gráfica ni se equiparan responsabilidades históricas por reconocer daños humanos."
@@ -11002,6 +11314,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre incentivos a ofertar vivienda y percepción de riesgos contractuales."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:47:02–01:48:29",
+          "segmentRange": [
+            2820,
+            2860
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona seguridad jurídica y decisiones de financiación; la hipótesis histórica exige documentación."
         }
       ],
       "editorial": "No se validan las cifras o generalizaciones de la entrevista."
@@ -12329,6 +12654,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reflexiona sobre personalización e influencia interna del liderazgo."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:30:16–00:31:40",
+          "segmentRange": [
+            820,
+            860
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute transferencia de influencia en procesos de unificación organizativa."
         }
       ],
       "editorial": "La similitud programática y los cambios de afiliación no demuestran por sí mismos cooptación intencionada."
@@ -12663,6 +13001,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Alega divergencia entre titularidad aparente y control económico; requiere documentación societaria."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:49:06–01:51:19",
+          "segmentRange": [
+            2880,
+            2940
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute titularidad y custodia de reservas; no se acepta su caracterización sin examinar la normativa."
         }
       ],
       "editorial": "No se acredita titularidad oculta, delito financiero ni responsabilidad de personas concretas."
@@ -12840,6 +13191,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reiteración de una inferencia personal a partir de circunstancias no verificadas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:05:08–01:07:17",
+          "segmentRange": [
+            1720,
+            1780
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Utiliza ejemplos biográficos para cuestionar inferencias de adscripción política."
         }
       ],
       "editorial": "No se reproduce la característica privada atribuida ni se presenta la explicación especulativa como válida."
@@ -13095,6 +13459,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de divergencia entre cargo municipal formal y capacidad efectiva de decisión."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:34:33–00:40:33",
+          "segmentRange": [
+            940,
+            1100
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta la elección de una jefatura a partir de reputación y reconocimiento; los detalles no se verifican."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:26:51–01:28:17",
+          "segmentRange": [
+            2300,
+            2340
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Sostiene una pérdida de poder efectivo de instituciones frente a organizaciones políticas."
         }
       ],
       "editorial": "No se valida el relato particular ni la interpretación jurídica de los interlocutores."
@@ -13364,6 +13754,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de una intervención parlamentaria que los participantes interpretan como respuesta a un discurso distinto."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:22:48–02:24:18",
+          "segmentRange": [
+            3800,
+            3840
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende el debate con personas de orientaciones distintas frente a la descalificación previa."
         }
       ],
       "editorial": "No se confirma la anécdota concreta ni se extrapola a todo el Parlamento."
@@ -14096,6 +14499,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe experiencias adversas en detención a partir de testimonios históricos; no se reproducen detalles degradantes."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:56:20–01:58:41",
+          "segmentRange": [
+            3080,
+            3140
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye relevancia a moral y percepción de expectativas; la medición requiere evidencia adicional."
         }
       ],
       "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
@@ -14300,6 +14716,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Hipótesis sobre continuidad de apoyos y costes electorales de socios de gobierno."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:28:09–00:30:18",
+          "segmentRange": [
+            760,
+            820
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta las dependencias entre organizaciones políticas y gobierno."
         }
       ],
       "editorial": "No se valida ninguna predicción concreta sobre el futuro de una organización."
@@ -14516,6 +14945,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute sostenibilidad de conflictos prolongados; se excluyen estereotipos sobre poblaciones."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:39:45–00:44:24",
+          "segmentRange": [
+            1080,
+            1200
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Compara capacidades iniciales y resultados posteriores, sin validar inventarios ni cifras."
         }
       ],
       "editorial": "No se adoptan descalificaciones colectivas ni se ofrecen detalles operativos o recomendaciones militares."
@@ -14870,6 +15312,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta cambios de composición y orientación de élites políticas; no se dan por acreditados todos los detalles."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:11:03–01:11:52",
+          "segmentRange": [
+            1880,
+            1900
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute tensiones entre facciones y su efecto supuesto en decisiones colectivas."
         }
       ],
       "editorial": "Las etiquetas de facción simplifican la realidad; no equivalen sin más a partidos contemporáneos."
@@ -15217,6 +15672,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "La atribución de perfiles psicológicos en el discurso no constituye diagnóstico ni prueba de actuaciones."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:59:43–01:01:21",
+          "segmentRange": [
+            1580,
+            1620
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute motivos contradictorios de un crimen; ninguna explicación se da por acreditada."
         }
       ],
       "editorial": "No se diagnostican personas ni se convierte un rasgo de personalidad en indicador suficiente de corrupción."
@@ -16705,6 +17173,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Señala que habría que determinar responsabilidades de supervisión."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:48:32–00:51:43",
+          "segmentRange": [
+            1300,
+            1380
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea responsabilidad por tolerar agresiones; exige acreditar conducta, competencias y omisión concretas."
         }
       ],
       "editorial": "No se establece responsabilidad jurídica individual por omisión sin probar sus elementos."
@@ -17006,6 +17487,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca el uso de calificaciones acusatorias y el carácter provisional de imputaciones."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:28:15–01:31:11",
+          "segmentRange": [
+            2340,
+            2420
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye responsabilidades en violencia contra detenidos; la imputación concreta requiere documentación y pruebas."
         }
       ],
       "editorial": "La portada contiene un aviso, pero sus formulaciones sobre condenas y firmeza no sustituyen la comprobación jurídica individual. La lista se trata como una clasificación editorial, no como certificación de antecedentes."
@@ -17137,6 +17631,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Recuento interno: 131 filas, 141 asociaciones persona–causa declaradas, 8 filas con más de una causa; 114 investigados, 15 condenados y 2 procesados según el campo de estado. No verifica los estados judiciales."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:21:24–01:24:35",
+          "segmentRange": [
+            2160,
+            2240
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute estimaciones acumuladas, fechas de corte y población incluida."
         }
       ],
       "editorial": "Resultado de una auditoría aritmética interna, no una revisión de los delitos atribuidos ni de los expedientes judiciales."
@@ -18027,6 +18534,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona asignaciones y compras públicas; para evaluarlas hacen falta contratos, entregas, ejecución y auditorías; no se incorporan afirmaciones médicas no contrastadas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:49:06–01:50:41",
+          "segmentRange": [
+            2880,
+            2920
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea obligaciones de rendición de cuentas en decisiones sobre recursos; se requiere examinar textos originales."
         }
       ],
       "editorial": "La intervención de un órgano supervisor no acredita automáticamente una irregularidad."
@@ -18335,6 +18855,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe diferencias de atención a declaraciones sobre asuntos distintos."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:22:56–01:24:35",
+          "segmentRange": [
+            2200,
+            2240
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye incentivos ideológicos a cifras infladas; requiere fuentes y series documentadas."
         }
       ],
       "editorial": "Se observa la presentación textual archivada y la existencia del aviso; no se ha medido el efecto sobre lectores ni atribuido intención manipuladora."
@@ -18479,6 +19012,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera la igualdad de finalidad institucional que atribuye a distintos servidores."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:32:21–00:33:51",
+          "segmentRange": [
+            880,
+            920
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe una tensión entre función institucional, dependencia y autonomía de determinados actores."
         }
       ],
       "editorial": "La autodescripción no acredita la licitud de sus decisiones ni la ilegalidad de órdenes concretas."
@@ -18951,6 +19497,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona criterios de reconocimiento profesional en una intervención; no se da por acreditada irregularidad."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:36:47–00:38:14",
+          "segmentRange": [
+            1000,
+            1040
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Destaca reconocimiento profesional y reputación; no se adoptan valoraciones históricas globales."
         }
       ],
       "editorial": "Es una autointerpretación del entrevistado y no acredita la finalidad de los encargos."
@@ -19437,6 +19996,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Crítica a formación, recomendación de cargos y financiación extranjera alegadas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:53:31–01:55:36",
+          "segmentRange": [
+            3000,
+            3060
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue modalidades de financiación de ayuda; no se corroboran sus datos ni obligaciones alegadas."
         }
       ],
       "editorial": "No se acreditan pagos, subordinación o espionaje de ningún organismo o persona."
@@ -20067,6 +20639,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona trasladar el desacuerdo con un gobierno a su patrimonio cultural; los ejemplos concretos no se verifican."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:05:11–00:06:46",
+          "segmentRange": [
+            140,
+            180
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue experiencias familiares y adscripciones políticas de valoraciones morales individuales."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:01:18–01:05:51",
+          "segmentRange": [
+            1620,
+            1740
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute posiciones diversas entre intelectuales; se evitan generalizaciones sobre generaciones."
         }
       ],
       "editorial": "No se atribuye intención manipuladora como hecho ni se identifica a una comunidad con conductas individuales."
@@ -20205,6 +20803,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute efectos posteriores de desmantelar estructuras de un Estado tras una intervención."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:43:34–00:46:03",
+          "segmentRange": [
+            1180,
+            1240
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone una explicación de la evolución de capacidades; se excluyen detalles operativos."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:05:28–02:10:38",
+          "segmentRange": [
+            3320,
+            3460
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue evolución de resultados y expectativas a distintos horizontes, sin adoptar interpretaciones deterministas."
         }
       ],
       "editorial": "La conversación no acredita el efecto causal sobre resultados políticos ni valida la calificación de éxito."
@@ -20992,6 +21616,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona la justificación de una reconstrucción como realidad posible."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:33:48–00:35:16",
+          "segmentRange": [
+            920,
+            960
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce que una hipótesis sobre una sucesión alternativa pertenece al terreno contrafactual."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:19:05–02:21:15",
+          "segmentRange": [
+            3700,
+            3760
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Presenta un desenlace alternativo como hipótesis, no como reconstrucción factual."
         }
       ],
       "editorial": "No se ha consultado el documental ni se valida la crítica particular del entrevistado."
@@ -21372,6 +22022,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca informes, archivos y denuncias sin presentar su contenido verificable en esta lectura."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:50:10–00:51:43",
+          "segmentRange": [
+            1340,
+            1380
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca anotaciones y declaraciones históricas sin que se hayan cotejado los textos originales."
         }
       ],
       "editorial": "No se valida el contenido ni la existencia de documentos no examinados, ni se incorpora la atribución de un atentado."
@@ -22342,6 +23005,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe transformación y subordinación de una organización política dentro de un régimen."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:30:16–00:31:40",
+          "segmentRange": [
+            820,
+            860
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Sostiene una hipótesis de adquisición de control desde dentro de organizaciones."
         }
       ],
       "editorial": "No se valida la interpretación de motivaciones privadas ni se equipara adaptación política con corrupción."
@@ -22401,6 +23077,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "El entrevistado critica una pregunta o acusación que considera portadora de una premisa descalificadora; no se adopta su versión de la entrevista."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:19:19–00:21:37",
+          "segmentRange": [
+            520,
+            580
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona determinadas premisas de explicaciones históricas contrapuestas."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:20:26–02:23:37",
+          "segmentRange": [
+            3740,
+            3820
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistador utiliza preguntas cerradas para solicitar respuestas binarias; se conservan sus matices."
         }
       ],
       "editorial": "No se adjudica corrección a los ejemplos personales ni se reproducen imputaciones."
@@ -22460,6 +23162,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Los interlocutores formulan posiciones discrepantes sobre la jefatura del Estado."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:30:23–01:31:56",
+          "segmentRange": [
+            2400,
+            2440
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata protección de personas perseguidas por un actor de orientación política contraria; pendiente de cotejo."
         }
       ],
       "editorial": "Se recoge una postura declarada, sin certificar la valoración de personas concretas."
@@ -22867,6 +23582,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Critica el mantenimiento de versiones previas tras aparecer evidencia que considera contradictoria."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "02:17:00–02:18:22",
+          "segmentRange": [
+            3640,
+            3680
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye consecuencias al mantenimiento de decisiones pese a cambios de contexto; falta contraste causal."
         }
       ],
       "editorial": "Persistencia y convicción no son pruebas de verdad. No se adopta el modelo de confrontación como recomendación."
@@ -23491,6 +24219,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Explica la jerarquización de noticias y la posibilidad de conocer asuntos distintos de los intereses iniciales del lector."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:41:47–01:45:45",
+          "segmentRange": [
+            2680,
+            2780
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye efectos políticos a selección y presentación de información de prensa; no se acreditan las intenciones."
         }
       ],
       "editorial": "La jerarquización también puede introducir sesgos; no se presupone que cualquier medio profesional seleccione correctamente."
@@ -26161,6 +26902,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:24:32–01:26:54",
+          "segmentRange": [
+            2240,
+            2300
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye impacto público a difusión internacional de noticias e imágenes."
         }
       ],
       "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
@@ -27367,6 +28121,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera hipótesis sobre garantías de salida política y confianza en su cumplimiento."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:25:57–00:28:52",
+          "segmentRange": [
+            700,
+            780
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe un intento de negociación y límites atribuidos a la capacidad de los interlocutores."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -27446,6 +28213,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Explica su preferencia posterior por obras testimoniales centradas en temas concretos."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:55:35–01:57:07",
+          "segmentRange": [
+            3060,
+            3100
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca memorias de exiliados como fuente testimonial, no como prueba de todas las trayectorias."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -27479,6 +28259,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:45:44–01:47:04",
+          "segmentRange": [
+            2780,
+            2820
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute versiones propagandísticas contrapuestas y su persistencia; no se acredita la interpretación alternativa."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -28507,6 +29300,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:31:53–01:35:59",
+          "segmentRange": [
+            2440,
+            2540
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una valoración controvertida sobre licitud de actuaciones bélicas; debe contrastarse con el derecho aplicable."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -29048,6 +29854,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:06:32–01:09:39",
+          "segmentRange": [
+            1760,
+            1840
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone una interpretación de la elaboración de una obra artística; requiere documentos de encargo y estudios especializados."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29081,6 +29900,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:19:11–01:21:26",
+          "segmentRange": [
+            2100,
+            2160
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute composición y condiciones de incorporación de voluntarios; no se validan proporciones."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29147,6 +29979,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:10:33–00:13:37",
+          "segmentRange": [
+            280,
+            360
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute comparaciones de pérdidas y categorías demográficas; no se publican ni validan cifras."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:16:11–01:19:14",
+          "segmentRange": [
+            2020,
+            2100
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Compara cantidades de ayuda y momentos de entrega; no se adoptan sus cifras."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29213,6 +30071,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:40:30–00:43:36",
+          "segmentRange": [
+            1100,
+            1180
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye importancia a recursos económicos e industriales en la evaluación histórica del conflicto."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29246,6 +30117,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "00:46:00–00:49:19",
+          "segmentRange": [
+            1240,
+            1320
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe cambios de posición institucional en distintos momentos; falta contraste de documentación."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29378,6 +30262,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:11:49–01:13:17",
+          "segmentRange": [
+            1900,
+            1940
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Infiere preferencias de poblaciones a partir de posiciones de gobiernos; se requiere evidencia independiente."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29774,6 +30671,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F11",
+          "anchor": "01:12:32–01:14:46",
+          "segmentRange": [
+            1920,
+            1980
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute divergencia entre compromisos formales y conducta internacional efectiva."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30008,6 +30918,1326 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0489",
+      "title": "Reconciliación espontánea desde las bases frente a acuerdos entre dirigentes",
+      "statement": "Paz relata un episodio de acercamiento entre personas de bandos opuestos al terminar la Guerra Civil y lo interpreta como una paz iniciada desde abajo. La reconciliación interpersonal y los acuerdos políticos o institucionales son dimensiones distintas; el episodio y su alcance requieren corroboración.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:05:55–00:09:07",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar testimonios independientes y contemporáneos, alcance de los contactos, decisiones formales y continuidad posterior de la reconciliación.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:05:55–00:09:07",
+          "segmentRange": [
+            160,
+            240
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0490",
+      "title": "Victoria política deseada frente a voluntad de humillar o eliminar al adversario",
+      "statement": "El entrevistado distingue el deseo de que venza una causa de la voluntad de causar daño a quienes sostienen otra. No puede deducirse la conducta individual a partir de la sola adscripción a un bando.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:08:21–00:09:51",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir objetivos expresados, conducta efectiva, trato de adversarios y evidencia sobre responsabilidad individual.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:08:21–00:09:51",
+          "segmentRange": [
+            220,
+            260
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0491",
+      "title": "Proximidad de vínculos sociales y fractura interpersonal en conflictos internos",
+      "statement": "El entrevistado atribuye parte del daño específico de las guerras civiles a la ruptura de relaciones entre personas vinculadas por familia, vecindad o comunidad. La proximidad social es una dimensión distinta de la magnitud de las pérdidas físicas.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:09:47–00:11:17",
+        "exactQuote": false
+      },
+      "inquiry": "Estudiar redes familiares y comunitarias, desplazamientos, ruptura de vínculos y procesos posteriores de recuperación, sin establecer una jerarquía universal de sufrimiento.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:09:47–00:11:17",
+          "segmentRange": [
+            260,
+            300
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0492",
+      "title": "Mortalidad directa frente a exceso de mortalidad indirecta en una guerra",
+      "statement": "La entrevista distingue fallecimientos directamente vinculados a violencia de guerra de los asociados a enfermedades, hambre y otras consecuencias indirectas. No se validan las cifras propuestas ni se utilizan para minimizar las pérdidas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:11:14–00:12:52",
+        "exactQuote": false
+      },
+      "inquiry": "Definir categorías no solapadas, periodo, población, fuentes y contrafactual de mortalidad esperada sin guerra; presentar incertidumbre.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:11:14–00:12:52",
+          "segmentRange": [
+            300,
+            340
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0493",
+      "title": "Déficit demográfico contrafactual frente a recuento de fallecidos",
+      "statement": "El entrevistado incorpora los nacimientos que hipotéticamente no ocurrieron como consecuencia del conflicto. Un déficit de nacimientos estimado es una magnitud contrafactual distinta del número de personas fallecidas y no debe presentarse como una suma homogénea de muertes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:12:49–00:13:37",
+        "exactQuote": false
+      },
+      "inquiry": "Estimar fecundidad esperada, estructura por edades, migraciones y mortalidad; informar separadamente nacimientos no ocurridos y fallecimientos.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:12:49–00:13:37",
+          "segmentRange": [
+            340,
+            360
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0494",
+      "title": "Constitución como marco compartido frente a instrumento de imposición partidista",
+      "statement": "Paz sostiene que un texto constitucional puede funcionar como cauce común o como instrumento de imposición de una mayoría o facción. Se registra la distinción sin adoptar su valoración de constituciones históricas concretas.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:16:21–00:17:44",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar elaboración y aprobación, pluralismo, derechos, garantías de minorías, capacidad de reforma y aplicación efectiva del texto.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:16:21–00:17:44",
+          "segmentRange": [
+            440,
+            480
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0495",
+      "title": "Identificación con un régimen frente a reconocimiento de la alternancia política",
+      "statement": "El entrevistado sostiene que determinados actores consideraban que su identificación con la forma de Estado les confería una legitimidad anterior al resultado electoral. Es una interpretación atribuida, no una conclusión sobre el conjunto de la República ni una justificación de la sublevación militar.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:14:37–00:16:22",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar discursos, textos originales, decisiones parlamentarias, composición de gobiernos y conducta ante la alternancia; incluir interpretaciones historiográficas alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:14:37–00:16:22",
+          "segmentRange": [
+            390,
+            440
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0496",
+      "title": "Irregularidades electorales documentadas frente a invalidación global de un resultado",
+      "statement": "El entrevistado impugna la legitimidad de unas elecciones históricas a partir de irregularidades que atribuye a diversos territorios. La existencia de irregularidades, su extensión, su efecto sobre la representación y las consecuencias jurídicas o históricas son cuestiones distintas. No se acredita aquí que el resultado global fuera fraudulento.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:17:43–00:20:10",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar actas, reclamaciones, reglas de adjudicación, estudios contrapuestos y estimaciones de impacto sobre los escaños, distinguiendo casos confirmados de disputados.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:17:43–00:20:10",
+          "segmentRange": [
+            480,
+            540
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0497",
+      "title": "Explicación causal de una ruptura institucional frente a justificación normativa de la violencia",
+      "statement": "Paz declara expresamente que considera justificada la sublevación de 1936. Sus explicaciones posteriores deben distinguirse de esa posición normativa: explicar motivos, condiciones y responsabilidades de un conflicto no equivale a legitimar un golpe militar, la represión o sus consecuencias.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:05:11–00:06:46",
+        "exactQuote": false
+      },
+      "inquiry": "Separar evidencia causal, alternativas disponibles, legalidad, valoración moral y responsabilidades por conductas concretas; contrastar perspectivas historiográficas diversas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:05:11–00:06:46",
+          "segmentRange": [
+            140,
+            180
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0498",
+      "title": "Factores que explican la incorporación a una coalición frente a causas del conflicto",
+      "statement": "Paz distingue entre los intereses de sectores que se incorporan a una sublevación y lo que considera sus causas principales. El motivo de participación de determinados grupos no basta para explicar por qué se inicia un conflicto ni su evolución global.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:19:19–00:21:37",
+        "exactQuote": false
+      },
+      "inquiry": "Diferenciar condiciones estructurales, decisiones inmediatas, mecanismos de movilización y motivaciones heterogéneas; cotejar cronologías y explicaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:19:19–00:21:37",
+          "segmentRange": [
+            520,
+            580
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0499",
+      "title": "Cohesión social previa y conversión de una ruptura política en conflicto prolongado",
+      "statement": "El entrevistado compara rupturas políticas de distintos periodos y sostiene que la división social condiciona su transformación en guerra civil. La división previa puede ser una variable de riesgo, pero no convierte la violencia posterior en inevitable ni excluye responsabilidad de quienes la inician.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:24:26–00:25:58",
+        "exactQuote": false
+      },
+      "inquiry": "Definir indicadores de polarización, capacidad estatal, decisiones de los actores, alternativas de negociación y casos en que una crisis no deriva en guerra.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:24:26–00:25:58",
+          "segmentRange": [
+            660,
+            700
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0500",
+      "title": "Ventana de negociación frente a pérdida de control sobre fuerzas movilizadas",
+      "statement": "Paz describe intentos de conciliación tardíos y la dificultad que atribuye a dirigentes para revertir una movilización ya iniciada. Se distingue la disponibilidad formal de interlocutores de su capacidad efectiva de cumplir compromisos y desmovilizar seguidores.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:25:57–00:28:52",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar comunicaciones, fechas, autoridad efectiva, compromisos propuestos, causas del fracaso y alternativas disponibles.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:25:57–00:28:52",
+          "segmentRange": [
+            700,
+            780
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0501",
+      "title": "Dependencia parlamentaria frente a capacidad efectiva de controlar a los aliados",
+      "statement": "El entrevistado atribuye a la dependencia de apoyos parlamentarios una pérdida de autonomía de un gobierno frente a organizaciones aliadas. La existencia de un pacto no demuestra subordinación: deben distinguirse apoyo parlamentario, control de decisiones y actuación autónoma de cada organización.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:28:09–00:30:18",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar composición gubernamental, pactos, votaciones, órdenes, decisiones efectivamente ejecutadas y poder de veto de los socios.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:28:09–00:30:18",
+          "segmentRange": [
+            760,
+            820
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0502",
+      "title": "Peso numérico de una facción frente a control efectivo de órganos de dirección",
+      "statement": "Paz describe una supuesta captura de órganos de dirección por una facción inicialmente minoritaria dentro de organizaciones unificadas. La proporción de afiliación y el poder sobre nombramientos, procedimientos o decisiones son dimensiones distintas; no se validan sus cifras ni atribuciones históricas.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:30:16–00:31:40",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar actas de unificación, censos, estatutos, composición de órganos, nombramientos y evidencia de decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:30:16–00:31:40",
+          "segmentRange": [
+            820,
+            860
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0503",
+      "title": "Dependencia institucional de un actor frente a riesgo de deslealtad de ese mismo actor",
+      "statement": "El entrevistado plantea que una autoridad puede depender de una organización para preservar el orden y, al mismo tiempo, percibir riesgos asociados a su actuación autónoma. Este dilema de supervisión no acredita sus explicaciones concretas del periodo ni justifica medidas extralegales.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:32:21–00:33:51",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar atribuciones legales, dependencias funcionales, controles, señales documentadas de deslealtad y alternativas institucionales.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:32:21–00:33:51",
+          "segmentRange": [
+            880,
+            920
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0504",
+      "title": "Contrafactual histórico condicionado al momento de divergencia",
+      "statement": "Al responder sobre un desenlace alternativo de la guerra, el entrevistado distingue el momento en que tendría lugar la divergencia y reconoce el carácter especulativo de la hipótesis. Un contrafactual debe definir punto de partida, supuestos y mecanismos, no presentarse como un hecho que necesariamente habría ocurrido.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "02:19:05–02:21:15",
+        "exactQuote": false
+      },
+      "inquiry": "Precisar fecha hipotética, cambios mínimos, condiciones conservadas, alternativas y evidencia contemporánea; expresar incertidumbre y evitar predicciones retrospectivas deterministas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "02:19:05–02:21:15",
+          "segmentRange": [
+            3700,
+            3760
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0505",
+      "title": "Mando unificado frente a coordinación y pluralidad de organizaciones",
+      "statement": "La entrevista presenta la unificación de la dirección como una decisión organizativa debatida. Una concentración formal del mando no equivale automáticamente a coordinación eficaz, y debe distinguirse de la pluralidad de organizaciones y de sus mecanismos de rendición de cuentas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:36:03–00:36:49",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar atribuciones, procedimientos, comunicaciones, resultados y costes de concentración del poder sin convertir el análisis histórico en una recomendación operativa.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:36:03–00:36:49",
+          "segmentRange": [
+            980,
+            1000
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0506",
+      "title": "Disponibilidad agregada de recursos frente a capacidad institucional de convertirlos en resultados",
+      "statement": "Paz sostiene que la superioridad inicial que atribuye a un bando en recursos no se tradujo en el resultado esperado. La comparación debe distinguir recursos nominales, recursos utilizables, coordinación, cambios temporales y resultados observados; no se validan sus cifras militares ni se ofrecen procedimientos de combate.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:39:45–00:44:24",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir inventarios comparables, disponibilidad efectiva, capacidad organizativa y evolución temporal; contrastar interpretaciones historiográficas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:39:45–00:44:24",
+          "segmentRange": [
+            1080,
+            1200
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0507",
+      "title": "Adaptación inicial de una institución a un régimen frente a alineamiento político posterior",
+      "statement": "Paz distingue la reacción inicial que atribuye a instituciones religiosas ante un cambio político de su alineamiento posterior en un contexto de violencia. El comportamiento de una institución puede variar por etapas y actores; no se adopta su interpretación causal ni se generaliza a todos sus integrantes.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:46:00–00:49:19",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar declaraciones oficiales, correspondencia, decisiones de distintos órganos, cronología y testimonios independientes.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:46:00–00:49:19",
+          "segmentRange": [
+            1240,
+            1320
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0508",
+      "title": "Pérdida patrimonial y cultural frente a daños materiales reemplazables",
+      "statement": "El entrevistado destaca que la destrucción de bienes culturales durante una guerra puede comportar pérdidas no reproducibles, distintas de la reparación económica de edificios u objetos sustituibles. No se acredita su comparación cuantitativa con otros periodos.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:47:39–00:49:19",
+        "exactQuote": false
+      },
+      "inquiry": "Documentar inventarios anteriores y posteriores, procedencia, destrucción, recuperación y valor cultural, distinguiendo estimaciones de pérdidas identificadas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:47:39–00:49:19",
+          "segmentRange": [
+            1280,
+            1320
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0509",
+      "title": "Afiliación religiosa de las víctimas frente a calificación jurídica de genocidio",
+      "statement": "Paz sostiene que la persecución religiosa que describe debería calificarse como genocidio. Se registra su tesis sin adoptar la conclusión jurídica: la identificación de víctimas por religión, la existencia de violencia sistemática y la prueba de los elementos legales específicos, incluida la intención de destruir un grupo protegido, deben distinguirse.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:55:04–00:57:20",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar documentación histórica, conductas, patrones de selección, órdenes y pruebas de intención; contrastar definición jurídica, aplicación temporal y estudios especializados.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:55:04–00:57:20",
+          "segmentRange": [
+            1460,
+            1520
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0510",
+      "title": "Deshumanización discursiva frente a acreditación de su efecto causal en violencia",
+      "statement": "Paz interpreta representaciones degradantes del adversario como parte de una legitimación de violencia. Se conserva el mecanismo general de deshumanización, diferenciando discurso, exposición, cambios de percepción y conducta posterior, sin reproducir expresiones degradantes ni afirmar que el vínculo causal concreto esté demostrado.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "00:56:29–00:58:05",
+        "exactQuote": false
+      },
+      "inquiry": "Analizar corpus fechados, circulación de mensajes, recepción, cambios de comportamiento, contextos y evidencia que permita distinguir causalidad de coincidencia.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "00:56:29–00:58:05",
+          "segmentRange": [
+            1500,
+            1540
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0511",
+      "title": "Desplazamiento o exilio frente a inferencia de adhesión ideológica",
+      "statement": "La entrevista utiliza trayectorias de intelectuales y científicos para discutir interpretaciones del exilio. El destino de una persona, sus motivos para salir, las decisiones que podía tomar y su posición política no son equivalentes; una trayectoria individual tampoco caracteriza a toda una generación.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:05:08–01:07:17",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar correspondencia, fechas, permisos, testimonios, condiciones de seguridad y cambios de posición, sin inferir adhesión a un régimen del mero destino de viaje.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:05:08–01:07:17",
+          "segmentRange": [
+            1720,
+            1780
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0512",
+      "title": "Posición de un gobierno extranjero frente a preferencias de su población",
+      "statement": "Paz infiere simpatías de poblaciones extranjeras a partir de la orientación de sus gobiernos. La política exterior de un Estado no constituye una medición directa de las preferencias de sus habitantes, especialmente cuando existen restricciones a la libre expresión.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:11:49–01:13:17",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar diversidad de prensa, libertades, asociaciones, documentos diplomáticos, encuestas disponibles y límites de inferencia sobre opinión pública.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:11:49–01:13:17",
+          "segmentRange": [
+            1900,
+            1940
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0513",
+      "title": "Interés estratégico del Estado patrocinador frente a objetivo del receptor de ayuda",
+      "statement": "El entrevistado atribuye objetivos geopolíticos diferentes a Estados que apoyaban a los contendientes. Los intereses de quien financia o presta ayuda no tienen por qué coincidir con los de quien la recibe. Las intenciones específicas mencionadas requieren documentos y contraste.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:14:01–01:16:58",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar decisiones, correspondencia, compromisos, objetivos declarados y efectivos, condicionantes y perspectivas de los receptores.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:14:01–01:16:58",
+          "segmentRange": [
+            1960,
+            2040
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0514",
+      "title": "Volumen agregado de ayuda frente a momento de entrega e impacto efectivo",
+      "statement": "Paz propone comparar aportaciones internacionales considerando su cantidad, oportunidad y características. El volumen acumulado de apoyo no determina por sí solo su incidencia en un resultado. No se reproducen inventarios de equipos militares ni se valida la equivalencia que propone.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:16:11–01:19:14",
+        "exactQuote": false
+      },
+      "inquiry": "Definir unidades comparables, fechas, valoración económica, condiciones y efectos observables, sin equiparar automáticamente cantidades heterogéneas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:16:11–01:19:14",
+          "segmentRange": [
+            2020,
+            2100
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0515",
+      "title": "Afiliación organizativa frente a pluralidad de motivaciones de los voluntarios",
+      "statement": "Paz caracteriza políticamente a participantes de organizaciones de voluntarios internacionales a partir de sus estructuras de dirección. La afiliación formal, la orientación de la dirección y los motivos de los individuos deben medirse por separado; sus estimaciones no se verifican.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:19:11–01:21:26",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar censos, fichas individuales, reglas de pertenencia, correspondencia y testimonios de participantes con distintas trayectorias.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:19:11–01:21:26",
+          "segmentRange": [
+            2100,
+            2160
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0516",
+      "title": "Contingente acumulado frente a efectivos simultáneos en un periodo",
+      "statement": "La entrevista discute estimaciones divergentes de personas incorporadas a una organización durante varios años y añade categorías según fechas de entrada. Una cifra acumulada de participantes únicos no equivale a un censo simultáneo ni a la suma de censos de distintas fechas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:21:24–01:24:35",
+        "exactQuote": false
+      },
+      "inquiry": "Definir stock, flujos, fechas de corte, altas, bajas, duplicados y población cubierta; reconciliar registros con incertidumbre explícita.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:21:24–01:24:35",
+          "segmentRange": [
+            2160,
+            2240
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0517",
+      "title": "Identificación nominal de víctimas frente a estimación de un total incompleto",
+      "statement": "Paz fundamenta una estimación de víctimas en una lista nominal. Una lista documentada acredita las identificaciones que contiene, pero su tamaño no establece necesariamente un total cerrado si pueden existir casos sin identificar, pérdidas de registros o criterios de inclusión diferentes. No se valida ni reproduce la cifra controvertida.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:40:10–01:41:49",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar registros civiles, hospitalarios, memoriales, estudios históricos, criterios de inclusión y cobertura; expresar incertidumbre y evitar minimizar víctimas por ausencia de identificación.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:40:10–01:41:49",
+          "segmentRange": [
+            2640,
+            2680
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0518",
+      "title": "Visibilidad internacional de un daño frente a su magnitud documentada",
+      "statement": "Paz atribuye repercusión exterior de determinados episodios a la presencia de corresponsales y circulación de imágenes. La visibilidad mediática puede depender de acceso y difusión, además de la gravedad del hecho; no se da por probado que las coberturas citadas respondieran a manipulación.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:24:32–01:26:54",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar documentos, cobertura, acceso, imágenes, recepción internacional y daños documentados; no inferir magnitud a partir de notoriedad.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:24:32–01:26:54",
+          "segmentRange": [
+            2240,
+            2300
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0519",
+      "title": "Presencia de objetivos militares frente a licitud integral de una acción que afecta a civiles",
+      "statement": "Paz sostiene que el carácter militar de ciertos objetivos justificaría una acción bélica discutida. Se introduce una distinción editorial: la existencia de un objetivo militar no resuelve por sí sola el análisis de protección de civiles, distinción, proporcionalidad y demás normas aplicables. No se reproduce el relato operativo ni se valida su conclusión jurídica.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:31:53–01:35:59",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar las normas vigentes en la fecha, los hechos documentados, las obligaciones de protección de civiles y los elementos jurídicos pertinentes; no deducir licitud de una sola circunstancia.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:31:53–01:35:59",
+          "segmentRange": [
+            2440,
+            2540
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0520",
+      "title": "Propaganda contemporánea frente a consolidación de una interpretación historiográfica",
+      "statement": "El entrevistado sostiene que versiones propagandísticas de guerra pueden persistir como relatos históricos y reconoce la existencia de propaganda de bandos opuestos. La etiqueta de propaganda no permite descartar automáticamente los hechos documentados ni demuestra la exactitud de una versión alternativa.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:45:04–01:47:04",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar publicaciones contemporáneas, fuentes primarias independientes, archivos, evolución historiográfica y criterios explícitos de corroboración.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:45:04–01:47:04",
+          "segmentRange": [
+            2760,
+            2820
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0521",
+      "title": "Autorización de traslado de reservas frente a mandato para su disposición económica",
+      "statement": "Paz distingue una autorización que, según su relato, permitía trasladar reservas de las decisiones posteriores sobre su custodia o disposición. Los límites de una autorización deben reconstruirse a partir de los documentos y competencias aplicables, sin aceptar como acreditada su interpretación de las actuaciones.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:49:06–01:50:41",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar decreto original, competencias, actas, comunicaciones, obligaciones de información y decisiones de disposición, distinguiendo traslado, depósito y pago.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:49:06–01:50:41",
+          "segmentRange": [
+            2880,
+            2920
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0522",
+      "title": "Valor del metal precioso frente a valor numismático y patrimonial",
+      "statement": "La entrevista distingue el valor de un activo por su contenido material de un posible valor numismático o cultural adicional. No se valida la composición ni la valoración de los activos históricos citados.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:52:01–01:53:33",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar inventarios, criterios de tasación, documentación de propiedad, estado y mercados o peritajes pertinentes; separar valor material y cultural.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:52:01–01:53:33",
+          "segmentRange": [
+            2960,
+            3000
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0523",
+      "title": "Ayuda exterior frente a financiación, crédito y obligaciones de reembolso",
+      "statement": "Paz compara condiciones de financiación de ayuda internacional y menciona efectos de cambios monetarios y acuerdos de pago. La denominación de ayuda no identifica si se trata de donación, crédito, venta o transferencia con obligaciones posteriores, ni determina su coste real.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:47:02–01:48:29",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar acuerdos, registros de desembolsos, precios, tipos de cambio, condiciones de devolución y pagos efectivos.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:47:02–01:48:29",
+          "segmentRange": [
+            2820,
+            2860
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0524",
+      "title": "Contribución económica a una alianza frente a reparto de costes humanos",
+      "statement": "El entrevistado contrapone obligaciones financieras y el coste humano asumido por Estados en una guerra. Son dimensiones distintas de contribución y sacrificio, y una comparación no determina por sí sola obligaciones de reembolso ni responsabilidad moral.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:53:31–01:55:36",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir acuerdos jurídicos, aportaciones económicas, consecuencias humanas y criterios de compensación, sin reducirlas a una sola medida.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:53:31–01:55:36",
+          "segmentRange": [
+            3000,
+            3060
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0525",
+      "title": "Éxito simbólico de una decisión frente a evaluación de sus costes y resultados estratégicos",
+      "statement": "El entrevistado atribuye importancia histórica a la moral colectiva y al significado simbólico de decisiones en la guerra. Una valoración simbólica debe distinguirse de resultados materiales, efectos sobre la población y alternativas descartadas, sin convertir la lectura en orientación táctica.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "01:56:20–01:58:41",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fuentes contemporáneas, recepción pública, recursos, objetivos y efectos a diferentes plazos; contrastar interpretaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "01:56:20–01:58:41",
+          "segmentRange": [
+            3080,
+            3140
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0526",
+      "title": "Punto de inflexión retrospectivo frente a causalidad histórica multivariable",
+      "statement": "El entrevistado advierte que una guerra no suele explicarse por un único episodio, aunque señala una combinación de acontecimientos que considera decisiva. Se distingue la identificación retrospectiva de un punto de cambio de la demostración de causalidad o inevitabilidad del desenlace.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "02:09:18–02:10:38",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar series temporales, condiciones previas, decisiones, cambios de contexto y escenarios alternativos; evitar sesgo retrospectivo.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "02:09:18–02:10:38",
+          "segmentRange": [
+            3420,
+            3460
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0527",
+      "title": "Competencia en una dimensión profesional frente a evaluación integral de decisiones",
+      "statement": "Paz distingue niveles de competencia al valorar mandos históricos y sostiene que un desempeño favorable en un ámbito no garantiza acierto en otro. La valoración requiere criterios y contexto, no solo atribución del resultado global al responsable.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "02:14:09–02:17:02",
+        "exactQuote": false
+      },
+      "inquiry": "Definir dimensiones de desempeño, objetivos, recursos, restricciones, información disponible y resultados atribuibles; no inferir competencia total de un desenlace.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "02:14:09–02:17:02",
+          "segmentRange": [
+            3560,
+            3640
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0528",
+      "title": "Respuesta binaria forzada frente a conservación de matices e incertidumbre",
+      "statement": "El cierre de la entrevista exige respuestas breves de sí o no a preguntas complejas, varias de las cuales el entrevistado matiza o no responde. Una respuesta binaria puede ocultar condiciones, incertidumbre y definiciones relevantes.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F11",
+        "title": "Los secretos ocultos de la Guerra Civil española — Aladetres #112",
+        "author": "Fernando Paz y entrevistador de Aladetres",
+        "location": "02:20:26–02:23:37",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar premisas de cada pregunta, registrar matices, opciones de incertidumbre y alcance exacto de la respuesta.",
+      "evidence": [
+        {
+          "sourceId": "F11",
+          "anchor": "02:20:26–02:23:37",
+          "segmentRange": [
+            3740,
+            3820
+          ],
+          "speaker": "Fernando Paz y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
     }
   ],
   "edges": [
@@ -40747,6 +42977,951 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La evaluación retrospectiva de una previsión electoral requiere conocer diseño muestral y alcance de la estimación.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1146",
+      "from": "idea-0489",
+      "to": "idea-0110",
+      "kind": "precisa",
+      "note": "La convivencia posterior puede comenzar con relaciones entre personas sin resolver todavía el conflicto institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1147",
+      "from": "idea-0489",
+      "to": "idea-0045",
+      "kind": "relaciona",
+      "note": "La iniciativa social no se reduce a decisiones de las élites.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1148",
+      "from": "idea-0490",
+      "to": "idea-0255",
+      "kind": "precisa",
+      "note": "La identificación colectiva no acredita los propósitos ni la responsabilidad de cada integrante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1149",
+      "from": "idea-0490",
+      "to": "idea-0296",
+      "kind": "relaciona",
+      "note": "El desacuerdo intenso no excluye reconocer la dignidad del contrario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1150",
+      "from": "idea-0491",
+      "to": "idea-0110",
+      "kind": "precisa",
+      "note": "Los costes humanos incluyen la ruptura de relaciones necesarias para la convivencia futura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1151",
+      "from": "idea-0491",
+      "to": "idea-0112",
+      "kind": "relaciona",
+      "note": "La cohesión social puede deteriorarse aun cuando las estructuras institucionales continúen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1152",
+      "from": "idea-0492",
+      "to": "idea-0462",
+      "kind": "precisa",
+      "note": "Las comparaciones de magnitudes históricas requieren categorías y periodos equivalentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1153",
+      "from": "idea-0492",
+      "to": "idea-0110",
+      "kind": "relaciona",
+      "note": "La medición de costes humanos debe incluir consecuencias indirectas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1154",
+      "from": "idea-0493",
+      "to": "idea-0492",
+      "kind": "matiza",
+      "note": "La pérdida demográfica contrafactual no equivale a exceso de mortalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1155",
+      "from": "idea-0493",
+      "to": "idea-0206",
+      "kind": "precisa",
+      "note": "Magnitudes demográficas de distinta naturaleza requieren unidades y etiquetas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1156",
+      "from": "idea-0494",
+      "to": "idea-0081",
+      "kind": "relaciona",
+      "note": "Los contrapesos deben limitar el uso excluyente del poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1157",
+      "from": "idea-0494",
+      "to": "idea-0073",
+      "kind": "precisa",
+      "note": "El consenso constitucional exige distinguir reglas compartidas de victorias políticas temporales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1158",
+      "from": "idea-0495",
+      "to": "idea-0107",
+      "kind": "precisa",
+      "note": "La legitimidad de origen y el ejercicio del poder deben valorarse también ante cambios de mayoría.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1159",
+      "from": "idea-0495",
+      "to": "idea-0086",
+      "kind": "matiza",
+      "note": "La lealtad a un marco institucional no implica un derecho exclusivo a gobernarlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1160",
+      "from": "idea-0496",
+      "to": "idea-0104",
+      "kind": "relaciona",
+      "note": "Las revisiones de cifras requieren trazabilidad y definición de la versión examinada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1161",
+      "from": "idea-0496",
+      "to": "idea-0107",
+      "kind": "precisa",
+      "note": "La evaluación de legitimidad procedimental exige medir el alcance real de irregularidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1162",
+      "from": "idea-0497",
+      "to": "idea-0078",
+      "kind": "precisa",
+      "note": "Las dimensiones de legalidad y justificación moral no se deducen automáticamente de una explicación de acontecimientos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1163",
+      "from": "idea-0497",
+      "to": "idea-0042",
+      "kind": "relaciona",
+      "note": "Una finalidad política alegada no elimina las exigencias jurídicas ni de protección de personas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1164",
+      "from": "idea-0498",
+      "to": "idea-0460",
+      "kind": "relaciona",
+      "note": "Las decisiones de participación responden a motivos que no deben reducirse a una única causa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1165",
+      "from": "idea-0498",
+      "to": "idea-0049",
+      "kind": "precisa",
+      "note": "La explicación de un resultado requiere distinguir factores de alcance y mecanismos causales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1166",
+      "from": "idea-0499",
+      "to": "idea-0411",
+      "kind": "relaciona",
+      "note": "La cohesión de élites y grupos puede influir en la estabilidad de un gobierno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1167",
+      "from": "idea-0499",
+      "to": "idea-0476",
+      "kind": "relaciona",
+      "note": "La intensificación de antagonismos puede alterar las condiciones de movilización y negociación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1168",
+      "from": "idea-0500",
+      "to": "idea-0412",
+      "kind": "precisa",
+      "note": "La credibilidad de una negociación depende de la capacidad de quienes pactan para cumplirla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1169",
+      "from": "idea-0500",
+      "to": "idea-0304",
+      "kind": "relaciona",
+      "note": "La acumulación de compromisos previos puede elevar el coste de revertir una decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1170",
+      "from": "idea-0501",
+      "to": "idea-0161",
+      "kind": "precisa",
+      "note": "Los pactos de coalición pueden alterar los incentivos sin implicar control completo de un aliado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1171",
+      "from": "idea-0501",
+      "to": "idea-0370",
+      "kind": "relaciona",
+      "note": "La autonomía efectiva depende de distribución de competencias y mecanismos de decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1172",
+      "from": "idea-0502",
+      "to": "idea-0132",
+      "kind": "precisa",
+      "note": "La transferencia de marcos ideológicos puede distinguirse de la adquisición de control organizativo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1173",
+      "from": "idea-0502",
+      "to": "idea-0143",
+      "kind": "relaciona",
+      "note": "El control efectivo no es equivalente a tamaño formal o autoridad simbólica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1174",
+      "from": "idea-0503",
+      "to": "idea-0250",
+      "kind": "precisa",
+      "note": "El problema principal-agente puede intensificarse cuando el principal necesita capacidades que no puede sustituir fácilmente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1175",
+      "from": "idea-0503",
+      "to": "idea-0082",
+      "kind": "relaciona",
+      "note": "La autoridad formal puede coexistir con limitaciones de control efectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1176",
+      "from": "idea-0504",
+      "to": "idea-0093",
+      "kind": "relaciona",
+      "note": "Los paralelismos históricos no demuestran que un desenlace alternativo hubiera sido idéntico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1177",
+      "from": "idea-0504",
+      "to": "idea-0272",
+      "kind": "precisa",
+      "note": "La reconstrucción documental y la ficción contrafactual tienen distinto estatuto probatorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1178",
+      "from": "idea-0505",
+      "to": "idea-0040",
+      "kind": "relaciona",
+      "note": "Coordinar organizaciones puede requerir estructuras distintas de una concentración completa de funciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1179",
+      "from": "idea-0505",
+      "to": "idea-0143",
+      "kind": "precisa",
+      "note": "Un título de mando no demuestra capacidad efectiva de dirigir a las organizaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1180",
+      "from": "idea-0506",
+      "to": "idea-0464",
+      "kind": "precisa",
+      "note": "La evaluación de capacidades no puede limitarse a magnitudes nominales de recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1181",
+      "from": "idea-0506",
+      "to": "idea-0082",
+      "kind": "relaciona",
+      "note": "El resultado depende de mecanismos institucionales de ejecución, además de activos disponibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1182",
+      "from": "idea-0507",
+      "to": "idea-0468",
+      "kind": "precisa",
+      "note": "La periodización permite distinguir posiciones institucionales que cambian en el tiempo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1183",
+      "from": "idea-0507",
+      "to": "idea-0465",
+      "kind": "relaciona",
+      "note": "Los alineamientos observados pueden responder a condiciones cambiantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1184",
+      "from": "idea-0508",
+      "to": "idea-0055",
+      "kind": "relaciona",
+      "note": "La preservación del patrimonio forma parte del aprendizaje y memoria histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1185",
+      "from": "idea-0508",
+      "to": "idea-0492",
+      "kind": "matiza",
+      "note": "Los costes de un conflicto incluyen pérdidas culturales distintas de las pérdidas humanas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1186",
+      "from": "idea-0509",
+      "to": "idea-0204",
+      "kind": "relaciona",
+      "note": "Las calificaciones penales exigen distinguir acusaciones y elementos probados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1187",
+      "from": "idea-0509",
+      "to": "idea-0255",
+      "kind": "precisa",
+      "note": "La pertenencia colectiva de víctimas o presuntos responsables no sustituye la atribución individual y la prueba de intención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1188",
+      "from": "idea-0510",
+      "to": "idea-0004",
+      "kind": "relaciona",
+      "note": "Las etiquetas y representaciones pueden modificar cómo se percibe a otras personas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1189",
+      "from": "idea-0510",
+      "to": "idea-0108",
+      "kind": "precisa",
+      "note": "El efecto de propaganda sobre conducta requiere mecanismos y pruebas, no solo semejanza de discursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1190",
+      "from": "idea-0511",
+      "to": "idea-0140",
+      "kind": "relaciona",
+      "note": "Los datos biográficos no bastan para inferir creencias o motivaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1191",
+      "from": "idea-0511",
+      "to": "idea-0253",
+      "kind": "precisa",
+      "note": "La coincidencia espacial no demuestra una relación política sustantiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1192",
+      "from": "idea-0512",
+      "to": "idea-0469",
+      "kind": "precisa",
+      "note": "Las restricciones al disenso impiden equiparar ausencia de oposición observable con consentimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1193",
+      "from": "idea-0512",
+      "to": "idea-0255",
+      "kind": "relaciona",
+      "note": "La actuación gubernamental no debe atribuirse indiscriminadamente a toda la población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1194",
+      "from": "idea-0513",
+      "to": "idea-0063",
+      "kind": "precisa",
+      "note": "Atribuir un motivo geopolítico requiere pruebas propias de ese motivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1195",
+      "from": "idea-0513",
+      "to": "idea-0333",
+      "kind": "relaciona",
+      "note": "La dependencia exterior puede introducir divergencias y asimetrías entre aliados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1196",
+      "from": "idea-0514",
+      "to": "idea-0506",
+      "kind": "precisa",
+      "note": "La disponibilidad de recursos en un momento determinado puede diferir del total acumulado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1197",
+      "from": "idea-0514",
+      "to": "idea-0258",
+      "kind": "relaciona",
+      "note": "Una intervención debe valorarse por efectos sostenidos y no únicamente por cantidades iniciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1198",
+      "from": "idea-0515",
+      "to": "idea-0460",
+      "kind": "precisa",
+      "note": "Las condiciones y motivaciones de incorporación no se deducen de una denominación formal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1199",
+      "from": "idea-0515",
+      "to": "idea-0502",
+      "kind": "relaciona",
+      "note": "La composición de una organización puede diferir de la composición de sus órganos de dirección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1200",
+      "from": "idea-0516",
+      "to": "idea-0206",
+      "kind": "precisa",
+      "note": "La deduplicación exige una unidad individual y un periodo bien definidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1201",
+      "from": "idea-0516",
+      "to": "idea-0462",
+      "kind": "relaciona",
+      "note": "Los recuentos de periodos diferentes solo son comparables si se homogeneizan sus bases.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1202",
+      "from": "idea-0517",
+      "to": "idea-0516",
+      "kind": "relaciona",
+      "note": "Un recuento de registros identificados exige controlar cobertura y duplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1203",
+      "from": "idea-0517",
+      "to": "idea-0228",
+      "kind": "precisa",
+      "note": "La ausencia de un caso en un registro no prueba su inexistencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1204",
+      "from": "idea-0518",
+      "to": "idea-0379",
+      "kind": "precisa",
+      "note": "La atención mediática no es una medida directa de la importancia de un acontecimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1205",
+      "from": "idea-0518",
+      "to": "idea-0317",
+      "kind": "relaciona",
+      "note": "La selección editorial condiciona la información accesible al público.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1206",
+      "from": "idea-0519",
+      "to": "idea-0443",
+      "kind": "precisa",
+      "note": "Una finalidad de seguridad alegada no sustituye el análisis jurídico completo ni la protección de terceros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1207",
+      "from": "idea-0519",
+      "to": "idea-0497",
+      "kind": "relaciona",
+      "note": "Una explicación militar o política no establece automáticamente justificación normativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1208",
+      "from": "idea-0520",
+      "to": "idea-0415",
+      "kind": "precisa",
+      "note": "La función política de un relato y la veracidad de los hechos son dimensiones separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1209",
+      "from": "idea-0520",
+      "to": "idea-0093",
+      "kind": "relaciona",
+      "note": "La comparación de relatos requiere evaluar cada afirmación sin asumir equivalencia de responsabilidad o evidencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1210",
+      "from": "idea-0521",
+      "to": "idea-0420",
+      "kind": "precisa",
+      "note": "El contenido y alcance de un mandato deben acreditarse de forma autónoma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1211",
+      "from": "idea-0521",
+      "to": "idea-0137",
+      "kind": "relaciona",
+      "note": "Custodia, titularidad y capacidad efectiva de disposición son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1212",
+      "from": "idea-0522",
+      "to": "idea-0508",
+      "kind": "relaciona",
+      "note": "El valor de un bien patrimonial no se reduce necesariamente a su material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1213",
+      "from": "idea-0522",
+      "to": "idea-0035",
+      "kind": "precisa",
+      "note": "Una inferencia financiera requiere identificar el activo y el criterio de valoración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1214",
+      "from": "idea-0523",
+      "to": "idea-0113",
+      "kind": "relaciona",
+      "note": "La dependencia económica incluye condiciones financieras y no solo flujos comerciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1215",
+      "from": "idea-0523",
+      "to": "idea-0410",
+      "kind": "precisa",
+      "note": "Los recursos recibidos hoy pueden implicar obligaciones de pago futuras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1216",
+      "from": "idea-0524",
+      "to": "idea-0523",
+      "kind": "matiza",
+      "note": "Las condiciones de reembolso no pueden deducirse únicamente de una comparación de sacrificios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1217",
+      "from": "idea-0524",
+      "to": "idea-0110",
+      "kind": "relaciona",
+      "note": "Los costes humanos requieren una valoración específica además de la financiera.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1218",
+      "from": "idea-0525",
+      "to": "idea-0069",
+      "kind": "relaciona",
+      "note": "El valor simbólico puede modificar percepciones sin acreditar por sí solo eficacia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1219",
+      "from": "idea-0525",
+      "to": "idea-0258",
+      "kind": "precisa",
+      "note": "La evaluación de una decisión debe separar su efecto inmediato y consecuencias sostenidas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1220",
+      "from": "idea-0526",
+      "to": "idea-0049",
+      "kind": "precisa",
+      "note": "Identificar un cambio de tendencia no basta para aislar su causa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1221",
+      "from": "idea-0526",
+      "to": "idea-0504",
+      "kind": "relaciona",
+      "note": "Los contrafactuales permiten examinar la sensibilidad de una explicación a condiciones alternativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1222",
+      "from": "idea-0527",
+      "to": "idea-0020",
+      "kind": "precisa",
+      "note": "El reconocimiento en un aspecto profesional no sustituye la evaluación de otros aspectos de responsabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1223",
+      "from": "idea-0527",
+      "to": "idea-0258",
+      "kind": "relaciona",
+      "note": "El desempeño inmediato y los resultados sostenidos son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1224",
+      "from": "idea-0528",
+      "to": "idea-0295",
+      "kind": "precisa",
+      "note": "Una pregunta puede restringir las respuestas admisibles mediante su propia formulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1225",
+      "from": "idea-0528",
+      "to": "idea-0015",
+      "kind": "relaciona",
+      "note": "La contundencia de una respuesta no equivale a solidez de su justificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1226",
+      "from": "idea-0489",
+      "to": "idea-0490",
+      "kind": "relaciona",
+      "note": "La reconciliación interpersonal presupone reconocer la posibilidad de desacuerdo sin eliminación del contrario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1227",
+      "from": "idea-0489",
+      "to": "idea-0491",
+      "kind": "relaciona",
+      "note": "La reconstrucción de vínculos comunitarios es una dimensión de la reconciliación posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1228",
+      "from": "idea-0492",
+      "to": "idea-0493",
+      "kind": "relaciona",
+      "note": "Los dos componentes se distinguen al reconstruir efectos demográficos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1229",
+      "from": "idea-0494",
+      "to": "idea-0495",
+      "kind": "relaciona",
+      "note": "Un marco compartido exige que la identificación con el régimen no excluya la alternancia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1230",
+      "from": "idea-0496",
+      "to": "idea-0497",
+      "kind": "matiza",
+      "note": "La acreditación de irregularidades procedimentales no determina automáticamente la justificación de una ruptura violenta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1231",
+      "from": "idea-0498",
+      "to": "idea-0499",
+      "kind": "relaciona",
+      "note": "La división social puede condicionar la participación y la evolución del conflicto sin explicar por sí sola su inicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1232",
+      "from": "idea-0499",
+      "to": "idea-0500",
+      "kind": "relaciona",
+      "note": "La polarización y la movilización pueden reducir el espacio efectivo de negociación, hipótesis que exige contraste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1233",
+      "from": "idea-0501",
+      "to": "idea-0502",
+      "kind": "relaciona",
+      "note": "La dependencia entre organizaciones puede modificarse por cambios en el control de órganos de dirección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1234",
+      "from": "idea-0501",
+      "to": "idea-0503",
+      "kind": "relaciona",
+      "note": "La dependencia de capacidades de un aliado plantea problemas de autonomía y supervisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1235",
+      "from": "idea-0504",
+      "to": "idea-0526",
+      "kind": "relaciona",
+      "note": "Un punto de inflexión supuesto debe poder examinarse frente a alternativas contrafactuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1236",
+      "from": "idea-0505",
+      "to": "idea-0506",
+      "kind": "relaciona",
+      "note": "La organización y la coordinación son dimensiones diferentes de la mera posesión de recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1237",
+      "from": "idea-0507",
+      "to": "idea-0509",
+      "kind": "relaciona",
+      "note": "Cambios de posición institucional y persecución religiosa requieren análisis cronológico y probatorio separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1238",
+      "from": "idea-0509",
+      "to": "idea-0510",
+      "kind": "relaciona",
+      "note": "El discurso deshumanizador puede constituir evidencia contextual relevante, sin establecer por sí solo los elementos de una calificación penal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1239",
+      "from": "idea-0511",
+      "to": "idea-0515",
+      "kind": "relaciona",
+      "note": "Ni destinos biográficos ni afiliaciones organizativas permiten inferir automáticamente motivaciones individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1240",
+      "from": "idea-0512",
+      "to": "idea-0518",
+      "kind": "relaciona",
+      "note": "La cobertura accesible no equivale a una medición representativa de preferencias o impacto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1241",
+      "from": "idea-0513",
+      "to": "idea-0523",
+      "kind": "relaciona",
+      "note": "Las condiciones financieras son una dimensión de los intereses divergentes entre patrocinador y receptor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1242",
+      "from": "idea-0514",
+      "to": "idea-0516",
+      "kind": "relaciona",
+      "note": "Comparar aportaciones exige distinguir acumulación, disponibilidad simultánea y fechas de corte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1243",
+      "from": "idea-0517",
+      "to": "idea-0518",
+      "kind": "matiza",
+      "note": "La cobertura mediática y la identificación documental de víctimas tienen criterios de exhaustividad diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1244",
+      "from": "idea-0519",
+      "to": "idea-0524",
+      "kind": "relaciona",
+      "note": "La evaluación del coste humano no se sustituye por una justificación económica o estratégica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1245",
+      "from": "idea-0520",
+      "to": "idea-0518",
+      "kind": "relaciona",
+      "note": "La persistencia de relatos públicos puede depender de su circulación, sin que ello determine su veracidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1246",
+      "from": "idea-0521",
+      "to": "idea-0523",
+      "kind": "relaciona",
+      "note": "Distinguir custodia de disposición permite examinar obligaciones económicas vinculadas a la financiación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1247",
+      "from": "idea-0521",
+      "to": "idea-0522",
+      "kind": "relaciona",
+      "note": "La autorización de disposición de activos y su valoración son cuestiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1248",
+      "from": "idea-0525",
+      "to": "idea-0527",
+      "kind": "relaciona",
+      "note": "Los resultados simbólicos y materiales requieren dimensiones de evaluación diferenciadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1249",
+      "from": "idea-0526",
+      "to": "idea-0527",
+      "kind": "relaciona",
+      "note": "No debe atribuirse todo el desenlace de un sistema complejo a la competencia de una sola persona.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1250",
+      "from": "idea-0528",
+      "to": "idea-0520",
+      "kind": "relaciona",
+      "note": "La simplificación de posiciones puede contribuir a perder matices en la transmisión de relatos históricos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -41439,6 +44614,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura textual completa: 2294/2294 segmentos hasta 01:31:30. Los argumentos de Juan Manuel de Prada y Pedro Baños permanecen atribuidos. Se distinguen conceptos editoriales, tesis normativas, interpretaciones históricas y afirmaciones contrastables. No se han consultado archivos históricos, memorias originales, resoluciones, informes técnicos, fichas demoscópicas ni datos presupuestarios citados; pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F11."
+    },
+    "F11": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "e92eb07c9f3d5ad61332a2efa678ab744d537b6ff15a93f1a50d751c08479e27",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 3847,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "56b3dba8dcdcd1e36557d89e032b5d0806ba06919c32e75dbf25be996d94eeee",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Debate histórico y memoria; reconciliación, violencia interna, pérdidas directas e indirectas y déficit demográfico; legitimidad constitucional, alternancia e irregularidades electorales. La justificación normativa de la sublevación expresada por Paz se distingue de la explicación causal. No se publican cifras de víctimas ni detalles gráficos."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "ca6d06b89a813a3f3ebac54a295851e8bf1e478d73bc5d2a33c59b8f2d9105c2",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Polarización y ruptura, negociación y pérdida de control, dependencia de aliados, dirección organizativa, contrafactuales, reconocimiento profesional y recursos disponibles frente a capacidad efectiva. No se adoptan explicaciones deterministas ni se reproducen detalles operativos."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "ede7c378748a33a6733f9de88f44019079ab05e381829f21da6a6d3f6c291477",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Alineamientos institucionales, destrucción patrimonial, responsabilidad por omisión, persecución religiosa y criterios de calificación jurídica, deshumanización, violencia e interpretaciones biográficas. Sin asumir cifras, calificaciones penales ni generalizaciones de grupo; se omiten detalles gráficos."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "4e44204801a6f0324ac1f44d2ea5553421655dbf0d676618aefc7731753e707a",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Arte, propaganda, coordinación, opinión pública y gobiernos, intereses de patrocinadores, oportunidad de ayuda, composición organizativa, recuentos acumulados y visibilidad internacional. Responsabilidades concretas requieren documentos; se omiten detalles operativos de violencia."
+        },
+        {
+          "start": 2400,
+          "end": 3000,
+          "sha256": "cae2230df3c26c403f2c19dfea75e69a6e43a72046d10b80b4ac281781e0d909",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Protección de personas con independencia de adscripción, distinción entre objetivos militares y licitud integral, identificación nominal y cobertura de registros, propaganda e historiografía, traslado y disposición de reservas y valoración patrimonial. No se valida ninguna interpretación controvertida de bombardeos ni se publican cifras de víctimas o procedimientos."
+        },
+        {
+          "start": 3000,
+          "end": 3600,
+          "sha256": "c8ce27fabec3f32885863a942c2e88dc5609f41c0ce3fb82edd406ed3d400486",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Financiación, obligaciones y costes humanos; testimonios de exilio, moral colectiva, valor simbólico, cambios de contexto y puntos de inflexión. Se conserva la distinción entre resultados y causas, sin reproducir planes operativos ni comparaciones de víctimas."
+        },
+        {
+          "start": 3600,
+          "end": 3847,
+          "sha256": "d6911bb3559ba08e0cbf0687687e433d76ea6e4ac690dbc9a1b8fcd07e2335a4",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos y generalizaciones de grupo.",
+          "findings": "Dimensiones de desempeño, revisión de decisiones, contrafactuales condicionados, preguntas binarias e incertidumbre, etiquetado y calidad del debate. Las posiciones históricas del entrevistado permanecen atribuidas y no se incorporan como hechos acreditados."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura textual completa: 3847/3847 segmentos hasta 02:24:33. Las tesis historiográficas y normativas de Fernando Paz permanecen atribuidas; se distingue el juicio favorable del entrevistado sobre la sublevación de las explicaciones causales, y las atribuciones de responsabilidad y calificaciones jurídicas de la prueba necesaria. No se certifican cifras de pérdidas, hipótesis de fraude electoral, versiones sobre episodios de violencia o explicaciones contrafactuales. No se han consultado archivos, estudios contrapuestos, actas, registros demográficos, documentos financieros ni resoluciones originales; pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F12."
     }
   }
 };
