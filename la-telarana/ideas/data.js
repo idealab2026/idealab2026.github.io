@@ -21400,19 +21400,6 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona atribuir resultados políticos repetidos a supuesta ignorancia de votantes."
-        },
-        {
-          "sourceId": "F07",
-          "anchor": "05:09:42–05:11:10",
-          "segmentRange": [
-            8320,
-            8360
-          ],
-          "speaker": "Javier Chicote y Jordi Wild",
-          "role": "atribucion_textual",
-          "verifiedFromCanonical": true,
-          "readAt": "2026-12-09",
-          "description": "El entrevistado critica la dificultad de responder a imputaciones indirectamente identificables."
         }
       ],
       "editorial": "Las anécdotas de la entrevista no representan a todos los votantes ni acreditan motivos colectivos."
@@ -23334,6 +23321,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Explica su interpretación de la rectificación y relata una publicación de respuesta acompañada de ratificación."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "05:09:42–05:11:10",
+          "segmentRange": [
+            8320,
+            8360
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistado critica la dificultad de responder a imputaciones indirectamente identificables."
         }
       ],
       "editorial": "No se valida su interpretación jurídica ni se considera que la ratificación demuestre exactitud de la noticia."
