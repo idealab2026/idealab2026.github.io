@@ -414,6 +414,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Critica el uso de etiquetas descalificadoras como sustituto del intercambio de argumentos."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:00:20–01:03:15",
+          "segmentRange": [
+            1360,
+            1420
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe uso de etiquetas y costes sociales del disenso; no se generaliza a los grupos o cambios normativos citados."
         }
       ],
       "editorial": "Pregunta de investigación, no resultado demostrado."
@@ -3431,6 +3444,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Vincula su independencia económica a la capacidad de expresar discrepancias."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:23:58–00:25:43",
+          "segmentRange": [
+            540,
+            580
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye mayor independencia profesional a la riqueza de un artista; faltan documentos y contraste."
         }
       ],
       "editorial": "La independencia económica no garantiza imparcialidad ni justifica incumplimientos."
@@ -7004,6 +7030,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute expectativas retrospectivas sobre desenlaces; requieren documentación contemporánea."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:19:31–01:21:25",
+          "segmentRange": [
+            1800,
+            1840
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce la incertidumbre sobre el momento y desenlace de una expectativa religiosa."
         }
       ],
       "editorial": "No se certifica aquí ningún acierto ni se trata el pronóstico como acontecimiento futuro seguro."
@@ -7618,6 +7657,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue actuaciones administrativas de explicaciones públicas que cuestiona."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:26:34–00:29:28",
+          "segmentRange": [
+            600,
+            660
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta el trato selectivo de figuras conocidas como parte de una estrategia de imagen."
         }
       ],
       "editorial": "La caracterización personal no se valida; no se deduce intención engañosa del estilo discursivo."
@@ -10790,6 +10842,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Sostiene una interpretación sobre el uso contemporáneo de memorias de guerra, sin corroborar motivaciones."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:20:28–00:24:01",
+          "segmentRange": [
+            460,
+            540
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vincula interpretaciones históricas con identidad colectiva y socialización política; las intenciones atribuidas no se acreditan."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:32:53–00:34:52",
+          "segmentRange": [
+            740,
+            780
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona interpretaciones historiográficas de varios siglos; no se adoptan sus generalizaciones."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -12864,6 +12942,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute evolución de normas y concepciones morales; sin adoptar estereotipos ni valoraciones sobre grupos."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:34:03–01:35:58",
+          "segmentRange": [
+            2140,
+            2180
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa preocupación por la evolución de registros literarios y normas culturales, sin acreditar una estrategia coordinada."
         }
       ],
       "editorial": "No se adoptan las generalizaciones sobre orientación sexual o prácticas íntimas expuestas en la entrevista."
@@ -17186,6 +17277,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Plantea responsabilidad por tolerar agresiones; exige acreditar conducta, competencias y omisión concretas."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:46:00–00:47:04",
+          "segmentRange": [
+            1040,
+            1060
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute omisiones de denuncia y su posible responsabilidad; falta acreditar circunstancias y deberes concretos."
         }
       ],
       "editorial": "No se establece responsabilidad jurídica individual por omisión sin probar sus elementos."
@@ -17644,6 +17748,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute estimaciones acumuladas, fechas de corte y población incluida."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:21:21–01:23:43",
+          "segmentRange": [
+            1840,
+            1900
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue registro de afiliación religiosa de convicciones y prácticas."
         }
       ],
       "editorial": "Resultado de una auditoría aritmética interna, no una revisión de los delitos atribuidos ni de los expedientes judiciales."
@@ -20665,6 +20782,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute posiciones diversas entre intelectuales; se evitan generalizaciones sobre generaciones."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:07:28–01:10:09",
+          "segmentRange": [
+            1520,
+            1580
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue valoración de organizaciones y responsabilidad de personas individuales."
         }
       ],
       "editorial": "No se atribuye intención manipuladora como hecho ni se identifica a una comunidad con conductas individuales."
@@ -22035,6 +22165,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca anotaciones y declaraciones históricas sin que se hayan cotejado los textos originales."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:08:47–00:12:10",
+          "segmentRange": [
+            200,
+            280
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca documentación epistolar y de archivos sin aportar aquí los documentos originales."
         }
       ],
       "editorial": "No se valida el contenido ni la existencia de documentos no examinados, ni se incorpora la atribución de un atentado."
@@ -23825,6 +23968,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona que etiquetas políticas describan todas las dimensiones de un programa."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:45:05–00:46:02",
+          "segmentRange": [
+            1020,
+            1040
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Destaca diversidad de posiciones en coaliciones históricas; no se infieren equivalencias institucionales."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:29:45–01:33:09",
+          "segmentRange": [
+            2040,
+            2120
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Explica su preferencia por una tradición de pensamiento frente a categorías ideológicas."
         }
       ],
       "editorial": "La autoubicación ideológica no acredita la posición objetiva de otras personas o partidos."
@@ -26507,6 +26676,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Expresa una hipótesis de tolerancia recíproca entre competidores políticos."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:42:32–00:43:21",
+          "segmentRange": [
+            960,
+            980
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye incentivos concurrentes a actores políticamente enfrentados en la construcción de relatos; no se demuestra coordinación."
         }
       ],
       "editorial": "No se acredita un pacto ni se presume que la falta de crítica sea evidencia de corrupción."
@@ -28272,6 +28454,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute versiones propagandísticas contrapuestas y su persistencia; no se acredita la interpretación alternativa."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:13:04–00:15:11",
+          "segmentRange": [
+            300,
+            340
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una interpretación del relato nacional francés posterior a la guerra, no demostrada por la entrevista."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:03:12–01:05:56",
+          "segmentRange": [
+            1420,
+            1480
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye poder político a la construcción de relatos sobre el pasado."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -28911,6 +29119,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye adaptación al poder y conformidad a grupos sociales; se evita aceptar las generalizaciones."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:58:31–01:03:15",
+          "segmentRange": [
+            1320,
+            1420
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vincula aceptación social y expresión de opiniones; la causalidad concreta permanece como hipótesis."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -29867,6 +30088,45 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Propone una interpretación de la elaboración de una obra artística; requiere documentos de encargo y estudios especializados."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:04:22–00:07:05",
+          "segmentRange": [
+            100,
+            160
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe investigación de archivos como base de una obra de ficción y afirma un alto contenido documental, sin verificarse esa proporción."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:12:08–00:13:08",
+          "segmentRange": [
+            280,
+            300
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue expresamente el tratamiento novelesco de un libro de historia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:31:06–00:32:56",
+          "segmentRange": [
+            700,
+            740
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute la influencia de representaciones audiovisuales en el conocimiento de la historia."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -29913,6 +30173,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute composición y condiciones de incorporación de voluntarios; no se validan proporciones."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:35:42–00:37:17",
+          "segmentRange": [
+            800,
+            840
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata un ejemplo familiar de incorporación condicionada por las circunstancias territoriales."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30130,6 +30403,45 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe cambios de posición institucional en distintos momentos; falta contraste de documentación."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:28:29–00:31:09",
+          "segmentRange": [
+            640,
+            700
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta un cambio de afiliación según el contexto político; la motivación atribuida exige evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:47:00–00:48:51",
+          "segmentRange": [
+            1060,
+            1100
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone una interpretación de cambios de posición de un intelectual y cita documentación no consultada."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:56:35–00:57:33",
+          "segmentRange": [
+            1280,
+            1300
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta cambios ministeriales en función de la evolución internacional."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30163,6 +30475,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:29:45–01:31:23",
+          "segmentRange": [
+            2040,
+            2080
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alude a procesos de unificación de movimientos y a cambios de significado de sus etiquetas."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30196,6 +30521,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:05:53–01:06:47",
+          "segmentRange": [
+            1480,
+            1500
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute valoración de indicadores económicos en periodos autoritarios; no se certifican cifras ni se equipara prosperidad y legitimidad."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30229,6 +30567,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:55:44–00:57:33",
+          "segmentRange": [
+            1260,
+            1300
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone distinguir etapas de la dictadura y cambios de élites y orientación exterior."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30275,6 +30626,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Infiere preferencias de poblaciones a partir de posiciones de gobiernos; se requiere evidencia independiente."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:14:05–00:17:52",
+          "segmentRange": [
+            320,
+            400
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Deduce adhesión social de conductas y ausencia de resistencia; esa inferencia requiere fuentes representativas y contexto de ocupación."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:43:19–00:45:07",
+          "segmentRange": [
+            980,
+            1020
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe una alegación de expresión pública bajo presión, sin validar el episodio."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30308,6 +30685,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:51:23–00:56:37",
+          "segmentRange": [
+            1160,
+            1280
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona categorías historiográficas y distinciones entre regímenes y posiciones personales; no se adopta su clasificación como conclusión."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30407,6 +30797,45 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:39:53–00:42:35",
+          "segmentRange": [
+            900,
+            960
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone una interpretación de la evolución de doctrinas y prácticas eugenésicas; se exige contraste histórico y se excluyen equiparaciones médicas no acreditadas."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:15:16–01:17:55",
+          "segmentRange": [
+            1700,
+            1760
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una concepción estable de necesidades y naturaleza humanas; se mantiene como tesis normativa y antropológica, no como descripción universal."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:26:12–01:29:47",
+          "segmentRange": [
+            1960,
+            2040
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone su concepción de estabilidad moral y aplicación de principios; no se adopta como verdad universal."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30440,6 +30869,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:10:06–01:12:56",
+          "segmentRange": [
+            1580,
+            1640
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Critica la subordinación de observaciones a premisas doctrinales; su lectura de la historia de la filosofía exige fuentes propias."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "01:24:32–01:26:12",
+          "segmentRange": [
+            1920,
+            1960
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Retoma su objeción a aceptar premisas normativas de una posición y disputar solo sus consecuencias."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30783,6 +31238,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:48:48–00:51:26",
+          "segmentRange": [
+            1100,
+            1160
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a una conferencia una concepción lingüística de la identidad cultural; se requiere el texto original."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -31212,6 +31680,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:17:49–00:19:45",
+          "segmentRange": [
+            400,
+            440
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute calificaciones de violencia y responsabilidad; no se adoptan sus conclusiones jurídicas."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31674,6 +32155,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:07:02–00:08:50",
+          "segmentRange": [
+            160,
+            200
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona interpretaciones de trayectorias de exiliados mediante documentos que afirma haber consultado; no se confirman las biografías."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:34:47–00:37:17",
+          "segmentRange": [
+            780,
+            840
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue trayectorias de desplazamiento de adscripción política; no se validan proporciones."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31707,6 +32214,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:15:06–00:17:52",
+          "segmentRange": [
+            340,
+            400
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye posiciones políticas generales a una población; se excluye la generalización no demostrada."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31806,6 +32326,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:37:15–00:39:55",
+          "segmentRange": [
+            840,
+            900
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta la participación de ciertos exiliados en actividades culturales a partir de sus condiciones de vida."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31971,6 +32504,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:16:04–00:19:45",
+          "segmentRange": [
+            360,
+            440
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta las narraciones posteriores de ocupación y resistencia; deben contrastarse con archivos y estudios diversos."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32169,6 +32715,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F12",
+          "anchor": "00:30:12–00:32:56",
+          "segmentRange": [
+            680,
+            740
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una interpretación de puntos de inflexión de la Segunda Guerra Mundial; no se valida su atribución exclusiva."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32238,6 +32797,963 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0529",
+      "title": "Correspondencia privada contemporánea frente a reconstrucción retrospectiva de motivaciones",
+      "statement": "De Prada explica que utiliza correspondencia de los protagonistas para reconstruir escenas y comprender decisiones históricas. Las cartas permiten acceder a expresiones contemporáneas, pero deben interpretarse según destinatario, finalidad, fecha, conservación y contexto; no equivalen a una transcripción de conversaciones ficcionalizadas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:08:47–00:12:10",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar cartas originales, versiones, destinatarios, cronología y testimonios independientes; delimitar qué se reconstruye y qué se inventa.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:08:47–00:12:10",
+          "segmentRange": [
+            200,
+            280
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0530",
+      "title": "Prestigio narrativo de una reconstrucción histórica frente a verificabilidad de sus referencias",
+      "statement": "El entrevistado destaca que la documentación produce una impresión de presencia y autenticidad en su novela. La eficacia literaria y la confianza del autor no garantizan la exactitud de cada episodio ni sustituyen referencias consultables.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:10:24–00:13:08",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar qué afirmaciones pueden rastrearse a documentos, revisar sus citas y distinguir composición literaria, interpretación y evidencia.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:10:24–00:13:08",
+          "segmentRange": [
+            240,
+            300
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0531",
+      "title": "Reconocimiento internacional de un Estado tras una guerra frente a evaluación de su conducta durante ella",
+      "statement": "De Prada interpreta la posición internacional posterior de Francia como resultado de la reconstrucción política de su papel durante la guerra. El reconocimiento diplomático y las decisiones multilaterales no son una medida exhaustiva de las conductas de gobiernos, instituciones o población durante un conflicto; no se valida la interpretación específica.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:12:08–00:15:11",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar acuerdos de posguerra, archivos diplomáticos, actuaciones gubernamentales y diversidad de conductas históricas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:12:08–00:15:11",
+          "segmentRange": [
+            280,
+            340
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0532",
+      "title": "Colaboración con autoridades bajo ocupación frente a adhesión política voluntaria",
+      "statement": "El escritor propone que algunos exiliados participaron en actividades de instituciones políticamente adversas para mejorar sus condiciones de residencia o subsistencia. El acto de colaborar, su grado de voluntariedad y la adhesión ideológica son cuestiones diferentes; no se acepta su generalización sobre los exiliados.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:37:15–00:39:08",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar documentación individual, alternativas disponibles, necesidades económicas, restricciones jurídicas, declaraciones y evolución de las conductas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:37:15–00:39:08",
+          "segmentRange": [
+            840,
+            880
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0533",
+      "title": "Dependencia de permisos administrativos frente a libertad efectiva de elección del exiliado",
+      "statement": "La conversación vincula precariedad jurídica, acceso al trabajo y necesidad de documentación con decisiones de exiliados. El acceso a permisos puede modificar el conjunto de alternativas reales, sin demostrar por sí solo coacción o intercambio irregular en casos concretos.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:37:15–00:39:55",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar legislación, expedientes individuales, solicitudes, resoluciones, posibilidades de empleo y testimonios de quienes siguieron trayectorias distintas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:37:15–00:39:55",
+          "segmentRange": [
+            840,
+            900
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0534",
+      "title": "Alistamiento condicionado por lugar de residencia frente a identificación con un bando",
+      "statement": "De Prada emplea un ejemplo familiar para distinguir el bando en que una persona combatió de sus convicciones políticas. La localización al comienzo de un conflicto y las condiciones de reclutamiento pueden limitar opciones; la pertenencia militar no permite inferir automáticamente una ideología.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:35:42–00:37:17",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar expedientes, circunstancias territoriales, modalidades de movilización y testimonios personales, sin generalizar el caso familiar.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:35:42–00:37:17",
+          "segmentRange": [
+            800,
+            840
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0535",
+      "title": "Margen de autonomía económica frente a dependencia de patrocinadores culturales",
+      "statement": "El escritor atribuye a los recursos económicos y notoriedad de ciertos artistas un margen de elección superior al de otros exiliados. La independencia económica puede reducir ciertas dependencias institucionales sin eliminar todas las restricciones ni demostrar motivaciones individuales.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:23:58–00:25:43",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar ingresos, patrimonio, contratos, redes de protección, restricciones y decisiones de profesionales en situaciones económicas diferentes.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:23:58–00:25:43",
+          "segmentRange": [
+            540,
+            580
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0536",
+      "title": "Protección selectiva de figuras públicas frente a tolerancia general de un régimen",
+      "statement": "El entrevistado sostiene que el prestigio de determinados artistas pudo incentivar excepciones favorables durante la ocupación alemana. Un trato excepcional no acredita tolerancia general, ausencia de persecución ni afinidad política de la persona beneficiada; tampoco se verifica aquí la existencia de las excepciones descritas.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:25:41–00:29:28",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar expedientes individuales, política general, grupos perseguidos, decisiones de excepción, responsables y motivos acreditados.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:25:41–00:29:28",
+          "segmentRange": [
+            580,
+            660
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0537",
+      "title": "Cambio de afiliación política frente a inferencia de oportunismo o convicción",
+      "statement": "De Prada interpreta una afiliación partidista posterior a la guerra como adaptación al desenlace político. El momento de una afiliación puede orientar una investigación, pero no demuestra por sí solo oportunismo, sinceridad ni ausencia de convicciones anteriores.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:28:29–00:31:09",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar cronología, declaraciones contemporáneas, correspondencia, actos previos, alternativas y explicaciones contrapuestas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:28:29–00:31:09",
+          "segmentRange": [
+            640,
+            700
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0538",
+      "title": "Frecuencia de representación cinematográfica frente a importancia histórica de un acontecimiento",
+      "statement": "De Prada vincula la percepción de la contribución de distintos países a una guerra con la frecuencia de representaciones cinematográficas. La prominencia cultural y el impacto histórico son dimensiones diferentes; no se valida la explicación exclusiva que ofrece del desenlace bélico.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:30:12–00:32:56",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar corpus de obras, audiencias, perspectivas nacionales y estudios históricos; distinguir exposición cultural de evidencia causal.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:30:12–00:32:56",
+          "segmentRange": [
+            680,
+            740
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0539",
+      "title": "Adhesión pública expresada bajo presión frente a convicción personal",
+      "statement": "La entrevista describe situaciones en que un intelectual habría firmado declaraciones o pronunciado mensajes que no reflejaban su propia posición. Se distingue autoría, consentimiento y convicción, sin acreditar el episodio concreto ni presumir insinceridad de toda declaración pública.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:43:19–00:45:07",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar texto, autoría, circunstancias de emisión, restricciones, declaraciones privadas y conducta posterior.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:43:19–00:45:07",
+          "segmentRange": [
+            980,
+            1020
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0540",
+      "title": "Silencio por temor a asociación reputacional frente a aceptación de una conducta",
+      "statement": "De Prada atribuye a ciertos actores históricos el haber evitado denunciar abusos por miedo a ser identificados con adversarios políticos. La omisión de una crítica puede tener motivos distintos de la aceptación de lo criticado; la motivación alegada requiere evidencia.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:46:00–00:47:04",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar declaraciones, oportunidades de expresar disenso, consecuencias sociales, correspondencia y explicaciones alternativas de la omisión.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:46:00–00:47:04",
+          "segmentRange": [
+            1040,
+            1060
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0541",
+      "title": "Identidad cultural construida en torno a la lengua frente a clasificación racial biológica",
+      "statement": "El entrevistado atribuye a Gregorio Marañón una conferencia que definía la pertenencia cultural española mediante la lengua en lugar de categorías étnicas. Se conserva la distinción entre comunidad lingüística y clasificación racial, sin adoptar el vocabulario racial histórico ni verificar el discurso original.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:48:48–00:51:26",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar el texto íntegro de la conferencia, su fecha y contexto; distinguir lengua, ciudadanía, identidad cultural, diversidad interna y categorías biológicas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:48:48–00:51:26",
+          "segmentRange": [
+            1100,
+            1160
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0542",
+      "title": "Heterogeneidad interna de coaliciones políticas frente a categorías historiográficas excluyentes",
+      "statement": "De Prada cuestiona el uso de una tercera categoría para clasificar intelectuales en una guerra y sostiene que ambos bandos incluían posiciones políticas diversas. Es una objeción a categorías excesivamente rígidas, no una refutación acreditada de la categoría historiográfica de la tercera España ni una equiparación entre regímenes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:51:23–00:54:01",
+        "exactQuote": false
+      },
+      "inquiry": "Definir criterios de clasificación, reconocer cambios de posición, distinguir afiliación, apoyo, rechazo y neutralidad; contrastar biografías y estudios especializados.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:51:23–00:54:01",
+          "segmentRange": [
+            1160,
+            1220
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0543",
+      "title": "Estigma intergeneracional frente a conservación fiel de la memoria familiar",
+      "statement": "De Prada sostiene que la vergüenza o temor a la valoración social de antepasados puede incentivar omisiones en relatos familiares. La hipótesis debe distinguirse de la responsabilidad individual: conocer la trayectoria de un familiar no implica compartir sus actos o creencias.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "00:53:02–01:00:20",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar archivos familiares, testimonios, cambios de relato y contextos de estigmatización; no atribuir motivaciones a familias sin evidencia.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "00:53:02–01:00:20",
+          "segmentRange": [
+            1200,
+            1360
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0544",
+      "title": "Retroalimentación entre disenso silenciado y percepción de consenso",
+      "statement": "El escritor propone que el temor al aislamiento puede reducir la expresión de opiniones discrepantes, haciendo que una posición parezca más ampliamente compartida de lo que es. El mecanismo es contrastable y no demuestra que los cambios sociales concretos que cita hayan sido impuestos mediante miedo.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:00:20–01:03:15",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar opinión privada y expresión pública, percepción de mayorías, costes sociales, cambios longitudinales y explicaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:00:20–01:03:15",
+          "segmentRange": [
+            1360,
+            1420
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0545",
+      "title": "Inmutabilidad de acontecimientos pasados frente a revisabilidad del conocimiento histórico",
+      "statement": "De Prada distingue el pasado ya ocurrido del presente cambiante y atribuye relevancia política al control de su relato. Aunque los acontecimientos pasados no cambien, el conocimiento sobre ellos puede revisarse al aparecer nuevas fuentes o mejores explicaciones; revisar no equivale necesariamente a falsificar.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:03:12–01:05:56",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir acontecimiento, registro conservado, hipótesis histórica, revisión justificada y manipulación deliberada; documentar cambios y sus fundamentos.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:03:12–01:05:56",
+          "segmentRange": [
+            1420,
+            1480
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0546",
+      "title": "Humor como recurso de interpretación histórica frente a trivialización del sufrimiento",
+      "statement": "El escritor defiende incorporar humor a una novela sobre periodos traumáticos. El recurso literario puede cuestionar solemnidades o estereotipos, pero su pertinencia debe distinguirse de la minimización del daño a las víctimas y depende de contexto, objeto y tratamiento.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:05:53–01:07:30",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar qué se satiriza, perspectiva narrativa, contexto histórico, efectos sobre comprensión y tratamiento de víctimas.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:05:53–01:07:30",
+          "segmentRange": [
+            1480,
+            1520
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0547",
+      "title": "Evaluación moral de una causa frente a evaluación de actos y motivaciones individuales",
+      "statement": "De Prada sostiene que la valoración global de una causa no determina automáticamente la calidad moral de cada persona vinculada a ella. La distinción no exime de responsabilidad por conductas concretas ni obliga a equiparar causas históricas.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:07:28–01:10:09",
+        "exactQuote": false
+      },
+      "inquiry": "Separar finalidad de la organización, decisiones de los individuos, conocimiento, alternativas disponibles, daños y responsabilidad acreditada.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:07:28–01:10:09",
+          "segmentRange": [
+            1520,
+            1580
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0548",
+      "title": "Marco teórico previo frente a observaciones que pueden refutarlo",
+      "statement": "El escritor critica las ideologías cuando subordinan la observación de la realidad a esquemas preconcebidos y relaciona esa crítica con su interpretación del idealismo filosófico. Se distingue la crítica a sistemas cerrados de la caracterización histórica de Descartes, Kant o Hegel, que aquí no se verifica.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:10:06–01:12:06",
+        "exactQuote": false
+      },
+      "inquiry": "Explicitar supuestos, observaciones incompatibles, criterios de revisión y diferencia entre teoría explicativa, doctrina normativa y descripción histórica.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:10:06–01:12:06",
+          "segmentRange": [
+            1580,
+            1620
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0549",
+      "title": "Promesa de perfección social frente a evaluación de resultados limitados y verificables",
+      "statement": "De Prada critica las promesas políticas de alcanzar una sociedad perfecta desde una perspectiva antropológica y religiosa. Se registra su objeción a las expectativas de transformación ilimitada, sin asumir que todos los proyectos políticos compartan tal finalidad ni validar su fundamento teológico.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:12:04–01:12:56",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar promesas concretas, objetivos, plazos, restricciones, resultados, efectos adversos y condiciones de revisión.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:12:04–01:12:56",
+          "segmentRange": [
+            1620,
+            1640
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0550",
+      "title": "Saliencia de problemas públicos frente a capacidad de actuación y relevancia cotidiana",
+      "statement": "El escritor contrapone preocupaciones públicas de distinta escala con problemas cotidianos y cuestiona la coherencia de las expectativas depositadas en gobiernos. La atención pública, la capacidad efectiva de una política y su importancia social deben analizarse separadamente; no se incorporan afirmaciones no contrastadas sobre clima ni intenciones atribuidas.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:12:55–01:14:26",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar responsabilidades institucionales, evidencia sobre problemas, instrumentos disponibles, costes, plazos y criterios de priorización.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:12:55–01:14:26",
+          "segmentRange": [
+            1640,
+            1680
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0551",
+      "title": "Interpretación escatológica frente a predicción histórica fechada",
+      "statement": "De Prada discute una lectura de Tolkien sobre derrotas históricas y victoria final desde una perspectiva cristiana, y rechaza dar por hecho que el presente sea necesariamente la fase final de la historia. Se distingue una creencia teológica de una predicción empírica fechada.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:17:52–01:21:25",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar textos originales y sus contextos, supuestos doctrinales y límites de inferencia histórica; diferenciar creencias de predicciones comprobables.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:17:52–01:21:25",
+          "segmentRange": [
+            1760,
+            1840
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0552",
+      "title": "Pertenencia religiosa registrada frente a práctica y convicción personal",
+      "statement": "El entrevistado distingue el número de personas bautizadas de la adhesión efectiva a una fe y reconoce límites para juzgar la conciencia individual. Los indicadores de afiliación, autoidentificación, práctica y creencia miden dimensiones distintas y no permiten certificar la sinceridad personal.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:21:21–01:23:43",
+        "exactQuote": false
+      },
+      "inquiry": "Definir población, indicadores de afiliación y práctica, métodos de encuesta y límites éticos de las inferencias sobre convicciones.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:21:21–01:23:43",
+          "segmentRange": [
+            1840,
+            1900
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0553",
+      "title": "Diagnóstico crítico del presente frente a fatalismo y renuncia a la acción",
+      "statement": "De Prada propone combinar un diagnóstico pesimista con esperanza y actuación individual mediante el ejemplo y la actividad profesional. La valoración negativa del presente no obliga a asumir que todo desenlace esté predeterminado; la esperanza es una disposición normativa y no garantía de resultados.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:23:41–01:27:09",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir diagnóstico, expectativas, incertidumbre, opciones legítimas de actuación y efectos observables.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:23:41–01:27:09",
+          "segmentRange": [
+            1900,
+            1980
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0554",
+      "title": "Firmeza de principios frente a trato comprensivo en su aplicación",
+      "statement": "El escritor cita una formulación religiosa que distingue firmeza en principios morales y comprensión de la fragilidad humana en su aplicación. Se registra como propuesta normativa atribuida, no como descripción demostrada de una Iglesia o sociedad ni como justificación de discriminación.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:27:32–01:29:47",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir principios, interpretación de casos, proporcionalidad, derechos y criterios de trato digno; recuperar la fuente original de la cita.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:27:32–01:29:47",
+          "segmentRange": [
+            1990,
+            2040
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0555",
+      "title": "Autodefinición de una tradición de pensamiento frente a etiqueta ideológica",
+      "statement": "De Prada prefiere denominar su posición pensamiento tradicional y la vincula a una genealogía filosófica y cristiana. La autodefinición de una corriente debe distinguirse de sus categorías analíticas externas y de la reconstrucción histórica de sus influencias.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:29:45–01:32:18",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar textos de los autores citados, conceptos compartidos y diferencias, autodefiniciones y clasificaciones historiográficas; no asumir continuidad automática.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:29:45–01:32:18",
+          "segmentRange": [
+            2040,
+            2100
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0556",
+      "title": "Rectificación de una trayectoria frente a identificación del progreso con continuidad",
+      "statement": "El entrevistado sostiene que reconsiderar un camino anterior puede constituir progreso si la trayectoria actual conduce a resultados indeseables. Se conserva el criterio de revisión de decisiones, sin asumir que todo retorno histórico sea beneficioso ni que el cambio moderno sea necesariamente negativo.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:32:14–01:34:06",
+        "exactQuote": false
+      },
+      "inquiry": "Definir objetivos, alternativas, costes de transición, resultados e indicadores de mejora, distinguiendo reversibilidad de idealización del pasado.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:32:14–01:34:06",
+          "segmentRange": [
+            2100,
+            2140
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0557",
+      "title": "Tradición literaria como vehículo de continuidad cultural frente a estandarización expresiva",
+      "statement": "De Prada presenta su novela como recuperación de géneros y registros de la literatura española y critica lo que percibe como homogeneización expresiva. La hipótesis sobre cambio cultural requiere distinguir preferencias estéticas, evolución literaria, incentivos editoriales y diversidad de obras.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F12",
+        "title": "Quieren la destrucción de España y del mundo — Aladetres #92",
+        "author": "Juan Manuel de Prada y entrevistador de Aladetres",
+        "location": "01:34:03–01:35:58",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar corpus de obras y épocas, variedad estilística, recepción, condiciones editoriales y circulación internacional; no deducir una intención coordinada de tendencias culturales.",
+      "evidence": [
+        {
+          "sourceId": "F12",
+          "anchor": "01:34:03–01:35:58",
+          "segmentRange": [
+            2140,
+            2180
+          ],
+          "speaker": "Juan Manuel de Prada y entrevistador de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
     }
   ],
   "edges": [
@@ -43922,6 +45438,726 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La simplificación de posiciones puede contribuir a perder matices en la transmisión de relatos históricos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1251",
+      "from": "idea-0529",
+      "to": "idea-0459",
+      "kind": "precisa",
+      "note": "La documentación que inspira una escena literaria debe distinguirse de la escena creada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1252",
+      "from": "idea-0529",
+      "to": "idea-0416",
+      "kind": "relaciona",
+      "note": "Una expresión contemporánea y un recuerdo reconstruido años después poseen condiciones probatorias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1253",
+      "from": "idea-0530",
+      "to": "idea-0459",
+      "kind": "precisa",
+      "note": "La sensación de autenticidad de una ficción no convierte sus escenas en hechos documentados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1254",
+      "from": "idea-0530",
+      "to": "idea-0278",
+      "kind": "relaciona",
+      "note": "Afirmar que existe documentación no sustituye su examen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1255",
+      "from": "idea-0531",
+      "to": "idea-0520",
+      "kind": "relaciona",
+      "note": "Los relatos sobre un conflicto pueden contribuir a interpretaciones posteriores de legitimidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1256",
+      "from": "idea-0531",
+      "to": "idea-0512",
+      "kind": "precisa",
+      "note": "El estatuto internacional de un Estado no acredita una conducta uniforme de su población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1257",
+      "from": "idea-0532",
+      "to": "idea-0460",
+      "kind": "precisa",
+      "note": "La elección formal debe interpretarse junto a los condicionantes que limitan la decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1258",
+      "from": "idea-0532",
+      "to": "idea-0515",
+      "kind": "relaciona",
+      "note": "La participación en una organización no basta para atribuir a todos sus integrantes una motivación común.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1259",
+      "from": "idea-0533",
+      "to": "idea-0267",
+      "kind": "precisa",
+      "note": "La autonomía de una decisión exige considerar restricciones que condicionan su ejercicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1260",
+      "from": "idea-0533",
+      "to": "idea-0220",
+      "kind": "relaciona",
+      "note": "Las autorizaciones administrativas pueden afectar al acceso efectivo a oportunidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1261",
+      "from": "idea-0534",
+      "to": "idea-0460",
+      "kind": "precisa",
+      "note": "La voluntariedad formal debe estudiarse en las circunstancias concretas de incorporación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1262",
+      "from": "idea-0534",
+      "to": "idea-0511",
+      "kind": "relaciona",
+      "note": "La trayectoria geográfica y la adscripción ideológica no son intercambiables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1263",
+      "from": "idea-0535",
+      "to": "idea-0029",
+      "kind": "precisa",
+      "note": "La independencia económica puede ampliar la capacidad de sostener posiciones autónomas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1264",
+      "from": "idea-0535",
+      "to": "idea-0268",
+      "kind": "relaciona",
+      "note": "El acceso a recursos y oportunidades modifica la capacidad de elección profesional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1265",
+      "from": "idea-0536",
+      "to": "idea-0265",
+      "kind": "precisa",
+      "note": "Una observación particular no caracteriza por sí sola el comportamiento general de una institución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1266",
+      "from": "idea-0536",
+      "to": "idea-0070",
+      "kind": "relaciona",
+      "note": "El trato selectivo y la imagen pública pueden diferir de las prácticas generales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1267",
+      "from": "idea-0537",
+      "to": "idea-0465",
+      "kind": "precisa",
+      "note": "El cambio observable de alineamiento no revela automáticamente el motivo interno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1268",
+      "from": "idea-0537",
+      "to": "idea-0511",
+      "kind": "relaciona",
+      "note": "Los datos biográficos deben distinguirse de las inferencias sobre creencias individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1269",
+      "from": "idea-0538",
+      "to": "idea-0518",
+      "kind": "precisa",
+      "note": "La visibilidad mediática no constituye una medida directa de magnitud o importancia histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1270",
+      "from": "idea-0538",
+      "to": "idea-0459",
+      "kind": "relaciona",
+      "note": "El relato audiovisual no sustituye documentación histórica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1271",
+      "from": "idea-0539",
+      "to": "idea-0469",
+      "kind": "precisa",
+      "note": "La expresión pública en contextos restrictivos no equivale automáticamente a consentimiento efectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1272",
+      "from": "idea-0539",
+      "to": "idea-0432",
+      "kind": "relaciona",
+      "note": "La conformidad externa puede diferir del juicio individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1273",
+      "from": "idea-0540",
+      "to": "idea-0469",
+      "kind": "precisa",
+      "note": "El silencio observable no demuestra consentimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1274",
+      "from": "idea-0540",
+      "to": "idea-0200",
+      "kind": "matiza",
+      "note": "La responsabilidad por omisión y las motivaciones personales de esa omisión son cuestiones separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1275",
+      "from": "idea-0541",
+      "to": "idea-0484",
+      "kind": "relaciona",
+      "note": "La pertenencia cultural no se reduce a una única clasificación jurídica o política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1276",
+      "from": "idea-0541",
+      "to": "idea-0112",
+      "kind": "precisa",
+      "note": "Una comunidad cultural puede incluir personas de procedencias y tradiciones diversas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1277",
+      "from": "idea-0542",
+      "to": "idea-0470",
+      "kind": "precisa",
+      "note": "La heterogeneidad de los integrantes de un régimen no demuestra equivalencia institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1278",
+      "from": "idea-0542",
+      "to": "idea-0309",
+      "kind": "relaciona",
+      "note": "Las etiquetas unidimensionales pueden ocultar posiciones políticas diversas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1279",
+      "from": "idea-0543",
+      "to": "idea-0109",
+      "kind": "relaciona",
+      "note": "Los incentivos presentes pueden influir en la reconstrucción del pasado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1280",
+      "from": "idea-0543",
+      "to": "idea-0255",
+      "kind": "precisa",
+      "note": "La responsabilidad política o jurídica no se transmite automáticamente por parentesco.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1281",
+      "from": "idea-0544",
+      "to": "idea-0432",
+      "kind": "precisa",
+      "note": "La conformidad observable puede coexistir con discrepancia privada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1282",
+      "from": "idea-0544",
+      "to": "idea-0469",
+      "kind": "relaciona",
+      "note": "El silenciamiento potencial del disenso distorsiona la inferencia de consenso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1283",
+      "from": "idea-0545",
+      "to": "idea-0520",
+      "kind": "precisa",
+      "note": "La persistencia de una narración no demuestra su exactitud, ni su revisión implica manipulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1284",
+      "from": "idea-0545",
+      "to": "idea-0079",
+      "kind": "relaciona",
+      "note": "Las conclusiones deben poder cambiar cuando se modifica la evidencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1285",
+      "from": "idea-0546",
+      "to": "idea-0231",
+      "kind": "relaciona",
+      "note": "El humor tiene funciones diferentes según el contexto y sus destinatarios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1286",
+      "from": "idea-0546",
+      "to": "idea-0459",
+      "kind": "matiza",
+      "note": "La libertad de composición literaria no sustituye la responsabilidad de distinguir ficción y hechos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1287",
+      "from": "idea-0547",
+      "to": "idea-0490",
+      "kind": "precisa",
+      "note": "Apoyar una causa no permite atribuir de forma automática una voluntad determinada hacia el adversario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1288",
+      "from": "idea-0547",
+      "to": "idea-0255",
+      "kind": "relaciona",
+      "note": "La adscripción colectiva y la responsabilidad individual requieren pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1289",
+      "from": "idea-0548",
+      "to": "idea-0254",
+      "kind": "precisa",
+      "note": "Una interpretación debe permitir observaciones que cuenten en su contra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1290",
+      "from": "idea-0548",
+      "to": "idea-0474",
+      "kind": "relaciona",
+      "note": "Las premisas de un argumento deben distinguirse de sus aplicaciones y resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1291",
+      "from": "idea-0549",
+      "to": "idea-0258",
+      "kind": "relaciona",
+      "note": "Las expectativas de transformación deben valorarse por resultados sostenidos y no solo por promesas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1292",
+      "from": "idea-0549",
+      "to": "idea-0473",
+      "kind": "relaciona",
+      "note": "Una visión de la naturaleza humana puede condicionar los fines normativos que considera posibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1293",
+      "from": "idea-0550",
+      "to": "idea-0317",
+      "kind": "relaciona",
+      "note": "La selección de temas de debate condiciona qué problemas se perciben como prioritarios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1294",
+      "from": "idea-0550",
+      "to": "idea-0082",
+      "kind": "precisa",
+      "note": "La capacidad efectiva de intervenir en un problema no se deduce de su prominencia pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1295",
+      "from": "idea-0551",
+      "to": "idea-0064",
+      "kind": "matiza",
+      "note": "Una expectativa sin fecha ni criterio empírico no puede evaluarse como un pronóstico convencional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1296",
+      "from": "idea-0551",
+      "to": "idea-0504",
+      "kind": "relaciona",
+      "note": "Reconocer futuros alternativos limita la atribución de inevitabilidad a un desenlace.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1297",
+      "from": "idea-0552",
+      "to": "idea-0206",
+      "kind": "precisa",
+      "note": "El significado de una cifra depende de la unidad y categoría que cuenta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1298",
+      "from": "idea-0552",
+      "to": "idea-0469",
+      "kind": "relaciona",
+      "note": "Una manifestación externa no es una medición completa de convicciones internas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1299",
+      "from": "idea-0553",
+      "to": "idea-0551",
+      "kind": "relaciona",
+      "note": "La incertidumbre sobre un desenlace histórico permite diferenciar esperanza de predicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1300",
+      "from": "idea-0553",
+      "to": "idea-0417",
+      "kind": "relaciona",
+      "note": "Las posibilidades de actuación dentro de límites institucionales no se deducen únicamente de un diagnóstico negativo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1301",
+      "from": "idea-0554",
+      "to": "idea-0473",
+      "kind": "relaciona",
+      "note": "La estabilidad de principios no elimina la necesidad de interpretar su aplicación concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1302",
+      "from": "idea-0554",
+      "to": "idea-0547",
+      "kind": "relaciona",
+      "note": "La valoración de una conducta debe distinguirse del trato y juicio global sobre la persona.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1303",
+      "from": "idea-0555",
+      "to": "idea-0309",
+      "kind": "precisa",
+      "note": "Las denominaciones ideológicas no capturan necesariamente todas las dimensiones de una posición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1304",
+      "from": "idea-0555",
+      "to": "idea-0542",
+      "kind": "relaciona",
+      "note": "Las categorías de clasificación deben permitir matices y explicar sus criterios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1305",
+      "from": "idea-0556",
+      "to": "idea-0079",
+      "kind": "precisa",
+      "note": "Reconocer errores puede exigir modificar una trayectoria previamente elegida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1306",
+      "from": "idea-0556",
+      "to": "idea-0304",
+      "kind": "relaciona",
+      "note": "La persistencia en una decisión no demuestra que seguirla sea lo más adecuado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1307",
+      "from": "idea-0557",
+      "to": "idea-0484",
+      "kind": "relaciona",
+      "note": "Las prácticas culturales pueden contribuir a identidades compartidas sin definirlas de forma excluyente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1308",
+      "from": "idea-0557",
+      "to": "idea-0136",
+      "kind": "precisa",
+      "note": "La evolución de normas y prácticas sociales no demuestra por sí sola una pérdida cultural intencionada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1309",
+      "from": "idea-0529",
+      "to": "idea-0530",
+      "kind": "relaciona",
+      "note": "La correspondencia puede enriquecer la narrativa, pero requiere trazabilidad independiente de su eficacia literaria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1310",
+      "from": "idea-0531",
+      "to": "idea-0536",
+      "kind": "relaciona",
+      "note": "La imagen exterior de una institución no permite inferir la generalidad de sus prácticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1311",
+      "from": "idea-0532",
+      "to": "idea-0533",
+      "kind": "relaciona",
+      "note": "Los permisos y restricciones de subsistencia pueden condicionar las alternativas de colaboración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1312",
+      "from": "idea-0532",
+      "to": "idea-0534",
+      "kind": "relaciona",
+      "note": "Colaboración y adscripción formal pueden responder a circunstancias distintas de la adhesión ideológica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1313",
+      "from": "idea-0533",
+      "to": "idea-0535",
+      "kind": "relaciona",
+      "note": "La dependencia administrativa y los recursos económicos condicionan dimensiones distintas de autonomía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1314",
+      "from": "idea-0535",
+      "to": "idea-0536",
+      "kind": "relaciona",
+      "note": "La autonomía económica y el trato excepcional pueden coincidir sin demostrar una determinada motivación política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1315",
+      "from": "idea-0536",
+      "to": "idea-0537",
+      "kind": "matiza",
+      "note": "Recibir una excepción no demuestra afinidad política ni explica automáticamente una afiliación posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1316",
+      "from": "idea-0539",
+      "to": "idea-0540",
+      "kind": "relaciona",
+      "note": "La expresión condicionada y la omisión de disenso son vías diferentes por las que una posición privada puede no manifestarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1317",
+      "from": "idea-0541",
+      "to": "idea-0542",
+      "kind": "relaciona",
+      "note": "Los criterios de pertenencia cultural y clasificación política deben explicitar su heterogeneidad interna.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1318",
+      "from": "idea-0543",
+      "to": "idea-0545",
+      "kind": "relaciona",
+      "note": "La memoria familiar puede revisarse mediante nueva evidencia; los incentivos reputacionales no acreditan por sí solos manipulación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1319",
+      "from": "idea-0544",
+      "to": "idea-0540",
+      "kind": "precisa",
+      "note": "El temor a una asociación reputacional puede contribuir al mecanismo hipotético de silenciamiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1320",
+      "from": "idea-0544",
+      "to": "idea-0539",
+      "kind": "relaciona",
+      "note": "La discrepancia entre expresión pública y convicción privada puede afectar a la percepción colectiva de mayorías.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1321",
+      "from": "idea-0545",
+      "to": "idea-0530",
+      "kind": "relaciona",
+      "note": "La revisión de conocimiento histórico requiere referencias verificables más allá de la credibilidad narrativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1322",
+      "from": "idea-0546",
+      "to": "idea-0547",
+      "kind": "relaciona",
+      "note": "La evaluación de la representación de personas históricas debe conservar distinciones entre actos, pertenencia y tratamiento digno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1323",
+      "from": "idea-0547",
+      "to": "idea-0542",
+      "kind": "relaciona",
+      "note": "La heterogeneidad de coaliciones limita inferencias morales automáticas sobre sus integrantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1324",
+      "from": "idea-0548",
+      "to": "idea-0545",
+      "kind": "relaciona",
+      "note": "La revisión de teorías e interpretaciones históricas exige apertura a evidencia nueva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1325",
+      "from": "idea-0549",
+      "to": "idea-0550",
+      "kind": "relaciona",
+      "note": "La evaluación de promesas políticas requiere distinguir objetivos, medios y resultados alcanzables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1326",
+      "from": "idea-0551",
+      "to": "idea-0553",
+      "kind": "relaciona",
+      "note": "La incertidumbre sobre el futuro es compatible con una disposición normativa esperanzada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1327",
+      "from": "idea-0552",
+      "to": "idea-0539",
+      "kind": "relaciona",
+      "note": "Las manifestaciones públicas y los registros formales no agotan el análisis de convicciones individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1328",
+      "from": "idea-0555",
+      "to": "idea-0548",
+      "kind": "relaciona",
+      "note": "La autodefinición de una tradición no la exime de someter sus afirmaciones empíricas a contraste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1329",
+      "from": "idea-0556",
+      "to": "idea-0549",
+      "kind": "relaciona",
+      "note": "La reconsideración de una trayectoria puede formar parte de una evaluación realista de objetivos y resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1330",
+      "from": "idea-0557",
+      "to": "idea-0538",
+      "kind": "relaciona",
+      "note": "La circulación de obras y formatos puede modificar percepciones culturales e históricas, sin probar una estrategia uniforme.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -44684,6 +46920,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura textual completa: 3847/3847 segmentos hasta 02:24:33. Las tesis historiográficas y normativas de Fernando Paz permanecen atribuidas; se distingue el juicio favorable del entrevistado sobre la sublevación de las explicaciones causales, y las atribuciones de responsabilidad y calificaciones jurídicas de la prueba necesaria. No se certifican cifras de pérdidas, hipótesis de fraude electoral, versiones sobre episodios de violencia o explicaciones contrafactuales. No se han consultado archivos, estudios contrapuestos, actas, registros demográficos, documentos financieros ni resoluciones originales; pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F12."
+    },
+    "F12": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "daa6a146d318080a41d07278b407f9bee0f877b6796d6d8f971c9c43a4770a2e",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2182,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 550,
+          "sha256": "27aa931a3e1668c410bcb1925a5b86680bdba452b43afa00f48c947bcc300eec",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos, estereotipos y afirmaciones médicas o climáticas no contrastadas.",
+          "findings": "Introducción, documentación de ficción histórica, correspondencia, verificación de referencias, reconocimiento internacional y relatos de ocupación, memoria colectiva y familiar. Se distinguen autoridades, población y conductas individuales; se excluyen relatos operativos de violencia, imputaciones y generalizaciones no corroboradas."
+        },
+        {
+          "start": 550,
+          "end": 1100,
+          "sha256": "0bae27018cf0f2533608994759fc294ecf2e7b3bc2a0b5d0738591abab2e3f87",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos, estereotipos y afirmaciones médicas o climáticas no contrastadas.",
+          "findings": "Autonomía económica, protección selectiva, cambios de afiliación, representación cinematográfica, exilio, reclutamiento, restricciones administrativas y colaboración, expresión pública bajo presión, silencio reputacional y diversidad de coaliciones. No se validan interpretaciones históricas ni equivalencias médicas o morales."
+        },
+        {
+          "start": 1100,
+          "end": 1650,
+          "sha256": "d795b836a78f0b611f5c2248a46a021e3284cfd997c961c0749a41571aa58a2c",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos, estereotipos y afirmaciones médicas o climáticas no contrastadas.",
+          "findings": "Identidad lingüística, categorías historiográficas, memoria familiar, estigmatización y percepción de consenso, revisión histórica frente a falsificación, humor y valoración de individuos, filosofía e ideología, promesas políticas. Se conservan atribuciones y límites epistemológicos sin asumir estereotipos."
+        },
+        {
+          "start": 1650,
+          "end": 2182,
+          "sha256": "d041de1fe4c2ae2aefe8e605fc6b80ce9752ef8010b826142f1d15bebe5d92a6",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, acusaciones no acreditadas como hechos, estereotipos y afirmaciones médicas o climáticas no contrastadas.",
+          "findings": "Priorización y capacidad institucional, antropología normativa, interpretación escatológica, distinción entre pertenencia y convicción, diagnóstico y esperanza, principios y aplicación, genealogía filosófica, rectificación y tradición literaria. Las creencias y valoraciones siguen atribuidas; no se adoptan alegaciones climáticas no contrastadas ni expresiones denigrantes."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura textual completa: 2182/2182 segmentos hasta 01:36:03. Las interpretaciones históricas, filosóficas y religiosas de Juan Manuel de Prada permanecen atribuidas. Se diferencian su posición normativa, las tesis contrastables y los criterios editoriales. Las cartas, archivos, artículos, obras filosóficas y estudios historiográficos invocados no se han consultado directamente; no se certifican generalizaciones sobre poblaciones, relatos históricos ni intenciones personales. Pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F13."
     }
   }
 };
