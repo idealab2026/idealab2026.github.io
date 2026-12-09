@@ -508,6 +508,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reivindica consultar el expediente y el contexto completo de declaraciones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:32:28–03:33:46",
+          "segmentRange": [
+            4860,
+            4890
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirma disponer de materiales; su anuncio no permite comprobar el contenido."
         }
       ],
       "editorial": "Requisito metodológico, no prueba de una tesis concreta."
@@ -724,6 +737,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona el alcance de la reserva de información y de su fiscalización."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:58:07–04:00:16",
+          "segmentRange": [
+            5450,
+            5496
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Queja sobre alcance de recogida de información y materiales sujetos a reserva."
         }
       ],
       "editorial": "La fuente plantea la tensión; no prueba un abuso de clasificación."
@@ -985,6 +1011,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su tesis de uso político de información institucional, pendiente de corroboración."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:53–04:57:51",
+          "segmentRange": [
+            6810,
+            6850
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona la selección de registros divulgados; no acredita una selección interesada concreta."
         }
       ],
       "editorial": "La relación es analítica; las acusaciones sobre actuaciones concretas no están corroboradas."
@@ -1161,6 +1200,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue su valoración del país y de quien ocupa la jefatura del Estado."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:45:04–04:46:06",
+          "segmentRange": [
+            6550,
+            6575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue servidores públicos de la institución que representan."
         }
       ],
       "editorial": "Distinción conceptual atribuida al entrevistado; no valida sus acusaciones contra personas concretas."
@@ -1246,6 +1298,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Contrapone duración de procedimientos como argumento crítico; no permite medir por sí sola la calidad procesal."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:22:14–04:23:17",
+          "segmentRange": [
+            6025,
+            6050
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata circunstancias de privación cautelar y una decisión posterior; no se validan sus términos."
         }
       ],
       "editorial": "Las cifras y circunstancias concretas son declaraciones de parte, no hechos aquí verificados."
@@ -1370,6 +1435,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona una explicación que considera no refutable."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:58:27–04:59:31",
+          "segmentRange": [
+            6865,
+            6890
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Declara que sus afirmaciones serían ciertas; la seguridad declarada no sustituye comprobación."
         }
       ],
       "editorial": "Observación del discurso; no demuestra intención de manipular ni confirma las proposiciones del montaje."
@@ -1455,6 +1533,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona el contexto e interpretación de registros, sin acreditar alteraciones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:53–04:56:54",
+          "segmentRange": [
+            6810,
+            6830
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca posibilidad de manipulación digital, sin acreditar una alteración concreta."
         }
       ],
       "editorial": "La fuente acredita el argumento formulado, no una ruptura concreta de custodia. Una grabación auténtica tampoco garantiza que las afirmaciones que contiene sean verdaderas."
@@ -1579,6 +1670,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera críticas sobre igualdad de exigencia jurídica y posibles conflictos de interés."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:19:22–04:21:18",
+          "segmentRange": [
+            5955,
+            6000
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su tesis de responsabilidad jurídica ante actuaciones irregulares."
         }
       ],
       "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
@@ -1690,6 +1794,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Plantea una cuestión sobre movilidad entre justicia y política, sin atribuir injerencia como hecho."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:31:40–04:32:36",
+          "segmentRange": [
+            6250,
+            6270
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende la división de poderes en términos generales."
         }
       ],
       "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
@@ -1834,6 +1951,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Autodescripción del entrevistado como colaborador de instituciones; no exime de responsabilidad."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:07:42–04:08:52",
+          "segmentRange": [
+            5675,
+            5702
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta el alcance de un resultado judicial en relación con su valoración general."
         }
       ],
       "editorial": "No se ha comprobado el alegato ni se prejuzga la legalidad de ninguna conducta. Es una distinción analítica extraída de un relato de parte."
@@ -2043,6 +2173,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera la distinción entre encubrir errores y corregirlos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:45:08–03:46:31",
+          "segmentRange": [
+            5150,
+            5175
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reivindica corregir errores institucionales según su autodescripción."
         }
       ],
       "editorial": "Es una postura del entrevistado; las acusaciones que utiliza como contexto no se incorporan como hechos acreditados."
@@ -2102,6 +2245,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión de la supuesta existencia de copias de documentación."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:02:11–04:03:45",
+          "segmentRange": [
+            5540,
+            5575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reflexiona sobre límites del control informativo en medios digitales."
         }
       ],
       "editorial": "El pasaje no demuestra que los archivos estuvieran difundidos ni que el control digital fuera imposible."
@@ -2285,6 +2441,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato no verificado sobre percepción de intimidación; se omiten procedimientos y atribuciones personales."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:18:01–04:18:59",
+          "segmentRange": [
+            5925,
+            5945
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reflexiona sobre miedo y autonomía personal."
         }
       ],
       "editorial": "La atribución clásica y la eficacia del mecanismo no se han corroborado. La ausencia de miedo no elimina necesariamente las capacidades materiales o jurídicas de una autoridad."
@@ -2396,6 +2565,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende participación y crítica como obligaciones cívicas."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:47:49–03:48:38",
+          "segmentRange": [
+            5205,
+            5225
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende implicación cívica frente a crítica exclusivamente pasiva."
         }
       ],
       "editorial": "Es una justificación normativa y autobiográfica del entrevistado, no una certificación de sus actuaciones."
@@ -2527,6 +2709,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reflexión sobre reconducir el miedo y consecuencias emocionales."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:23:14–04:24:09",
+          "segmentRange": [
+            6050,
+            6070
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reflexión sobre afrontar el miedo y actuar conforme a la conciencia."
         }
       ],
       "editorial": "Es una reflexión del entrevistado, no una ley psicológica universal."
@@ -2586,6 +2781,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Vuelve a invocar autonomía material como motivación declarada de sus decisiones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:39:29–03:40:37",
+          "segmentRange": [
+            5025,
+            5050
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su tesis sobre independencia económica y libertad de actuación."
         }
       ],
       "editorial": "La independencia económica no garantiza imparcialidad ni justifica incumplimientos."
@@ -2697,6 +2905,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre encargos y funciones profesionales; no se acredita su autorización."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:54:10–03:58:09",
+          "segmentRange": [
+            5355,
+            5450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Argumenta sobre actividad privada y colaboración pública; sin acreditarlas."
         }
       ],
       "editorial": "La distinción es alegada; no acredita la inexistencia de conflictos de interés."
@@ -2887,6 +3108,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Critica el supuesto uso de funciones públicas para finalidades partidistas."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:45:04–04:46:06",
+          "segmentRange": [
+            6550,
+            6575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona identificar intereses de titulares de cargos con el Estado."
         }
       ],
       "editorial": "Se conserva la tesis general, sin dar por acreditada la atribución concreta."
@@ -2959,6 +3193,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relato de advertencias desatendidas sobre supuestas irregularidades."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:42:49–03:44:56",
+          "segmentRange": [
+            5100,
+            5145
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirma haber formulado advertencias no atendidas; no se valida la causalidad ni se reproducen detalles violentos."
         }
       ],
       "editorial": "Una advertencia retrospectivamente acertada no acredita por sí sola causalidad."
@@ -3503,6 +3750,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe una fase preliminar de elaboración y revisión de información."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:03:54–04:04:39",
+          "segmentRange": [
+            5580,
+            5600
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Declara buscar un análisis complementario de la información."
         }
       ],
       "editorial": "Definición expresada en la entrevista, no exención jurídica para actuaciones particulares."
@@ -3614,6 +3874,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su tesis sobre ausencia de consecuencias y falta de mejora institucional."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:19:22–04:21:18",
+          "segmentRange": [
+            5955,
+            6000
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende consecuencias ante irregularidades y errores de profesionales."
         }
       ],
       "editorial": "No se validan los importes ni las responsabilidades personales mencionadas."
@@ -3686,6 +3959,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Vincula organización colectiva y participación cívica."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:47:49–03:48:38",
+          "segmentRange": [
+            5205,
+            5225
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vincula participación individual y exigencia de responsabilidades."
         }
       ],
       "editorial": "La valoración comparativa es del entrevistado y no está medida."
@@ -3765,6 +4051,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Repite su relato de duración de prisión preventiva."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:09:29–04:10:40",
+          "segmentRange": [
+            5720,
+            5750
+          ],
+          "speaker": "José Manuel Villarejo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión de medidas cautelares y situación procesal."
         }
       ],
       "editorial": "No se determina aquí la legalidad de la prisión ni se equiparan acusaciones diferentes."
@@ -3824,6 +4123,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre custodia y copias de registros; no se validan las condiciones concretas."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:58:07–04:00:16",
+          "segmentRange": [
+            5450,
+            5496
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato sobre conservación e incautación de archivos."
         }
       ],
       "editorial": "Se trata de un relato y de un requisito metodológico; no prueba el contenido o destino de los archivos."
@@ -4223,6 +4535,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe diferencias de procedencia y valor atribuido de información informal."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:31:41–03:32:53",
+          "segmentRange": [
+            4840,
+            4870
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona la fiabilidad y valoración de colaboradores informativos."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -4308,6 +4633,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reflexiona sobre notoriedad y construcción de reputación."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:13:45–04:14:54",
+          "segmentRange": [
+            5825,
+            5850
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a su notoriedad mediática una percepción concreta de otros internos."
         }
       ],
       "editorial": "La reiteración relatada no prueba una intención editorial común ni su efecto causal."
@@ -4550,6 +4888,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera la distinción entre finalidad estatal y partidista atribuida a usos de información."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:53:19–04:55:15",
+          "segmentRange": [
+            6748,
+            6795
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato sobre finalidad atribuida a registros y su posterior disponibilidad."
         }
       ],
       "editorial": "No se certifican la existencia, condiciones ni uso concreto de los registros."
@@ -4635,6 +4986,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe encargos en los que afirma haber discrepado de expectativas de superiores."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:03:54–04:04:39",
+          "segmentRange": [
+            5580,
+            5600
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende una visión complementaria y no repetitiva de la información."
         }
       ],
       "editorial": "No se valida el porcentaje de informes falsos que afirma el entrevistado."
@@ -4943,6 +5307,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula hipótesis geopolíticas sobre un atentado histórico; no se adopta su atribución ni se reproducen detalles operativos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:29:57–03:31:43",
+          "segmentRange": [
+            4800,
+            4840
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula atribuciones históricas y políticas sobre un atentado; no se adoptan ni se reproducen detalles."
         }
       ],
       "editorial": "Objeción editorial; no avala la atribución de responsabilidades del entrevistado."
@@ -5342,6 +5719,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona reciprocidad y autonomía en relaciones internacionales."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:51:59–03:54:01",
+          "segmentRange": [
+            5300,
+            5350
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de intereses internacionales y supuesta colaboración institucional, no corroborados."
         }
       ],
       "editorial": "No se corroboran las operaciones ni los intereses concretos atribuidos."
@@ -5682,6 +6072,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Presenta una valoración personal sobre compromiso, incentivos y costes."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:23:14–04:24:09",
+          "segmentRange": [
+            6050,
+            6070
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Declara compromisos personales y motivos de perseverancia."
         }
       ],
       "editorial": "Es una valoración autobiográfica, no prueba de altruismo ni justificación de actuaciones."
@@ -5800,6 +6203,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula una hipótesis sobre capacidad de influencia mediática de partidos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:01:58–04:03:45",
+          "segmentRange": [
+            5535,
+            5575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera hipótesis sobre publicidad institucional e independencia de medios."
         }
       ],
       "editorial": "No se acredita intercambio ilícito ni se deduce falta de independencia por recibir publicidad."
@@ -6153,6 +6569,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje que suscita la distinción entre conveniencia institucional y derechos; sin incorporar la alegación personal."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:07:42–04:08:52",
+          "segmentRange": [
+            5675,
+            5702
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una interpretación jurídica de resultados procesales, pendiente de contrastar."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -6376,6 +6805,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La ficha alude a actuaciones judiciales para requerir información y documentación."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:29:53–04:30:42",
+          "segmentRange": [
+            6208,
+            6226
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona posibilidades efectivas de impugnar decisiones."
         }
       ],
       "editorial": "No se adoptan las interpretaciones del entrevistado sobre presupuesto, elecciones o cumplimiento de resoluciones."
@@ -6533,6 +6975,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribución de gran capacidad oratoria y de liderazgo a un político histórico."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:42:24–04:43:48",
+          "segmentRange": [
+            6490,
+            6520
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue la capacidad estratégica que atribuye a distintos dirigentes."
         }
       ],
       "editorial": "No se certifican rasgos personales ni superioridad objetiva de dirigentes."
@@ -6664,6 +7119,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue finalidad pública y utilización partidista de información."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:45:04–04:46:06",
+          "segmentRange": [
+            6550,
+            6575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa la distinción entre Estado, interés público y servidores públicos."
         }
       ],
       "editorial": "Es una posición normativa del entrevistado, no una constatación de deslealtades concretas."
@@ -6710,6 +7178,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Repite la objeción a atribuir responsabilidades sin examinar errores y decisiones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:51:59–03:54:01",
+          "segmentRange": [
+            5300,
+            5350
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de atribución de funciones, financiación y responsabilidad en un encargo; no se acredita."
         }
       ],
       "editorial": "No se demuestra que los organismos hayan advertido de un incidente específico ni que exista connivencia."
@@ -6914,6 +7395,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión de registros y custodia, sin validar su obtención."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:53:19–04:55:15",
+          "segmentRange": [
+            6748,
+            6795
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe un alcance de registro que, según afirma, incluía comunicaciones de terceros."
         }
       ],
       "editorial": "Se conserva únicamente la cuestión general; se excluyen detalles privados y acusaciones personales no comprobadas."
@@ -7058,6 +7552,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relaciona cambios de mando y alternancia política."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:31:40–04:32:36",
+          "segmentRange": [
+            6250,
+            6270
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute independencia institucional y división de poderes."
         }
       ],
       "editorial": "No se demuestra que existan facciones organizadas ni nombramientos irregulares."
@@ -7196,6 +7703,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Tesis inicial de normalización percibida de escándalos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:19:22–04:21:18",
+          "segmentRange": [
+            5955,
+            6000
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su interpretación de la falta de consecuencias ante irregularidades."
         }
       ],
       "editorial": "La habituación es una hipótesis; no se valida la caracterización de los sucesos aludidos."
@@ -7662,6 +8182,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre reglas institucionales, leyes habilitantes y equilibrio de poderes."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:31:40–04:32:49",
+          "segmentRange": [
+            6250,
+            6275
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende división de poderes y critica concentración atribuida; sin verificar afirmaciones."
         }
       ],
       "editorial": "Las analogías históricas y las acusaciones contemporáneas no acreditan por sí solas erosión democrática."
@@ -7964,6 +8497,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre convivencia, actividad productiva y exclusión histórica."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:37:14–04:39:38",
+          "segmentRange": [
+            6375,
+            6425
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende tolerancia y convivencia política, sin adoptar generalizaciones de carácter colectivo."
         }
       ],
       "editorial": "Se registra una valoración positiva de la convivencia, no una medición de ausencia de conflictos."
@@ -8010,6 +8556,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre relaciones económicas entre Estados, sin avalar medidas coercitivas."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:41:16–04:42:38",
+          "segmentRange": [
+            6465,
+            6495
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea interdependencia económica territorial."
         }
       ],
       "editorial": "No se avalan propuestas coercitivas ni se confunde interdependencia con control unilateral."
@@ -8358,6 +8917,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Compara reacciones de público a distintos asuntos según su experiencia."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:01:58–04:03:45",
+          "segmentRange": [
+            5535,
+            5575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a nuevos medios capacidad de difundir versiones no recogidas en otros."
         }
       ],
       "editorial": "La coincidencia temporal no acredita una operación deliberada de distracción."
@@ -8463,6 +9035,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera una autodescripción de recuperación retrospectiva de recuerdos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:27–04:56:37",
+          "segmentRange": [
+            6800,
+            6825
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce límites de recuerdo y revisión de registros."
         }
       ],
       "editorial": "Objeción editorial: la confianza en el recuerdo no demuestra que sea exacto ni permite una conclusión neurocientífica."
@@ -8574,6 +9159,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Presenta afirmaciones vinculadas a un libro anunciado; no constituye corroboración independiente."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:02:37–04:03:45",
+          "segmentRange": [
+            5550,
+            5575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Presenta su libro como vehículo de su versión; no añade corroboración independiente."
         }
       ],
       "editorial": "Objeción editorial: no se presume mala fe por promocionar una obra. F01 y F02 comparten al entrevistado."
@@ -8960,6 +9558,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce no conocer directamente el origen o naturaleza de determinados recursos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:32:28–03:33:46",
+          "segmentRange": [
+            4860,
+            4890
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirma haber presentado o disponer de pruebas que no pueden comprobarse mediante el pasaje."
         }
       ],
       "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
@@ -9078,6 +9689,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre pérdida de registros y necesidad de conservación; no se confirma la causa."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:29:11–04:30:39",
+          "segmentRange": [
+            6190,
+            6225
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute el carácter personal y la difusión de anotaciones."
         }
       ],
       "editorial": "Conservar documentos no autoriza automáticamente su uso ni convierte cualquier relato en verdadero."
@@ -9387,6 +10011,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute atribución de fondos en estructuras compartidas; sin publicar procedimientos ni imputaciones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:51:59–03:54:01",
+          "segmentRange": [
+            5300,
+            5350
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Diferencia papeles de financiador y cliente; sin acreditar titularidades o pagos."
         }
       ],
       "editorial": "No se acredita titularidad oculta, delito financiero ni responsabilidad de personas concretas."
@@ -9492,6 +10129,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "El relato plantea límites de interés público y privacidad; se omiten detalles íntimos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:50:13–04:52:20",
+          "segmentRange": [
+            6675,
+            6725
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Queja sobre privacidad y límites de registros; se omiten datos íntimos."
         }
       ],
       "editorial": "Se omiten nombres y alegaciones íntimas; una característica personal no demuestra una conducta institucional."
@@ -10109,6 +10759,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre información disponible y encargo; no determina responsabilidad."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:58:07–04:00:16",
+          "segmentRange": [
+            5450,
+            5496
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de actuación de distintos responsables dentro de su procedimiento."
         }
       ],
       "editorial": "La orden de un superior no exime automáticamente al ejecutor de responsabilidad jurídica."
@@ -10181,6 +10844,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "El entrevistado reconoce el carácter limitado de su investigación de un asunto."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:58:27–04:59:31",
+          "segmentRange": [
+            6865,
+            6890
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su autovaloración de fiabilidad; no constituye prueba independiente."
         }
       ],
       "editorial": "Los porcentajes hipotéticos del diálogo no son estimaciones demostradas de la fiabilidad de ninguna fuente."
@@ -10345,6 +11021,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Vincula su voluntad de divulgar información con desacuerdos y actuaciones que cuestiona."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:40:34–03:42:51",
+          "segmentRange": [
+            5050,
+            5100
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona su decisión de conceder una entrevista con circunstancias que interpreta como presión."
         }
       ],
       "editorial": "No se confirman las acusaciones sobre persecución ni se avala presionar a una fuente."
@@ -10391,6 +11080,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe reacciones a exposición profesional a situaciones de tensión."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:10:37–04:15:59",
+          "segmentRange": [
+            5750,
+            5875
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de afrontamiento y adaptación a condiciones de reclusión."
         }
       ],
       "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
@@ -10700,6 +11402,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Objeción a una hipótesis que interpreta cualquier observación como confirmación."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:53–04:56:54",
+          "segmentRange": [
+            6810,
+            6830
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Posibilidad genérica de manipulación no demuestra alteración concreta."
         }
       ],
       "editorial": "La crítica al estándar de otra persona no acredita la hipótesis alternativa del entrevistado."
@@ -11751,6 +12466,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Comparación de costes sufridos por quienes denuncian corrupción dentro de un grupo."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:45:08–03:46:31",
+          "segmentRange": [
+            5150,
+            5175
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reivindica su papel de denunciante según su propio relato."
         }
       ],
       "editorial": "No se universaliza la analogía entre épocas ni se incorporan detalles violentos."
@@ -11797,6 +12525,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Atribuye la obtención de justicia a la persistencia de la reclamación y a nuevos testimonios."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:29:53–04:30:42",
+          "segmentRange": [
+            6208,
+            6226
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea la dificultad de recurrir una actuación cuya explicación dice no haber recibido."
         }
       ],
       "editorial": "El desenlace narrado no se considera documentalmente comprobado; no se adoptan responsabilidades hereditarias sin revisar el marco jurídico."
@@ -12414,6 +13155,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La ficha presenta una investigación de supuestas influencias en una operación de apoyo empresarial."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:47:14–04:48:33",
+          "segmentRange": [
+            6605,
+            6635
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute acceso institucional a oportunidades económicas."
         }
       ],
       "editorial": "No se acredita tráfico de influencias o beneficiarios específicos."
@@ -12729,6 +13483,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Exposición de una posición de defensa ante una actuación judicial; no acredita inocencia o culpabilidad."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:03:18–04:04:18",
+          "segmentRange": [
+            5565,
+            5590
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue firmeza de sentencia y posición procesal según su explicación."
         }
       ],
       "editorial": "La portada contiene un aviso, pero sus formulaciones sobre condenas y firmeza no sustituyen la comprobación jurídica individual. La lista se trata como una clasificación editorial, no como certificación de antecedentes."
@@ -12775,6 +13542,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Ejemplo editorial de una ficha que combina una condena atribuida con otras investigaciones pendientes."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:07:42–04:09:41",
+          "segmentRange": [
+            5675,
+            5725
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute resultados que atribuye a diferentes tipos penales."
         }
       ],
       "editorial": "La copia contiene 141 asociaciones declaradas en el campo causa, correspondientes a 131 filas; las notas de algunas fichas mencionan otras causas, por lo que 141 no es un recuento exhaustivo de procedimientos individuales."
@@ -13037,6 +13817,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca la consulta de documentación completa para interpretar declaraciones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:27:04–04:28:19",
+          "segmentRange": [
+            6138,
+            6168
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca legislación y escritos que requieren comprobación documental."
         }
       ],
       "editorial": "No se ha abierto ni validado ninguna resolución judicial externa en esta iteración."
@@ -13457,6 +14250,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Plantea diferentes finalidades de acceso y entrega de documentación."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:50:13–04:52:20",
+          "segmentRange": [
+            6675,
+            6725
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea reserva de comunicaciones y privacidad en el contexto de su procedimiento."
         }
       ],
       "editorial": "La fuente atribuye distintas situaciones procesales; no se comprueba su contenido ni firmeza en esta revisión."
@@ -13799,6 +14605,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de discrepancias sobre actuaciones policiales y consecuencias disciplinarias."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:45:04–04:46:06",
+          "segmentRange": [
+            6550,
+            6575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera la igualdad de finalidad institucional que atribuye a distintos servidores."
         }
       ],
       "editorial": "La autodescripción no acredita la licitud de sus decisiones ni la ilegalidad de órdenes concretas."
@@ -13911,6 +14730,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca no haber presenciado determinadas prácticas coercitivas y formula una valoración general sobre ellas."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:20:13–04:21:18",
+          "segmentRange": [
+            5975,
+            6000
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Emplea generalizaciones sobre frecuencia de irregularidades; no son mediciones acreditadas."
         }
       ],
       "editorial": "No se adopta la negación de abusos ni se minimizan testimonios de víctimas; la entrevista no acredita su prevalencia."
@@ -14003,6 +14835,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reflexión sobre miedo, tensión y efectos posteriores."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:10:37–04:13:49",
+          "segmentRange": [
+            5750,
+            5825
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de tensión percibida durante reclusión; sin diagnóstico ni atribución causal."
         }
       ],
       "editorial": "Se registra la experiencia relatada; no se formula diagnóstico ni se reproducen circunstancias de ataques."
@@ -14082,6 +14927,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe el conflicto entre dejar la actividad, vida familiar y otras ocupaciones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:47:49–03:48:38",
+          "segmentRange": [
+            5205,
+            5225
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su autodescripción de participación y motivación profesional."
         }
       ],
       "editorial": "Una motivación declarada no permite inferir altruismo ni licitud de actuaciones."
@@ -14148,6 +15006,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Explica su colaboración declarada mediante una idea de devolución a la sociedad y al organismo que lo formó."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:57:06–03:58:09",
+          "segmentRange": [
+            5425,
+            5450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa que entendía su colaboración como deber personal, según su relato."
         }
       ],
       "editorial": "El agradecimiento declarado no acredita que el encargo existiera, ni exime de responsabilidad."
@@ -14280,6 +15151,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Autodescripción de colaboración externa y de una separación entre organismo solicitante y financiación atribuida."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:51:59–03:58:09",
+          "segmentRange": [
+            5300,
+            5450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su distinción entre cliente privado, remuneración y colaboración pública."
         }
       ],
       "editorial": "No se confirman las operaciones relatadas ni se ofrecen procedimientos de actuación o encubrimiento."
@@ -14372,6 +15256,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su tesis sobre compromisos profesionales y la confianza que atribuye a quienes lo encargan."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:31:41–03:32:53",
+          "segmentRange": [
+            4840,
+            4870
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona decisiones relativas a colaboradores informativos."
         }
       ],
       "editorial": "La lealtad personal no sustituye los deberes legales ni demuestra que las actuaciones de un colaborador fueran lícitas."
@@ -14418,6 +15315,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona la conservación de material probatorio de un caso; sin reproducir detalles ni validar el relato."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:58:07–04:00:16",
+          "segmentRange": [
+            5450,
+            5496
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera que se habrían retirado materiales que considera ajenos al objeto inicial."
         }
       ],
       "editorial": "Se registra una queja de parte; no se acredita la desaparición, alteración o volumen de materiales."
@@ -14642,6 +15552,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona la interpretación descontextualizada de una expresión que califica de irónica."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:27–04:57:51",
+          "segmentRange": [
+            6800,
+            6850
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa dudas sobre autenticidad y divulgación de registros; no demuestra alteración."
         }
       ],
       "editorial": "No se acredita que una prueba concreta haya sido falsificada o fabricada."
@@ -14708,6 +15631,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Queja sobre tratamiento de denuncias con identificación del denunciante y una denuncia anónima."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:05:35–04:06:14",
+          "segmentRange": [
+            5625,
+            5640
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su versión del origen de una denuncia, pendiente de documentación."
         }
       ],
       "editorial": "El anonimato no demuestra falsedad ni ilegalidad; la firma no acredita por sí misma la veracidad del contenido."
@@ -15044,6 +15980,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "El entrevistador cuestiona el éxito declarado ante la evolución posterior del objetivo; el invitado distingue resultados y decisiones posteriores."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:34:08–03:35:30",
+          "segmentRange": [
+            4900,
+            4930
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone hipótesis sobre un efecto político contrario al aparente objetivo."
         }
       ],
       "editorial": "La conversación no acredita el efecto causal sobre resultados políticos ni valida la calificación de éxito."
@@ -15301,6 +16250,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Califica de tangencial su conocimiento y distingue lo que afirma haber investigado de otras cuestiones."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:27–04:56:37",
+          "segmentRange": [
+            6800,
+            6825
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce que no revisó todos los registros a los que alude."
         }
       ],
       "editorial": "El conocimiento tangencial no acredita ni descarta las irregularidades mencionadas."
@@ -15433,6 +16395,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Explica su versión de un encargo y sostiene que no conocía información relevante al recibirlo."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:51:59–03:54:01",
+          "segmentRange": [
+            5300,
+            5350
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue su versión del encargo y las condiciones declaradas de financiación."
         }
       ],
       "editorial": "La alegación de desconocimiento no prueba ausencia de responsabilidad ni legitima actuaciones."
@@ -15499,6 +16474,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Argumento que combina una supuesta proporción general de irregularidades con conversaciones informales sobre casos de una profesión."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:20:13–04:21:18",
+          "segmentRange": [
+            5975,
+            6000
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera porcentajes generales de irregularidades sin denominadores comparables."
         }
       ],
       "editorial": "Los porcentajes y la ausencia alegada de casos no están verificados. No se infiere impunidad profesional de esta anécdota."
@@ -15624,6 +16612,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de una retribución atribuida a recuperación de recursos y actividad profesional."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:54:10–03:55:55",
+          "segmentRange": [
+            5355,
+            5395
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Justifica facturación por costes empresariales declarados."
         }
       ],
       "editorial": "No se validan cifras, encargos o legalidad de servicios particulares."
@@ -15670,6 +16671,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Utiliza una metáfora de acumulación para explicar su percepción de la construcción de un personaje público."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:13:45–04:14:54",
+          "segmentRange": [
+            5825,
+            5850
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata efectos de su notoriedad mediática sobre percepción de terceros."
         }
       ],
       "editorial": "La hipótesis no acredita una campaña coordinada ni implica que toda mención sea infundada."
@@ -15703,9 +16717,1141 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato no corroborado sobre disponibilidad de información y falta de recursos para evaluarla en una investigación histórica; se omiten detalles del ataque."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:27–04:56:37",
+          "segmentRange": [
+            6800,
+            6825
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce la distancia entre volumen disponible y revisión efectiva."
         }
       ],
       "editorial": "No se confirma la explicación del entrevistado ni que una evaluación alternativa hubiera evitado el acontecimiento."
+    },
+    {
+      "id": "idea-0277",
+      "title": "Coste de oportunidad de la inteligencia basada en informantes",
+      "statement": "El entrevistado cuestiona la valoración que atribuye a ciertos colaboradores informativos y plantea que una relación de colaboración puede generar problemas de fiabilidad, supervisión y rendición de cuentas.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:31:41–03:32:53",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar autorización, controles, calidad de aportaciones y actuaciones judiciales; distinguir colaboración de exención de responsabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:31:41–03:32:53",
+          "segmentRange": [
+            4840,
+            4870
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Crítica a decisiones que el entrevistado vincula con la consideración de determinadas personas como informantes."
+        }
+      ],
+      "editorial": "No se valida ninguna atribución de colaboración ni se describen procedimientos de captación o protección de informantes."
+    },
+    {
+      "id": "idea-0278",
+      "title": "Alegación de disponer de pruebas frente a prueba accesible",
+      "statement": "Villarejo afirma que posee o ha presentado materiales que respaldarían sus tesis, al tiempo que pospone o condiciona su exhibición. El valor de esas afirmaciones depende del acceso verificable al material, no de la seguridad con que se anuncia.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:32:28–03:33:46",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar los documentos concretos, comprobar fecha, integridad, acceso y contenido pertinente a cada proposición.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:32:28–03:33:46",
+          "segmentRange": [
+            4860,
+            4890
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirmaciones del entrevistado sobre materiales que dice tener o haber presentado, sin exhibición verificable en el pasaje."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:23:26–04:24:20",
+          "segmentRange": [
+            6055,
+            6075
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera que espera recuperar documentación que dice no tener disponible."
+        }
+      ],
+      "editorial": "No se valida el contenido ni la existencia de documentos no examinados, ni se incorpora la atribución de un atentado."
+    },
+    {
+      "id": "idea-0279",
+      "title": "Efectos políticos no intencionados de un ataque reputacional",
+      "statement": "El entrevistado interpreta una actuación de descrédito como capaz de producir el efecto contrario al que aparentemente perseguía: reforzar a su destinatario. La cuestión general distingue efecto observado, intención del emisor y explicaciones alternativas.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:34:08–03:35:30",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar cronología, contenido, recepción, intención documentada y evolución de apoyos; separar consecuencias no intencionadas de una estrategia deliberada.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:34:08–03:35:30",
+          "segmentRange": [
+            4900,
+            4930
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta un informe crítico como políticamente contraproducente o favorable al destinatario."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:36:50–03:37:31",
+          "segmentRange": [
+            4960,
+            4978
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Utiliza una metáfora para describir su hipótesis sobre el efecto reputacional."
+        }
+      ],
+      "editorial": "La explicación causal y las intenciones atribuidas a partidos no quedan probadas. Se conserva el mecanismo general sin diseñar estrategias de influencia."
+    },
+    {
+      "id": "idea-0280",
+      "title": "Privacidad tecnológica y proporcionalidad del control",
+      "statement": "Villarejo presenta la capacidad tecnológica de observar información personal como un problema que debe distinguirse del coste, necesidad y autorización de cada actuación. La posibilidad técnica no constituye por sí misma justificación jurídica.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:49:34–03:50:58",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar base jurídica, alcance, necesidad, proporcionalidad, control y vías de reclamación; distinguir capacidad técnica de actuación acreditada.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:49:34–03:50:58",
+          "segmentRange": [
+            5248,
+            5275
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reflexión general sobre capacidad tecnológica, coste y alcance de observación de información personal."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:50:13–04:52:20",
+          "segmentRange": [
+            6675,
+            6725
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Queja del entrevistado sobre la privacidad de comunicaciones y encuentros durante su encarcelamiento."
+        }
+      ],
+      "editorial": "No se validan las alegaciones de vigilancia ni se reproducen técnicas de vigilancia o evasión."
+    },
+    {
+      "id": "idea-0281",
+      "title": "Cliente, financiador y beneficiario en un encargo profesional",
+      "statement": "El entrevistado diferencia al cliente que afirma haber contratado un servicio, al organismo público con el que dice haber colaborado y al interés al que atribuye su actuación. La idea exige delimitar los distintos papeles, sus incentivos y responsabilidades.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:51:59–03:54:01",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir contratos, autorizaciones, pagos, beneficiarios, deberes de información y conflictos de interés.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:51:59–03:54:01",
+          "segmentRange": [
+            5300,
+            5350
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato sobre financiación, cliente declarado y supuesta colaboración institucional en un encargo."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "03:55:51–03:58:09",
+          "segmentRange": [
+            5395,
+            5450
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue su remuneración pública de la facturación de servicios a clientes privados."
+        }
+      ],
+      "editorial": "No se acreditan encargos, cifras ni autorización de actividades. Se omiten detalles de operaciones de inteligencia."
+    },
+    {
+      "id": "idea-0282",
+      "title": "Coste declarado de una actividad frente a justificación de ingresos",
+      "statement": "El entrevistado invoca costes empresariales y mantenimiento de infraestructura para explicar la remuneración de su actividad. La evaluación requiere diferenciar existencia de gastos, origen de ingresos, prestación efectiva y legalidad.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:54:10–03:55:55",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar contabilidad, contratos, actividad realizada, ingresos, gastos, pagos y régimen de compatibilidades.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:54:10–03:55:55",
+          "segmentRange": [
+            5355,
+            5395
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Argumentación sobre costes de estructura, facturación y actividad privada."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "05:00:02–05:01:04",
+          "segmentRange": [
+            6900,
+            6924
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su interpretación de ingresos empresariales y su justificación."
+        }
+      ],
+      "editorial": "Que una empresa tenga costes no demuestra la licitud de sus ingresos ni su compatibilidad con obligaciones públicas."
+    },
+    {
+      "id": "idea-0283",
+      "title": "Investigación delimitada frente a pesquisa indiscriminada",
+      "statement": "Villarejo objeta lo que considera una ampliación de su investigación a materiales y hechos que excedían su objeto inicial. La idea distingue investigación de hechos concretos, ampliación motivada de actuaciones y recopilación indiscriminada de información personal.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "03:58:07–04:00:16",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar resoluciones de autorización, objeto, motivación de ampliaciones, relevancia del material y controles judiciales.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "03:58:07–04:00:16",
+          "segmentRange": [
+            5450,
+            5496
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone una queja sobre el alcance de su investigación y de los materiales incautados."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:05:11–04:06:26",
+          "segmentRange": [
+            5615,
+            5645
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su objeción al carácter que atribuye a la investigación."
+        }
+      ],
+      "editorial": "La calificación jurídica de la investigación es una posición de parte y no se da por acreditada."
+    },
+    {
+      "id": "idea-0284",
+      "title": "Pluralidad de versiones frente a fiabilidad editorial",
+      "statement": "El entrevistado defiende que puedan escucharse versiones distintas de un acontecimiento y atribuye a nuevos medios mayor facilidad para hacerlo. La objeción distingue diversidad de versiones, contraste y calidad probatoria de cada una.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:01:58–04:03:45",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fuentes independientes, contradicciones, documentación y criterios editoriales; no contabilizar versiones repetidas como pruebas.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:01:58–04:03:45",
+          "segmentRange": [
+            5535,
+            5575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defensa del acceso público a distintas versiones y autodescripción de su motivo para publicar."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "05:02:21–05:03:25",
+          "segmentRange": [
+            6955,
+            6975
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cierre sobre libertad de expresión, participación y búsqueda de verdad."
+        }
+      ],
+      "editorial": "Dar voz a una versión no significa corroborarla ni que todas las versiones tengan el mismo respaldo."
+    },
+    {
+      "id": "idea-0285",
+      "title": "Independencia informativa y complementariedad de perspectivas",
+      "statement": "Villarejo sostiene que pretendía proporcionar una visión distinta de la información disponible en organismos públicos. La utilidad de un análisis complementario depende de independencia efectiva, fuentes y método, no solo de que su conclusión difiera.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:03:54–04:04:39",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar dependencia de fuentes, metodología, duplicidades, divergencias y resultados; buscar mecanismos de revisión.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:03:54–04:04:39",
+          "segmentRange": [
+            5580,
+            5600
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Justifica su forma de trabajar mediante la intención declarada de ofrecer información independiente y complementaria."
+        }
+      ],
+      "editorial": "No se acredita la independencia efectiva del entrevistado ni su explicación jurídica de acceso a información."
+    },
+    {
+      "id": "idea-0286",
+      "title": "Absolución de una imputación frente a evaluación global de la conducta",
+      "statement": "El entrevistado utiliza su interpretación de la ausencia de condena por un tipo penal para rechazar una caracterización general de sus actividades. La objeción distingue el resultado de cada imputación de una conclusión global sobre la legalidad o integridad de todas las actuaciones.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:07:42–04:08:52",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar fallos, hechos probados, tipos penales, firmeza, procedimientos distintos y límites de la conclusión.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:07:42–04:08:52",
+          "segmentRange": [
+            5675,
+            5702
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta el resultado de una imputación como argumento contra una valoración general de su conducta."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "05:00:02–05:01:04",
+          "segmentRange": [
+            6900,
+            6924
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera esa interpretación al cierre."
+        }
+      ],
+      "editorial": "No se verifican resoluciones ni se infiere culpabilidad o inocencia de la persona en causas diferentes."
+    },
+    {
+      "id": "idea-0287",
+      "title": "Medidas cautelares y evaluación individual del riesgo",
+      "statement": "El entrevistador y el invitado distinguen la prisión provisional de la ejecución de una condena y discuten el riesgo de fuga que, según su relato, se consideró en distintas decisiones. El criterio exige evaluar individualmente finalidad y necesidad de las medidas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo y Jordi Wild",
+        "location": "04:09:29–04:10:40",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar resoluciones originales, fechas, motivación, situación procesal y alternativas consideradas.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:09:29–04:10:40",
+          "segmentRange": [
+            5720,
+            5750
+          ],
+          "speaker": "José Manuel Villarejo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión sobre firmeza de sentencia, comparecencias y riesgo de fuga atribuido a decisiones cautelares."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:22:14–04:23:17",
+          "segmentRange": [
+            6025,
+            6050
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su interpretación de las circunstancias de una decisión sobre prisión."
+        }
+      ],
+      "editorial": "No se valida el contenido de las decisiones ni la interpretación jurídica del entrevistado."
+    },
+    {
+      "id": "idea-0288",
+      "title": "Dignidad y redes de apoyo en contextos de privación de libertad",
+      "statement": "El entrevistado describe la importancia que atribuye al respeto interpersonal, el apoyo familiar y la ayuda entre internos para mantener su bienestar y su sentido de identidad durante la reclusión.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:14:26–04:15:59",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar condiciones de reclusión, garantías, redes de apoyo y experiencias diversas; distinguir vivencia y generalización.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:14:26–04:15:59",
+          "segmentRange": [
+            5840,
+            5875
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Autodescripción sobre normas de convivencia, respeto y relación con otros internos."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:18:01–04:20:03",
+          "segmentRange": [
+            5925,
+            5970
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato sobre apoyo familiar, solidaridad y mediación informal."
+        }
+      ],
+      "editorial": "Las anécdotas no constituyen una evaluación representativa del centro ni acreditan las acusaciones de maltrato."
+    },
+    {
+      "id": "idea-0289",
+      "title": "Publicidad de una situación de riesgo frente a protección efectiva",
+      "statement": "El entrevistador plantea que la notoriedad de una persona podría alterar los costes de una actuación dañina contra ella. El entrevistado expresa una percepción de riesgo. La objeción distingue visibilidad pública de seguridad efectivamente evaluada.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo y Jordi Wild",
+        "location": "04:21:17–04:22:17",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar amenazas acreditadas, contexto, evaluaciones profesionales y medidas legítimas de protección.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:21:17–04:22:17",
+          "segmentRange": [
+            6000,
+            6025
+          ],
+          "speaker": "José Manuel Villarejo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Intercambio sobre riesgo personal percibido y expectativas del entrevistado, sin reproducir detalles de autolesión."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:23:54–04:24:55",
+          "segmentRange": [
+            6065,
+            6090
+          ],
+          "speaker": "José Manuel Villarejo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión sobre notoriedad pública y una posible modificación del riesgo."
+        }
+      ],
+      "editorial": "La notoriedad no garantiza seguridad. No se confirma la existencia de un plan de daño contra el entrevistado."
+    },
+    {
+      "id": "idea-0290",
+      "title": "Impacto indirecto de procedimientos sobre familiares y terceros",
+      "statement": "Villarejo describe consecuencias familiares que atribuye a actuaciones dirigidas contra él. El concepto distingue responsabilidad individual de los costes emocionales, materiales y reputacionales que un procedimiento puede generar para terceros.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:24:40–04:25:44",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar actuaciones documentadas, necesidad, proporcionalidad, responsabilidades propias y efectos sobre terceros.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:24:40–04:25:44",
+          "segmentRange": [
+            6085,
+            6108
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa preocupación por los efectos que atribuye a su situación sobre personas próximas."
+        }
+      ],
+      "editorial": "No se identifican familiares ni se valida la atribución de persecución."
+    },
+    {
+      "id": "idea-0291",
+      "title": "Competencia investigadora y garantías sobre obtención de información",
+      "statement": "El entrevistado cuestiona la intervención que atribuye a un profesional privado en una investigación penal. La idea requiere distinguir funciones autorizadas, origen de la información y condiciones jurídicas de su obtención y uso.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:27:04–04:28:19",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar legislación aplicable al momento, autorizaciones, objeto, documentos y resoluciones sobre admisibilidad.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:27:04–04:28:19",
+          "segmentRange": [
+            6138,
+            6168
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Objeción del entrevistado a la competencia que atribuye a un profesional privado."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:29:53–04:30:42",
+          "segmentRange": [
+            6208,
+            6226
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su petición de explicación sobre la autorización de actuaciones."
+        }
+      ],
+      "editorial": "No se adopta su interpretación de la legislación ni se afirma actuación ilegal de terceros."
+    },
+    {
+      "id": "idea-0292",
+      "title": "Diario privado frente a registro factual contrastado",
+      "statement": "El entrevistado invoca anotaciones personales como respaldo de su versión y, en otros pasajes, las caracteriza como reflexiones privadas. La idea distingue nota contemporánea, recuerdo, opinión, dato transmitido y hecho comprobable.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:29:11–04:30:39",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar autoría, fecha, versiones, contenido exacto, contexto, independencia y fuentes primarias; no tratar una nota como confirmación de sí misma.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:29:11–04:30:39",
+          "segmentRange": [
+            6190,
+            6225
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe diarios personales, su carácter privado y su interpretación de su difusión."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:58:27–04:59:31",
+          "segmentRange": [
+            6865,
+            6890
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirma que sus anotaciones respaldan sus declaraciones."
+        }
+      ],
+      "editorial": "El análisis no accede a los diarios ni verifica su contenido; se respeta la distinción entre registro privado y evidencia publicada."
+    },
+    {
+      "id": "idea-0293",
+      "title": "Respuesta motivada y posibilidad efectiva de recurso",
+      "statement": "El entrevistado sostiene que la falta de respuesta a una solicitud de explicación dificultaría impugnarla. La cuestión es distinguir existencia formal de vías de recurso de la posibilidad real de conocer y controvertir una decisión.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:29:53–04:30:42",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar solicitudes, respuestas, plazos, resoluciones, deberes de motivación y recursos aplicables.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:29:53–04:30:42",
+          "segmentRange": [
+            6208,
+            6226
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Queja sobre ausencia de respuesta y relación que establece con la posibilidad de recurrir."
+        }
+      ],
+      "editorial": "No se acredita silencio indebido ni se determina la vía jurídica que correspondería a un caso concreto."
+    },
+    {
+      "id": "idea-0294",
+      "title": "Cooptación institucional de movimientos inicialmente reformistas",
+      "statement": "El entrevistado interpreta el desarrollo de una formación política como un proceso en que incentivos del sistema pueden modificar objetivos y prácticas de quienes pretendían reformarlo.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:33:50–04:35:13",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar programas, decisiones, financiación, reglas, trayectorias y explicaciones alternativas de cambios organizativos.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:33:50–04:35:13",
+          "segmentRange": [
+            6300,
+            6330
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Valoración del entrevistado sobre expectativas reformistas, adaptación institucional e incentivos de poder."
+        }
+      ],
+      "editorial": "No se valida la interpretación de motivaciones privadas ni se equipara adaptación política con corrupción."
+    },
+    {
+      "id": "idea-0295",
+      "title": "Pregunta con premisa incrustada y carga de la prueba",
+      "statement": "Villarejo critica preguntas que, según su interpretación, introducen de antemano una calificación controvertida y pueden trasladar al interlocutor la carga de desmentirla. La idea distingue pregunta abierta, premisa demostrada y pregunta capciosa.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo y Jordi Wild",
+        "location": "04:34:55–04:36:03",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar formulación, contexto, premisas y respaldo de la calificación; comprobar si permite responder sin aceptar una premisa no acreditada.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:34:55–04:36:03",
+          "segmentRange": [
+            6325,
+            6350
+          ],
+          "speaker": "José Manuel Villarejo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión expresa sobre preguntas capciosas y ejemplos retóricos de premisas controvertidas."
+        }
+      ],
+      "editorial": "No se adjudica corrección a los ejemplos personales ni se reproducen imputaciones."
+    },
+    {
+      "id": "idea-0296",
+      "title": "Desacuerdo político y reconocimiento de integridad del adversario",
+      "statement": "El entrevistado declara respetar convicciones políticas que no comparte y distingue su oposición a un proyecto político de la valoración personal de quienes lo defienden.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:40:37–04:42:26",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar coherencia entre discurso, actuaciones y respeto a derechos; distinguir discrepancia de descalificación colectiva.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:40:37–04:42:26",
+          "segmentRange": [
+            6450,
+            6490
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Diferencia entre desacuerdo con un proyecto político y respeto a convicciones de un interlocutor."
+        }
+      ],
+      "editorial": "Se recoge una postura declarada, sin certificar la valoración de personas concretas."
+    },
+    {
+      "id": "idea-0297",
+      "title": "Interdependencia territorial y costes de ruptura",
+      "statement": "Villarejo sostiene que el desarrollo de un territorio y el conjunto estatal al que pertenece han sido interdependientes, y que una ruptura produciría costes para ambos. La hipótesis debe examinarse con indicadores y escenarios definidos.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:41:16–04:42:38",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar flujos comerciales, fiscales, laborales, institucionales y escenarios alternativos; distinguir resultados económicos de preferencias políticas.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:41:16–04:42:38",
+          "segmentRange": [
+            6465,
+            6495
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Argumento sobre contribución económica e interdependencia territorial."
+        }
+      ],
+      "editorial": "No se presenta una estimación cuantitativa ni una conclusión verificada sobre escenarios de separación."
+    },
+    {
+      "id": "idea-0298",
+      "title": "Capacidad estratégica frente a valoración moral del dirigente",
+      "statement": "El entrevistado distingue su admiración declarada por la habilidad estratégica de un político de las críticas que formula a sus criterios y comportamiento. La idea separa eficacia para obtener poder, competencia de gestión y valoración ética.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:32:21–04:33:52",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar objetivos, decisiones, resultados y criterios éticos por separado; evitar diagnósticos psicológicos.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:32:21–04:33:52",
+          "segmentRange": [
+            6265,
+            6300
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Combina una valoración de audacia y capacidad política con críticas personales."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:42:24–04:43:48",
+          "segmentRange": [
+            6490,
+            6520
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue lo que interpreta como estrategia a medio plazo y respuestas tácticas."
+        }
+      ],
+      "editorial": "No se adoptan las calificaciones personales ni se atribuye superioridad política objetiva."
+    },
+    {
+      "id": "idea-0299",
+      "title": "Estado como institución colectiva frente a apropiación de su representación",
+      "statement": "El entrevistado distingue el Estado como conjunto de ciudadanía e instituciones de las personas que ejercen poder en su nombre. Cuestiona que un cargo pueda equiparar sus intereses propios al interés estatal.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:45:04–04:46:06",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar competencias, interés público, procedimientos, controles y justificaciones de decisiones.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:45:04–04:46:06",
+          "segmentRange": [
+            6550,
+            6575
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Define el Estado como realidad colectiva y distingue a sus servidores de la institución."
+        },
+        {
+          "sourceId": "F06",
+          "anchor": "04:46:29–04:47:23",
+          "segmentRange": [
+            6585,
+            6608
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera la prioridad que atribuye a la protección institucional."
+        }
+      ],
+      "editorial": "Es una formulación normativa; no acredita la existencia de un gobierno oculto ni las acusaciones concretas del entrevistado."
+    },
+    {
+      "id": "idea-0300",
+      "title": "Representación económica exterior frente a conflicto de interés",
+      "statement": "Villarejo valora la capacidad de representantes institucionales para facilitar relaciones comerciales, pero distingue los beneficios atribuidos a la economía general de posibles beneficios de personas próximas. La idea exige evaluar finalidad pública y beneficio privado por separado.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:47:14–04:48:33",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar actuaciones, mandatos, contratos, remuneraciones, beneficiarios y criterios de transparencia.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:47:14–04:48:33",
+          "segmentRange": [
+            6605,
+            6635
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión sobre apertura de relaciones comerciales, intereses generales y posibles ventajas de particulares."
+        }
+      ],
+      "editorial": "No se verifican contratos o beneficios atribuidos ni se valida la comparación jurídica entre países."
+    },
+    {
+      "id": "idea-0301",
+      "title": "Consentimiento propio frente a derechos de terceros en registros",
+      "statement": "El entrevistado sostiene que parte de su actividad fue registrada con su consentimiento y que ello habría incluido comunicaciones de terceros. La objeción distingue consentimiento individual, finalidad, autorización y derechos de las demás personas afectadas.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:53:19–04:55:15",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar autorizaciones, sujetos afectados, finalidad, límites de tratamiento, conservación y garantías; separar autoría del registro de su legalidad.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:53:19–04:55:15",
+          "segmentRange": [
+            6748,
+            6795
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato sobre registros que afirma haber autorizado y su alcance sobre otras comunicaciones."
+        }
+      ],
+      "editorial": "No se acredita la existencia, alcance o consentimiento válido de registros particulares; no se ofrecen técnicas de vigilancia."
+    },
+    {
+      "id": "idea-0302",
+      "title": "Volumen de registros frente a capacidad de revisión",
+      "statement": "Villarejo reconoce que no pudo escuchar ni revisar todos los registros que dice haber tenido. La idea distingue acopio de información, cobertura efectiva de revisión y capacidad de interpretar y recuperar evidencia pertinente.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:55:27–04:56:37",
+        "exactQuote": false
+      },
+      "inquiry": "Medir volumen, corpus disponible, cobertura de revisión, calidad de transcripción, búsqueda y criterios de selección.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:27–04:56:37",
+          "segmentRange": [
+            6800,
+            6825
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reconoce límites de tiempo y revisión de una gran cantidad de registros, y de su recuerdo de conversaciones."
+        }
+      ],
+      "editorial": "No se validan los volúmenes alegados; conservar registros no equivale a haber examinado su contenido."
+    },
+    {
+      "id": "idea-0303",
+      "title": "Posibilidad de manipulación digital frente a autenticidad comprobada",
+      "statement": "El entrevistado invoca la posibilidad de modificar registros mediante herramientas digitales como motivo para cuestionar materiales que no recuerda. La objeción distingue posibilidad técnica general de evidencia positiva de una alteración concreta.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:55:53–04:56:54",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar originales, metadatos, integridad, procedencia, versiones y peritajes independientes.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:55:53–04:56:54",
+          "segmentRange": [
+            6810,
+            6830
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca la posibilidad general de manipulación digital y expresa dudas sobre registros concretos."
+        }
+      ],
+      "editorial": "La existencia de herramientas de edición no demuestra una falsificación. No se reproducen métodos de manipulación."
+    },
+    {
+      "id": "idea-0304",
+      "title": "Escalada de compromiso y costes de rectificar",
+      "statement": "Al cierre, el entrevistado utiliza una metáfora de confrontación para declarar que mantendrá su posición hasta el final. El concepto distingue perseverancia ante dificultades de la necesidad de revisar una posición cuando cambia la evidencia.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F06",
+        "title": "The Wild Project #253 — Entrevista al comisario Villarejo",
+        "author": "José Manuel Villarejo",
+        "location": "04:59:10–05:00:29",
+        "exactQuote": false
+      },
+      "inquiry": "Definir condiciones de revisión, costes hundidos, incentivos reputacionales y evidencia que justificaría rectificar.",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:59:10–05:00:29",
+          "segmentRange": [
+            6885,
+            6910
+          ],
+          "speaker": "José Manuel Villarejo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Metáfora del entrevistado sobre mantenerse firme y no ceder, sin reproducir acciones peligrosas."
+        }
+      ],
+      "editorial": "Persistencia y convicción no son pruebas de verdad. No se adopta el modelo de confrontación como recomendación."
     }
   ],
   "edges": [
@@ -21769,6 +23915,623 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La posibilidad retrospectiva de prevenir un incidente no demuestra que una decisión distinta lo hubiera evitado.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0628",
+      "from": "idea-0277",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "La calidad de información requiere considerar incentivos y controles de los colaboradores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0629",
+      "from": "idea-0277",
+      "to": "idea-0240",
+      "kind": "matiza",
+      "note": "La colaboración declarada no exime de responsabilidad individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0630",
+      "from": "idea-0278",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "Anunciar materiales no sustituye su examen verificable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0631",
+      "from": "idea-0278",
+      "to": "idea-0152",
+      "kind": "precisa",
+      "note": "La fiabilidad se evalúa por afirmación y documento, no por promesas de respaldo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0632",
+      "from": "idea-0278",
+      "to": "idea-0254",
+      "kind": "relaciona",
+      "note": "La posibilidad de comprobar una afirmación exige acceso a observaciones que puedan refutarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0633",
+      "from": "idea-0279",
+      "to": "idea-0135",
+      "kind": "relaciona",
+      "note": "Una intervención de descrédito puede producir respuestas de oposición cuya existencia debe medirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0634",
+      "from": "idea-0279",
+      "to": "idea-0258",
+      "kind": "relaciona",
+      "note": "La intención declarada y el resultado posterior de una actuación son variables distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0635",
+      "from": "idea-0280",
+      "to": "idea-0039",
+      "kind": "precisa",
+      "note": "La afectación de privacidad requiere delimitar alcance y finalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0636",
+      "from": "idea-0280",
+      "to": "idea-0052",
+      "kind": "relaciona",
+      "note": "La capacidad técnica no elimina la necesidad de justificar medidas restrictivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0637",
+      "from": "idea-0280",
+      "to": "idea-0267",
+      "kind": "relaciona",
+      "note": "La autonomía personal es relevante en la evaluación de intervenciones institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0638",
+      "from": "idea-0281",
+      "to": "idea-0238",
+      "kind": "precisa",
+      "note": "En una externalización deben distinguirse las funciones de quien encarga, paga, ejecuta y se beneficia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0639",
+      "from": "idea-0281",
+      "to": "idea-0061",
+      "kind": "relaciona",
+      "note": "La trazabilidad requiere identificar los flujos y sus partes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0640",
+      "from": "idea-0281",
+      "to": "idea-0269",
+      "kind": "relaciona",
+      "note": "El alcance del encargo y lo conocido por cada colaborador son dimensiones complementarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0641",
+      "from": "idea-0282",
+      "to": "idea-0030",
+      "kind": "precisa",
+      "note": "Los costes de actividad privada no resuelven por sí solos compatibilidad y legalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0642",
+      "from": "idea-0282",
+      "to": "idea-0274",
+      "kind": "relaciona",
+      "note": "La remuneración debe contrastarse con la actividad efectiva y sus condiciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0643",
+      "from": "idea-0283",
+      "to": "idea-0039",
+      "kind": "relaciona",
+      "note": "Limitar la finalidad de una investigación ayuda a evaluar qué material resulta pertinente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0644",
+      "from": "idea-0283",
+      "to": "idea-0241",
+      "kind": "relaciona",
+      "note": "El inventario permite analizar alcance de lo incautado frente al objeto autorizado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0645",
+      "from": "idea-0283",
+      "to": "idea-0209",
+      "kind": "requiere_prueba",
+      "note": "La valoración jurídica del alcance exige consultar resoluciones motivadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0646",
+      "from": "idea-0284",
+      "to": "idea-0123",
+      "kind": "matiza",
+      "note": "Pluralidad de relatos no significa independencia de sus fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0647",
+      "from": "idea-0284",
+      "to": "idea-0154",
+      "kind": "relaciona",
+      "note": "Una labor informativa requiere contraste más allá de ofrecer opiniones o versiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0648",
+      "from": "idea-0285",
+      "to": "idea-0058",
+      "kind": "relaciona",
+      "note": "La existencia de perspectivas independientes puede facilitar detectar errores compartidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0649",
+      "from": "idea-0285",
+      "to": "idea-0043",
+      "kind": "precisa",
+      "note": "La complementariedad del análisis se evalúa por su aportación y procedencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0650",
+      "from": "idea-0285",
+      "to": "idea-0123",
+      "kind": "matiza",
+      "note": "Diferencias de conclusiones no demuestran independencia de fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0651",
+      "from": "idea-0286",
+      "to": "idea-0204",
+      "kind": "precisa",
+      "note": "Cada resultado procesal tiene un alcance propio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0652",
+      "from": "idea-0286",
+      "to": "idea-0205",
+      "kind": "relaciona",
+      "note": "Una conclusión debe mantenerse vinculada a la imputación y causa correspondientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0653",
+      "from": "idea-0286",
+      "to": "idea-0127",
+      "kind": "matiza",
+      "note": "La valoración general de una conducta no se agota en una sola categoría jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0654",
+      "from": "idea-0287",
+      "to": "idea-0047",
+      "kind": "precisa",
+      "note": "La evaluación cautelar exige examinar riesgos y necesidades individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0655",
+      "from": "idea-0287",
+      "to": "idea-0204",
+      "kind": "relaciona",
+      "note": "La situación cautelar es distinta del pronunciamiento de culpabilidad y de su firmeza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0656",
+      "from": "idea-0288",
+      "to": "idea-0156",
+      "kind": "relaciona",
+      "note": "Los efectos de experiencias adversas dependen también del apoyo disponible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0657",
+      "from": "idea-0288",
+      "to": "idea-0231",
+      "kind": "relaciona",
+      "note": "El afrontamiento subjetivo y el apoyo social son mecanismos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0658",
+      "from": "idea-0289",
+      "to": "idea-0275",
+      "kind": "relaciona",
+      "note": "La notoriedad puede afectar la percepción del riesgo sin acreditar seguridad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0659",
+      "from": "idea-0289",
+      "to": "idea-0144",
+      "kind": "matiza",
+      "note": "La visibilidad pública no sustituye medidas legítimas de protección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0660",
+      "from": "idea-0290",
+      "to": "idea-0013",
+      "kind": "precisa",
+      "note": "La responsabilidad de una persona no se transmite automáticamente a sus allegados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0661",
+      "from": "idea-0290",
+      "to": "idea-0014",
+      "kind": "relaciona",
+      "note": "Los costes de procedimientos pueden afectar también a personas ajenas a sus hechos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0662",
+      "from": "idea-0291",
+      "to": "idea-0236",
+      "kind": "relaciona",
+      "note": "La naturaleza y competencias de quien investiga condicionan las reglas aplicables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0663",
+      "from": "idea-0291",
+      "to": "idea-0016",
+      "kind": "precisa",
+      "note": "Evaluar una prueba exige conocer origen, obtención y garantías.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0664",
+      "from": "idea-0291",
+      "to": "idea-0209",
+      "kind": "requiere_prueba",
+      "note": "La calificación de la obtención requiere legislación y resoluciones concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0665",
+      "from": "idea-0292",
+      "to": "idea-0122",
+      "kind": "precisa",
+      "note": "Anotar un recuerdo o una reflexión no garantiza exactitud factual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0666",
+      "from": "idea-0292",
+      "to": "idea-0130",
+      "kind": "relaciona",
+      "note": "Conservar registros permite contrastarlos, sin convertirlos automáticamente en evidencia independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0667",
+      "from": "idea-0292",
+      "to": "idea-0278",
+      "kind": "matiza",
+      "note": "Afirmar que un diario contiene pruebas exige comprobar qué material respalda cada afirmación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0668",
+      "from": "idea-0293",
+      "to": "idea-0186",
+      "kind": "precisa",
+      "note": "La efectividad de un derecho requiere información y mecanismos de ejercicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0669",
+      "from": "idea-0293",
+      "to": "idea-0009",
+      "kind": "relaciona",
+      "note": "Conocer decisiones y materiales relevantes facilita su contradicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0670",
+      "from": "idea-0294",
+      "to": "idea-0056",
+      "kind": "relaciona",
+      "note": "Los cambios de posición dentro de una organización pueden modificar incentivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0671",
+      "from": "idea-0294",
+      "to": "idea-0138",
+      "kind": "relaciona",
+      "note": "El atractivo del poder puede plantear tensiones con objetivos previamente declarados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0672",
+      "from": "idea-0295",
+      "to": "idea-0002",
+      "kind": "ejemplifica",
+      "note": "Una premisa controvertida incorporada a una pregunta es una modalidad de encuadre.",
+      "strength": "conceptual",
+      "evidence": [
+        {
+          "sourceId": "F06",
+          "anchor": "04:34:55–04:36:03",
+          "segmentRange": [
+            6325,
+            6350
+          ],
+          "speaker": "José Manuel Villarejo y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión expresa sobre preguntas capciosas y ejemplos retóricos de premisas controvertidas."
+        }
+      ]
+    },
+    {
+      "id": "r-0673",
+      "from": "idea-0295",
+      "to": "idea-0210",
+      "kind": "relaciona",
+      "note": "Una calificación incriminatoria puede incorporarse al marco sin estar acreditada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0674",
+      "from": "idea-0295",
+      "to": "idea-0007",
+      "kind": "matiza",
+      "note": "Formular una pregunta no elimina la carga de demostrar sus premisas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0675",
+      "from": "idea-0296",
+      "to": "idea-0255",
+      "kind": "matiza",
+      "note": "Discrepar de un proyecto colectivo no implica descalificar a quienes lo apoyan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0676",
+      "from": "idea-0296",
+      "to": "idea-0149",
+      "kind": "relaciona",
+      "note": "Reconocer una cualidad o integridad atribuida no exige acuerdo ideológico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0677",
+      "from": "idea-0297",
+      "to": "idea-0113",
+      "kind": "precisa",
+      "note": "La interdependencia también puede examinarse entre territorios de un Estado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0678",
+      "from": "idea-0297",
+      "to": "idea-0192",
+      "kind": "relaciona",
+      "note": "Cambios de integración territorial pueden producir efectos económicos que requieren medición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0679",
+      "from": "idea-0298",
+      "to": "idea-0084",
+      "kind": "precisa",
+      "note": "Capacidad para obtener poder, desempeño y valoración moral no son equivalentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0680",
+      "from": "idea-0298",
+      "to": "idea-0070",
+      "kind": "relaciona",
+      "note": "La valoración estratégica no sustituye el contraste de actuaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0681",
+      "from": "idea-0299",
+      "to": "idea-0086",
+      "kind": "precisa",
+      "note": "Servir al Estado implica distinguir institución e intereses de sus titulares.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0682",
+      "from": "idea-0299",
+      "to": "idea-0033",
+      "kind": "cuestiona",
+      "note": "La apropiación de la misión pública por intereses particulares contradice su finalidad colectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0683",
+      "from": "idea-0299",
+      "to": "idea-0143",
+      "kind": "relaciona",
+      "note": "Una posición formal no equivale a la totalidad de la autoridad estatal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0684",
+      "from": "idea-0300",
+      "to": "idea-0268",
+      "kind": "precisa",
+      "note": "La apertura de contactos debe distinguirse de prestación y beneficio efectivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0685",
+      "from": "idea-0300",
+      "to": "idea-0030",
+      "kind": "relaciona",
+      "note": "La representación económica puede suscitar conflictos de interés si existen beneficios privados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0686",
+      "from": "idea-0301",
+      "to": "idea-0280",
+      "kind": "precisa",
+      "note": "La protección de privacidad incluye los derechos de terceros afectados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0687",
+      "from": "idea-0301",
+      "to": "idea-0057",
+      "kind": "relaciona",
+      "note": "Consentir un registro para una finalidad no autoriza automáticamente su reutilización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0688",
+      "from": "idea-0302",
+      "to": "idea-0276",
+      "kind": "precisa",
+      "note": "Disponer de un corpus no significa haberlo revisado ni interpretado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0689",
+      "from": "idea-0302",
+      "to": "idea-0265",
+      "kind": "relaciona",
+      "note": "La cobertura real de revisión delimita las conclusiones posibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0690",
+      "from": "idea-0303",
+      "to": "idea-0247",
+      "kind": "precisa",
+      "note": "Autenticidad de soporte, posibilidad de modificación y contexto son preguntas probatorias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0691",
+      "from": "idea-0303",
+      "to": "idea-0254",
+      "kind": "matiza",
+      "note": "La mera posibilidad de manipulación no permite invalidar cualquier evidencia sin criterio de contraste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0692",
+      "from": "idea-0304",
+      "to": "idea-0079",
+      "kind": "matiza",
+      "note": "La perseverancia no elimina la necesidad de revisión a la luz de nueva evidencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0693",
+      "from": "idea-0304",
+      "to": "idea-0015",
+      "kind": "cuestiona",
+      "note": "La firmeza de una convicción no constituye una demostración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0694",
+      "from": "idea-0304",
+      "to": "idea-0072",
+      "kind": "relaciona",
+      "note": "El compromiso personal debe distinguirse del criterio de verdad.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -22120,10 +24883,43 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-09",
           "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash íntegro y lotes anteriores verificados. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten datos íntimos, detalles operativos violentos y acusaciones personales como hechos.",
           "findings": "Interpretación contextual, tasas base y muestras, reconstrucción narrativa, conservación de información, incentivos de remuneración, retroalimentación reputacional y capacidad analítica. Las alegaciones relativas a violencia histórica no se adoptan ni se reproducen detalles operativos. 6 ideas nuevas con primera referencia en este tramo."
+        },
+        {
+          "start": 4800,
+          "end": 5350,
+          "sha256": "51e1af2d066094b9d69f8c83fbb2180e751f43731d3a46d38a790f7ce66cc423",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash íntegro y lotes anteriores verificados. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten datos íntimos, detalles operativos violentos y acusaciones personales como hechos.",
+          "findings": "Afirmaciones sobre respaldo documental, valoración de colaboradores informativos, efectos reputacionales, límites de atribución causal, privacidad y papeles en encargos profesionales. 5 ideas nuevas con primera referencia en este tramo."
+        },
+        {
+          "start": 5350,
+          "end": 5900,
+          "sha256": "8b63a77c24bb2df133fa96abc3a20633363ea9543b17b11280c433501719a43f",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash íntegro y lotes anteriores verificados. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten datos íntimos, detalles operativos violentos y acusaciones personales como hechos.",
+          "findings": "Costes y facturación, alcance de investigaciones, pluralidad de versiones, independencia analítica, situaciones procesales, condiciones de reclusión y apoyo social. 7 ideas nuevas con primera referencia en este tramo."
+        },
+        {
+          "start": 5900,
+          "end": 6450,
+          "sha256": "8a02949729ef049b755376ddeff4e2db3e6a53c6cdb500e42cc82d5a82d55f58",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash íntegro y lotes anteriores verificados. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten datos íntimos, detalles operativos violentos y acusaciones personales como hechos.",
+          "findings": "Responsabilidad profesional, riesgo percibido, efectos en terceros, competencias de investigación, diarios privados, recurso efectivo, cooptación política y preguntas capciosas. 8 ideas nuevas con primera referencia en este tramo."
+        },
+        {
+          "start": 6450,
+          "end": 6975,
+          "sha256": "4bfdb351578750b456ee12d9e7823178f4a87c17ed0cfab6e6ca2e39b1c8b7ef",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash íntegro y lotes anteriores verificados. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten datos íntimos, detalles operativos violentos y acusaciones personales como hechos.",
+          "findings": "Desacuerdo y respeto político, interdependencia territorial, estrategia frente a valoración ética, Estado e interés colectivo, representación económica, consentimiento, cobertura de registros, autenticidad digital y revisión de convicciones. Cierre del episodio. 8 ideas nuevas con primera referencia en este tramo."
         }
       ],
-      "editorialTextComplete": false,
-      "reviewNote": "Cobertura parcial: 4800/6975 segmentos; siguiente índice 4800. Se ha revisado el texto consecutivamente hasta 03:30:00. Comparte entrevistado con F01 y F02; reiteración no es corroboración independiente. No se acredita veracidad de testimonios o atribuciones; no se incorporan datos privados, estereotipos ni detalles operativos violentos. Falta el tramo final y todo contraste factual y audiovisual."
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura conceptual textual completa: 6975/6975 segmentos, hasta 05:03:25. Comparte entrevistado con F01 y F02; la reiteración no constituye corroboración independiente. No se acredita la veracidad de testimonios o atribuciones, ni el contenido de documentos no examinados. Se omiten datos privados, estereotipos y detalles operativos violentos. El cierre mide cobertura de la transcripción, no exhaustividad absoluta de posibles interpretaciones ni contraste factual o audiovisual.",
+      "completedAt": "2026-12-09"
     }
   }
 };
