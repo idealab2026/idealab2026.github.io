@@ -5326,6 +5326,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye parte de daños a factores posteriores; no se valida la explicación ni se reproducen detalles operativos."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:17:50–01:20:05",
+          "segmentRange": [
+            2040,
+            2100
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea una interpretación basada en fallos concatenados frente a una hipótesis conspirativa, pendiente de documentación."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -7670,6 +7683,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta el trato selectivo de figuras conocidas como parte de una estrategia de imagen."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:39:05–00:41:49",
+          "segmentRange": [
+            1040,
+            1100
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute producción cultural e imagen del régimen sin asumir sus valoraciones estéticas."
         }
       ],
       "editorial": "La caracterización personal no se valida; no se deduce intención engañosa del estilo discursivo."
@@ -8807,6 +8833,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Contrasta titularidad formal del escaño y restricciones políticas de la reelección."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:53:33–00:55:48",
+          "segmentRange": [
+            1400,
+            1460
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue una decisión diplomática formal del nivel de ejecución."
         }
       ],
       "editorial": "No se adoptan las interpretaciones del entrevistado sobre presupuesto, elecciones o cumplimiento de resoluciones."
@@ -10561,6 +10600,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona el efecto de leyes sobre memoria; requiere texto normativo, aplicación y casos concretos."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:22:09–00:24:32",
+          "segmentRange": [
+            600,
+            660
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe deterioro de contrapesos y persecución de oposición tras nombramiento político."
         }
       ],
       "editorial": "Las analogías históricas y las acusaciones contemporáneas no acreditan por sí solas erosión democrática."
@@ -10620,6 +10672,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute la legitimidad que atribuye a determinados actores frente a la alternancia."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:22:09–00:24:32",
+          "segmentRange": [
+            600,
+            660
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue acceso a una jefatura de gobierno y concentración posterior de poder."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:32:55–00:34:40",
+          "segmentRange": [
+            880,
+            920
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona la identificación entre nombramiento, mayoría electoral y legitimidad democrática."
         }
       ],
       "editorial": "Se registra la distinción conceptual sin validar equiparaciones entre regímenes o dirigentes."
@@ -14603,6 +14681,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye relevancia a moral y percepción de expectativas; la medición requiere evidencia adicional."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:03:08–00:07:30",
+          "segmentRange": [
+            80,
+            200
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata sensaciones subjetivas de una recreación; no son equivalentes a la experiencia histórica."
         }
       ],
       "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
@@ -21333,6 +21424,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona inferencias que, según su relato, se apoyaban en un dato técnico discutido."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:28:07–01:30:23",
+          "segmentRange": [
+            2320,
+            2380
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Contrapone experiencias de colectivos movilizados; no son estimaciones representativas."
         }
       ],
       "editorial": "El conocimiento tangencial no acredita ni descarta las irregularidades mencionadas."
@@ -23738,6 +23842,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye consecuencias al mantenimiento de decisiones pese a cambios de contexto; falta contraste causal."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:10:23–00:12:44",
+          "segmentRange": [
+            280,
+            340
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta escalada de demandas internacionales y cambios de compromisos; no se adopta una explicación psicológica."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:49:40–00:51:59",
+          "segmentRange": [
+            1300,
+            1360
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta resultados internacionales no previstos; no se atribuyen pensamientos a perpetradores."
         }
       ],
       "editorial": "Persistencia y convicción no son pruebas de verdad. No se adopta el modelo de confrontación como recomendación."
@@ -23830,6 +23960,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Descripción atribuida de prácticas irregulares incorporadas a decisiones rutinarias."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:29:48–00:32:57",
+          "segmentRange": [
+            800,
+            880
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe un proceso de radicalización y pérdida acumulada de garantías, desde la perspectiva preventiva."
         }
       ],
       "editorial": "No se valida la anécdota ni se describen procedimientos para aprovechar controles deficientes."
@@ -28539,6 +28682,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca memorias de prisioneros como fuentes de la novela; no se han consultado las obras originales."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:24:29–00:26:52",
+          "segmentRange": [
+            660,
+            720
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona fiabilidad de reconstrucciones autobiográficas de un texto doctrinal; falta cotejo documental."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -29356,6 +29512,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:28:07–01:30:23",
+          "segmentRange": [
+            2320,
+            2380
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue comodidades materiales de exposición al sufrimiento y restricciones."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -29798,6 +29967,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:20:50–01:22:17",
+          "segmentRange": [
+            2120,
+            2160
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea dependencia de materias primas y restricciones internacionales de suministro."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -29831,6 +30013,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:11:50–01:14:06",
+          "segmentRange": [
+            1880,
+            1940
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute divergencia entre intervención y relación posterior con poblaciones afectadas; no se adoptan contrafactuales ni tácticas."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -29897,6 +30092,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:20:50–01:22:17",
+          "segmentRange": [
+            2120,
+            2160
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona abastecimiento energético y restricciones externas; se excluyen detalles operativos y cifras."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -30219,6 +30427,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:17:03–01:17:53",
+          "segmentRange": [
+            2020,
+            2040
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona percepción de amenaza y disposición a participar."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30357,6 +30578,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye importancia a recursos económicos e industriales en la evaluación histórica del conflicto."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:24:23–01:27:23",
+          "segmentRange": [
+            2220,
+            2300
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Destaca potencial industrial y su evolución, sin validar magnitudes concretas."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30442,6 +30676,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta cambios ministeriales en función de la evolución internacional."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:47:22–00:49:43",
+          "segmentRange": [
+            1240,
+            1300
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute acuerdo entre gobiernos de orientaciones ideológicas enfrentadas."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30534,6 +30781,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute valoración de indicadores económicos en periodos autoritarios; no se certifican cifras ni se equipara prosperidad y legitimidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:34:37–00:39:08",
+          "segmentRange": [
+            920,
+            1040
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona indicadores de empleo y programas sociales con percepciones de prosperidad; la comparación histórica exige datos y consideración de derechos."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30652,6 +30912,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe una alegación de expresión pública bajo presión, sin validar el episodio."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:29:48–00:34:40",
+          "segmentRange": [
+            800,
+            920
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute ausencia de resistencia visible y restricciones a la oposición; no se infiere consentimiento."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -30961,6 +31234,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:17:20–00:18:42",
+          "segmentRange": [
+            460,
+            500
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona antagonismo y atención pública, sin reproducir tácticas de movilización violenta."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -31139,6 +31425,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute divergencia entre compromisos formales y conducta internacional efectiva."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:47:22–00:49:43",
+          "segmentRange": [
+            1240,
+            1300
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue declaraciones públicas de compromisos cuya existencia requiere cotejo documental."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:55:47–00:58:14",
+          "segmentRange": [
+            1460,
+            1520
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona grado de coordinación efectiva dentro de una alianza; requiere evidencia histórica."
         }
       ],
       "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -31693,6 +32005,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute calificaciones de violencia y responsabilidad; no se adoptan sus conclusiones jurídicas."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:18:39–00:21:31",
+          "segmentRange": [
+            500,
+            580
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe una tentativa golpista y consecuencias judiciales; sin detalles operativos ni justificación de violencia."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:08:46–01:11:06",
+          "segmentRange": [
+            1800,
+            1860
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe finalidades expansionistas y de exclusión; la explicación no constituye legitimación."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31759,6 +32097,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:08:08–00:10:26",
+          "segmentRange": [
+            220,
+            280
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vincula condiciones de posguerra y tensiones políticas; la causalidad concreta no está acreditada."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31858,6 +32209,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:15:07–00:17:22",
+          "segmentRange": [
+            400,
+            460
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe cambios de dirección y escala de una organización extremista; se omiten procedimientos de captación."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31891,6 +32255,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:42:33–00:44:59",
+          "segmentRange": [
+            1120,
+            1180
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe una ruptura entre dirigentes y aliados previos; se omiten detalles operativos de violencia."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31924,6 +32301,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:05:04–01:08:48",
+          "segmentRange": [
+            1700,
+            1800
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone escenarios contrafactuales sobre el desarrollo de la guerra; se conservan únicamente los límites de inferencia, no sus recomendaciones militares."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -31990,6 +32380,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:58:12–01:01:24",
+          "segmentRange": [
+            1520,
+            1600
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye cambios de capacidad a renovación de estructuras, sin reproducir procedimientos de combate."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:25:00–01:28:09",
+          "segmentRange": [
+            2240,
+            2320
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe conversión de recursos y limitaciones de absorción; no se reproducen datos logísticos militares específicos."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32089,6 +32505,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:44:05–00:47:24",
+          "segmentRange": [
+            1160,
+            1240
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alude a la escalada de persecución antisemita; no se reproduce violencia gráfica ni se validan cifras."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32122,6 +32551,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:27:34–00:29:06",
+          "segmentRange": [
+            740,
+            780
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alude a discurso antisemita y expansionista; no se reproduce ni legitima su contenido."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:13:22–01:14:06",
+          "segmentRange": [
+            1920,
+            1940
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alude a una ideología de deshumanización y consecuencias de persecución; se excluyen expresiones degradantes."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32227,6 +32682,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye posiciones políticas generales a una población; se excluye la generalización no demostrada."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:03:37–01:05:06",
+          "segmentRange": [
+            1660,
+            1700
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Generaliza comportamientos durante una ocupación; se mantiene la distinción entre autoridades y preferencias individuales."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32260,6 +32728,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o la distinción que motiva la formulación; la lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:22:16–01:25:02",
+          "segmentRange": [
+            2160,
+            2240
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute divergencia de intereses y costes asociados a la ampliación de un conflicto."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32728,6 +33209,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula una interpretación de puntos de inflexión de la Segunda Guerra Mundial; no se valida su atribución exclusiva."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:14:05–01:17:06",
+          "segmentRange": [
+            1940,
+            2020
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone una explicación retrospectiva del resultado de un conflicto; no se valida la interpretación ni se detallan movimientos militares."
         }
       ],
       "editorial": "Formulación editorial basada en F11. La perspectiva histórica y normativa del entrevistado permanece atribuida; no constituye corroboración independiente ni una conclusión histórica o jurídica."
@@ -32860,6 +33354,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:01:39–00:07:30",
+          "segmentRange": [
+            40,
+            200
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute vivencia de una recreación conmemorativa y su relación con el conocimiento histórico."
         }
       ],
       "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -32959,6 +33466,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "00:45:43–00:47:24",
+          "segmentRange": [
+            1200,
+            1240
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe obstáculos económicos y jurídicos a la emigración de víctimas de persecución."
         }
       ],
       "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -33124,6 +33644,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        },
+        {
+          "sourceId": "F13",
+          "anchor": "01:30:20–01:31:11",
+          "segmentRange": [
+            2380,
+            2400
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona la prominencia pública de un episodio histórico frente a su importancia relativa; el argumento continúa en el tramo siguiente."
         }
       ],
       "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
@@ -33754,6 +34287,864 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "Formulación editorial basada en F12. Las valoraciones filosóficas, religiosas e historiográficas del entrevistado permanecen atribuidas. No constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0558",
+      "title": "Recreación histórica experiencial frente a equivalencia con la experiencia original",
+      "statement": "El entrevistado relata su participación en una recreación conmemorativa. La experiencia sensorial de una recreación puede aportar intuiciones sobre condiciones físicas, pero no reproduce el contexto, los peligros, la incertidumbre ni la experiencia individual de quienes vivieron el acontecimiento histórico.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:01:39–00:07:30",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir condiciones reproducidas y ausentes, procedencia de los materiales, finalidad educativa y testimonios históricos; no confundir vivencia contemporánea y evidencia primaria.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:01:39–00:07:30",
+          "segmentRange": [
+            40,
+            200
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0559",
+      "title": "Derrota militar formal frente a percepción social de la derrota",
+      "statement": "Hernández distingue el desenlace formal de la Primera Guerra Mundial de la percepción de derrota que atribuye a sectores de la población alemana. La discrepancia entre resultados y percepción puede condicionar interpretaciones posteriores; no se presupone una reacción uniforme de la población.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:08:08–00:10:26",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar documentos de armisticio, prensa, testimonios, condiciones sociales y diversidad de percepciones, evitando inferir aceptación o rechazo colectivo de una sola anécdota.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:08:08–00:10:26",
+          "segmentRange": [
+            220,
+            280
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0560",
+      "title": "Condiciones de paz punitivas frente a estabilidad política posterior",
+      "statement": "El entrevistado vincula reparaciones, pérdidas territoriales y percepción de humillación con tensiones políticas posteriores al conflicto. Esta hipótesis no convierte el tratado de paz en causa única de la dictadura nazi ni justifica su agresión o persecución.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:08:49–00:10:26",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar condiciones del tratado, evolución económica, políticas nacionales, decisiones de actores, movilización política y explicaciones alternativas de la radicalización.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:08:49–00:10:26",
+          "segmentRange": [
+            240,
+            280
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0561",
+      "title": "Concesiones anteriores frente a credibilidad de compromisos internacionales posteriores",
+      "statement": "La entrevista presenta la evolución de acuerdos y concesiones previas a la guerra como un problema de confianza en las promesas de limitar demandas futuras. La existencia de un compromiso declarado no acredita su cumplimiento ni permite atribuir una intención uniforme a todas las partes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:10:23–00:12:44",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar textos de acuerdos, actuaciones posteriores, garantías, interpretaciones contemporáneas y mecanismos de cumplimiento; distinguir negociación de responsabilidad por agresión.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:10:23–00:12:44",
+          "segmentRange": [
+            280,
+            340
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0562",
+      "title": "Escala aparente de una organización frente a número efectivo de integrantes",
+      "statement": "El entrevistado refiere un supuesto recurso simbólico empleado al comienzo de una organización política para aparentar mayor implantación. Los identificadores administrativos y la numeración de registros no constituyen por sí mismos una medida válida de afiliación.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:16:38–00:17:22",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar censos y procedimientos de registro, identificar altas, bajas, duplicados y criterios de numeración; contrastar número efectivo y apariencia pública sin reproducir procedimientos de engaño.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:16:38–00:17:22",
+          "segmentRange": [
+            440,
+            460
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0563",
+      "title": "Notoriedad obtenida en un proceso judicial frente a finalidad sancionadora del procedimiento",
+      "statement": "Hernández sostiene que un juicio contribuyó a difundir públicamente la figura de un dirigente extremista. El procedimiento judicial puede generar atención mediática como efecto no pretendido; la notoriedad no demuestra aceptación social ni invalida la función de la justicia.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:20:44–00:22:12",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar actas, cobertura contemporánea, alcance geográfico, resoluciones y cambios de notoriedad; no confundir publicidad con legitimidad.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:20:44–00:22:12",
+          "segmentRange": [
+            560,
+            600
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0564",
+      "title": "Nombramiento por cauces institucionales frente a mandato electoral mayoritario",
+      "statement": "El entrevistado cuestiona la afirmación simplificadora de que Hitler obtuvo poderes dictatoriales mediante una mayoría electoral. Se distingue nombramiento institucional, respaldo electoral, condiciones de deliberación y posterior concentración de poder bajo represión. La lectura no verifica cifras ni cronologías jurídicas concretas.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:32:55–00:34:40",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar resultados electorales, decisiones de nombramiento, composición parlamentaria, normas, coerción y garantías de oposición; distinguir legalidad formal y legitimidad democrática.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:32:55–00:34:40",
+          "segmentRange": [
+            880,
+            920
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0565",
+      "title": "Expectativa de contener a un dirigente mediante una coalición frente a capacidad efectiva de supervisarlo",
+      "statement": "La entrevista describe expectativas de determinadas élites de limitar el poder de un nuevo jefe de gobierno mediante la composición del gabinete. La presencia de contrapesos formales no garantiza su eficacia si se deterioran la independencia institucional y las garantías de oposición.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:22:09–00:24:32",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar competencias, composición gubernamental, autonomía de instituciones, decisiones y capacidad de control; no reproducir procedimientos de captura política.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:22:09–00:24:32",
+          "segmentRange": [
+            600,
+            660
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0566",
+      "title": "Autobiografía política autojustificativa frente a documentación biográfica independiente",
+      "statement": "Hernández describe un texto autobiográfico y doctrinal nazi como fuente interesada que contiene, según su análisis, reconstrucciones de la vida del autor. Un relato de autor sobre sí mismo requiere cotejo con evidencia contemporánea y no acredita la verdad de sus afirmaciones ni de su ideología antisemita.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:24:29–00:26:52",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar ediciones, correspondencia, testimonios y documentos contemporáneos; distinguir afirmaciones biográficas, propaganda y reconstrucciones posteriores.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:24:29–00:26:52",
+          "segmentRange": [
+            660,
+            720
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0567",
+      "title": "Difusión institucional de una obra doctrinal frente a recepción y adhesión de sus lectores",
+      "statement": "La entrevista distingue circulación de una publicación doctrinal, acceso a ella y lectura efectiva, señalando el papel de la promoción institucional. La presencia de un texto en numerosos hogares no permite inferir comprensión, adhesión ideológica o libertad de elección.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:26:50–00:28:22",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar tiradas, ventas, distribución institucional, condiciones de adquisición y evidencia de recepción; separar circulación, lectura y convicción.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:26:50–00:28:22",
+          "segmentRange": [
+            720,
+            760
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0568",
+      "title": "Acumulación de exclusiones sectoriales y transformación de la condición jurídica de una minoría",
+      "statement": "Hernández caracteriza la persecución antisemita nazi como un proceso de radicalización progresiva, con sucesivas restricciones de derechos y creciente sometimiento de la sociedad civil. Se conserva el mecanismo desde la perspectiva de identificación y prevención de abusos, sin detallar procedimientos replicables ni presentar la falta de resistencia visible como aprobación.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:29:48–00:32:57",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir cronología normativa, derechos afectados, instituciones responsables, consecuencias sobre las víctimas, oposición y límites de protección; identificar señales de alerta y garantías preventivas.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:29:48–00:32:57",
+          "segmentRange": [
+            800,
+            880
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0569",
+      "title": "Mejora de indicadores económicos frente a protección efectiva de derechos políticos",
+      "statement": "El entrevistado destaca obras públicas y beneficios sociales promovidos por la dictadura nazi y los relaciona con aceptación de parte de la población. La evaluación de empleo e infraestructura no permite inferir legitimidad política, ausencia de coerción ni bienestar universal; deben considerarse la represión y la exclusión de personas perseguidas.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:34:37–00:39:08",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar series económicas, financiación, condiciones laborales, cobertura, derechos y consecuencias de persecución y guerra; distinguir propaganda y resultados observados.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:34:37–00:39:08",
+          "segmentRange": [
+            920,
+            1040
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0570",
+      "title": "Prestación social anunciada frente a acceso efectivo y distribución entre beneficiarios",
+      "statement": "Hernández describe iniciativas recreativas para trabajadores y advierte que su presentación pública podría exceder su cobertura efectiva. Una prestación anunciada, su disponibilidad nominal y su distribución real deben evaluarse separadamente.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:37:39–00:39:08",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar normas, presupuesto, criterios de elegibilidad, personas atendidas, exclusiones y resultados; no confundir publicidad con acceso universal.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:37:39–00:39:08",
+          "segmentRange": [
+            1000,
+            1040
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0571",
+      "title": "Transferencia de soluciones técnicas entre países frente a atribución de mérito político global",
+      "statement": "La entrevista menciona infraestructura vial y atribuye influencia de determinados estándares en desarrollos posteriores de otros países. La transferencia técnica debe verificarse con documentación de proyectos y antecedentes; reconocer una solución técnica no implica una valoración favorable del régimen que la utilizó.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:34:37–00:37:41",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fechas, estándares, diseños, fuentes de inspiración, decisiones de financiación y antecedentes previos; evitar deducir mérito global de ejemplos aislados.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:34:37–00:37:41",
+          "segmentRange": [
+            920,
+            1000
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0572",
+      "title": "Calidad formal de una producción cultural frente a función propagandística y contexto ético",
+      "statement": "La entrevista diferencia innovación cinematográfica y contexto político de determinadas obras propagandísticas del nazismo. Las características técnicas o estéticas de una obra no acreditan la verdad de su mensaje ni neutralizan su función de legitimación de un régimen persecutorio.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:39:05–00:41:49",
+        "exactQuote": false
+      },
+      "inquiry": "Analizar forma, encargo, financiación, contenido, contexto de difusión y recepción; distinguir evaluación estética y responsabilidad histórica.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:39:05–00:41:49",
+          "segmentRange": [
+            1040,
+            1100
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0573",
+      "title": "Apoyo previo a la llegada al poder frente a permanencia de garantías para los aliados",
+      "statement": "El entrevistado describe la ruptura violenta entre dirigentes del régimen nazi y organizaciones que habían contribuido a su ascenso. La contribución anterior de un aliado no garantiza su protección posterior cuando el poder carece de controles; no se reproducen detalles operativos de la violencia ni se legitima su ejercicio.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:41:46–00:44:59",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar relaciones institucionales, ruptura de acuerdos, garantías, represión y consecuencias sobre las víctimas; distinguir explicación de legitimación.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:41:46–00:44:59",
+          "segmentRange": [
+            1100,
+            1180
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0574",
+      "title": "Libertad formal de emigración frente a recursos y opciones reales de salida",
+      "statement": "Hernández menciona restricciones patrimoniales y persecución que condicionaron las posibilidades de huida de personas judías de Alemania. La posibilidad jurídica de abandonar un país no equivale a una posibilidad real cuando existen restricciones económicas, amenazas y obstáculos de entrada a otros Estados.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:45:43–00:47:24",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar legislación, confiscaciones, documentos de salida y entrada, destinos accesibles y experiencias de víctimas; distinguir permisos formales de protección efectiva.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:45:43–00:47:24",
+          "segmentRange": [
+            1200,
+            1240
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0575",
+      "title": "Acuerdo de no agresión declarado frente a compromisos reservados y obligaciones verificables",
+      "statement": "El entrevistado distingue el texto público de un acuerdo internacional de la existencia que atribuye a compromisos reservados. La interpretación de una alianza requiere cotejar documentos completos, cláusulas y prácticas, sin inferir un contenido secreto a partir de conjeturas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:47:22–00:49:43",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar textos públicos y documentos desclasificados, establecer autenticidad, cronología, partes y obligaciones; distinguir compromiso declarado y acreditado.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:47:22–00:49:43",
+          "segmentRange": [
+            1240,
+            1300
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0576",
+      "title": "Declaración formal de hostilidades frente a grado efectivo de implicación de los Estados",
+      "statement": "La entrevista distingue la entrada formal de Estados en guerra de la intensidad inicial de su participación. La condición jurídica y diplomática de beligerancia no determina por sí sola el volumen de actuaciones o compromisos efectivamente ejecutados.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:53:33–00:55:48",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar declaraciones oficiales, decisiones gubernamentales, registros históricos y periodización; no deducir cumplimiento pleno de una declaración.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:53:33–00:55:48",
+          "segmentRange": [
+            1400,
+            1460
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0577",
+      "title": "Costes de reconstruir una organización frente a rigidez de estructuras heredadas",
+      "statement": "Hernández propone una comparación entre organizaciones reconstruidas tras una derrota y otras que conservaron estructuras anteriores. La renovación institucional puede abrir posibilidades de aprendizaje, pero no garantiza superioridad ni justifica la guerra; se omiten las explicaciones tácticas específicas.",
+      "kind": "mecanismo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "00:57:22–00:59:48",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar recursos, renovación organizativa, aprendizaje, continuidad de conocimientos, costes y resultados de adaptación; considerar hipótesis alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "00:57:22–00:59:48",
+          "segmentRange": [
+            1500,
+            1560
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0578",
+      "title": "Capacidad aparente de un Estado frente a consecuencias de subestimar su resiliencia",
+      "statement": "El entrevistado interpreta evaluaciones previas de la capacidad de resistencia de un Estado y su evolución durante el conflicto. La capacidad observable en un momento no agota recursos, adaptación, cambios institucionales ni apoyos posteriores; se distingue evaluación histórica de recomendación militar.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:11:05–01:17:06",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar datos contemporáneos, supuestos, indicadores de resiliencia, fuentes independientes y factores de evolución, sin utilizar retrospectivamente el resultado como única prueba.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:11:05–01:17:06",
+          "segmentRange": [
+            1860,
+            2020
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0579",
+      "title": "Distancia percibida de un conflicto exterior frente a disposición social a asumir sus costes",
+      "statement": "Hernández vincula la reticencia inicial que atribuye a la población estadounidense a participar en una guerra lejana con los costes humanos esperados. La disposición a intervenir puede variar con la percepción de amenaza, los compromisos políticos y el reparto de costes; no se acredita una opinión uniforme.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:17:03–01:17:53",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar encuestas y prensa contemporáneas, decisiones parlamentarias, experiencias sociales y cambios de preferencias con el tiempo.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:17:03–01:17:53",
+          "segmentRange": [
+            2020,
+            2040
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0580",
+      "title": "Acumulación de errores organizativos frente a atribución de intencionalidad conspirativa",
+      "statement": "El entrevistado rechaza una interpretación conspirativa de un acontecimiento bélico y propone examinar una secuencia de fallos organizativos. La ocurrencia simultánea de errores no demuestra una coordinación deliberada; ambas hipótesis exigen pruebas que las discriminen. Se omiten tiempos, vulnerabilidades y otros detalles operativos.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:17:50–01:20:05",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar investigaciones oficiales, documentos de decisión, cronología no operativa, evidencia de conocimiento e intención, y explicaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:17:50–01:20:05",
+          "segmentRange": [
+            2040,
+            2100
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0581",
+      "title": "Capacidad militar existente frente a potencial industrial y demográfico movilizable",
+      "statement": "La entrevista distingue las capacidades iniciales de un Estado de su potencial industrial y demográfico susceptible de movilización posterior. No se reproducen cantidades de equipos o recursos militares específicos ni se valida la evaluación comparativa ofrecida.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:24:23–01:25:47",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar indicadores económicos y demográficos, capacidades institucionales, evolución de producción y limitaciones de conversión de recursos, con fuentes históricas independientes.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:24:23–01:25:47",
+          "segmentRange": [
+            2220,
+            2260
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0582",
+      "title": "Aumento de producción frente a capacidad de absorción de la cadena logística",
+      "statement": "Hernández describe un desajuste histórico entre producción y capacidad receptora de infraestructura. Un incremento en un eslabón no garantiza mayor rendimiento del sistema completo si existen limitaciones en otros; no se publican rutas, cantidades ni detalles operativos militares.",
+      "kind": "mecanismo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:26:33–01:28:09",
+        "exactQuote": false
+      },
+      "inquiry": "Medir capacidad de cada eslabón, inventarios, tiempos de espera y coordinación, distinguiendo producción nominal y servicio final efectivamente entregado.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:26:33–01:28:09",
+          "segmentRange": [
+            2280,
+            2320
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0583",
+      "title": "Condiciones materiales medias frente a heterogeneidad de experiencias de una población movilizada",
+      "statement": "La entrevista contrapone experiencias de personas destinadas a funciones diferentes durante la guerra y menciona bienestar material y sufrimiento psicológico. La experiencia de una función no representa a todas las personas movilizadas; los promedios no reflejan necesariamente exposiciones y consecuencias desiguales.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:28:07–01:30:23",
+        "exactQuote": false
+      },
+      "inquiry": "Definir colectivos y funciones, comparar condiciones de vida, exposición a daño y consecuencias físicas y psicológicas con documentación representativa; evitar generalizar anécdotas.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:28:07–01:30:23",
+          "segmentRange": [
+            2320,
+            2380
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje que motiva la formulación; la referencia acredita que se trata el tema, no la veracidad de las afirmaciones."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
     }
   ],
   "edges": [
@@ -46158,6 +47549,645 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La circulación de obras y formatos puede modificar percepciones culturales e históricas, sin probar una estrategia uniforme.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1331",
+      "from": "idea-0558",
+      "to": "idea-0459",
+      "kind": "precisa",
+      "note": "Una reconstrucción de acontecimientos puede ser informativa sin equivaler al acontecimiento original.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1332",
+      "from": "idea-0558",
+      "to": "idea-0530",
+      "kind": "relaciona",
+      "note": "La impresión de autenticidad no sustituye la trazabilidad documental.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1333",
+      "from": "idea-0559",
+      "to": "idea-0469",
+      "kind": "relaciona",
+      "note": "Las percepciones sociales no pueden deducirse automáticamente de resultados formales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1334",
+      "from": "idea-0559",
+      "to": "idea-0520",
+      "kind": "relaciona",
+      "note": "La interpretación pública de una derrota puede cambiar al consolidarse narraciones posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1335",
+      "from": "idea-0560",
+      "to": "idea-0499",
+      "kind": "relaciona",
+      "note": "Los factores de inestabilidad previa deben separarse de las decisiones que desencadenan una ruptura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1336",
+      "from": "idea-0560",
+      "to": "idea-0497",
+      "kind": "matiza",
+      "note": "Explicar condiciones que favorecieron una agresión no equivale a justificarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1337",
+      "from": "idea-0561",
+      "to": "idea-0481",
+      "kind": "precisa",
+      "note": "Un compromiso formal requiere examinar su cumplimiento efectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1338",
+      "from": "idea-0561",
+      "to": "idea-0412",
+      "kind": "relaciona",
+      "note": "La credibilidad de garantías depende de instituciones e incentivos verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1339",
+      "from": "idea-0562",
+      "to": "idea-0516",
+      "kind": "precisa",
+      "note": "La magnitud de un colectivo requiere distinguir registros, altas y personas efectivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1340",
+      "from": "idea-0562",
+      "to": "idea-0502",
+      "kind": "relaciona",
+      "note": "Tamaño aparente, afiliación y control de dirección son dimensiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1341",
+      "from": "idea-0563",
+      "to": "idea-0379",
+      "kind": "relaciona",
+      "note": "La intensidad de la atención mediática no equivale a la importancia jurídica de un asunto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1342",
+      "from": "idea-0563",
+      "to": "idea-0518",
+      "kind": "precisa",
+      "note": "La exposición pública depende también de la circulación de información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1343",
+      "from": "idea-0564",
+      "to": "idea-0107",
+      "kind": "precisa",
+      "note": "La legitimidad democrática de origen no se agota en un nombramiento ni autoriza cualquier ejercicio posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1344",
+      "from": "idea-0564",
+      "to": "idea-0106",
+      "kind": "relaciona",
+      "note": "El deterioro de garantías puede producirse mediante cambios institucionales formalizados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1345",
+      "from": "idea-0565",
+      "to": "idea-0501",
+      "kind": "precisa",
+      "note": "El apoyo de aliados y la capacidad de limitar sus decisiones son cuestiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1346",
+      "from": "idea-0565",
+      "to": "idea-0503",
+      "kind": "relaciona",
+      "note": "La dependencia de un actor puede coexistir con riesgos para la supervisión institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1347",
+      "from": "idea-0566",
+      "to": "idea-0416",
+      "kind": "precisa",
+      "note": "La reconstrucción autobiográfica requiere cotejo con registros contemporáneos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1348",
+      "from": "idea-0566",
+      "to": "idea-0547",
+      "kind": "relaciona",
+      "note": "La valoración de una persona exige analizar hechos y conductas, no su autorrepresentación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1349",
+      "from": "idea-0567",
+      "to": "idea-0552",
+      "kind": "relaciona",
+      "note": "Un indicador formal de pertenencia o exposición no mide por sí solo una convicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1350",
+      "from": "idea-0567",
+      "to": "idea-0469",
+      "kind": "precisa",
+      "note": "Las manifestaciones públicas bajo presión no son mediciones directas de consentimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1351",
+      "from": "idea-0568",
+      "to": "idea-0306",
+      "kind": "precisa",
+      "note": "La normalización gradual del abuso puede examinarse mediante el deterioro acumulado de garantías concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1352",
+      "from": "idea-0568",
+      "to": "idea-0510",
+      "kind": "relaciona",
+      "note": "La exclusión jurídica y el discurso deshumanizador son dimensiones relacionadas de una persecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1353",
+      "from": "idea-0569",
+      "to": "idea-0467",
+      "kind": "precisa",
+      "note": "El desempeño económico agregado no sustituye el análisis de libertades, derechos y distribución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1354",
+      "from": "idea-0569",
+      "to": "idea-0107",
+      "kind": "matiza",
+      "note": "Una mejora material no legitima la concentración de poder ni la represión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1355",
+      "from": "idea-0570",
+      "to": "idea-0467",
+      "kind": "precisa",
+      "note": "Los beneficios de una política requieren medir distribución y cobertura efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1356",
+      "from": "idea-0570",
+      "to": "idea-0082",
+      "kind": "relaciona",
+      "note": "La existencia de un programa no demuestra su ejecución efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1357",
+      "from": "idea-0571",
+      "to": "idea-0527",
+      "kind": "precisa",
+      "note": "La competencia o aportación en un ámbito no determina una valoración integral de las decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1358",
+      "from": "idea-0571",
+      "to": "idea-0391",
+      "kind": "relaciona",
+      "note": "La valoración histórica requiere separar resultados concretos y responsabilidades del gobernante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1359",
+      "from": "idea-0572",
+      "to": "idea-0530",
+      "kind": "precisa",
+      "note": "La eficacia narrativa no es equivalente a validez factual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1360",
+      "from": "idea-0572",
+      "to": "idea-0520",
+      "kind": "relaciona",
+      "note": "Una producción cultural debe examinarse junto con su contexto propagandístico e historiográfico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1361",
+      "from": "idea-0573",
+      "to": "idea-0503",
+      "kind": "relaciona",
+      "note": "La dependencia de aliados puede transformarse cuando cambia el equilibrio de poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1362",
+      "from": "idea-0573",
+      "to": "idea-0497",
+      "kind": "precisa",
+      "note": "Explicar la ruptura de una alianza no justifica la violencia empleada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1363",
+      "from": "idea-0574",
+      "to": "idea-0533",
+      "kind": "precisa",
+      "note": "Las decisiones de desplazamiento dependen de permisos, recursos y alternativas reales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1364",
+      "from": "idea-0574",
+      "to": "idea-0438",
+      "kind": "relaciona",
+      "note": "La autonomía efectiva no se reduce a la existencia formal de una opción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1365",
+      "from": "idea-0575",
+      "to": "idea-0481",
+      "kind": "precisa",
+      "note": "El alcance de un compromiso formal depende de las cláusulas y obligaciones verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1366",
+      "from": "idea-0575",
+      "to": "idea-0423",
+      "kind": "relaciona",
+      "note": "La autenticidad de documentos y el alcance de sus implicaciones deben examinarse separadamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1367",
+      "from": "idea-0576",
+      "to": "idea-0082",
+      "kind": "precisa",
+      "note": "La decisión formal y su ejecución efectiva son dimensiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1368",
+      "from": "idea-0576",
+      "to": "idea-0481",
+      "kind": "relaciona",
+      "note": "Los compromisos internacionales requieren analizar actuaciones y resultados reales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1369",
+      "from": "idea-0577",
+      "to": "idea-0450",
+      "kind": "matiza",
+      "note": "La continuidad institucional puede preservar capacidades y también generar restricciones de adaptación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1370",
+      "from": "idea-0577",
+      "to": "idea-0506",
+      "kind": "relaciona",
+      "note": "El uso efectivo de recursos depende de la organización y su capacidad de adaptación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1371",
+      "from": "idea-0578",
+      "to": "idea-0464",
+      "kind": "precisa",
+      "note": "Una evaluación de capacidad debe incorporar sostenibilidad y restricciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1372",
+      "from": "idea-0578",
+      "to": "idea-0526",
+      "kind": "relaciona",
+      "note": "El desenlace retrospectivo no sustituye el análisis de las condiciones previas y sus cambios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1373",
+      "from": "idea-0579",
+      "to": "idea-0461",
+      "kind": "precisa",
+      "note": "La percepción del riesgo y de los costes puede influir en la participación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1374",
+      "from": "idea-0579",
+      "to": "idea-0512",
+      "kind": "relaciona",
+      "note": "La posición gubernamental no equivale a las preferencias de toda la población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1375",
+      "from": "idea-0580",
+      "to": "idea-0049",
+      "kind": "precisa",
+      "note": "La investigación de incidentes requiere distinguir mecanismos causales y evidencia de intención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1376",
+      "from": "idea-0580",
+      "to": "idea-0439",
+      "kind": "relaciona",
+      "note": "Una explicación no debe convertir cualquier resultado en confirmación de una conspiración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1377",
+      "from": "idea-0581",
+      "to": "idea-0464",
+      "kind": "precisa",
+      "note": "Los pronósticos requieren distinguir recursos disponibles y sostenibilidad material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1378",
+      "from": "idea-0581",
+      "to": "idea-0506",
+      "kind": "relaciona",
+      "note": "El potencial agregado debe distinguirse de su transformación efectiva en capacidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1379",
+      "from": "idea-0582",
+      "to": "idea-0195",
+      "kind": "relaciona",
+      "note": "La capacidad de absorción puede limitar los efectos de un aumento de oferta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1380",
+      "from": "idea-0582",
+      "to": "idea-0506",
+      "kind": "precisa",
+      "note": "La disponibilidad de recursos no garantiza su conversión en resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1381",
+      "from": "idea-0583",
+      "to": "idea-0265",
+      "kind": "precisa",
+      "note": "La experiencia de un subconjunto no permite generalizar al conjunto de la población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1382",
+      "from": "idea-0583",
+      "to": "idea-0492",
+      "kind": "relaciona",
+      "note": "El daño humano comprende dimensiones directas e indirectas y requiere medición diferenciada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1383",
+      "from": "idea-0558",
+      "to": "idea-0583",
+      "kind": "relaciona",
+      "note": "La recreación no permite inferir todas las experiencias de quienes vivieron un conflicto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1384",
+      "from": "idea-0559",
+      "to": "idea-0560",
+      "kind": "relaciona",
+      "note": "La percepción de un desenlace y las condiciones posteriores pueden interactuar sin establecer una causa única.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1385",
+      "from": "idea-0560",
+      "to": "idea-0568",
+      "kind": "matiza",
+      "note": "Las tensiones políticas previas no justifican la persecución ni eliminan responsabilidades individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1386",
+      "from": "idea-0561",
+      "to": "idea-0575",
+      "kind": "relaciona",
+      "note": "La credibilidad internacional requiere comprobar obligaciones y prácticas, no solo declaraciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1387",
+      "from": "idea-0562",
+      "to": "idea-0567",
+      "kind": "relaciona",
+      "note": "Afiliación aparente y circulación de textos no equivalen a adhesión efectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1388",
+      "from": "idea-0563",
+      "to": "idea-0572",
+      "kind": "relaciona",
+      "note": "La notoriedad mediática y la producción cultural deben distinguirse de la legitimidad política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1389",
+      "from": "idea-0564",
+      "to": "idea-0565",
+      "kind": "relaciona",
+      "note": "Las condiciones del acceso al poder y la eficacia posterior de contrapesos requieren examen independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1390",
+      "from": "idea-0564",
+      "to": "idea-0568",
+      "kind": "relaciona",
+      "note": "La pérdida de garantías políticas puede coexistir con la pérdida progresiva de derechos de grupos perseguidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1391",
+      "from": "idea-0566",
+      "to": "idea-0567",
+      "kind": "relaciona",
+      "note": "La evaluación crítica de un texto y el análisis de su circulación son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1392",
+      "from": "idea-0568",
+      "to": "idea-0574",
+      "kind": "relaciona",
+      "note": "La exclusión jurídica puede reducir las alternativas reales de quienes sufren persecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1393",
+      "from": "idea-0569",
+      "to": "idea-0570",
+      "kind": "relaciona",
+      "note": "Una política de beneficios anunciados requiere verificar cobertura, distribución y exclusiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1394",
+      "from": "idea-0569",
+      "to": "idea-0571",
+      "kind": "relaciona",
+      "note": "Resultados técnicos particulares no resuelven la valoración política y ética de un régimen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1395",
+      "from": "idea-0573",
+      "to": "idea-0565",
+      "kind": "relaciona",
+      "note": "El apoyo político de una organización no garantiza su capacidad posterior de control o protección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1396",
+      "from": "idea-0575",
+      "to": "idea-0576",
+      "kind": "relaciona",
+      "note": "Los compromisos y declaraciones internacionales requieren examinar sus implicaciones efectivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1397",
+      "from": "idea-0577",
+      "to": "idea-0578",
+      "kind": "relaciona",
+      "note": "La adaptación organizativa puede alterar estimaciones iniciales de capacidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1398",
+      "from": "idea-0578",
+      "to": "idea-0581",
+      "kind": "relaciona",
+      "note": "La resiliencia estatal y el potencial movilizable son variables que pueden cambiar con el tiempo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1399",
+      "from": "idea-0579",
+      "to": "idea-0583",
+      "kind": "relaciona",
+      "note": "La percepción social de costes y su distribución efectiva son problemas de investigación distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1400",
+      "from": "idea-0580",
+      "to": "idea-0578",
+      "kind": "relaciona",
+      "note": "Las explicaciones retrospectivas deben distinguir supuestos iniciales y condiciones observadas posteriormente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1401",
+      "from": "idea-0581",
+      "to": "idea-0582",
+      "kind": "relaciona",
+      "note": "El potencial productivo no se traduce automáticamente en resultados si existen cuellos de botella.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -46966,6 +48996,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura textual completa: 2182/2182 segmentos hasta 01:36:03. Las interpretaciones históricas, filosóficas y religiosas de Juan Manuel de Prada permanecen atribuidas. Se diferencian su posición normativa, las tesis contrastables y los criterios editoriales. Las cartas, archivos, artículos, obras filosóficas y estudios historiográficos invocados no se han consultado directamente; no se certifican generalizaciones sobre poblaciones, relatos históricos ni intenciones personales. Pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F13."
+    },
+    "F13": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "3a7235f67fb267016beb38c8b8a5bf028ac57e7423323f37062174f7719fef48",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 7278,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "c879110353e3d55876507620566faee11c60ae198da3caa457704cd6d4f98c9a",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, estereotipos, propaganda extremista reproducible y acusaciones como hechos.",
+          "findings": "Recreación histórica y límites de equivalencia; derrota y percepción; condiciones de posguerra, compromisos diplomáticos, registros de afiliación y notoriedad judicial. Se omiten tácticas de radicalización y procedimientos de violencia."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "f86dc11d50ee809d5824b4dd72e1791b431ef1ae3e65c4a7594f4bf8dd5f2459",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, estereotipos, propaganda extremista reproducible y acusaciones como hechos.",
+          "findings": "Nombramiento y mandato democrático, contrapesos, autobiografía interesada, circulación doctrinal, persecución y radicalización progresiva desde perspectiva preventiva, indicadores económicos, cobertura social, transferencia técnica, producción cultural y ruptura de alianzas. No se legitiman persecución ni violencia."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "63028b20f34c845b246de24dda4ea0141a2289713095fd883ee2094d4d150d04",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, estereotipos, propaganda extremista reproducible y acusaciones como hechos.",
+          "findings": "Emigración bajo persecución, acuerdos internacionales, compromisos reservados, implicación efectiva, coordinación y adaptación organizativa, límites de los contrafactuales históricos. Se omiten detalles tácticos, de armas y atribuciones psicológicas no acreditadas."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "df12739f475d19a8f3dc9df8a29861d53bbf8ecfe2e5757ba2a6c18f49b7c352",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, estereotipos, propaganda extremista reproducible y acusaciones como hechos.",
+          "findings": "Expansión y exclusión, límites de evaluación de resiliencia, costes percibidos de intervención, errores frente a conspiración, restricciones de suministro, potencial industrial y absorción logística, heterogeneidad de experiencias. Sin cifras ni procedimientos operativos de violencia; el argumento final continúa en el siguiente lote."
+        }
+      ],
+      "editorialTextComplete": false,
+      "reviewNote": "Cobertura textual parcial: 2400/7278 segmentos hasta 01:31:11 (aproximadamente 32,98%). Reanudar desde el índice 2400, comprobando la identidad SHA-256 de la fuente y lotes anteriores. Las interpretaciones de Jesús Hernández y Jordi Wild permanecen atribuidas; no se validan cifras, juicios históricos, contrafactuales ni cronologías jurídicas sin documentos independientes. Quedan 4878 segmentos por leer, contraste factual y cotejo audiovisual. No se ha modificado la telaraña de entidades."
     }
   }
 };
