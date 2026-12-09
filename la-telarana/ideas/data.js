@@ -336,6 +336,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona usos amplios de una etiqueta ideológica y su significado."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:04:38–00:05:34",
+          "segmentRange": [
+            120,
+            140
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Presenta etiquetas acusatorias como mecanismos que pueden condicionar las respuestas y la percepción."
         }
       ],
       "editorial": "Pregunta de investigación, no resultado demostrado."
@@ -769,6 +782,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona la pertinencia de determinadas pruebas y la duración de una investigación en su relato."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:05:31–00:07:26",
+          "segmentRange": [
+            140,
+            180
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alega falta de tiempo de preparación de una declaración; pendiente de actas y resoluciones."
         }
       ],
       "editorial": "Tesis jurídica y queja de parte; no se ha verificado el incumplimiento concreto ni se equipara acceso a copia íntegra de cualquier archivo."
@@ -1480,6 +1506,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata circunstancias de privación cautelar y una decisión posterior; no se validan sus términos."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:49:29–01:51:03",
+          "segmentRange": [
+            2700,
+            2740
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata costes acumulados de procesos y necesidad de limitar asistencia por razones personales."
         }
       ],
       "editorial": "Las cifras y circunstancias concretas son declaraciones de parte, no hechos aquí verificados."
@@ -1917,6 +1956,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute diferencias en decisiones judiciales; no acredita trato selectivo."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:28:20–01:30:00",
+          "segmentRange": [
+            2160,
+            2200
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expone una percepción de aplicación desigual de reglas y consecuencias."
         }
       ],
       "editorial": "Es una acusación general de trato desigual y una metáfora, no la descripción literal de tres ordenamientos ni una discriminación demostrada."
@@ -2459,6 +2511,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reivindica corregir errores institucionales según su autodescripción."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:08:45–01:09:37",
+          "segmentRange": [
+            1680,
+            1700
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa tensión entre protección de una institución y corrección de irregularidades; no se adoptan las acusaciones."
         }
       ],
       "editorial": "Es una postura del entrevistado; las acusaciones que utiliza como contexto no se incorporan como hechos acreditados."
@@ -2629,6 +2694,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su valoración del uso de patriotismo como etiqueta política."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:14:29–00:15:33",
+          "segmentRange": [
+            350,
+            380
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute el empleo de etiquetas de patriotismo en el ámbito policial."
         }
       ],
       "editorial": "La intervención acredita esa interpretación y reivindicación, no que exista una campaña lingüística ni que sea exclusiva de una ideología."
@@ -2890,6 +2968,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Declara su disposición a investigar irregularidades con independencia de la orientación de su medio."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:12:30–00:13:10",
+          "segmentRange": [
+            300,
+            320
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Se presenta como defensor de reformas críticas dentro de las instituciones."
         }
       ],
       "editorial": "Es una justificación normativa y autobiográfica del entrevistado, no una certificación de sus actuaciones."
@@ -2988,6 +3079,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Debate sobre seguridad y garantías jurídicas en detención extraterritorial."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:10:57–00:12:32",
+          "segmentRange": [
+            260,
+            300
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute la distinción entre órganos de seguridad y usos particulares del control estatal."
         }
       ],
       "editorial": "La objeción es editorial y no se atribuye al entrevistado. No se avalan actuaciones violentas ni se incorporan acusaciones sobre servicios concretos como hechos."
@@ -3282,6 +3386,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue actividad privada y tareas atribuidas a personal financiado con recursos públicos."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:03:05–01:04:51",
+          "segmentRange": [
+            1540,
+            1580
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe coexistencia de actividad empresarial y condición de funcionario, sin confirmar el encaje legal."
         }
       ],
       "editorial": "La distinción es alegada; no acredita la inexistencia de conflictos de interés."
@@ -3328,6 +3445,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Critica la estructura institucional de inteligencia, sin corroborar su caracterización."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:02:15–01:03:08",
+          "segmentRange": [
+            1520,
+            1540
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende pluralidad de servicios de inteligencia frente al monopolio que atribuye a uno."
         }
       ],
       "editorial": "No se valida aquí la descripción comparativa ni que la pluralidad sea siempre superior."
@@ -3361,6 +3491,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre continuidad de dirigentes y traslado de dependencia administrativa."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:02:15–01:03:59",
+          "segmentRange": [
+            1520,
+            1560
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute adscripción administrativa y organización de funciones de inteligencia."
         }
       ],
       "editorial": "No se certifican las motivaciones personales que el entrevistado atribuye a los cambios."
@@ -3805,6 +3948,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de coexistencia de apoyo popular con acusaciones de corrupción."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:29:07–01:30:56",
+          "segmentRange": [
+            2180,
+            2220
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vincula falta percibida de rendición de cuentas y confianza ciudadana."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:55:03–01:55:48",
+          "segmentRange": [
+            2840,
+            2860
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Presenta impunidad percibida como explicación de pérdida de confianza."
         }
       ],
       "editorial": "La hipótesis sobre confianza no demuestra que los casos aludidos hayan sido impunes."
@@ -4571,6 +4740,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión sobre personas detenidas y alternativas de cierre o traslado."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:21:53–01:22:39",
+          "segmentRange": [
+            2000,
+            2020
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona duración y justificación de su prisión preventiva."
         }
       ],
       "editorial": "No se determina aquí la legalidad de la prisión ni se equiparan acusaciones diferentes."
@@ -4728,6 +4910,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona una explicación hipotética de un incidente; no se valida la causa alternativa."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:55:11–00:55:53",
+          "segmentRange": [
+            1340,
+            1360
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta conductas observadas como indicios de conocimiento previo, sin poder descartar explicaciones alternativas."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -4774,6 +4969,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reitera su relato sobre el cambio de instructor y el juez natural."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:30:54–01:33:33",
+          "segmentRange": [
+            2220,
+            2280
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alega un cambio de juez y cuestiona sus motivaciones; requiere decisiones procesales originales."
         }
       ],
       "editorial": "El argumento normativo no acredita la alteración alegada de la asignación."
@@ -4944,6 +5152,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumentación sobre la justificación de restricciones de derechos y su renovación."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:42:03–01:43:35",
+          "segmentRange": [
+            2500,
+            2540
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute intervención de comunicaciones y justificación probatoria; no se reproducen técnicas de elusión."
         }
       ],
       "editorial": "No se acredita que una autorización concreta careciera de fundamento."
@@ -5721,6 +5942,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute accesibilidad de documentación académica y posibilidad de consulta."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:52:39–00:54:21",
+          "segmentRange": [
+            1280,
+            1320
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alegaciones sobre conservación y disponibilidad de archivos históricos; no se acredita destrucción ni intención."
         }
       ],
       "editorial": "No se confirma que se destruyeran archivos concretos ni la motivación alegada."
@@ -6009,6 +6243,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula atribuciones históricas y políticas sobre un atentado; no se adoptan ni se reproducen detalles."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:32:39–00:33:31",
+          "segmentRange": [
+            780,
+            800
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye motivos económicos y estratégicos a actuaciones internacionales; no los demuestra."
         }
       ],
       "editorial": "Objeción editorial; no avala la atribución de responsabilidades del entrevistado."
@@ -6146,6 +6393,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula una expectativa sobre una causa judicial; se registra como predicción situada en la entrevista."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:28:36–00:30:26",
+          "segmentRange": [
+            680,
+            720
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una predicción temporal vaga sobre una transición; registrar la fecha y evaluar con criterios observables."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:33:30–00:35:52",
+          "segmentRange": [
+            800,
+            860
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula predicciones políticas personales cuya validación exigiría definir resultado y horizonte, sin aceptar acusaciones."
         }
       ],
       "editorial": "No se certifica aquí ningún acierto ni se trata el pronóstico como acontecimiento futuro seguro."
@@ -6473,6 +6746,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de intereses internacionales y supuesta colaboración institucional, no corroborados."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:20:53–00:21:50",
+          "segmentRange": [
+            500,
+            520
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a presiones exteriores decisiones nacionales, sin verificación independiente."
         }
       ],
       "editorial": "No se corroboran las operaciones ni los intereses concretos atribuidos."
@@ -7035,6 +7321,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye a intereses publicitarios efectos sobre valoraciones editoriales; no se acredita un intercambio."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:40:55–00:41:44",
+          "segmentRange": [
+            980,
+            1000
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vuelve a vincular publicidad institucional e independencia editorial."
         }
       ],
       "editorial": "No se acredita intercambio ilícito ni se deduce falta de independencia por recibir publicidad."
@@ -7499,6 +7798,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reconocimiento de un supuesto error anterior y reinterpretación posterior de los motivos."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:36:33–00:38:19",
+          "segmentRange": [
+            880,
+            920
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alega haber acertado en previsiones anteriores; requiere evaluación sistemática, también de errores."
         }
       ],
       "editorial": "Cambiar de interpretación no demuestra que el juicio revisado sea correcto."
@@ -7787,6 +8099,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Hipótesis sobre oportunidad política y calendario electoral, sin adoptar interpretaciones legales."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:05:31–00:07:26",
+          "segmentRange": [
+            140,
+            180
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a actuaciones procesales un efecto en el calendario electoral; falta contraste documental e inferencia causal."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:09:36–01:11:18",
+          "segmentRange": [
+            1700,
+            1740
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye un resultado electoral a intervenciones informativas; queda pendiente evaluar causalidad."
         }
       ],
       "editorial": "No se valida ninguna alegación sobre irregularidades electorales ni se afirma que pueda incumplirse legalmente el calendario."
@@ -8055,6 +8393,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Expresa la distinción entre Estado, interés público y servidores públicos."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:11:35–00:12:32",
+          "segmentRange": [
+            280,
+            300
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea la diferencia entre problemas de Estado y objetivos personales del titular del poder."
         }
       ],
       "editorial": "Es una posición normativa del entrevistado, no una constatación de deslealtades concretas."
@@ -8455,6 +8806,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Utiliza una analogía entre encuentros de partes en procedimientos distintos para cuestionar criterios de imparcialidad."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:50:57–00:51:48",
+          "segmentRange": [
+            1240,
+            1260
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Construye una analogía entre episodios históricos y políticos; analogía no demuestra equivalencia."
         }
       ],
       "editorial": "Objeción editorial; no se reproducen imputaciones ni datos personales de las comparaciones."
@@ -8920,6 +9284,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Plantea hipótesis sobre incentivos e intereses asociados a mercados ilícitos, sin validar imputaciones."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:26:45–00:28:38",
+          "segmentRange": [
+            640,
+            680
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona rentas ilícitas con incentivos económicos, sin confirmar los hechos específicos."
         }
       ],
       "editorial": "No se acreditan precios, cantidades, casos ni una participación institucional concreta."
@@ -8966,6 +9343,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su preferencia por regulación frente a prohibición y menciona riesgos de adulteración."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:21:48–00:22:47",
+          "segmentRange": [
+            520,
+            540
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vuelve a sostener una relación entre prohibición, márgenes y rentas ilícitas."
         }
       ],
       "editorial": "Es una postura del entrevistado, no una recomendación ni una conclusión empírica sobre qué regulación funciona mejor."
@@ -9438,6 +9828,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta el uso de memoria histórica en debates contemporáneos."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:45:25–00:46:06",
+          "segmentRange": [
+            1100,
+            1120
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discuten la construcción de una imagen pública de la jefatura del Estado, sin dar por probada la interpretación alternativa."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -10166,6 +10569,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión retrospectiva de interpretaciones y recuerdos, sin evaluar credibilidad individual."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:55:51–00:57:36",
+          "segmentRange": [
+            1360,
+            1400
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe recuperación retrospectiva de recuerdos para sus memorias."
         }
       ],
       "editorial": "Objeción editorial: la confianza en el recuerdo no demuestra que sea exacto ni permite una conclusión neurocientífica."
@@ -10303,6 +10719,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Presenta un libro propio y la recepción que atribuye a personas aludidas; no constituye corroboración independiente."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:18:05–00:19:10",
+          "segmentRange": [
+            440,
+            460
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "La reiteración por un interlocutor no acredita independencia ni suficiencia de la información original."
         }
       ],
       "editorial": "Objeción editorial: no se presume mala fe por promocionar una obra. F01 y F02 comparten al entrevistado."
@@ -10806,6 +11235,45 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Las declaraciones atribuidas a antiguos detenidos son testimonios, no observación directa del periodista."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:16:13–00:19:10",
+          "segmentRange": [
+            400,
+            460
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca información recibida de terceros y reuniones supuestamente documentadas; no se han consultado actas ni corroboraciones."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:23:32–00:24:21",
+          "segmentRange": [
+            560,
+            580
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata información que atribuye a otro interlocutor; requiere fuentes independientes."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:35:00–00:36:34",
+          "segmentRange": [
+            840,
+            880
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Menciona comunicación y documentación atribuida a terceros; no se ha consultado el documento."
         }
       ],
       "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
@@ -11723,6 +12191,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "El periodista declara haber experimentado restricciones de publicación."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:57:24–01:58:15",
+          "segmentRange": [
+            2900,
+            2926
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alega restricciones de acceso a un programa y discute posibles motivos, no comprobados."
         }
       ],
       "editorial": "No se demuestra que existiera una prohibición coordinada ni se valida el contenido de las publicaciones."
@@ -12443,6 +12924,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce falta de constancia directa de algunas informaciones difundidas sobre una persona."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:44:01–00:45:27",
+          "segmentRange": [
+            1060,
+            1100
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistador dice investigar por separado afirmaciones del libro para formar su propia opinión."
         }
       ],
       "editorial": "Los porcentajes hipotéticos del diálogo no son estimaciones demostradas de la fiabilidad de ninguna fuente."
@@ -12757,6 +13251,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Propone una hipótesis sobre efectos de experiencias adversas; no hay verificación causal."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:39:55–01:41:25",
+          "segmentRange": [
+            2440,
+            2480
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta una experiencia adversa como cambio personal favorable."
         }
       ],
       "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
@@ -13479,6 +13986,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata divergencia entre facciones por una decisión de contratación."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:28:36–00:29:27",
+          "segmentRange": [
+            680,
+            700
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Especula sobre pérdida de cohesión del círculo dirigente."
         }
       ],
       "editorial": "Las etiquetas de facción simplifican la realidad; no equivalen sin más a partidos contemporáneos."
@@ -13918,6 +14438,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Ejemplo editorial de jurisdicción específica; no permite inferir impunidad."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:22:43–00:23:34",
+          "segmentRange": [
+            540,
+            560
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Menciona la condición diplomática como elemento de un procedimiento de extradición; requiere resoluciones y normativa."
         }
       ],
       "editorial": "No se confirma el efecto jurídico concreto descrito ni se considera equivalente a la figura contemporánea del aforamiento."
@@ -14010,6 +14543,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Reflexión sobre el valor informativo del conocimiento previo de un antiguo secretario."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:23:32–00:25:58",
+          "segmentRange": [
+            560,
+            620
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe el valor informativo y los incentivos de un antiguo responsable que se distancia de una estructura de poder."
         }
       ],
       "editorial": "Se recoge el mecanismo general sin incorporar propuestas operativas, atribuciones militares no corroboradas ni detalles de ataques."
@@ -14312,6 +14858,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe costes personales y jurídicos de denunciar desde dentro de una organización."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:55:03–01:56:38",
+          "segmentRange": [
+            2840,
+            2880
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Sostiene que la ausencia de consecuencias y el coste de denunciar pueden desalentar denuncias futuras."
         }
       ],
       "editorial": "No se universaliza la analogía entre épocas ni se incorporan detalles violentos."
@@ -14981,6 +15540,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Ejemplo relatado de falta de control sobre partidas reservadas."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:07:08–01:08:49",
+          "segmentRange": [
+            1640,
+            1680
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alega diferencias en flujos de fondos sensibles; faltan registros y corroboración."
         }
       ],
       "editorial": "No se adoptan los usos específicos atribuidos sin documentación; la existencia de una partida reservada no implica corrupción."
@@ -16474,6 +17046,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue factura, pago y justificación de un gasto."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:08:01–01:08:49",
+          "segmentRange": [
+            1660,
+            1680
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue recibo o justificante de acreditación de la entrega efectiva."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:19:24–01:20:19",
+          "segmentRange": [
+            1940,
+            1960
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca facturación y actividad empresarial para defender la sustancia económica de las sociedades."
         }
       ],
       "editorial": "No se afirma que se haya producido un pago ilícito ni que falte una prestación por ausencia de un documento en una recopilación."
@@ -16874,6 +17472,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende derechos de representación de policías y cuestiona determinadas relaciones disciplinarias."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:54:18–00:55:15",
+          "segmentRange": [
+            1320,
+            1340
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alude a reivindicaciones sindicales y respuesta institucional; no se verifica el relato."
         }
       ],
       "editorial": "El relato no certifica los cargos, hitos ni resultados concretos que atribuye a su participación."
@@ -17104,6 +17715,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe el sentido del humor como recurso personal ante situaciones de temor."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:44:45–01:47:59",
+          "segmentRange": [
+            2570,
+            2660
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Los interlocutores describen el humor como estrategia de afrontamiento personal."
         }
       ],
       "editorial": "El relato no demuestra eficacia universal ni sustituye atención psicológica o medidas de seguridad."
@@ -17189,6 +17813,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su motivación profesional y la vocación de defensa del periodismo."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:56:40–00:57:36",
+          "segmentRange": [
+            1380,
+            1400
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe su motivación personal por investigar y conocer."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:47:14–01:49:31",
+          "segmentRange": [
+            2640,
+            2700
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona lectura, actividades y rutinas con motivación interna."
         }
       ],
       "editorial": "Una motivación declarada no permite inferir altruismo ni licitud de actuaciones."
@@ -17334,6 +17984,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Diferencia entre disciplina militar, organización policial y representación laboral."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:04:48–01:06:30",
+          "segmentRange": [
+            1580,
+            1620
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa rechazo al modelo de disciplina y uniformidad que describe."
         }
       ],
       "editorial": "No se certifican las interpretaciones jurídicas del entrevistado ni se traslada el régimen histórico al presente."
@@ -17380,6 +18043,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute las capacidades y funciones atribuidas a un intermediario privado."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:59:10–01:00:53",
+          "segmentRange": [
+            1440,
+            1480
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Explica su transición profesional al sector privado y la continuidad que atribuye a determinados encargos."
         }
       ],
       "editorial": "No se acredita el éxito, legalidad o naturaleza de todas las actividades descritas."
@@ -17866,6 +18542,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Explica cómo un fragmento de correspondencia puede adquirir sentido distinto con el mensaje anterior."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:18:39–01:19:27",
+          "segmentRange": [
+            1920,
+            1940
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue autenticidad afirmada de correos e interpretación jurídica de su significado."
         }
       ],
       "editorial": "No se acredita que una prueba concreta haya sido falsificada o fabricada."
@@ -18438,6 +19127,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pregunta por cambios de responsables policiales tras alternancia política y los relaciona con neutralidad profesional."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:13:08–00:14:56",
+          "segmentRange": [
+            320,
+            360
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirma continuidad de funciones de seguridad entre gobiernos, sin verificación de los casos citados."
         }
       ],
       "editorial": "La coincidencia temporal con un cambio político no acredita partidismo indebido ni falta de mérito."
@@ -18589,6 +19291,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "La proximidad al entorno del decisor no establece por sí sola conocimiento ni participación."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:35:49–00:36:34",
+          "segmentRange": [
+            860,
+            880
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Asocia controversias de personas del entorno a un dirigente; no establece responsabilidad individual."
         }
       ],
       "editorial": "La distinción no acredita los relatos ni permite trasladar a una persona lo afirmado sobre su entorno."
@@ -18786,6 +19501,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato no verificado que plantea una tensión entre decisiones personales de salud y conveniencia institucional; se omiten datos íntimos, sujetos y detalles médicos."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:13:39–01:17:54",
+          "segmentRange": [
+            1800,
+            1900
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute límites del consentimiento y responsabilidad institucional ante una intervención médica alegada; se excluyen detalles privados no comprobados."
         }
       ],
       "editorial": "No se incorpora ni se valida la alegación médica o personal concreta; no se describen métodos de intervención."
@@ -18832,6 +19560,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue conocimiento técnico y acceso relacional."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:11:56–01:12:52",
+          "segmentRange": [
+            1760,
+            1780
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Diferencia acceso a contactos de realización de trabajos profesionales; no se certifican remuneraciones."
         }
       ],
       "editorial": "No se acredita la existencia o naturaleza de negocios ni se atribuye a personas concretas ningún beneficio irregular."
@@ -18911,6 +19652,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona la lectura literal de una declaración que afirma haber formulado irónicamente."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:24:56–01:27:27",
+          "segmentRange": [
+            2080,
+            2140
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Critica interpretaciones de su lenguaje en conversaciones y publicaciones; se omiten descripciones íntimas y métodos de obtención."
         }
       ],
       "editorial": "No se confirma que el pasaje original fuera irónico ni que la interpretación pública fuera incorrecta. Los subtítulos no se han cotejado con el audio."
@@ -18970,6 +19724,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Expone una experiencia personal para interpretar motivaciones electorales; no es una muestra representativa."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:35:07–01:35:56",
+          "segmentRange": [
+            2320,
+            2340
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Ofrece impresiones de composición de población penitenciaria; no son una muestra representativa."
         }
       ],
       "editorial": "Los porcentajes y la ausencia alegada de casos no están verificados. No se infiere impunidad profesional de esta anécdota."
@@ -19206,6 +19973,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión sobre difusión pública de imágenes procesales y transformación en contenido mediático."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:26:36–01:28:23",
+          "segmentRange": [
+            2120,
+            2160
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Sostiene que la repetición de su figura pública genera expansión de atribuciones."
         }
       ],
       "editorial": "La hipótesis no acredita una campaña coordinada ni implica que toda mención sea infundada."
@@ -19344,6 +20124,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce que al formular su hipótesis no disponía de los documentos originales."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:17:06–01:18:41",
+          "segmentRange": [
+            1880,
+            1920
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Remite a documentos y archivos que afirma respaldar sus alegaciones; no se han consultado."
         }
       ],
       "editorial": "No se valida el contenido ni la existencia de documentos no examinados, ni se incorpora la atribución de un atentado."
@@ -19574,6 +20367,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su objeción al carácter que atribuye a la investigación."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:46:43–00:48:28",
+          "segmentRange": [
+            1140,
+            1180
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistado critica una investigación que considera excesivamente amplia; no se ha comprobado el alcance judicial."
         }
       ],
       "editorial": "La calificación jurídica de la investigación es una posición de parte y no se da por acreditada."
@@ -19764,6 +20570,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute efectos de una revisión judicial, sin que se haya consultado el fallo."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:20:17–01:21:56",
+          "segmentRange": [
+            1960,
+            2000
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alude a resultados judiciales distintos por tipos de imputación; requiere resoluciones originales."
         }
       ],
       "editorial": "No se verifican resoluciones ni se infiere culpabilidad o inocencia de la persona en causas diferentes."
@@ -19810,6 +20629,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su interpretación de las circunstancias de una decisión sobre prisión."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:22:36–01:23:20",
+          "segmentRange": [
+            2020,
+            2040
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute una predicción pública de huida frente a su propio comportamiento relatado."
         }
       ],
       "editorial": "No se valida el contenido de las decisiones ni la interpretación jurídica del entrevistado."
@@ -19869,6 +20701,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute dignidad y voluntad de expresión en contextos de privación de libertad."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:33:30–01:35:10",
+          "segmentRange": [
+            2280,
+            2320
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe medidas de separación y sus consecuencias desde la perspectiva del detenido."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:35:53–01:39:56",
+          "segmentRange": [
+            2340,
+            2440
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata dificultades en condiciones de detención y atención; sin corroboración ni detalles sanitarios privados."
         }
       ],
       "editorial": "Las anécdotas no constituyen una evaluación representativa del centro ni acreditan las acusaciones de maltrato."
@@ -19948,6 +20806,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Expresa preocupación por los efectos que atribuye a su situación sobre personas próximas."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:41:22–01:42:05",
+          "segmentRange": [
+            2480,
+            2500
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Se menciona repercusión del encarcelamiento sobre relaciones familiares, sin divulgar detalles privados."
         }
       ],
       "editorial": "No se identifican familiares ni se valida la atribución de persecución."
@@ -20112,6 +20983,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Queja sobre ausencia de respuesta y relación que establece con la posibilidad de recurrir."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "01:50:18–01:51:51",
+          "segmentRange": [
+            2720,
+            2760
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona restricciones a la intervención final; exige contraste de actas y resoluciones."
         }
       ],
       "editorial": "No se acredita silencio indebido ni se determina la vía jurídica que correspondería a un caso concreto."
@@ -20204,6 +21088,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona el significado y alcance de calificaciones ideológicas."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:04:12–00:05:34",
+          "segmentRange": [
+            110,
+            140
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistado critica una pregunta o acusación que considera portadora de una premisa descalificadora; no se adopta su versión de la entrevista."
         }
       ],
       "editorial": "No se adjudica corrección a los ejemplos personales ni se reproducen imputaciones."
@@ -21084,6 +21981,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión sobre financiación de medios, suscripciones y dificultades del sector."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:40:55–00:41:44",
+          "segmentRange": [
+            980,
+            1000
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Contrapone financiación por seguidores a dependencia de patrocinio institucional."
         }
       ],
       "editorial": "No se validan cifras del sector ni se concluye que los medios financiados por publicidad carezcan de independencia."
@@ -21939,6 +22849,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relaciona apoyo internacional, capacidad de resistencia y posiciones negociadoras."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:29:53–00:31:09",
+          "segmentRange": [
+            710,
+            740
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute alternativas negociadas y asimetrías de poder."
         }
       ],
       "editorial": "No se confirma ningún resultado territorial previsto ni se acepta una negociación concreta como necesaria o justa."
@@ -24666,9 +25589,880 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        },
+        {
+          "sourceId": "F08",
+          "anchor": "00:41:42–00:42:27",
+          "segmentRange": [
+            1000,
+            1020
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Compara difusión mediante formatos digitales con medios tradicionales, sin certificar cifras."
         }
       ],
       "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0406",
+      "title": "Restricción de acceso a medios frente a credibilidad de un testimonio",
+      "statement": "El entrevistado interpreta una supuesta exclusión de medios oficiales como incompatible con la afirmación de que su testimonio carece de credibilidad. La decisión editorial de invitar o excluir a una persona no demuestra la veracidad ni falsedad de sus afirmaciones.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:01:28–00:02:22",
+        "exactQuote": false
+      },
+      "inquiry": "Separar evidencia de las restricciones alegadas, motivos de las decisiones editoriales y verificación independiente de cada afirmación.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:01:28–00:02:22",
+          "segmentRange": [
+            40,
+            60
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0407",
+      "title": "Ventaja electoral táctica frente a fortalecimiento estratégico del adversario",
+      "statement": "Se plantea que una fuerza política puede considerar útil el crecimiento de otra para fragmentar el voto de un competidor, aunque a largo plazo ese crecimiento pueda alterar el equilibrio de poder. Las motivaciones atribuidas a partidos concretos no se dan por demostradas.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:08:15–00:09:11",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar documentos de estrategia, evolución electoral, contrafactuales y consecuencias en distintos horizontes temporales.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:08:15–00:09:11",
+          "segmentRange": [
+            200,
+            220
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0408",
+      "title": "Descrédito de un informe frente a validez de futuras investigaciones",
+      "statement": "El entrevistado formula la hipótesis de que un informe deficiente puede desacreditar investigaciones posteriores sobre el mismo asunto. Se separa la existencia de errores, el efecto reputacional y la atribución de una intención deliberada de producirlos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:18:05–00:19:39",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar calidad del informe, reacción de los destinatarios, investigaciones posteriores y evidencia directa de intención, sin inferirla de los efectos.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:18:05–00:19:39",
+          "segmentRange": [
+            440,
+            470
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0409",
+      "title": "Territorio de tránsito frente a participación institucional en mercados ilícitos",
+      "statement": "En la discusión sobre tráfico ilícito y Estados se distingue el paso de flujos a través de un territorio de la participación, tolerancia o dirección acreditada de sus instituciones. La existencia de tránsito no prueba responsabilidad estatal.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:26:23–00:28:38",
+        "exactQuote": false
+      },
+      "inquiry": "Diferenciar flujos, conocimiento institucional, corrupción individual, políticas de control y pruebas de participación organizada.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:26:23–00:28:38",
+          "segmentRange": [
+            630,
+            680
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0410",
+      "title": "Anticipación de ingresos por exportaciones y restricción de recursos futuros",
+      "statement": "El entrevistado describe una supuesta anticipación de ingresos petroleros que comprometería recursos futuros. La formulación separa liquidez presente de disponibilidad posterior y no da por acreditadas las condiciones contractuales que menciona.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:26:45–00:27:46",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar contratos, deuda, calendario de entregas, ingresos netos y obligaciones fiscales, distinguiendo previsiones de flujos realizados.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:26:45–00:27:46",
+          "segmentRange": [
+            640,
+            660
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0411",
+      "title": "Presión externa y cohesión de las élites como factores de estabilidad política",
+      "statement": "El entrevistado propone que la presión internacional y la pérdida de cohesión entre las élites pueden contribuir conjuntamente a una transición de poder. Se registra como hipótesis explicativa, no como pronóstico validado ni como atribución probada de una intervención específica.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:28:36–00:29:27",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar indicadores de cohesión interna, naturaleza y magnitud de presiones externas, mecanismos causales y casos que contradigan la hipótesis.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:28:36–00:29:27",
+          "segmentRange": [
+            680,
+            700
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0412",
+      "title": "Credibilidad de garantías de salida y negociación de una transición política",
+      "statement": "Se discute la posibilidad de una salida negociada y la desconfianza de un dirigente en las garantías ofrecidas. El concepto distingue una oferta de salida de la capacidad institucional de hacerla creíble; los detalles de la negociación alegada no se verifican.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:29:53–00:31:09",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar incentivos, garantías, actores capaces de cumplirlas, precedentes y alternativas institucionales.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:29:53–00:31:09",
+          "segmentRange": [
+            710,
+            740
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0413",
+      "title": "Audiencia acumulada frente a personas únicas alcanzadas",
+      "statement": "En la comparación entre un episodio íntegro y sus fragmentos se mencionan cifras de visualizaciones agregadas. Una suma de reproducciones de distintos formatos no equivale al número de individuos alcanzados ni permite por sí sola comparar audiencias de medios.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:41:42–00:42:27",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir reproducciones, usuarios únicos, periodos, duplicación de públicos y métricas comparables entre formatos.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:41:42–00:42:27",
+          "segmentRange": [
+            1000,
+            1020
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0414",
+      "title": "Obra testimonial como índice de investigación frente a relato definitivo",
+      "statement": "Los interlocutores describen un libro testimonial como repertorio de pistas y datos que el lector puede investigar por separado. Su utilidad para orientar nuevas consultas no lo convierte en fuente definitiva ni exime de comprobar lo que afirma.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:43:14–00:45:27",
+        "exactQuote": false
+      },
+      "inquiry": "Localizar cada afirmación, recuperar documentos originales, comparar fuentes independientes y registrar discrepancias.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:43:14–00:45:27",
+          "segmentRange": [
+            1040,
+            1100
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0415",
+      "title": "Relato fundacional de un sistema político frente a reconstrucción histórica verificable",
+      "statement": "La entrevista plantea una interpretación del significado fundacional atribuido a un episodio histórico y especula sobre límites del conocimiento público. La función legitimadora de un relato y la veracidad de los hechos históricos son dimensiones que deben investigarse separadamente.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:52:39–00:54:21",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fuentes contemporáneas, historiografía, archivos disponibles y evolución posterior de interpretaciones; no inferir fabricación por su utilidad política.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:52:39–00:54:21",
+          "segmentRange": [
+            1280,
+            1320
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0416",
+      "title": "Reconstrucción autobiográfica tardía frente a registro contemporáneo",
+      "statement": "El entrevistado afirma haber reconstruido sus recuerdos durante un periodo de escritura retrospectiva. Un recuerdo detallado puede aportar pistas, pero no es equivalente a una anotación producida en el momento del hecho.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:55:51–00:57:36",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fecha de los acontecimientos y de escritura, versiones sucesivas, documentos coetáneos, lagunas y corroboraciones.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:55:51–00:57:36",
+          "segmentRange": [
+            1360,
+            1400
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0417",
+      "title": "Reforma institucional desde dentro frente a salida de la organización",
+      "statement": "El entrevistado describe la tensión entre permanecer en una organización para intentar cambiarla y abandonarla cuando considera que no puede hacerlo. La valoración de ambas opciones depende del margen de influencia, de los deberes y de los costes de permanecer o salir.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:05:40–01:07:10",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar oportunidades de reforma, canales internos de disenso, alternativas profesionales, resultados y restricciones jurídicas.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:05:40–01:07:10",
+          "segmentRange": [
+            1600,
+            1640
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0418",
+      "title": "Condición formal de funcionario frente a funciones y mandato efectivamente ejercidos",
+      "statement": "El entrevistado distingue su condición formal de funcionario de las funciones que afirma haber realizado, sus medios de trabajo y su actividad empresarial. Esta distinción exige reconstruir mandatos, competencias, adscripción y actuaciones específicas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:03:05–01:04:51",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar nombramientos, atribución de funciones, órdenes, expedientes y pruebas de cada actividad, sin aceptar la autodescripción como certificación.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:03:05–01:04:51",
+          "segmentRange": [
+            1540,
+            1580
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0419",
+      "title": "Tolerancia administrativa previa frente a legalidad de la conducta",
+      "statement": "El entrevistado invoca la ausencia de expedientes de incompatibilidad y la continuidad de sus condiciones de trabajo para defender su conducta. La falta de una actuación administrativa previa no equivale a una autorización formal ni determina por sí sola la legalidad.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:51:47–01:54:16",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar régimen aplicable, autorizaciones, competencia, conocimiento de la Administración, prescripción y resoluciones pertinentes.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:51:47–01:54:16",
+          "segmentRange": [
+            2760,
+            2820
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0420",
+      "title": "Encargo de un superior frente a legalidad autónoma de su ejecución",
+      "statement": "El entrevistado sostiene que presuponía la legalidad de los trabajos solicitados por el Gobierno. La atribución de un encargo a una autoridad no basta para resolver si estaba habilitada para ordenarlo, si la actuación era lícita o qué responsabilidad correspondía a cada participante.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:52:39–01:54:16",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir autoría y contenido del mandato, competencia, límites jurídicos, conocimiento del ejecutor y decisiones judiciales.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:52:39–01:54:16",
+          "segmentRange": [
+            2780,
+            2820
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0421",
+      "title": "Sustancia económica de una empresa frente a licitud de operaciones particulares",
+      "statement": "El entrevistado defiende la actividad efectiva de sus empresas mediante facturación, medios y gastos, y diferencia encargos privados de funciones oficiales. La realidad económica de una empresa no demuestra la licitud de todas sus transacciones ni resuelve conflictos de interés.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:19:24–01:21:04",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar actividad, contraparte, prestación, beneficiario, origen de fondos, relación con funciones públicas y valoración jurídica operación por operación.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:19:24–01:21:04",
+          "segmentRange": [
+            1940,
+            1980
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0422",
+      "title": "Adelanto de costes de una actuación pública frente a remuneración privada",
+      "statement": "El entrevistado alude a adelantos de fondos y a estructuras financiadas con recursos propios. La financiación de los costes, su eventual reembolso y los ingresos privados son categorías diferentes; no se confirma que se produjeran los pagos o encargos descritos.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:18:39–01:20:19",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir autorizaciones, anticipos, reintegros, contabilidad, destinatarios y naturaleza económica de cada flujo.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:18:39–01:20:19",
+          "segmentRange": [
+            1920,
+            1960
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0423",
+      "title": "Autenticidad de correspondencia frente a alcance probatorio de su contenido",
+      "statement": "El entrevistado afirma que en un juicio se aceptó la autenticidad de determinados correos, aunque se discutió el significado de sus actuaciones. Aceptar la autenticidad de un documento no establece automáticamente todas las conclusiones que una parte extrae de él.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:18:39–01:19:27",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el acta y los documentos íntegros, los hechos admitidos, las interpretaciones contrapuestas y el alcance de las resoluciones.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:18:39–01:19:27",
+          "segmentRange": [
+            1920,
+            1940
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0424",
+      "title": "Preservación de archivos cifrados frente a acceso efectivo al contenido",
+      "statement": "El entrevistado sostiene que parte de su archivo seguía sin descifrarse. La conservación de un soporte y la posibilidad de examinar íntegramente su contenido son dimensiones distintas de disponibilidad probatoria; no se confirma el porcentaje alegado.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "00:48:26–00:49:18",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar inventario, cadena de custodia, acceso autorizado, fracción examinable y límites de la revisión sin divulgar materiales sensibles.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "00:48:26–00:49:18",
+          "segmentRange": [
+            1180,
+            1200
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0425",
+      "title": "Separación penitenciaria protectora frente a restricciones adicionales",
+      "statement": "Los interlocutores describen un régimen de separación de determinadas personas detenidas con finalidad protectora y posibles limitaciones adicionales. La evaluación debe distinguir finalidad, riesgo individual, proporcionalidad y condiciones efectivamente aplicadas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:33:30–01:35:10",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar normas, resoluciones, riesgos individualizados, condiciones y mecanismos de revisión; no generalizar experiencias particulares.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:33:30–01:35:10",
+          "segmentRange": [
+            2280,
+            2320
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0426",
+      "title": "Resiliencia individual frente a generalización del beneficio de la adversidad",
+      "statement": "El entrevistado atribuye cambios positivos en su vida a la forma en que afrontó un periodo adverso. La interpretación subjetiva de recuperación no demuestra que esa adversidad sea beneficiosa para otras personas ni justifica las condiciones sufridas.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:39:55–01:41:25",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir resultado subjetivo, trayectoria previa, apoyos, perjuicios y casos en que no se produce recuperación.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:39:55–01:41:25",
+          "segmentRange": [
+            2440,
+            2480
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0427",
+      "title": "Rutinas autodefinidas y percepción de agencia bajo restricciones externas",
+      "statement": "El entrevistado describe la autodisciplina y las rutinas elegidas como parte de su adaptación a un contexto restrictivo. Se registra como mecanismo subjetivo de recuperación de agencia, no como recomendación clínica o garantía de bienestar.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:48:40–01:49:31",
+        "exactQuote": false
+      },
+      "inquiry": "Analizar qué rutinas eran posibles, cambios en percepción de control, apoyos y efectos heterogéneos.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:48:40–01:49:31",
+          "segmentRange": [
+            2680,
+            2700
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0428",
+      "title": "Fragmentación de procedimientos frente a carga procesal acumulada",
+      "statement": "El entrevistado describe el coste que atribuye a juicios repetidos con elementos comunes. La separación de procedimientos puede facilitar su gestión, pero la carga acumulada sobre las partes requiere evaluación independiente.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:49:29–01:51:03",
+        "exactQuote": false
+      },
+      "inquiry": "Medir duración, reiteración de pruebas y testigos, costes, causas de separación, garantías y decisiones que eviten duplicidades indebidas.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:49:29–01:51:03",
+          "segmentRange": [
+            2700,
+            2740
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0429",
+      "title": "Derecho a la última palabra frente a delimitación de pertinencia procesal",
+      "statement": "El entrevistado cuestiona los límites que, según su relato, se impusieron a sus manifestaciones finales en juicio. La idea distingue el ejercicio efectivo de un derecho de defensa de la delimitación de su contenido y los requisitos de revisión judicial.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:50:18–01:51:51",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar actas, normativa y jurisprudencia aplicable, identificando el contenido de la intervención y la motivación de sus límites.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:50:18–01:51:51",
+          "segmentRange": [
+            2720,
+            2760
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0430",
+      "title": "Percepción de impunidad y disposición al cumplimiento fiscal",
+      "statement": "El entrevistado sostiene que la percepción de uso irregular de recursos públicos reduce la voluntad ciudadana de pagar impuestos. Se registra como hipótesis sobre legitimidad, confianza y cumplimiento fiscal; no se considera probada una relación causal.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:29:07–01:30:56",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar indicadores de confianza, cumplimiento, percepción de corrupción, capacidad económica, fiscalización y factores alternativos.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:29:07–01:30:56",
+          "segmentRange": [
+            2180,
+            2220
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0431",
+      "title": "Demora administrativa frente a sanción material no formalizada",
+      "statement": "El entrevistado relata una demora en la percepción de una prestación que interpreta como perjuicio deliberado. La demora y sus consecuencias deben distinguirse de una sanción formal y de la atribución de intencionalidad.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F08",
+        "title": "Vaquero Podcast #67 — Entrevista a José Manuel Villarejo",
+        "author": "José Manuel Villarejo y Roberto Vaquero",
+        "location": "01:54:13–01:55:05",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar expedientes, fechas, causa de la demora, derecho a la prestación, efectos económicos y recursos disponibles.",
+      "evidence": [
+        {
+          "sourceId": "F08",
+          "anchor": "01:54:13–01:55:05",
+          "segmentRange": [
+            2820,
+            2840
+          ],
+          "speaker": "José Manuel Villarejo y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
     }
   ],
   "edges": [
@@ -33410,6 +35204,627 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Documentar que se ha ofrecido réplica es relevante también cuando una identificación es indirecta.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0924",
+      "from": "idea-0406",
+      "to": "idea-0152",
+      "kind": "precisa",
+      "note": "El interés informativo o la posibilidad de difundir una fuente no certifican su fiabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0925",
+      "from": "idea-0406",
+      "to": "idea-0142",
+      "kind": "relaciona",
+      "note": "Las restricciones editoriales pueden investigarse por separado de la validez de lo censurado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0926",
+      "from": "idea-0407",
+      "to": "idea-0133",
+      "kind": "relaciona",
+      "note": "La fragmentación del espacio político puede modificar la distribución de influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0927",
+      "from": "idea-0407",
+      "to": "idea-0258",
+      "kind": "precisa",
+      "note": "Una ventaja inmediata puede generar un resultado sostenido distinto del pretendido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0928",
+      "from": "idea-0408",
+      "to": "idea-0256",
+      "kind": "relaciona",
+      "note": "Un borrador o informe no corroborado puede perjudicar la evaluación de hipótesis futuras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0929",
+      "from": "idea-0408",
+      "to": "idea-0015",
+      "kind": "precisa",
+      "note": "La reputación de un informe no reemplaza el examen de su contenido ni de pruebas nuevas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0930",
+      "from": "idea-0409",
+      "to": "idea-0100",
+      "kind": "precisa",
+      "note": "Las rentas ilícitas crean riesgos de corrupción sin demostrar control estatal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0931",
+      "from": "idea-0409",
+      "to": "idea-0263",
+      "kind": "matiza",
+      "note": "La presencia de actividades ilícitas en una jurisdicción no atribuye automáticamente responsabilidad a sus autoridades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0932",
+      "from": "idea-0410",
+      "to": "idea-0113",
+      "kind": "relaciona",
+      "note": "La interdependencia comercial y financiera puede limitar opciones futuras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0933",
+      "from": "idea-0410",
+      "to": "idea-0191",
+      "kind": "precisa",
+      "note": "Los recursos percibidos hoy deben evaluarse junto con compromisos y sostenibilidad futura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0934",
+      "from": "idea-0411",
+      "to": "idea-0170",
+      "kind": "relaciona",
+      "note": "La divergencia entre facciones altera la cohesión de las estructuras de poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0935",
+      "from": "idea-0411",
+      "to": "idea-0333",
+      "kind": "relaciona",
+      "note": "La dependencia exterior modifica las opciones de negociación y sus costes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0936",
+      "from": "idea-0412",
+      "to": "idea-0169",
+      "kind": "relaciona",
+      "note": "La pérdida de poder puede modificar la expectativa de protección del dirigente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0937",
+      "from": "idea-0412",
+      "to": "idea-0333",
+      "kind": "precisa",
+      "note": "La credibilidad de los compromisos condiciona las alternativas disponibles en una negociación asimétrica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0938",
+      "from": "idea-0413",
+      "to": "idea-0206",
+      "kind": "ejemplifica",
+      "note": "El recuento debe definir la unidad y evitar duplicar observaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0939",
+      "from": "idea-0413",
+      "to": "idea-0317",
+      "kind": "relaciona",
+      "note": "La segmentación y presentación del contenido modifican el modo de medir su consumo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0940",
+      "from": "idea-0414",
+      "to": "idea-0007",
+      "kind": "ejemplifica",
+      "note": "Una obra puede orientar la búsqueda de evidencia primaria sin sustituirla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0941",
+      "from": "idea-0414",
+      "to": "idea-0152",
+      "kind": "precisa",
+      "note": "El valor heurístico de una fuente no implica su infalibilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0942",
+      "from": "idea-0415",
+      "to": "idea-0109",
+      "kind": "precisa",
+      "note": "La construcción política de la memoria puede analizarse sin aceptar automáticamente relatos alternativos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0943",
+      "from": "idea-0415",
+      "to": "idea-0141",
+      "kind": "relaciona",
+      "note": "La imagen institucional y sus fuentes históricas requieren criterios probatorios diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0944",
+      "from": "idea-0416",
+      "to": "idea-0122",
+      "kind": "precisa",
+      "note": "La sensación de recordar con claridad no garantiza exactitud.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0945",
+      "from": "idea-0416",
+      "to": "idea-0292",
+      "kind": "relaciona",
+      "note": "El valor de un registro personal depende también de su temporalidad y posibilidad de cotejo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0946",
+      "from": "idea-0417",
+      "to": "idea-0026",
+      "kind": "relaciona",
+      "note": "El deber de crítica interna se ejerce dentro de límites y oportunidades institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0947",
+      "from": "idea-0417",
+      "to": "idea-0294",
+      "kind": "matiza",
+      "note": "Permanecer dentro de una organización puede facilitar reforma o cooptación; ninguno de los resultados es automático.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0948",
+      "from": "idea-0418",
+      "to": "idea-0143",
+      "kind": "precisa",
+      "note": "El cargo formal no describe por sí solo el ejercicio efectivo de autoridad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0949",
+      "from": "idea-0418",
+      "to": "idea-0238",
+      "kind": "relaciona",
+      "note": "La participación de estructuras privadas en funciones públicas exige delimitar responsabilidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0950",
+      "from": "idea-0419",
+      "to": "idea-0201",
+      "kind": "precisa",
+      "note": "Incluso una autorización formal debe distinguirse del cumplimiento sustantivo; la tolerancia ofrece menos respaldo aún.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0951",
+      "from": "idea-0419",
+      "to": "idea-0200",
+      "kind": "relaciona",
+      "note": "La ausencia de intervención puede requerir investigar responsabilidades de supervisión, sin demostrar licitud.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0952",
+      "from": "idea-0420",
+      "to": "idea-0225",
+      "kind": "precisa",
+      "note": "La obediencia jerárquica no sustituye el análisis de las obligaciones jurídicas propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0953",
+      "from": "idea-0420",
+      "to": "idea-0027",
+      "kind": "relaciona",
+      "note": "La finalidad de proteger al Estado debe examinarse dentro de los límites del Estado de derecho.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0954",
+      "from": "idea-0421",
+      "to": "idea-0219",
+      "kind": "precisa",
+      "note": "La prestación efectiva es una dimensión distinta de la integridad y finalidad de la transacción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0955",
+      "from": "idea-0421",
+      "to": "idea-0030",
+      "kind": "relaciona",
+      "note": "La coexistencia de actividad pública y privada exige examinar conflictos específicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0956",
+      "from": "idea-0422",
+      "to": "idea-0243",
+      "kind": "precisa",
+      "note": "La financiación de funciones públicas requiere identificar la fuente y el destino efectivo de los recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0957",
+      "from": "idea-0422",
+      "to": "idea-0197",
+      "kind": "relaciona",
+      "note": "Los gastos sensibles requieren trazabilidad y mecanismos de supervisión adecuados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0958",
+      "from": "idea-0423",
+      "to": "idea-0247",
+      "kind": "precisa",
+      "note": "Un documento auténtico puede utilizarse para inferencias que exceden lo que acredita.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0959",
+      "from": "idea-0423",
+      "to": "idea-0371",
+      "kind": "relaciona",
+      "note": "La secuencia y el contexto completos son necesarios para interpretar la correspondencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0960",
+      "from": "idea-0424",
+      "to": "idea-0048",
+      "kind": "precisa",
+      "note": "La conservación de archivos no garantiza que su contenido esté disponible para evaluación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0961",
+      "from": "idea-0424",
+      "to": "idea-0009",
+      "kind": "relaciona",
+      "note": "El acceso efectivo de las partes debe distinguirse de la custodia formal de las pruebas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0962",
+      "from": "idea-0425",
+      "to": "idea-0287",
+      "kind": "precisa",
+      "note": "Una medida protectora requiere una evaluación de necesidad y proporcionalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0963",
+      "from": "idea-0425",
+      "to": "idea-0288",
+      "kind": "relaciona",
+      "note": "La seguridad debe ponderarse con dignidad y condiciones de vida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0964",
+      "from": "idea-0426",
+      "to": "idea-0156",
+      "kind": "matiza",
+      "note": "Las experiencias adversas pueden producir consecuencias heterogéneas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0965",
+      "from": "idea-0426",
+      "to": "idea-0271",
+      "kind": "relaciona",
+      "note": "Un caso de adaptación favorable no permite estimar efectos poblacionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0966",
+      "from": "idea-0427",
+      "to": "idea-0231",
+      "kind": "relaciona",
+      "note": "El humor y las rutinas pueden ser estrategias subjetivas de afrontamiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0967",
+      "from": "idea-0427",
+      "to": "idea-0232",
+      "kind": "relaciona",
+      "note": "La motivación interna puede sostener conductas elegidas bajo restricciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0968",
+      "from": "idea-0428",
+      "to": "idea-0224",
+      "kind": "matiza",
+      "note": "Dividir procedimientos complejos no elimina la necesidad de considerar sus efectos agregados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0969",
+      "from": "idea-0428",
+      "to": "idea-0014",
+      "kind": "precisa",
+      "note": "El coste de defensa debe evaluarse también a través de procedimientos relacionados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0970",
+      "from": "idea-0429",
+      "to": "idea-0009",
+      "kind": "relaciona",
+      "note": "Las garantías de defensa incluyen oportunidades efectivas de participación, además del acceso a pruebas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0971",
+      "from": "idea-0429",
+      "to": "idea-0293",
+      "kind": "precisa",
+      "note": "Las restricciones y sus vías de impugnación requieren motivación verificable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0972",
+      "from": "idea-0430",
+      "to": "idea-0036",
+      "kind": "precisa",
+      "note": "La pérdida de confianza institucional puede relacionarse con conductas específicas de cumplimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0973",
+      "from": "idea-0430",
+      "to": "idea-0182",
+      "kind": "relaciona",
+      "note": "La percepción del destino de los fondos públicos puede condicionar la legitimidad fiscal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0974",
+      "from": "idea-0431",
+      "to": "idea-0014",
+      "kind": "relaciona",
+      "note": "La demora institucional puede imponer costes aunque no constituya una sanción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0975",
+      "from": "idea-0431",
+      "to": "idea-0293",
+      "kind": "relaciona",
+      "note": "La motivación y revisión de una decisión u omisión permiten diferenciar error, demora y actuación deliberada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0976",
+      "from": "idea-0406",
+      "to": "idea-0414",
+      "kind": "relaciona",
+      "note": "El acceso a testimonios y su uso como pistas no determinan su veracidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0977",
+      "from": "idea-0407",
+      "to": "idea-0411",
+      "kind": "relaciona",
+      "note": "Los incentivos de corto plazo pueden modificar la cohesión y el equilibrio de actores políticos a largo plazo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0978",
+      "from": "idea-0408",
+      "to": "idea-0406",
+      "kind": "matiza",
+      "note": "El descrédito de un informe o la exclusión de una fuente no invalida automáticamente una investigación distinta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0979",
+      "from": "idea-0409",
+      "to": "idea-0410",
+      "kind": "relaciona",
+      "note": "Las restricciones económicas son un contexto posible para investigar riesgos, no prueba de participación institucional ilícita.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0980",
+      "from": "idea-0411",
+      "to": "idea-0412",
+      "kind": "relaciona",
+      "note": "Las garantías de una transición pueden influir en los incentivos y cohesión de élites.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0981",
+      "from": "idea-0413",
+      "to": "idea-0405",
+      "kind": "precisa",
+      "note": "Evaluar nuevos canales requiere métricas que distingan alcance único de reproducciones acumuladas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0982",
+      "from": "idea-0414",
+      "to": "idea-0416",
+      "kind": "relaciona",
+      "note": "Las memorias aportan pistas y necesitan contraste con documentos contemporáneos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0983",
+      "from": "idea-0415",
+      "to": "idea-0391",
+      "kind": "relaciona",
+      "note": "La evaluación histórica exige separar narrativas de legitimación y evidencia de actuaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0984",
+      "from": "idea-0417",
+      "to": "idea-0418",
+      "kind": "relaciona",
+      "note": "El margen de reforma interna depende también del mandato y la posición efectivamente ejercida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0985",
+      "from": "idea-0419",
+      "to": "idea-0420",
+      "kind": "precisa",
+      "note": "Tolerancia y encargo son respaldos de distinta naturaleza; ninguno sustituye el examen autónomo de legalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0986",
+      "from": "idea-0420",
+      "to": "idea-0421",
+      "kind": "relaciona",
+      "note": "Separar funciones oficiales y actividad privada exige comprobar cada actuación y mandato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0987",
+      "from": "idea-0421",
+      "to": "idea-0422",
+      "kind": "relaciona",
+      "note": "La sustancia empresarial no determina si los flujos concretos constituyen anticipos, reintegros o remuneraciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0988",
+      "from": "idea-0423",
+      "to": "idea-0424",
+      "kind": "relaciona",
+      "note": "Acceso al contenido y autenticidad son requisitos diferentes para evaluar su significado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0989",
+      "from": "idea-0425",
+      "to": "idea-0426",
+      "kind": "matiza",
+      "note": "La adaptación individual no valida las restricciones de un régimen de detención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0990",
+      "from": "idea-0427",
+      "to": "idea-0426",
+      "kind": "relaciona",
+      "note": "Las rutinas pueden contribuir a un relato personal de recuperación sin demostrar un beneficio universal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0991",
+      "from": "idea-0428",
+      "to": "idea-0429",
+      "kind": "relaciona",
+      "note": "La acumulación de procedimientos no reduce la exigencia de garantías en cada uno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0992",
+      "from": "idea-0431",
+      "to": "idea-0428",
+      "kind": "relaciona",
+      "note": "Costes acumulados y demoras son efectos institucionales que deben medirse por separado.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -33932,6 +36347,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura textual completa: 8451/8451 segmentos hasta 05:14:20. Los argumentos y valoraciones se mantienen atribuidos. Se excluyen datos íntimos, estereotipos, detalles operativos violentos y técnicas de elusión de seguridad. No se han consultado los documentos, resoluciones, archivos ni datos estadísticos originales mencionados; queda pendiente la corroboración factual y el cotejo audiovisual. Siguiente fuente canónica: F08."
+    },
+    "F08": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "9b2d017b2d1644e131f46c7b2c6d210888f9da28dce097dfb91e76885eef6433",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2926,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "176f68bec0f1908310d9fe6dda6fd97e9f76b733f9aff864751be625b8986494",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual y deduplicación; sin contraste factual ni audiovisual. Se omiten datos íntimos, estereotipos, acusaciones como hechos y detalles operativos violentos o de elusión.",
+          "findings": "Acceso mediático, etiquetas y preguntas, garantías de defensa, incentivos electorales, diferencia entre seguridad pública y fines particulares, fuentes y credibilidad de informes. Apertura y publicidad separadas."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "9e1bc9d0451f874b6b3a7eb66c7ad0b34c14a274c3c34ba3f46a299768423852",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual y deduplicación; sin contraste factual ni audiovisual. Se omiten datos íntimos, estereotipos, acusaciones como hechos y detalles operativos violentos o de elusión.",
+          "findings": "Cohesión de élites, financiación y recursos futuros, tránsito ilícito frente a control estatal, credibilidad de garantías, previsiones, financiación editorial, métricas de audiencia, memorias como pistas y evaluación de interpretaciones históricas."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "cbb1e5469de3873439a18e679f5a3f6a327e8b53dcf2bf6eacfc19ff1adfff69",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual y deduplicación; sin contraste factual ni audiovisual. Se omiten datos íntimos, estereotipos, acusaciones como hechos y detalles operativos violentos o de elusión.",
+          "findings": "Relatos fundacionales, archivos históricos, memorias retrospectivas, reforma y salida, continuidad profesional, mandato efectivo, pluralidad de servicios, trazabilidad de fondos y causalidad electoral. Se mantienen atribuciones controvertidas sin certificar."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "270e90fcb82f7c675aac932061c77d1820a11fc6c188b6976cc2728c8494d213",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual y deduplicación; sin contraste factual ni audiovisual. Se omiten datos íntimos, estereotipos, acusaciones como hechos y detalles operativos violentos o de elusión.",
+          "findings": "Consentimiento y exigencia probatoria sin divulgar detalles privados; disponibilidad de archivos, alcance de correspondencia, encargos y financiación, distinción de actividades, resoluciones, prisión preventiva, reputación y condiciones de detención."
+        },
+        {
+          "start": 2400,
+          "end": 2926,
+          "sha256": "83aeac8a748015ba537a6ddd269ddf6e6851fec8da57aac65c8e994268a45fd6",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual y deduplicación; sin contraste factual ni audiovisual. Se omiten datos íntimos, estereotipos, acusaciones como hechos y detalles operativos violentos o de elusión.",
+          "findings": "Adaptación y resiliencia, humor, autonomía mediante rutinas, repercusiones familiares sin detalles íntimos, garantías de comunicaciones sin métodos de elusión, carga procesal, última palabra, autorización y legalidad, demoras, impunidad e incentivos de denuncia. Despedida sin inferencias nuevas."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura textual completa: 2926/2926 segmentos hasta 01:58:15. Las afirmaciones de José Manuel Villarejo y Roberto Vaquero permanecen atribuidas. Repeticiones de testimonios de F01, F02 y F06 no son corroboraciones independientes. No se han consultado los documentos, resoluciones, actas, datos financieros ni archivos originales mencionados; queda pendiente la verificación factual y el cotejo audiovisual. Siguiente fuente canónica: F09."
     }
   }
 };
