@@ -2975,6 +2975,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Expone una defensa de actuaciones extrajudiciales que requiere separar eficacia y licitud."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:32:27–04:33:57",
+          "segmentRange": [
+            7360,
+            7400
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Debate sobre seguridad y garantías jurídicas en detención extraterritorial."
         }
       ],
       "editorial": "La objeción es editorial y no se atribuye al entrevistado. No se avalan actuaciones violentas ni se incorporan acusaciones sobre servicios concretos como hechos."
@@ -3034,6 +3047,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reflexión sobre afrontar el miedo y actuar conforme a la conciencia."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:53:17–04:59:26",
+          "segmentRange": [
+            7900,
+            8060
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata exposición a riesgos durante el trabajo de campo; se omiten detalles operativos."
         }
       ],
       "editorial": "Es una reflexión del entrevistado, no una ley psicológica universal."
@@ -3681,6 +3707,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute inferencias financieras y explicaciones alternativas de ingresos, sin reproducir mecanismos de ocultación."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:34:56–03:36:28",
+          "segmentRange": [
+            5840,
+            5880
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone examinar patrimonio, ingresos y operaciones; las alegaciones no se verifican aquí."
         }
       ],
       "editorial": "Una operación grande o una sociedad con poco capital no prueba por sí sola una infracción."
@@ -3753,6 +3792,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue crítica de corrupción y enmienda total de un sistema."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:31:00–03:32:32",
+          "segmentRange": [
+            5740,
+            5780
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de coexistencia de apoyo popular con acusaciones de corrupción."
         }
       ],
       "editorial": "La hipótesis sobre confianza no demuestra que los casos aludidos hayan sido impunes."
@@ -4506,6 +4558,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión de medidas cautelares y situación procesal."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:32:27–04:33:57",
+          "segmentRange": [
+            7360,
+            7400
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión sobre personas detenidas y alternativas de cierre o traslado."
         }
       ],
       "editorial": "No se determina aquí la legalidad de la prisión ni se equiparan acusaciones diferentes."
@@ -5029,6 +5094,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce posibles intereses concurrentes de informantes."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:59:13–04:00:35",
+          "segmentRange": [
+            6480,
+            6520
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Razona que pagar por información puede incentivar la oferta de contenidos poco fiables."
         }
       ],
       "editorial": "Los relatos y porcentajes del entrevistado no se han verificado; el incentivo no prueba falsedad."
@@ -5774,6 +5852,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute facturación, pago e identidad del pagador."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:38:43–03:40:17",
+          "segmentRange": [
+            5940,
+            5980
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión de intermediación en adjudicaciones y trazabilidad de pagos."
         }
       ],
       "editorial": "La diferencia de importes no prueba por sí sola corrupción ni se validan las cifras."
@@ -6761,6 +6852,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Declara compromisos personales y motivos de perseverancia."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:18:08–03:18:53",
+          "segmentRange": [
+            5400,
+            5420
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Dilema expresado entre deber profesional y perjuicio personal anticipado."
         }
       ],
       "editorial": "Es una valoración autobiográfica, no prueba de altruismo ni justificación de actuaciones."
@@ -7349,6 +7453,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue una valoración ética o política de la tipificación penal."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:19:41–04:21:57",
+          "segmentRange": [
+            7020,
+            7080
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue valoración histórica y evaluación de conductas concretas."
         }
       ],
       "editorial": "La entrevista enuncia la distinción, pero no desarrolla una teoría completa."
@@ -7585,6 +7702,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona posibilidades efectivas de impugnar decisiones."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:27:05–04:28:45",
+          "segmentRange": [
+            7220,
+            7260
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Contrasta titularidad formal del escaño y restricciones políticas de la reelección."
         }
       ],
       "editorial": "No se adoptan las interpretaciones del entrevistado sobre presupuesto, elecciones o cumplimiento de resoluciones."
@@ -7768,6 +7898,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Valora logros tecnológicos al discutir influencia política, sin certificar idoneidad."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:27:52–03:29:33",
+          "segmentRange": [
+            5660,
+            5700
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "La conversación separa notoriedad y carisma de valoración de actuaciones institucionales."
         }
       ],
       "editorial": "No se certifican rasgos personales ni superioridad objetiva de dirigentes."
@@ -7971,6 +8114,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de atribución de funciones, financiación y responsabilidad en un encargo; no se acredita."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:54:45–03:56:20",
+          "segmentRange": [
+            6360,
+            6400
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa su postura de confidencialidad profesional ante solicitudes de revelar la identidad de una fuente."
         }
       ],
       "editorial": "No se demuestra que los organismos hayan advertido de un incidente específico ni que exista connivencia."
@@ -8188,6 +8344,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe un alcance de registro que, según afirma, incluía comunicaciones de terceros."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:21:10–03:22:38",
+          "segmentRange": [
+            5480,
+            5520
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "La exclusión de posibles informantes puede comprometer la confidencialidad, según el periodista."
         }
       ],
       "editorial": "Se conserva únicamente la cuestión general; se excluyen detalles privados y acusaciones personales no comprobadas."
@@ -10611,6 +10780,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce que en una fase de investigación disponía de información verbal y no de documentos originales."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:59:52–04:01:14",
+          "segmentRange": [
+            6500,
+            6540
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue fuentes documentales y personales con diferentes relaciones de confianza."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:50:54–04:53:19",
+          "segmentRange": [
+            7840,
+            7900
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Las declaraciones atribuidas a antiguos detenidos son testimonios, no observación directa del periodista."
         }
       ],
       "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
@@ -10781,6 +10976,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe una supuesta constancia documental de comunicaciones."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:06:31–04:08:02",
+          "segmentRange": [
+            6680,
+            6720
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Explica la conservación de prueba de haber solicitado contraste."
         }
       ],
       "editorial": "Conservar documentos no autoriza automáticamente su uso ni convierte cualquier relato en verdadero."
@@ -10827,6 +11035,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca disponibilidad de copias como cuestión relevante para conservar información."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:11:50–04:14:23",
+          "segmentRange": [
+            6820,
+            6880
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata digitalización de archivos manuscritos para preservar material de investigación."
         }
       ],
       "editorial": "No se confirma que existan archivos concretos ni se describen técnicas de captación o distribución."
@@ -10919,6 +11140,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Relación atribuida entre división de organizaciones y ventajas para una organización competidora."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:28:42–04:30:58",
+          "segmentRange": [
+            7260,
+            7320
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión sobre concentración de representación y distribución territorial del voto."
         }
       ],
       "editorial": "No se prueba que un actor haya provocado deliberadamente las divisiones descritas."
@@ -11155,6 +11389,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre atribución de titularidad y relaciones patrimoniales; requiere comprobación documental."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:34:56–03:36:28",
+          "segmentRange": [
+            5840,
+            5880
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Menciona la necesidad de distinguir sociedades interpuestas y control económico efectivo."
         }
       ],
       "editorial": "No se acredita titularidad oculta, delito financiero ni responsabilidad de personas concretas."
@@ -11450,6 +11697,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye a distintos medios decisiones de cobertura de su investigación, sin acreditar motivos."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:40:15–03:43:07",
+          "segmentRange": [
+            5980,
+            6060
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata la exclusión de un nombre de un reportaje y su interpretación posterior."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "05:02:43–05:03:27",
+          "segmentRange": [
+            8140,
+            8160
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El periodista declara haber experimentado restricciones de publicación."
         }
       ],
       "editorial": "No se demuestra que existiera una prohibición coordinada ni se valida el contenido de las publicaciones."
@@ -11522,6 +11795,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue apertura de contactos y trabajo profesional."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:31:44–03:34:12",
+          "segmentRange": [
+            5760,
+            5820
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de divergencia entre cargo municipal formal y capacidad efectiva de decisión."
         }
       ],
       "editorial": "No se valida el relato particular ni la interpretación jurídica de los interlocutores."
@@ -11660,6 +11946,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Invocación explícita de la continuidad de la monarquía."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:21:56–04:24:53",
+          "segmentRange": [
+            7080,
+            7160
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Se debate la sucesión hereditaria frente a sus alternativas institucionales."
         }
       ],
       "editorial": "No se incorporan especulaciones sobre matrimonios o vidas privadas contemporáneas."
@@ -11719,6 +12018,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata tensiones por liderazgo y apoyos internos."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:26:16–04:28:45",
+          "segmentRange": [
+            7200,
+            7260
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Debate sobre selección partidista de candidatos y disciplina parlamentaria."
         }
       ],
       "editorial": "No se demuestra que el resultado obedeciera a un acuerdo de autoprotección."
@@ -12007,6 +12319,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute necesidad de delimitar responsables por funciones y decisiones de supervisión."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:22:35–03:26:16",
+          "segmentRange": [
+            5520,
+            5620
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue responsables institucionales, ejecutores y cuestión pendiente de quién dio una orden."
         }
       ],
       "editorial": "La orden de un superior no exime automáticamente al ejecutor de responsabilidad jurídica."
@@ -12190,6 +12515,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre intereses y retractaciones atribuidas a informantes."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:51:23–03:53:08",
+          "segmentRange": [
+            6280,
+            6320
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a frustración profesional el incentivo de una fuente; motivación no corroborada."
         }
       ],
       "editorial": "Tener un interés o un conflicto no demuestra falsedad de cada afirmación."
@@ -12406,6 +12744,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de afrontamiento y adaptación a condiciones de reclusión."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "05:00:56–05:02:46",
+          "segmentRange": [
+            8100,
+            8140
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone una hipótesis sobre efectos de experiencias adversas; no hay verificación causal."
         }
       ],
       "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
@@ -13115,6 +13466,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Descripción de facciones cortesanas, liderazgo y posiciones sobre política exterior."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:44:33–03:46:10",
+          "segmentRange": [
+            6100,
+            6140
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata divergencia entre facciones por una decisión de contratación."
         }
       ],
       "editorial": "Las etiquetas de facción simplifican la realidad; no equivalen sin más a partidos contemporáneos."
@@ -13935,6 +14299,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata costes profesionales que un informante temía por la difusión de información."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:46:07–03:49:02",
+          "segmentRange": [
+            6140,
+            6220
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe costes personales y jurídicos de denunciar desde dentro de una organización."
         }
       ],
       "editorial": "No se universaliza la analogía entre épocas ni se incorporan detalles violentos."
@@ -14493,6 +14870,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación de donaciones y fundaciones como búsqueda de respaldo."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:15:51–04:19:43",
+          "segmentRange": [
+            6920,
+            7020
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute motivaciones de regalos y relaciones entre cargos públicos y donantes; sin prueba independiente."
         }
       ],
       "editorial": "Una donación no prueba compra de voluntades ni motivación instrumental."
@@ -14886,6 +15276,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Interpretación del desenlace político tras la denuncia de irregularidades."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:32:28–03:34:58",
+          "segmentRange": [
+            5780,
+            5840
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión sobre ruptura de acuerdos de poder y aparición de información."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:45:19–03:47:42",
+          "segmentRange": [
+            6120,
+            6180
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe una ruptura de lealtades como antecedente de la aparición de información."
         }
       ],
       "editorial": "Las reclamaciones de un participante pueden ser relevantes sin constituir prueba independiente suficiente."
@@ -15403,6 +15819,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue el conocimiento de la posible existencia de documentos de haberlos consultado directamente."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:21:50–03:23:25",
+          "segmentRange": [
+            5500,
+            5540
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Remite a una actuación judicial posterior como respaldo de su relato; no se ha leído la resolución."
         }
       ],
       "editorial": "No se ha abierto ni validado ninguna resolución judicial externa en esta iteración."
@@ -15652,6 +16081,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Se plantean preguntas sobre origen y pago de gastos; no se acredita financiación ilícita."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:38:43–03:40:17",
+          "segmentRange": [
+            5940,
+            5980
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe formas atribuidas de financiación indirecta; no se reproducen instrucciones de evasión."
         }
       ],
       "editorial": "No se verifica financiación ilícita, la existencia de pagos concretos ni su atribución a una organización."
@@ -16314,6 +16756,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Rechaza trasladar la corrupción de algunos actores al sistema entero."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:42:27–03:43:07",
+          "segmentRange": [
+            6040,
+            6060
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Explica la división de procedimientos complejos en piezas separadas."
         }
       ],
       "editorial": "La pertenencia a una misma recopilación o la coincidencia de etiquetas no demuestra una red delictiva única."
@@ -16498,6 +16953,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Emplea generalizaciones sobre frecuencia de irregularidades; no son mediciones acreditadas."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:49:22–04:50:56",
+          "segmentRange": [
+            7800,
+            7840
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue lo que observó directamente de lo que no pudo observar en una visita controlada."
         }
       ],
       "editorial": "No se adopta la negación de abusos ni se minimizan testimonios de víctimas; la entrevista no acredita su prevalencia."
@@ -16708,6 +17176,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe la actividad periodística como vocación pese a condiciones de precariedad."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "05:13:37–05:14:20",
+          "segmentRange": [
+            8430,
+            8451
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Reitera su motivación profesional y la vocación de defensa del periodismo."
         }
       ],
       "editorial": "Una motivación declarada no permite inferir altruismo ni licitud de actuaciones."
@@ -17720,6 +18201,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Expone la objeción a utilizar la presencia y ausencia de rastros como confirmación de una misma explicación."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:34:10–03:34:58",
+          "segmentRange": [
+            5820,
+            5840
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El periodista distingue una teoría no comprobada del origen documental de la investigación."
         }
       ],
       "editorial": "El relato no acredita el contenido de una actuación judicial concreta. La ausencia de rastros puede tener valor solo dentro de un modelo comprobable de detección."
@@ -18036,6 +18530,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconstruye una secuencia temporal atribuida de recepción y publicación de información."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:22:35–03:26:16",
+          "segmentRange": [
+            5520,
+            5620
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue la secuencia de circulación de información de la identificación del responsable."
         }
       ],
       "editorial": "Una fecha anterior o posterior no prueba ni descarta por sí sola una contribución causal; no se resuelve el caso concreto."
@@ -18069,6 +18576,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "El entrevistado y el entrevistador aclaran la diferencia entre una fuente del entorno y la persona a la que se refiere la discusión."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:23:23–03:24:56",
+          "segmentRange": [
+            5540,
+            5580
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "La proximidad al entorno del decisor no establece por sí sola conocimiento ni participación."
         }
       ],
       "editorial": "La distinción no acredita los relatos ni permite trasladar a una persona lo afirmado sobre su entorno."
@@ -18542,6 +19062,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Invoca la supuesta existencia de copias de documentación para cuestionar una inferencia sobre pérdida de información."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:24:05–03:25:40",
+          "segmentRange": [
+            5560,
+            5600
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Alegaciones sobre pérdida de comunicaciones y su relevancia para aclarar la secuencia; no comprobadas."
         }
       ],
       "editorial": "No se acredita la existencia de copias concretas ni se concluye la causa del incidente."
@@ -19146,6 +19679,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende la exposición a asuntos no seleccionados previamente por el lector."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:50:13–04:51:45",
+          "segmentRange": [
+            7820,
+            7860
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata cómo buscó otras perspectivas para complementar la visita institucional."
         }
       ],
       "editorial": "No se acredita la independencia efectiva del entrevistado ni su explicación jurídica de acceso a información."
@@ -19310,6 +19856,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre apoyo familiar, solidaridad y mediación informal."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:42:48–04:46:03",
+          "segmentRange": [
+            7640,
+            7720
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute dignidad y voluntad de expresión en contextos de privación de libertad."
         }
       ],
       "editorial": "Las anécdotas no constituyen una evaluación representativa del centro ni acreditan las acusaciones de maltrato."
@@ -19435,6 +19994,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su petición de explicación sobre la autorización de actuaciones."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:07:59–04:10:20",
+          "segmentRange": [
+            6720,
+            6780
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Diferencia recepción de materiales de la actuación previa de terceros, sin verificar licitud."
         }
       ],
       "editorial": "No se adopta su interpretación de la legislación ni se afirma actuación ilegal de terceros."
@@ -19494,6 +20066,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre constancia de registros personales; no se verifica su contenido."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:13:27–04:15:07",
+          "segmentRange": [
+            6860,
+            6900
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Aduce anotaciones personales como fuente de una reconstrucción histórica; requieren cotejo."
         }
       ],
       "editorial": "El análisis no accede a los diarios ni verifica su contenido; se respeta la distinción entre registro privado y evidencia publicada."
@@ -19665,6 +20250,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue rechazo de un dirigente y respeto a la necesidad de entender su apoyo electoral."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:22:49–04:24:53",
+          "segmentRange": [
+            7100,
+            7160
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Los interlocutores formulan posiciones discrepantes sobre la jefatura del Estado."
         }
       ],
       "editorial": "Se recoge una postura declarada, sin certificar la valoración de personas concretas."
@@ -19836,6 +20434,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión sobre apertura de relaciones comerciales, intereses generales y posibles ventajas de particulares."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:16:37–04:18:59",
+          "segmentRange": [
+            6940,
+            7000
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea una tensión entre representación exterior, intermediación comercial e interés particular."
         }
       ],
       "editorial": "No se verifican contratos o beneficios atribuidos ni se valida la comparación jurídica entre países."
@@ -19869,6 +20480,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato sobre registros que afirma haber autorizado y su alcance sobre otras comunicaciones."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:05:51–04:07:20",
+          "segmentRange": [
+            6660,
+            6700
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Distingue la obtención de un registro y su publicación; sus tesis jurídicas quedan por contrastar."
         }
       ],
       "editorial": "No se acredita la existencia, alcance o consentimiento válido de registros particulares; no se ofrecen técnicas de vigilancia."
@@ -19902,6 +20526,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce límites de tiempo y revisión de una gran cantidad de registros, y de su recuerdo de conversaciones."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:11:50–04:13:29",
+          "segmentRange": [
+            6820,
+            6860
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe un corpus documental voluminoso que requirió años de revisión."
         }
       ],
       "editorial": "No se validan los volúmenes alegados; conservar registros no equivale a haber examinado su contenido."
@@ -19994,6 +20631,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe dudas ante críticas y apoyo de colegas; la convicción no es prueba de veracidad."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:53:17–04:54:39",
+          "segmentRange": [
+            7900,
+            7940
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe presión por costes y compromiso de completar una entrevista; no prueba que el riesgo estuviera justificado."
         }
       ],
       "editorial": "Persistencia y convicción no son pruebas de verdad. No se adopta el modelo de confrontación como recomendación."
@@ -20073,6 +20723,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato atribuido sobre acceso a fondos reservados, ausencia percibida de control y progresión de apropiaciones."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:30:17–03:31:46",
+          "segmentRange": [
+            5720,
+            5760
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Descripción atribuida de prácticas irregulares incorporadas a decisiones rutinarias."
         }
       ],
       "editorial": "No se valida la anécdota ni se describen procedimientos para aprovechar controles deficientes."
@@ -20244,6 +20907,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata una consulta previa al aludido para comprobar su hipótesis."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:18:51–03:21:12",
+          "segmentRange": [
+            5420,
+            5480
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relato de discrepancia entre lo publicado y el desmentido; la comprobación sigue pendiente."
         }
       ],
       "editorial": "Se recoge un criterio profesional descrito por Chicote. No se certifican sus actuaciones concretas ni se sustituye el análisis jurídico de cada caso."
@@ -20303,6 +20979,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye presiones mediáticas a la reacción ante una investigación."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:40:55–03:43:07",
+          "segmentRange": [
+            6000,
+            6060
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discusión de intereses económicos y presión sobre un medio."
         }
       ],
       "editorial": "No se acreditan las imputaciones personales, las amenazas o los importes de pérdidas. No se ofrecen instrucciones para presionar a un medio."
@@ -20711,6 +21400,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona atribuir resultados políticos repetidos a supuesta ignorancia de votantes."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "05:09:42–05:11:10",
+          "segmentRange": [
+            8320,
+            8360
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El entrevistado critica la dificultad de responder a imputaciones indirectamente identificables."
         }
       ],
       "editorial": "Las anécdotas de la entrevista no representan a todos los votantes ni acreditan motivos colectivos."
@@ -21631,6 +22333,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue la posibilidad de exigir responsabilidad política de la suficiencia de pruebas penales."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:43:05–03:44:36",
+          "segmentRange": [
+            6060,
+            6100
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relaciona una resolución con responsabilidad y consecuencias parlamentarias."
         }
       ],
       "editorial": "Una dimisión o sanción política no demuestra culpabilidad penal, y la ausencia de condena no resuelve automáticamente toda valoración política."
@@ -21947,6 +22662,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera su valoración personal diferenciada de la exigencia de responsabilidades."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:00:32–04:01:14",
+          "segmentRange": [
+            6520,
+            6540
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Advierte que una relación personal puede sesgar la valoración de información."
         }
       ],
       "editorial": "La cordialidad declarada no demuestra independencia efectiva ni respalda las valoraciones sobre terceros."
@@ -22250,6 +22978,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relato de una investigación periodística y del posterior descubrimiento de intereses concurrentes de informantes."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "04:01:12–04:02:38",
+          "segmentRange": [
+            6540,
+            6580
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Enumera intereses diversos como posibles motivaciones de informantes."
         }
       ],
       "editorial": "No se validan acuerdos o conductas ilícitas ni se describe cómo ejercer presión mediante información."
@@ -22771,6 +23512,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión sobre desmentidos, comunicaciones reservadas y posibles consecuencias jurídicas."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:21:10–03:21:52",
+          "segmentRange": [
+            5480,
+            5500
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende la reserva de la identidad de la fuente y el riesgo de revelarla indirectamente."
         }
       ],
       "editorial": "No se determina quién divulgó documentación ni se valida la calificación jurídica de actuaciones concretas."
@@ -22909,9 +23663,1012 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Afirma haber contrastado su hipótesis con la persona aludida."
+        },
+        {
+          "sourceId": "F07",
+          "anchor": "03:25:39–03:27:07",
+          "segmentRange": [
+            5600,
+            5640
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "El relato distingue la línea de investigación de la identificación definitiva del responsable."
         }
       ],
       "editorial": "No se certifican las gestiones ni se presenta la confirmación verbal como sustituto de documentos no consultados."
+    },
+    {
+      "id": "idea-0376",
+      "title": "Deber de informar frente al perjuicio personal previsible",
+      "statement": "El periodista describe el conflicto entre la empatía por el afectado y su deber de publicar información de interés público. La decisión exige ponderar relevancia, necesidad y proporcionalidad del perjuicio, no indiferencia como regla general.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:18:08–03:18:53",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué interés público, alternativas menos lesivas y salvaguardas justifican la publicación?",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:18:08–03:18:53",
+          "segmentRange": [
+            5400,
+            5420
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0377",
+      "title": "Delegación a sociedades públicas y desplazamiento de controles",
+      "statement": "El entrevistado describe un traslado de funciones municipales a sociedades públicas como supuesto mecanismo de debilitamiento de la fiscalización. La forma societaria no demuestra por sí misma la existencia de irregularidades.",
+      "kind": "mecanismo",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:29:29–03:31:02",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar competencias, reglas de contratación, auditorías y controles efectivos antes y después de la delegación.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:29:29–03:31:02",
+          "segmentRange": [
+            5700,
+            5740
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0378",
+      "title": "Corrupción ofrecida desde el órgano autorizante frente a soborno solicitado por el particular",
+      "statement": "En su descripción del urbanismo municipal, el entrevistado distingue la iniciativa del agente público que propone una ventaja irregular de la del particular que busca obtenerla. Ambos mecanismos pueden coexistir y necesitan pruebas individualizadas.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:30:17–03:31:46",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién inicia la interacción, qué decisión se altera y qué contraprestación se acredita?",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:30:17–03:31:46",
+          "segmentRange": [
+            5720,
+            5760
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0379",
+      "title": "Espectáculo mediático frente a importancia institucional del caso",
+      "statement": "Se describe cómo la notoriedad de personajes y el formato televisivo pueden amplificar la atención a un procedimiento de corrupción. La atención pública no es una medida de su gravedad ni de la solidez de las pruebas.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:28:41–03:30:21",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar cobertura, gravedad judicial, recursos comprometidos y relevancia de los hechos, sin inferir equivalencias.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:28:41–03:30:21",
+          "segmentRange": [
+            5680,
+            5720
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0380",
+      "title": "Cooperación con la investigación frente a reconocimiento jurídico de la colaboración",
+      "statement": "Se comparan dos trayectorias de colaboradores de una investigación, según el entrevistado. La utilidad de una aportación no equivale automáticamente al cumplimiento de los requisitos de una atenuante, un indulto o una exención.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:46:52–03:49:02",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar sentencia, conductas propias, momento de colaboración, requisitos legales y decisiones de gracia.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:46:52–03:49:02",
+          "segmentRange": [
+            6160,
+            6220
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0381",
+      "title": "Relevancia política de una resolución frente a su alcance jurídico",
+      "statement": "La entrevista vincula una resolución judicial con una moción de censura. El uso político de una resolución debe distinguirse de su contenido, su firmeza, la responsabilidad declarada y su revisión posterior.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:42:27–03:44:36",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar el texto de las resoluciones, la iniciativa parlamentaria, los argumentos públicos y la secuencia temporal.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:42:27–03:44:36",
+          "segmentRange": [
+            6040,
+            6100
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0382",
+      "title": "Contribución del informante frente a mérito atribuido al periodista",
+      "statement": "El entrevistado sostiene que el periodismo de investigación depende en parte de fuentes que abren líneas de trabajo. Esto distingue la aportación inicial de la labor de contraste y publicación y cuestiona una explicación exclusivamente individual del éxito.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:50:30–03:53:08",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar quién aporta la pista, quién la comprueba y qué evidencia permite sostener los resultados.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:50:30–03:53:08",
+          "segmentRange": [
+            6260,
+            6320
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0383",
+      "title": "Pago por información frente a remuneración por participar en una producción",
+      "statement": "El entrevistado distingue comprar información de remunerar la participación de un entrevistado en un documental, y declara rechazar la primera práctica por sus riesgos deontológicos. La distinción no legitima automáticamente la segunda.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:58:32–04:00:14",
+        "exactQuote": false
+      },
+      "inquiry": "Precisar qué se remunera, quién decide el pago, si se declara y cómo afecta a los incentivos y a la fiabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:58:32–04:00:14",
+          "segmentRange": [
+            6460,
+            6510
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0384",
+      "title": "Fuentes personales frente a fuentes documentales",
+      "statement": "El periodista propone una clasificación de fuentes personales y documentales. Cada clase requiere procedimientos de comprobación propios, y un documento puede depender de una fuente personal para establecer su procedencia.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:59:52–04:00:35",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué es testimonio, qué es documento y qué cadena de procedencia, autenticidad y contexto existe?",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:59:52–04:00:35",
+          "segmentRange": [
+            6500,
+            6520
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0385",
+      "title": "Informante ocasional frente a confidente habitual",
+      "statement": "Se diferencia una aportación puntual de una relación sostenida de confianza. La continuidad puede facilitar la contextualización, pero también aumentar el riesgo de aceptar afirmaciones por afinidad.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "03:59:52–04:01:14",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar duración, independencia, historial de precisión y controles de contraste de cada fuente.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "03:59:52–04:01:14",
+          "segmentRange": [
+            6500,
+            6540
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0386",
+      "title": "Motivación interesada frente a valor informativo verificable",
+      "statement": "El periodista considera compatible una motivación interesada de la fuente con una información verdadera y relevante. Propone decidir por la veracidad y el interés para el público, sin confundir los incentivos con el resultado del contraste.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:01:12–04:02:38",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar la afirmación con pruebas independientes y evaluar relevancia pública y conflictos de interés.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:01:12–04:02:38",
+          "segmentRange": [
+            6540,
+            6580
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0387",
+      "title": "Asimetría de acceso a informantes y composición de puestos de poder",
+      "statement": "Se plantea que la composición de los cargos con acceso a información puede condicionar la composición de las fuentes periodísticas. La tesis requiere datos y no permite inferir capacidades individuales a partir de categorías demográficas.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:03:24–04:05:00",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar composición de puestos, acceso efectivo, áreas de cobertura y selección de fuentes.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:03:24–04:05:00",
+          "segmentRange": [
+            6600,
+            6640
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0388",
+      "title": "Documentar el contraste frente a divulgar su registro",
+      "statement": "El entrevistado distingue el registro de la diligencia profesional para acreditar un contraste de la difusión pública de ese registro. La justificación de conservarlo y la licitud de publicarlo son cuestiones separadas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:05:51–04:08:02",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar finalidad, contexto, consentimiento, normativa y necesidad de divulgar el registro.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:05:51–04:08:02",
+          "segmentRange": [
+            6660,
+            6720
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0389",
+      "title": "Recepción de documentos frente a licitud de su obtención originaria",
+      "statement": "El periodista diferencia su propia recepción de un documento de las acciones previas de quien lo entrega. No se adopta su interpretación jurídica: la evaluación exige considerar procedencia, participación, conocimiento y normas aplicables.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:07:59–04:10:20",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar la cadena de obtención, el interés público y el marco jurídico sin presumir licitud por el solo hecho de recibir el material.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:07:59–04:10:20",
+          "segmentRange": [
+            6720,
+            6780
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0390",
+      "title": "Regalo al titular de un cargo frente a incorporación al patrimonio público",
+      "statement": "En una discusión sobre obsequios a una jefatura de Estado se distingue el patrimonio personal del destino institucional de los bienes recibidos. La titularidad, declaración, aceptación y transferencia deben acreditarse separadamente.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:18:07–04:19:43",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar títulos de propiedad, registro patrimonial, reglas de regalos y transferencia efectiva.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:18:07–04:19:43",
+          "segmentRange": [
+            6980,
+            7020
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0391",
+      "title": "Balance histórico de un gobernante frente a responsabilidad por actuaciones concretas",
+      "statement": "Los interlocutores distinguen la evaluación de una contribución histórica de la valoración de conductas controvertidas posteriores. Los méritos de una etapa no prueban la corrección de otra ni las irregularidades invalidan automáticamente todo el balance histórico.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:19:41–04:21:57",
+        "exactQuote": false
+      },
+      "inquiry": "Separar periodos, logros, daños, estándares probatorios y responsabilidades jurídicas.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:19:41–04:21:57",
+          "segmentRange": [
+            7020,
+            7080
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0392",
+      "title": "Modo de acceso a la jefatura del Estado frente a desempeño institucional comparado",
+      "statement": "Se contraponen la objeción al carácter hereditario de la jefatura del Estado y una defensa pragmática de su funcionamiento. La existencia de países prósperos con distintos modelos no identifica por sí sola un efecto causal del diseño institucional.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:21:56–04:24:53",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar atribuciones, selección, rendición de cuentas, legitimidad y desempeño controlando diferencias entre países.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:21:56–04:24:53",
+          "segmentRange": [
+            7080,
+            7160
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0393",
+      "title": "Presupuesto directo frente a coste público integral de una institución",
+      "statement": "Se diferencia la dotación presupuestaria directa de la casa del jefe del Estado del gasto asociado que aparece en otras partidas públicas. Una estimación del coste total necesita un perímetro de consolidación y reglas para evitar duplicidades.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:24:51–04:26:18",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar partidas directas e indirectas, gastos compartidos, criterio de imputación y ejercicio presupuestario.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:24:51–04:26:18",
+          "segmentRange": [
+            7160,
+            7200
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0394",
+      "title": "Selección partidista de candidaturas frente a autonomía del representante",
+      "statement": "La conversación plantea que el control de las listas y las perspectivas de reelección pueden condicionar la independencia de los representantes. No se identifica como inexistencia de democracia ni se da por probado que todos voten siempre igual.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:26:16–04:28:45",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar selección de candidaturas, disciplina, reglas del mandato y votaciones disidentes observables.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:26:16–04:28:45",
+          "segmentRange": [
+            7200,
+            7260
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0395",
+      "title": "Concentración territorial del voto y conversión de votos en escaños",
+      "statement": "Se contrasta el rendimiento electoral de partidos con apoyos territorialmente concentrados y dispersos. La explicación requiere separar fórmula de reparto, magnitud de circunscripción, umbrales y distribución geográfica del voto.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:28:42–04:30:58",
+        "exactQuote": false
+      },
+      "inquiry": "Simular reparto con datos oficiales y escenarios alternativos de magnitud, circunscripción y fórmula, sin atribuir todo el efecto a un único factor.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:28:42–04:30:58",
+          "segmentRange": [
+            7260,
+            7320
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0396",
+      "title": "Cierre de centros de detención frente a restricciones de traslado y protección",
+      "statement": "La discusión sobre el cierre de un centro de detención plantea obstáculos para el traslado de personas no enjuiciadas: riesgo individual, garantías jurídicas, acogida y posibles represalias en el destino. No se presupone culpabilidad.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:32:27–04:33:57",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar situación individual, posibilidad de enjuiciamiento, obligaciones de protección y acuerdos de reasentamiento.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:32:27–04:33:57",
+          "segmentRange": [
+            7360,
+            7400
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0397",
+      "title": "Incentivos por entrega de detenidos y riesgo de identificaciones erróneas",
+      "statement": "El entrevistado atribuye a recompensas por la entrega de detenidos un posible incentivo para identificaciones erróneas. Es una hipótesis de diseño de incentivos, no una prueba de inocencia o culpabilidad de individuos.",
+      "kind": "mecanismo",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:33:13–04:33:57",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar los programas de recompensas, procedimientos de identificación, tasas de error y controles independientes.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:33:13–04:33:57",
+          "segmentRange": [
+            7380,
+            7400
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0398",
+      "title": "Visita institucional guiada frente a observación representativa",
+      "statement": "El entrevistado describe una visita con acceso selectivo, observación limitada y restricciones de entrevista. Lo observado en un recorrido controlado no representa necesariamente el funcionamiento ordinario de una institución.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:38:18–04:41:18",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar población accesible, exclusiones, criterios de selección y fuentes independientes complementarias.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:38:18–04:41:18",
+          "segmentRange": [
+            7520,
+            7600
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0399",
+      "title": "Voluntad de expresión de la persona observada frente a restricciones de acceso institucional",
+      "statement": "Se narra una tensión entre la voluntad de expresarse de una persona bajo custodia y restricciones impuestas al periodista. El argumento requiere ponderar derechos, seguridad, consentimiento y condiciones del acceso, sin recomendar eludir controles.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:44:23–04:46:03",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derechos estaban en juego, qué normas eran aplicables y qué vías legítimas de comunicación existían?",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:44:23–04:46:03",
+          "segmentRange": [
+            7680,
+            7720
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0400",
+      "title": "Régimen excepcional de detención y acceso efectivo a revisión judicial",
+      "statement": "La entrevista describe personas cuya situación de detención se prolongaba sin acusación formal según el periodista. La idea centra el análisis en los procedimientos de revisión, las garantías y la situación individual, no en la caracterización del grupo.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "04:42:48–04:44:28",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar base jurídica, duración, revisiones disponibles, decisiones judiciales y vías de impugnación.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "04:42:48–04:44:28",
+          "segmentRange": [
+            7640,
+            7680
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0401",
+      "title": "Hipótesis de radicalización como efecto adverso de abusos institucionales",
+      "statement": "Los interlocutores plantean que experiencias de abuso y privación de libertad pueden intensificar hostilidad o radicalización. Los relatos individuales no establecen causalidad ni autorizan generalizaciones sobre grupos.",
+      "kind": "tesis",
+      "domain": "Sociedad",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "05:00:56–05:02:46",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar trayectorias previas y posteriores, experiencias documentadas, casos negativos y factores alternativos; distinguir hostilidad de conducta violenta.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "05:00:56–05:02:46",
+          "segmentRange": [
+            8100,
+            8140
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0402",
+      "title": "Prestigio profesional y capacidad de resistencia ante restricciones editoriales",
+      "statement": "El periodista afirma que su mayor trayectoria y prestigio hacen más difícil silenciar su trabajo respecto al inicio de su carrera. Es una hipótesis sobre capacidad negociadora, no una medida observada de libertad editorial.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "05:02:43–05:03:27",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar decisiones editoriales, contratos, reputación y recursos de profesionales con distinta antigüedad.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "05:02:43–05:03:27",
+          "segmentRange": [
+            8140,
+            8160
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0403",
+      "title": "Evaluación de una obra frente a juicio moral de su autor",
+      "statement": "En la conversación final sobre cine y arte se plantea distinguir las cualidades de una obra de la valoración moral de quien la crea. No implica ignorar el contexto de producción ni el daño causado.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "05:07:12–05:08:51",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir mérito formal, contexto de producción, responsabilidad individual e implicaciones de la recepción.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "05:07:12–05:08:51",
+          "segmentRange": [
+            8260,
+            8300
+          ],
+          "speaker": "Javier Chicote y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0404",
+      "title": "Seudónimo identificable frente a posibilidad efectiva de réplica",
+      "statement": "El entrevistado critica las imputaciones dirigidas a personas identificables mediante seudónimos, porque pueden dificultar la réplica sin eliminar el perjuicio. Es una valoración editorial que debe ponderarse con el derecho a la privacidad y la protección de terceros.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "05:09:42–05:11:50",
+        "exactQuote": false
+      },
+      "inquiry": "¿La persona resulta identificable, existe interés público, se ofreció contraste y es necesaria la identificación explícita?",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "05:09:42–05:11:50",
+          "segmentRange": [
+            8320,
+            8380
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
+    },
+    {
+      "id": "idea-0405",
+      "title": "Adaptación del canal periodístico a los hábitos de la audiencia",
+      "statement": "El entrevistado concluye que los periodistas deben acudir a los espacios en los que se encuentra el público, incluso fuera de medios tradicionales. La distribución por nuevas plataformas no modifica por sí misma los estándares de verificación.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F07",
+        "title": "The Wild Project #312 — Entrevista a Javier Chicote",
+        "author": "Javier Chicote",
+        "location": "05:13:37–05:14:20",
+        "exactQuote": false
+      },
+      "inquiry": "Medir alcance incremental, diversidad de públicos y preservación de estándares editoriales según el formato.",
+      "evidence": [
+        {
+          "sourceId": "F07",
+          "anchor": "05:13:37–05:14:20",
+          "segmentRange": [
+            8430,
+            8451
+          ],
+          "speaker": "Javier Chicote",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        }
+      ],
+      "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
     }
   ],
   "edges": [
@@ -30969,6 +32726,690 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La confirmación de una fuente requiere comprobar independencia y suficiencia de evidencia.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-0848",
+      "from": "idea-0376",
+      "to": "idea-0072",
+      "kind": "matiza",
+      "note": "La conciencia moral requiere ponderar también el deber profesional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0849",
+      "from": "idea-0376",
+      "to": "idea-0310",
+      "kind": "presupone",
+      "note": "La diligencia de contraste es especialmente importante si se prevé un perjuicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0850",
+      "from": "idea-0377",
+      "to": "idea-0238",
+      "kind": "precisa",
+      "note": "La externalización de funciones puede cambiar el perímetro real de la supervisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0851",
+      "from": "idea-0377",
+      "to": "idea-0218",
+      "kind": "requiere_prueba",
+      "note": "La debilidad de controles requiere reconstruir los niveles de fiscalización aplicables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0852",
+      "from": "idea-0378",
+      "to": "idea-0306",
+      "kind": "ejemplifica",
+      "note": "La oferta sistemática de ventajas irregulares sería un indicio de normalización del abuso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0853",
+      "from": "idea-0378",
+      "to": "idea-0220",
+      "kind": "precisa",
+      "note": "Distingue la iniciativa del concedente de la mera existencia de discrecionalidad administrativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0854",
+      "from": "idea-0379",
+      "to": "idea-0320",
+      "kind": "relaciona",
+      "note": "El atractivo mediático puede competir con los criterios de calidad informativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0855",
+      "from": "idea-0379",
+      "to": "idea-0223",
+      "kind": "matiza",
+      "note": "La saliencia narrativa, al igual que la visual, puede distorsionar la percepción de magnitud.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0856",
+      "from": "idea-0380",
+      "to": "idea-0185",
+      "kind": "relaciona",
+      "note": "Los efectos jurídicos de colaborar influyen en los incentivos de los denunciantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0857",
+      "from": "idea-0380",
+      "to": "idea-0204",
+      "kind": "matiza",
+      "note": "La cooperación no elimina automáticamente la responsabilidad por conductas propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0858",
+      "from": "idea-0381",
+      "to": "idea-0341",
+      "kind": "precisa",
+      "note": "El alcance político de un procedimiento no es equivalente a una condena penal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0859",
+      "from": "idea-0381",
+      "to": "idea-0361",
+      "kind": "relaciona",
+      "note": "La revisión judicial puede modificar enunciados empleados previamente en la esfera política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0860",
+      "from": "idea-0382",
+      "to": "idea-0123",
+      "kind": "matiza",
+      "note": "Una contribución de la fuente no sustituye la corroboración independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0861",
+      "from": "idea-0382",
+      "to": "idea-0375",
+      "kind": "relaciona",
+      "note": "Una pista inicial debe distinguirse del trabajo que permite identificar y verificar el asunto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0862",
+      "from": "idea-0383",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "Los incentivos económicos pueden afectar al contenido que proporciona una fuente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0863",
+      "from": "idea-0383",
+      "to": "idea-0274",
+      "kind": "relaciona",
+      "note": "La forma de remuneración influye en la evaluación de independencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0864",
+      "from": "idea-0384",
+      "to": "idea-0128",
+      "kind": "precisa",
+      "note": "Los testimonios personales requieren distinguir observación directa e indirecta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0865",
+      "from": "idea-0384",
+      "to": "idea-0016",
+      "kind": "relaciona",
+      "note": "La autenticidad documental exige comprobar procedencia y custodia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0866",
+      "from": "idea-0385",
+      "to": "idea-0349",
+      "kind": "precisa",
+      "note": "La confianza acumulada no elimina la necesidad de un juicio independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0867",
+      "from": "idea-0385",
+      "to": "idea-0336",
+      "kind": "relaciona",
+      "note": "El tipo de relación no rebaja por sí solo el umbral probatorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0868",
+      "from": "idea-0386",
+      "to": "idea-0053",
+      "kind": "matiza",
+      "note": "Conocer incentivos permite orientar la verificación, pero no descartar automáticamente la información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0869",
+      "from": "idea-0386",
+      "to": "idea-0357",
+      "kind": "precisa",
+      "note": "Distingue interés paralelo del informante y criterio de publicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0870",
+      "from": "idea-0387",
+      "to": "idea-0012",
+      "kind": "relaciona",
+      "note": "La distribución institucional del acceso determina qué información está al alcance del periodista.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0871",
+      "from": "idea-0387",
+      "to": "idea-0271",
+      "kind": "requiere_prueba",
+      "note": "No basta una experiencia personal para estimar la distribución general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0872",
+      "from": "idea-0388",
+      "to": "idea-0130",
+      "kind": "precisa",
+      "note": "La conservación de registros sirve para acreditar actuaciones profesionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0873",
+      "from": "idea-0388",
+      "to": "idea-0301",
+      "kind": "matiza",
+      "note": "La participación en una comunicación no resuelve por sí sola el derecho a difundirla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0874",
+      "from": "idea-0389",
+      "to": "idea-0291",
+      "kind": "precisa",
+      "note": "La evaluación jurídica de la obtención no termina en el último receptor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0875",
+      "from": "idea-0389",
+      "to": "idea-0016",
+      "kind": "relaciona",
+      "note": "La procedencia es relevante para la autenticidad y para evaluar la licitud.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0876",
+      "from": "idea-0390",
+      "to": "idea-0196",
+      "kind": "precisa",
+      "note": "El destino del bien es una dimensión adicional a la motivación del donante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0877",
+      "from": "idea-0390",
+      "to": "idea-0137",
+      "kind": "relaciona",
+      "note": "La titularidad formal y el control efectivo no deben confundirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0878",
+      "from": "idea-0391",
+      "to": "idea-0020",
+      "kind": "precisa",
+      "note": "El mérito profesional o histórico no sustituye el análisis de responsabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0879",
+      "from": "idea-0391",
+      "to": "idea-0055",
+      "kind": "relaciona",
+      "note": "El aprendizaje histórico requiere incorporar resultados positivos y negativos sin selección interesada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0880",
+      "from": "idea-0392",
+      "to": "idea-0188",
+      "kind": "precisa",
+      "note": "La legitimidad del título no equivale al ejercicio efectivo de las funciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0881",
+      "from": "idea-0392",
+      "to": "idea-0093",
+      "kind": "requiere_prueba",
+      "note": "Una comparación internacional debe evitar inferir causalidad de casos ilustrativos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0882",
+      "from": "idea-0393",
+      "to": "idea-0182",
+      "kind": "relaciona",
+      "note": "El coste público exige identificar recursos consumidos, no solo una partida visible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0883",
+      "from": "idea-0393",
+      "to": "idea-0206",
+      "kind": "precisa",
+      "note": "El perímetro y las unidades del cálculo deben mantenerse coherentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0884",
+      "from": "idea-0394",
+      "to": "idea-0370",
+      "kind": "relaciona",
+      "note": "El control de candidaturas puede reforzar la centralización interna.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0885",
+      "from": "idea-0394",
+      "to": "idea-0147",
+      "kind": "precisa",
+      "note": "La dependencia del proceso de selección afecta a los incentivos de los cargos electos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0886",
+      "from": "idea-0395",
+      "to": "idea-0133",
+      "kind": "relaciona",
+      "note": "La distribución electoral puede afectar a la concentración de influencia parlamentaria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0887",
+      "from": "idea-0395",
+      "to": "idea-0222",
+      "kind": "relaciona",
+      "note": "Comparar partidos exige denominadores y ámbitos territoriales equivalentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0888",
+      "from": "idea-0396",
+      "to": "idea-0047",
+      "kind": "precisa",
+      "note": "La finalización de una privación de libertad depende de garantías y decisiones individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0889",
+      "from": "idea-0396",
+      "to": "idea-0287",
+      "kind": "relaciona",
+      "note": "La evaluación del riesgo debe evitar categorías colectivas automáticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0890",
+      "from": "idea-0397",
+      "to": "idea-0053",
+      "kind": "ejemplifica",
+      "note": "La recompensa puede alterar los incentivos de quien proporciona una identificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0891",
+      "from": "idea-0397",
+      "to": "idea-0204",
+      "kind": "requiere_prueba",
+      "note": "La imputación individual exige evidencia propia y garantías procesales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0892",
+      "from": "idea-0398",
+      "to": "idea-0228",
+      "kind": "precisa",
+      "note": "No observar algo en una visita restringida no demuestra su ausencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0893",
+      "from": "idea-0398",
+      "to": "idea-0271",
+      "kind": "relaciona",
+      "note": "Una muestra elegida por la institución no permite generalizar sin evaluar sesgo de selección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0894",
+      "from": "idea-0399",
+      "to": "idea-0301",
+      "kind": "precisa",
+      "note": "El consentimiento del interesado y los límites jurídicos de la publicación son dimensiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0895",
+      "from": "idea-0399",
+      "to": "idea-0248",
+      "kind": "relaciona",
+      "note": "El acceso controlado exige ponderar seguridad y supervisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0896",
+      "from": "idea-0400",
+      "to": "idea-0047",
+      "kind": "precisa",
+      "note": "La revisión efectiva es esencial para analizar una privación prolongada de libertad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0897",
+      "from": "idea-0400",
+      "to": "idea-0293",
+      "kind": "relaciona",
+      "note": "Una vía de recurso debe ser accesible y producir una decisión motivada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0898",
+      "from": "idea-0401",
+      "to": "idea-0156",
+      "kind": "relaciona",
+      "note": "Las experiencias adversas pueden modificar percepciones posteriores del riesgo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0899",
+      "from": "idea-0401",
+      "to": "idea-0265",
+      "kind": "requiere_prueba",
+      "note": "La inferencia causal no puede generalizarse a partir de casos aislados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0900",
+      "from": "idea-0402",
+      "to": "idea-0311",
+      "kind": "matiza",
+      "note": "La capacidad de resistir presión puede variar con la posición dentro de la organización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0901",
+      "from": "idea-0402",
+      "to": "idea-0056",
+      "kind": "cuestiona",
+      "note": "El ascenso puede aumentar autonomía negociadora, aunque en otros contextos también puede reducirla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0902",
+      "from": "idea-0403",
+      "to": "idea-0391",
+      "kind": "relaciona",
+      "note": "En ambos casos se separan criterios de evaluación sin borrar responsabilidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0903",
+      "from": "idea-0403",
+      "to": "idea-0003",
+      "kind": "relaciona",
+      "note": "La impresión sobre el autor no sustituye el análisis de la obra o del argumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0904",
+      "from": "idea-0404",
+      "to": "idea-0310",
+      "kind": "relaciona",
+      "note": "El derecho de respuesta exige que el afectado pueda identificar las afirmaciones que le conciernen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0905",
+      "from": "idea-0404",
+      "to": "idea-0342",
+      "kind": "precisa",
+      "note": "Omitir un nombre no elimina por sí solo el impacto reputacional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0906",
+      "from": "idea-0405",
+      "to": "idea-0159",
+      "kind": "relaciona",
+      "note": "La transformación digital cambia el acceso de la audiencia al periodismo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0907",
+      "from": "idea-0405",
+      "to": "idea-0319",
+      "kind": "matiza",
+      "note": "El formato de distribución no sustituye la calidad verificable de la información.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0908",
+      "from": "idea-0377",
+      "to": "idea-0378",
+      "kind": "relaciona",
+      "note": "Un perímetro de control debilitado puede aumentar la oportunidad de que un autorizante proponga ventajas indebidas; requiere comprobar el contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0909",
+      "from": "idea-0379",
+      "to": "idea-0381",
+      "kind": "matiza",
+      "note": "La repercusión mediática y política de un caso debe distinguirse del alcance de la resolución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0910",
+      "from": "idea-0380",
+      "to": "idea-0202",
+      "kind": "relaciona",
+      "note": "La ruptura interna puede producir colaboradores; su tratamiento jurídico condiciona los incentivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0911",
+      "from": "idea-0382",
+      "to": "idea-0384",
+      "kind": "relaciona",
+      "note": "El reconocimiento de contribuciones exige identificar el tipo de fuente y la aportación concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0912",
+      "from": "idea-0383",
+      "to": "idea-0386",
+      "kind": "relaciona",
+      "note": "La remuneración es una motivación potencial cuya existencia no determina por sí sola la veracidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0913",
+      "from": "idea-0385",
+      "to": "idea-0386",
+      "kind": "relaciona",
+      "note": "Una relación de confianza puede coexistir con intereses que deben evaluarse críticamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0914",
+      "from": "idea-0388",
+      "to": "idea-0389",
+      "kind": "relaciona",
+      "note": "Documentar la diligencia profesional no resuelve la licitud de todos los eslabones de obtención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0915",
+      "from": "idea-0390",
+      "to": "idea-0393",
+      "kind": "relaciona",
+      "note": "Distinguir patrimonio público de patrimonio personal ayuda a fijar el perímetro de recursos institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0916",
+      "from": "idea-0391",
+      "to": "idea-0392",
+      "kind": "matiza",
+      "note": "El balance de actuaciones de un titular no resuelve por sí solo la idoneidad del modelo de jefatura del Estado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0917",
+      "from": "idea-0394",
+      "to": "idea-0395",
+      "kind": "relaciona",
+      "note": "La selección de candidaturas y las reglas de traducción de votos en escaños son mecanismos distintos de representación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0918",
+      "from": "idea-0396",
+      "to": "idea-0400",
+      "kind": "presupone",
+      "note": "Las decisiones de traslado requieren aclarar la situación jurídica y las garantías de revisión de cada persona.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0919",
+      "from": "idea-0397",
+      "to": "idea-0400",
+      "kind": "relaciona",
+      "note": "La identificación incentivada es una razón adicional para exigir revisión individual de la detención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0920",
+      "from": "idea-0398",
+      "to": "idea-0399",
+      "kind": "relaciona",
+      "note": "Las restricciones al contacto con personas observadas limitan las perspectivas disponibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0921",
+      "from": "idea-0398",
+      "to": "idea-0401",
+      "kind": "matiza",
+      "note": "El acceso parcial no permite determinar el efecto causal de las condiciones de detención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0922",
+      "from": "idea-0402",
+      "to": "idea-0405",
+      "kind": "relaciona",
+      "note": "Acceder a otros canales puede alterar la dependencia de una organización editorial, sin garantizar independencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-0923",
+      "from": "idea-0404",
+      "to": "idea-0388",
+      "kind": "relaciona",
+      "note": "Documentar que se ha ofrecido réplica es relevante también cuando una identificación es indirecta.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -31447,10 +33888,50 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-09",
           "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash íntegro y lotes anteriores verificados. Extracción conceptual y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles íntimos, estereotipos, detalles operativos violentos y acusaciones personales como hechos.",
           "findings": "Autoprotección y tensiones organizativas atribuidas, cronología y contexto íntegro de correspondencia, reserva de comunicaciones, constancia notarial y distinción entre pista y verificación. Se omiten detalles privados. 6 ideas nuevas con primera referencia en este tramo."
+        },
+        {
+          "start": 5400,
+          "end": 6000,
+          "sha256": "f45f6d12cd13b8c67dd65168912543467ca867d157f190dac41faad3a5695050",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y último lote anterior verificados; hash de cada tramo calculado sobre las líneas de segmentos unidas con LF sin LF final. Extracción conceptual, deduplicación y referencias localizadas, sin contraste factual ni audiovisual. No se reproducen detalles íntimos ni operativos ni acusaciones como hechos.",
+          "findings": "Diligencia profesional, confidencialidad, atribución individual, controles de sociedades públicas, corrupción urbanística, cobertura mediática y financiación política."
+        },
+        {
+          "start": 6000,
+          "end": 6600,
+          "sha256": "5d3c6cbaa638b9abed939d36a9115105ed7463d8fbe9d3af6417d24283aea674",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y último lote anterior verificados; hash de cada tramo calculado sobre las líneas de segmentos unidas con LF sin LF final. Extracción conceptual, deduplicación y referencias localizadas, sin contraste factual ni audiovisual. No se reproducen detalles íntimos ni operativos ni acusaciones como hechos.",
+          "findings": "Presiones editoriales, piezas judiciales, incentivos y colaboración con la justicia, alcance político de resoluciones, mérito de informantes, remuneración, tipología de fuentes y verificación independiente."
+        },
+        {
+          "start": 6600,
+          "end": 7200,
+          "sha256": "53f86f314b05a251f482291ff764befb2c8f107a645a10083e1ae69c88fd0050",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y último lote anterior verificados; hash de cada tramo calculado sobre las líneas de segmentos unidas con LF sin LF final. Extracción conceptual, deduplicación y referencias localizadas, sin contraste factual ni audiovisual. No se reproducen detalles íntimos ni operativos ni acusaciones como hechos.",
+          "findings": "Distribución del acceso a información, diligencia y publicación de registros, procedencia documental, archivos, regalos institucionales, evaluación histórica, modelos de jefatura del Estado y perímetro presupuestario."
+        },
+        {
+          "start": 7200,
+          "end": 7800,
+          "sha256": "bf166b420370dd2e76bb894c855415b753eab29a1463f3a1709af58d03368e35",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y último lote anterior verificados; hash de cada tramo calculado sobre las líneas de segmentos unidas con LF sin LF final. Extracción conceptual, deduplicación y referencias localizadas, sin contraste factual ni audiovisual. No se reproducen detalles íntimos ni operativos ni acusaciones como hechos.",
+          "findings": "Listas electorales, autonomía del representante, conversión territorial del voto, garantías de personas detenidas, incentivos de identificación, sesgo de visitas guiadas y voluntad de expresión; se omiten detalles íntimos y operativos."
+        },
+        {
+          "start": 7800,
+          "end": 8451,
+          "sha256": "c5229f87f88594a2312c8594def156fb1ec811e7ae360fb43a8d8ba4b971e2d6",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y último lote anterior verificados; hash de cada tramo calculado sobre las líneas de segmentos unidas con LF sin LF final. Extracción conceptual, deduplicación y referencias localizadas, sin contraste factual ni audiovisual. No se reproducen detalles íntimos ni operativos ni acusaciones como hechos.",
+          "findings": "Complementación de fuentes, riesgo de generalización, hipótesis sobre efectos de abusos, prestigio y autonomía editorial, evaluación de obras, derecho de réplica y adaptación de formatos periodísticos. Despedida y publicidad no generan ideas políticas."
         }
       ],
-      "editorialTextComplete": false,
-      "reviewNote": "Cobertura parcial: 5400/8451 segmentos; siguiente índice 5400. Lectura consecutiva hasta 03:18:10. Se conservan las tesis y valoraciones atribuidas, distinguidas de comprobaciones documentales. No se han consultado resoluciones, documentos financieros, tesis o registros originales mencionados en la entrevista. Las discusiones políticas se sitúan en el momento de grabación. Se excluyen datos íntimos, estereotipos y detalles operativos violentos. Falta revisar el tramo final, contrastar hechos y cotejar audio."
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura textual completa: 8451/8451 segmentos hasta 05:14:20. Los argumentos y valoraciones se mantienen atribuidos. Se excluyen datos íntimos, estereotipos, detalles operativos violentos y técnicas de elusión de seguridad. No se han consultado los documentos, resoluciones, archivos ni datos estadísticos originales mencionados; queda pendiente la corroboración factual y el cotejo audiovisual. Siguiente fuente canónica: F08."
     }
   }
 };
