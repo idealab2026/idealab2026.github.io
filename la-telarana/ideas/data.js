@@ -191,6 +191,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute influencia de mensajes y procesos colectivos sobre percepción, sin validar generalizaciones."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:52:32–00:54:15",
+          "segmentRange": [
+            1340,
+            1380
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea que etiquetas ideológicas pueden encuadrar debates económicos; no acredita identidad de intereses entre partidos."
         }
       ],
       "editorial": "Mecanismo candidato, todavía sin referencias documentales incorporadas a este grafo."
@@ -2824,6 +2837,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute uso peyorativo de etiquetas relacionadas con patriotismo."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:57:15–00:59:35",
+          "segmentRange": [
+            1460,
+            1520
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Debate criterios de patriotismo y política exterior; se separan etiquetas de conductas verificables."
         }
       ],
       "editorial": "La intervención acredita esa interpretación y reivindicación, no que exista una campaña lingüística ni que sea exclusiva de una ideología."
@@ -4902,6 +4928,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye desmovilización a preferencia por comodidad y evitación de problemas; hipótesis no contrastada."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:24:16–00:30:06",
+          "segmentRange": [
+            640,
+            780
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Vincula bienestar y desmovilización en una interpretación sociológica no contrastada."
         }
       ],
       "editorial": "No se acredita una política deliberada de desmovilización ni que el bienestar reduzca necesariamente la participación."
@@ -5170,6 +5209,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta conductas observadas como indicios de conocimiento previo, sin poder descartar explicaciones alternativas."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:26:16–01:28:32",
+          "segmentRange": [
+            2160,
+            2220
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula atribuciones causales sobre incidentes de infraestructura; no se adopta ninguna sin informes técnicos."
         }
       ],
       "editorial": "Objeción editorial: la ausencia de una explicación satisfactoria no demuestra intencionalidad ni confirma una agresión."
@@ -5712,6 +5764,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Describe el efecto reputacional que atribuye a una cobertura y reconoce límites de su conocimiento."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:51:50–00:52:35",
+          "segmentRange": [
+            1320,
+            1340
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute percepción pública de una imagen institucional en un contexto de duelo."
         }
       ],
       "editorial": "La reiteración relatada no prueba una intención editorial común ni su efecto causal."
@@ -6117,6 +6182,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Señala la retroalimentación de creencias en comunidades digitales."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:16:45–00:17:27",
+          "segmentRange": [
+            440,
+            460
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Relata un caso de pronóstico supuestamente contrario a preferencias jerárquicas; falta cotejo del informe."
         }
       ],
       "editorial": "No se valida el porcentaje de informes falsos que afirma el entrevistado."
@@ -6783,6 +6861,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Formula un pronóstico político temporal; queda por comprobar su fecha, contenido y resultado."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:16:45–00:18:06",
+          "segmentRange": [
+            440,
+            480
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Se menciona una predicción histórica cuyo documento, fecha y resultado específico deben contrastarse."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:28:30–01:29:22",
+          "segmentRange": [
+            2220,
+            2240
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula un pronóstico electoral; requiere horizonte, criterios de evaluación y contraste posterior."
         }
       ],
       "editorial": "No se certifica aquí ningún acierto ni se trata el pronóstico como acontecimiento futuro seguro."
@@ -6927,6 +7031,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Distingue opiniones privadas y deberes de representación exterior."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:58:42–01:03:11",
+          "segmentRange": [
+            1500,
+            1600
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea una valoración de la imagen y posición exterior de España respecto de otros países."
         }
       ],
       "editorial": "La tesis no valida los escenarios o actuaciones internacionales narrados."
@@ -7136,6 +7253,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye decisiones nacionales a presiones internacionales; no se da por probado el mecanismo."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:57:57–01:02:25",
+          "segmentRange": [
+            1480,
+            1580
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona autonomía de decisiones exteriores y fiabilidad de alianzas; no se aceptan como hechos los escenarios hipotéticos."
         }
       ],
       "editorial": "No se corroboran las operaciones ni los intereses concretos atribuidos."
@@ -7221,6 +7351,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye valor político a símbolos nacionales y gestos públicos; las motivaciones no se corroboran."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:10:40–00:13:44",
+          "segmentRange": [
+            280,
+            360
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta presencia y ausencia institucional en una recepción pública; la motivación no está demostrada."
         }
       ],
       "editorial": "No se prueba que un símbolo o gesto explique por sí solo decisiones internacionales."
@@ -8005,6 +8148,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta el acceso a responsables como posible fuente de influencia; no se acreditan pagos o relaciones."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:53:19–00:55:00",
+          "segmentRange": [
+            1360,
+            1400
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Formula una crítica del poder económico y concentración de recursos; no se adoptan imputaciones generales."
         }
       ],
       "editorial": "No se acreditan las cantidades o conductas ilícitas relatadas."
@@ -9012,6 +9168,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute desigualdad de capacidades de los Estados para hacer valer normas internacionales."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:03:51–01:05:31",
+          "segmentRange": [
+            1620,
+            1660
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Critica el diseño y aplicación desigual de reglas multilaterales; requiere examen de normas y casos."
         }
       ],
       "editorial": "No se valida la valoración comparativa de los países ni se justifica vulnerar derechos."
@@ -9261,6 +9430,32 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Construye una analogía entre episodios históricos y políticos; analogía no demuestra equivalencia."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:21:47–00:23:22",
+          "segmentRange": [
+            580,
+            620
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Establece analogías entre periodos históricos y políticos; no demuestran equivalencia institucional."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:13:04–01:13:55",
+          "segmentRange": [
+            1840,
+            1860
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Critica analogías con episodios históricos anteriores; la comparabilidad requiere criterios explícitos."
         }
       ],
       "editorial": "Objeción editorial; no se reproducen imputaciones ni datos personales de las comparaciones."
@@ -10296,6 +10491,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discuten la construcción de una imagen pública de la jefatura del Estado, sin dar por probada la interpretación alternativa."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:10:33–01:12:21",
+          "segmentRange": [
+            1780,
+            1820
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta percepciones actuales de amenaza como herencias históricas; no se confirma esa explicación causal."
         }
       ],
       "editorial": "Las versiones históricas de la entrevista no se presentan como consenso historiográfico."
@@ -10460,6 +10668,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende tolerancia y convivencia política, sin adoptar generalizaciones de carácter colectivo."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:08:46–01:10:36",
+          "segmentRange": [
+            1740,
+            1780
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Defiende una base moral común; se excluyen caracterizaciones hostiles de colectivos y generalizaciones identitarias."
         }
       ],
       "editorial": "Se registra una valoración positiva de la convivencia, no una medición de ausencia de conflictos."
@@ -10545,6 +10766,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute dependencia exterior y posibles cambios de socios."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:16:19–01:17:57",
+          "segmentRange": [
+            1920,
+            1960
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca intercambios culturales entre sociedades como argumento para preservar relaciones."
         }
       ],
       "editorial": "No se avalan propuestas coercitivas ni se confunde interdependencia con control unilateral."
@@ -11468,6 +11702,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La ficha atribuye a una investigación posibles comisiones a cambio de facilitar relaciones con la administración."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:30:50–00:33:17",
+          "segmentRange": [
+            800,
+            860
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea una hipótesis de captura de instituciones por actores políticos; no se acreditan casos concretos."
         }
       ],
       "editorial": "No se acredita el acuerdo ni se reproducen detalles sobre vigilancia o personas privadas."
@@ -11768,6 +12015,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Remite a documentos y fuentes que afirma haber conocido, no consultados en esta revisión."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:05:23–00:06:06",
+          "segmentRange": [
+            140,
+            160
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Apela a un recuerdo familiar sobre reclutamiento; se registra como testimonio indirecto."
         }
       ],
       "editorial": "La atribución textual no valida el contenido de rumores o testimonios indirectos."
@@ -12115,6 +12375,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión sobre concentración de representación y distribución territorial del voto."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:37:23–00:40:47",
+          "segmentRange": [
+            960,
+            1040
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone una explicación de cambios de posicionamiento de formaciones políticas; pendiente de evidencia."
         }
       ],
       "editorial": "No se prueba que un actor haya provocado deliberadamente las divisiones descritas."
@@ -12240,6 +12513,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Argumento sobre evolución social y cambio de demanda de determinados servicios."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:34:07–00:36:35",
+          "segmentRange": [
+            880,
+            940
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute evolución de normas y concepciones morales; sin adoptar estereotipos ni valoraciones sobre grupos."
         }
       ],
       "editorial": "No se adoptan las generalizaciones sobre orientación sexual o prácticas íntimas expuestas en la entrevista."
@@ -13797,6 +14083,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Interpreta una experiencia adversa como cambio personal favorable."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:07:28–00:10:41",
+          "segmentRange": [
+            200,
+            280
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe experiencias adversas en detención a partir de testimonios históricos; no se reproducen detalles degradantes."
         }
       ],
       "editorial": "No se formula diagnóstico psicológico ni se establece una relación causal universal."
@@ -14204,6 +14503,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Diferencia capacidad material de intervención y sostenibilidad de operaciones, sin generalizar sobre grupos."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:15:23–01:17:11",
+          "segmentRange": [
+            1900,
+            1940
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute sostenibilidad de conflictos prolongados; se excluyen estereotipos sobre poblaciones."
         }
       ],
       "editorial": "No se adoptan descalificaciones colectivas ni se ofrecen detalles operativos o recomendaciones militares."
@@ -14545,6 +14857,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Especula sobre pérdida de cohesión del círculo dirigente."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:18:03–00:21:49",
+          "segmentRange": [
+            480,
+            580
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Interpreta cambios de composición y orientación de élites políticas; no se dan por acreditados todos los detalles."
         }
       ],
       "editorial": "Las etiquetas de facción simplifican la realidad; no equivalen sin más a partidos contemporáneos."
@@ -14676,6 +15001,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La ficha presenta supuestos intercambios de favores e intermediación en acceso a la administración."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:21:13–01:22:06",
+          "segmentRange": [
+            2040,
+            2060
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Plantea un mecanismo de redes clientelares y extensión de influencia institucional; sin asumir acusaciones."
         }
       ],
       "editorial": "La estructura piramidal es una interpretación de los casos expuestos, no un grafo de relaciones históricas comprobadas."
@@ -15253,6 +15591,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "La fuente atribuye un importe de fraude fiscal que, de acreditarse, sería relevante para el análisis del perjuicio público."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:55:50–00:57:16",
+          "segmentRange": [
+            1420,
+            1460
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Afirma un desplazamiento de gasto público; las magnitudes y costes requieren reconstrucción presupuestaria."
         }
       ],
       "editorial": "No se toman como cifras verificadas las proporciones ilustrativas de la entrevista."
@@ -16518,6 +16869,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Discusión sobre oratoria, demandas sociales, estilo de vida y uso político del periodismo."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:23:21–00:25:14",
+          "segmentRange": [
+            620,
+            660
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Contrapone crecimiento agregado y beneficios distribuidos; falta comprobar indicadores de protección y distribución."
         }
       ],
       "editorial": "La valoración histórica es de los participantes; no se equipara automáticamente nivel de vida con incoherencia política."
@@ -17650,6 +18014,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Ficha que vincula una contratación financiada con fondos europeos con revisión de ofertas e intervención de órganos de investigación."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:54:58–00:56:40",
+          "segmentRange": [
+            1400,
+            1440
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona asignaciones y compras públicas; para evaluarlas hacen falta contratos, entregas, ejecución y auditorías; no se incorporan afirmaciones médicas no contrastadas."
         }
       ],
       "editorial": "La intervención de un órgano supervisor no acredita automáticamente una irregularidad."
@@ -17886,6 +18263,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reconoce posibles asimetrías de selección de temas en función de la orientación editorial."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:29:19–01:31:02",
+          "segmentRange": [
+            2240,
+            2280
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca posibles diferencias de población objetivo y cobertura; se requiere consultar fichas técnicas y universos oficiales."
         }
       ],
       "editorial": "Limitar el ámbito de una recopilación es legítimo; no permite por sí solo conclusiones sobre superioridad, exclusividad o frecuencia relativa de corrupción."
@@ -19664,6 +20054,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye a un dirigente la utilización de una identidad colectiva para responder a críticas personales."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:19:33–01:20:29",
+          "segmentRange": [
+            2000,
+            2020
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona trasladar el desacuerdo con un gobierno a su patrimonio cultural; los ejemplos concretos no se verifican."
         }
       ],
       "editorial": "No se atribuye intención manipuladora como hecho ni se identifica a una comunidad con conductas individuales."
@@ -20517,6 +20920,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Ofrece impresiones de composición de población penitenciaria; no son una muestra representativa."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:28:30–01:31:02",
+          "segmentRange": [
+            2220,
+            2280
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute diferencias de cobertura y tamaño muestral entre encuestas; las cifras concretas no se han comprobado."
         }
       ],
       "editorial": "Los porcentajes y la ausencia alegada de casos no están verificados. No se infiere impunidad profesional de esta anécdota."
@@ -21002,6 +21418,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Utiliza una metáfora para describir su hipótesis sobre el efecto reputacional."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:44:42–00:46:23",
+          "segmentRange": [
+            1140,
+            1180
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye a estrategias de antagonismo efectos electorales adversos; no se confirma causalidad."
         }
       ],
       "editorial": "La explicación causal y las intenciones atribuidas a partidos no quedan probadas. Se conserva el mecanismo general sin diseñar estrategias de influencia."
@@ -21572,6 +22001,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relata dificultades en condiciones de detención y atención; sin corroboración ni detalles sanitarios privados."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:07:28–00:10:41",
+          "segmentRange": [
+            200,
+            280
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute condiciones de privación de libertad descritas en memorias, sin verificarlas."
         }
       ],
       "editorial": "Las anécdotas no constituyen una evaluación representativa del centro ni acreditan las acusaciones de maltrato."
@@ -21887,6 +22329,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reflexiona sobre cambios de conducta tras permanecer en el poder."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:20:14–00:21:49",
+          "segmentRange": [
+            540,
+            580
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Describe transformación y subordinación de una organización política dentro de un régimen."
         }
       ],
       "editorial": "No se valida la interpretación de motivaciones privadas ni se equipara adaptación política con corrupción."
@@ -22629,6 +23084,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión de posiciones económicas y sociales, diversidad de corrientes y límites de clasificación binaria."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:47:02–00:48:45",
+          "segmentRange": [
+            1200,
+            1240
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Cuestiona que etiquetas políticas describan todas las dimensiones de un programa."
         }
       ],
       "editorial": "La autoubicación ideológica no acredita la posición objetiva de otras personas o partidos."
@@ -23641,6 +24109,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Atribuye a exigencias de acreditación incentivos organizativos que deben contrastarse."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:24:39–01:27:08",
+          "segmentRange": [
+            2120,
+            2180
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye prioridad a retención del poder frente a resultados de gobierno; se registra como hipótesis."
         }
       ],
       "editorial": "La supervivencia de una organización puede ser legítima; no se presume desviación de finalidad ni motivaciones de políticos."
@@ -25272,6 +25753,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Sostiene que una investigación podría exponer a actores de distintos partidos; no se aceptan imputaciones ni detalles íntimos."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:33:14–00:34:10",
+          "segmentRange": [
+            860,
+            880
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Expresa una hipótesis de tolerancia recíproca entre competidores políticos."
         }
       ],
       "editorial": "No se acredita un pacto ni se presume que la falta de crítica sea evidencia de corrupción."
@@ -26089,6 +26583,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Relaciona valoración de un legado histórico con conductas posteriores, sin validar la interpretación."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:22:37–00:26:01",
+          "segmentRange": [
+            600,
+            680
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Emite una valoración histórica centrada en prosperidad económica; requiere separar otros resultados, libertades y responsabilidades."
         }
       ],
       "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
@@ -26188,6 +26695,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos; no se da por acreditada su veracidad."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:30:50–00:31:32",
+          "segmentRange": [
+            800,
+            820
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Discute tensiones entre representación del elector e intereses del partido."
         }
       ],
       "editorial": "Formulación editorial a partir del discurso de F07; no certifica las afirmaciones ni sustituye contraste documental y audiovisual."
@@ -27005,6 +27525,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Reitera reconstrucción retrospectiva de recuerdos; no acredita exactitud por la intensidad de la rememoración."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:08:21–00:10:41",
+          "segmentRange": [
+            220,
+            280
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Invoca memorias de prisioneros como fuentes de la novela; no se han consultado las obras originales."
         }
       ],
       "editorial": "Formulación editorial basada en F08; las alegaciones y valoraciones siguen atribuidas y no constituyen corroboración independiente."
@@ -27572,6 +28105,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:26:45–00:30:06",
+          "segmentRange": [
+            700,
+            780
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye adaptación al poder y conformidad a grupos sociales; se evita aceptar las generalizaciones."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -27671,6 +28217,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:49:19–00:51:07",
+          "segmentRange": [
+            1260,
+            1300
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Propone relación entre utilización y mantenimiento de infraestructura; no se acreditan magnitudes ni causas."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -27737,6 +28296,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "00:49:19–00:51:51",
+          "segmentRange": [
+            1260,
+            1320
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye un fallo de infraestructura a decisiones políticas; falta investigación técnica independiente."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -28331,6 +28903,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Pasaje donde se desarrolla el argumento o distinción descritos. La lectura acredita su aparición, no su veracidad."
+        },
+        {
+          "sourceId": "F10",
+          "anchor": "01:27:05–01:28:32",
+          "segmentRange": [
+            2180,
+            2220
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Atribuye fragilidad de suministro a una política energética; se requiere análisis técnico y documental."
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
@@ -28433,6 +29018,996 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "Formulación editorial basada en F09. Las alegaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente."
+    },
+    {
+      "id": "idea-0459",
+      "title": "Ficción histórica frente a reconstrucción documental de acontecimientos",
+      "statement": "El escritor explica cómo combina memorias de soldados, documentación histórica y una trama novelesca que pasa por distintos géneros. El contexto documentado y los personajes o episodios de ficción deben distinguirse al utilizar la novela como punto de partida de investigación.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:13:42–00:16:06",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar qué episodios proceden de documentos consultables, qué elementos son ficción y qué inferencias son recreaciones literarias.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:13:42–00:16:06",
+          "segmentRange": [
+            360,
+            420
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0460",
+      "title": "Voluntariedad formal del alistamiento frente a condicionantes de la decisión",
+      "statement": "El escritor describe motivos de alistamiento que exceden la adhesión ideológica y una supuesta evolución de los incentivos durante la guerra. El carácter formalmente voluntario no basta para caracterizar el grado de libertad de cada decisión. Las modalidades históricas de reclutamiento no se dan por verificadas.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:04:32–00:06:06",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar expedientes, testimonios diversos, reglas de reclutamiento y evidencia de incentivos económicos, políticos o coercitivos.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:04:32–00:06:06",
+          "segmentRange": [
+            120,
+            160
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0461",
+      "title": "Cambio de percepción del riesgo y disposición a participar en una guerra",
+      "statement": "Se propone que el conocimiento de los costes de una guerra puede modificar la disposición de los potenciales participantes. Se distingue la percepción inicial del conflicto de la información disponible tras un periodo de combate.",
+      "kind": "mecanismo",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:04:32–00:06:06",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar series de alistamiento, condiciones, incentivos y conocimiento de riesgos a lo largo del tiempo; controlar cambios en la elegibilidad.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:04:32–00:06:06",
+          "segmentRange": [
+            120,
+            160
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0462",
+      "title": "Comparación de magnitudes históricas frente a ventanas temporales equivalentes",
+      "statement": "La conversación propone comparar pérdidas ocurridas en episodios históricos de distinta duración y reconoce incertidumbre sobre cifras. Una comparación válida debe distinguir total acumulado, tasa temporal, categoría de pérdidas y alcance poblacional; no se valida la afirmación de un máximo histórico.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:06:03–00:08:23",
+        "exactQuote": false
+      },
+      "inquiry": "Definir universo, unidad, periodo y fuente documental comunes; no utilizar una comparación de métricas heterogéneas como prueba.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:06:03–00:08:23",
+          "segmentRange": [
+            160,
+            220
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0463",
+      "title": "Recepción pública de retornados frente a alineamiento diplomático del gobierno",
+      "statement": "El entrevistado interpreta una recepción de antiguos prisioneros y la ausencia que atribuye al jefe del Estado en relación con cambios de alineamiento exterior. La respuesta social, la representación institucional y los intereses diplomáticos son dimensiones distintas; el motivo histórico no se acredita por la sola ausencia.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:10:40–00:13:44",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar registros del acto, prensa contemporánea, correspondencia diplomática y decisiones oficiales; contrastar motivos alternativos.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:10:40–00:13:44",
+          "segmentRange": [
+            280,
+            360
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0464",
+      "title": "Capacidad industrial y sostenibilidad material frente a pronósticos de victoria",
+      "statement": "Los interlocutores narran un supuesto análisis militar histórico que ponderaba industria y recursos humanos en vez de acomodarse al resultado políticamente esperado. La anécdota no prueba la existencia o fecha del informe mencionado; el criterio analítico consiste en incorporar capacidades sostenibles y contrastar el pronóstico.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:16:45–00:18:06",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar el documento original, su fecha y supuestos; comparar recursos, capacidad industrial y predicciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:16:45–00:18:06",
+          "segmentRange": [
+            440,
+            480
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0465",
+      "title": "Afinidad ideológica declarada frente a adaptación estratégica de alianzas",
+      "statement": "El escritor interpreta cambios de orientación diplomática como adaptación pragmática de un régimen a la evolución internacional. Se distingue el alineamiento observable de una convicción ideológica interna, que no puede inferirse automáticamente de símbolos, acuerdos o cambios de retórica.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:18:03–00:21:02",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar documentos y actuaciones de cada periodo, relaciones exteriores, incentivos y continuidad de prácticas; distinguir descripción y juicio histórico.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:18:03–00:21:02",
+          "segmentRange": [
+            480,
+            560
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0466",
+      "title": "Transformación de movimientos políticos en estructuras burocráticas",
+      "statement": "El escritor describe una transformación de organizaciones políticas mediante unificación, reasignación de funciones y cambios de élites. Se formula como mecanismo de cambio organizativo, no como una validación de su caracterización global de un régimen autoritario.",
+      "kind": "mecanismo",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:20:14–00:21:49",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar normas, autonomía, funciones, miembros, recursos, capacidad de disenso y prácticas de distintos periodos.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:20:14–00:21:49",
+          "segmentRange": [
+            540,
+            580
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0467",
+      "title": "Crecimiento agregado frente a distribución de prosperidad y protección laboral",
+      "statement": "El entrevistado elogia una supuesta combinación histórica de crecimiento económico y protección laboral. El análisis requiere separar crecimiento agregado, distribución de ingresos, condiciones de trabajo y derechos civiles y políticos, sin inferir legitimidad ni éxito integral a partir de indicadores económicos aislados.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:23:21–00:25:14",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar series de renta real, distribución, empleo, vivienda, protección social, libertades y contrafactuales históricos.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:23:21–00:25:14",
+          "segmentRange": [
+            620,
+            660
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0468",
+      "title": "Periodización de un régimen frente a interpretación histórica monolítica",
+      "statement": "El escritor critica tratar varias décadas de un régimen como una realidad invariable. Distinguir etapas, instituciones, políticas y élites no implica negar continuidades, represión o características comunes del régimen.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:25:11–00:26:01",
+        "exactQuote": false
+      },
+      "inquiry": "Definir puntos de cambio, indicadores y fuentes por periodo; identificar simultáneamente transformaciones y continuidades.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:25:11–00:26:01",
+          "segmentRange": [
+            660,
+            680
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0469",
+      "title": "Ausencia de disenso observable frente a consentimiento político efectivo",
+      "statement": "El entrevistado interpreta la escasa oposición que atribuye a un periodo autoritario como apoyo social generalizado. Se introduce una objeción metodológica: la expresión pública del disenso depende de libertades, represión, autocensura y costes, por lo que su ausencia no acredita consentimiento ni permite estimar porcentajes de apoyo.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:25:11–00:28:24",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar fuentes diversas, reglas de participación, mecanismos de represión, expresión privada, exilio y límites de medición de preferencias.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:25:11–00:28:24",
+          "segmentRange": [
+            660,
+            740
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0470",
+      "title": "Continuidad sociológica entre regímenes frente a equivalencia institucional",
+      "statement": "De Prada propone una analogía entre conductas de adaptación al poder en dos periodos políticos. La semejanza de un supuesto patrón sociológico no acredita equivalencia entre una dictadura y una democracia ni continuidad de todas sus instituciones o grupos de apoyo.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:22:37–00:30:06",
+        "exactQuote": false
+      },
+      "inquiry": "Definir comportamiento concreto, medirlo con datos comparables y distinguir derechos, elecciones, controles y estructuras de gobierno de cada periodo.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:22:37–00:30:06",
+          "segmentRange": [
+            600,
+            780
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0471",
+      "title": "Definición constitucional del Estado frente a identificación con una ideología partidista",
+      "statement": "El entrevistado deduce una identificación ideológica a partir de la fórmula constitucional de Estado social y democrático de Derecho. Se distingue un marco constitucional compartido de los programas de partidos y sus interpretaciones políticas; la fórmula no acredita por sí sola una equivalencia partidista.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:28:22–00:30:06",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar texto constitucional, jurisprudencia, pluralismo y programas políticos distintos compatibles con sus principios.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:28:22–00:30:06",
+          "segmentRange": [
+            740,
+            780
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0472",
+      "title": "Representación partidista frente a captura de ámbitos institucionalmente autónomos",
+      "statement": "El escritor critica la supuesta extensión del control partidista más allá de la representación política hacia entidades con funciones propias. La representación democrática, el nombramiento legal y la captura efectiva de una institución son fenómenos distintos; no se acreditan las imputaciones concretas.",
+      "kind": "tesis",
+      "domain": "Derecho e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:30:50–00:33:17",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar reglas de nombramiento, autonomía, interferencias documentadas, conflictos de interés y resultados, evitando generalizar a todas las instituciones.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:30:50–00:33:17",
+          "segmentRange": [
+            800,
+            860
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0473",
+      "title": "Estabilidad de principios normativos frente a evolución de su interpretación",
+      "statement": "El escritor contrapone una concepción estable de la naturaleza humana a lo que considera evolución de derechos y normas. Se registra como debate filosófico entre estabilidad, interpretación histórica y reconocimiento jurídico, sin adoptar su caracterización de los derechos humanos ni reproducir expresiones denigrantes.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:33:14–00:36:35",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir argumentos morales, interpretaciones jurídicas, cambios legislativos y hechos descriptivos; contrastar textos y corrientes filosóficas diversas.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:33:14–00:36:35",
+          "segmentRange": [
+            860,
+            940
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0474",
+      "title": "Discrepancia sobre una política frente a desacuerdo sobre sus premisas normativas",
+      "statement": "El entrevistado sostiene que ciertas alternativas políticas disputan las aplicaciones de una premisa sin cuestionar su fundamento. Esta distinción entre controversia sobre medios y desacuerdo sobre fines o principios puede aplicarse sin adoptar las posturas morales del entrevistado.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:40:45–00:45:35",
+        "exactQuote": false
+      },
+      "inquiry": "Formular premisas, valores en conflicto, consecuencias, derechos relevantes y argumentos alternativos antes de evaluar una política.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:40:45–00:45:35",
+          "segmentRange": [
+            1040,
+            1160
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0475",
+      "title": "Exención individual frente a modificación de estándares educativos comunes",
+      "statement": "La conversación contrapone permitir que una familia se excluya de ciertos contenidos educativos y cambiar los estándares aplicables al conjunto del alumnado. Se registra la diferencia entre instrumentos de política, no las afirmaciones sobre los efectos de contenidos concretos.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:43:10–00:45:35",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar objetivos educativos, derechos de menores y familias, criterios pedagógicos, evidencia de efectos, pluralismo y alternativas de regulación.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:43:10–00:45:35",
+          "segmentRange": [
+            1100,
+            1160
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0476",
+      "title": "Movilización por antagonismo frente a adhesión sostenida a una propuesta",
+      "statement": "De Prada sostiene que una estrategia política confrontativa puede movilizar a sus adversarios y que una alternativa atractiva puede generar adhesión más duradera. El efecto no se presume universal ni se valida la explicación electoral concreta que ofrece.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:44:42–00:47:05",
+        "exactQuote": false
+      },
+      "inquiry": "Medir movilización, polarización, cambio de preferencias y persistencia de apoyo; comparar estrategias y controlar condiciones electorales.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:44:42–00:47:05",
+          "segmentRange": [
+            1140,
+            1200
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0477",
+      "title": "Titularidad pública de una infraestructura frente a régimen de acceso de operadores",
+      "statement": "El entrevistado critica que operadores distintos utilicen infraestructura financiada públicamente y propone alternativas. La propiedad de la red, las condiciones de acceso, los cánones, la competencia y el mantenimiento son dimensiones separadas. No se da por cierto que el acceso sea gratuito o que el modelo causara un incidente.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:49:19–00:51:51",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar propiedad, regulación de acceso, cánones, obligaciones de mantenimiento, financiación, utilización y resultados de seguridad y servicio.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:49:19–00:51:51",
+          "segmentRange": [
+            1260,
+            1320
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0478",
+      "title": "Representación visual de empatía pública frente a efectos de la comunicación institucional",
+      "statement": "Los interlocutores critican una fotografía de autoridades en un contexto de duelo, interpretándola como un uso inadecuado de la imagen. Se diferencia intención declarada, percepción de afectados, pertinencia y efectos comunicativos; la fotografía por sí sola no acredita insensibilidad personal.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:51:50–00:52:35",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar contexto de difusión, criterios de respeto, finalidad, recepción y alternativas de comunicación pública.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:51:50–00:52:35",
+          "segmentRange": [
+            1320,
+            1340
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0479",
+      "title": "Economía orientada a necesidades humanas frente a acumulación como fin",
+      "statement": "El entrevistado invoca la distinción aristotélica entre economía y crematística para formular una crítica normativa de la acumulación de riqueza. La referencia se registra como interpretación filosófica del entrevistado y no como constatación de que toda acumulación o todo poder económico tenga una determinada naturaleza moral.",
+      "kind": "concepto",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:53:19–00:55:00",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar los textos originales de Aristóteles y distinguir intercambio, ahorro, inversión, rentas, acumulación y criterios normativos de bienestar.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:53:19–00:55:00",
+          "segmentRange": [
+            1360,
+            1400
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0480",
+      "title": "Asignación de recursos públicos frente a coste de oportunidad presupuestario acreditado",
+      "statement": "La conversación contrapone gasto público en defensa y otros servicios. El coste de oportunidad debe analizarse con restricciones presupuestarias, fuentes de financiación y alternativas reales; no se infiere que aumentar una partida reduzca necesariamente una partida concreta o cause por sí mismo un daño.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:55:50–00:57:16",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar presupuestos, ejecución, ingresos, deuda, reasignaciones y escenarios contrafactuales, distinguiendo compromisos de desembolsos.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:55:50–00:57:16",
+          "segmentRange": [
+            1420,
+            1460
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0481",
+      "title": "Compromiso formal de alianza frente a convergencia efectiva de intereses",
+      "statement": "El entrevistado cuestiona la fiabilidad de una alianza cuando percibe intereses territoriales o estratégicos divergentes entre sus participantes. Se distingue el compromiso jurídico de los incentivos y capacidades efectivos, sin aceptar como hechos las amenazas o escenarios hipotéticos descritos.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:57:57–00:59:35",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar tratado, alcance territorial, mecanismos de decisión, obligaciones, conflictos de interés y casos de aplicación.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:57:57–00:59:35",
+          "segmentRange": [
+            1480,
+            1520
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0482",
+      "title": "Juicio sobre un gobierno extranjero frente a legitimidad de intervenir en su soberanía",
+      "statement": "De Prada sostiene que rechazar a un gobierno no obliga a respaldar una intervención extranjera contra él. Se registra la distinción entre valoración política y evaluación jurídica de la actuación internacional; ninguna conclusión legal sobre episodios concretos se da por acreditada.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "00:59:32–01:03:11",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar normas de uso de la fuerza, jurisdicción, soberanía, hechos y excepciones pertinentes; distinguir valoración de gobierno y legalidad de intervención.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "00:59:32–01:03:11",
+          "segmentRange": [
+            1520,
+            1600
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0483",
+      "title": "Crítica del diseño institucional multilateral frente a renuncia a reglas comunes",
+      "statement": "El escritor cuestiona el funcionamiento de instituciones internacionales y, al mismo tiempo, rechaza un orden sin reglas comunes. Se distingue criticar mecanismos de representación o veto de defender la ausencia de límites normativos internacionales.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "01:03:51–01:05:31",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar textos fundacionales, mecanismos de representación, reforma, cumplimiento, límites y posibles alternativas de gobernanza.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "01:03:51–01:05:31",
+          "segmentRange": [
+            1620,
+            1660
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0484",
+      "title": "Identidad cultural europea frente a pertenencia a una organización política",
+      "statement": "El entrevistado diferencia Europa como tradición histórica y cultural de la Unión Europea como institución política contemporánea. Esta distinción no implica aceptar una definición única o excluyente de identidad europea.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "01:06:13–01:08:48",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar criterios geográficos, tradiciones plurales, historia cultural y condiciones jurídicas de pertenencia institucional.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "01:06:13–01:08:48",
+          "segmentRange": [
+            1680,
+            1740
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0485",
+      "title": "Afinidad e intercambio cultural frente a relaciones diplomáticas y de seguridad",
+      "statement": "El entrevistado invoca intercambios artísticos e intelectuales como argumento para mantener relaciones entre sociedades en tensión. La afinidad cultural y el desacuerdo diplomático pueden coexistir; la primera no determina por sí sola la evaluación de riesgos o la legitimidad de actuaciones estatales.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "01:15:23–01:17:57",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir actores culturales de gobiernos, documentar intercambios, analizar políticas y amenazas con evidencia y evaluar opciones diplomáticas.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "01:15:23–01:17:57",
+          "segmentRange": [
+            1900,
+            1960
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0486",
+      "title": "Vínculos históricos con un territorio frente a soberanía jurídica contemporánea",
+      "statement": "El escritor utiliza antecedentes históricos para interpretar un conflicto territorial. La pertenencia política en épocas anteriores, la continuidad cultural y el estatuto jurídico contemporáneo son categorías diferentes: los antecedentes por sí solos no legitiman una modificación territorial mediante la fuerza.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "01:17:55–01:19:35",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar cronologías, tratados, reconocimiento internacional, normas aplicables y perspectivas historiográficas; no deducir derechos actuales de relatos selectivos del pasado.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "01:17:55–01:19:35",
+          "segmentRange": [
+            1960,
+            2000
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0487",
+      "title": "Retención del poder frente a cumplimiento de fines de gobierno",
+      "statement": "El entrevistado formula la hipótesis de que determinados incentivos de autoprotección podrían priorizar la permanencia en el poder frente a resultados de gobierno. Se conserva la hipótesis general, no sus acusaciones personales ni calificaciones penales sobre organizaciones concretas.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "01:24:39–01:27:08",
+        "exactQuote": false
+      },
+      "inquiry": "Evaluar decisiones, incentivos, controles, resultados institucionales y explicaciones alternativas; contrastar con documentación sin presumir motivaciones delictivas.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "01:24:39–01:27:08",
+          "segmentRange": [
+            2120,
+            2180
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
+    },
+    {
+      "id": "idea-0488",
+      "title": "Tamaño muestral frente a cobertura y representatividad electoral",
+      "statement": "El escritor atribuye diferencias de encuestas a tamaño muestral y cobertura de ciertos electores. Una muestra mayor reduce incertidumbre de muestreo bajo condiciones determinadas, pero no corrige automáticamente sesgos de cobertura, selección, no respuesta o ponderación. Las cifras y afirmaciones electorales concretas no se han verificado.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F10",
+        "title": "La Historia oculta de España: Lecciones para el presente",
+        "author": "Juan Manuel de Prada y Pedro Baños",
+        "location": "01:28:30–01:31:02",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar ficha técnica, marco muestral, población objetivo, cobertura de residentes y no residentes, ponderación, no respuesta, error y validación histórica.",
+      "evidence": [
+        {
+          "sourceId": "F10",
+          "anchor": "01:28:30–01:31:02",
+          "segmentRange": [
+            2220,
+            2280
+          ],
+          "speaker": "Juan Manuel de Prada y Pedro Baños",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-09",
+          "description": "Pasaje donde se desarrolla el argumento o distinción descritos; el criterio editorial separa afirmación, inferencia y evidencia."
+        }
+      ],
+      "editorial": "Formulación editorial basada en F10. Las interpretaciones y valoraciones siguen atribuidas; no constituyen corroboración independiente ni una conclusión histórica o jurídica."
     }
   ],
   "edges": [
@@ -38452,6 +40027,726 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La revisión pública de una versión requiere acceso a información suficiente y no solo referencias parciales.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1066",
+      "from": "idea-0459",
+      "to": "idea-0414",
+      "kind": "precisa",
+      "note": "Una obra puede orientar nuevas investigaciones sin servir por sí sola como prueba de cada episodio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1067",
+      "from": "idea-0459",
+      "to": "idea-0416",
+      "kind": "relaciona",
+      "note": "Las memorias utilizadas como material narrativo requieren contextualización y cotejo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1068",
+      "from": "idea-0460",
+      "to": "idea-0267",
+      "kind": "precisa",
+      "note": "La elección formal debe distinguirse de las condiciones que afectan a la autonomía personal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1069",
+      "from": "idea-0460",
+      "to": "idea-0232",
+      "kind": "matiza",
+      "note": "La motivación interna puede coexistir con presiones y necesidades externas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1070",
+      "from": "idea-0461",
+      "to": "idea-0156",
+      "kind": "relaciona",
+      "note": "La experiencia adversa y el conocimiento de ella pueden modificar la percepción de riesgo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1071",
+      "from": "idea-0461",
+      "to": "idea-0164",
+      "kind": "precisa",
+      "note": "La disponibilidad de participantes y la disposición a participar son dimensiones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1072",
+      "from": "idea-0462",
+      "to": "idea-0206",
+      "kind": "precisa",
+      "note": "Las comparaciones requieren definir unidad estadística y evitar mezclar categorías.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1073",
+      "from": "idea-0462",
+      "to": "idea-0104",
+      "kind": "relaciona",
+      "note": "La revisión de cifras debe explicar fuente y criterio de medición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1074",
+      "from": "idea-0463",
+      "to": "idea-0069",
+      "kind": "precisa",
+      "note": "La asistencia o ausencia en un acto puede ser una señal, pero su significado requiere contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1075",
+      "from": "idea-0463",
+      "to": "idea-0141",
+      "kind": "relaciona",
+      "note": "El protocolo institucional y la percepción pública pueden responder a incentivos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1076",
+      "from": "idea-0464",
+      "to": "idea-0058",
+      "kind": "relaciona",
+      "note": "Un pronóstico de capacidad debe poder contrariar las preferencias de la jerarquía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1077",
+      "from": "idea-0464",
+      "to": "idea-0164",
+      "kind": "precisa",
+      "note": "La capacidad de sostener recursos materiales no se reduce a voluntad de combatir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1078",
+      "from": "idea-0465",
+      "to": "idea-0070",
+      "kind": "precisa",
+      "note": "La conducta exterior puede cambiar sin que ello acredite una transformación equivalente de convicciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1079",
+      "from": "idea-0465",
+      "to": "idea-0113",
+      "kind": "relaciona",
+      "note": "Las restricciones y oportunidades internacionales pueden condicionar los alineamientos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1080",
+      "from": "idea-0466",
+      "to": "idea-0294",
+      "kind": "precisa",
+      "note": "La cooptación puede alterar la misión de una organización mediante incorporación y reasignación de funciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1081",
+      "from": "idea-0466",
+      "to": "idea-0331",
+      "kind": "relaciona",
+      "note": "La continuidad organizativa puede coexistir con la modificación de sus objetivos iniciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1082",
+      "from": "idea-0467",
+      "to": "idea-0203",
+      "kind": "precisa",
+      "note": "La valoración de una política distributiva exige resultados observables además del discurso de protección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1083",
+      "from": "idea-0467",
+      "to": "idea-0391",
+      "kind": "matiza",
+      "note": "Los indicadores de una dimensión histórica no sustituyen la evaluación de responsabilidades y libertades en otras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1084",
+      "from": "idea-0468",
+      "to": "idea-0178",
+      "kind": "relaciona",
+      "note": "La contextualización temporal evita trasladar categorías entre situaciones históricas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1085",
+      "from": "idea-0468",
+      "to": "idea-0415",
+      "kind": "precisa",
+      "note": "Una reconstrucción histórica debe poder identificar cambios que un relato unitario podría omitir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1086",
+      "from": "idea-0469",
+      "to": "idea-0228",
+      "kind": "precisa",
+      "note": "No observar oposición no demuestra que esta no exista.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1087",
+      "from": "idea-0469",
+      "to": "idea-0432",
+      "kind": "relaciona",
+      "note": "La conformidad pública puede coexistir con juicios privados diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1088",
+      "from": "idea-0470",
+      "to": "idea-0093",
+      "kind": "ejemplifica",
+      "note": "Una analogía parcial no permite deducir equivalencia histórica general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1089",
+      "from": "idea-0470",
+      "to": "idea-0469",
+      "kind": "presupone",
+      "note": "La continuidad de conductas políticas requiere distinguir conformidad observable y preferencias efectivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1090",
+      "from": "idea-0471",
+      "to": "idea-0309",
+      "kind": "precisa",
+      "note": "La identidad ideológica no se reduce a una única expresión o dimensión institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1091",
+      "from": "idea-0471",
+      "to": "idea-0078",
+      "kind": "relaciona",
+      "note": "El marco jurídico y la interpretación política de su legitimidad requieren análisis separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1092",
+      "from": "idea-0472",
+      "to": "idea-0126",
+      "kind": "relaciona",
+      "note": "La captura institucional requiere identificar mecanismos que alteran decisiones y finalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1093",
+      "from": "idea-0472",
+      "to": "idea-0394",
+      "kind": "matiza",
+      "note": "La selección de representantes y la ocupación de instituciones autónomas son procesos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1094",
+      "from": "idea-0473",
+      "to": "idea-0078",
+      "kind": "relaciona",
+      "note": "La discusión sobre fundamentos normativos debe separarse de la vigencia legal de una norma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1095",
+      "from": "idea-0473",
+      "to": "idea-0136",
+      "kind": "relaciona",
+      "note": "El cambio de normas sociales puede modificar prácticas sin resolver por sí solo sus fundamentos filosóficos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1096",
+      "from": "idea-0474",
+      "to": "idea-0295",
+      "kind": "relaciona",
+      "note": "Una premisa incorporada al planteamiento puede delimitar artificialmente el espacio de respuestas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1097",
+      "from": "idea-0474",
+      "to": "idea-0148",
+      "kind": "precisa",
+      "note": "Responder al argumento real exige distinguir lo que se discute de lo que se da por supuesto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1098",
+      "from": "idea-0475",
+      "to": "idea-0474",
+      "kind": "ejemplifica",
+      "note": "El desacuerdo puede recaer sobre el estándar común, no solo sobre la forma de ejercer una opción individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1099",
+      "from": "idea-0475",
+      "to": "idea-0267",
+      "kind": "relaciona",
+      "note": "La autonomía y las obligaciones colectivas plantean cuestiones que deben ponderarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1100",
+      "from": "idea-0476",
+      "to": "idea-0279",
+      "kind": "relaciona",
+      "note": "Una actuación política puede generar efectos reputacionales o de movilización contrarios a los pretendidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1101",
+      "from": "idea-0476",
+      "to": "idea-0407",
+      "kind": "precisa",
+      "note": "Una ventaja táctica basada en antagonismo puede implicar costes estratégicos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1102",
+      "from": "idea-0477",
+      "to": "idea-0435",
+      "kind": "relaciona",
+      "note": "El régimen de acceso debe evaluarse junto con utilización y necesidades de conservación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1103",
+      "from": "idea-0477",
+      "to": "idea-0137",
+      "kind": "precisa",
+      "note": "La propiedad de un activo no describe por sí sola los derechos efectivos de uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1104",
+      "from": "idea-0478",
+      "to": "idea-0054",
+      "kind": "relaciona",
+      "note": "Las imágenes públicas pueden contribuir a formar juicios reputacionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1105",
+      "from": "idea-0478",
+      "to": "idea-0070",
+      "kind": "matiza",
+      "note": "La comunicación simbólica no acredita por sí misma la intención o conducta efectiva del emisor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1106",
+      "from": "idea-0479",
+      "to": "idea-0077",
+      "kind": "relaciona",
+      "note": "La distribución de recursos puede afectar a relaciones de poder, sin que toda riqueza implique dominación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1107",
+      "from": "idea-0479",
+      "to": "idea-0191",
+      "kind": "relaciona",
+      "note": "La acumulación privada y la sostenibilidad de fines colectivos requieren métricas diferenciadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1108",
+      "from": "idea-0480",
+      "to": "idea-0393",
+      "kind": "relaciona",
+      "note": "El coste integral requiere definir partidas y evitar dobles recuentos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1109",
+      "from": "idea-0480",
+      "to": "idea-0437",
+      "kind": "matiza",
+      "note": "Una asignación presupuestaria no demuestra causalidad sobre un fallo de infraestructura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1110",
+      "from": "idea-0481",
+      "to": "idea-0082",
+      "kind": "precisa",
+      "note": "Un compromiso formal requiere examinar su alcance y mecanismos de cumplimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1111",
+      "from": "idea-0481",
+      "to": "idea-0068",
+      "kind": "relaciona",
+      "note": "La cooperación internacional puede coexistir con divergencia de intereses y límites de autonomía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1112",
+      "from": "idea-0482",
+      "to": "idea-0042",
+      "kind": "relaciona",
+      "note": "Los objetivos políticos o de seguridad no eliminan la necesidad de criterios jurídicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1113",
+      "from": "idea-0482",
+      "to": "idea-0296",
+      "kind": "precisa",
+      "note": "El desacuerdo político no exige adoptar cualquier medio para combatir al adversario.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1114",
+      "from": "idea-0483",
+      "to": "idea-0081",
+      "kind": "relaciona",
+      "note": "El diseño de contrapesos puede evaluarse sin abandonar su finalidad de limitar el poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1115",
+      "from": "idea-0483",
+      "to": "idea-0089",
+      "kind": "precisa",
+      "note": "La aplicación desigual de normas plantea un problema distinto de la necesidad de normas comunes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1116",
+      "from": "idea-0484",
+      "to": "idea-0309",
+      "kind": "relaciona",
+      "note": "Una identidad compleja no se reduce a una sola clasificación política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1117",
+      "from": "idea-0484",
+      "to": "idea-0112",
+      "kind": "matiza",
+      "note": "La existencia de tradiciones compartidas debe analizarse junto con pluralidad y convivencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1118",
+      "from": "idea-0485",
+      "to": "idea-0113",
+      "kind": "relaciona",
+      "note": "La interdependencia puede mantenerse en algunas dimensiones aunque exista conflicto en otras.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1119",
+      "from": "idea-0485",
+      "to": "idea-0255",
+      "kind": "precisa",
+      "note": "Las decisiones de un gobierno no deben atribuirse indistintamente a su sociedad o cultura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1120",
+      "from": "idea-0486",
+      "to": "idea-0178",
+      "kind": "precisa",
+      "note": "Trasladar categorías territoriales antiguas al presente puede producir anacronismos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1121",
+      "from": "idea-0486",
+      "to": "idea-0482",
+      "kind": "relaciona",
+      "note": "Las interpretaciones históricas no sustituyen la evaluación jurídica de una intervención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1122",
+      "from": "idea-0487",
+      "to": "idea-0331",
+      "kind": "precisa",
+      "note": "La supervivencia organizativa puede entrar en tensión con los fines declarados de gobierno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1123",
+      "from": "idea-0487",
+      "to": "idea-0147",
+      "kind": "relaciona",
+      "note": "La autoprotección de élites es una hipótesis que exige identificar decisiones y efectos verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1124",
+      "from": "idea-0488",
+      "to": "idea-0271",
+      "kind": "precisa",
+      "note": "Tamaño de muestra y representatividad son propiedades diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1125",
+      "from": "idea-0488",
+      "to": "idea-0222",
+      "kind": "relaciona",
+      "note": "La comparación de estimaciones exige definir universos y criterios de inclusión equivalentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1126",
+      "from": "idea-0459",
+      "to": "idea-0468",
+      "kind": "relaciona",
+      "note": "Una novela que combina etapas históricas requiere distinguir cambios de contexto de decisiones narrativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1127",
+      "from": "idea-0460",
+      "to": "idea-0461",
+      "kind": "relaciona",
+      "note": "La disposición a participar depende también de información de riesgos y condicionantes de elección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1128",
+      "from": "idea-0462",
+      "to": "idea-0488",
+      "kind": "relaciona",
+      "note": "Ambos criterios exigen definir unidades, universo y comparabilidad antes de interpretar una magnitud.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1129",
+      "from": "idea-0463",
+      "to": "idea-0465",
+      "kind": "relaciona",
+      "note": "Una modificación de alianzas puede afectar al significado de actos protocolarios sin demostrar automáticamente su motivación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1130",
+      "from": "idea-0464",
+      "to": "idea-0452",
+      "kind": "relaciona",
+      "note": "El pronóstico sobre recursos disponibles debe distinguir capacidad inicial y sostenimiento posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1131",
+      "from": "idea-0465",
+      "to": "idea-0466",
+      "kind": "relaciona",
+      "note": "La adaptación diplomática y la reorganización de movimientos son dimensiones diferentes de cambio institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1132",
+      "from": "idea-0467",
+      "to": "idea-0470",
+      "kind": "matiza",
+      "note": "Las semejanzas de políticas o resultados económicos no implican equivalencia política entre regímenes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1133",
+      "from": "idea-0469",
+      "to": "idea-0472",
+      "kind": "relaciona",
+      "note": "La autonomía institucional y las condiciones de expresión son variables relevantes para medir consentimiento y control.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1134",
+      "from": "idea-0470",
+      "to": "idea-0471",
+      "kind": "relaciona",
+      "note": "Una analogía sociológica y una identificación ideológica del marco constitucional requieren pruebas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1135",
+      "from": "idea-0473",
+      "to": "idea-0474",
+      "kind": "relaciona",
+      "note": "Los desacuerdos sobre fundamentos normativos condicionan las premisas desde las que se evalúan políticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1136",
+      "from": "idea-0474",
+      "to": "idea-0476",
+      "kind": "relaciona",
+      "note": "Discutir premisas y formular alternativas puede producir efectos de movilización distintos; requiere contraste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1137",
+      "from": "idea-0477",
+      "to": "idea-0436",
+      "kind": "relaciona",
+      "note": "La evaluación del régimen de acceso a infraestructura exige medir obligaciones y conservación efectivamente realizada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1138",
+      "from": "idea-0477",
+      "to": "idea-0480",
+      "kind": "relaciona",
+      "note": "El coste público del mantenimiento depende del régimen de ingresos y obligaciones, no solo de titularidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1139",
+      "from": "idea-0479",
+      "to": "idea-0480",
+      "kind": "relaciona",
+      "note": "Una valoración normativa del destino de recursos necesita distinguir alternativas y efectos medibles de asignación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1140",
+      "from": "idea-0481",
+      "to": "idea-0483",
+      "kind": "relaciona",
+      "note": "La evaluación de acuerdos multilaterales exige analizar eficacia, diseño y límites de cumplimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1141",
+      "from": "idea-0482",
+      "to": "idea-0481",
+      "kind": "relaciona",
+      "note": "La pertenencia a una alianza no resuelve por sí sola la legitimidad jurídica de actuaciones internacionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1142",
+      "from": "idea-0484",
+      "to": "idea-0485",
+      "kind": "relaciona",
+      "note": "Identidad e intercambio cultural no equivalen a uniformidad de intereses institucionales o diplomáticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1143",
+      "from": "idea-0485",
+      "to": "idea-0486",
+      "kind": "matiza",
+      "note": "Los vínculos culturales o históricos no determinan derechos territoriales contemporáneos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1144",
+      "from": "idea-0487",
+      "to": "idea-0472",
+      "kind": "relaciona",
+      "note": "La captura institucional puede plantearse como mecanismo hipotético de autoprotección, sujeto a prueba.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1145",
+      "from": "idea-0488",
+      "to": "idea-0064",
+      "kind": "relaciona",
+      "note": "La evaluación retrospectiva de una previsión electoral requiere conocer diseño muestral y alcance de la estimación.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -39098,6 +41393,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Cobertura textual completa: 3972/3972 segmentos hasta 02:44:43. Las afirmaciones de los interlocutores permanecen atribuidas. Repeticiones de F01, F02, F06 y F08 no son corroboraciones independientes. Se excluyen imputaciones personales no verificadas, detalles íntimos y operativos; las relaciones añadidas son conceptuales. No se han consultado los documentos, resoluciones, certificaciones, registros, informes ni datos originales mencionados; pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F10."
+    },
+    "F10": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "699c1bd7099500e1ce91fc34ce20c64bf3b9c3c41e2c629e57969d1fbca1acac",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2294,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "46696f23b6d53aff0d8ab3b196215943c55e6d7b776ae02e36ca9c1cede276c6",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten acusaciones como hechos, estereotipos, datos íntimos, detalles gráficos u operativos y alegaciones médicas no contrastadas.",
+          "findings": "Ficción histórica, memorias, incentivos de reclutamiento, comparación de magnitudes, recepción social y diplomacia, pronósticos militares y adaptación organizativa. Las valoraciones y datos históricos no se validan; se excluyen detalles gráficos y operativos."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "d03ee1a17cd1418954c68dbae9545e3d00cdeaf9592128827362428e3fbe6713",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten acusaciones como hechos, estereotipos, datos íntimos, detalles gráficos u operativos y alegaciones médicas no contrastadas.",
+          "findings": "Periodización, crecimiento y distribución, consentimiento frente a ausencia de disenso, analogías entre regímenes, marco constitucional y partidos, captura institucional, fundamentos normativos, estándares educativos y movilización política. Se excluyen expresiones denigrantes y no se adoptan las valoraciones."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "cd7e58d076b63d4705d9cffbaaf2b3de29f337a7b9f45f869658a03008b079f3",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten acusaciones como hechos, estereotipos, datos íntimos, detalles gráficos u operativos y alegaciones médicas no contrastadas.",
+          "findings": "Régimen de acceso a infraestructura, comunicación institucional, economía y acumulación, coste de oportunidad, alianzas, soberanía, reglas multilaterales e identidad cultural. No se incorporan afirmaciones médicas no contrastadas, estereotipos o acusaciones de dominación colectiva."
+        },
+        {
+          "start": 1800,
+          "end": 2294,
+          "sha256": "3fa1b36e9b61a9c876786aa34c7c35ad7ec29c2e8c6d32907a6d9491d8979e31",
+          "readAt": "2026-12-09",
+          "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación, contraste editorial de inferencias y referencias localizadas; sin contraste factual ni audiovisual. Se omiten acusaciones como hechos, estereotipos, datos íntimos, detalles gráficos u operativos y alegaciones médicas no contrastadas.",
+          "findings": "Analogías históricas, intercambio cultural frente a conflicto, soberanía jurídica, incentivos de retención del poder, análisis de causalidad en infraestructura, pronósticos y diseño muestral de encuestas. Se excluyen acusaciones personales, cifras no verificadas y generalizaciones sobre poblaciones."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Cobertura textual completa: 2294/2294 segmentos hasta 01:31:30. Los argumentos de Juan Manuel de Prada y Pedro Baños permanecen atribuidos. Se distinguen conceptos editoriales, tesis normativas, interpretaciones históricas y afirmaciones contrastables. No se han consultado archivos históricos, memorias originales, resoluciones, informes técnicos, fichas demoscópicas ni datos presupuestarios citados; pendiente el contraste factual y cotejo audiovisual. Siguiente fuente canónica: F11."
     }
   }
 };
