@@ -93620,6 +93620,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52500, 55580)",
+          "characterRange": [
+            52500,
+            55580
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo rechaza atribuir a los civiles la responsabilidad política derivada de su lugar de residencia o identidad."
         }
       ]
     },
@@ -94186,6 +94199,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11490, 13640)",
+          "characterRange": [
+            11490,
+            13640
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado reconoce que la expulsión romana no eliminó toda presencia judía en la región."
         }
       ],
       "documentaryReferences": [
@@ -94426,6 +94452,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14800, 17940)",
+          "characterRange": [
+            14800,
+            17940
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo sitúa las primeras migraciones judías y palestinas de la época moderna dentro de corrientes con destinos diversos."
         }
       ],
       "documentaryReferences": [
@@ -94468,6 +94507,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17680, 19220)",
+          "characterRange": [
+            17680,
+            19220
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Garín menciona a Montefiore y los proyectos que vincula a la Jerusalén anterior al Mandato."
         }
       ],
       "documentaryReferences": [
@@ -94816,6 +94868,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33270, 34800)",
+          "characterRange": [
+            33270,
+            34800
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La charla vuelve a comparar Husein–McMahon, Balfour y Sykes–Picot al describir la descomposición imperial."
         }
       ],
       "documentaryReferences": [
@@ -94896,6 +94961,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31260, 32340)",
+          "characterRange": [
+            31260,
+            32340
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado destaca el uso del árabe en trámites y vida cotidiana, cuya comprobación se separa de su estatuto legal."
         }
       ],
       "documentaryReferences": [
@@ -94976,6 +95054,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [35200, 39460)",
+          "characterRange": [
+            35200,
+            39460
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo recurre a repartos de posguerra en Europa y Asia y les asigna causalidad y autoridades que deben contrastarse."
         }
       ],
       "documentaryReferences": [
@@ -95022,6 +95113,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39820, 42050)",
+          "characterRange": [
+            39820,
+            42050
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje recuerda las salidas de comunidades judías de países árabes y propone cifras agregadas."
         }
       ],
       "documentaryReferences": [
@@ -95060,6 +95164,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6980, 9850)",
+          "characterRange": [
+            6980,
+            9850
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado explica el control de Egipto y Jordania tras la guerra de 1948 y el armisticio."
         }
       ],
       "documentaryReferences": [
@@ -95102,6 +95219,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9440, 10460)",
+          "characterRange": [
+            9440,
+            10460
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Garín considera la fecha de creación de la OLP y los conflictos posteriores en Jordania."
         }
       ],
       "documentaryReferences": [
@@ -95178,6 +95308,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57830, 59300)",
+          "characterRange": [
+            57830,
+            59300
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista cita la retirada unilateral de Gaza dentro de su comparación de precedentes."
         }
       ],
       "documentaryReferences": [
@@ -95258,6 +95401,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56800, 59120)",
+          "characterRange": [
+            56800,
+            59120
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Garín propone dos Estados y vincula su aplicación al futuro de asentamientos y campos de refugiados."
         }
       ],
       "documentaryReferences": [
@@ -96432,6 +96588,1352 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Instituto Arqueológico Austriaco · Tell el-Dab'a y Avaris",
           "url": "https://www.oeaw.ac.at/en/oeai/institute/branches/cairo/excavations-projects/tell-el-dab%CA%BFa"
+        }
+      ]
+    },
+    {
+      "id": "idea-2188",
+      "title": "Residencia local y límites de una observación participante",
+      "statement": "Garín usa su estancia en Jerusalén para describir relaciones cotidianas entre barrios y comunidades. Su testimonio aporta observaciones situadas, cuya representatividad exige comprobar lugares, fechas y experiencias de residentes con posiciones diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1560, 3210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas describe de primera mano y qué otras observaciones permitirían establecer su frecuencia?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1560, 3210)",
+          "characterRange": [
+            1560,
+            3210
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2189",
+      "title": "Composición de Belén y prueba causal de cambios demográficos",
+      "statement": "Garín ofrece porcentajes aproximados y atribuye el cambio de la comunidad cristiana a la llegada de refugiados musulmanes. Comparar ciudad y gobernación en series censales ayuda a medir la composición; atribuir causas requiere distinguir emigración, natalidad, límites y condiciones de vida.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3230, 4520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué recuentos se refieren a la ciudad y qué evidencia directa sostiene cada mecanismo propuesto?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3230, 4520)",
+          "characterRange": [
+            3230,
+            4520
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina Central Palestina de Estadística · censo de 2017, gobernación de Belén",
+          "url": "https://www.pcbs.gov.ps/Downloads/book2467.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2190",
+      "title": "Pluralidad de custodias y tensión en el Santo Sepulcro",
+      "statement": "La conversación menciona un conflicto presenciado entre grupos cristianos en el Santo Sepulcro. Una observación puntual y los acuerdos que distribuyen prácticas litúrgicas y responsabilidades requieren examen con evidencias distintas.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4120, 5000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite saber el régimen de custodia y qué se puede atribuir a los participantes de un episodio concreto?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4120, 5000)",
+          "characterRange": [
+            4120,
+            5000
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Ciudad Vieja de Jerusalén y sus murallas",
+          "url": "https://whc.unesco.org/en/list/148"
+        }
+      ]
+    },
+    {
+      "id": "idea-2191",
+      "title": "Guerra civil libanesa y límites de una causa única",
+      "statement": "Garín conecta la participación libanesa en la guerra de 1948, la presencia posterior de la OLP y el comienzo de la guerra civil en 1975. Distinguir coaliciones libanesas, instituciones, conflicto regional e intervenciones externas permite evaluar el peso de cada una.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5000, 6090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué encadenamiento de hechos y actores documentados vincula cada factor con la guerra?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5000, 6090)",
+          "characterRange": [
+            5000,
+            6090
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Civil Wars · cambios políticos y estallido de la guerra civil libanesa",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/13698249.2011.629871"
+        }
+      ]
+    },
+    {
+      "id": "idea-2192",
+      "title": "Administración de Gaza de 1948 y proyectos políticos palestinos",
+      "statement": "Garín atribuye la falta de un Estado palestino según la partición de 1947 a decisiones de Egipto y Jordania. El Gobierno de Toda Palestina proclamado en Gaza en 1948 constituyó un proyecto de alcance limitado bajo influencia egipcia. Deben distinguirse proclamación, control administrativo, reconocimiento y aplicación de la partición.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6980, 9970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué poderes ejerció esa institución y cuáles quedaron en manos de Egipto o Jordania?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6980, 9970)",
+          "characterRange": [
+            6980,
+            9970
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Avi Shlaim, Journal of Palestine Studies · ascenso y caída del Gobierno de Toda Palestina",
+          "url": "https://www.palquest.org/sites/default/files/The_Rise_and_Fall_of_All-Palestine_Government_in_Gaza-Avi_Shlaim.pdf"
+        },
+        {
+          "label": "Naciones Unidas · historia de la cuestión de Palestina",
+          "url": "https://www.un.org/unispal/en/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-2193",
+      "title": "Adscripción galilea de Jesús e identidad judía del siglo I",
+      "statement": "Garín opone origen galileo y denominación de judío y propone una influencia helenística por cercanía. Lugar de procedencia, identidad religiosa y lengua no se excluyen entre sí y requieren fuentes distintas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11260, 13630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas, títulos y asociaciones describen las fuentes y qué prueba permitiría atribuir una formación filosófica específica?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11260, 13630)",
+          "characterRange": [
+            11260,
+            13630
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2194",
+      "title": "Población de Jerusalén y escala de una afirmación de mayoría",
+      "statement": "El entrevistado plantea diferentes fechas para una mayoría judía en Jerusalén y reconoce que depende del recuento. El censo de un barrio, una ciudad y un distrito puede arrojar resultados distintos, con definiciones de residencia también diferentes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13730, 15030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué límites y categorías se aplican en cada recuento y a qué fecha corresponde?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13730, 15030)",
+          "characterRange": [
+            13730,
+            15030
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2195",
+      "title": "Compras legales y efectos de cambios de tenencia en Palestina",
+      "statement": "Garín describe compras de tierras por migrantes en el marco otomano tardío. Para caracterizar sus efectos es necesario comprobar propietario, ocupantes, derechos de arrendamiento, jurisdicción y desplazamientos, sin suponer que toda transacción tuvo las mismas circunstancias.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15500, 18860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permiten atribuir a vendedores y arrendatarios el catastro y los informes sobre tierras?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15500, 18860)",
+          "characterRange": [
+            15500,
+            18860
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Informe Hope Simpson · inmigración, tierras y desarrollo",
+          "url": "https://www.un.org/unispal/document/auto-insert-194707/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2196",
+      "title": "Migración y prueba de un beneficio económico local",
+      "statement": "Garín atribuye a la llegada de migrantes y la creación de explotaciones un beneficio para la población local. Medir inversión, productividad, salarios, acceso a recursos y cambios de residencia permitiría observar cómo se repartieron los resultados entre grupos y localidades.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20200, 23100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos separan crecimiento de producción y cambios de bienestar entre propietarios, trabajadores y arrendatarios?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20200, 23100)",
+          "characterRange": [
+            20200,
+            23100
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Informe Hope Simpson · inmigración, tierras y desarrollo",
+          "url": "https://www.un.org/unispal/document/auto-insert-194707/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2197",
+      "title": "Archivo familiar y alcance de opiniones sobre el pluralismo otomano",
+      "statement": "Garín menciona correspondencia que leyó en la Biblioteca Khalidi para describir posiciones favorables a la diversidad en el Imperio otomano. El archivo conserva documentos de una red de autores y no equivale por sí solo a medir el conjunto de opiniones públicas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23100, 24600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cartas, interlocutores y fechas respaldan las posiciones alegadas y qué declaraciones en otro sentido se conservan?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23100, 24600)",
+          "characterRange": [
+            23100,
+            24600
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Khalidi · archivo de documentos familiares",
+          "url": "https://www.khalidilibrary.org/en/Category/7/Archive-of-Family-Papers"
+        }
+      ]
+    },
+    {
+      "id": "idea-2198",
+      "title": "Revolución de los Jóvenes Turcos y cronología de violencia contra minorías",
+      "statement": "El entrevistado asocia la revolución de los Jóvenes Turcos y el genocidio armenio con un cambio posterior en Palestina. La revolución fue en 1908, el genocidio comenzó en 1915 y la violencia de Hebrón citada es de 1929. Establecer influencia entre esos procesos requiere documentos propios.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24650, 27460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos y actores corresponden a cada episodio y qué mostraría un vínculo de transmisión entre ellos?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24650, 27460)",
+          "characterRange": [
+            24650,
+            27460
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · genocidio armenio de 1915–1916",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth"
+        },
+        {
+          "label": "Naciones Unidas · orígenes y evolución de la cuestión de Palestina, 1917–1947",
+          "url": "https://www.un.org/unispal/document/auto-insert-199840/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2199",
+      "title": "Hablar árabe y pertenecer a tradiciones religiosas distintas",
+      "statement": "Garín cita un oficio cristiano en Belén en árabe. La lengua litúrgica y de comunicación no determina por sí sola religión, procedencia nacional ni forma de autoidentificación.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26610, 29750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué usos documenta cada comunidad religiosa y qué otras pertenencias expresan quienes la integran?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26610, 29750)",
+          "characterRange": [
+            26610,
+            29750
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2200",
+      "title": "Arabización lingüística, expansión política e identidad moderna",
+      "statement": "Garín distingue expansión de una lengua y adscripción contemporánea, pero presenta a los árabes como una población que habría desaparecido. Comparar registros de lengua, adscripciones políticas e identidades modernas exige definir qué grupos se nombran, quién los nombra y cuándo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28860, 33120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes permiten rastrear autodenominaciones y cómo cambian sus usos con el nacionalismo moderno?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28860, 33120)",
+          "characterRange": [
+            28860,
+            33120
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2201",
+      "title": "Apoyo soviético y pluralidad de posiciones internacionales en 1947 y 1948",
+      "statement": "El presentador recuerda el apoyo soviético y los envíos de armas desde Checoslovaquia. Conviene distinguir el voto de partición, el reconocimiento diplomático y las decisiones de suministros, cada uno documentado por autoridades y fechas diferentes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [32910, 35640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan cada acto y qué intereses les atribuyen sus autores?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [32910, 35640)",
+          "characterRange": [
+            32910,
+            35640
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Digital de las Naciones Unidas · resolución 181 y documentación asociada",
+          "url": "https://digitallibrary.un.org/record/667161?ln=en"
+        },
+        {
+          "label": "Embajada de la República Checa en Tel Aviv · historia de relaciones bilaterales",
+          "url": "https://mzv.gov.cz/telaviv/en/bilateral_relations/index.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2202",
+      "title": "Integración de refugiados y alcance de la comparación entre posguerras",
+      "statement": "El entrevistado contrasta varios desplazamientos de la segunda mitad de los años cuarenta con los campos palestinos. Los marcos de ciudadanía, restitución e integración dependieron de las autoridades, destinos y periodos, y no se pueden inferir de una sola cifra de desplazados.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38160, 41550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derechos, prácticas y resultados se documentan en los distintos lugares de acogida?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38160, 41550)",
+          "characterRange": [
+            38160,
+            41550
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Estado de Estados Unidos · documentación de la Conferencia de Potsdam",
+          "url": "https://history.state.gov/historicaldocuments/frus1945Berlinv02/d1397"
+        },
+        {
+          "label": "Naciones Unidas · cronología de refugiados palestinos",
+          "url": "https://www.un.org/unispal/document/auto-insert-199544/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2203",
+      "title": "Partición aceptada como escenario contrafactual",
+      "statement": "Los interlocutores sostienen que aceptar la partición habría evitado asentamientos posteriores. Esa es una hipótesis sobre una trayectoria no observada que exige identificar las decisiones intermedias, incluidas guerras y políticas de ocupación.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41830, 46340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos acerca de cumplimiento, soberanía y relaciones regionales necesita esa hipótesis?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41830, 46340)",
+          "characterRange": [
+            41830,
+            46340
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2204",
+      "title": "Continuidad de unidades otomanas y delimitaciones estatales modernas",
+      "statement": "Garín distingue Siria histórica, divisiones otomanas y Estados actuales y usa líneas rectas como indicio de decisiones externas. Para identificar cómo surgió cada frontera se necesita una comparación de tratados, mapas y administración local.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46270, 49620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de una frontera proceden de una negociación imperial, de acuerdos posteriores o de límites administrativos anteriores?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46270, 49620)",
+          "characterRange": [
+            46270,
+            49620
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · orígenes y evolución de la cuestión de Palestina, 1917–1947",
+          "url": "https://www.un.org/unispal/document/auto-insert-199840/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2205",
+      "title": "Reclamaciones sobre tierras por fecha, titularidad y residencia",
+      "statement": "La entrevista plantea volver a un año de referencia para discutir restitución y contrapone hogares con trayectorias diferentes. Identificar propietario, derecho invocado, personas desplazadas y medio de restitución permite evitar que una fecha se trate como solución automática.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [49900, 52680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros demostrarían una reclamación y qué reglas definirían el remedio aplicable?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49900, 52680)",
+          "characterRange": [
+            49900,
+            52680
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Informe Hope Simpson · inmigración, tierras y desarrollo",
+          "url": "https://www.un.org/unispal/document/auto-insert-194707/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2206",
+      "title": "Responsabilidad estatal y derechos de residentes de distintas generaciones",
+      "statement": "Los interlocutores distinguen su juicio sobre políticas de Israel y las decisiones individuales de millones de residentes. La responsabilidad de una autoridad se determina por actuaciones documentadas, mientras los derechos de civiles requieren un análisis propio.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52730, 55700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué persona u órgano decidió cada medida y qué reglas protegen a quienes no participaron en ella?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52730, 55700)",
+          "characterRange": [
+            52730,
+            55700
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Corte Internacional de Justicia · opinión consultiva sobre el territorio palestino ocupado",
+          "url": "https://www.icj-cij.org/case/186"
+        },
+        {
+          "label": "Naciones Unidas · conclusiones de la comisión de investigación del 12 de junio de 2024",
+          "url": "https://www.un.org/unispal/document/coi-war-crimes-isreal-hamas-gaza-12jun24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2207",
+      "title": "Analogía con Irán y condiciones de una coalición política",
+      "statement": "La entrevista usa alianzas durante la revolución iraní para interpretar posibles acuerdos entre organizaciones palestinas. La analogía exige identificar objetivos de cada actor, cronología y mecanismos de ruptura antes de pronosticar un resultado parecido.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55390, 57020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acciones observables apoyarían la supuesta semejanza en agendas, alianzas y balances de poder?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55390, 57020)",
+          "characterRange": [
+            55390,
+            57020
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2208",
+      "title": "Precedentes de retirada de asentamientos y condiciones de cada acuerdo",
+      "statement": "Garín cita Sinaí y Gaza al defender una propuesta de retirada en Cisjordania. El tratado con Egipto, la retirada unilateral de Gaza y el régimen jurídico de Cisjordania tienen marcos y compromisos diferentes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57200, 59350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué negociaciones, plazos y mecanismos de garantía documenta cada caso y qué podría trasladarse a otro contexto?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57200, 59350)",
+          "characterRange": [
+            57200,
+            59350
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · tratado de paz entre Egipto e Israel de 1979",
+          "url": "https://peacemaker.un.org/en/node/9427"
+        },
+        {
+          "label": "Corte Internacional de Justicia · opinión consultiva sobre el territorio palestino ocupado",
+          "url": "https://www.icj-cij.org/case/186"
+        }
+      ]
+    },
+    {
+      "id": "idea-2209",
+      "title": "Visibilidad mediática y peso político de posiciones maximalistas",
+      "statement": "Garín y Vaquero discuten si opiniones muy difundidas de sectores israelíes reflejan representatividad o influencia. La presencia en redes, el peso parlamentario y la capacidad de fijar decisiones gubernamentales son medidas diferentes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [60230, 63740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten comparar alcance mediático, apoyo electoral y consecuencias de decisiones concretas?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [60230, 63740)",
+          "characterRange": [
+            60230,
+            63740
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · actitudes israelíes y palestinas sobre coexistencia, septiembre de 2026",
+          "url": "https://www.pewresearch.org/global/2026/09/15/many-israelis-and-palestinians-say-they-cannot-coexist-peacefully-and-explain-why/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2210",
+      "title": "Jericó, acuerdos de Oslo y observación local de la movilidad",
+      "statement": "El invitado recuerda sus viajes a Jericó y relaciona la localidad con los acuerdos de los años noventa. Los testimonios de viajeros documentan experiencias en fechas concretas; las reglas de acceso y su aplicación requieren consultar acuerdos y registros propios.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [63700, 67550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fijaron los acuerdos y qué recuentos permiten medir desplazamiento entre poblaciones en etapas diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [63700, 67550)",
+          "characterRange": [
+            63700,
+            67550
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Declaración de Principios de Oslo de 1993",
+          "url": "https://peacemaker.un.org/en/node/9432"
+        }
+      ]
+    },
+    {
+      "id": "idea-2211",
+      "title": "Desconocimiento mutuo e inferencias a partir del contacto",
+      "statement": "Garín atribuye parte del temor entre poblaciones a escasa exposición recíproca. Las experiencias positivas o negativas pueden orientar una hipótesis sobre contacto, cuya prueba exige controlar condiciones de seguridad, contexto de la interacción y selección de participantes.",
+      "kind": "mecanismo",
+      "domain": "Epistemología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65900, 69040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estudios permitirían distinguir cambios de actitudes por contacto de efectos de violencia o restricciones?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65900, 69040)",
+          "characterRange": [
+            65900,
+            69040
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · actitudes israelíes y palestinas sobre coexistencia, septiembre de 2026",
+          "url": "https://www.pewresearch.org/global/2026/09/15/many-israelis-and-palestinians-say-they-cannot-coexist-peacefully-and-explain-why/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2212",
+      "title": "Hechos del 7 de octubre y atribución responsable a sus autores",
+      "statement": "El diálogo condena ataques contra civiles y discute su recepción política. La comisión de investigación de la ONU documenta actos y autorías de grupos armados en su informe de junio de 2024. Las preferencias políticas de víctimas concretas no se pueden inferir de su presencia en un lugar.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69210, 73720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clasifica y atribuye la comisión y qué información independiente respaldaría una afirmación sobre opiniones políticas?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69210, 73720)",
+          "characterRange": [
+            69210,
+            73720
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · conclusiones de la comisión de investigación del 12 de junio de 2024",
+          "url": "https://www.un.org/unispal/document/coi-war-crimes-isreal-hamas-gaza-12jun24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2213",
+      "title": "Conferencia de Madrid y comparación de organizaciones de periodos distintos",
+      "statement": "El invitado menciona la conferencia de Madrid al comparar el uso político de la violencia antes de la independencia de Israel y en décadas posteriores. Madrid se celebró en 1991 bajo un gobierno israelí encabezado por Yitzhak Shamir. La cronología distingue ese foro del papel previo de Menájem Beguin.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70000, 72660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actor está documentado en cada fase y qué evidencia permite atribuir un efecto político a un hecho anterior?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70000, 72660)",
+          "characterRange": [
+            70000,
+            72660
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Office of the Historian, Departamento de Estado de Estados Unidos · Conferencia de Madrid de 1991",
+          "url": "https://history.state.gov/milestones/1989-1992/madrid-conference"
+        }
+      ]
+    },
+    {
+      "id": "idea-2214",
+      "title": "Dos Estados como propuesta y límites de la analogía con Bosnia",
+      "statement": "Garín apela a su experiencia y al precedente bosnio para sostener dos Estados. La comparación debe especificar quién puede pactar, qué se acuerda, qué garantías se ofrecen y cómo se preservan los derechos de las poblaciones.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76700, 79540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué términos de Dayton son comparables y qué condiciones del conflicto levantino requieren otro marco?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76700, 79540)",
+          "characterRange": [
+            76700,
+            79540
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Acuerdo Marco de Paz de Dayton",
+          "url": "https://peacemaker.un.org/en/node/9388"
+        }
+      ]
+    },
+    {
+      "id": "idea-2215",
+      "title": "Facilitar transferencias y prueba de financiación directa",
+      "statement": "La conversación distingue permitir fondos de terceros, impulsar indirectamente a un actor y aportar fondos propios. Colapsar esas categorías impide saber qué decisión se atribuye, a quién, en qué momento y con qué evidencia.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [79500, 82790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué consta sobre el origen de los fondos, el circuito institucional, el beneficiario y las autoridades que autorizaron cada operación?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [79500, 82790)",
+          "characterRange": [
+            79500,
+            82790
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2216",
+      "title": "Garantías de seguridad y distinción entre estimación nuclear y declaración oficial",
+      "statement": "El presentador menciona el arsenal que se atribuye a Israel al preguntar por garantías entre futuros Estados. SIPRI publica estimaciones con incertidumbre porque Israel mantiene ambigüedad oficial. Las garantías de un acuerdo se deben identificar por instrumentos y mecanismos verificables.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [83730, 85420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos tienen naturaleza estimada y qué compromiso verificable respondería a una cuestión de seguridad concreta?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [83730, 85420)",
+          "characterRange": [
+            83730,
+            85420
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SIPRI · estimaciones y política de ambigüedad nuclear de Israel",
+          "url": "https://www.sipri.org/research/armaments-and-disarmament/nuclear-weapons/world-nuclear-forces/israel"
+        }
+      ]
+    },
+    {
+      "id": "idea-2217",
+      "title": "Asesinatos políticos y límite de una explicación de incentivos",
+      "statement": "Garín enumera los asesinatos de Sadat, Abdalá I y Rabin al hablar del coste político de negociar. Las fechas, los autores y las motivaciones documentadas difieren. Estos precedentes no demuestran la motivación íntima de otros líderes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [85700, 88280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relación acreditan las fuentes entre cada atentado y la controversia política contemporánea?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [85700, 88280)",
+          "characterRange": [
+            85700,
+            88280
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2218",
+      "title": "Tratado egipcio-israelí y combinación de control, plazos y garantías",
+      "statement": "Garín atribuye un papel central a la confianza en la paz con Egipto y menciona enclaves en otras regiones. El tratado de 1979 fija retirada, relaciones y disposiciones de seguridad. La continuidad territorial se puede estudiar por accesos y competencias, además de la forma del mapa.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89110, 92200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos constan en el tratado y qué mecanismos podrían observarse en una situación con territorio discontinuo?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89110, 92200)",
+          "characterRange": [
+            89110,
+            92200
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · tratado de paz entre Egipto e Israel de 1979",
+          "url": "https://peacemaker.un.org/en/node/9427"
+        }
+      ]
+    },
+    {
+      "id": "idea-2219",
+      "title": "Canal público, conversación discreta y evidencia de mediación",
+      "statement": "El invitado compara Madrid y Oslo con gestiones en Qatar y rumores sobre Omán. Un anuncio público, una mediación confirmada y una conversación que una fuente solo alega requieren grados de atribución distintos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94290, 97950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué participantes, fechas y resultados están documentados por cada mediador o archivo?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94290, 97950)",
+          "characterRange": [
+            94290,
+            97950
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Office of the Historian, Departamento de Estado de Estados Unidos · Conferencia de Madrid de 1991",
+          "url": "https://history.state.gov/milestones/1989-1992/madrid-conference"
+        },
+        {
+          "label": "Naciones Unidas · Declaración de Principios de Oslo de 1993",
+          "url": "https://peacemaker.un.org/en/node/9432"
+        }
+      ]
+    },
+    {
+      "id": "idea-2220",
+      "title": "Relaciones diplomáticas de España y atribución de giros políticos",
+      "statement": "El diálogo describe el acercamiento y distanciamiento español hacia Israel. La ficha de Exteriores fecha el establecimiento de relaciones diplomáticas en 1986. Las interpretaciones sobre personas o afinidades políticas deben contrastarse con decisiones públicas concretas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98430, 102570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actos permiten medir continuidad y cambio y qué motivaciones se sostienen por fuentes de quienes intervinieron?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98430, 102570)",
+          "characterRange": [
+            98430,
+            102570
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio español de Asuntos Exteriores · ficha de Israel y relaciones bilaterales",
+          "url": "https://www.exteriores.gob.es/documents/fichaspais/israel_ficha%20pais.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "idea-2221",
+      "title": "Visibilidad de una iniciativa humanitaria y medición de resultados",
+      "statement": "Los interlocutores descalifican una flotilla y comparan su difusión con otras acciones testimoniales. Para evaluar utilidad humanitaria, alcance mediático o consecuencias diplomáticas se necesitan indicadores y fuentes distintas.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [102600, 107000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué carga, destinatarios, entregas y efectos públicos identifica la evidencia en el caso concreto?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102600, 107000)",
+          "characterRange": [
+            102600,
+            107000
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Coordinación de Asuntos Humanitarios de la ONU · seguimiento de cruces y mercancías en Gaza",
+          "url": "https://container.ochaopt.org/crossings"
+        }
+      ]
+    },
+    {
+      "id": "idea-2222",
+      "title": "Secuencia revolucionaria y explicación de decisiones legislativas",
+      "statement": "Garín presenta su lectura de la Revolución francesa como una reacción legislativa a movimientos populares. La cronología entre julio de 1789, la abolición de privilegios y la ejecución del rey en 1793 permite distinguir episodios antes de atribuir causalidad.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [108850, 111000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué debate o acto legislativo y qué movilización concreta documentan la relación propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [108850, 111000)",
+          "characterRange": [
+            108850,
+            111000
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Asamblea Nacional francesa · abolición de privilegios del 4 de agosto de 1789",
+          "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/nuit-du-4-aout-abolition-des-privileges"
+        }
+      ]
+    },
+    {
+      "id": "idea-2223",
+      "title": "Saqueo de Roma y cronología de la difusión de formas renacentistas",
+      "statement": "El cierre objeta que el saqueo de 1527 terminara con el Renacimiento y usa la catedral de Granada como ejemplo de transformación posterior. Distinguir obra iniciada, cambio de proyecto, patronazgo y difusión entre cortes permite contrastar una fecha sin convertirla en causa universal.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F60",
+        "title": "TODA LA VERDAD DETRÁS de la GUERRA PALESTINA-ISRAEL | Alberto Garín #58",
+        "author": "Alberto Garín y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [111980, 116000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones y obras están fechadas antes y después de 1527 y cuáles permiten relacionar programa arquitectónico y patronazgo?",
+      "evidence": [
+        {
+          "sourceId": "F60",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [111980, 116000)",
+          "characterRange": [
+            111980,
+            116000
+          ],
+          "speaker": "Alberto Garín y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Catedral de Granada · cronología del periodo de Siloé y Maeda",
+          "url": "https://catedraldegranada.com/la-catedral/su-historia/historia-la-catedral/1528-1576-siloe-maeda/"
+        },
+        {
+          "label": "Oxford Research Encyclopedia · saqueo de Roma de 1527",
+          "url": "https://academic.oup.com/reference/62416/reference-article-abstract/555921373"
         }
       ]
     }
@@ -123913,6 +125415,330 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Situar las dos ciudades permite comprobar qué relación tiene el topónimo de Éxodo con la secuencia material.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3006",
+      "from": "idea-2188",
+      "to": "idea-2210",
+      "kind": "relaciona",
+      "note": "La cercanía física y el contacto cotidiano se pueden evaluar con observaciones cuyo alcance debe delimitarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3007",
+      "from": "idea-2189",
+      "to": "idea-2105",
+      "kind": "precisa",
+      "note": "Estimar proporciones históricas exige mantener límites de población y criterios de clasificación comparables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3008",
+      "from": "idea-2190",
+      "to": "idea-2188",
+      "kind": "ejemplifica",
+      "note": "Un testimonio de residencia capta una interacción concreta y requiere contexto para generalizar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3009",
+      "from": "idea-2191",
+      "to": "idea-2154",
+      "kind": "precisa",
+      "note": "La trayectoria regional de la OLP es un factor de contexto y no establece por sí sola el origen de una guerra civil.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3010",
+      "from": "idea-2192",
+      "to": "idea-2153",
+      "kind": "precisa",
+      "note": "El resultado de los armisticios debe compararse con otros proyectos de gobierno contemporáneos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3011",
+      "from": "idea-2193",
+      "to": "idea-2122",
+      "kind": "precisa",
+      "note": "Un gentilicio regional y un término religioso pueden coexistir según el contexto lingüístico y social.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3012",
+      "from": "idea-2194",
+      "to": "idea-2138",
+      "kind": "precisa",
+      "note": "La expansión de barrios extramuros y la proporción dentro de un límite urbano exigen series geográficas comparables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3013",
+      "from": "idea-2195",
+      "to": "idea-2140",
+      "kind": "precisa",
+      "note": "El motivo migratorio y los términos jurídicos y económicos de una venta son datos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3014",
+      "from": "idea-2196",
+      "to": "idea-2195",
+      "kind": "precisa",
+      "note": "La transmisión de titularidad y los resultados económicos posteriores requieren pruebas propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3015",
+      "from": "idea-2197",
+      "to": "idea-2196",
+      "kind": "relaciona",
+      "note": "Testimonios de intelectuales y series económicas describen dimensiones diferentes de la recepción de migrantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3016",
+      "from": "idea-2198",
+      "to": "idea-2143",
+      "kind": "relaciona",
+      "note": "Las decisiones de persecución y sus justificaciones deben examinarse en instituciones y fechas concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3017",
+      "from": "idea-2199",
+      "to": "idea-2102",
+      "kind": "ejemplifica",
+      "note": "La difusión de una lengua puede tener una cronología y una extensión diferentes de la de una confesión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3018",
+      "from": "idea-2200",
+      "to": "idea-2199",
+      "kind": "precisa",
+      "note": "Compartir lengua puede coexistir con múltiples tradiciones e identificaciones culturales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3019",
+      "from": "idea-2201",
+      "to": "idea-2150",
+      "kind": "precisa",
+      "note": "Reconocimiento y apoyo material son actuaciones distintas de la recomendación de partición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3020",
+      "from": "idea-2202",
+      "to": "idea-2151",
+      "kind": "precisa",
+      "note": "Una comparación de traslados debe distinguir además las políticas posteriores de residencia y ciudadanía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3021",
+      "from": "idea-2203",
+      "to": "idea-2115",
+      "kind": "relaciona",
+      "note": "La propuesta cartográfica de 1947 y el control posterior son puntos diferentes de la secuencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3022",
+      "from": "idea-2204",
+      "to": "idea-1528",
+      "kind": "precisa",
+      "note": "Las zonas de influencia pactadas y las fronteras efectivas deben representarse en momentos separados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3023",
+      "from": "idea-2205",
+      "to": "idea-2110",
+      "kind": "precisa",
+      "note": "Restitución de propiedad, retorno y compensación requieren criterios distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3024",
+      "from": "idea-2206",
+      "to": "idea-2116",
+      "kind": "precisa",
+      "note": "La dignidad civil y la atribución de responsabilidades se sostienen sin clasificar a toda una población por los actos de un grupo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3025",
+      "from": "idea-2207",
+      "to": "idea-0796",
+      "kind": "precisa",
+      "note": "Los intereses de cada organización y sus recursos se deben comprobar antes de explicar su conducta por afinidades religiosas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3026",
+      "from": "idea-2208",
+      "to": "idea-2156",
+      "kind": "permite_contrastar",
+      "note": "La retirada material debe situarse dentro de su instrumento y efectos territoriales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3027",
+      "from": "idea-2209",
+      "to": "idea-2146",
+      "kind": "relaciona",
+      "note": "Las opiniones sobre una política no se pueden atribuir al conjunto de una población a partir de casos visibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3028",
+      "from": "idea-2210",
+      "to": "idea-2115",
+      "kind": "precisa",
+      "note": "La administración y las reglas de movilidad deben situarse en fechas y localidades concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3029",
+      "from": "idea-2211",
+      "to": "idea-2210",
+      "kind": "relaciona",
+      "note": "La frecuencia y el contexto de la movilidad condicionan con quién pueden interactuar los participantes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3030",
+      "from": "idea-2212",
+      "to": "idea-2206",
+      "kind": "precisa",
+      "note": "La atribución de responsabilidad por ataques requiere hechos documentados y no se transfiere a víctimas o poblaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3031",
+      "from": "idea-2213",
+      "to": "idea-2212",
+      "kind": "precisa",
+      "note": "Comparar periodos exige identificar actores y hechos sin trasladar la responsabilidad entre generaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3032",
+      "from": "idea-2214",
+      "to": "idea-2157",
+      "kind": "relaciona",
+      "note": "Un precedente de cooperación necesita examinar las condiciones que lo hicieron aplicable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3033",
+      "from": "idea-2215",
+      "to": "idea-2113",
+      "kind": "precisa",
+      "note": "Identificar un actor y su condición jurídica no demuestra por sí solo origen o autorización de sus recursos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3034",
+      "from": "idea-2216",
+      "to": "idea-2214",
+      "kind": "precisa",
+      "note": "La viabilidad de una propuesta territorial requiere identificar garantías y el alcance de sus fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3035",
+      "from": "idea-2217",
+      "to": "idea-2214",
+      "kind": "relaciona",
+      "note": "La evaluación de garantías debe distinguir riesgos históricos documentados de predicciones sobre negociadores concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3036",
+      "from": "idea-2218",
+      "to": "idea-1525",
+      "kind": "precisa",
+      "note": "Un tratado, sus anexos y la ejecución efectiva aportan pruebas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3037",
+      "from": "idea-2219",
+      "to": "idea-0788",
+      "kind": "ejemplifica",
+      "note": "Una negociación propuesta o atribuida debe contrastarse con el mandato y el papel que constan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3038",
+      "from": "idea-2220",
+      "to": "idea-2219",
+      "kind": "relaciona",
+      "note": "Los contactos, declaraciones y relaciones diplomáticas son tipos distintos de acción exterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3039",
+      "from": "idea-2221",
+      "to": "idea-2209",
+      "kind": "permite_contrastar",
+      "note": "La atención que recibe una acción no mide automáticamente su efecto político o material.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3040",
+      "from": "idea-2222",
+      "to": "idea-1992",
+      "kind": "ejemplifica",
+      "note": "Proponer un patrón histórico requiere justificar la secuencia y comparar explicaciones alternativas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3041",
+      "from": "idea-2223",
+      "to": "idea-2222",
+      "kind": "precisa",
+      "note": "El orden temporal permite descartar algunas explicaciones y deja otras sujetas a prueba documental.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -127943,6 +129769,92 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 16.112 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se vinculan a las fichas anteriores los pasajes sobre Moisés y los hicsos y se registran contrastes sobre archivos de Elefantina, paisaje, propiedad y préstamos textuales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F60": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "9b7c661ea48f3af0df3cba4cf3b8d53ce6daceec1c3709b0be696a9f0cd48d48",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 116068,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13200,
+          "sha256": "cb4ee8b8c7e47d73096547905e895a483f974cdb60dec724495e401799876c93",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, testimonios de Jerusalén y Belén, Líbano, partición, armisticio y comunidades históricas."
+        },
+        {
+          "start": 13200,
+          "end": 24600,
+          "sha256": "63721a37d3f589d04bf90115c2655aa7d6428c2e4def68a24c0d9896edc72508",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Población, migración, tierra, prosperidad y posiciones otomanas sobre diversidad."
+        },
+        {
+          "start": 24600,
+          "end": 37700,
+          "sha256": "4c064eb4008936b6ee2bb29677b2c4cbea5e10a8dc246b0d46c2d70774c6a7ca",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Jóvenes Turcos, violencia, denominaciones, lenguas, compromisos imperiales y partición."
+        },
+        {
+          "start": 37700,
+          "end": 51600,
+          "sha256": "a1bbb1a4bedc78b374a45e2179baa31918142edfb78025c27dbcbd69c2390e41",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Desplazamientos comparados, alternativas de partición, fronteras y restitución."
+        },
+        {
+          "start": 51600,
+          "end": 65200,
+          "sha256": "56c7c2b7ff679fe73fb4d65d0050709e6c589e8b35f2de685c7ce9b992b88257",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Derechos de residentes, coaliciones y comparaciones, asentamientos, retirada y reglas de acceso."
+        },
+        {
+          "start": 65200,
+          "end": 79700,
+          "sha256": "cb8be69ae3b83e26fd432cacd79e5ecf28778e7ef13a7ec86a6c9bd9ddeddc17",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Contacto social, ataques contra civiles, recepción mediática, precedentes y propuesta de dos Estados."
+        },
+        {
+          "start": 79700,
+          "end": 93100,
+          "sha256": "f16ab1ef08bea270de40393b38617c933bd006645161302d5109f0d3678b4bb6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alegaciones de financiación, garantías, negociadores, paz con Egipto y mapas."
+        },
+        {
+          "start": 93100,
+          "end": 107900,
+          "sha256": "fff8af6188cebc6f34422a4dd64ed91bd6dd3f1efcfb7644a9b6b1e87683144f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Mediación, atribución de responsabilidades, diplomacia española, activismo y contexto local."
+        },
+        {
+          "start": 107900,
+          "end": 116068,
+          "sha256": "f2af33aad76ef6acb5204fdff608edcbe5391b306d5300f86a5c9d6e2c5e37ba",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Método cronológico, Revolución francesa, saqueo de Roma, difusión renacentista y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 116.068 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas atribuyen experiencias locales, interpretaciones y propuestas y enlazan documentos para verificar episodios históricos, acuerdos y condiciones jurídicas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
