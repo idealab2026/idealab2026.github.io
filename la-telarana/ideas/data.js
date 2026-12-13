@@ -36630,6 +36630,1560 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0629",
+      "title": "Cifras de víctimas y revisión de una transcripción automática",
+      "statement": "El episodio abre con un recuento y una presentación del testimonio. La cifra que aparece en el texto automático difiere del recuento del Memorial del 11-S, que registra 2.977 víctimas en los atentados de ese día.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Presentador del episodio",
+        "location": "00:00:00–00:01:50",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el audio de la apertura antes de atribuir la discrepancia al narrador y declarar el alcance de cada recuento.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:00:00–00:01:50",
+          "segmentRange": [
+            0,
+            39
+          ],
+          "speaker": "Presentador del episodio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National September 11 Memorial & Museum · recuento de víctimas",
+          "url": "https://www.911memorial.org/911-faqs"
+        }
+      ]
+    },
+    {
+      "id": "idea-0630",
+      "title": "Segmentos publicitarios y alcance del análisis de una fuente",
+      "statement": "El patrocinio de la apertura afirma propiedades de un producto dentro de un segmento comercial. Identificar dónde cambia la función del discurso permite excluir la publicidad del análisis histórico y evaluar sus afirmaciones con documentación propia.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Presentador del episodio",
+        "location": "00:01:50–00:03:36",
+        "exactQuote": false
+      },
+      "inquiry": "Separar en la edición el testimonio, la reconstrucción y el patrocinio.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:01:50–00:03:36",
+          "segmentRange": [
+            40,
+            83
+          ],
+          "speaker": "Presentador del episodio",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0631",
+      "title": "Interpretación inicial ante evidencias ambiguas",
+      "statement": "DiFrancesco recuerda que interpretó el primer impacto como un accidente. Su recuerdo ilustra cómo los antecedentes conocidos y la información disponible condicionan una primera interpretación.",
+      "kind": "concepto",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:09:22–00:10:55",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir qué observó y en qué momento surgieron indicios que permitían distinguir hipótesis.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:09:22–00:10:55",
+          "segmentRange": [
+            243,
+            285
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0632",
+      "title": "Instrucciones oficiales y avisos informales durante una emergencia",
+      "statement": "El superviviente recuerda un mensaje tranquilizador en el edificio y un aviso en sentido contrario de un conocido. La Comisión del 11-S distingue el anuncio inicial en la Torre Sur de los avisos posteriores.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:11:58–00:13:45",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar secuencia, destinatarios, autoridad emisora y datos disponibles para quienes enviaron y recibieron cada mensaje.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:11:58–00:13:45",
+          "segmentRange": [
+            312,
+            357
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · evacuación de la Torre Sur",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=310"
+        }
+      ]
+    },
+    {
+      "id": "idea-0633",
+      "title": "Compatibilidad entre control de accesos y evacuación",
+      "statement": "El superviviente describe obstáculos y cambios de recorrido durante la evacuación. El testimonio permite preguntar cómo se concilian los controles cotidianos de un edificio con la necesidad de salida en emergencia.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:15:23–00:18:32",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar registros de evacuación y protocolos de accesibilidad y comprobar si se contemplan rutas bloqueadas y personas con movilidad reducida.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:15:23–00:18:32",
+          "segmentRange": [
+            399,
+            477
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · evacuación de la Torre Sur",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=310"
+        }
+      ]
+    },
+    {
+      "id": "idea-0634",
+      "title": "Límites del testimonio en presencia de una laguna de memoria",
+      "statement": "DiFrancesco distingue lo último que recuerda de lo que supo tras recuperar la conciencia. La reconstrucción debe marcar el punto en que la observación directa da paso a relatos ajenos o inferencias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:21:12–00:24:26",
+        "exactQuote": false
+      },
+      "inquiry": "Cruzar el relato con documentación de rescate y atención respetando la privacidad y con una cronología independiente.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:21:12–00:24:26",
+          "segmentRange": [
+            545,
+            625
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0635",
+      "title": "Observación de un derrumbe y diagnóstico sobre sus causas",
+      "statement": "La conversación pasa de lo que vio el superviviente a una explicación de ingeniería. El NIST estudió conjuntamente el daño inicial y los incendios al explicar los derrumbes de las Torres Gemelas.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:25:18–00:27:10",
+        "exactQuote": false
+      },
+      "inquiry": "Determinar qué detalles son observaciones, cuáles son reconstrucciones del testigo y cuáles dependen del informe de ingeniería.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:25:18–00:27:10",
+          "segmentRange": [
+            646,
+            694
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NIST · investigación de las Torres Gemelas",
+          "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-towers-investigation"
+        }
+      ]
+    },
+    {
+      "id": "idea-0636",
+      "title": "Previsión de demanda sanitaria y distribución real de daños",
+      "statement": "El superviviente recuerda la preparación hospitalaria y considera atípica su propia trayectoria. Planificar para un escenario y medir los resultados son pasos distintos, que pueden describir perfiles de atención muy diferentes.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:28:26–00:30:07",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar registros agregados de previsión, admisiones y resultados sin inferir proporciones a partir del caso individual.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:28:26–00:30:07",
+          "segmentRange": [
+            727,
+            770
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0637",
+      "title": "Recuperación tras una crisis en escalas individual, familiar y urbana",
+      "statement": "DiFrancesco describe la vuelta al trabajo, la adaptación de los transportes y el efecto persistente en su familia. La recuperación de una actividad puede coexistir con dificultades en otras dimensiones.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:30:13–00:32:59",
+        "exactQuote": false
+      },
+      "inquiry": "Definir indicadores y plazos separados para movilidad, empleo y efectos familiares.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:30:13–00:32:59",
+          "segmentRange": [
+            773,
+            837
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0638",
+      "title": "Culpa del superviviente y evaluación retrospectiva de decisiones",
+      "statement": "DiFrancesco relata el peso de preguntarse qué habría ocurrido si hubiera actuado de otro modo. El juicio moral que formula después debe distinguirse de las opciones y la información que percibía en el momento.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:33:03–00:35:33",
+        "exactQuote": false
+      },
+      "inquiry": "Separar la vivencia que comunica el testigo de una atribución externa de responsabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:33:03–00:35:33",
+          "segmentRange": [
+            839,
+            900
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0639",
+      "title": "Experiencia recordada y explicaciones incompatibles",
+      "statement": "DiFrancesco refiere que percibió una voz y expone una interpretación religiosa, mientras la conversación menciona otras explicaciones. La experiencia subjetiva se puede registrar conservando la incertidumbre sobre su origen.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:36:00–00:37:51",
+        "exactQuote": false
+      },
+      "inquiry": "Indicar qué partes están respaldadas por el testimonio y cuáles requerirían datos que el propio recuerdo no proporciona.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:36:00–00:37:51",
+          "segmentRange": [
+            911,
+            953
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0640",
+      "title": "Continuidad operativa mediante capacidad de respaldo compartida",
+      "statement": "El superviviente cuenta que su empresa pudo retomar actividad usando una sala de otra organización. La existencia de capacidad de respaldo fuera del lugar afectado puede facilitar la recuperación de funciones críticas.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Ron DiFrancesco y el presentador",
+        "location": "00:38:07–00:40:01",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar disponibilidad, independencia física, acuerdos de acceso y tiempo real de recuperación.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:38:07–00:40:01",
+          "segmentRange": [
+            961,
+            1006
+          ],
+          "speaker": "Ron DiFrancesco y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0641",
+      "title": "Cambios de escala al reconstruir una crisis",
+      "statement": "El episodio pasa de un testimonio localizado a una reconstrucción nacional con documentos y varias instituciones. Ambas escalas responden preguntas diferentes sobre lo vivido y sobre decisiones colectivas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Presentador del episodio y Sergio Hidalgo",
+        "location": "00:40:01–00:41:48",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir la procedencia de cada afirmación y marcar cuándo el episodio pasa de un tipo de evidencia a otro.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:40:01–00:41:48",
+          "segmentRange": [
+            1007,
+            1050
+          ],
+          "speaker": "Presentador del episodio y Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · cronología y respuesta institucional",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "idea-0642",
+      "title": "Confirmación por canales con orígenes independientes",
+      "statement": "La reconstrucción de Hidalgo describe avisos recibidos por vías diferentes. Para valorar la corroboración importa si los canales aportan observaciones independientes o solo retransmiten la misma noticia.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "00:44:38–00:46:16",
+        "exactQuote": false
+      },
+      "inquiry": "Mapear el origen y la secuencia de cada aviso y registrar qué información nueva introdujo.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:44:38–00:46:16",
+          "segmentRange": [
+            1125,
+            1171
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · cronología y respuesta institucional",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "idea-0643",
+      "title": "Protocolos diseñados para un escenario y escalado bajo incertidumbre",
+      "statement": "Hidalgo compara procedimientos concebidos para un tipo de incidente con una situación que no encajaba en esos supuestos. Plantea una cuestión sobre la capacidad de escalar una alerta cuando la información inicial contradice el escenario previsto.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "00:46:12–00:49:21",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar un registro contemporáneo de responsabilidades y mensajes para distinguir limitaciones del diseño y de la ejecución.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:46:12–00:49:21",
+          "segmentRange": [
+            1170,
+            1255
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · cronología y respuesta institucional",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "idea-0644",
+      "title": "Cobertura en directo y difusión pública de imágenes de crisis",
+      "statement": "Hidalgo vincula la secuencia de los impactos con la presencia de cámaras y la difusión televisiva. El efecto de la cobertura en el alcance público puede estudiarse por separado de la intencionalidad que se atribuya a los responsables del ataque.",
+      "kind": "mecanismo",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "00:51:08–00:52:41",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar horarios de emisión, alcance del material y evidencia contemporánea sobre intenciones antes de enlazar ambas cuestiones.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:51:08–00:52:41",
+          "segmentRange": [
+            1305,
+            1343
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0645",
+      "title": "Reconstrucción del conocimiento disponible en tiempo real",
+      "statement": "Hidalgo señala que distintas organizaciones interpretaron avisos parciales sin acceso simultáneo a los mismos datos. La evaluación de sus decisiones requiere reconstruir cuándo se enteró cada actor y con qué grado de certeza.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "00:52:55–00:55:21",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir hora del hecho, del aviso, de su confirmación y de la decisión que siguió.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:52:55–00:55:21",
+          "segmentRange": [
+            1350,
+            1415
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · cronología y respuesta institucional",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "idea-0646",
+      "title": "Conducta pública observada y motivación declarada después",
+      "statement": "La reconstrucción describe la reacción pública de George W. Bush y su explicación posterior sobre la calma que quiso transmitir. Una grabación documenta la conducta visible, mientras la explicación de su motivo procede de otro registro.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "00:55:23–00:57:11",
+        "exactQuote": false
+      },
+      "inquiry": "Poner en correspondencia la grabación, las declaraciones posteriores y el contexto sin tratar la motivación como observación directa.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "00:55:23–00:57:11",
+          "segmentRange": [
+            1417,
+            1464
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · cronología y respuesta institucional",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "idea-0647",
+      "title": "Información externa y capacidad de interpretar una crisis",
+      "statement": "La reconstrucción atribuye importancia a lo que las personas a bordo del vuelo 93 supieron al comunicarse con el exterior. Acceder a información independiente puede cambiar la interpretación de una emergencia y las decisiones disponibles.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "01:01:23–01:04:26",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el capítulo sobre los vuelos y distinguir el contenido documentado de las hipótesis sobre decisiones individuales.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:01:23–01:04:26",
+          "segmentRange": [
+            1578,
+            1656
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · reconstrucción de la caída del vuelo 93",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=48"
+        }
+      ]
+    },
+    {
+      "id": "idea-0648",
+      "title": "Evaluación de reformas preventivas tras un fallo",
+      "statement": "El episodio asocia los atentados con cambios de seguridad en aviación. Para medir sus efectos hacen falta documentos sobre las reformas, mecanismos concretos y un criterio de comparación que tenga en cuenta causas alternativas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "01:05:05–01:09:11",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar fechas, alcance y resultados observados de cada medida antes de atribuirle la reducción de un riesgo.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:05:05–01:09:11",
+          "segmentRange": [
+            1674,
+            1784
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0649",
+      "title": "Búsqueda asistida de fuentes y verificación directa del hallazgo",
+      "statement": "Hidalgo propone usar herramientas de búsqueda para localizar partes de informes públicos y comprobar luego la página. El valor probatorio procede del pasaje revisado y de su contexto en el documento.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Sergio Hidalgo",
+        "location": "01:09:49–01:11:30",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar el documento, edición y localizador y verificar también las secciones que limiten la interpretación propuesta.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:09:49–01:11:30",
+          "segmentRange": [
+            1803,
+            1849
+          ],
+          "speaker": "Sergio Hidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · cronología y respuesta institucional",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "idea-0650",
+      "title": "Fallo de intercambio y contrafactual de prevención",
+      "statement": "Mark Rossini atribuye la posibilidad de prevenir el atentado a la transmisión de información entre agencias. La auditoría del Departamento de Justicia documentó oportunidades perdidas y un informe relevante que no se envió.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:12:43–01:16:23",
+        "exactQuote": false
+      },
+      "inquiry": "Separar el fallo comprobado de la cadena hipotética de actuaciones y resultados que habrían seguido a la recepción.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:12:43–01:16:23",
+          "segmentRange": [
+            1882,
+            1959
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inspector general del Departamento de Justicia · intercambio de información",
+          "url": "https://oig.justice.gov/sites/default/files/archive/special/s0606/chapter5.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0651",
+      "title": "Intercambio habitual y ausencia de un envío concreto",
+      "statement": "Rossini contrapone la actividad regular de intercambio entre agencias a una omisión específica. Examinar un caso requiere distinguir el patrón general y el destino del documento concreto.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:16:35–01:20:48",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar borrador, autorización, envío y acuse de recibo. Comparar expedientes próximos con criterios explícitos de selección.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:16:35–01:20:48",
+          "segmentRange": [
+            1964,
+            2047
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inspector general del Departamento de Justicia · intercambio de información",
+          "url": "https://oig.justice.gov/sites/default/files/archive/special/s0606/chapter5.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0652",
+      "title": "Omisión comprobada y motivo por demostrar",
+      "statement": "Rossini atribuye a un motivo deliberado la decisión de no transmitir una información. El inspector general documentó la omisión y dejó sin resolver la causa concreta.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:26:33–01:30:22",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar órdenes contemporáneas, permisos y testimonios independientes antes de atribuir intención a personas u organismos.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:26:33–01:30:22",
+          "segmentRange": [
+            2165,
+            2242
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inspector general del Departamento de Justicia · intercambio de información",
+          "url": "https://oig.justice.gov/sites/default/files/archive/special/s0606/chapter5.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0653",
+      "title": "Misión pública compartida y mandatos institucionales distintos",
+      "statement": "Rossini presenta distintas prioridades de organismos que decían perseguir un objetivo común. Las competencias y restricciones de cada órgano pueden condicionar qué información circula y qué uso se le da.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:30:17–01:33:16",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar mandatos, reglas de distribución y expedientes de desacuerdo sin suponer de antemano un interés oculto.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:30:17–01:33:16",
+          "segmentRange": [
+            2241,
+            2299
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inspector general del Departamento de Justicia · intercambio de información",
+          "url": "https://oig.justice.gov/sites/default/files/archive/special/s0606/chapter5.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0654",
+      "title": "Documento desclasificado y grado probatorio de su contenido",
+      "statement": "Rossini comenta la sección conocida como las «28 páginas». La Cámara estadounidense publicó una versión parcialmente desclasificada de esa sección de la investigación conjunta de 2002 en julio de 2016.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:33:14–01:35:27",
+        "exactQuote": false
+      },
+      "inquiry": "Situar cada afirmación en el documento y comprobar si se trata de una pista, una alegación o una conclusión corroborada.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:33:14–01:35:27",
+          "segmentRange": [
+            2299,
+            2343
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comité de Inteligencia de la Cámara · publicación de las 28 páginas",
+          "url": "https://intelligence.house.gov/2016/07/15/intel-committee-publishes-declassified-28-pages/"
+        }
+      ]
+    },
+    {
+      "id": "idea-0655",
+      "title": "Selección del universo documental para auditar una omisión",
+      "statement": "Rossini propone comparar comunicaciones emitidas antes y después de un envío fallido. El diseño exige evitar que el intervalo o los ejemplos se elijan solo por su afinidad con la hipótesis.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:43:20–01:47:11",
+        "exactQuote": false
+      },
+      "inquiry": "Delimitar de antemano periodo, organismos, excepciones y metadatos de envío, incluidas las piezas que contradigan la tesis.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:43:20–01:47:11",
+          "segmentRange": [
+            2510,
+            2583
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inspector general del Departamento de Justicia · intercambio de información",
+          "url": "https://oig.justice.gov/sites/default/files/archive/special/s0606/chapter5.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0656",
+      "title": "Registro inaccesible, registro ausente y evidencia de destrucción",
+      "statement": "Rossini expresa expectativas sobre archivos y futuras desclasificaciones. La falta de acceso actual se distingue de una prueba de que el registro no exista, y de una prueba de que haya sido eliminado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Mark Rossini y el presentador",
+        "location": "01:49:01–01:52:09",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar inventarios, plazos, instrucciones de conservación y evidencia de transferencias o bajas.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:49:01–01:52:09",
+          "segmentRange": [
+            2619,
+            2683
+          ],
+          "speaker": "Mark Rossini y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0657",
+      "title": "Redefinición del adversario tras un cambio del sistema internacional",
+      "statement": "Ramírez interpreta el cambio de prioridades de Estados Unidos tras el fin de la Guerra Fría como una búsqueda de nuevos marcos de amenaza. Su hipótesis requiere comprobar cuándo y dónde cambió el discurso y si el cambio fue homogéneo.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "01:55:32–01:58:16",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fechas, textos estratégicos, presupuestos y explicaciones rivales en diferentes gobiernos y organismos.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:55:32–01:58:16",
+          "segmentRange": [
+            2757,
+            2845
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0658",
+      "title": "Advertencia general frente a información específica y accionable",
+      "statement": "Ramírez menciona informes de advertencia. La auditoría del Departamento de Justicia distingue oportunidades de investigación de información específica sobre el plan del 11-S.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "01:58:42–02:00:40",
+        "exactQuote": false
+      },
+      "inquiry": "Para cada aviso identificar fecha, organismo, grado de especificidad y acción que podía razonablemente derivarse de él.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "01:58:42–02:00:40",
+          "segmentRange": [
+            2860,
+            2920
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Inspector general del Departamento de Justicia · intercambio de información",
+          "url": "https://oig.justice.gov/sites/default/files/archive/special/s0606/chapter5.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0659",
+      "title": "Analogía histórica en un documento y prueba de intención",
+      "statement": "Ramírez relaciona una propuesta estratégica previa con el uso posterior de un acontecimiento como catalizador político. Una analogía en un texto acredita que se utilizó esa figura argumentativa y requiere evidencias adicionales para atribuir un plan concreto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:04:16–02:05:53",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el texto completo y situar la analogía en su argumento antes de relacionarla con decisiones posteriores.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:04:16–02:05:53",
+          "segmentRange": [
+            3030,
+            3077
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0660",
+      "title": "Valor probatorio de noticias iniciales y rectificaciones posteriores",
+      "statement": "Ramírez concede especial peso a relatos publicados en las primeras horas. Una noticia temprana puede preservar observaciones originales o reflejar errores de una situación incierta. La fecha ayuda a reconstruir la circulación del relato.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:08:05–02:09:54",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar la primera versión, las fuentes que citaba, sus actualizaciones y las pruebas añadidas después.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:08:05–02:09:54",
+          "segmentRange": [
+            3151,
+            3208
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0661",
+      "title": "Aprovechamiento político posterior y atribución de autoría",
+      "statement": "La conversación plantea si quienes promovieron decisiones tras una crisis tuvieron relación con la producción de esa crisis. Los beneficios y decisiones posteriores, aun documentados, requieren un nexo adicional para atribuir conocimiento previo o participación.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:08:57–02:10:02",
+        "exactQuote": false
+      },
+      "inquiry": "Separar en la cronología actos previos, respuesta política y documentos que permitan comprobar o refutar un vínculo causal.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:08:57–02:10:02",
+          "segmentRange": [
+            3180,
+            3212
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0662",
+      "title": "Versiones incompatibles sobre el desenlace del vuelo 93",
+      "statement": "Ramírez propone una versión incompatible con la conclusión de la Comisión del 11-S. El informe reconstruye la caída del vuelo en Pensilvania mediante registros de vuelo, radar, comunicaciones y otros datos y sitúa los avisos relevantes en su secuencia.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:12:40–02:13:29",
+        "exactQuote": false
+      },
+      "inquiry": "Para comparar versiones identificar qué evidencia directa ofrece cada una y confrontarla con el informe oficial, capítulo 1.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:12:40–02:13:29",
+          "segmentRange": [
+            3294,
+            3320
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · reconstrucción de la caída del vuelo 93",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=48"
+        }
+      ]
+    },
+    {
+      "id": "idea-0663",
+      "title": "Agenda anterior a una crisis y decisiones posteriores",
+      "statement": "Ramírez invoca testimonios sobre planes previos al describir la respuesta estadounidense. Se puede evaluar continuidad de políticas comparando textos fechados, órganos responsables y decisiones ejecutadas, sin convertir coincidencias en prueba de coordinación.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:15:21–02:16:59",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar fecha, autoría, rango administrativo y relación entre cada propuesta y la orden finalmente adoptada.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:15:21–02:16:59",
+          "segmentRange": [
+            3380,
+            3433
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0664",
+      "title": "Medidas de excepción, alcance legal y controles",
+      "statement": "Ramírez vincula la respuesta al 11-S con cambios en vigilancia y defensa. La ley federal promulgada el 26 de octubre de 2001 permite identificar facultades específicas. Su aplicación y sus efectos requieren registros adicionales.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:18:17–02:20:23",
+        "exactQuote": false
+      },
+      "inquiry": "Desglosar facultades, salvaguardas, revisiones parlamentarias y judiciales y duración efectiva de cada medida.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:18:17–02:20:23",
+          "segmentRange": [
+            3470,
+            3535
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ley federal 107-56 · USA PATRIOT Act",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ56/pdf/PLAW-107publ56.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-0665",
+      "title": "Operaciones bursátiles atípicas y prueba de conocimiento previo",
+      "statement": "El invitado interpreta operaciones bursátiles inusuales como posibles indicios de anticipación. La Comisión del 11-S examinó esas operaciones y documentó explicaciones ajenas al atentado para los casos que detalla.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:25:57–02:27:23",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar la nota 130 y comparar hipótesis con datos sobre operadores, momento y motivaciones respaldadas por registros.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:25:57–02:27:23",
+          "segmentRange": [
+            3710,
+            3754
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión del 11-S · operaciones bursátiles examinadas, nota 130",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=517"
+        }
+      ]
+    },
+    {
+      "id": "idea-0666",
+      "title": "Percepción de explosiones y contraste mediante ingeniería",
+      "statement": "El invitado menciona hipótesis sobre el colapso de edificios. Las investigaciones del NIST analizan las Torres Gemelas y WTC 7 como casos distintos. Para WTC 7, el organismo documentó un colapso progresivo provocado por incendios y evaluó hipótesis alternativas.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:27:30–02:28:35",
+        "exactQuote": false
+      },
+      "inquiry": "Separar por edificio los registros, el evento observado, las alternativas y las conclusiones de cada informe.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:27:30–02:28:35",
+          "segmentRange": [
+            3759,
+            3795
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "NIST · investigación de las Torres Gemelas",
+          "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-towers-investigation"
+        },
+        {
+          "label": "NIST · investigación del WTC 7",
+          "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation"
+        }
+      ]
+    },
+    {
+      "id": "idea-0667",
+      "title": "Transparencia documental y posibilidad de revisar conclusiones",
+      "statement": "Ramírez relaciona el debate con el acceso a declaraciones, investigaciones y documentos publicados. Un archivo abierto permite examinar hipótesis alternativas y exige identificar la fuerza probatoria de cada registro.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:30:03–02:31:18",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar cobertura, limitaciones y accesibilidad de documentos antes de inferir calidad de una investigación.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:30:03–02:31:18",
+          "segmentRange": [
+            3843,
+            3884
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0668",
+      "title": "Contratos ordinarios y atribuciones de conocimiento previo",
+      "statement": "El invitado discute contratos de seguro y conjeturas sobre conocimiento previo. Para evaluar una operación se necesita conocer sus condiciones, precedentes y registros contemporáneos. Una coincidencia de fechas no establece una intención.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:31:16–02:33:15",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar con contratos equivalentes y exigir evidencia contemporánea independiente antes de atribuir conocimiento o complicidad.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:31:16–02:33:15",
+          "segmentRange": [
+            3884,
+            3946
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0669",
+      "title": "Integración de datos y trazabilidad de las autorizaciones",
+      "statement": "La conversación vincula respuestas antiterroristas con iniciativas para combinar información entre organismos y proveedores. El diseño institucional puede evaluarse por la finalidad de las consultas y por la capacidad efectiva de revisar quién accedió a qué.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:33:21–02:36:22",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar normas de acceso, auditorías y controles de finalidad y evitar asumir una continuidad organizativa sin documentos.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:33:21–02:36:22",
+          "segmentRange": [
+            3950,
+            4048
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0670",
+      "title": "Percepción de vigilancia y cambios de conducta",
+      "statement": "Ramírez plantea que la incertidumbre sobre la vigilancia puede inducir autocensura. Es una hipótesis sobre conducta que requiere medir qué vigilancia se percibe y qué cambios tienen explicaciones alternativas.",
+      "kind": "tesis",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:36:27–02:37:30",
+        "exactQuote": false
+      },
+      "inquiry": "Distinguir exposición real y percibida y comprobar cambios de conducta mediante comparaciones reproducibles.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:36:27–02:37:30",
+          "segmentRange": [
+            4051,
+            4085
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0671",
+      "title": "Proveedores privados y reparto de la responsabilidad pública",
+      "statement": "La entrevista pregunta a quién corresponde proteger derechos cuando la administración utiliza sistemas de proveedores privados. Examinar contratos, acceso a recursos y supervisión permite identificar responsabilidades distintas de las afirmaciones del invitado sobre empresas concretas.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:38:34–02:40:18",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar autoridad contratante, obligaciones del proveedor y vías de reclamación y auditoría.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:38:34–02:40:18",
+          "segmentRange": [
+            4122,
+            4177
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0672",
+      "title": "Respuesta monetaria inmediata y explicación de una crisis posterior",
+      "statement": "Ramírez propone una cadena causal entre el 11-S y la crisis de 2008. El comunicado de la Reserva Federal del 17 de septiembre documenta una medida inmediata y menciona debilidad económica previa. La comisión de investigación de la crisis de 2008 analizó múltiples factores.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F14",
+        "title": "11-S: La Cronología Completa de los Ataques que Cambiaron el Mundo - #293",
+        "author": "Lorenzo Ramírez y el presentador",
+        "location": "02:40:11–02:41:57",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar la secuencia de decisiones, el mercado hipotecario, el apalancamiento y las alternativas antes de atribuir una crisis posterior a un solo antecedente.",
+      "evidence": [
+        {
+          "sourceId": "F14",
+          "anchor": "02:40:11–02:41:57",
+          "segmentRange": [
+            4174,
+            4229
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Reserva Federal · comunicado del 17 de septiembre de 2001",
+          "url": "https://www.federalreserve.gov/boarddocs/press/general/2001/20010917/default.htm"
+        },
+        {
+          "label": "Comisión de Investigación de la Crisis Financiera · informe final",
+          "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf"
+        }
+      ]
     }
   ],
   "edges": [
@@ -50078,6 +51632,402 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La hipótesis macroeconómica de reconversión puede examinarse incluso si algunas historias de productos resultan inexactas.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1447",
+      "from": "idea-0629",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "La lectura de una cifra transcrita exige revisar el registro original y su definición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1448",
+      "from": "idea-0630",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "La procedencia y los incentivos de un discurso afectan a su evaluación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1449",
+      "from": "idea-0631",
+      "to": "idea-0079",
+      "kind": "ejemplifica",
+      "note": "Una evaluación retrospectiva puede comparar el juicio inicial con lo que se supo más tarde.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1450",
+      "from": "idea-0632",
+      "to": "idea-0631",
+      "kind": "precisa",
+      "note": "Las señales en conflicto cambian las opciones percibidas sin resolver por sí solas la incertidumbre.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1451",
+      "from": "idea-0633",
+      "to": "idea-0632",
+      "kind": "relaciona",
+      "note": "La información y la accesibilidad física influyen de manera distinta en una evacuación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1452",
+      "from": "idea-0634",
+      "to": "idea-0128",
+      "kind": "precisa",
+      "note": "Identificar un intervalo sin observación permite asignar cada parte de la reconstrucción a su fuente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1453",
+      "from": "idea-0635",
+      "to": "idea-0634",
+      "kind": "matiza",
+      "note": "La autoridad de un testimonio directo se aplica a lo que la persona pudo percibir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1454",
+      "from": "idea-0636",
+      "to": "idea-0583",
+      "kind": "ejemplifica",
+      "note": "El caso de un superviviente ayuda a formular preguntas sobre la distribución de daños.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1455",
+      "from": "idea-0637",
+      "to": "idea-0583",
+      "kind": "relaciona",
+      "note": "Una medida agregada de recuperación puede dejar fuera experiencias desiguales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1456",
+      "from": "idea-0638",
+      "to": "idea-0079",
+      "kind": "relaciona",
+      "note": "La evaluación a posteriori depende del contraste entre lo que se sabía antes y lo que se supo después.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1457",
+      "from": "idea-0639",
+      "to": "idea-0634",
+      "kind": "precisa",
+      "note": "El alcance de una observación debe distinguirse de la explicación propuesta por quien la recuerda.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1458",
+      "from": "idea-0640",
+      "to": "idea-0273",
+      "kind": "relaciona",
+      "note": "Preservar información y mantener una vía operativa alternativa resuelven problemas complementarios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1459",
+      "from": "idea-0641",
+      "to": "idea-0634",
+      "kind": "relaciona",
+      "note": "Una narración de conjunto puede cubrir intervalos que un testigo individual no pudo observar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1460",
+      "from": "idea-0642",
+      "to": "idea-0641",
+      "kind": "precisa",
+      "note": "Una cronología se fortalece si identifica las dependencias entre sus registros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1461",
+      "from": "idea-0643",
+      "to": "idea-0642",
+      "kind": "relaciona",
+      "note": "La confirmación inicial y la transmisión a instancias de respuesta son etapas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1462",
+      "from": "idea-0644",
+      "to": "idea-0109",
+      "kind": "relaciona",
+      "note": "Los medios disponibles influyen en las imágenes que terminan organizando la memoria pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1463",
+      "from": "idea-0645",
+      "to": "idea-0631",
+      "kind": "precisa",
+      "note": "La interpretación inicial se estudia con el conjunto de datos alcanzable en ese momento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1464",
+      "from": "idea-0646",
+      "to": "idea-0572",
+      "kind": "relaciona",
+      "note": "El efecto que suscita una puesta en escena y la intención que se atribuye requieren evidencias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1465",
+      "from": "idea-0647",
+      "to": "idea-0642",
+      "kind": "ejemplifica",
+      "note": "Un canal independiente puede aportar contexto que falta dentro de un grupo aislado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1466",
+      "from": "idea-0648",
+      "to": "idea-0055",
+      "kind": "precisa",
+      "note": "La memoria preventiva se evalúa en las reformas documentadas y en sus resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1467",
+      "from": "idea-0649",
+      "to": "idea-0007",
+      "kind": "precisa",
+      "note": "Una herramienta de búsqueda facilita ubicar evidencia que todavía debe cotejarse en el original.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1468",
+      "from": "idea-0650",
+      "to": "idea-0645",
+      "kind": "precisa",
+      "note": "El contrafactual depende de cuándo se hubiera recibido la información y de qué decisión era factible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1469",
+      "from": "idea-0651",
+      "to": "idea-0650",
+      "kind": "precisa",
+      "note": "Demostrar que un informe faltó requiere observar su recorrido y las prácticas de registro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1470",
+      "from": "idea-0652",
+      "to": "idea-0580",
+      "kind": "ejemplifica",
+      "note": "Un fallo documentado admite distintas explicaciones sobre intención y coordinación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1471",
+      "from": "idea-0653",
+      "to": "idea-0580",
+      "kind": "relaciona",
+      "note": "Las diferencias de mandato son una hipótesis organizativa que puede contrastarse por separado de una atribución de intención.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1472",
+      "from": "idea-0654",
+      "to": "idea-0649",
+      "kind": "relaciona",
+      "note": "El acceso a un documento permite verificar su contenido y la categoría de sus afirmaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1473",
+      "from": "idea-0655",
+      "to": "idea-0651",
+      "kind": "precisa",
+      "note": "Un conjunto de comparación definido permite evaluar si la omisión fue excepcional y en qué sentido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1474",
+      "from": "idea-0656",
+      "to": "idea-0273",
+      "kind": "matiza",
+      "note": "La disponibilidad pública y la conservación efectiva de un registro son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1475",
+      "from": "idea-0657",
+      "to": "idea-0001",
+      "kind": "relaciona",
+      "note": "El encuadre discursivo de una amenaza puede analizarse sin inferir de antemano la intención de los autores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1476",
+      "from": "idea-0658",
+      "to": "idea-0650",
+      "kind": "matiza",
+      "note": "La existencia de una advertencia modifica el contrafactual solo en función de su contenido y oportunidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1477",
+      "from": "idea-0659",
+      "to": "idea-0657",
+      "kind": "precisa",
+      "note": "Los usos de una analogía deben fecharse y distinguirse de su recepción o aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1478",
+      "from": "idea-0660",
+      "to": "idea-0458",
+      "kind": "precisa",
+      "note": "Las rectificaciones permiten distinguir ampliación de información y cambio de una afirmación previa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1479",
+      "from": "idea-0661",
+      "to": "idea-0659",
+      "kind": "cuestiona",
+      "note": "Que exista una agenda previa tampoco demuestra participación en el hecho que facilita su avance.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1480",
+      "from": "idea-0662",
+      "to": "idea-0647",
+      "kind": "cuestiona",
+      "note": "El episodio contiene versiones incompatibles y el contraste requiere los registros de la investigación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1481",
+      "from": "idea-0663",
+      "to": "idea-0661",
+      "kind": "relaciona",
+      "note": "Demostrar continuidad de una agenda es una pregunta diferente de atribuir el ataque a quienes la defendían.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1482",
+      "from": "idea-0664",
+      "to": "idea-0052",
+      "kind": "ejemplifica",
+      "note": "Una medida puede evaluarse por su base jurídica, su necesidad y las vías de revisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1483",
+      "from": "idea-0665",
+      "to": "idea-0652",
+      "kind": "relaciona",
+      "note": "Una anomalía comprobada requiere pruebas adicionales para atribuirle una intención concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1484",
+      "from": "idea-0666",
+      "to": "idea-0635",
+      "kind": "precisa",
+      "note": "Una descripción sensorial permite plantear hipótesis que se contrastan con registros técnicos adicionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1485",
+      "from": "idea-0667",
+      "to": "idea-0654",
+      "kind": "precisa",
+      "note": "Una desclasificación amplía la base accesible sin otorgar a todas sus piezas el mismo valor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1486",
+      "from": "idea-0668",
+      "to": "idea-0665",
+      "kind": "relaciona",
+      "note": "Los aparentes patrones financieros requieren un universo de comparación y un nexo probatorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1487",
+      "from": "idea-0669",
+      "to": "idea-0664",
+      "kind": "precisa",
+      "note": "Las garantías legales deben poder seguirse en los usos cotidianos de los sistemas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1488",
+      "from": "idea-0670",
+      "to": "idea-0669",
+      "kind": "relaciona",
+      "note": "El acceso efectivo a los datos y la percepción pública de vigilancia son variables diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1489",
+      "from": "idea-0671",
+      "to": "idea-0669",
+      "kind": "precisa",
+      "note": "Repartir funciones entre organismos y proveedores exige conservar trazabilidad y responsabilidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1490",
+      "from": "idea-0672",
+      "to": "idea-0526",
+      "kind": "ejemplifica",
+      "note": "La distancia temporal y la presencia de mecanismos alternativos obligan a contrastar una atribución causal.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -50996,6 +52946,84 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 7278 de 7278 segmentos hasta 04:43:18. Las formulaciones se atribuyen al episodio y las referencias documentan su aparición. Quedan pendientes el cotejo audiovisual y los contrastes documentales indicados en las fichas."
+    },
+    "F14": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "050f470be64385e7122bdfcf616a760eb76aa87117459f6504126eb6b56b01cd",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 4240,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "c28213ddae07d97c7a4d9fa211c3d4b73dabb84786af871ccc8e4a2cb7eef713",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Apertura, recuento y patrocinio. Testimonio sobre primeras interpretaciones, avisos contradictorios y barreras de evacuación."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "9099a41b610e98e94e45e85db5385738c923a2287169b83d1d5efa3b9985b877",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Límites del testimonio, recuperación individual y familiar, respaldo operativo, paso a una reconstrucción nacional y valor de canales independientes."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "c5d211e35cd5faabb8d350c934cae160da2519518f9a51baa1c90383bbaf664d",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Escalado de información, conocimiento simultáneo desigual, difusión audiovisual, reconstrucción pública de decisiones y evaluación de medidas preventivas."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "ad958ddac7d03a34356dfc7588cb3ffcb269983e929587dd7acf32964405da51",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Localización de documentos, versión de Rossini sobre oportunidades perdidas, distinción entre omisión e intención, mandatos de las agencias y procedencia de las 28 páginas."
+        },
+        {
+          "start": 2400,
+          "end": 3000,
+          "sha256": "38143ee93217d2b5e4b0d42853fbf22034ce565657e451e7a088e236c44d0400",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Umbrales de alerta, auditoría de comunicaciones, accesibilidad de archivos, hipótesis geopolíticas y advertencias de distinto grado de especificidad."
+        },
+        {
+          "start": 3000,
+          "end": 3600,
+          "sha256": "882785072a99492e28f4277635cd2ce616f24e79c013143352b469187bc64b04",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Agenda preexistente, atribución de autoría, noticias iniciales, versiones incompatibles dentro de la fuente y facultades de excepción."
+        },
+        {
+          "start": 3600,
+          "end": 4200,
+          "sha256": "5d20f5c5e4d0e0c723b6f784074a77fd94038db7929694e52c1bc4ab99972ccc",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Anomalías financieras, explicaciones de ingeniería, transparencia, garantías de acceso a datos y reparto de responsabilidades con proveedores."
+        },
+        {
+          "start": 4200,
+          "end": 4240,
+          "sha256": "076acdd9244dbf6ed539347da1e48b83e025ea00ae250b252587870a14012c91",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Cierre del argumento monetario, hipótesis causal multianual y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 4240 de 4240 segmentos hasta 02:42:17. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
