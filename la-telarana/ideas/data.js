@@ -90488,6 +90488,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El pasaje destaca el papel de tradiciones y variación lingüística al describir la diáspora judía."
+        },
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11300, 12430)",
+          "characterRange": [
+            11300,
+            12430
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La fuente enumera corrientes religiosas y tradiciones de procedencia que pueden cruzarse de modos diversos."
         }
       ]
     },
@@ -91065,6 +91078,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vivas presenta a Moisés como figura narrativa y afirma que no se ha documentado una biografía independiente."
+        },
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2270, 2910)",
+          "characterRange": [
+            2270,
+            2910
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La narración presenta a Moisés como figura central del relato y advierte después sobre la comprobación histórica de las tradiciones antiguas."
         }
       ],
       "documentaryReferences": [
@@ -92705,6 +92731,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2880, 3700)",
+          "characterRange": [
+            2880,
+            3700
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo asocia los reinos tempranos con figuras de la tradición bíblica y discute el grado de prueba histórica."
         }
       ],
       "documentaryReferences": [
@@ -92910,6 +92949,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo limita la hipótesis de expulsión general y destaca la permanencia de comunidades."
+        },
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5250, 5950)",
+          "characterRange": [
+            5250,
+            5950
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El resumen vincula desplazamientos con la destrucción del templo en el año 70, que se debe separar del comienzo de la diáspora."
         }
       ],
       "documentaryReferences": [
@@ -94803,6 +94855,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8250, 9370)",
+          "characterRange": [
+            8250,
+            9370
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El narrador distingue emancipación legal, antisemitismo racial y persecución nazi."
         }
       ],
       "documentaryReferences": [
@@ -98986,6 +99051,522 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Corte Penal Internacional · comunicado de la Sala de Cuestiones Preliminares de 21 de noviembre de 2024",
           "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges"
+        }
+      ]
+    },
+    {
+      "id": "idea-2247",
+      "title": "Tanaj, Torá y diferencias entre cánones bíblicos",
+      "statement": "El vídeo distingue escrituras hebreas y Antiguo Testamento. La Torá reúne los cinco primeros libros del Tanaj. Los cánones y ordenaciones cristianas se deben identificar por tradición antes de tratar a ambos conjuntos como equivalentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [395, 1120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué libros, divisiones y órdenes muestran una edición judía y una católica, y cuáles comparten?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [395, 1120)",
+          "characterRange": [
+            395,
+            1120
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Tanaj, libros de la Biblia hebrea",
+          "url": "https://www.sefaria.org/texts/Tanakh"
+        },
+        {
+          "label": "USCCB · organización de libros de la Biblia",
+          "url": "https://bible.usccb.org/bible"
+        }
+      ]
+    },
+    {
+      "id": "idea-2248",
+      "title": "Gentilicio judío y relectura de Abraham como fundador",
+      "statement": "La narración llama a Abraham primer judío y propone una explicación religiosa del término. La etimología vincula la denominación a Judá, mientras la caracterización de Abraham pertenece a tradiciones sobre un patriarca anterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1400, 2360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan el gentilicio y qué denominaciones aparecen en el relato de Génesis?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1400, 2360)",
+          "characterRange": [
+            1400,
+            2360
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Bolonia · léxico histórico del término Ioudaios",
+          "url": "https://lares-lexicon.unibo.it/en/documents/lexicon_Ioudaios.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2249",
+      "title": "Jericó excavada y atribución de una destrucción a un episodio bíblico",
+      "statement": "El vídeo resume la toma de Jericó narrada en Josué antes de discutir el alcance de la arqueología. Tell es-Sultan conserva fases de ocupación y transformación diferentes. Identificar un estrato de destrucción con una campaña y un protagonista exige otra prueba.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2470, 3210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fue destruido en cada fase y qué cronología sería compatible con la narración bíblica que se compara?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2470, 3210)",
+          "characterRange": [
+            2470,
+            3210
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Jericó antigua / Tell es-Sultan",
+          "url": "https://whc.unesco.org/en/list/1687"
+        }
+      ]
+    },
+    {
+      "id": "idea-2250",
+      "title": "Salomón, juicio narrativo y lectura no literal de una amenaza",
+      "statement": "El vídeo caracteriza a Salomón con una referencia humorística a dividir a un niño. En 1 Reyes 3, la orden funciona como prueba en la narración y el niño es entregado vivo. La función del episodio puede contrastarse con el texto antes de inferir conductas biográficas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3090, 3630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué intervención hace que el rey decida y qué idea de justicia construye el pasaje?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3090, 3630)",
+          "characterRange": [
+            3090,
+            3630
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Primer libro de los Reyes, capítulo 3",
+          "url": "https://bible.usccb.org/bible/1kings/3"
+        }
+      ]
+    },
+    {
+      "id": "idea-2251",
+      "title": "Destierro, esclavitud y formas de residencia en Babilonia",
+      "statement": "El resumen caracteriza como esclavitud el exilio babilónico. Documentos cuneiformes sobre comunidades judías del periodo muestran contratos, tierras y obligaciones. Cada estatuto se debe identificar a partir de sus posibilidades y restricciones documentadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3660, 4850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones reflejan las tablillas y cuáles proceden del lenguaje del relato religioso?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3660, 4850)",
+          "characterRange": [
+            3660,
+            4850
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · Ciro y la diáspora de Judea",
+          "url": "https://www.metmuseum.org/es/perspectives/cyrus-and-the-judean-diaspora"
+        }
+      ]
+    },
+    {
+      "id": "idea-2252",
+      "title": "Mishná, Guemará y formación de dos Talmudes",
+      "statement": "El vídeo asocia a Yehudá haNasí con la compilación de la Mishná hacia el año 200. Las discusiones posteriores que se reúnen en la Guemará y las tradiciones de Jerusalén y Babilonia permiten separar la compilación de la Mishná de los corpus talmúdicos formados después.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5800, 6510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué capas pertenecen al texto comentado y cuáles conservan discusiones posteriores en cada corpus?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5800, 6510)",
+          "characterRange": [
+            5800,
+            6510
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Talmud de Babilonia y Talmud de Jerusalén",
+          "url": "https://www.sefaria.org/texts/Talmud"
+        },
+        {
+          "label": "Biblioteca Sefaria · edición de la Mishná",
+          "url": "https://www.sefaria.org/texts/Mishnah"
+        }
+      ]
+    },
+    {
+      "id": "idea-2253",
+      "title": "Redes de diáspora y límites de una explicación del comercio",
+      "statement": "El vídeo vincula conexiones entre comunidades con el éxito comercial y caracteriza gobiernos musulmanes mediante un contraste general. Las redes pueden facilitar circulación de información y confianza, pero ocupaciones, derechos y grados de protección cambiaron entre localidades y etapas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6280, 7300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros muestran actividad comercial y qué normas describen su acceso en un régimen concreto?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6280, 7300)",
+          "characterRange": [
+            6280,
+            7300
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2254",
+      "title": "Decretos de 1492 y condiciones de la vía española de 2015",
+      "statement": "El narrador relaciona la expulsión de 1492 con la ley española de 2015. El texto legal de 2015 estableció requisitos y un plazo para una vía específica de nacionalidad. Conviene distinguir el reconocimiento histórico de una reparación y las condiciones y vigencia de cada procedimiento.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7190, 7900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ordena cada documento, qué personas define como destinatarias y qué límites temporales contiene?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7190, 7900)",
+          "characterRange": [
+            7190,
+            7900
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo de la Real Chancillería de Granada · decretos de expulsión de 1492",
+          "url": "https://www.juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/chancilleria/documentos/04-2020_ANIVERSARIO_EXPULSIxN_JUDIOS.pdf"
+        },
+        {
+          "label": "Boletín Oficial del Estado · Ley 12/2015 sobre nacionalidad de sefardíes originarios de España",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2015-7045"
+        }
+      ]
+    },
+    {
+      "id": "idea-2255",
+      "title": "Judeoespañol como lengua de diáspora con historia propia",
+      "statement": "El vídeo describe el judeoespañol a partir de su parentesco con el castellano antiguo. La documentación lingüística registra variedades desarrolladas en la diáspora y contactos con otras lenguas, además de rasgos conservados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7750, 8110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos, registros orales y léxico documentan continuidad, innovación y contacto regional?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7750, 8110)",
+          "characterRange": [
+            7750,
+            8110
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · lengua y cultura judeoespañolas",
+          "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2023/739299/EPRS_BRI%282023%29739299_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2256",
+      "title": "Autogobierno comunitario y derechos de ciudadanía en marcos distintos",
+      "statement": "La narración menciona organización comunitaria judía en Polonia y emancipación en Francia. La delegación de funciones a corporaciones y el reconocimiento de derechos a ciudadanos son figuras diferentes. Cada una tiene jurisdicción, requisitos y cronología propios.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7990, 8660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias tenía la organización comunitaria y qué condición aplicó la Asamblea francesa en 1791?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7990, 8660)",
+          "characterRange": [
+            7990,
+            8660
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "YIVO · comunidades judías en Polonia antes de 1795",
+          "url": "https://encyclopedia.yivo.org/article.aspx/Poland_before_1795"
+        },
+        {
+          "label": "George Mason University · decreto francés de 27 de septiembre de 1791",
+          "url": "https://www.revolution.chnm.org/d/287"
+        }
+      ]
+    },
+    {
+      "id": "idea-2257",
+      "title": "Sionismo anterior a la Shoá y cambios en el contexto de la posguerra",
+      "statement": "El resumen presenta el sionismo junto al Holocausto y puede sugerir que surgió entonces. El movimiento político se organizó a finales del siglo XIX. La persecución nazi, el genocidio y la crisis de refugiados cambiaron las circunstancias en que se planteó la fundación de Israel.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8780, 9760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos y congresos preceden a la Shoá y qué decisiones específicas figuran en los expedientes de la posguerra?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8780, 9760)",
+          "characterRange": [
+            8780,
+            9760
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "YIVO · sionismo y partidos sionistas",
+          "url": "https://encyclopedia.yivo.org/article.aspx/Zionism_and_Zionist_Parties"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · la crisis de refugiados de posguerra y la fundación de Israel",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/postwar-refugee-crisis-and-the-establishment-of-the-state-of-israel"
+        }
+      ]
+    },
+    {
+      "id": "idea-2258",
+      "title": "Estimaciones de población judía mundial y definiciones de pertenencia",
+      "statement": "El vídeo ofrece magnitudes mundiales y compara con estimaciones anteriores a la Segunda Guerra Mundial. Estudios demográficos permiten distinguir personas incluidas por religión, autodefinición o ascendencia, y documentar el año de estimación.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9990, 10730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterio usa cada serie y qué resultados se pueden comparar a pesar de las diferencias de fuente y cobertura?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9990, 10730)",
+          "characterRange": [
+            9990,
+            10730
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · cambios de población judía mundial entre 2010 y 2020",
+          "url": "https://www.pewresearch.org/religion/2025/06/09/jewish-population-change/"
+        },
+        {
+          "label": "Sergio DellaPergola · población judía mundial estimada en 2024",
+          "url": "https://www.jewishdatabank.org/databank/search-results/study/1399"
+        }
+      ]
+    },
+    {
+      "id": "idea-2259",
+      "title": "Haskalá, reforma religiosa y corrientes de observancia",
+      "statement": "El narrador asocia el judaísmo progresista con la Ilustración judía y diferencia prácticas de corrientes ortodoxas y conservadoras. La Haskalá designa un movimiento intelectual cuya relación con diversas reformas debe documentarse por grupos, lugares y fechas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F63",
+        "title": "✅ La HISTORIA DE LOS JUDÍOS en 12 minutos | Todo lo que tienes que saber sobre el judaísmo",
+        "author": "Narración de Memorias de Pez",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11420, 12410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué puntos coinciden los programas intelectuales y las decisiones de comunidades de culto y en cuáles divergen?",
+      "evidence": [
+        {
+          "sourceId": "F63",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11420, 12410)",
+          "characterRange": [
+            11420,
+            12410
+          ],
+          "speaker": "Narración de Memorias de Pez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "YIVO · Haskalá",
+          "url": "https://encyclopedia.yivo.org/article/10"
+        },
+        {
+          "label": "YIVO · reforma religiosa",
+          "url": "https://encyclopedia.yivo.org/article/2"
         }
       ]
     }
@@ -126998,6 +127579,123 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La calificación de una comisión de investigación y las actuaciones de dos tribunales diferentes deben atribuirse por separado.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3065",
+      "from": "idea-2247",
+      "to": "idea-2133",
+      "kind": "precisa",
+      "note": "La formación de una comunidad y la organización de un canon tienen fuentes y cronologías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3066",
+      "from": "idea-2248",
+      "to": "idea-2122",
+      "kind": "precisa",
+      "note": "Para interpretar denominaciones antiguas conviene separar localización, uso textual e identificación religiosa posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3067",
+      "from": "idea-2249",
+      "to": "idea-2060",
+      "kind": "permite_contrastar",
+      "note": "Un lugar se puede identificar arqueológicamente con mayor certeza que una acción concreta relatada en un texto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3068",
+      "from": "idea-2250",
+      "to": "idea-2087",
+      "kind": "precisa",
+      "note": "Verificar el dato textual es un paso previo incluso cuando se discute la historicidad del personaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3069",
+      "from": "idea-2251",
+      "to": "idea-2095",
+      "kind": "precisa",
+      "note": "La deportación de parte de la población no determina un único estatuto jurídico para todos sus miembros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3070",
+      "from": "idea-2252",
+      "to": "idea-2027",
+      "kind": "precisa",
+      "note": "Entender los tipos de discusión exige identificar el nivel textual en que aparecen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3071",
+      "from": "idea-2253",
+      "to": "idea-2134",
+      "kind": "relaciona",
+      "note": "Las oportunidades y limitaciones de las minorías variaron entre gobiernos y periodos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3072",
+      "from": "idea-2254",
+      "to": "idea-2135",
+      "kind": "precisa",
+      "note": "La extensión de un decreto o una vía de nacionalidad se verifica por su texto y por la autoridad competente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3073",
+      "from": "idea-2255",
+      "to": "idea-2039",
+      "kind": "ejemplifica",
+      "note": "Una tradición de procedencia puede cambiar con los contextos donde se asientan las comunidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3074",
+      "from": "idea-2256",
+      "to": "idea-2254",
+      "kind": "permite_contrastar",
+      "note": "Diferentes instrumentos jurídicos pueden afectar a pertenencias religiosas sin otorgar los mismos derechos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3075",
+      "from": "idea-2257",
+      "to": "idea-2139",
+      "kind": "precisa",
+      "note": "El origen de un movimiento se debe distinguir de las circunstancias que modificaron su base y posibilidades posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3076",
+      "from": "idea-2258",
+      "to": "idea-2032",
+      "kind": "precisa",
+      "note": "El modo de definir pertenencia cambia qué personas se contabilizan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3077",
+      "from": "idea-2259",
+      "to": "idea-2042",
+      "kind": "precisa",
+      "note": "El cambio de práctica y el cambio de afiliación requieren identificar movimientos y comunidades concretas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -131198,6 +131896,52 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 16.335 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se fechan los recuentos citados y se contrastan cronología, instrumentos diplomáticos y atribución de informes institucionales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F63": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "a13be7f4e5cf3021f504814272d412fe5c304167c211645f017612c75f653762",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 12953,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 3600,
+          "sha256": "f03c6c95612c6b5b0394460bf93ea6b7366e2008273d8102b8c3dba044b80248",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, cánones, Abraham, Éxodo, Jericó, David y Salomón."
+        },
+        {
+          "start": 3600,
+          "end": 6330,
+          "sha256": "fd857fbe56b40bcb2de584bda745b20758b604b926e5888e5d1687ec095a3e5d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conquistas, exilio, retorno, periodo romano y compilación de la Mishná."
+        },
+        {
+          "start": 6330,
+          "end": 9740,
+          "sha256": "f24a38ff9ade4b2ea10ae21632dae9c9455b0a8871581597be06699c81fde7c3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Diáspora, expulsiones, lengua, emancipación, persecución y sionismo político."
+        },
+        {
+          "start": 9740,
+          "end": 12953,
+          "sha256": "daa1e7251268092cda29d375df639573ff869aeadcdba6244ffd23d9f5099c22",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estimaciones de población, prácticas, corrientes religiosas, tradiciones de procedencia y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 12.953 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Las fichas contrastan las tradiciones antiguas, la recepción de los textos, los hitos políticos y las estimaciones de población. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
