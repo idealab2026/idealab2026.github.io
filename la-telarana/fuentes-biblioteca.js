@@ -3792,6 +3792,160 @@
           17733
         ],
         "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "utopo",
+        "name": "Utopo",
+        "kind": "Personaje ficticio",
+        "note": "Libro segundo · Introducción. El fundador conquistador da nombre a la comunidad y el relato le atribuye la transformación territorial inicial.",
+        "characterRange": [
+          74935,
+          74991
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "abraxa",
+        "name": "Abraxa",
+        "kind": "Lugar ficticio",
+        "note": "Libro segundo · Introducción. Nombre anterior que Hitlodeo atribuye al territorio conquistado por Utopo.",
+        "characterRange": [
+          74993,
+          75029
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "amaurota",
+        "name": "Amaurota",
+        "kind": "Ciudad ficticia",
+        "note": "Libro segundo · Introducción. La ciudad central recibe la delegación anual de las demás ciudades y articula su coordinación. El encabezado del archivo también la llama Amauroto.",
+        "characterRange": [
+          76154,
+          76215
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "anhidro",
+        "name": "Anhidro",
+        "kind": "Río ficticio",
+        "note": "Libro segundo · Las ciudades y en particular Amaurota. El río de la capital organiza su trazado, la comunicación hacia el mar y parte de sus defensas.",
+        "characterRange": [
+          80524,
+          80558
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "sifograntes",
+        "name": "Sifograntes o filarcas",
+        "kind": "Cargo ficticio",
+        "note": "Libro segundo · Los magistrados. Cada grupo de treinta familias elige al representante. Los sifograntes eligen al príncipe y participan por turnos en el consejo.",
+        "characterRange": [
+          85585,
+          85635
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "traniboros",
+        "name": "Traniboros o protofilarcas",
+        "kind": "Cargo ficticio",
+        "note": "Libro segundo · Los magistrados. Los magistrados coordinan grupos de sifograntes y deliberan bajo la presidencia del príncipe.",
+        "characterRange": [
+          85750,
+          85797
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "anemolios",
+        "name": "Anemolios",
+        "kind": "Pueblo ficticio",
+        "note": "Libro segundo · Las salidas de los utopienses. Su embajada interpreta como miseria la sobriedad local. El malentendido permite contraponer las convenciones del oro y del prestigio en ambas sociedades imaginadas.",
+        "characterRange": [
+          120379,
+          120424
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "aldo-manucio",
+        "name": "Aldo Manucio",
+        "kind": "Persona",
+        "note": "Libro segundo · Las salidas de los utopienses. El impresor veneciano aparece de modo indirecto en los libros y caracteres de imprenta que Hitlodeo dice haber llevado.",
+        "characterRange": [
+          153053,
+          153105
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "sofocles",
+        "name": "Sófocles",
+        "kind": "Persona",
+        "note": "Libro segundo · Las salidas de los utopienses. Sus tragedias forman parte de la biblioteca griega que Hitlodeo presenta a los utopienses.",
+        "characterRange": [
+          153028,
+          153081
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "teofrasto",
+        "name": "Teofrasto",
+        "kind": "Persona",
+        "note": "Libro segundo · Las salidas de los utopienses. El relato lo incluye entre las obras griegas transportadas a la isla.",
+        "characterRange": [
+          152492,
+          152530
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "plutarco",
+        "name": "Plutarco",
+        "kind": "Persona",
+        "note": "Libro segundo · Las salidas de los utopienses. El narrador lo destaca como la lectura predilecta del público literario utopiense.",
+        "characterRange": [
+          152876,
+          152905
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "tricio-apinato",
+        "name": "Tricio Apinato",
+        "kind": "Personaje ficticio",
+        "note": "Libro segundo · Las salidas de los utopienses. Compañero de viaje a quien se atribuye la llegada de textos médicos a la isla.",
+        "characterRange": [
+          153221,
+          153267
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "hipocrates",
+        "name": "Hipócrates",
+        "kind": "Persona",
+        "note": "Libro segundo · Las salidas de los utopienses. La medicina de tradición griega se incorpora a la formación utopiense mediante textos asociados al médico.",
+        "characterRange": [
+          153268,
+          153302
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
+      },
+      {
+        "id": "galeno",
+        "name": "Galeno",
+        "kind": "Persona",
+        "note": "Libro segundo · Las salidas de los utopienses. Uno de los autores médicos que el viajero dice que son particularmente apreciados en la isla.",
+        "characterRange": [
+          153305,
+          153328
+        ],
+        "archiveSha256": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802"
       }
     ],
     "canonicalDriveReview": {
@@ -3818,6 +3972,54 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Marco literario de Amberes, embajada de Moro, interlocutores, ejemplos ficticios, debate penal, cercamientos, consejos de corte y propiedad."
+        },
+        {
+          "start": 73121,
+          "end": 79870,
+          "sha256": "5027fba30411ee8101823a35e81f2ec96ac0b17948c9635fd01370cbfa851e1f",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Utopo, Abraxa y sede insular. Organización territorial ficticia, delegación anual, rotación rural, excedentes y abastecimiento entre el campo y la ciudad."
+        },
+        {
+          "start": 79870,
+          "end": 85483,
+          "sha256": "4e9acc07e3d681adac8a24a6886fa00626ffedb80a5631b49f5ad71a7cc79fe0",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Ciudad y río ficticios. Abastecimiento de agua, trazado urbano, jardines y reparto periódico de viviendas."
+        },
+        {
+          "start": 85483,
+          "end": 88153,
+          "sha256": "b2a124437a8710e440b1106ed0711fe2ad355ad6c5d953530cffcb4be463f512",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Sifograntes y traniboros. Elección indirecta, mandato del príncipe, reglas procedimentales y consulta a las familias."
+        },
+        {
+          "start": 88153,
+          "end": 100404,
+          "sha256": "a150abc8647431680aa620997c28b91362cd54f441256fe74c69cc74ddd4a702",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Aprendizaje, distribución del trabajo, papel de los sifograntes, excepción de los estudiosos, mantenimiento y duración de los bienes."
+        },
+        {
+          "start": 100404,
+          "end": 111845,
+          "sha256": "c1d3aefba0494db2ec8cc00828175be5c0982c32c988dbd2ddc7f58d5e5170f5",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Familias, mercados públicos, hospitales, comedores y colonias imaginadas. Se registran las jerarquías de edad, sexo y condición social."
+        },
+        {
+          "start": 111845,
+          "end": 156435,
+          "sha256": "eea3acda529c1f592170d2485837eec5039bfb1c6946a38f127a6e6b3e229531",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Permisos de viaje, excedentes, comercio, anemolios y autores clásicos. Separación del episodio ficticio y las ediciones documentadas."
         }
       ]
     },
@@ -3828,6 +4030,13 @@
         "type": "Cargo municipal",
         "source": "https://bib.kuleuven.be/bijzondere-collecties/tentoonstellingen/utopia-more",
         "note": "La Biblioteca de Lovaina identifica al humanista Pieter Gillis como secretario municipal de Amberes."
+      },
+      {
+        "a": "aldo-manucio",
+        "b": "sofocles",
+        "type": "Edición impresa",
+        "source": "https://www.themorgan.org/printed-books/53008",
+        "note": "La Morgan Library cataloga un ejemplar de la edición aldina veneciana de las siete tragedias de Sófocles de 1502."
       }
     ]
   },
