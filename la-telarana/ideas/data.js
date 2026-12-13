@@ -16070,6 +16070,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-08",
           "description": "Explicación de cargos municipales antiguos mediante términos actuales."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29310, 31840)",
+          "characterRange": [
+            29310,
+            31840
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo cuestiona atribuir ideologías políticas de la modernidad a un predicador del siglo I."
         }
       ],
       "editorial": "Los paralelismos de la entrevista son interpretaciones; no demuestran equivalencia institucional."
@@ -71185,6 +71198,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104140, 106020)",
+          "characterRange": [
+            104140,
+            106020
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista defiende una traducción amplia del término griego aplicado al oficio de Jesús."
         }
       ],
       "documentaryReferences": [
@@ -71647,6 +71673,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [110560, 112280)",
+          "characterRange": [
+            110560,
+            112280
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista se refiere a excavaciones y a la sucesión de usos en el lugar tradicional del Santo Sepulcro."
         }
       ],
       "documentaryReferences": [
@@ -71759,6 +71798,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45400, 48090)",
+          "characterRange": [
+            45400,
+            48090
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores relacionan los cinco pórticos descritos por Juan con dos vasos y una división central."
         }
       ],
       "documentaryReferences": [
@@ -72062,6 +72114,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El pasaje cita las fechas de la prueba de radiocarbono del Sudario de Turín."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93580, 98210)",
+          "characterRange": [
+            93580,
+            98210
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discuten la esquina muestreada, la datación de 1260–1390 y la variación entre laboratorios."
         }
       ],
       "documentaryReferences": [
@@ -72130,6 +72195,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La fuente distingue la recepción de una reliquia de lo que permite acreditar un objeto con procedencia documentada."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2940, 6870)",
+          "characterRange": [
+            2940,
+            6870
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista propone examinar las reliquias como objetos con información material, visual y documental."
         }
       ],
       "documentaryReferences": [
@@ -72172,6 +72250,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [39450, 41220)",
+          "characterRange": [
+            39450,
+            41220
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye a Pablo la ampliación de la misión a los gentiles y se distingue la autoría discutida de algunas cartas."
         }
       ],
       "documentaryReferences": [
@@ -99407,6 +99498,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58750, 61400)",
+          "characterRange": [
+            58750,
+            61400
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión alude a la redacción y recepción de tradiciones talmúdicas posteriores al periodo del Segundo Templo."
         }
       ],
       "documentaryReferences": [
@@ -100193,6 +100297,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55730, 57240)",
+          "characterRange": [
+            55730,
+            57240
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista propone un recuento de autores antiguos que podrían mencionar a Jesús, con límites de selección que requieren explicitarse."
         }
       ]
     },
@@ -100225,6 +100342,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25500, 27500)",
+          "characterRange": [
+            25500,
+            27500
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se citan la negación de Pedro y el abandono de los discípulos como escenas desfavorables para los primeros portavoces."
         }
       ],
       "documentaryReferences": [
@@ -100659,6 +100789,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51300, 55400)",
+          "characterRange": [
+            51300,
+            55400
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo aborda atribuciones, circulación y recepción de los cuatro evangelios."
         }
       ],
       "documentaryReferences": [
@@ -100923,6 +101066,992 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2292",
+      "title": "Reliquias como documentos materiales y testimonios de devoción",
+      "statement": "Rodríguez Almenar propone estudiar los objetos venerados con criterios documentales. Identificar materiales, fabricación, reparaciones y transmisiones aporta información sobre el objeto y su recepción. La atribución a una persona concreta requiere una cadena adicional de pruebas.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3030, 6870)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones documentan el origen técnico, el uso posterior y una atribución personal?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3030, 6870)",
+          "characterRange": [
+            3030,
+            6870
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2293",
+      "title": "Monedas de Justiniano II y dirección de una influencia iconográfica",
+      "statement": "El invitado interpreta semejanzas entre el rostro de Turín y monedas bizantinas como copia del lienzo. El Met documenta un sólido de Justiniano II de 685–695. Las semejanzas visuales abren una hipótesis que necesita rasgos comparativos, cronología y una conexión de procedencia.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8210, 9590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicios fecharían la imagen de origen y distinguirían copia directa, tradición común y semejanza incidental?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8210, 9590)",
+          "characterRange": [
+            8210,
+            9590
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Metropolitan Museum of Art · sólido de Justiniano II (685–695)",
+          "url": "https://www.metmuseum.org/art/collection/search/463390"
+        },
+        {
+          "label": "Andrea Nicolotti, Universidad de Turín · historia de la exposición de la Sábana en Lirey",
+          "url": "https://iris.unito.it/retrieve/handle/2318/1695320/1189720/9789004389052_Nicolotti_text_s013.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2294",
+      "title": "Contexto histórico verificable y alcance de un relato concreto",
+      "statement": "La entrevista compara el marco antiguo de los evangelios con el marco de un cuadro. Comprobar lugares, oficios e instituciones permite evaluar el conocimiento del entorno que tiene un relato. Para corroborar un episodio concreto se necesita evidencia relativa a ese episodio.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13870, 15520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgos corroboran el contexto y cuáles hablan directamente del hecho narrado?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13870, 15520)",
+          "characterRange": [
+            13870,
+            15520
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2295",
+      "title": "Publicación póstuma y crítica histórica de Reimarus",
+      "statement": "El invitado recuerda a Reimarus al hablar del surgimiento de la crítica moderna a los evangelios. Lessing publicó fragmentos de su obra póstuma en la década de 1770. La cronología editorial permite situar el episodio en el debate ilustrado y precisar el dato aproximado de la entrevista.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15140, 16570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué publicó Lessing, en qué orden y qué respuestas provocó?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15140, 16570)",
+          "characterRange": [
+            15140,
+            16570
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cambridge University Press · historia de la edición de los fragmentos de Reimarus por Lessing",
+          "url": "https://assets.cambridge.org/97805215/38473/excerpt/9780521538473_excerpt.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "idea-2296",
+      "title": "Convicción del testigo y verificación del contenido",
+      "statement": "Los interlocutores discuten si el coste personal de sostener una creencia descarta que sea una invención deliberada. La discusión distingue sinceridad o compromiso de exactitud. Para evaluar el contenido hacen falta pruebas que puedan contrastarse por otras vías.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18300, 22240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conducta ayuda a inferir sinceridad y qué evidencia permite comprobar el contenido defendido?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18300, 22240)",
+          "characterRange": [
+            18300,
+            22240
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2297",
+      "title": "Apropiaciones modernas y reconstrucción del Jesús histórico",
+      "statement": "La entrevista reúne ejemplos de movimientos modernos que se apropian de Jesús como precursor. Para estudiar una influencia concreta conviene identificar el texto recibido, las fechas y los agentes que lo reutilizaron, y comprobar qué sentido tenía en la situación antigua.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23150, 24350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conexión documental permite pasar de una similitud retórica a una influencia históricamente identificable?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23150, 24350)",
+          "characterRange": [
+            23150,
+            24350
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2298",
+      "title": "Pasión, Deuteronomio y capas de interpretación de un proceso",
+      "statement": "El invitado pone en relación la fórmula de Deuteronomio 21 con las acusaciones narradas ante Pilato. La referencia escrituraria ayuda a entender cómo se leyó la muerte de Jesús. Reconstruir las competencias y motivaciones de cada autoridad exige contrastar los relatos con datos sobre la jurisdicción romana.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27010, 28900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información procede de la norma bíblica, de la narración evangélica y del contexto jurídico provincial?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27010, 28900)",
+          "characterRange": [
+            27010,
+            28900
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Deuteronomio 21",
+          "url": "https://bible.usccb.org/bible/deuteronomy/21"
+        },
+        {
+          "label": "USCCB · Juan 18",
+          "url": "https://bible.usccb.org/bible/john/18"
+        }
+      ]
+    },
+    {
+      "id": "idea-2299",
+      "title": "Reutilización de una máxima sobre el trabajo en contextos distintos",
+      "statement": "El presentador compara una máxima de Segunda a los Tesalonicenses con un lema soviético. La carta habla de personas de la comunidad que rehúsan trabajar. Para probar una derivación directa harían falta huellas de circulación y cita, además del paralelismo verbal.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [32930, 34660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el sentido de una misma fórmula al pasar de una comunidad religiosa a una norma estatal?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [32930, 34660)",
+          "characterRange": [
+            32930,
+            34660
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Segunda carta a los Tesalonicenses 3",
+          "url": "https://bible.usccb.org/bible/2thessalonians/3"
+        }
+      ]
+    },
+    {
+      "id": "idea-2300",
+      "title": "Colecta para Jerusalén y causas propuestas para la necesidad",
+      "statement": "El invitado conecta las expectativas de un retorno próximo, el uso común de bienes y la colecta para Jerusalén. Romanos 15 acredita que Pablo habla de una contribución para los pobres de Jerusalén. Establecer qué produjo la necesidad exige otras evidencias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [35400, 37430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento prueba la aportación y qué datos permitirían evaluar sus causas económicas?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [35400, 37430)",
+          "characterRange": [
+            35400,
+            37430
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Segunda carta a los Tesalonicenses 3",
+          "url": "https://bible.usccb.org/bible/2thessalonians/3"
+        },
+        {
+          "label": "USCCB · Romanos 15",
+          "url": "https://bible.usccb.org/bible/romans/15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2301",
+      "title": "Lectura de la conversión de Pablo y detalles añadidos por su recepción",
+      "statement": "La entrevista observa que Hechos 9 menciona una caída y omite la montura que suelen mostrar las representaciones. Rodríguez Almenar interpreta la identificación de Cristo con los perseguidos como antecedente de la idea paulina del cuerpo de Cristo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [37400, 40680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pertenece al relato, a la elaboración teológica y a las imágenes posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37400, 40680)",
+          "characterRange": [
+            37400,
+            40680
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Hechos 9",
+          "url": "https://bible.usccb.org/bible/acts/9"
+        }
+      ]
+    },
+    {
+      "id": "idea-2302",
+      "title": "Formas memorables y transmisión oral de una enseñanza",
+      "statement": "La entrevista atribuye valor mnemónico a imágenes llamativas, paralelismos y fórmulas breves. Estos recursos ayudan a formular hipótesis sobre qué pudo circular oralmente. La distancia entre variantes y las decisiones de los redactores se examinan por comparación textual.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41570, 44720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos permanecen estables al comparar versiones y cuáles cambian con el auditorio o la edición?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41570, 44720)",
+          "characterRange": [
+            41570,
+            44720
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2303",
+      "title": "Querigma en Primera a los Corintios y testimonio de creencia temprana",
+      "statement": "El invitado destaca la fórmula que Pablo dice haber recibido y transmitido en Primera a los Corintios 15. El pasaje permite rastrear una proclamación anterior a la carta y examinar su contenido y sus fórmulas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44530, 45710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede datarse a partir de la carta y cómo se estima la antigüedad de la tradición que cita?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44530, 45710)",
+          "characterRange": [
+            44530,
+            45710
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Primera carta a los Corintios 15",
+          "url": "https://bible.usccb.org/bible/1corinthians/15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2304",
+      "title": "Recepción de los cuatro evangelios y atribución tradicional de autoría",
+      "statement": "La entrevista propone origen, antigüedad y circulación como criterios para estudiar la formación del canon. Ireneo de Lyon documenta una defensa de los cuatro evangelios. Conviene distinguir las atribuciones transmitidas, lo que el propio texto declara y el grado de recepción de cada obra.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50850, 55180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué testimonios permiten fechar la atribución y la circulación de cada texto?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50850, 55180)",
+          "characterRange": [
+            50850,
+            55180
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ireneo de Lyon, Contra las herejías III.11 · edición inglesa",
+          "url": "https://www.newadvent.org/fathers/0103311.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2305",
+      "title": "Denominador explícito para contar menciones de un personaje antiguo",
+      "statement": "El invitado ofrece una proporción de autores antiguos que habrían podido mencionar a Jesús. Evaluar el cálculo requiere definir territorio, género, fecha, unidad de recuento y criterio de inclusión, así como publicar el listado usado.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [55750, 57410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos entran en la comparación y cómo cambia el resultado con una selección justificada distinta?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [55750, 57410)",
+          "characterRange": [
+            55750,
+            57410
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2306",
+      "title": "Transmisión árabe y siríaca del Testimonio flaviano",
+      "statement": "Rodríguez Almenar presenta una versión árabe de Josefo como acceso al texto anterior a las interpolaciones. El estudio de Whealey examina relatos árabes y siríacos y las dependencias entre ellos. Una versión que atenúa una afirmación puede reflejar transmisión o paráfrasis y necesita una genealogía textual.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57460, 58680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué versiones dependen de otras y qué lecturas podrían ser anteriores a esa cadena?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57460, 58680)",
+          "characterRange": [
+            57460,
+            58680
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alice Whealey · Testimonio flaviano en siríaco y árabe",
+          "url": "https://doi.org/10.1017/S0028688508000301"
+        }
+      ]
+    },
+    {
+      "id": "idea-2307",
+      "title": "Tradiciones rabínicas polémicas y distancia respecto del episodio narrado",
+      "statement": "El invitado invoca pasajes rabínicos como recepción hostil de Jesús. Sanedrín 43a conserva una tradición cuya identificación, fecha y procedencia se deben investigar. Su lenguaje permite estudiar una polémica transmitida en una colección posterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [58560, 59750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite identificar al personaje y qué partes pertenecen a la formulación tardía de la tradición?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [58560, 59750)",
+          "characterRange": [
+            58560,
+            59750
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Sefaria · Talmud de Babilonia, Sanedrín 43a",
+          "url": "https://www.sefaria.org/Sanhedrin.43a?with=Talmud"
+        }
+      ]
+    },
+    {
+      "id": "idea-2308",
+      "title": "Novación jurídica como analogía de las alianzas bíblicas",
+      "statement": "Rodríguez Almenar usa la novación contractual para explicar su lectura de la continuidad entre dos alianzas. La analogía aclara la idea de continuidad con modificación desde su perspectiva. Lucas 22 ofrece el texto litúrgico cuya interpretación motiva la comparación.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [63480, 65960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ilumina la analogía jurídica y qué aspectos dependen de la exégesis?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [63480, 65960)",
+          "characterRange": [
+            63480,
+            65960
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Lucas 22",
+          "url": "https://bible.usccb.org/bible/luke/22"
+        }
+      ]
+    },
+    {
+      "id": "idea-2309",
+      "title": "Asistencia al culto y evidencia para una explicación causal",
+      "statement": "Los interlocutores relacionan cambios en la liturgia con variaciones en asistencia religiosa y citan ejemplos parroquiales. Evaluar esa explicación exige datos comparables por comunidad y periodo, además de examinar cambios demográficos, sociales y de práctica religiosa.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [66440, 69440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparación permitiría distinguir el efecto del estilo del rito de otros cambios simultáneos?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [66440, 69440)",
+          "characterRange": [
+            66440,
+            69440
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2310",
+      "title": "Copias devocionales y continuidad de una tradición material",
+      "statement": "La entrevista compara la elaboración de copias devocionales con reproducciones de objetos vinculados a una figura conocida. Las copias ayudan a estudiar circulación, estilo y usos litúrgicos. Su relación con el objeto que reproducen se puede investigar mediante inscripciones, inventarios y procedencia.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70020, 72120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcas y registros documentan el modelo, la fecha y el uso de cada copia?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70020, 72120)",
+          "characterRange": [
+            70020,
+            72120
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Andrea Nicolotti, Universidad de Turín · historia de la exposición de la Sábana en Lirey",
+          "url": "https://iris.unito.it/retrieve/handle/2318/1695320/1189720/9789004389052_Nicolotti_text_s013.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2311",
+      "title": "Reproducción fotográfica e inversión tonal de una imagen textil",
+      "statement": "La entrevista compara el lienzo con reproducciones en negativo y observa que una inversión hace más legibles ciertos rasgos. Esa propiedad se puede describir midiendo tonos y examinando cómo se obtuvo la fotografía. El mecanismo de formación de la imagen constituye otra pregunta.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80790, 86140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué características se reproducen con distintas cámaras y transformaciones, y qué resultados discriminarían entre mecanismos?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80790, 86140)",
+          "characterRange": [
+            80790,
+            86140
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2312",
+      "title": "Geometría de las manchas y de la impronta en el lienzo",
+      "statement": "El invitado distingue entre la forma de ciertas manchas y la proyección aparente de la imagen. Esa comparación plantea hipótesis sobre contacto, posición y secuencia. Para evaluarlas se requieren mediciones reproducibles, materiales de referencia y modelos con predicciones diferenciables.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [85870, 88770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué debería observarse en una réplica si las manchas y la imagen se produjeran en fases distintas?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [85870, 88770)",
+          "characterRange": [
+            85870,
+            88770
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2313",
+      "title": "Comparación de dos lienzos e identificación de una misma procedencia",
+      "statement": "La entrevista describe un proyecto para comparar manchas del objeto de Turín con las de un lienzo conservado en Oviedo. La comparación debe especificar criterios, controles y tasas de coincidencias esperables, además de examinar de forma independiente ambas trayectorias documentales. Juan 20 aporta la distinción literaria entre lienzos y pañuelo.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89760, 92700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué coincidencias serían discriminantes y qué registros unirían físicamente los dos objetos?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89760, 92700)",
+          "characterRange": [
+            89760,
+            92700
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 20",
+          "url": "https://bible.usccb.org/bible/john/20"
+        }
+      ]
+    },
+    {
+      "id": "idea-2314",
+      "title": "Radiocarbono, intervalo calibrado y dispersión entre laboratorios",
+      "statement": "La entrevista cuestiona la muestra de una esquina y la concordancia entre laboratorios. Damon y colaboradores publicaron un intervalo calibrado de 1260–1390 para el lino analizado. Un reanálisis posterior encontró heterogeneidad y un estudio textil examinó fragmentos de la toma conservados. La representatividad espacial, la incertidumbre de la estimación y una posible contaminación se deben evaluar por separado.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94600, 98970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba atribuiría la dispersión a un contaminante específico y qué muestreo comprobaría el alcance de la datación?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94600, 98970)",
+          "characterRange": [
+            94600,
+            98970
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Damon y colaboradores, Nature 337 (1989) · datación de la Sábana de Turín por radiocarbono",
+          "url": "https://www.nature.com/articles/337611a0"
+        },
+        {
+          "label": "Journal of Archaeological Science: Reports · reanálisis de la variación entre laboratorios",
+          "url": "https://doi.org/10.1016/j.jasrep.2019.102015"
+        },
+        {
+          "label": "Heritage Science · análisis de fragmentos textiles conservados de la muestra de 1988",
+          "url": "https://www.nature.com/articles/s40494-026-02530-7"
+        }
+      ]
+    },
+    {
+      "id": "idea-2315",
+      "title": "Lirey como punto de procedencia documentada del lienzo de Turín",
+      "statement": "La entrevista propone una trayectoria iconográfica anterior a la Edad Media. La investigación de Nicolotti documenta el contexto de la exhibición en Lirey. Para seguir el mismo objeto hacia atrás se requieren documentos o huellas materiales que lo identifiquen de manera continua.",
+      "kind": "objecion",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [99280, 101580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento o análisis permitiría enlazar la pieza de Lirey con un lugar anterior?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [99280, 101580)",
+          "characterRange": [
+            99280,
+            101580
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Andrea Nicolotti, Universidad de Turín · historia de la exposición de la Sábana en Lirey",
+          "url": "https://iris.unito.it/retrieve/handle/2318/1695320/1189720/9789004389052_Nicolotti_text_s013.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2316",
+      "title": "Concordancia con un relato de Pasión e identificación material",
+      "statement": "La entrevista interpreta rasgos de la figura y la calidad del tejido a la luz de detalles del relato de la Pasión. Esos puntos de concordancia permiten comparar hipótesis, incluida una representación informada por la tradición. La identificación individual exige datos independientes.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [101510, 104320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos podía conocer ya un productor de imágenes y cuáles permitirían probar una procedencia concreta?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [101510, 104320)",
+          "characterRange": [
+            101510,
+            104320
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2317",
+      "title": "Isaías 53, antigüedad del manuscrito y lecturas posteriores",
+      "statement": "El invitado conecta el pasaje con la liturgia cristiana y con interpretaciones mesiánicas contemporáneas. El gran rollo de Isaías acredita una versión antigua del texto. La interpretación de su figura y la historia de su recepción requieren atender al contexto literario y a tradiciones de lectura distintas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [107650, 110480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite fechar el manuscrito y qué fuentes documentan las interpretaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107650, 110480)",
+          "characterRange": [
+            107650,
+            110480
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo de Israel · manuscrito de Isaías y los rollos del Mar Muerto",
+          "url": "https://dss.collections.imj.org.il/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2318",
+      "title": "Sucesión de usos del Santo Sepulcro e identificación del lugar",
+      "statement": "La entrevista invoca una excavación para defender la localización tradicional. El informe de Sapienza documenta cantera, reutilizaciones agrícolas y funerarias y fases de monumentalización. Estos datos permiten reconstruir la secuencia del lugar y evaluar la continuidad de tradiciones topográficas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F67",
+        "title": "LA HISTORIA DESCONOCIDA de JESÚS DE NAZARET | Jorge Manuel Rodríguez Almenar #133",
+        "author": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [110510, 112240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué etapas se apoyan en evidencias arqueológicas y qué nexos se basan en tradiciones escritas?",
+      "evidence": [
+        {
+          "sourceId": "F67",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [110510, 112240)",
+          "characterRange": [
+            110510,
+            112240
+          ],
+          "speaker": "Jorge Manuel Rodríguez Almenar y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Sapienza Università di Roma · informe preliminar de excavación del Santo Sepulcro, campaña de 2025",
+          "url": "https://iris.uniroma1.it/handle/11573/1763575"
         }
       ]
     }
@@ -129340,6 +130469,249 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La convergencia es específica de cada proposición y de qué testimonios son realmente independientes.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3110",
+      "from": "idea-2292",
+      "to": "idea-1564",
+      "kind": "precisa",
+      "note": "Las tres preguntas requieren combinar documentación de procedencia con examen físico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3111",
+      "from": "idea-2293",
+      "to": "idea-2292",
+      "kind": "ejemplifica",
+      "note": "Un motivo compartido permite estudiar tradiciones de representación y requiere establecer una vía de transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3112",
+      "from": "idea-2294",
+      "to": "idea-1555",
+      "kind": "ejemplifica",
+      "note": "La topografía de Betesda apoya un detalle del entorno y permite distinguirlo de los acontecimientos que la narración sitúa allí.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3113",
+      "from": "idea-2295",
+      "to": "idea-2294",
+      "kind": "relaciona",
+      "note": "La crítica de un corpus tiene una historia editorial distinta de la cronología de los hechos que estudia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3114",
+      "from": "idea-2296",
+      "to": "idea-2272",
+      "kind": "precisa",
+      "note": "La independencia informativa pertenece a la verificación del contenido, mientras que el coste personal habla de la convicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3115",
+      "from": "idea-2297",
+      "to": "idea-0178",
+      "kind": "ejemplifica",
+      "note": "Una proyección política sobre una figura antigua permite detectar anacronismos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3116",
+      "from": "idea-2298",
+      "to": "idea-2294",
+      "kind": "ejemplifica",
+      "note": "Una norma citada dentro de un argumento aporta contexto interpretativo y deja abierta la reconstrucción procesal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3117",
+      "from": "idea-2299",
+      "to": "idea-2297",
+      "kind": "ejemplifica",
+      "note": "Un caso concreto permite indagar el contexto inicial, el uso posterior y la conexión entre ambos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3118",
+      "from": "idea-2300",
+      "to": "idea-2299",
+      "kind": "matiza",
+      "note": "Dos pasajes sobre trabajo y solidaridad responden preguntas distintas acerca de las primeras comunidades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3119",
+      "from": "idea-2301",
+      "to": "idea-2293",
+      "kind": "permite_contrastar",
+      "note": "Ambos casos muestran que la historia de una imagen y la lectura de un texto deben examinarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3120",
+      "from": "idea-2302",
+      "to": "idea-2284",
+      "kind": "precisa",
+      "note": "El análisis formal de los dichos complementa el estudio de las relaciones entre versiones escritas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3121",
+      "from": "idea-2303",
+      "to": "idea-2302",
+      "kind": "ejemplifica",
+      "note": "Una fórmula explícitamente transmitida da un punto de partida textual para estudiar una tradición oral.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3122",
+      "from": "idea-2304",
+      "to": "idea-2303",
+      "kind": "relaciona",
+      "note": "Una fórmula recibida en una carta y el canon posterior representan momentos distintos de transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3123",
+      "from": "idea-2305",
+      "to": "idea-2272",
+      "kind": "precisa",
+      "note": "Un recuento interpretable documenta la selección del corpus antes de evaluar coincidencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3124",
+      "from": "idea-2306",
+      "to": "idea-2304",
+      "kind": "relaciona",
+      "note": "La identificación de un transmisor y la atribución del texto original son preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3125",
+      "from": "idea-2307",
+      "to": "idea-2306",
+      "kind": "permite_contrastar",
+      "note": "Los testimonios de una tradición posterior se examinan según historia textual y contexto de recepción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3126",
+      "from": "idea-2308",
+      "to": "idea-2298",
+      "kind": "relaciona",
+      "note": "En ambos casos, un modelo jurídico inserto en la interpretación debe distinguirse de un dato histórico sobre jurisdicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3127",
+      "from": "idea-2309",
+      "to": "idea-2305",
+      "kind": "relaciona",
+      "note": "Una conclusión sobre el conjunto necesita una población y unos criterios de comparación definidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3128",
+      "from": "idea-2310",
+      "to": "idea-2292",
+      "kind": "precisa",
+      "note": "Una copia tiene su propia historia material y puede servir para rastrear una tradición de recepción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3129",
+      "from": "idea-2311",
+      "to": "idea-2310",
+      "kind": "relaciona",
+      "note": "Las reproducciones sirven para visualizar el original y requieren documentar cómo se crearon.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3130",
+      "from": "idea-2312",
+      "to": "idea-2311",
+      "kind": "precisa",
+      "note": "La geometría puede medirse aparte de la inversión tonal y exige controlar cómo se capturaron las imágenes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3131",
+      "from": "idea-2313",
+      "to": "idea-2312",
+      "kind": "requiere_prueba",
+      "note": "Una correspondencia geométrica exige controles antes de atribuir ambos objetos a un mismo caso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3132",
+      "from": "idea-2314",
+      "to": "idea-1563",
+      "kind": "precisa",
+      "note": "El intervalo publicado y las pruebas de heterogeneidad corresponden a cálculos con propósitos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3133",
+      "from": "idea-2315",
+      "to": "idea-2293",
+      "kind": "requiere_prueba",
+      "note": "La propuesta de una copia de época bizantina depende de establecer la presencia del mismo objeto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3134",
+      "from": "idea-2316",
+      "to": "idea-2315",
+      "kind": "presupone",
+      "note": "La atribución individual necesita una historia del objeto además de comparaciones con los relatos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3135",
+      "from": "idea-2317",
+      "to": "idea-2304",
+      "kind": "relaciona",
+      "note": "La fecha del testimonio manuscrito y su recepción en una comunidad son problemas históricos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3136",
+      "from": "idea-2318",
+      "to": "idea-1552",
+      "kind": "precisa",
+      "note": "La estratigrafía reciente permite revisar de forma específica la historia de la cantera y los usos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -133678,6 +135050,92 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 24.493 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se registra el alcance de cada testimonio y se distingue contexto arqueológico, datación, transmisión y corroboración de una afirmación concreta. Sigue pendiente el cotejo audiovisual."
+    },
+    "F67": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "cdf9015ec0a539510a05cb46f3a6b0f837bf203553426deec815e3618bbc548e",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 112829,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13200,
+          "sha256": "72e88804c40640319e98f8dda585f000e586a44d413570af3aaace00d7b50544",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, centro de sindonología, valoración de reliquias, iconografía y primeras preguntas sobre fuentes históricas."
+        },
+        {
+          "start": 13200,
+          "end": 24900,
+          "sha256": "58f19ff888e1ab93d87c0673fcd012f186c9226e028efd0c9f24f57a76fa0e6e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Hipótesis de historicidad, lectura de Messori, crítica de Reimarus, analogías míticas y apropiación ideológica."
+        },
+        {
+          "start": 24900,
+          "end": 37700,
+          "sha256": "2a34683333ae76572e1ce778be75ffc3fbbf7d16b07eabb2844609b6f7487718",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Testimonios, relatos de la pasión, interpretaciones políticas modernas, cartas y economía de comunidades cristianas."
+        },
+        {
+          "start": 37700,
+          "end": 49000,
+          "sha256": "92356496d8e8abb9125a566c126cec8d65b87dd245e50beb7ff33bbdde77b31a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Pablo, formación y transmisión de los evangelios, recursos orales, querigma y piscina de Betesda."
+        },
+        {
+          "start": 49000,
+          "end": 62200,
+          "sha256": "4058194fbfe688e354057408b8872eda96e7a32a26aed35f516d6631fe03dbd1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Evangelios canónicos y apócrifos, recepción, recuento documental, transmisión de Josefo y tradiciones talmúdicas."
+        },
+        {
+          "start": 62200,
+          "end": 73900,
+          "sha256": "d0d5b88e98211e71f047904647d735418aa72a956f68aaf7ca0cfb940a5decfd",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Interpretaciones de las alianzas, rito, observaciones sobre práctica religiosa y analogía entre copias y reliquias."
+        },
+        {
+          "start": 73900,
+          "end": 86300,
+          "sha256": "f6de1d596b54b2c1aa575b6f947237f40a7858fa5550f432b26fb7bdf8e30ada",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Digresión universitaria, debate sobre creencia y autenticidad, copias, fotografía y propiedades de la imagen."
+        },
+        {
+          "start": 86300,
+          "end": 99800,
+          "sha256": "acfd04ad2ccdb765a9d8a9f635174c7233cb5887061315b321a25c3c95e2839d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Geometría de la imagen, estudios del lino, métodos forenses, Sudario de Oviedo, radiocarbono y muestreo."
+        },
+        {
+          "start": 99800,
+          "end": 112829,
+          "sha256": "a90d5c0079909ebcf4cb39a86165e478d0f7ea8ee0f33cbaccfc40a0987a1cc2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Iconografía, atribución de la imagen, oficios, recepción de Isaías, excavaciones del Santo Sepulcro y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 112.829 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Los pasajes de historia, exégesis y estudio material se contrastan con ediciones de textos, catálogos y publicaciones de investigación. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
