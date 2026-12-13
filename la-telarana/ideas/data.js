@@ -45783,6 +45783,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F30",
+          "anchor": "01:08:14–01:10:51",
+          "segmentRange": [
+            1860,
+            1931
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve sobre la medida de la presencia internacional del dólar en pagos, reservas y comercio de energía."
         }
       ]
     },
@@ -46085,6 +46098,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El entrevistado vuelve a anticipar cooperación selectiva a pesar de la rivalidad entre Estados Unidos y China."
+        },
+        {
+          "sourceId": "F30",
+          "anchor": "01:58:00–01:59:39",
+          "segmentRange": [
+            3286,
+            3334
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños considera un arreglo entre potencias como alternativa a la escalada, aunque duda de su viabilidad."
         }
       ]
     },
@@ -52630,6 +52656,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F30",
+          "anchor": "02:36:50–02:38:37",
+          "segmentRange": [
+            4374,
+            4422
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El cierre contrapone confiar en titulares e investigar el origen y alcance de las afirmaciones sobre Ucrania."
         }
       ]
     },
@@ -54385,6 +54424,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El vídeo afirma que las agrupaciones de su esquema pueden coincidir en unos intereses y enfrentarse en otros."
+        },
+        {
+          "sourceId": "F30",
+          "anchor": "02:11:10–02:14:35",
+          "segmentRange": [
+            3648,
+            3745
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "En el episodio se sostiene que los grupos influyentes también compiten entre ellos y pueden cooperar en determinados temas."
         }
       ]
     },
@@ -54551,6 +54603,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F30",
+          "anchor": "01:00:06–01:02:28",
+          "segmentRange": [
+            1640,
+            1703
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Baños describe fundaciones y posiciones públicas al discutir su posible influencia política. Es necesario seguir los actos específicos que se atribuyen a ellas."
         }
       ]
     },
@@ -54953,6 +55018,1244 @@ window.IDEALAB_IDEAS_GRAPH = {
             1483
           ],
           "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1145",
+      "title": "Transmisión de una crisis exterior a precios domésticos",
+      "statement": "Baños usa el gas y la electricidad para describir cómo un conflicto exterior puede afectar a hogares y empresas en España. El efecto se puede separar por importaciones, mercado mayorista, reglas de fijación y contratos finales.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:01:20–00:02:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del cambio de la factura puede rastrearse a un insumo importado y en qué plazo?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:01:20–00:02:57",
+          "segmentRange": [
+            31,
+            77
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1146",
+      "title": "Poder unipolar según la capacidad que se mida",
+      "statement": "La entrevista caracteriza el periodo posterior a 1991 como unipolar. Su alcance depende de si se mide capacidad económica, militar, tecnológica, normativa o de movilización de aliados.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:04:13–00:07:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador identifica la transición y qué resultado cambiaría al medir otra dimensión?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:04:13–00:07:38",
+          "segmentRange": [
+            116,
+            208
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1147",
+      "title": "Dotación potencial de recursos y capacidad económica efectiva",
+      "statement": "Baños distingue el potencial de territorio y materias primas de la producción que ya puede movilizar un Estado. Convertir recursos en capacidad depende de extracción, capital, tecnología, acceso a mercados y plazos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:07:21–00:10:29",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué recurso se puede convertir en producción efectiva con las infraestructuras y acuerdos disponibles?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:07:21–00:10:29",
+          "segmentRange": [
+            202,
+            282
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1148",
+      "title": "Ampliación de una alianza y verificación de sus efectos territoriales",
+      "statement": "El episodio vincula ampliaciones de la OTAN con percepciones de inseguridad. El calendario de adhesiones permite separar número de miembros, cambios de frontera y argumentos públicos de respuesta.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:11:14–00:13:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué adhesión produjo cada cambio geográfico y qué documento refleja la percepción que se le atribuye?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:11:14–00:13:20",
+          "segmentRange": [
+            300,
+            351
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · cronología de ampliación y artículo 10",
+          "url": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10"
+        }
+      ]
+    },
+    {
+      "id": "idea-1149",
+      "title": "Secuencia de acuerdos y actores en una movilización política",
+      "statement": "Baños presenta una explicación del Maidán que reúne decisiones comerciales, movilización de manifestantes y actuaciones de autoridades. El contraste requiere documentos fechados y evidencia independiente para cada vínculo causal.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:13:18–00:15:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida o intercambio precedió a cada fase y qué prueba conecta a los actores con ella?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:13:18–00:15:18",
+          "segmentRange": [
+            351,
+            399
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1150",
+      "title": "Control de facto, consulta de 2014 y estatuto jurídico de Crimea",
+      "statement": "El episodio reúne historia territorial, control de facto y votación en Crimea. La resolución 68/262 de la Asamblea General de Naciones Unidas documenta su posición sobre la integridad territorial de Ucrania y los efectos del referéndum.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:15:15–00:17:45",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano adoptó cada decisión y qué efecto jurídico afirma producir?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:15:15–00:17:45",
+          "segmentRange": [
+            399,
+            456
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución 68/262 sobre integridad territorial de Ucrania",
+          "url": "https://mandates.un.org/mandate/A/RES/68/262"
+        }
+      ]
+    },
+    {
+      "id": "idea-1151",
+      "title": "Texto de Minsk y secuencia de obligaciones verificables",
+      "statement": "La entrevista resume las obligaciones planteadas para el este de Ucrania. El anexo de la resolución 2202 permite distinguir alto el fuego, medidas políticas, plazos y mecanismos de seguimiento que interesa comprobar por separado.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:17:39–00:19:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué punto del acuerdo fija cada obligación y qué registro verifica su ejecución?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:17:39–00:19:38",
+          "segmentRange": [
+            455,
+            506
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución 2202 y paquete de medidas de Minsk",
+          "url": "https://digitallibrary.un.org/record/787968"
+        }
+      ]
+    },
+    {
+      "id": "idea-1152",
+      "title": "Servicios públicos, documentación personal e integración material de un territorio",
+      "statement": "Baños invoca prestaciones, documentación y comercio como indicios de integración de facto. Estos indicadores se pueden examinar por separado del estatuto jurídico internacional del territorio.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:19:17–00:20:35",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué administración prestaba cada servicio y qué documento acredita un cambio de jurisdicción?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:19:17–00:20:35",
+          "segmentRange": [
+            497,
+            531
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1153",
+      "title": "Gas por tubería y GNL como cadenas de costes distintas",
+      "statement": "La conversación compara transporte de gas por tubería y por barco. Para medir precios entregados interesa sumar transporte, terminales, almacenamiento, contrato y capacidad disponible a cada ruta.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:21:24–00:25:26",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia de coste total se mantiene para volúmenes y periodos comparables?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:21:24–00:25:26",
+          "segmentRange": [
+            553,
+            664
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Administración de Información Energética de Estados Unidos · gas natural licuado",
+          "url": "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php"
+        }
+      ]
+    },
+    {
+      "id": "idea-1154",
+      "title": "Lengua de uso, identidad y preferencias políticas en Ucrania",
+      "statement": "La entrevista infiere afinidades políticas a partir de lengua y lugar de residencia. Para evaluar esa relación se necesitan encuestas que distingan lengua doméstica, identidad, preferencias políticas y fechas de medición.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:26:12–00:29:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados cambian entre regiones y grupos lingüísticos cuando las preguntas distinguen esas variables?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:26:12–00:29:13",
+          "segmentRange": [
+            686,
+            768
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1155",
+      "title": "Capacidad agrícola, propiedad de tierra y financiación exterior",
+      "statement": "Baños combina la fertilidad de la tierra y las inversiones para interpretar el peso estratégico de Ucrania. Se pueden distinguir producción, superficie, propiedad, arrendamientos y contratos de compra.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:29:30–00:31:42",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro legal o productivo respalda cada tipo de participación afirmada?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:29:30–00:31:42",
+          "segmentRange": [
+            777,
+            839
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1156",
+      "title": "Advertencias sobre invasión y horizonte de un pronóstico publicado",
+      "statement": "El diálogo compara advertencias con fechas distintas y cuestiona qué significa una invasión. Un pronóstico verificable necesita fecha de emisión, horizonte y definición del hecho anticipado, incluida su escala.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:32:00–00:34:06",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pronóstico se formuló en el periodo y en qué fecha se observó el hecho que lo verifica o lo contradice?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:32:00–00:34:06",
+          "segmentRange": [
+            848,
+            904
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución ES-11/1 sobre la agresión contra Ucrania",
+          "url": "https://digitallibrary.un.org/record/3965290"
+        }
+      ]
+    },
+    {
+      "id": "idea-1157",
+      "title": "Pronóstico previo a la invasión de Ucrania y contraste con lo ocurrido",
+      "statement": "Baños considera poco plausible una invasión generalizada y prevé un escenario más localizado. La resolución ES-11/1 y los registros de la guerra iniciada el 24 de febrero de 2022 permiten confrontar ese pronóstico con el alcance del ataque posterior.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:36:14–00:40:24",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aspecto concreto del pronóstico queda contradicho y cuál exigía una definición distinta de ocupación?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:36:14–00:40:24",
+          "segmentRange": [
+            968,
+            1086
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · Resolución ES-11/1 sobre la agresión contra Ucrania",
+          "url": "https://digitallibrary.un.org/record/3965290"
+        }
+      ]
+    },
+    {
+      "id": "idea-1158",
+      "title": "Impacto civil de la interrupción de servicios esenciales",
+      "statement": "El episodio menciona interrupciones de electricidad, comunicaciones y servicios financieros en un conflicto. La evaluación se puede centrar en continuidad, población afectada, recuperación y dependencias entre servicios esenciales.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:37:56–00:39:15",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador permite medir el impacto en la población y el tiempo de recuperación del servicio?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:37:56–00:39:15",
+          "segmentRange": [
+            1018,
+            1056
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1159",
+      "title": "Tratados de defensa colectiva y alcance de compromisos concretos",
+      "statement": "La entrevista compara alianzas militares. Para evaluar una obligación de defensa interesa identificar membresía en el periodo, supuestos de activación, procedimiento y decisiones adoptadas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:40:29–00:42:15",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué artículo se invocó y qué decisión tomaron los órganos competentes en el caso concreto?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:40:29–00:42:15",
+          "segmentRange": [
+            1090,
+            1138
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1160",
+      "title": "Asociación con la UE y requisitos de ingreso en organizaciones distintas",
+      "statement": "El episodio discute el futuro de Ucrania en la UE y la OTAN. La asociación con la UE, la adhesión a la UE y la invitación a la OTAN se rigen por procedimientos propios.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:46:30–00:48:09",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto muestra que avanzó cada procedimiento y qué requisito sigue pendiente en la fecha investigada?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:46:30–00:48:09",
+          "segmentRange": [
+            1260,
+            1308
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · cronología de ampliación y artículo 10",
+          "url": "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10"
+        },
+        {
+          "label": "Consejo de la Unión Europea · procedimiento de ampliación",
+          "url": "https://www.consilium.europa.eu/en/policies/how-enlargement-works/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1161",
+      "title": "Destinatarios múltiples de una señal diplomática",
+      "statement": "Baños plantea que una señal en torno a Ucrania puede afectar a socios fuera de Europa. Identificar a los destinatarios requiere documentar el canal, el público invocado y las reacciones que permitieron calibrar su recepción.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:50:20–00:52:45",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué interlocutor respondió y qué evidencia permite vincular esa reacción con el mensaje estudiado?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:50:20–00:52:45",
+          "segmentRange": [
+            1368,
+            1439
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1162",
+      "title": "Protocolo diplomático y prueba de intención política",
+      "statement": "La entrevista lee gestos protocolares como señales de poder. Interpretar su sentido requiere comparar precedentes, normas sanitarias o logísticas del momento y declaraciones de quienes organizaron el encuentro.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "00:53:02–00:55:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia respecto a encuentros comparables acredita la intención alegada?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "00:53:02–00:55:47",
+          "segmentRange": [
+            1447,
+            1522
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1163",
+      "title": "Encuestas de respaldo político en contextos institucionales distintos",
+      "statement": "Baños compara el respaldo atribuido al liderazgo ruso y el de dirigentes europeos. Una comparación necesita preguntas, fechas, muestras y condiciones de respuesta compatibles.",
+      "kind": "metodo",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:03:48–01:06:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia permanece al usar la misma pregunta, etapa de mandato y método de encuesta?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:03:48–01:06:21",
+          "segmentRange": [
+            1738,
+            1807
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1164",
+      "title": "Redes de mensajería alternativa y grado de adopción bancaria",
+      "statement": "El entrevistado plantea redes que supuestamente amortiguan el efecto de desconexiones financieras. Importa distinguir entidades con acceso, interoperabilidad efectiva, volumen de mensajes y liquidaciones ejecutadas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:06:31–01:08:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué servicio ofrece cada red y qué datos muestran que sustituyó un flujo anterior?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:06:31–01:08:20",
+          "segmentRange": [
+            1813,
+            1861
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1165",
+      "title": "PIB nominal y paridad de poder adquisitivo al comparar economías",
+      "statement": "Baños usa ambas magnitudes para comparar China con Estados Unidos. El Programa de Comparación Internacional explica cómo se construyen las paridades y por qué responden a una pregunta diferente de la conversión a tipos de mercado.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:14:08–01:15:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida corresponde al coste de vida interno y cuál sirve a la comparación de importaciones y financiación exterior?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:14:08–01:15:20",
+          "segmentRange": [
+            2030,
+            2063
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Mundial · metodología del Programa de Comparación Internacional",
+          "url": "https://www.worldbank.org/en/programs/icp/faq"
+        }
+      ]
+    },
+    {
+      "id": "idea-1166",
+      "title": "Posición común europea y gestiones bilaterales simultáneas",
+      "statement": "Baños sostiene que una respuesta común puede coexistir con gestiones nacionales. Se puede comprobar con respuestas publicadas, materias delegadas y documentos adoptados por cada autoridad.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:15:57–01:18:46",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión se tomó colectivamente y qué respuesta requiere una prueba individual?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:15:57–01:18:46",
+          "segmentRange": [
+            2082,
+            2161
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1167",
+      "title": "Costes de sanciones para el destinatario y para terceros sectores",
+      "statement": "El episodio discute pérdidas potenciales en energía, materiales y exportaciones agrícolas. El impacto se puede estimar por exposición inicial, elasticidad de sustitución, precios y horizonte.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:19:07–01:22:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pérdida puede atribuirse a la medida y qué cambio habría ocurrido sin ella?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:19:07–01:22:16",
+          "segmentRange": [
+            2170,
+            2267
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1168",
+      "title": "Confianza democrática, desempeño percibido y garantías de revisión",
+      "statement": "Baños identifica transparencia y atención a necesidades como condiciones de confianza. Una evaluación puede observar rendición de cuentas, indicadores de desempeño y la revisión de medidas excepcionales.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:26:41–01:32:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio de confianza sigue a una medida documentada y qué salvaguardas permiten revisarla?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:26:41–01:32:37",
+          "segmentRange": [
+            2393,
+            2567
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1169",
+      "title": "Cambio a república y pertenencia a la Commonwealth",
+      "statement": "La entrevista asocia el cambio institucional de Barbados con su salida de la Commonwealth. El informe legislativo británico permite comprobar que convirtió su jefatura de Estado en una presidencia y mantuvo la pertenencia a la organización.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:34:13–01:35:48",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto cambió la jefatura de Estado y qué documento acredita la continuidad de la membresía?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:34:13–01:35:48",
+          "segmentRange": [
+            2608,
+            2652
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca de la Cámara de los Comunes · Barbados se convierte en república",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11314/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1170",
+      "title": "Patentes nacionales, solicitudes internacionales y métricas de innovación",
+      "statement": "Baños cita solicitudes de patente para explicar el ascenso tecnológico chino. Los datos de la OMPI permiten distinguir solicitudes por oficina, residencia del solicitante y procedimientos internacionales.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:36:24–01:39:40",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ranking se obtiene con cada medida y qué conclusiones cambian al añadir calidad o explotación de las patentes?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:36:24–01:39:40",
+          "segmentRange": [
+            2670,
+            2755
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OMPI · centro de estadísticas de propiedad intelectual",
+          "url": "https://www.wipo.int/en/web/ip-statistics/about"
+        }
+      ]
+    },
+    {
+      "id": "idea-1171",
+      "title": "Resultados de laboratorio y despliegue tecnológico a escala",
+      "statement": "La entrevista reúne anuncios sobre computación, energía y semiconductores. La capacidad demostrada en un entorno de prueba, el coste, la disponibilidad y la fabricación a escala se pueden medir por separado.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:39:38–01:41:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia acredita rendimiento repetible y qué indicador refleja capacidad productiva comercial?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:39:38–01:41:31",
+          "segmentRange": [
+            2755,
+            2811
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1172",
+      "title": "Control societario y dependencia de un ecosistema de software",
+      "statement": "El diálogo usa participaciones y plataformas tecnológicas como indicadores de influencia económica. Se puede examinar por separado la propiedad, el control de interfaces, la disponibilidad de sustitutos y el coste de migración.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:44:18–01:45:59",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derecho o restricción contractual genera la dependencia más difícil de sustituir?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:44:18–01:45:59",
+          "segmentRange": [
+            2896,
+            2941
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1173",
+      "title": "Disuasión nuclear, analogías históricas e incertidumbre de escalada",
+      "statement": "Baños combina una analogía entre potencias ascendentes con un escenario de escalada. Evaluarlo requiere separar las hipótesis sobre incentivos de los precedentes que las sostienen, documentando alternativas de contención y límites de la comparación.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "01:55:09–01:58:24",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado o precedente apoya una salida negociada y qué evidencia incrementaría la probabilidad de escalada?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "01:55:09–01:58:24",
+          "segmentRange": [
+            3203,
+            3299
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1174",
+      "title": "Decisiones editoriales y prohibición legal de un libro",
+      "statement": "Baños describe obstáculos para publicar una de sus obras y los califica de prohibición. Para evaluar el episodio se puede distinguir retirada editorial, interrupción de la distribución y orden de una autoridad.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:07:34–02:10:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto impidió la venta en cada país y qué institución o empresa lo adoptó?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:07:34–02:10:32",
+          "segmentRange": [
+            3552,
+            3636
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1175",
+      "title": "Datos aportados por usuarios y precisión de los perfiles inferidos",
+      "statement": "Baños vincula usos cotidianos de servicios digitales con la posibilidad de inferir perfiles. Una evaluación identifica los datos disponibles, quién los usa, con qué autorización y qué tasa de error presenta la inferencia.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:16:41–02:19:25",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgo se puede estimar de forma reproducible y qué evidencia cuantifica falsos positivos?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:16:41–02:19:25",
+          "segmentRange": [
+            3804,
+            3875
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento general de protección de datos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=es"
+        }
+      ]
+    },
+    {
+      "id": "idea-1176",
+      "title": "Cifrado en tránsito, protección de terminales y copias de seguridad",
+      "statement": "La entrevista combina mensajes, dispositivos y almacenamiento en la nube. El contraste puede examinar qué protege el cifrado de extremo a extremo y qué condiciones rigen terminales y respaldos.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:20:09–02:22:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contenido cubre cada medida según la documentación del servicio y qué configuración requiere?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:20:09–02:22:57",
+          "segmentRange": [
+            3895,
+            3975
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "WhatsApp · copias de seguridad cifradas de extremo a extremo",
+          "url": "https://blog.whatsapp.com/end-to-end-encrypted-backups-on-whatsapp"
+        }
+      ]
+    },
+    {
+      "id": "idea-1177",
+      "title": "Mercados de datos y reutilización de perfiles con otros fines",
+      "statement": "El invitado plantea que los datos facilitados en una plataforma pueden usarse en contextos posteriores. Evaluar ese riesgo requiere documentar intermediarios, finalidades autorizadas, bases legales, plazos y auditorías.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:22:27–02:25:09",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permiso o transferencia permite el uso posterior y qué vías tiene la persona para conocerlo o impugnarlo?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:22:27–02:25:09",
+          "segmentRange": [
+            3961,
+            4038
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento general de protección de datos",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=es"
+        },
+        {
+          "label": "Comisión Federal de Comercio de Estados Unidos · decisión sobre venta de datos de localización",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2024/01/ftc-order-prohibits-data-broker-x-mode-social-outlogic-selling-sensitive-location-data"
+        }
+      ]
+    },
+    {
+      "id": "idea-1178",
+      "title": "Poder económico de las empresas y autoridad coercitiva del Estado",
+      "statement": "Baños distingue capacidad empresarial de influencia y poderes formales del Estado. La comparación debe identificar quién puede imponer obligaciones, quién puede retirarse de un acuerdo y cómo se controla cada decisión.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:26:47–02:30:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano podía exigir comparecencia o imponer una medida y qué capacidad de negociación tenía la empresa?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:26:47–02:30:08",
+          "segmentRange": [
+            4090,
+            4183
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1179",
+      "title": "Competencia entre destinos logísticos ante cambios regionales",
+      "statement": "Baños plantea que el desarrollo de puertos y destinos en la región puede redistribuir servicios y actividad económica de Canarias. La magnitud depende de rutas, costes, volúmenes, capacidad y decisiones de los usuarios.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:31:32–02:33:15",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué flujo se desplaza entre puertos o destinos y cómo se distingue de una caída general de demanda?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:31:32–02:33:15",
+          "segmentRange": [
+            4223,
+            4272
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1180",
+      "title": "Experiencia no identificada y explicación causal comprobable",
+      "statement": "En el cierre, Baños relata observaciones a las que atribuye un carácter extraordinario. La revisión distingue el testimonio de una explicación y busca registros independientes y alternativas ordinarias.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F30",
+        "title": "The Wild Project #116 ft Pedro Baños | USA vs Rusia vs China, Tercera Guerra Mundial, George Soros",
+        "author": "Pedro Baños y Jordi Wild",
+        "location": "02:33:33–02:36:46",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro contemporáneo podría corroborar la observación y qué datos permitirían descartar explicaciones alternativas?",
+      "evidence": [
+        {
+          "sourceId": "F30",
+          "anchor": "02:33:33–02:36:46",
+          "segmentRange": [
+            4280,
+            4372
+          ],
+          "speaker": "Pedro Baños y Jordi Wild",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -73051,6 +74354,330 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La capacidad de oposición depende de reglas que permitan registrar y revisar el desacuerdo.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1963",
+      "from": "idea-1145",
+      "to": "idea-1125",
+      "kind": "ejemplifica",
+      "note": "Una cadena energética concreta permite observar cómo se transmite un coste.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1964",
+      "from": "idea-1146",
+      "to": "idea-1007",
+      "kind": "precisa",
+      "note": "Para comparar transiciones hegemónicas hay que identificar la capacidad cuya distribución cambia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1965",
+      "from": "idea-1147",
+      "to": "idea-0978",
+      "kind": "precisa",
+      "note": "La capacidad para utilizar una materia prima depende de varias etapas de transformación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1966",
+      "from": "idea-1148",
+      "to": "idea-0968",
+      "kind": "precisa",
+      "note": "La cronología de ampliación permite situar las garantías diplomáticas y sus interpretaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1967",
+      "from": "idea-1149",
+      "to": "idea-0897",
+      "kind": "ejemplifica",
+      "note": "Organizar la secuencia es un requisito para atribuir motivos y decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1968",
+      "from": "idea-1150",
+      "to": "idea-0945",
+      "kind": "precisa",
+      "note": "Una consulta, el control territorial y el reconocimiento internacional son hechos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1969",
+      "from": "idea-1151",
+      "to": "idea-0906",
+      "kind": "precisa",
+      "note": "El seguimiento de un compromiso exige identificar el texto, el destinatario y la fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1970",
+      "from": "idea-1152",
+      "to": "idea-1150",
+      "kind": "precisa",
+      "note": "La integración administrativa y el reconocimiento jurídico pueden seguir trayectorias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1971",
+      "from": "idea-1153",
+      "to": "idea-0837",
+      "kind": "precisa",
+      "note": "El análisis de la capacidad de regasificación se complementa con los costes de toda la cadena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1972",
+      "from": "idea-1154",
+      "to": "idea-0904",
+      "kind": "precisa",
+      "note": "Medir preferencias requiere atender a diferencias dentro de cada población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1973",
+      "from": "idea-1155",
+      "to": "idea-1147",
+      "kind": "precisa",
+      "note": "La dotación natural y el derecho económico que permite explotarla son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1974",
+      "from": "idea-1156",
+      "to": "idea-1121",
+      "kind": "precisa",
+      "note": "El estudio del momento de una decisión se puede contrastar con advertencias registradas antes de tomarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1975",
+      "from": "idea-1157",
+      "to": "idea-1156",
+      "kind": "ejemplifica",
+      "note": "La comparación posterior solo es válida si conserva el alcance de la predicción original.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1976",
+      "from": "idea-1158",
+      "to": "idea-1001",
+      "kind": "precisa",
+      "note": "La continuidad del servicio se puede estudiar por su efecto en usuarios y organizaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1977",
+      "from": "idea-1159",
+      "to": "idea-1148",
+      "kind": "precisa",
+      "note": "Una alianza puede cambiar de miembros sin que cambien las condiciones de cada compromiso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1978",
+      "from": "idea-1160",
+      "to": "idea-0970",
+      "kind": "precisa",
+      "note": "Cada organización adopta una decisión formal según su propio instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1979",
+      "from": "idea-1161",
+      "to": "idea-0906",
+      "kind": "relaciona",
+      "note": "La procedencia de un mensaje y su traducción en compromisos se documentan por vías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1980",
+      "from": "idea-1162",
+      "to": "idea-1161",
+      "kind": "precisa",
+      "note": "Las señales diplomáticas necesitan contexto y observaciones sobre su recepción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1981",
+      "from": "idea-1163",
+      "to": "idea-1103",
+      "kind": "precisa",
+      "note": "El apoyo medido en encuestas admite comparaciones solo entre poblaciones y preguntas delimitadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1982",
+      "from": "idea-1164",
+      "to": "idea-0997",
+      "kind": "precisa",
+      "note": "Medir adopción requiere identificar la función que presta cada infraestructura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1983",
+      "from": "idea-1165",
+      "to": "idea-1026",
+      "kind": "precisa",
+      "note": "La comparación de cifras agregadas necesita unidades compatibles además de desagregación cuando procede.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1984",
+      "from": "idea-1166",
+      "to": "idea-0966",
+      "kind": "precisa",
+      "note": "La distribución de competencias determina quién puede hablar y actuar por cada parte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1985",
+      "from": "idea-1167",
+      "to": "idea-1040",
+      "kind": "relaciona",
+      "note": "Las sanciones afectan tanto a incentivos financieros como a condiciones de intercambio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1986",
+      "from": "idea-1168",
+      "to": "idea-0975",
+      "kind": "precisa",
+      "note": "La capacidad de revisar una decisión es una dimensión comprobable de la legitimidad institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1987",
+      "from": "idea-1169",
+      "to": "idea-1160",
+      "kind": "relaciona",
+      "note": "Los cambios constitucionales y las decisiones de pertenencia a organizaciones requieren actos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1988",
+      "from": "idea-1170",
+      "to": "idea-1146",
+      "kind": "precisa",
+      "note": "La capacidad tecnológica se evalúa precisando qué indicador la representa y qué deja fuera.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1989",
+      "from": "idea-1171",
+      "to": "idea-1015",
+      "kind": "precisa",
+      "note": "Un avance técnico no permite estimar por sí solo cuánta capacidad puede sustituirse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1990",
+      "from": "idea-1172",
+      "to": "idea-0977",
+      "kind": "precisa",
+      "note": "La dependencia de proveedor puede deberse a diferentes atribuciones y costes de cambio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1991",
+      "from": "idea-1173",
+      "to": "idea-1007",
+      "kind": "precisa",
+      "note": "El marco de transición hegemónica requiere considerar incertidumbre y casos que no acaban en guerra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1992",
+      "from": "idea-1174",
+      "to": "idea-0919",
+      "kind": "relaciona",
+      "note": "El mecanismo de restricción determina los recursos y registros que pueden examinarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1993",
+      "from": "idea-1175",
+      "to": "idea-1097",
+      "kind": "precisa",
+      "note": "La exactitud debe medirse por tarea antes de extrapolar capacidad de conocimiento general.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1994",
+      "from": "idea-1176",
+      "to": "idea-1071",
+      "kind": "precisa",
+      "note": "La seguridad de cada etapa depende de funciones y facultades de acceso concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1995",
+      "from": "idea-1177",
+      "to": "idea-0981",
+      "kind": "precisa",
+      "note": "Vincular información individual requiere distinguir el dato recogido de la finalidad ulterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1996",
+      "from": "idea-1178",
+      "to": "idea-1067",
+      "kind": "precisa",
+      "note": "El análisis de autoridad distingue los mecanismos por los que actores privados y públicos ejercen poder.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1997",
+      "from": "idea-1179",
+      "to": "idea-0907",
+      "kind": "relaciona",
+      "note": "Las rutas y servicios alternativos se pueden comparar por coste, volumen y fiabilidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1998",
+      "from": "idea-1180",
+      "to": "idea-1134",
+      "kind": "precisa",
+      "note": "La creencia del testigo y el respaldo disponible para la explicación son cuestiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -74905,6 +76532,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual completa del TXT canónico. Se han revisado 1.541 segmentos hasta 00:59:51. Las fichas distinguen testimonios, atribuciones y pruebas documentales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F30": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "55b97c3e89232c5eabe2d435a3b0b6b668d237c182f694c06935d0ec06f74240",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 4462,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 640,
+          "sha256": "f74d5f63cf161a8812b599f9b69383358490f51ce05bcac72f81d71c0d1bb01e",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Introducción, dimensión global y local, ampliación de la OTAN, Ucrania, Crimea, Minsk y gas natural."
+        },
+        {
+          "start": 640,
+          "end": 1240,
+          "sha256": "d613ff8837301096c3259e72228455b9b5e581a0fcb0b311f71dd5ead0402bf0",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Costes energéticos, población, recursos, comunicaciones políticas, pronósticos, servicios esenciales y tratados colectivos."
+        },
+        {
+          "start": 1240,
+          "end": 1860,
+          "sha256": "c72620fb03ad4428484d7662d2a0ac22b1c3a422903d353e5d595ad481a78c6e",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Asociación y adhesión, audiencias diplomáticas, protocolo, trayectoria política, encuestas, sanciones y pagos."
+        },
+        {
+          "start": 1860,
+          "end": 2500,
+          "sha256": "bbae1d1c19e25c1ce7694837bac694c1c32ac8de89c210b3513ae3f6f5ee0f8d",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Divisas, financiación, comparación macroeconómica, gestiones europeas, efectos de sanciones y legitimidad democrática."
+        },
+        {
+          "start": 2500,
+          "end": 3130,
+          "sha256": "d0ca0e7a99b7cd9cc9cb1ddb3f30d7c42aec9f1b7730efc87fc9914796ae98b2",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Gobernanza y opinión, diplomacia económica, Barbados, patentes, capacidad comercial y ecosistemas tecnológicos."
+        },
+        {
+          "start": 3130,
+          "end": 3750,
+          "sha256": "cd0b1011c6732ce5bf9d723c751e9d51929a7da522aa7bbef73f88e158b96759",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Rivalidad, disuasión, analogías históricas, financiación de organizaciones, obras citadas, recepción editorial y redes de poder."
+        },
+        {
+          "start": 3750,
+          "end": 4462,
+          "sha256": "780851683d418e9d7a2570a56c97fd2cec5a66c381c6f3e6c5c92d81c384a471",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Datos, privacidad, copias, intermediarios de información, competencias estatales, relaciones regionales y cierre de la entrevista."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 4.462 segmentos del TXT canónico hasta 02:40:01. La entrevista registra pronósticos sobre Ucrania anteriores al 24 de febrero de 2022. El análisis conserva la perspectiva original y documenta el contraste posterior cuando procede. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
