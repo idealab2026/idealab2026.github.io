@@ -43,7 +43,8 @@ class Element{
  click(){assert(this.events.click,"Falta listener");this.events.click()}
 }
 ["rankings-panel","sources-directory","rankings-toggle","sources-directory-toggle"].forEach(k=>controls[k]=new Element());
-const start=script.indexOf("function syncTopControls(){"),end=script.indexOf("load();fitGraph();",start);
+const start=script.indexOf("function syncTopControls(){"),end=script.indexOf('var statusPanel=$("load-status");',start);
+assert(script.indexOf("load();",end)>end && script.indexOf("fitGraph();",end)>script.indexOf("load();",end));
 assert(start>=0&&end>start,"El control de apertura debe registrarse antes de cargar el grafo");
 vm.runInNewContext(script.slice(start,end),{$:k=>controls[k],syncProductHeader:()=>{}}, {timeout:3000});
 const rankings=controls["rankings-panel"],sources=controls["sources-directory"],

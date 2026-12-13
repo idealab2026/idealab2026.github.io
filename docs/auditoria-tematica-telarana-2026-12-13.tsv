@@ -21,18 +21,19 @@ ce26-ccoe	Centro de Coordinación del Estrecho (CCOE)	Organización	F02	Polític
 ce26-cecorvigmar	Centro de Coordinación para la Vigilancia Marítima de Costas y Fronteras (CECORVIGMAR)	Organización	F02	Política internacional	España	Asunto público español	Sí
 ce26-cenif	Centro Nacional de Inmigración y Fronteras (CENIF)	Organización	F02	Política internacional	España	Asunto público español	Sí
 ce26-ceuta-crisis	Crisis fronteriza de Ceuta (30–31 de julio de 2026)	Trama	F02, F77	Política internacional	España	Asunto público español	Sí
-ce26-cgpj	Consejo General del Poder Judicial	Organización	F02, F03, F85	Política internacional	Ciencia y salud	Disciplina científica o técnica	Sí
+ce26-cgpj	Consejo General del Poder Judicial	Organización	F02, F03, F85	Política internacional	España	Órgano de gobierno del Poder Judicial español	Sí
 ce26-cifas	Centro de Inteligencia de las Fuerzas Armadas (CIFAS)	Organización	F02	Inteligencia	España	Asunto público español	Sí
 ce26-cifras-retornos-ceuta	Cifras de retornos y permanencia tras Ceuta (2026)	Trama	F02	Política internacional	España	Asunto público español	Sí
 ce26-comision-gastos-reservados	Comisión de control de los créditos destinados a gastos reservados	Organización	F02	Política internacional	Inteligencia	Actividad principal	Sí
 ce26-conspiracion-vivienda	Insinuaciones sobre una muerte vinculada a la vivienda	Trama	F02	Política internacional	España	Asunto público español	Sí
 ce26-debate-alertas	Controversia sobre los avisos y la alerta formal en Ceuta	Trama	F02	Política internacional	España	Asunto público español	Sí
 ce26-delegacion	Delegación del Gobierno en Ceuta	Organización	F02	Política internacional	España	Asunto público español	Sí
-ce26-dged	Dirección General de Estudios y Documentación (DGED) de Marruecos	Organización	F02	Política internacional	España	Asunto público español	Sí
-ce26-dgst	Dirección General de Vigilancia del Territorio (DGST) de Marruecos	Organización	F02	Política internacional	España	Asunto público español	Sí
+ce26-dged	Dirección General de Estudios y Documentación (DGED) de Marruecos	Organización	F02	Política internacional	Inteligencia	Servicio de inteligencia exterior marroquí	Sí
+ce26-dgst	Dirección General de Vigilancia del Territorio (DGST) de Marruecos	Organización	F02	Política internacional	Inteligencia	Servicio de inteligencia interior marroquí ya recogido en F69	Sí
 ce26-elecciones-29n	Convocatoria de elecciones generales del 29-N de 2026	Acontecimiento	F02	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 ce26-hipotesis-marruecos	Hipótesis de intervención de inteligencia marroquí en la crisis de Ceuta	Trama	F02	Inteligencia	España	Asunto público español	Sí
 ce26-iberdrola	Iberdrola	Organización	F02	Política internacional	España	Asunto público español	Sí
+ce26-interconexion-electrica	Interconexión eléctrica España-Marruecos	Organización	F02	España	Política internacional	Infraestructura compartida para intercambios eléctricos entre España y Marruecos	Sí
 ce26-iran-contra	Caso Irán-Contra	Acontecimiento	F02	Política internacional	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 ce26-juan-jesus-vivas	Juan Jesús Vivas	Persona	F02	Política internacional	España	Asunto público español	Sí
 ce26-las-saunas	Libro «Las saunas»	Publicación	F02	Política internacional	España	Asunto público español	Sí
@@ -46,7 +47,6 @@ ce26-pablo-iglesias	Pablo Iglesias Turrión	Persona	F02, F08, F09, F79	Política
 ce26-propuesta-barcos	Propuesta de traslado masivo de migrantes en barcos	Trama	F02	Política internacional	España	Asunto público español	Sí
 ce26-rdl-boyer	Real Decreto-ley 2/1985	Marco jurídico	F02	Política internacional	España	Asunto público español	Sí
 ce26-regulares-ceuta	Grupo de Regulares de Ceuta n.º 54	Organización	F02	Política internacional	España	Asunto público español	Sí
-ce26-resolucion-pe-2026	Resolución del Parlamento Europeo sobre Ceuta (17/09/2026)	Acontecimiento	F02	Política internacional	España	Asunto público español	Sí
 ce26-retornos-garantias-ue	Garantías jurídicas de devolución y protección internacional	Marco jurídico	F02	Política internacional	España	Asunto público español	Sí
 ce26-sucesion-marruecos	Rumores sobre la sucesión de la monarquía marroquí	Trama	F02	Política internacional	España	Asunto público español	Sí
 ce26-tanger-med	Puerto de Tánger Med	Organización	F02	Política internacional	España	Asunto público español	Sí
@@ -335,6 +335,7 @@ f14-sept11	Atentados del 11 de septiembre de 2001	Acontecimiento	F14	Política i
 f14-wtc	World Trade Center	Lugar	F14	Política internacional	Historia	Identidad o marco histórico	Sí
 f16-episodio	Podcast · Fuente 16 · Ceuta y política internacional · El Canal 	Fuente	F16	Política internacional	España	Tema principal de la obra o fuente	Sí
 f16-iturralde	Alberto Iturralde	Persona	F16	Finanzas y poder	España	Asunto público español	Sí
+f17-margallo	José Manuel García-Margallo	Persona	F17, F77	España	Política internacional	Exministro de Asuntos Exteriores entrevistado sobre el orden mundial	Sí
 f18-doj	Departamento de Justicia de EE. UU.	Institución	F18	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
 f18-episodio	Podcast · Epstein, EEUU e Israel (F18)	Fuente	F18	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 f18-gisbert	Rubén Gisbert	Persona	F16, F18, F22, F78	España	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
@@ -342,24 +343,21 @@ f18-lorenzo	Lorenzo Ramírez	Persona	F18, F19, F20, F21, F23, F24, F25, F26, F27
 f19-calero	Juan Francisco Calero	Persona	F19	España	Cultura y medios	Actividad principal	Sí
 f19-diaz	Fernando Díaz Villanueva	Persona	F19	España	Cultura y medios	Actividad principal	Sí
 f19-memorias	Memorias de Pez	Canal	F19	Historia	Cultura y medios	Actividad principal	Sí
-f19-omc	Organización Mundial del Comercio	Organización	F19, F86	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f20-episodio	Podcast · Fuente 20 · El experimento secreto y tecnología · Lore	Fuente	F20	Política internacional	Tecnología	Tema principal de la obra o fuente	Sí
 f20-inqtel	In-Q-Tel	Organización	F20, F75	Tecnología	Inteligencia	Actividad principal	Sí
 f21-christine-lagarde	Christine Lagarde	Persona	F21, F75	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f21-luismi	Luis Miguel Ortiz	Persona	F21, F27, F28	Finanzas y poder	Cultura y medios	Actividad principal	Sí
-f21-monnet	Jean Monnet	Persona	F21, F23	Historia	Finanzas y poder	Actividad principal	Sí
+f21-monnet	Jean Monnet	Persona	F21, F23	Historia	Política internacional	Impulso de la integración europea y sus instituciones comunes	Sí
 f21-rand	RAND Corporation	Organización	F21	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
 f23-shepard-stone	Shepard Stone	Persona	F23	Historia	Cultura y medios	Actividad principal	Sí
 f24-episodio	Podcast · Fuente 24 · Oriente Medio, petróleo y nuevo desorden ·	Fuente	F24	Política internacional	Oriente Medio	Tema principal de la obra o fuente	Sí
 f25-bretton-woods	Conferencia de Bretton Woods (1944)	Acontecimiento	F25	Política internacional	Finanzas y poder	Actividad principal	Sí
-f25-cfr	Council on Foreign Relations (CFR)	Organización	F25	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 f25-david-rockefeller	David Rockefeller	Persona	F25	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f25-ecb	Banco Central Europeo (BCE)	Institución	F25	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f25-episodio	Podcast · Fuente 25 · Finanzas globales y bancos centrales · Lor	Fuente	F25	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 f25-fed-act	Federal Reserve Act (1913)	Marco jurídico	F25	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 f25-g30	Group of Thirty (G30)	Organización	F25	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f25-rockefeller	Familia Rockefeller	Familia histórica	F25	Finanzas y poder	Historia	Identidad o marco histórico	Sí
-f25-trilateral	Comisión Trilateral (Trilateral Commission)	Organización	F25	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 f26-ai-act	Reglamento de Inteligencia Artificial de la Unión Europea (AI Act)	Normativa	F26	Política internacional	Tecnología	Disciplina científica o técnica	Sí
 f26-dgsi	DGSI (Francia)	Institución	F26	Política internacional	Inteligencia	Actividad principal	Sí
 f26-episodio	Podcast · Fuente 26 · IA, medios y nuevo sistema de control	Fuente	F26	Política internacional	Tecnología	Tema principal de la obra o fuente	Sí
@@ -378,7 +376,7 @@ f29-carlson-episodio-2026	Entrevista Tucker Carlson · 31/07/2026	Fuente	F29	Pol
 f29-commons	Cámara de los Comunes del Reino Unido	Institución	F29	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
 f29-cssf	Conflict, Stability and Security Fund (CSSF)	Programa	F29	Política internacional	Inteligencia	Contexto documental específico	Sí
 f29-departamento-seguridad	Departamento de Seguridad Nacional de España	Institución	F29	Política internacional	Inteligencia	Identidad y actividad principal comprobables en el grafo	Sí
-f29-elizabeth-lane	Elizabeth Lane (identidad editorial pendiente)	Persona	F29	Política internacional	Tema por revisar	Identidad o grafía por verificar	Sí
+f29-elizabeth-lane	Elizabeth Lane	Persona	F29	Política internacional	Cultura y medios	Intervención en el programa de Tucker Carlson bajo este nombre editorial	Sí
 f29-episodio	Operación: Destruir a Pedro Baños (Parte 1)	Fuente	F29	Política internacional	Inteligencia	Tema principal de la obra o fuente	Sí
 f29-institute-statecraft	Institute for Statecraft	Organización	F29	Política internacional	Inteligencia	Actividad principal	Sí
 f29-integrity-initiative	Integrity Initiative	Programa	F29	Política internacional	Inteligencia	Contexto documental específico	Sí
@@ -398,12 +396,9 @@ f35-ataques2026	Ataques de febrero de 2026 contra Irán	Acontecimiento	F35, F77	
 f35-cia	Agencia Central de Inteligencia (CIA)	Organización	F35	Política internacional	Inteligencia	Actividad principal	Sí
 f35-episodio	F35 · Conflicto entre Estados Unidos e Irán	Fuente	F35	Política internacional	Oriente Medio	Tema principal de la obra o fuente	Sí
 f35-guerra-iran-irak	Guerra entre Irán e Irak	Acontecimiento	F35	Política internacional	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
-f35-iaea	Organismo Internacional de Energía Atómica	Organización	F35	Política internacional	Ciencia y salud	Identidad y actividad principal comprobables en el grafo	Sí
 f35-iran-contra	Ventas de armas a Irán e Irán-Contra	Proceso histórico	F35	Política internacional	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
-f35-jcpoa	Plan de Acción Integral Conjunto (JCPOA)	Acuerdo	F35	Política internacional	Oriente Medio	Contexto documental específico	Sí
 f35-mosadeq	Mohammad Mosaddeq	Persona	F35	Política internacional	Oriente Medio	Identidad y actividad principal comprobables en el grafo	Sí
 f35-rehenes	Crisis de los rehenes en Irán	Acontecimiento	F35	Política internacional	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
-f35-salida2018	Salida de EE. UU. del JCPOA	Acontecimiento	F35	Política internacional	Oriente Medio	Contexto documental específico	Sí
 f35-shah	Mohammad Reza Pahlavi	Persona	F24, F35, F76	Política internacional	Oriente Medio	Identidad y actividad principal comprobables en el grafo	Sí
 f35-soleimani	Qasem Soleimani	Persona	F35	Política internacional	Oriente Medio	Identidad y actividad principal comprobables en el grafo	Sí
 f39-tito-vivas	Tito Vivas	Persona	F38, F39, F42, F45, F47, F53, F55	Historia	Cultura y medios	Identidad y actividad principal comprobables en el grafo	Sí
@@ -429,7 +424,7 @@ f61-ihra-definicion	Definición de trabajo IHRA del antisemitismo	Documento	F61	
 f61-influencia	Influencia política y grupos de presión	Tema	F61	Historia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f61-medios	Medios y libertad de expresión	Tema	F61	Historia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f61-melissa-barrera	Melissa Barrera	Persona	F61	Historia	Cultura y medios	Actividad principal	Sí
-f61-ministerio-aleman	Ministerio de Exteriores de Alemania	Institución	F61	Historia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
+f61-ministerio-aleman	Ministerio de Exteriores de Alemania	Institución	F61	Historia	Política internacional	Administración responsable de la política exterior alemana	Sí
 f61-pac-superpac	PAC y super PAC: regímenes diferentes	Tema	F61	Historia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f61-pew-diversidad	Pew: población y heterogeneidad política (2020)	Documento	F61	Historia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f61-poder-colectivo	Afirmaciones de control colectivo	Tema	F61	Historia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
@@ -466,7 +461,9 @@ f61v5-r225	FEC 10032723 · Democracy PAC → J Street Action Fund: 2,25 M USD	Op
 f61v5-r50	FEC 6178398 · Fund for Policy Reform → Democracy PAC: 50 M USD	Operación	F61	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f61v5-r52	FEC 5777711 · Geosor → Democracy PAC: 52 M USD	Operación	F61	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f61v5-sec2016	SEC · documento societario sobre Geosor (2016)	Documento	F61	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
+f62-abraham2020	Acuerdos de Abraham (2020)	Documento	F62, F73, F77	Oriente Medio	Política internacional	Acuerdos de normalización de las relaciones de Israel con varios Estados	Sí
 f62-ataques2023	Ataques del 7 de octubre de 2023	Acontecimiento	F62, F75	Oriente Medio	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
+f62-sudan	Normalización Israel–Sudán inconclusa	Tema	F62	Oriente Medio	Política internacional	Proceso bilateral inconcluso de normalización entre Sudán e Israel	Sí
 f66-luciano	Luciano de Samosata	Persona	F66	Historia	Cultura y medios	Actividad principal	Sí
 f66-plinio	Plinio el Joven	Persona	F66, F68	Historia	Cultura y medios	Actividad principal	Sí
 f67-claim70	Afirmación «70 % de aciertos» del carbono 14	Declaración	F67	Historia	Ciencia y salud	Disciplina científica o técnica	Sí
@@ -488,13 +485,15 @@ f72-entrevista-cohen-2021	Channel 12 · Entrevista a Yossi Cohen (10 junio 2021)
 f72-informe-oiea-2015	OIEA · Evaluación GOV/2015/68 (2 diciembre 2015)	Documento	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f72-iranintl-zarif-2025	Iran International · Declaraciones de Zarif (14 enero 2025)	Documento	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f72-medios-mossad-natanz-2021	The Times of Israel · Atribuciones anónimas sobre Natanz (2021)	Documento	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
-f72-mohammad-javad-zarif	Mohammad Javad Zarif	Persona	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
+f72-mohammad-javad-zarif	Mohammad Javad Zarif	Persona	F72	Inteligencia	Política internacional	Trayectoria como ministro iraní de Asuntos Exteriores	Sí
 f72-natanz-apagon-2021	Corte eléctrico en Natanz (11 abril 2021)	Acontecimiento	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
+f72-oiea	Organismo Internacional de Energía Atómica (OIEA)	Institución	F72, F73	Inteligencia	Política internacional	La misma agencia de verificación multilateral citada en F35 en el expediente de Irán	Sí
 f72-plataforma-zarif-sin-fecha	Plataforma con explosivos denunciada por Zarif (sin fecha ni lugar)	Alegación	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f72-sayanim	Sayanim	Red de apoyo descrita en fuentes orales	F72	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f72-siemens-step7	Siemens SIMATIC WinCC y STEP 7	Tecnología	F72	Inteligencia	Tecnología	Disciplina científica o técnica	Sí
 f72-stuxnet	Stuxnet	Tecnología	F72, F73	Inteligencia	Tecnología	Disciplina científica o técnica	Sí
 f73-abdessadak-bouchattaoui	Abdessadak El Bouchattaoui	Persona	F73	Inteligencia	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
+f73-acta-onu-9939	ONU · Acta S/PV.9939 (20 junio 2025)	Documento	F73	Inteligencia	Política internacional	Deliberación del Consejo de Seguridad con participación del OIEA en junio de 2025	Sí
 f73-afirmacion-barnea-shinbet	F73 · carrera de Barnea en Shin Bet (1:14:03)	Alegación de entrevista	F73	Oriente Medio	Inteligencia	Actividad principal	Sí
 f73-afirmacion-shinbet-culpa	F73 · culpa exclusiva del Shin Bet (1:07:58)	Alegación de entrevista	F73	Oriente Medio	Inteligencia	Actividad principal	Sí
 f73-aminatou-haidar	Aminatou Haidar	Persona	F73	Inteligencia	Tecnología	Disciplina científica o técnica	Sí
@@ -512,8 +511,10 @@ f73-idf-seis-factores	Seis factores sistémicos del fracaso militar del 7/10	Con
 f73-ismail-haniyeh	Ismail Haniyeh	Persona	F73	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f73-israel-katz	Israel Katz	Persona	F73	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f73-maati-monjib	Maati Monjib	Persona	F73	Inteligencia	Historia	Identidad o marco histórico	Sí
+f73-mohamed-vi	Mohamed VI de Marruecos	Persona	F16, F73, F76	Oriente Medio	Política internacional	Rey de Marruecos en la reanudación de relaciones con Israel, también identificado en F02	Sí
 f73-mohsen-fakhrizadeh	Mohsen Fakhrizadeh	Persona	F73, F77	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f73-omar-radi	Omar Radi	Persona	F73	Inteligencia	Cultura y medios	Actividad principal	Sí
+f73-onu-grossi-oct2026	ONU · Intervención de Grossi (27 octubre 2026)	Documento	F73	Inteligencia	Política internacional	Comparecencia del director del OIEA ante la ONU identificada mediante una transcripción automática	Sí
 f73-pegasus	Pegasus (software espía)	Tecnología	F73, F77	Oriente Medio	Tecnología	Disciplina científica o técnica	Sí
 f73-plan-jericho-walls	Jericho’s Walls · plan de invasión conocido por Israel	Documento de inteligencia	F73	Oriente Medio	Inteligencia	Actividad principal	Sí
 f73-reuters-katz-2024	Reuters · Declaración de Israel Katz sobre Haniyeh (23 diciembre 2024)	Documento	F73	Inteligencia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
@@ -556,7 +557,6 @@ f75-financial-times	Financial Times	Organización	F75	Política internacional	Fi
 f75-genesis	Genesis Mission	Tema	F75	Política internacional	Tecnología	Identidad y actividad principal comprobables en el grafo	Sí
 f75-graham	Benjamin Graham	Persona	F75	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f75-gran-reinicio	Gran Reinicio	Tema	F75	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
-f75-guadalupe	Cumbre de Guadalupe de 1979	Tema	F75	Política internacional	Finanzas y poder	Contexto documental específico	Sí
 f75-haaretz	Haaretz	Organización	F75	Política internacional	Oriente Medio	Identidad y actividad principal comprobables en el grafo	Sí
 f75-hayek	Friedrich Hayek	Persona	F24, F75, F86	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f75-hezbola	Hezbolá	Organización	F75, F77	Política internacional	Oriente Medio	Identidad y actividad principal comprobables en el grafo	Sí
@@ -580,18 +580,19 @@ f75-supremo	Tribunal Supremo	Organización	F75, F79, extra:dorado-contexto	Polí
 f75-tocqueville	Alexis de Tocqueville	Persona	F75, F86	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
 f75-triffin	Robert Triffin	Persona	F75	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f75-trillo	Federico Trillo	Persona	F75	Política internacional	España	Identidad y actividad principal comprobables en el grafo	Sí
-f75-ucrania	Invasión rusa de Ucrania de 2022	Tema	F75	Política internacional	Finanzas y poder	Contexto documental específico	Sí
 f75-vanguard	Vanguard	Organización	F75	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f75-wef	Foro Económico Mundial	Organización	F75, F86	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f75-wsj	The Wall Street Journal	Organización	F75	Política internacional	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 f75-yarvin	Curtis Yarvin	Persona	F75	Política internacional	Tecnología	Identidad y actividad principal comprobables en el grafo	Sí
 f75-zuboff	Shoshana Zuboff	Persona	F75	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
+f76-abdullah-bin-zayed	Abdullah bin Zayed Al Nahyan	Persona	F76	Oriente Medio	Política internacional	Responsable de Exteriores de Emiratos Árabes Unidos citado por su intervención de 2017	Sí
 f76-aladetres	Aladetres	Organización	F76	Política internacional	Cultura y medios	Actividad principal	Sí
 f76-alcaldia-nyc	Alcaldía de Nueva York	Institución	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
-f76-amir-muminin	Amir al-Muminin · comendador de los creyentes	Concepto	F76	Política internacional	Cultura y medios	Contexto documental específico	Sí
+f76-amir-muminin	Amir al-Muminin · comendador de los creyentes	Concepto	F76	Política internacional	Sociedad e instituciones	Función religiosa del monarca en el orden constitucional marroquí	Sí
 f76-amnesty	Amnistía Internacional	Organización	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-bradford	Bradford	Lugar	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
-f76-constitucion-marruecos-2011	Constitución de Marruecos (2011)	Documento	F76	Política internacional	Cultura y medios	Contexto documental específico	Sí
+f76-ceuta-2021	Crisis fronteriza de Ceuta (2021)	Acontecimiento	F76	España	Política internacional	El mismo episodio de presión fronteriza de 2021 entre Marruecos y España recogido en F03	Sí
+f76-constitucion-marruecos-2011	Constitución de Marruecos (2011)	Documento	F76	Política internacional	Sociedad e instituciones	Norma constitucional sobre las atribuciones del monarca en Marruecos	Sí
 f76-coptos	Cristianos coptos	Colectivo	F76	Oriente Medio	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-corriere	Corriere della Sera	Organización	F76	Política internacional	Cultura y medios	Actividad principal	Sí
 f76-egipto	Egipto	Estado	F76	Oriente Medio	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
@@ -610,12 +611,10 @@ f76-mamdani	Zohran Mamdani	Persona	F76	Política internacional	Sociedad e instit
 f76-morsi	Mohamed Morsi	Persona	F76	Oriente Medio	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-nigeria	Nigeria	Estado	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-nueva-york	Nueva York	Lugar	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
-f76-ocde	OCDE	Institución	F76	Política internacional	Finanzas y poder	Actividad principal	Sí
 f76-ons	Office for National Statistics	Institución	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-pakistan	Pakistán	Estado	F76	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-pew	Pew Research Center	Institución	F76, F88	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-qatar	Qatar	Estado	F76	Oriente Medio	Finanzas y poder	Actividad principal	Sí
-f76-reino-unido	Reino Unido	Estado	F76	Política internacional	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f76-suwayda	Suwayda	Lugar	F76	Oriente Medio	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-tedh	Tribunal Europeo de Derechos Humanos	Institución	F76, F85, extra:dorado-contexto	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f76-the-nomba	TheNomba	Organización	F76	Política internacional	Finanzas y poder	Actividad principal	Sí
@@ -630,7 +629,6 @@ f77-guerra-sagrada-mossad	La guerra sagrada del Mossad	Obra	F77	Política intern
 f77-luis-miguel-rocha	Luís Miguel Rocha	Persona	F77	Política internacional	Cultura y medios	Identidad y actividad principal comprobables en el grafo	Sí
 f77-madrid-xplora	Madrid Xplora	Proyecto	F77	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
 f77-menachem-begin	Menachem Begin	Persona	F77	Historia	Oriente Medio	Identidad y actividad principal comprobables en el grafo	Sí
-f77-mou-israel-marruecos-2021	Memorando de defensa Israel–Marruecos (24 noviembre 2021)	Documento	F77	Política internacional	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f77-munich-1972	Atentado contra la delegación israelí en Múnich (1972)	Acontecimiento	F77	Historia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 f77-ndrangheta	Ndrangheta	Organización criminal	F77	Política internacional	Sociedad e instituciones	Identidad y actividad principal comprobables en el grafo	Sí
 f77-operacion-ira-dios	Operación Ira de Dios	Operación	F77	Historia	Inteligencia	Contexto documental específico	Sí
@@ -674,7 +672,6 @@ f79-bsw	BSW	Organización	F79	Política internacional	España	Asunto público es
 f79-carlos-cuerpo	Carlos Cuerpo	Persona	F79	España	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f79-chapu-apaolaza	Chapu Apaolaza	Persona	F79	España	Cultura y medios	Actividad principal	Sí
 f79-david-broncano	David Broncano	Persona	F79	España	Cultura y medios	Actividad principal	Sí
-f79-dolores-delgado	Dolores Delgado	Persona	F79	España	Cultura y medios	Actividad principal	Sí
 f79-francina-armengol	Francina Armengol	Persona	F79	España	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
 f79-pes	Partido de los Socialistas Europeos	Organización	F79	Política internacional	España	Asunto público español	Sí
 f79-robert-fico	Robert Fico	Persona	F79	Política internacional	Sociedad e instituciones	Actividad social, electoral, jurídica o de prestación pública	Sí
@@ -816,7 +813,6 @@ libro-la-ola-que-viene-pascual-restrepo	Pascual Restrepo	Persona	F88	Política i
 libro-la-ola-que-viene-paul-berg	Paul Berg	Persona	F88	Política internacional	Ciencia y salud	Identidad y actividad principal comprobables en el grafo	Sí
 libro-la-ola-que-viene-plan-ia-china	Plan chino de desarrollo de la IA de nueva generación	Documento	F88	Política internacional	Tecnología	Actividad principal	Sí
 libro-la-ola-que-viene-proteus	Proteus	Robot	F88	Política internacional	Tecnología	Actividad principal	Sí
-libro-la-ola-que-viene-protocolo-montreal	Protocolo de Montreal	Tratado	F88	Política internacional	Ciencia y salud	Disciplina científica o técnica	Sí
 libro-la-ola-que-viene-reglamento-inteligencia-artificial	Reglamento europeo de inteligencia artificial	Norma	F88	Inteligencia	Tecnología	Identidad y actividad principal comprobables en el grafo	Sí
 libro-la-ola-que-viene-ring	Ring	Empresa	F88	Política internacional	Tecnología	Disciplina científica o técnica	Sí
 libro-la-ola-que-viene-rosalind-franklin	Rosalind Franklin	Persona	F88	Política internacional	Ciencia y salud	Identidad y actividad principal comprobables en el grafo	Sí
@@ -874,7 +870,6 @@ libro-libertad-igualdad-medicare	Medicare	Institución	F86	Política internacion
 libro-libertad-igualdad-msci-kld-400	MSCI KLD 400 Social Index	Documento	F86	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 libro-libertad-igualdad-murray-rothbard	Murray Rothbard	Persona	F86	Política internacional	Finanzas y poder	Actividad principal	Sí
 libro-libertad-igualdad-naranja-mecanica	La naranja mecánica	Documento	F86	Política internacional	Cultura y medios	Actividad principal	Sí
-libro-libertad-igualdad-ocde	Organización para la Cooperación y el Desarrollo Económicos	Institución	F86	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
 libro-libertad-igualdad-oficina-estadisticas-laborales-eeuu	Oficina de Estadísticas Laborales de Estados Unidos	Institución	F86	Política internacional	Finanzas y poder	Actividad principal	Sí
 libro-libertad-igualdad-oms	Organización Mundial de la Salud	Institución	F86	Política internacional	Ciencia y salud	Disciplina científica o técnica	Sí
 libro-libertad-igualdad-plan-recuperacion-ue-2008	Plan Europeo de Recuperación Económica de 2008	Documento	F86	Política internacional	Finanzas y poder	Tema principal de la obra o fuente	Sí
@@ -1051,8 +1046,9 @@ rv145-alegaciones-vigilancia	Alegaciones sobre vigilancia y grabaciones en estab
 rv145-almeida	Cristina Almeida	Persona	F03	Política internacional	España	Asunto público español	Sí
 rv145-amedo	José Amedo	Persona	F03	Política internacional	España	Asunto público español	Sí
 rv145-amnistia-2024	Ley Orgánica 1/2024 de amnistía	Documento	F03, F81	Política internacional	España	Asunto público español	Sí
+rv145-ana-palacio	Ana Palacio	Persona	F03	España	Política internacional	Ministra de Exteriores española en la negociación bilateral sobre Perejil	Sí
 rv145-anguita	Julio Anguita	Persona	F03, F78, F79	Política internacional	España	Asunto público español	Sí
-rv145-asensio	Juan Asensio Rodríguez	Persona	F03	Política internacional	Cultura y medios	Actividad principal	Sí
+rv145-asensio	Juan Asensio Rodríguez	Persona	F03	Política internacional	España	Empresario en las actuaciones judiciales españolas del expediente Poulin	Sí
 rv145-ataque-abad-1989	Ataque contra Joaquín Abad (1989)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-ataque-abad-1992	Ataque contra Joaquín Abad (1992)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-audiencia-almeria	Audiencia Provincial de Almería	Institución	F03	Política internacional	España	Asunto público español	Sí
@@ -1063,7 +1059,6 @@ rv145-boda-2004	Boda de Felipe y Letizia (2004)	Acontecimiento	F03	Política int
 rv145-botsuana-2012	Viaje de Juan Carlos I a Botsuana (2012)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-caso-marey	Caso Marey	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-caso-poulin	Caso Christian Poulin	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
-rv145-ceuta-2021	Crisis migratoria de Ceuta (2021)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-cnn-plus	CNN+	Organización	F03	Política internacional	Tecnología	Disciplina científica o técnica	Sí
 rv145-conde-pumpido	Cándido Conde-Pumpido	Persona	F03, F78, F79	Política internacional	España	Asunto público español	Sí
 rv145-cronica	La Crónica del Sur	Organización	F03	Política internacional	España	Asunto público español	Sí
@@ -1087,16 +1082,16 @@ rv145-ley-52-2007	Ley 52/2007 de Memoria Histórica	Documento	F03	Política inte
 rv145-lo-2-2002	Ley Orgánica 2/2002 de control judicial previo del CNI	Documento	F03	Política internacional	Inteligencia	Actividad principal	Sí
 rv145-lo-4-1981	Ley Orgánica 4/1981 de los estados de alarma, excepción y sitio	Documento	F03	Política internacional	España	Asunto público español	Sí
 rv145-lopez-garrido	Diego López Garrido	Persona	F03	Política internacional	España	Asunto público español	Sí
+rv145-marruecos	Marruecos	Estado	F03, F09, F16, F17, F18, F22, F73, F74, F76, F77, F79, F80, F81, F82	España	Política internacional	Estado parte en los expedientes bilaterales de Perejil y Ceuta	Sí
 rv145-matilde	Matilde Fernández	Persona	F03	Política internacional	España	Asunto público español	Sí
 rv145-michel-dominguez	Michel Domínguez	Persona	F03	Política internacional	España	Asunto público español	Sí
 rv145-mocion-2023	Moción de censura de 2023	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-muerte-asensio	Asesinato de Juan Asensio (2004)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-nueva-izquierda	Nueva Izquierda	Organización	F03	Política internacional	España	Asunto público español	Sí
 rv145-pablo-i	Pablo I de Grecia	Persona	F03	Política internacional	Historia	Identidad o marco histórico	Sí
-rv145-perejil-2002	Crisis del islote de Perejil (2002)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-podcast-111	Vaquero Podcast #111	Publicación	F03	Política internacional	España	Asunto público español	Sí
 rv145-podcast-67	Vaquero Podcast #67	Publicación	F03	Política internacional	España	Asunto público español	Sí
-rv145-poulin	Christian Poulin	Persona	F03	Política internacional	Tema por revisar	Identidad o grafía por verificar	Sí
+rv145-poulin	Christian Poulin	Persona	F03	Política internacional	España	Víctima del caso investigado en Níjar, Almería	Sí
 rv145-proclamacion-2014	Proclamación de Felipe VI (2014)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
 rv145-rosa-diez	Rosa Díez	Persona	F03	Política internacional	España	Asunto público español	Sí
 rv145-sentencia-amedo-1991	Sentencia Amedo y Domínguez (1991)	Acontecimiento	F03	Política internacional	España	Asunto público español	Sí
@@ -1242,7 +1237,7 @@ twp253-rtve-1981	Entrevista sindical de Villarejo en Esta noche	Archivo audiovis
 twp253-secretos-1968	Ley 9/1968 sobre secretos oficiales	Norma	F06	Inteligencia	España	Asunto público español	Sí
 twp253-spp	Sindicato Profesional de Policía (SPP)	Organización	F06	Política internacional	España	Asunto público español	Sí
 twp312-abc	Diario ABC	Organización	F07, F79	Historia	Cultura y medios	Actividad principal	Sí
-twp312-absolucion-2024	Sentencia del Supremo sobre Ausbanc y Manos Limpias (2024)	Acontecimiento	F07	Historia	Inteligencia	Contexto documental específico	Sí
+twp312-absolucion-2024	Sentencia del Supremo sobre Ausbanc y Manos Limpias (2024)	Acontecimiento	F07	Historia	España	Resolución del Tribunal Supremo español sobre Ausbanc y Manos Limpias	Sí
 twp312-ausbanc	Ausbanc	Organización	F07	Historia	Finanzas y poder	Identidad y actividad principal comprobables en el grafo	Sí
 twp312-episode	The Wild Project #312 · entrevista a Javi Chicote	Publicación	F07	Historia	Inteligencia	Contexto documental específico	Sí
 twp312-francisco-correa	Francisco Correa Sánchez	Persona	F07	Política internacional	España	Asunto público español	Sí
@@ -1256,7 +1251,7 @@ twp312-koldo-garcia	Koldo García	Persona	F07, F80, F81	Política internacional	
 twp312-luis-roldan	Luis Roldán Ibáñez	Persona	F07	Política internacional	España	Asunto público español	Sí
 twp312-manos-limpias	Sindicato Manos Limpias	Organización	F07	Historia	España	Asunto público español	Sí
 twp312-miguel-bernad	Miguel Bernad Remón	Persona	F07	Finanzas y poder	España	Asunto público español	Sí
-twp312-mocion-2018	Moción de censura de junio de 2018	Acontecimiento	F07	Historia	Inteligencia	Contexto documental específico	Sí
+twp312-mocion-2018	Moción de censura de junio de 2018	Acontecimiento	F07	Historia	España	Cambio de Gobierno mediante votación del Congreso de los Diputados	Sí
 twp312-ucm	Universidad Complutense de Madrid	Organización	F07	Historia	España	Asunto público español	Sí
 twp312-victor-aldama	Víctor de Aldama	Persona	F07	Política internacional	España	Asunto público español	Sí
 usaid-abt	Abt Global	Organización	extra:usaid-programas	Política internacional	Finanzas y poder	Actividad principal	Sí
@@ -1312,9 +1307,8 @@ vf150-ilich-ramirez-sanchez	Ilich Ramírez Sánchez (Carlos el Chacal)	Persona	F
 vf150-isser-beeri	Isser Be’eri	Persona	F69	Inteligencia	Historia	Identidad o marco histórico	Sí
 vf150-jose-maria-irujo	José María Irujo	Persona	F69	España	Cultura y medios	Actividad principal	Sí
 vf150-juan-carlos-gumucio	Juan Carlos Gumucio	Persona	F69	España	Cultura y medios	Actividad principal	Sí
-vf150-juan-serrat	Juan Serrat (grafía por comprobar)	Persona	F69	España	Tema por revisar	Identidad o grafía por verificar	Sí
+vf150-juan-serrat	Juan Ramón Serrat Cuenca-Romero	Persona	F69	España	Política internacional	Representación consular de España en Jerusalén	Sí
 vf150-juicio-secreto-mossad	Alegación de tribunal clandestino de asesinatos	Declaración	F69	Política internacional	Inteligencia	Contexto documental específico	Sí
-vf150-manuel-llamas	Manuel Llamas (nombre sin cotejar)	Persona	F69	España	Tema por revisar	Identidad o grafía por verificar	Sí
 vf150-meir-tobianski	Meir Tobianski	Persona	F69, F77	Historia	Oriente Medio	Conflicto o historia política de Oriente Medio	Sí
 vf150-meshaal1997	Intento de asesinato de Meshaal (25 septiembre 1997)	Acontecimiento	F69	Política internacional	Inteligencia	Actividad principal	Sí
 vf150-narnia2025	Operación «Narnia» contra científicos (junio 2025)	Acontecimiento	F69	Oriente Medio	Inteligencia	Contexto documental específico	Sí
@@ -1325,7 +1319,7 @@ vf150-operacion-lillehammer1973	Caso Lillehammer (21 julio 1973)	Acontecimiento	
 vf150-pau-botella	Pau Botella	Persona	F69	España	Cultura y medios	Actividad principal	Sí
 vf150-policia-guardia-civil	Guardia Civil	Organización	F01, F02, F69, extra:dorado-contexto	Inteligencia	España	Identidad y actividad principal comprobables en el grafo	Sí
 vf150-reuven-shiloah	Reuven Shiloah	Persona	F69, F77	Inteligencia	Historia	Identidad o marco histórico	Sí
-vf150-robert-zasler	Robert Zasler (grafía por comprobar)	Persona	F69	Política internacional	Tema por revisar	Identidad o grafía por verificar	Sí
+vf150-robert-zasler	Robert Zasler (identidad sin confirmar)	Persona	F69	Política internacional	Oriente Medio	Acreditaciones de prensa en Israel durante el Gobierno de Shamir. Identidad sin confirmar	Sí
 vf150-roberto-vaquero	Roberto Vaquero	Persona	F03, F08, F09, F60, F69, F79	España	Cultura y medios	Actividad principal	Sí
 vf150-sayanim-generalizacion	Alegación sobre sayanim y comunidades judías	Declaración	F69	Política internacional	Inteligencia	Contexto documental específico	Sí
 vf150-vuelo-747	Vuelo récord de El Al Boeing 747 (1991)	Acontecimiento	F69	Política internacional	Inteligencia	Contexto documental específico	Sí
@@ -1334,12 +1328,12 @@ ce26-constitucion-1978	Constitución Española de 1978	Marco jurídico	F02, F03,
 ce26-espana-gobierno	Gobierno de España	Organización	F02, F03, F79, F81	España	España	Asunto público español	No
 ce26-fuerzas-armadas	Fuerzas Armadas de España	Organización	F02	España	España	Asunto público español	No
 ce26-hassan-ii	Hasán II	Persona	F02, F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
-ce26-interconexion-electrica	Interconexión eléctrica España-Marruecos	Organización	F02	España	España	Asunto público español	No
 ce26-memoria-democratica	Ley 20/2022 de Memoria Democrática	Marco jurídico	F02, F03	España	España	Asunto público español	No
 ce26-mohammed-vi	Mohamed VI	Persona	F02, F77	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 ce26-moulay-hassan	Moulay Hassan	Persona	F02	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 ce26-parlamento-europeo	Parlamento Europeo	Organización	F02, F03, F76	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 ce26-pegasus	Espionaje Pegasus al Gobierno de España (2021–2022)	Trama	F02	Inteligencia	Inteligencia	Actividad principal	No
+ce26-resolucion-pe-2026	Resolución del Parlamento Europeo sobre Ceuta (17/09/2026)	Acontecimiento	F02	Política internacional	Política internacional	Posición del Parlamento Europeo ante la crisis en la frontera exterior de la UE	No
 cv26-antonio-hernando	Antonio Hernando	Persona	F01	España	España	Contexto documental específico	No
 cv26-ariza	Julio Ariza	Persona	F01, F78	España	España	Contexto documental específico	No
 cv26-barcenas	Luis Bárcenas	Persona	F01	España	España	Contexto documental específico	No
@@ -1507,7 +1501,6 @@ f15-white-house	Casa Blanca de Estados Unidos	Institución	F15	Política interna
 f16-ceuta	Ceuta	Lugar	F16, F79, F80, F81, F82	España	España	Asunto público español	No
 f17-episodio	Podcast · Fuente 17 · El orden mundial ha cambiado · José Manuel	Fuente	F17	Política internacional	Política internacional	Fuente o documento de alcance geopolítico	No
 f17-espana	España	País	F17, F76	España	España	Asunto público español	No
-f17-margallo	José Manuel García-Margallo	Persona	F17, F77	España	España	Identidad y actividad principal comprobables en el grafo	No
 f18-bitcoin	Bitcoin	Concepto	F18	Finanzas y poder	Finanzas y poder	Actividad principal	No
 f18-china	China	País	F15, F16, F17, F18, F19, F20, F21, F23, F24, F25, F30, F31, F32, F86	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f18-gates	Bill Gates	Persona	F18, F20, F86	Tecnología	Tecnología	Identidad y actividad principal comprobables en el grafo	No
@@ -1516,6 +1509,7 @@ f18-israel	Israel	País	F16, F18, F22, F24, F54, F73, F76, F77, F82, F86	Oriente
 f18-xi	Xi Jinping	Persona	F18, F24, F32, F75, F77, F86	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f18-zelenski	Volodímir Zelenski	Persona	F16, F18, F21	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f19-episodio	Podcast · Fuente 19 · Mesa de análisis · China y nuevo orden mun	Fuente	F19	Política internacional	Política internacional	Fuente o documento de alcance geopolítico	No
+f19-omc	Organización Mundial del Comercio	Organización	F19, F86	Política internacional	Política internacional	Marco multilateral de negociación de las reglas comerciales entre Estados	No
 f20-ellison	Larry Ellison	Persona	F20, F21	Tecnología	Tecnología	Contexto documental específico	No
 f20-eudi-wallet	Cartera Europea de Identidad Digital	Tecnología	F20	Tecnología	Tecnología	Disciplina científica o técnica	No
 f20-google	Google	Organización	F20	Tecnología	Tecnología	Contexto documental específico	No
@@ -1565,7 +1559,9 @@ f24-cbdc	Monedas digitales de banco central (CBDC)	Tecnología financiera	F24	Fi
 f24-petroleo	Petróleo	Recurso	F24	Finanzas y poder	Finanzas y poder	Contexto documental específico	No
 f25-bilderberg	Bilderberg Meetings	Organización	F25, F27	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f25-bis	Banco de Pagos Internacionales	Institución	F25, F86	Finanzas y poder	Finanzas y poder	Actividad principal	No
+f25-cfr	Council on Foreign Relations (CFR)	Organización	F25	Política internacional	Política internacional	Foro de análisis de política exterior estadounidense, también recogido en F75	No
 f25-fed	Reserva Federal	Institución	F25, F75	Finanzas y poder	Finanzas y poder	Actividad principal	No
+f25-trilateral	Comisión Trilateral (Trilateral Commission)	Organización	F25	Política internacional	Política internacional	Foro de diálogo entre Norteamérica, Europa y Asia presente también en F75	No
 f28-episodio	Podcast · Fuente 28 · Trump y poder político	Fuente	F28	Política internacional	Política internacional	Fuente o documento de alcance geopolítico	No
 f28-nss-2025	National Security Strategy de Estados Unidos de 2025	Documento	F28	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f29-foreign-office	Foreign and Commonwealth Office (FCO)	Institución	F29	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
@@ -1619,6 +1615,9 @@ f34-praedicate	Praedicate Evangelium (2022)	Norma	F34, F70	Iglesia y Vaticano	Ig
 f34-santa-sede	Santa Sede	Institución	F34, F70, F74, F76	Iglesia y Vaticano	Iglesia y Vaticano	Identidad y actividad principal comprobables en el grafo	No
 f34-sarah	Robert Sarah	Persona	F34	Iglesia y Vaticano	Iglesia y Vaticano	Actividad eclesiástica	No
 f34-yeo	George Yeo	Persona	F34	Iglesia y Vaticano	Iglesia y Vaticano	Contexto documental específico	No
+f35-iaea	Organismo Internacional de Energía Atómica	Organización	F35	Política internacional	Política internacional	Mandato internacional del OIEA en la verificación de compromisos asumidos por Estados	No
+f35-jcpoa	Plan de Acción Integral Conjunto (JCPOA)	Acuerdo	F35	Política internacional	Política internacional	Acuerdo multilateral de 2015 entre Irán y las potencias negociadoras	No
+f35-salida2018	Salida de EE. UU. del JCPOA	Acontecimiento	F35	Política internacional	Política internacional	Decisión de política exterior de Estados Unidos sobre su participación en el acuerdo de 2015	No
 f37-aten	Atón	Concepto	F37, F40, F84	Historia	Historia	Identidad o marco histórico	No
 f37-clima	Cambio climático contemporáneo	Tema	F37	Historia	Historia	Identidad o marco histórico	No
 f37-dai	Instituto Arqueológico Alemán	Organización	F37	Historia	Historia	Identidad o marco histórico	No
@@ -2262,7 +2261,6 @@ f60-tesis-exodo1948	Tesis de órdenes árabes de huida en 1948	Tema	F60	Oriente 
 f62-1948-15mayo	Entrada de ejércitos árabes (15 mayo 1948)	Acontecimiento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-1967-inicio	Primeros disparos de junio de 1967	Acontecimiento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-43177	Resolución ONU 43/177 (1988)	Documento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
-f62-abraham2020	Acuerdos de Abraham (2020)	Documento	F62, F73, F77	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-cifras-gaza	Cifras de Gaza sujetas a fecha de corte	Tema	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-cij	CIJ: medidas provisionales sobre Gaza	Documento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-coi2025	Comisión de Investigación ONU: genocidio (2025)	Documento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
@@ -2279,7 +2277,6 @@ f62-limites-defensa	Legítima defensa y derecho humanitario	Tema	F62	Oriente Med
 f62-observador	Resolución 67/19 sobre Palestina	Documento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-olp	Organización para la Liberación de Palestina	Institución	F60, F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-reconocimientos1989	Reconocimientos de Palestina en 1989	Documento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
-f62-sudan	Normalización Israel–Sudán inconclusa	Tema	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f62-unoct2023	ONU: rehenes del 7 octubre 2023	Documento	F62	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f63-antisemitismo-economico	Estereotipos antijudíos sobre riqueza y finanzas	Tema	F63	Historia	Historia	Identidad o marco histórico	No
 f63-babilonia-586	Destrucción de Jerusalén por Babilonia (586 a. C.)	Acontecimiento	F63	Historia	Historia	Identidad o marco histórico	No
@@ -2740,9 +2737,7 @@ f72-episodio	Podcast · Fuente 72 · Experto en espionaje: el Mossad y sus opera
 f72-lepoint-cohen-2026	Le Point · Admisión de Yossi Cohen sobre Natanz (10 junio 2026)	Documento	F72	Inteligencia	Inteligencia	Actividad principal	No
 f72-natanz	Instalación nuclear de Natanz	Instalación	F72, F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f72-natanz-incendio-2020	Incendio y explosión en Natanz (2 julio 2020)	Acontecimiento	F72	Inteligencia	Inteligencia	Contexto documental específico	No
-f72-oiea	Organismo Internacional de Energía Atómica (OIEA)	Institución	F72, F73	Inteligencia	Inteligencia	Contexto documental específico	No
 f72-oiea-gov2021-28	OIEA · Informe GOV/2021/28 (31 mayo 2021)	Documento	F72	Inteligencia	Inteligencia	Contexto documental específico	No
-f73-acta-onu-9939	ONU · Acta S/PV.9939 (20 junio 2025)	Documento	F73	Inteligencia	Inteligencia	Contexto documental específico	No
 f73-advertencia-egipto-2023	Egipto · presunta advertencia anterior al 7/10	Aviso de inteligencia alegado	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f73-advertencia-emiratos-2026	Emiratos · aviso a Netanyahu denunciado en 2026	Aviso de inteligencia alegado	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f73-afirmacion-dos-avisos	F73 · atribución de avisos de Egipto y Emiratos (1:13:12)	Alegación de entrevista	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
@@ -2794,11 +2789,9 @@ f73-luis-planas	Luis Planas	Persona	F73	Inteligencia	Inteligencia	Contexto docum
 f73-matanyahu-englman	Matanyahu Englman	Persona	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f73-mccaul-2023	Michael McCaul · afirmación sobre aviso egipcio (2023)	Declaración pública	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f73-midnight-hammer	Operación Midnight Hammer (22 junio 2025)	Acontecimiento	F73	Inteligencia	Inteligencia	Contexto documental específico	No
-f73-mohamed-vi	Mohamed VI de Marruecos	Persona	F16, F73, F76	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f73-nso-group	NSO Group	Empresa	F73, F77	Inteligencia	Inteligencia	Actividad principal	No
 f73-oiea-gov2025-50	OIEA · Informe GOV/2025/50 (septiembre 2025)	Documento	F73	Inteligencia	Inteligencia	Contexto documental específico	No
 f73-onu-comision-2024	Comisión Internacional Independiente de Investigación de la ONU	Institución investigadora	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
-f73-onu-grossi-oct2026	ONU · Intervención de Grossi (27 octubre 2026)	Documento	F73	Inteligencia	Inteligencia	Contexto documental específico	No
 f73-onu-informe-ahrc56-26	ONU · informe A/HRC/56/26 (14/06/2024)	Informe de investigación	F73	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f73-pega-parlamento-2023	Parlamento Europeo · recomendaciones PEGA (15 junio 2023)	Documento institucional	F73	Inteligencia	Inteligencia	Actividad principal	No
 f73-pentagono-comunicado-22jun	Pentágono · Comparecencia sobre Midnight Hammer (22 junio 2025)	Documento	F73	Inteligencia	Inteligencia	Contexto documental específico	No
@@ -2821,6 +2814,7 @@ f75-carter	Jimmy Carter	Persona	F19, F75	Política internacional	Política inter
 f75-cfr	Council on Foreign Relations	Organización	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f75-ciudadanos	Ciudadanos	Organización	F75, F78	España	España	Identidad y actividad principal comprobables en el grafo	No
 f75-giscard	Valéry Giscard d’Estaing	Persona	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
+f75-guadalupe	Cumbre de Guadalupe de 1979	Tema	F75	Política internacional	Política internacional	Cumbre de jefes de Estado y de Gobierno en Guadalupe en 1979	No
 f75-hegseth	Pete Hegseth	Persona	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f75-huntington	Samuel Huntington	Persona	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f75-nuland	Victoria Nuland	Persona	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
@@ -2829,9 +2823,9 @@ f75-starmer	Keir Starmer	Persona	F16, F21, F75	Política internacional	Política
 f75-sunak	Rishi Sunak	Persona	F16, F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f75-trilateral	Comisión Trilateral	Organización	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f75-truss	Liz Truss	Persona	F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
+f75-ucrania	Invasión rusa de Ucrania de 2022	Tema	F75	Política internacional	Política internacional	Invasión rusa de Ucrania en 2022, mismo acontecimiento internacional que en F30	No
 f75-wesley-clark	Wesley Clark	Persona	F14, F75	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f76-abdul-mecid-i	Abdülmecid I	Persona	F76	Historia	Historia	Identidad o marco histórico	No
-f76-abdullah-bin-zayed	Abdullah bin Zayed Al Nahyan	Persona	F76	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f76-abu-bakr	Abu Bakr	Persona	F76	Historia	Historia	Identidad o marco histórico	No
 f76-adli-mansur	Adli Mansur	Persona	F76	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f76-al-andalus	Al-Ándalus	Institución histórica	F76	Historia	Historia	Identidad o marco histórico	No
@@ -2857,7 +2851,6 @@ f76-boabdil	Boabdil	Persona	F76	Historia	Historia	Identidad o marco histórico	N
 f76-caida-1453	Conquista otomana de Constantinopla (1453)	Acontecimiento	F76	Historia	Historia	Identidad o marco histórico	No
 f76-cataluna	Cataluña	Lugar	F76	España	España	Contexto documental específico	No
 f76-cervantes	Miguel de Cervantes	Persona	F76	Historia	Historia	Identidad o marco histórico	No
-f76-ceuta-2021	Crisis fronteriza de Ceuta (2021)	Acontecimiento	F76	España	España	Asunto público español	No
 f76-cid	Rodrigo Díaz de Vivar (El Cid)	Persona	F76	Historia	Historia	Identidad o marco histórico	No
 f76-codigo-civil-22	Código Civil español · artículo 22	Documento	F76	España	España	Contexto documental específico	No
 f76-comunicado-ceuta-2021	Comunicado episcopal sobre Ceuta y Melilla (2021)	Acontecimiento	F76	Iglesia y Vaticano	Iglesia y Vaticano	Contexto documental específico	No
@@ -2913,6 +2906,7 @@ f76-moriscos	Moriscos	Colectivo	F76	Historia	Historia	Identidad o marco históri
 f76-mubarak	Hosni Mubarak	Persona	F76, F84	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f76-musa	Musa ibn Nusayr	Persona	F76	Historia	Historia	Identidad o marco histórico	No
 f76-navas-1212	Batalla de las Navas de Tolosa (1212)	Acontecimiento	F76	Historia	Historia	Identidad o marco histórico	No
+f76-ocde	OCDE	Institución	F76	Política internacional	Política internacional	Organismo de cooperación entre gobiernos que compara políticas de integración	No
 f76-onu	Naciones Unidas	Institución	F76, F84	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 f76-patriarcado	Patriarcado ortodoxo de Constantinopla	Institución	F76	Iglesia y Vaticano	Iglesia y Vaticano	Contexto documental específico	No
 f76-patriarcado-armenio	Patriarcado armenio de Jerusalén	Institución	F76	Iglesia y Vaticano	Iglesia y Vaticano	Contexto documental específico	No
@@ -2922,6 +2916,7 @@ f76-pedro-ii-aragon	Pedro II de Aragón	Persona	F76	Historia	Historia	Identidad 
 f76-primavera-arabe	Primavera Árabe	Acontecimiento	F76	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f76-recaredo	Recaredo I	Persona	F76	Historia	Historia	Identidad o marco histórico	No
 f76-reina-sofia	Museo Nacional Centro de Arte Reina Sofía	Institución	F76	España	España	Contexto documental específico	No
+f76-reino-unido	Reino Unido	Estado	F76	Política internacional	Política internacional	Papel británico como potencia mandataria por decisión de la Sociedad de Naciones	No
 f76-reino-visigodo	Reino visigodo	Institución histórica	F76	Historia	Historia	Identidad o marco histórico	No
 f76-revolucion-egipto-2011	Revolución egipcia (2011)	Acontecimiento	F76	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 f76-revolucion-iran-1979	Revolución iraní (1979)	Acontecimiento	F76	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
@@ -2972,6 +2967,7 @@ f77-irgun	Irgun (Etzel)	Organización	F77	Historia	Historia	Identidad o marco hi
 f77-jensen-huang	Jensen Huang	Persona	F77	Tecnología	Tecnología	Contexto documental específico	No
 f77-josu-jon-imaz	Josu Jon Imaz	Persona	F77	Finanzas y poder	Finanzas y poder	Contexto documental específico	No
 f77-lehi	Lehi	Organización	F77	Historia	Historia	Identidad o marco histórico	No
+f77-mou-israel-marruecos-2021	Memorando de defensa Israel–Marruecos (24 noviembre 2021)	Documento	F77	Política internacional	Política internacional	Memorando bilateral de cooperación entre Israel y Marruecos en 2021	No
 f77-mss	Ministerio de Seguridad del Estado de China (MSS)	Organización	F77	Inteligencia	Inteligencia	Actividad principal	No
 f77-nvidia-investigacion-2026	NVIDIA: anuncio de investigación independiente (8 noviembre 2026)	Documento	F77	Tecnología	Tecnología	Contexto documental específico	No
 f77-pituffik	Base espacial de Pituffik	Instalación	F77	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
@@ -3026,6 +3022,7 @@ f79-borja-semper	Borja Sémper	Persona	F79	España	España	Contexto documental e
 f79-cafes-puerto-rico	Cafés Puerto Rico	Organización	F79	España	España	Asunto público español	No
 f79-compromis	Compromís	Organización	F79	España	España	Asunto público español	No
 f79-david-sanchez	David Sánchez Pérez-Castejón	Persona	F79	España	España	Contexto documental específico	No
+f79-dolores-delgado	Dolores Delgado	Persona	F79	España	España	Fiscal y exministra española en el testimonio de F79	No
 f79-eh-bildu	EH Bildu	Organización	F79, F81	España	España	Identidad y actividad principal comprobables en el grafo	No
 f79-episodio	Vaquero Podcast #167 · Chapu Apaolaza (F79)	Fuente	F79	España	España	Tema principal de la obra o fuente	No
 f79-erc	Esquerra Republicana de Catalunya	Organización	F79	España	España	Asunto público español	No
@@ -3081,10 +3078,12 @@ libro-la-ola-que-viene-audrey-kurth-cronin	Audrey Kurth Cronin	Persona	F88	Polí
 libro-la-ola-que-viene-bis	Bureau of Industry and Security	Institución	F88	Política internacional	Política internacional	Cooperación, seguridad internacional o marco multilateral	No
 libro-la-ola-que-viene-george-kennan	George F. Kennan	Persona	F88	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 libro-la-ola-que-viene-informe-acheson-lilienthal	Informe Acheson-Lilienthal	Documento	F88	Política internacional	Política internacional	Cooperación, seguridad internacional o marco multilateral	No
+libro-la-ola-que-viene-protocolo-montreal	Protocolo de Montreal	Tratado	F88	Política internacional	Política internacional	Compromiso internacional para proteger la capa de ozono estudiado como ejemplo de coordinación	No
 libro-la-ola-que-viene-sinkiang	Sinkiang	Lugar	F88	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 libro-la-ola-que-viene-tnp	Tratado sobre la No Proliferación de las Armas Nucleares	Tratado	F88	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 libro-libertad-igualdad-acuerdo-paris	Acuerdo de París	Documento	F86, F88	Política internacional	Política internacional	Cooperación, seguridad internacional o marco multilateral	No
 libro-libertad-igualdad-gerhard-schroeder	Gerhard Schröder	Persona	F86	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
+libro-libertad-igualdad-ocde	Organización para la Cooperación y el Desarrollo Económicos	Institución	F86	Política internacional	Política internacional	La misma organización intergubernamental de F76 aparece aquí por sus comparaciones económicas	No
 libro-libertad-igualdad-plan-juncker	Plan de Inversiones para Europa	Documento	F86	Finanzas y poder	Finanzas y poder	Actividad principal	No
 libro-libertad-igualdad-pnud	Programa de las Naciones Unidas para el Desarrollo	Institución	F86	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 libro-libertad-igualdad-sipri	Instituto Internacional de Estocolmo para la Investigación de la Paz	Institución	F86	Política internacional	Política internacional	Cooperación, seguridad internacional o marco multilateral	No
@@ -3118,8 +3117,8 @@ on-x-twitter	X / Twitter	Organización	archive:onenote	Tecnología	Tecnología	D
 rd26-democracia21	Democracia21	Partido político	extra:redes-politicas-verificadas	España	España	Asunto público español	No
 rd26-ecfr	European Council on Foreign Relations (ECFR)	Organización	extra:redes-politicas-verificadas	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 rv145-alfonso-xiii	Alfonso XIII	Persona	F03	España	España	Asunto público español	No
-rv145-ana-palacio	Ana Palacio	Persona	F03	España	España	Asunto público español	No
 rv145-benaissa	Mohamed Benaissa	Persona	F03	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
+rv145-ceuta-2021	Crisis migratoria de Ceuta (2021)	Acontecimiento	F03	Política internacional	Política internacional	Dimensión hispano-marroquí de la crisis de 2021 examinada por el Parlamento Europeo	No
 rv145-congreso	Congreso de los Diputados	Institución	F03, F78, F85	España	España	Asunto público español	No
 rv145-congreso-psoe-2000	XXXV Congreso Federal del PSOE (2000)	Acontecimiento	F03	España	España	Asunto público español	No
 rv145-felipe-vi	Felipe VI de España	Persona	F03, F78	España	España	Identidad y actividad principal comprobables en el grafo	No
@@ -3127,8 +3126,8 @@ rv145-fgee	Federación de Gremios de Editores de España	Organización	F03	Espa�
 rv145-fuerzas-armadas	Fuerzas Armadas	Organización	F03	España	España	Asunto público español	No
 rv145-iu	Izquierda Unida	Organización	F03, F79	España	España	Asunto público español	No
 rv145-letizia	Letizia Ortiz Rocasolano	Persona	F03	España	España	Asunto público español	No
-rv145-marruecos	Marruecos	Estado	F03, F09, F16, F17, F18, F22, F73, F74, F76, F77, F79, F80, F81, F82	España	España	Asunto público español	No
 rv145-mocion-2018	Moción de censura de 2018	Acontecimiento	F03	España	España	Asunto público español	No
+rv145-perejil-2002	Crisis del islote de Perejil (2002)	Acontecimiento	F03	Política internacional	Política internacional	Resolución de la crisis bilateral de 2002 entre España y Marruecos	No
 rv145-powell	Colin Powell	Persona	F03	Política internacional	Política internacional	Relaciones exteriores, geopolítica o seguridad internacional	No
 rv145-sofia	Sofía de Grecia	Persona	F03, F09	España	España	Asunto público español	No
 rv145-tve	Televisión Española	Organización	F03	España	España	Asunto público español	No
@@ -3226,6 +3225,7 @@ vf150-kidón	Kidón	Organización	F69, F72	Inteligencia	Inteligencia	Contexto do
 vf150-leon-degrelle	Léon Degrelle	Persona	F69	Historia	Historia	Identidad o marco histórico	No
 vf150-litani	Operación Litani (marzo 1978)	Acontecimiento	F69	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
 vf150-mahmoud-abbas	Mahmud Abás	Persona	F69	Oriente Medio	Oriente Medio	Conflicto o historia política de Oriente Medio	No
+vf150-manuel-llamas	Manuel Llamas Fernández	Persona	F69	España	España	Dirección Adjunta Operativa de la Guardia Civil española	No
 vf150-meir-amit	Meir Amit	Persona	F69	Inteligencia	Inteligencia	Actividad principal	No
 vf150-meir-dagan	Meir Dagan	Persona	F69, F77	Inteligencia	Inteligencia	Actividad principal	No
 vf150-metsada	Metsada	Organización	F69	Inteligencia	Inteligencia	Contexto documental específico	No

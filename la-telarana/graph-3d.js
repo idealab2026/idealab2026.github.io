@@ -844,5 +844,5 @@ function make(options){
   isMotionEnabled(){return motionEnabled},redraw
  };
 }
-window.IdeaLabGraph3D={create:make,topics:topics.map(([id,label,color])=>({id,label,color})),classifyTopic, filterByTopic, setEntityAliases};
+window.IdeaLabGraph3D={create:make,topics:topics.map(([id,label,color])=>({id,label,color})),classifyTopic, filterByTopic, setEntityAliases, hasReviewedTopic:id=>Boolean(isReview(reviewById.get(id)))};
 })();

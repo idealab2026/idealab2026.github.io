@@ -591,6 +591,8 @@ jobs:
           test -f dist/data/traffic-snapshot.json
       - name: Verificar que todos los scripts públicos están en Pages
         run: node scripts/test_telarana_dist_scripts.mjs
+      - name: Preparar y comprobar los bloques íntegros de La Telaraña
+        run: node scripts/package-telarana.mjs dist
       - name: Empaquetar web corporativa
         uses: actions/upload-pages-artifact@v4
         with:

@@ -285,6 +285,35 @@ window.IDEA_TELARANA_BIOGRAPHIES = {
     }
   },
   "curated": {
+    "vf150-juan-serrat": {
+      "text": "La Moncloa identifica a Juan Ramón Serrat Cuenca-Romero como cónsul general de España en Jerusalén. En enero de 1991, El País lo cita como «Juan Serrat» en ese destino. Coinciden apellido, cargo y ciudad con el relato de F69. La intervención concreta que describe Eric Frattini sigue sin confirmación independiente.",
+      "source": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2010/refc20100820.aspx",
+      "sourceTitle": "La Moncloa · trayectoria diplomática",
+      "also": "https://elpais.com/diario/1991/01/15/espana/663894008_850215.html"
+    },
+    "vf150-manuel-llamas": {
+      "text": "El BOE publicó en diciembre de 2023 el nombramiento del teniente general Manuel Llamas Fernández como director adjunto operativo de la Guardia Civil. Nombre, graduación y cargo coinciden con la mención de F69. El nombramiento no prueba que diera la instrucción sobre Ceuta que relata el entrevistado. La alegación sigue sin corroborar.",
+      "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-25781",
+      "sourceTitle": "BOE · Orden INT/1355/2023"
+    },
+    "rv145-poulin": {
+      "text": "Christian Poulin era un empresario belga que murió en Níjar (Almería) en abril de 1992. Servimedia y El País emplearon esta grafía al informar del caso. En la transcripción automática de F03 aparece «Paulin». La coincidencia del caso permite identificar a la víctima, sin dar por acreditadas las demás afirmaciones del episodio.",
+      "source": "https://www.servimedia.es/noticias/empresario-belga-muere-disparo-almeria/1410796551",
+      "sourceTitle": "Servimedia · 30 de abril de 1992",
+      "also": "https://elpais.com/diario/1992/11/14/espana/721695612_850215.html"
+    },
+    "f29-elizabeth-lane": {
+      "text": "Elizabeth Lane es el nombre con el que The Tucker Carlson Show presenta a la invitada del 31 de julio de 2026. La transcripción de F29 contiene una variante al inicio y el nombre editorial en la presentación del fragmento. Se identifica su intervención pública. Quedan fuera de esta identificación el nombre legal y cualquier supuesta afiliación institucional.",
+      "source": "https://tuckercarlson.com/tucker-show-elizabeth-lane-073126",
+      "sourceTitle": "The Tucker Carlson Show · episodio original",
+      "also": "https://www.youtube.com/watch?v=rZ6EdNuijJ8"
+    },
+    "vf150-robert-zasler": {
+      "text": "Identidad sin confirmar. «Robert Zasler» es la grafía de la transcripción automática de F69. Frattini sitúa la mención en el contexto de las acreditaciones de prensa en Israel durante el Gobierno de Yitzhak Shamir. La documentación de la época distingue la portavocía del primer ministro de la dirección de la oficina de prensa. No permite identificar a la persona citada con ninguno de sus responsables.",
+      "source": "https://www.jta.org/archive/avi-pazner-named-envoy-t-oitaly",
+      "sourceTitle": "JTA · portavocía de Shamir en 1991",
+      "also": "https://files.shsmo.org/manuscripts/kansas-city/K0095.pdf#page=29"
+    },
     "on-delcy-rodriguez": {
       "text": "Delcy Rodríguez es una abogada y dirigente política venezolana que fue vicepresidenta ejecutiva de Venezuela durante el Gobierno de Nicolás Maduro. Tras la captura de Maduro por fuerzas estadounidenses el 3 de enero de 2026, asumió la presidencia interina. En 2026 su Gobierno inició cambios en la relación diplomática y petrolera con Estados Unidos. Esta trayectoria institucional es independiente de las acusaciones y conjeturas sobre servicios de inteligencia recogidas en las fuentes de La Telaraña.",
       "source": "https://commonslibrary.parliament.uk/research-briefings/CBP-12211/",
