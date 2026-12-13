@@ -1685,14 +1685,30 @@ function isSourceMentionEdge(edge){
 function showNodeRelationships(panel,node){
  var allLinks=shownData.edges.filter(function(e){return e.a===node.id||e.b===node.id});
  var mentions=allLinks.filter(isSourceMentionEdge);
+ var bookMentions=mentions.filter(function(e){return e.claimStatus==="mencion_en_obra"});
  var links=allLinks.filter(function(e){return !isSourceMentionEdge(e)});
  var section=N("section",null,"relations-section");
+ var book=(window.IdeaLabBibliography||[]).find(function(item){return item.id===node.id});
+ if(book){
+  var ideasLink=N("a","Ver ideas de esta obra","source-link");
+  ideasLink.href="./ideas/?fuente="+encodeURIComponent(book.id);
+  section.append(ideasLink);
+ }
+ if(bookMentions.length){
+  var mentionsSection=N("details",null,"relations-grouped");
+  mentionsSection.open=true;
+  mentionsSection.append(N("summary","Menciones del pasaje revisado ("+bookMentions.length+")"));
+  var mentionList=N("div",null,"relation-list");
+  bookMentions.forEach(function(e){appendRelation(e,mentionList)});
+  mentionsSection.append(mentionList);
+  section.append(mentionsSection);
+ }
  section.append(N("h3","Relaciones entre entidades ("+links.length+")"));
  if(!links.length){
   section.append(N("p","No hay relaciones sustantivas documentadas o atribuidas entre esta entidad y otras. Las menciones en entrevistas se consultan en «Qué dicen las fuentes»."));
   panel.append(section);return;
  }
- if(mentions.length)section.append(N("p",mentions.length+" enlaces de mera mención se excluyen de este apartado.","relations-explainer"));
+ if(mentions.length>bookMentions.length)section.append(N("p",(mentions.length-bookMentions.length)+" enlaces de mera mención se excluyen de este apartado.","relations-explainer"));
  links.sort(function(a,b){
   var na=getNode(a.a===node.id?a.b:a.a),nb=getNode(b.a===node.id?b.b:b.a);
   return String(na&&na.name||"").localeCompare(String(nb&&nb.name||""),"es")||String(a.type||"").localeCompare(String(b.type||""),"es")

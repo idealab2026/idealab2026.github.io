@@ -186,6 +186,7 @@
       "date": "1516-12",
       "precision": "mes",
       "canonicalEventId": "l-39",
+      "duplicateEventIds": ["h-QA26"],
       "label": "KU Leuven Bibliotheken",
       "url": "https://bib.kuleuven.be/bijzondere-collecties/tentoonstellingen/utopia-more",
       "countries": [
@@ -441,7 +442,8 @@
    },
    timeline: {
     id: "study-" + id, t: "Publicación de «" + title + "»", c: "Literatura", y: position(publication.date),
-    d: publication.description, p: publication.countries, canonicalEventId: publication.canonicalEventId,
+    d: publication.description, p: publication.countries,
+    canonicalEventId: publication.canonicalEventId, duplicateEventIds: publication.duplicateEventIds,
     investigation: {
      status: "hecho_documentado", date: publication.date, datePrecision: publication.precision,
      sourceUrl, confirmedBy: {label: publication.label, url: publication.url}, relatedTelarana: [id], bookSourceId: id

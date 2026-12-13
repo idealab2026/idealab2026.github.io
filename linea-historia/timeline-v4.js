@@ -1646,6 +1646,11 @@ function init(){
    if(canonical&&seenIds.has(canonical)){
     var index=historical.findIndex(function(item){return item.id===canonical});
     historical[index]=mergeCanonicalStudy(historical[index],d);
+    if(d.duplicateEventIds?.length)historical=historical.filter(function(item){
+     if(item.id===canonical||!d.duplicateEventIds.includes(item.id))return true;
+     studyAliases.set(item.id,canonical);
+     return false;
+    });
     studyAliases.set(d.id,canonical);return;
    }
    var key=keyFor(d);
