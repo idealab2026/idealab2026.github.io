@@ -42878,6 +42878,1112 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0816",
+      "title": "Distribución de influencia y límites de la hipótesis de un mando único",
+      "statement": "Fernando Díaz Villanueva distingue el peso desigual de Estados y organizaciones de la idea de que un actor gobierne por sí solo todos los acontecimientos. Se puede medir la capacidad de conseguir resultados en decisiones concretas.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:03:27–00:05:36",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar quién propone, quién bloquea y quién obtiene resultados en decisiones con participantes y periodos definidos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:03:27–00:05:36",
+          "segmentRange": [
+            92,
+            149
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0817",
+      "title": "Convergencia de mensajes y grado de coordinación comprobable",
+      "statement": "Ramírez interpreta la repetición de mensajes como indicio de influencia en varias instituciones. Lenguaje común, incentivos compartidos, difusión profesional y coordinación directa ofrecen explicaciones contrastables.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:05:33–00:08:49",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar secuencia de publicación, documentos de origen y medios de difusión y buscar desacuerdos que permitan distinguir mecanismos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:05:33–00:08:49",
+          "segmentRange": [
+            148,
+            247
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0818",
+      "title": "Dependencia mutua entre grandes empresas y autoridades",
+      "statement": "Ramírez discute en qué dirección opera la influencia cuando reguladores y empresas dependen unos de otros. Se pueden observar relaciones distintas en contratos, acceso a recursos y reglas, con direcciones que cambian según la decisión.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:08:39–00:10:23",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar una decisión y reconstruir qué restricciones podía imponer cada parte y quién podía sustituir a la otra.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:08:39–00:10:23",
+          "segmentRange": [
+            242,
+            295
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0819",
+      "title": "Comparación de capacidades empresariales y estatales",
+      "statement": "Calero atribuye a algunas empresas capacidades económicas y técnicas superiores a las de ciertos Estados. Comparar facturación, capitalización, presupuestos y poder jurídico requiere métricas compatibles y separadas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:10:21–00:12:05",
+        "exactQuote": false
+      },
+      "inquiry": "Definir cada capacidad y su unidad y evitar equiparar valor de mercado, gasto público y autoridad normativa.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:10:21–00:12:05",
+          "segmentRange": [
+            295,
+            350
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0820",
+      "title": "Periodización del cambio político y del cambio comercial",
+      "statement": "Calero contrapone el 11-S a la incorporación de China a la OMC. La adhesión se produjo el 11 de diciembre de 2001. Hablar de efectos históricos exige especificar si el objeto de análisis es el comercio, la seguridad, las instituciones u otro campo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:11:58–00:13:25",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar por ámbito y periodo los resultados que siguieron a cada hecho y examinar su trayectoria anterior.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:11:58–00:13:25",
+          "segmentRange": [
+            347,
+            390
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Organización Mundial del Comercio · expediente de adhesión de China",
+          "url": "https://www.wto.org/english/thewto_e/acc_e/a1_chine_e.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-0821",
+      "title": "Cesión de competencias y mecanismos de influencia externa",
+      "statement": "Borja Fernández diferencia gobiernos, organizaciones supranacionales y grupos interesados en sus decisiones. El reparto de competencias puede observarse mediante reglas, votaciones y capacidad efectiva de veto.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:14:03–00:15:49",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar para una cuestión la autoridad competente, alcance de la delegación y formas lícitas de intervención de terceros.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:14:03–00:15:49",
+          "segmentRange": [
+            408,
+            451
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0822",
+      "title": "Alianzas variables en un contexto multipolar",
+      "statement": "El participante plantea que socios distintos pueden acercarse en temas concretos a medida que cambian sus incentivos. Una alianza comercial y una alianza de seguridad pueden seguir trayectorias diferentes.",
+      "kind": "mecanismo",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:15:49–00:17:30",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar acuerdos efectivamente adoptados por ámbito, junto con sus obligaciones y su duración.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:15:49–00:17:30",
+          "segmentRange": [
+            452,
+            493
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0823",
+      "title": "Canales de transmisión monetaria y efectos distributivos",
+      "statement": "Ramírez invoca el efecto Cantillon para interpretar diferencias en el acceso inicial a liquidez. La hipótesis se puede estudiar reconstruyendo beneficiarios, plazos y mecanismos de transmisión.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:18:07–00:19:32",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar instrumento, destinatarios iniciales y efectos sobre financiación, precios y patrimonio de grupos distintos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:18:07–00:19:32",
+          "segmentRange": [
+            511,
+            557
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0824",
+      "title": "Intermediación financiera y controles sobre conflictos de interés",
+      "statement": "El programa critica la combinación de funciones de asesoramiento, distribución de capital y beneficio potencial. El conflicto se evalúa con el mandato, la remuneración y las obligaciones concretas.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:18:43–00:20:16",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar contratos, decisiones de asignación, declaraciones de intereses y vías de supervisión.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:18:43–00:20:16",
+          "segmentRange": [
+            530,
+            583
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0825",
+      "title": "Continuidad de planes y capacidad institucional de corregir errores",
+      "statement": "Los interlocutores comparan la facilidad de sostener planes a largo plazo con la posibilidad de sustituir dirigentes o rectificar políticas. Duración, corrección y responsabilidad se pueden evaluar como resultados distintos.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:20:44–00:22:19",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar cambios de rumbo, procedimientos de evaluación y costes de persistir en políticas fallidas.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:20:44–00:22:19",
+          "segmentRange": [
+            598,
+            638
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0826",
+      "title": "Controles anticorrupción y detección efectiva de casos",
+      "statement": "La mesa discute la capacidad de descubrir, juzgar y sancionar irregularidades. Los recuentos públicos pueden aumentar cuando mejora la detección y tienen que interpretarse junto a la capacidad de revisión y las garantías.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:22:59–00:25:35",
+        "exactQuote": false
+      },
+      "inquiry": "Separar denuncias, investigaciones, resoluciones, condenas y calidad de acceso a registros.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:22:59–00:25:35",
+          "segmentRange": [
+            656,
+            729
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0827",
+      "title": "Prosperidad material y confianza en un sistema democrático",
+      "statement": "Díaz Villanueva sostiene que la degradación material puede debilitar apoyos democráticos. El mecanismo requiere comprobar cómo cambian preferencias y qué factores institucionales y sociales intervienen.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:26:45–00:28:59",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar indicadores económicos, valoraciones del régimen y experiencias de crisis con datos longitudinales.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:26:45–00:28:59",
+          "segmentRange": [
+            764,
+            830
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0828",
+      "title": "Consulta voluntaria a seguidores y representatividad de la respuesta",
+      "statement": "Calero relata una pregunta de dos opciones dirigida a sus seguidores. Una consulta voluntaria puede mostrar opiniones de quienes respondieron y su resultado depende de la selección y del modo de formular las opciones.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:31:26–00:33:05",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar el texto íntegro, el canal, el número de respuestas y el procedimiento antes de compararla con una encuesta representativa.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:31:26–00:33:05",
+          "segmentRange": [
+            899,
+            948
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0829",
+      "title": "Previsibilidad jurídica y valoración del riesgo empresarial",
+      "statement": "El invitado relaciona la decisión de invertir con garantías jurídicas y previsibilidad regulatoria. Las diferencias de valoración también pueden reflejar crecimiento, composición sectorial y condiciones financieras.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:33:08–00:34:51",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar empresas y mercados comparables, y separar riesgo regulatorio de otras variables observables.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:33:08–00:34:51",
+          "segmentRange": [
+            950,
+            991
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0830",
+      "title": "Memoria generacional y evaluación retrospectiva de un régimen",
+      "statement": "La conversación menciona que el relevo generacional cambia el acceso a testimonios directos y puede favorecer idealizaciones. La memoria se puede estudiar contrastando relatos de distintos grupos con registros contemporáneos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:34:16–00:36:34",
+        "exactQuote": false
+      },
+      "inquiry": "Reunir testimonios y archivos variados y comparar el relato con indicadores y documentos del periodo.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:34:16–00:36:34",
+          "segmentRange": [
+            978,
+            1032
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0831",
+      "title": "Iniciativa presidencial y ejecución a través de contrapesos",
+      "statement": "La mesa distingue apariciones públicas y órdenes presidenciales de la capacidad de hacerlas efectivas en el sistema federal. El alcance se comprueba por materia, instancia y aplicación.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:38:20–00:40:15",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el acto, su base jurídica, destinatarios, asignaciones y decisiones posteriores de revisión.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:38:20–00:40:15",
+          "segmentRange": [
+            1086,
+            1138
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0832",
+      "title": "Declaración de negociación, nombramientos y decisión efectiva",
+      "statement": "Ramírez sugiere que las posiciones en público pueden diferir de las instrucciones que reciben los negociadores. Las declaraciones, los nombramientos y los acuerdos acabados proporcionan observaciones distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:42:16–00:44:23",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir cronología de anuncios, competencias y acuerdos en un caso y localizar cambios entre propuesta y aplicación.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:42:16–00:44:23",
+          "segmentRange": [
+            1197,
+            1260
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0833",
+      "title": "Ritmo de anuncios y capacidad pública de comprobar decisiones",
+      "statement": "El episodio plantea que la alta frecuencia de declaraciones dificulta distinguir ruido de cambios efectivos. Se puede estudiar qué afirmaciones se publican, rectifican o convierten en actos con efectos.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:44:31–00:46:29",
+        "exactQuote": false
+      },
+      "inquiry": "Crear un registro temporal y medir qué proporción de anuncios tiene ejecución documentada y plazos verificables.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:44:31–00:46:29",
+          "segmentRange": [
+            1265,
+            1326
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0834",
+      "title": "Oferta energética y transmisión de precios a la economía",
+      "statement": "La mesa plantea que una política de oferta energética puede modificar costes y precios internos. El resultado depende del tiempo de respuesta, la estructura de mercado y las condiciones globales.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:50:00–00:52:12",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar costes de producción, precio final, infraestructura y exposición de sectores intensivos en energía.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:50:00–00:52:12",
+          "segmentRange": [
+            1430,
+            1498
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0835",
+      "title": "Capacidad nuclear existente y plazos de nueva capacidad",
+      "statement": "Los invitados distinguen prolongar la operación de centrales existentes de incorporar capacidad nueva. Costes, permisos y plazos de ejecución se pueden examinar con expedientes y escenarios separados.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:55:26–00:57:38",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar proyectos equivalentes, tiempo efectivo de puesta en servicio y capacidad firme esperada por periodo.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:55:26–00:57:38",
+          "segmentRange": [
+            1578,
+            1627
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0836",
+      "title": "Generación renovable, almacenamiento y atractivo para industrias intensivas",
+      "statement": "Los interlocutores plantean que los costes y la disponibilidad de electricidad podrían atraer inversión. La hipótesis depende de qué consumo se pueda respaldar en las horas necesarias y con qué costes.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:56:53–01:00:03",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar costes horarios, capacidad de almacenamiento, restricciones de red y decisiones de inversión verificadas.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:56:53–01:00:03",
+          "segmentRange": [
+            1611,
+            1688
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0837",
+      "title": "Capacidad de regasificación e integración del mercado energético",
+      "statement": "Los invitados plantean aprovechar las instalaciones españolas y subrayan la necesidad de interconexión. Valorar si España puede actuar como centro regional exige distinguir importación, uso interior y capacidad de exportación.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "00:59:24–01:01:51",
+        "exactQuote": false
+      },
+      "inquiry": "Cotejar capacidad física y contractual, utilización y flujos observados en periodos distintos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "00:59:24–01:01:51",
+          "segmentRange": [
+            1680,
+            1740
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0838",
+      "title": "Competencia entre plataformas logísticas y compromisos comprobables",
+      "statement": "La discusión compara proyectos logísticos en España y Marruecos y les atribuye posibles efectos competitivos. Para compararlos se requieren decisiones documentadas, tráfico, costes y condiciones jurídicas, evitando convertir escenarios en hechos.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:01:39–01:03:39",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar el estado de cada proyecto y comparar capacidades y costes bajo supuestos comunes.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:01:39–01:03:39",
+          "segmentRange": [
+            1735,
+            1796
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0839",
+      "title": "Continuidad de instrumentos comerciales bajo cambios de gobierno",
+      "statement": "La mesa discute qué medidas comerciales se mantuvieron durante distintas administraciones estadounidenses. La continuidad puede analizarse comparando productos, tasas, excepciones y aplicación efectiva.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:04:12–01:06:52",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar las disposiciones por periodo y comparar la cobertura real con la retórica de cada gobierno.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:04:12–01:06:52",
+          "segmentRange": [
+            1810,
+            1879
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0840",
+      "title": "Importancia estratégica de Taiwán y límites a la predicción por analogía",
+      "statement": "Los interlocutores combinan geografía, alianzas y analogías históricas para discutir escenarios sobre Taiwán. La analogía puede orientar preguntas y no fija la conducta de los actores.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:06:42–01:09:12",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar escenarios con condiciones explícitas y comparar capacidades e incentivos observables sin trasladar automáticamente otros precedentes.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:06:42–01:09:12",
+          "segmentRange": [
+            1876,
+            1945
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0841",
+      "title": "Financiación de infraestructuras y comparación entre socios externos",
+      "statement": "El programa contrapone acuerdos de financiación de China con operaciones de instituciones multilaterales en África. La comparación debe hacerse desde el proyecto y sus condiciones económicas, con la perspectiva de los países receptores.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:09:07–01:11:15",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar préstamos y proyectos equivalentes en garantías, plazos, retorno, activos y coste de refinanciación.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:09:07–01:11:15",
+          "segmentRange": [
+            1943,
+            2010
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0842",
+      "title": "Compras de activos del banco central y riesgos de financiación soberana",
+      "statement": "El episodio invoca compras de activos públicos y privados para discutir escenarios de financiación. El BCE documenta programas con instrumentos y condiciones diferenciados. Un escenario de impago requiere más indicadores que el volumen de compras.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:11:37–01:13:56",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar deuda, costes de refinanciación, vencimientos, programas de compra y condiciones legales por periodo.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:11:37–01:13:56",
+          "segmentRange": [
+            2024,
+            2095
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco Central Europeo · programas de compra de activos",
+          "url": "https://www.ecb.europa.eu/mopo/implement/app/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-0843",
+      "title": "Reservas internacionales, confianza y sustitución monetaria",
+      "statement": "La conversación vincula medidas sobre activos exteriores con el interés por monedas o instrumentos alternativos. La decisión de diversificar reservas puede cambiar con rendimientos, liquidez, exposición legal y costes de transición.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:14:03–01:16:46",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar reservas de bancos centrales, facturación comercial y mercados de deuda y verificar qué medidas se aplicaron en cada periodo.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:14:03–01:16:46",
+          "segmentRange": [
+            2100,
+            2179
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0844",
+      "title": "Protección comercial de una industria y capacidad para cerrar una brecha",
+      "statement": "Calero duda de que las barreras sobre vehículos eléctricos basten para recuperar capacidad industrial europea. La Unión Europea aprobó derechos compensatorios sobre ciertas importaciones de vehículos eléctricos de batería originarios de China. Evaluar su efecto exige observar inversión y productividad posteriores.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:19:27–01:21:27",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar alcance de la medida, duración, inversión, variedad para compradores y precios con escenarios alternativos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:19:27–01:21:27",
+          "segmentRange": [
+            2260,
+            2316
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "EUR-Lex · Reglamento de Ejecución (UE) 2024/2754",
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj"
+        }
+      ]
+    },
+    {
+      "id": "idea-0845",
+      "title": "Controles a exportaciones tecnológicas y efectos sobre proyectos privados",
+      "statement": "La mesa atribuye cambios de proyectos a restricciones de exportación. El retraso narrado por una empresa debe vincularse con la norma aplicable y con su cobertura exacta, antes de extrapolar efectos a todo el sector.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:21:33–01:23:28",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el instrumento, fecha de aplicación, productos afectados y respuestas de empresas observables.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:21:33–01:23:28",
+          "segmentRange": [
+            2320,
+            2375
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0846",
+      "title": "Dependencias europeas simultáneas y priorización de alternativas",
+      "statement": "La mesa distingue dependencia comercial, tecnológica y de seguridad. Las tres pueden involucrar socios diferentes y requerir respuestas incompatibles o complementarias.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:23:22–01:25:12",
+        "exactQuote": false
+      },
+      "inquiry": "Elaborar un inventario por sector con concentración, alternativas, tiempos de transición y resultados observables.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:23:22–01:25:12",
+          "segmentRange": [
+            2373,
+            2419
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0847",
+      "title": "Envejecimiento demográfico y escenarios de crecimiento chino",
+      "statement": "Los participantes identifican el envejecimiento y la evolución de población como riesgos para el crecimiento. El impacto depende de actividad laboral, productividad, movilidad y políticas de adaptación.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:24:50–01:26:49",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar proyecciones por horizonte y escenarios con supuestos demográficos y económicos explícitos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:24:50–01:26:49",
+          "segmentRange": [
+            2410,
+            2466
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0848",
+      "title": "Diversificación preventiva antes de una interrupción de suministros",
+      "statement": "La conversación defiende revisar dependencias estratégicas mientras los suministros funcionan. La oportunidad de diversificar depende del coste actual y del tiempo necesario para responder ante una interrupción.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:26:29–01:29:21",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar concentración, plazos de sustitución y coste de reservas o proveedores alternativos en escenarios explícitos.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:26:29–01:29:21",
+          "segmentRange": [
+            2457,
+            2529
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0849",
+      "title": "Saturación informativa y pérdida de confianza en la evidencia",
+      "statement": "El cierre plantea que la acumulación de información contradictoria podría disminuir la confianza general del público. La hipótesis exige distinguir exposición, credibilidad de fuentes y capacidad de corregir errores.",
+      "kind": "tesis",
+      "domain": "Lenguaje y poder",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F19",
+        "title": "El episodio más censurable del canal · mesa de Inversión Racional",
+        "author": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+        "location": "01:30:02–01:31:10",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar encuestas y experimentos con medidas de exposición y de confianza en fuentes diferenciadas.",
+      "evidence": [
+        {
+          "sourceId": "F19",
+          "anchor": "01:30:02–01:31:10",
+          "segmentRange": [
+            2547,
+            2578
+          ],
+          "speaker": "Mesa redonda con Fernando Díaz Villanueva, Lorenzo Ramírez, J. F. Calero y Borja Fernández",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -58009,6 +59115,312 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La estabilidad de una unidad y la facilidad para usarla son dimensiones diferentes de la adopción monetaria.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1634",
+      "from": "idea-0816",
+      "to": "idea-0755",
+      "kind": "relaciona",
+      "note": "La distribución de poder se puede observar mediante procesos decisorios, además de declaraciones sobre el orden global.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1635",
+      "from": "idea-0817",
+      "to": "idea-0816",
+      "kind": "matiza",
+      "note": "Las convergencias parciales pueden coexistir con un sistema sin mando único.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1636",
+      "from": "idea-0818",
+      "to": "idea-0808",
+      "kind": "relaciona",
+      "note": "La dependencia contractual y la autoridad regulatoria pueden coexistir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1637",
+      "from": "idea-0819",
+      "to": "idea-0562",
+      "kind": "relaciona",
+      "note": "Las apariencias de escala se comprueban con indicadores equivalentes y una unidad de análisis explícita.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1638",
+      "from": "idea-0820",
+      "to": "idea-0526",
+      "kind": "ejemplifica",
+      "note": "Un punto de inflexión cambia según el indicador y la cadena causal que se investigue.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1639",
+      "from": "idea-0821",
+      "to": "idea-0816",
+      "kind": "precisa",
+      "note": "La influencia distribuida se mide mejor cuando se conoce el reparto formal de competencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1640",
+      "from": "idea-0822",
+      "to": "idea-0756",
+      "kind": "relaciona",
+      "note": "Los Estados conservan opciones que pueden variar de una negociación y de un ámbito a otro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1641",
+      "from": "idea-0823",
+      "to": "idea-0686",
+      "kind": "relaciona",
+      "note": "Un cambio agregado de liquidez no describe por sí solo cómo se distribuyen sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1642",
+      "from": "idea-0824",
+      "to": "idea-0739",
+      "kind": "relaciona",
+      "note": "La intervención de un contratista debe evaluarse a partir del encargo, sus incentivos y sus efectos comprobables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1643",
+      "from": "idea-0825",
+      "to": "idea-0556",
+      "kind": "relaciona",
+      "note": "La continuidad prolongada puede ser ventajosa o perjudicial según la capacidad de rectificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1644",
+      "from": "idea-0826",
+      "to": "idea-0607",
+      "kind": "relaciona",
+      "note": "La existencia de abusos y el resultado de los procedimientos que los examinan son dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1645",
+      "from": "idea-0827",
+      "to": "idea-0737",
+      "kind": "precisa",
+      "note": "Las actitudes hacia un sistema se comprueban con mediciones específicas, evitando sustituirlas por pronósticos políticos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1646",
+      "from": "idea-0828",
+      "to": "idea-0719",
+      "kind": "precisa",
+      "note": "Para interpretar una opinión pública medida hay que identificar de qué población proceden las respuestas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1647",
+      "from": "idea-0829",
+      "to": "idea-0692",
+      "kind": "relaciona",
+      "note": "Las condiciones institucionales y financieras se pueden evaluar independientemente del saldo comercial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1648",
+      "from": "idea-0830",
+      "to": "idea-0626",
+      "kind": "relaciona",
+      "note": "El uso preventivo de la memoria depende de qué experiencias se registran y transmiten.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1649",
+      "from": "idea-0831",
+      "to": "idea-0689",
+      "kind": "precisa",
+      "note": "Las garantías y los límites al poder se observan al evaluar la ejecución de cada acto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1650",
+      "from": "idea-0832",
+      "to": "idea-0735",
+      "kind": "precisa",
+      "note": "La declaración negociadora debe contrastarse con el curso y los actos de la negociación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1651",
+      "from": "idea-0833",
+      "to": "idea-0660",
+      "kind": "relaciona",
+      "note": "Seguir las actualizaciones ayuda a entender qué afirmaciones se sostuvieron y cuáles cambiaron.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1652",
+      "from": "idea-0834",
+      "to": "idea-0696",
+      "kind": "precisa",
+      "note": "El precio energético interno puede cambiar de forma diferente a los flujos comerciales y a la capacidad de exportar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1653",
+      "from": "idea-0835",
+      "to": "idea-0732",
+      "kind": "relaciona",
+      "note": "El anuncio de capacidad nueva y la capacidad que se materializa tienen plazos y pruebas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1654",
+      "from": "idea-0836",
+      "to": "idea-0811",
+      "kind": "relaciona",
+      "note": "Los precios medios de electricidad y la capacidad disponible en una ubicación pueden evolucionar de manera distinta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1655",
+      "from": "idea-0837",
+      "to": "idea-0752",
+      "kind": "precisa",
+      "note": "La interconexión determina qué parte de la capacidad de entrada llega a otros mercados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1656",
+      "from": "idea-0838",
+      "to": "idea-0714",
+      "kind": "relaciona",
+      "note": "Un proyecto anunciado y su efecto material se evalúan en etapas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1657",
+      "from": "idea-0839",
+      "to": "idea-0832",
+      "kind": "precisa",
+      "note": "La comparación de medidas ejecutadas permite comprobar un cambio o una continuidad de política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1658",
+      "from": "idea-0840",
+      "to": "idea-0706",
+      "kind": "relaciona",
+      "note": "La continuidad marítima influye en el cálculo estratégico y se puede estudiar sin inferir por ello un desenlace.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1659",
+      "from": "idea-0841",
+      "to": "idea-0705",
+      "kind": "precisa",
+      "note": "Comparar socios exige observar la estructura completa de la oferta y no solo el proveedor nominal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1660",
+      "from": "idea-0842",
+      "to": "idea-0672",
+      "kind": "relaciona",
+      "note": "La respuesta de un banco central y el resultado macroeconómico posterior requieren una evaluación de varios mecanismos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1661",
+      "from": "idea-0843",
+      "to": "idea-0697",
+      "kind": "precisa",
+      "note": "El peso de una moneda se puede medir por componentes y usos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1662",
+      "from": "idea-0844",
+      "to": "idea-0694",
+      "kind": "relaciona",
+      "note": "La existencia de una barrera comercial y la recuperación industrial son preguntas sucesivas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1663",
+      "from": "idea-0845",
+      "to": "idea-0839",
+      "kind": "precisa",
+      "note": "La cobertura formal de un instrumento permite medir qué decisiones comerciales podrían verse afectadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1664",
+      "from": "idea-0846",
+      "to": "idea-0759",
+      "kind": "precisa",
+      "note": "La autonomía estratégica requiere reconocer dependencias específicas antes de establecer prioridades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1665",
+      "from": "idea-0847",
+      "to": "idea-0773",
+      "kind": "relaciona",
+      "note": "Proyectar la oferta laboral requiere separar población, participación y empleo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1666",
+      "from": "idea-0848",
+      "to": "idea-0693",
+      "kind": "precisa",
+      "note": "La concentración y el tiempo de reposición permiten identificar qué dependencias conviene medir antes de una crisis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1667",
+      "from": "idea-0849",
+      "to": "idea-0833",
+      "kind": "relaciona",
+      "note": "La alta frecuencia de declaraciones puede estudiarse junto con la capacidad de verificar y revisar cada una.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -59221,6 +60633,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 3578 de 3578 segmentos hasta 01:52:49. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F19": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "64d22db8c00ec7858a9108620504a0220efbf92a0b0d2ec887d29d49b82cc774",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 2590,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "e0062deee9b9b99a2ae0944503efd04d8c8f13e40022d1121c7250f59858d8e3",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Modelos de influencia, papel de los Estados y empresas, adhesión de China a la OMC, multipolaridad y transmisión de liquidez."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "30884027d76313d66e6fbc9c93b5ac89b5f00044ebbedf88307801455e44c44c",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Publicidad y debate sobre planificación, detección de corrupción, prosperidad democrática, opinión de audiencia, contrapesos y política presidencial."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "fe36dd82fe64d44df7cc2f774d3928fe2bd09804a3e53d114e7328f6eb04d3a9",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Señales negociadoras, ritmo de anuncios, políticas energéticas, capacidad nuclear, almacenamiento e interconexión."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "bc928a2e9dedffe9c648db1c4c6f561a73b1fb4905984dcb42d2845269453eae",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Continuidad comercial, escenarios del Indo-Pacífico, financiación exterior, reservas y dependencias tecnológicas."
+        },
+        {
+          "start": 2400,
+          "end": 2590,
+          "sha256": "48933f47690ae59acaccd98a68f6cadd3fb34eb217d31fa9f41399cbc7e34455",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Demografía, resiliencia de suministros, predicción de conflictos y confianza en un entorno de saturación de mensajes."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 2590 de 2590 segmentos hasta 01:31:36. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
