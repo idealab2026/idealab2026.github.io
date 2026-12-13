@@ -41662,6 +41662,1222 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-0779",
+      "title": "Análisis de tendencias y verificación de una predicción fechada",
+      "statement": "Ramírez distingue la evolución general de un proceso de la anticipación de un acontecimiento concreto. Para evaluar aciertos de una obra publicada hace falta conservar lo que dijo antes del desenlace y el conjunto de previsiones que incluía.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:01:59–00:03:44",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar la edición, fecha, condición anticipada, horizonte y resultados, incluidos los desaciertos.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:01:59–00:03:44",
+          "segmentRange": [
+            58,
+            118
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0780",
+      "title": "Interdependencia en el corto plazo y rivalidad a largo plazo",
+      "statement": "El invitado sostiene que China y Estados Unidos pueden competir de forma duradera y al mismo tiempo necesitar intercambio en sectores concretos. Los acuerdos y el comercio observado permiten examinar esa combinación sin convertir cada declaración en un cambio de estrategia.",
+      "kind": "tesis",
+      "domain": "Geopolítica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:03:47–00:05:20",
+        "exactQuote": false
+      },
+      "inquiry": "Medir flujos, decisiones regulatorias y dependencias por sector y horizonte.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:03:47–00:05:20",
+          "segmentRange": [
+            121,
+            174
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0781",
+      "title": "Hipótesis alternativas ante la publicación de un archivo",
+      "statement": "La conversación propone interpretaciones distintas sobre por qué se publicaron archivos del caso Epstein y reconoce problemas de autenticidad en piezas que circulan en redes. El acto de publicación y las motivaciones alegadas requieren pruebas separadas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:05:46–00:07:39",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar mandato legal, responsables, calendario y registro de modificaciones y cotejar cada pieza con un ejemplar de procedencia conocida.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:05:46–00:07:39",
+          "segmentRange": [
+            187,
+            245
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Justicia de EE. UU. · nota sobre la entrega de enero de 2026",
+          "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+        }
+      ]
+    },
+    {
+      "id": "idea-0782",
+      "title": "Proximidad de dos acontecimientos públicos y prueba de coordinación",
+      "statement": "Los interlocutores relacionan la difusión de documentos con debates de política exterior. Una coincidencia de fechas abre una hipótesis y deja pendientes un mecanismo, un decisor común y evidencia contemporánea de que los hechos estuvieron conectados.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:07:51–00:09:39",
+        "exactQuote": false
+      },
+      "inquiry": "Construir cronologías independientes y buscar decisiones o comunicaciones que permitan descartar explicaciones alternativas.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:07:51–00:09:39",
+          "segmentRange": [
+            251,
+            308
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0783",
+      "title": "Páginas recopiladas, páginas publicadas y alcance de una entrega pública",
+      "statement": "La entrevista compara cifras del archivo Epstein como si fueran documentos directamente equivalentes. El Departamento de Justicia distinguió más de seis millones de páginas potencialmente pertinentes de cerca de tres millones y medio de páginas difundidas acumuladas y explicó categorías de exclusión.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:09:37–00:10:56",
+        "exactQuote": false
+      },
+      "inquiry": "Examinar la unidad de recuento, duplicados, materiales excluidos, redacciones y supervisión antes de atribuir una diferencia a una finalidad concreta.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:09:37–00:10:56",
+          "segmentRange": [
+            308,
+            349
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Justicia de EE. UU. · nota sobre la entrega de enero de 2026",
+          "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+        },
+        {
+          "label": "Departamento de Justicia de EE. UU. · informe de producción de materiales",
+          "url": "https://www.justice.gov/opa/media/1426091/dl"
+        }
+      ]
+    },
+    {
+      "id": "idea-0784",
+      "title": "Calendario legislativo y expectativas de responsabilidad política",
+      "statement": "El episodio relaciona la gestión de la publicación de archivos con incentivos electorales de mitad de mandato. La proximidad electoral puede generar incentivos y requiere evidencias adicionales para atribuir una decisión concreta.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:10:42–00:12:09",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar fechas legales, acciones de los legisladores, promesas públicas y decisiones administrativas.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:10:42–00:12:09",
+          "segmentRange": [
+            342,
+            386
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0785",
+      "title": "Intereses compartidos por sectores industriales y tecnológicos",
+      "statement": "El invitado distingue intereses de empresas industriales, financieras y tecnológicas y plantea que pueden coincidir en ciertas decisiones. El análisis necesita identificar proyectos, exposición económica y mecanismos de coordinación por separado.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:11:45–00:14:02",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar posiciones públicas, inversiones conjuntas, votos y recursos comprometidos en casos concretos.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:11:45–00:14:02",
+          "segmentRange": [
+            376,
+            444
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0786",
+      "title": "Impulso legislativo y ejecución administrativa de la transparencia",
+      "statement": "Los interlocutores discuten el papel de representantes y del Departamento de Justicia en la publicación. La distinción permite evaluar qué obligación fija el poder legislativo y cómo la ejecuta el organismo encargado.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:14:20–00:16:41",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el expediente de la ley, los plazos, los registros de publicación y los mecanismos de revisión.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:14:20–00:16:41",
+          "segmentRange": [
+            455,
+            531
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Justicia de EE. UU. · nota sobre la entrega de enero de 2026",
+          "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"
+        },
+        {
+          "label": "Departamento de Justicia de EE. UU. · informe de producción de materiales",
+          "url": "https://www.justice.gov/opa/media/1426091/dl"
+        }
+      ]
+    },
+    {
+      "id": "idea-0787",
+      "title": "Aparición en expedientes, imputación y acreditación judicial",
+      "statement": "La entrevista atribuye gran fuerza probatoria a la presencia de personas y alegaciones en materiales de investigación. El valor de un registro cambia según sea una pista, una declaración, una acusación o una resolución. La causa pública contra Maxwell permite examinar estas categorías en un expediente identificado.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:15:12–00:18:10",
+        "exactQuote": false
+      },
+      "inquiry": "Clasificar el tipo de documento y su estado procesal y proteger la identidad y los datos de las víctimas al usarlo.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:15:12–00:18:10",
+          "segmentRange": [
+            483,
+            577
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Justicia de EE. UU. · United States v. Ghislaine Maxwell",
+          "url": "https://www.justice.gov/usao-sdny/united-states-v-ghislaine-maxwell"
+        }
+      ]
+    },
+    {
+      "id": "idea-0788",
+      "title": "Correspondencia y evidencia de un mandato institucional",
+      "statement": "El episodio pasa de contactos y comunicaciones a atribuciones sobre quién dirigía las actividades de una persona. La presencia de un intercambio puede acreditar un contacto cuando se autentica, y la prueba de un mandato formal exige documentación adicional.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:18:04–00:19:45",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar emisor, destinatario, contexto y trazabilidad y buscar órdenes o decisiones independientes de la correspondencia citada.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:18:04–00:19:45",
+          "segmentRange": [
+            575,
+            626
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0789",
+      "title": "Financiación de investigación y autonomía de la agenda científica",
+      "statement": "La conversación reúne contactos, financiación y propuestas de agendas científicas. Para determinar qué financió un donante y qué decisión tomó una institución se necesitan registros distintos, incluidos los criterios de aceptación y supervisión.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:21:14–00:23:47",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar registros de donación y proyectos, declaraciones de intereses y resultados efectivos, evitando extrapolar de contactos a control.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:21:14–00:23:47",
+          "segmentRange": [
+            675,
+            752
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0790",
+      "title": "Cobertura desigual y prueba de un silencio coordinado",
+      "statement": "Los interlocutores afirman que parte de la prensa dio poco espacio a una publicación. Una comparación reproducible necesita fecha, medios, géneros, ubicación y un conjunto de noticias comparables antes de atribuir coordinación.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:25:36–00:28:32",
+        "exactQuote": false
+      },
+      "inquiry": "Construir una muestra documentada de portadas y artículos y registrar criterios de búsqueda y ausencia.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:25:36–00:28:32",
+          "segmentRange": [
+            807,
+            891
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0791",
+      "title": "Selección de voces expertas y conflictos declarados",
+      "statement": "El episodio cuestiona a ciertos invitados de tertulias. La evaluación requiere separar su experiencia, sus intereses declarados y el argumento que presentan, y comprobar consistencia con los criterios aplicados a otros invitados.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:28:48–00:31:15",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el programa completo, las declaraciones de intereses y la diversidad de fuentes sin atribuir conducta clandestina por afinidad.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:28:48–00:31:15",
+          "segmentRange": [
+            900,
+            973
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0792",
+      "title": "Reemplazo de figuras públicas y continuidad institucional",
+      "statement": "El invitado interpreta cambios de visibilidad y liderazgo como posibles signos de continuidad de estructuras. La hipótesis es comprobable si se observan competencias, agendas y decisiones antes y después.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:33:39–00:36:00",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar una transición concreta y qué decisiones, presupuestos y reglas cambiaron efectivamente.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:33:39–00:36:00",
+          "segmentRange": [
+            1051,
+            1126
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0793",
+      "title": "Percepción de fraude electoral y evidencia electoral verificable",
+      "statement": "La conversación enlaza la percepción de irregularidades electorales con un diagnóstico de polarización. La percepción social se puede medir por separado de las conclusiones de auditorías y resoluciones sobre resultados concretos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:43:13–00:44:47",
+        "exactQuote": false
+      },
+      "inquiry": "Separar encuestas, expedientes y auditorías y especificar qué proceso electoral y qué alegación se están evaluando.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:43:13–00:44:47",
+          "segmentRange": [
+            1350,
+            1401
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0794",
+      "title": "Restricciones domésticas y margen de decisión en política exterior",
+      "statement": "El entrevistado plantea que las decisiones exteriores pueden depender de apoyos parlamentarios, opinión interna y disponibilidad de alianzas. La importancia de cada restricción requiere evidencia contemporánea.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:44:58–00:46:50",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar declaraciones, procedimientos y resultados sin reducir las posiciones de una sociedad a la actuación de su gobierno.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:44:58–00:46:50",
+          "segmentRange": [
+            1407,
+            1466
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0795",
+      "title": "Mediación, comunicación de crisis y grado de acuerdo",
+      "statement": "Los interlocutores interpretan contactos entre gobiernos como indicios de acuerdos. Un aviso, un contacto mediado y un pacto efectivo tienen distinto alcance y requieren registros primarios o corroboraciones independientes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:46:35–00:48:58",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar comunicados y cronologías públicas y verificar si las partes reconocen el mismo compromiso.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:46:35–00:48:58",
+          "segmentRange": [
+            1460,
+            1536
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0796",
+      "title": "Intereses regionales y límites de las explicaciones por identidad religiosa",
+      "statement": "La discusión combina vínculos religiosos con intereses de seguridad, energía y alianzas de gobiernos del Golfo. Estos factores pueden apuntar en direcciones distintas y no permiten atribuir a las personas una preferencia uniforme.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:49:34–00:52:33",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar decisiones de cada gobierno, sus acuerdos y las explicaciones alternativas para cada decisión.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:49:34–00:52:33",
+          "segmentRange": [
+            1558,
+            1656
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0797",
+      "title": "Escenarios de oferta de petróleo tras un cambio de sanciones",
+      "statement": "Ramírez plantea que levantar sanciones a un productor podría afectar cuotas, precios y presupuestos de otros exportadores. Se trata de un escenario que depende del tiempo de ajuste y de respuestas de demanda y producción.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:52:14–00:54:11",
+        "exactQuote": false
+      },
+      "inquiry": "Estimar producción incremental, restricciones de inversión, decisiones de otros productores y sensibilidad presupuestaria.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:52:14–00:54:11",
+          "segmentRange": [
+            1647,
+            1705
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0798",
+      "title": "Control de armamentos y alcance de compromisos internacionales",
+      "statement": "El episodio interpreta el fin de un acuerdo como ampliación del margen de decisión de las partes. La evaluación requiere identificar la vigencia de cada tratado, sus obligaciones y otros compromisos pertinentes.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:56:05–00:57:43",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el texto del instrumento, fechas oficiales y regímenes de verificación sin inferir un cambio de conducta de la fecha de expiración.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:56:05–00:57:43",
+          "segmentRange": [
+            1765,
+            1818
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0799",
+      "title": "Declaración de afinidad, cooperación exterior y responsabilidad por hechos de terceros",
+      "statement": "La conversación critica la coherencia de posiciones partidistas sobre varios países. La afinidad pública y la cooperación institucional pueden examinarse con documentos, y la responsabilidad por una decisión de terceros requiere un vínculo adicional.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "00:58:02–01:01:38",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar declaraciones y acuerdos individualmente antes de deducir participación o responsabilidad.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "00:58:02–01:01:38",
+          "segmentRange": [
+            1828,
+            1937
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0800",
+      "title": "Correo especulativo, agenda pública y prueba de ejecución",
+      "statement": "El episodio trata paralelos entre correos y propuestas posteriores como señales de ejecución de un plan. Un intercambio puede registrar una idea, y una presentación pública puede registrar otra. Un vínculo causal requiere trazabilidad entre ambos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:02:33–01:05:47",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar mensajes íntegros, fechar decisiones y buscar pruebas contemporáneas de adopción y ejecución.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:02:33–01:05:47",
+          "segmentRange": [
+            1968,
+            2066
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0801",
+      "title": "Presentación empresarial y autoridad para decidir una reconstrucción",
+      "statement": "Los interlocutores discuten planes de reconstrucción presentados en un foro económico. Para evaluar su alcance se deben distinguir la capacidad de formular una propuesta, la atribución de autoridad jurídica y la puesta en ejecución.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:04:02–01:06:14",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar responsables, mandato, financiación, participación de afectados y condiciones de supervisión de cada proyecto.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:04:02–01:06:14",
+          "segmentRange": [
+            2010,
+            2082
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0802",
+      "title": "Poder de negociación y reparto del riesgo de una inversión extractiva",
+      "statement": "La discusión relaciona negociaciones internacionales con requisitos de infraestructura y financiación para explotar recursos. La rentabilidad anunciada depende de quién asume los costes, riesgos y obligaciones.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:07:23–01:09:17",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar inversión, responsabilidades de financiación, acceso a recursos y reparto contractual de retornos.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:07:23–01:09:17",
+          "segmentRange": [
+            2118,
+            2179
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0803",
+      "title": "Titulares arancelarios y condiciones económicas de un acuerdo",
+      "statement": "El episodio utiliza aranceles y políticas de inversión para comparar modelos de relación comercial. La incidencia económica de un arancel y las condiciones contractuales que acompañan una inversión requieren análisis propios.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:09:06–01:11:40",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar repercusión a precios, términos de financiación y derechos sobre la infraestructura generada.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:09:06–01:11:40",
+          "segmentRange": [
+            2175,
+            2260
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0804",
+      "title": "Anuncio de un nuevo entendimiento y continuidad de un instrumento previo",
+      "statement": "La conversación plantea que un anuncio sobre Groenlandia podía referirse a un marco anterior. Para comprobarlo se necesita distinguir una declaración política de un nuevo texto firmado o de la aplicación de un acuerdo existente.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:14:19–01:16:11",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar texto original, instrumentos posteriores, declaraciones de las partes y cualquier modificación publicada.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:14:19–01:16:11",
+          "segmentRange": [
+            2350,
+            2411
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0805",
+      "title": "Traducción de correspondencia e interpretación de una hipótesis",
+      "statement": "Los participantes traducen y comentan un correo en el que se formula un escenario hipotético. El modo verbal y el contexto son necesarios para distinguir pregunta, ironía, descripción y declaración de intención.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:18:37–01:21:14",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar el original completo, mensajes anteriores y posteriores y revisar la traducción antes de citar la inferencia.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:18:37–01:21:14",
+          "segmentRange": [
+            2490,
+            2565
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0806",
+      "title": "Contacto con un intermediario y prueba de coordinación entre terceros",
+      "statement": "La entrevista atribuye a una persona el papel de intermediario entre actores con los que supuestamente se comunicaba. Los vínculos por separado permiten plantear preguntas y no acreditan una operación compartida.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:20:23–01:22:56",
+        "exactQuote": false
+      },
+      "inquiry": "Precisar el contenido de cada comunicación y buscar acciones coordinadas o acuerdos independientes de la red de contactos.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:20:23–01:22:56",
+          "segmentRange": [
+            2540,
+            2620
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0807",
+      "title": "Proximidad temporal de proyectos tecnológicos y genealogía institucional",
+      "statement": "El episodio relaciona la clausura de un proyecto y la aparición de un servicio comercial. Para afirmar una genealogía hace falta documentar transferencias de personal, financiación, activos o diseño, además de la secuencia temporal.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:23:52–01:25:32",
+        "exactQuote": false
+      },
+      "inquiry": "Recuperar contratos, documentos de fundación e historial técnico que permitan comprobar o refutar la continuidad.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:23:52–01:25:32",
+          "segmentRange": [
+            2650,
+            2702
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0808",
+      "title": "Regulación de plataformas y dependencia de servicios contratados",
+      "statement": "La conversación yuxtapone confrontaciones públicas con empresas y el uso de sus servicios por administraciones. Son relaciones diferentes, que se pueden contrastar en normas de alcance general y en contratos con condiciones identificables.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:25:45–01:29:12",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar regulaciones y contratos vigentes, posibilidad de cambiar proveedor y obligaciones de auditoría.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:25:45–01:29:12",
+          "segmentRange": [
+            2710,
+            2817
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0809",
+      "title": "Moderación de contenidos, alcance y monetización como medidas distintas",
+      "statement": "Los interlocutores interpretan restricciones en redes como formas de limitar circulación. La retirada de una publicación, su alcance y su monetización requieren métricas y decisiones verificables por separado.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:28:34–01:31:22",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar avisos, reglas de moderación, vías de reclamación e indicadores de alcance con grupos comparables.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:28:34–01:31:22",
+          "segmentRange": [
+            2798,
+            2888
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0810",
+      "title": "Alojamiento físico, control de datos y jurisdicción",
+      "statement": "El episodio plantea preguntas sobre quién administra los datos de servicios alojados en otros lugares. Ubicación física, obligaciones contractuales y acceso legal son dimensiones distintas y se deben verificar por servicio.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:32:34–01:35:26",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar responsable, encargados, jurisdicción, derechos de acceso y condiciones de transferencia en documentos vigentes.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:32:34–01:35:26",
+          "segmentRange": [
+            2925,
+            3017
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0811",
+      "title": "Consumo eléctrico de centros de datos y capacidad local de conexión",
+      "statement": "La conversación distingue inversiones anunciadas de la posibilidad de dar suministro a centros de datos. Para comprobar viabilidad importan potencia disponible, planificación de red, perfil horario y alcance de los acuerdos de suministro.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:35:12–01:41:00",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar permisos, capacidad concedida, demanda por hora y planes de red antes de inferir desplazamiento de otros consumos.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:35:12–01:41:00",
+          "segmentRange": [
+            3009,
+            3199
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0812",
+      "title": "Valoraciones financieras y difusión de una tecnología",
+      "statement": "Ramírez usa la burbuja puntocom como analogía para la inversión en IA. La caída o subida de valoraciones en un sector y la difusión social de su tecnología requieren indicadores y horizontes distintos.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:42:56–01:45:10",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar valoración, inversión, costes de acceso y adopción con datos de cada periodo.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:42:56–01:45:10",
+          "segmentRange": [
+            3260,
+            3332
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0813",
+      "title": "Respaldo de monedas estables y demanda de activos de reserva",
+      "statement": "La entrevista propone una relación entre emisión de monedas estables vinculadas al dólar y demanda de activos para respaldarlas. La hipótesis depende de qué emisores, activos de respaldo y reglas se consideren.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:45:05–01:46:38",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar condiciones de reembolso, información de reservas y reglas aplicables y comprobar si la composición cambia en el tiempo.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:45:05–01:46:38",
+          "segmentRange": [
+            3330,
+            3375
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0814",
+      "title": "Productos ligados a un activo y evidencia de manipulación",
+      "statement": "El invitado atribuye movimientos de precios de activos a intermediarios financieros. La existencia de productos ligados a un subyacente y la volatilidad observada no bastan para atribuir una actuación coordinada.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:46:07–01:48:39",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar metodología, cronología, datos de órdenes admisibles y resoluciones regulatorias antes de identificar intenciones o responsables.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:46:07–01:48:39",
+          "segmentRange": [
+            3360,
+            3441
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-0815",
+      "title": "Moneda de intercambio, reserva de valor y experiencia del usuario",
+      "statement": "La conversación distingue el uso como medio de intercambio y el uso como reserva de valor y propone que la dificultad de uso afecta a la adopción. Cada función se evalúa con indicadores distintos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F18",
+        "title": "Epstein, el problema de EE. UU. con Israel y la guerra de las élites occidentales · entrevista a Lorenzo Ramírez",
+        "author": "Rubén Gisbert y Lorenzo Ramírez",
+        "location": "01:48:17–01:51:36",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar aceptación, costes de transacción, volatilidad, facilidad de custodia y comprensión de los usuarios.",
+      "evidence": [
+        {
+          "sourceId": "F18",
+          "anchor": "01:48:17–01:51:36",
+          "segmentRange": [
+            3431,
+            3539
+          ],
+          "speaker": "Rubén Gisbert y Lorenzo Ramírez",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -56460,6 +57676,339 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La repetición de una máxima no acredita su autoría.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1597",
+      "from": "idea-0779",
+      "to": "idea-0611",
+      "kind": "precisa",
+      "note": "Una previsión amplia exige criterios previos para distinguir acierto y ajuste retrospectivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1598",
+      "from": "idea-0780",
+      "to": "idea-0703",
+      "kind": "relaciona",
+      "note": "La competencia y la interdependencia pueden operar simultáneamente en ámbitos económicos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1599",
+      "from": "idea-0781",
+      "to": "idea-0652",
+      "kind": "relaciona",
+      "note": "Un acto público puede quedar documentado aunque sus motivos sigan abiertos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1600",
+      "from": "idea-0782",
+      "to": "idea-0661",
+      "kind": "ejemplifica",
+      "note": "Una consecuencia favorable para un actor no demuestra que haya coordinado el hecho que la precede.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1601",
+      "from": "idea-0783",
+      "to": "idea-0656",
+      "kind": "precisa",
+      "note": "Un inventario de publicación y un inventario de conservación contestan preguntas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1602",
+      "from": "idea-0784",
+      "to": "idea-0781",
+      "kind": "precisa",
+      "note": "El calendario es un dato para evaluar hipótesis sobre el momento de publicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1603",
+      "from": "idea-0785",
+      "to": "idea-0704",
+      "kind": "relaciona",
+      "note": "La coincidencia de incentivos debe comprobarse por instrumento y objetivo, no por una categoría fija de actores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1604",
+      "from": "idea-0786",
+      "to": "idea-0784",
+      "kind": "relaciona",
+      "note": "Los incentivos electorales se pueden examinar dentro de una secuencia institucional verificable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1605",
+      "from": "idea-0787",
+      "to": "idea-0729",
+      "kind": "precisa",
+      "note": "Un escrito de investigación no cumple la misma función que una resolución judicial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1606",
+      "from": "idea-0788",
+      "to": "idea-0787",
+      "kind": "precisa",
+      "note": "La clase de un documento determina qué relación puede respaldar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1607",
+      "from": "idea-0789",
+      "to": "idea-0720",
+      "kind": "relaciona",
+      "note": "El vínculo económico puede justificar una comprobación sin establecer por sí solo influencia causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1608",
+      "from": "idea-0790",
+      "to": "idea-0744",
+      "kind": "relaciona",
+      "note": "La selección editorial y su efecto deben evaluarse sobre registros observables e indicadores específicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1609",
+      "from": "idea-0791",
+      "to": "idea-0790",
+      "kind": "precisa",
+      "note": "La cantidad de cobertura y la composición de sus fuentes son indicadores distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1610",
+      "from": "idea-0792",
+      "to": "idea-0723",
+      "kind": "relaciona",
+      "note": "La continuidad puede tener varias causas y debe demostrarse con registros verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1611",
+      "from": "idea-0793",
+      "to": "idea-0737",
+      "kind": "precisa",
+      "note": "Una encuesta sobre percepciones no comprueba por sí sola el hecho que sus participantes creen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1612",
+      "from": "idea-0794",
+      "to": "idea-0760",
+      "kind": "relaciona",
+      "note": "La influencia externa se puede examinar junto a incentivos domésticos y preferencias previas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1613",
+      "from": "idea-0795",
+      "to": "idea-0757",
+      "kind": "matiza",
+      "note": "El texto escrito y los mecanismos de cumplimiento ayudan a fijar el alcance de lo que se acordó.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1614",
+      "from": "idea-0796",
+      "to": "idea-0728",
+      "kind": "relaciona",
+      "note": "La diversidad interna impide trasladar a una comunidad la posición que se atribuye a un gobierno.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1615",
+      "from": "idea-0797",
+      "to": "idea-0696",
+      "kind": "precisa",
+      "note": "El impacto exterior de un cambio de oferta se comprueba por mercado y horizonte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1616",
+      "from": "idea-0798",
+      "to": "idea-0757",
+      "kind": "relaciona",
+      "note": "El fin de un instrumento debe distinguirse del conjunto de compromisos que regula un ámbito.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1617",
+      "from": "idea-0799",
+      "to": "idea-0740",
+      "kind": "relaciona",
+      "note": "La cooperación documentada no fija por sí sola la intención ni la responsabilidad por otros actos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1618",
+      "from": "idea-0800",
+      "to": "idea-0663",
+      "kind": "precisa",
+      "note": "La secuencia temporal de una agenda se comprueba con textos y decisiones de autoridad identificada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1619",
+      "from": "idea-0801",
+      "to": "idea-0730",
+      "kind": "relaciona",
+      "note": "La capacidad de hacer una propuesta y la competencia para asumir compromisos son observaciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1620",
+      "from": "idea-0802",
+      "to": "idea-0705",
+      "kind": "precisa",
+      "note": "Comparar ofertas exige revisar financiación y condiciones desde la perspectiva del socio receptor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1621",
+      "from": "idea-0803",
+      "to": "idea-0692",
+      "kind": "relaciona",
+      "note": "Contar aranceles o saldos no sustituye la evaluación de sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1622",
+      "from": "idea-0804",
+      "to": "idea-0660",
+      "kind": "relaciona",
+      "note": "Un anuncio inicial debe contrastarse con el documento cuya existencia o cambio afirma.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1623",
+      "from": "idea-0805",
+      "to": "idea-0743",
+      "kind": "precisa",
+      "note": "En una traducción, perder una condición o un matiz puede cambiar el grado de certeza atribuido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1624",
+      "from": "idea-0806",
+      "to": "idea-0125",
+      "kind": "precisa",
+      "note": "La cercanía a varias personas no equivale a evidencia de coordinación entre ellas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1625",
+      "from": "idea-0807",
+      "to": "idea-0627",
+      "kind": "ejemplifica",
+      "note": "La genealogía de una tecnología depende de qué elementos se transfirieron y cuándo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1626",
+      "from": "idea-0808",
+      "to": "idea-0671",
+      "kind": "precisa",
+      "note": "La revisión del reparto de responsabilidades exige identificar en qué contrato y regulación se apoya.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1627",
+      "from": "idea-0809",
+      "to": "idea-0744",
+      "kind": "relaciona",
+      "note": "Las decisiones editoriales y el efecto que producen sobre una audiencia deben medirse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1628",
+      "from": "idea-0810",
+      "to": "idea-0745",
+      "kind": "precisa",
+      "note": "La finalidad y los usos de un sistema se evalúan también por quién puede acceder a sus datos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1629",
+      "from": "idea-0811",
+      "to": "idea-0582",
+      "kind": "ejemplifica",
+      "note": "La capacidad de generación disponible no resuelve automáticamente las restricciones locales de conexión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1630",
+      "from": "idea-0812",
+      "to": "idea-0763",
+      "kind": "relaciona",
+      "note": "Un paralelismo histórico se debe acotar a mecanismos comprobables y diferencias entre casos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1631",
+      "from": "idea-0813",
+      "to": "idea-0697",
+      "kind": "relaciona",
+      "note": "El papel de la moneda en mercados financieros puede medirse también en los activos de respaldo que se mantienen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1632",
+      "from": "idea-0814",
+      "to": "idea-0665",
+      "kind": "relaciona",
+      "note": "Una variación inusual requiere descartar explicaciones ordinarias con datos de mercado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1633",
+      "from": "idea-0815",
+      "to": "idea-0813",
+      "kind": "relaciona",
+      "note": "La estabilidad de una unidad y la facilidad para usarla son dimensiones diferentes de la adopción monetaria.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -57610,6 +59159,68 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 1789 de 1789 segmentos hasta 01:14:08. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F18": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "e139a71caf655f85a24a5ddb1ef2a3b21294f21f321e26d59bb5e11ab534d301",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 3578,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "5a320d287d1e74cafb100562bfd255d6be6b1ccf31ef97af05a1e3d5cb6f703d",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Predicciones y coyuntura, publicación de archivos, distinción entre recuentos, mandato de transparencia y tipos de material probatorio."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "92c461b203c1f81ea7ef0336a974ae048ca26dab8a04ee884bd1f2e0618d95c6",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Financiación e incentivos, inferencias a partir de contactos, cobertura periodística y continuidad bajo cambios de figuras públicas."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "2c1b3055b524948f60a8abe6321beff5a7819d34847ed5e841bc9bb1d39b783f",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Percepciones del proceso electoral, restricciones domésticas en política exterior, mediación, escenarios energéticos y vigencia de instrumentos internacionales."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "cf815ab5e8b3f4dcb19c5c92ec1e9335f6b60220ef3cd2317a082b6ad16f233e",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Afinidades y responsabilidades, correspondencia frente a decisiones, propuestas de reconstrucción, inversión y anuncios de acuerdos."
+        },
+        {
+          "start": 2400,
+          "end": 3000,
+          "sha256": "4ea3cd2797e6f0f820d6e92c3627e30a8e7b9276dd08b8019690976db3c76342",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Traducción y autenticidad de correspondencia, intermediación, genealogías tecnológicas, moderación y dependencia contractual."
+        },
+        {
+          "start": 3000,
+          "end": 3578,
+          "sha256": "2cd977c4704e7446e3626ae14a8ff790fee400928e348efb2866ebadf951f24a",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Suministro de centros de datos, valoración tecnológica, monedas estables, productos ligados a activos y criterios de adopción monetaria."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 3578 de 3578 segmentos hasta 01:52:49. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
