@@ -35254,6 +35254,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista presenta el cine como vía de acceso a figuras históricas y explica cómo completa sus vacíos documentales."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8300, 9800)",
+          "characterRange": [
+            8300,
+            9800
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado explica por qué las licencias narrativas pueden despertar curiosidad y aun así requerir un contraste para uso histórico."
         }
       ],
       "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
@@ -65806,6 +65819,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La síntesis sitúa en Timeo 25c–d el hundimiento y lo distingue de la datación de un fenómeno externo."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [96150, 99510)",
+          "characterRange": [
+            96150,
+            99510
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los lugares sugeridos en la conversación dependen de interpretaciones que requieren una cronología independiente del relato."
         }
       ],
       "documentaryReferences": [
@@ -66228,6 +66254,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista recurre a la estabilidad de las bases anchas para explicar formas piramidales de origen independiente."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21900, 23250)",
+          "characterRange": [
+            21900,
+            23250
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se plantea la estabilidad de la forma escalonada como explicación de su presencia en varios lugares."
         }
       ]
     },
@@ -66337,6 +66376,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20720, 23100)",
+          "characterRange": [
+            20720,
+            23100
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Las rampas e instrumentos se presentan como hipótesis cuya aplicación concreta sigue abierta."
         }
       ],
       "documentaryReferences": [
@@ -68630,6 +68682,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12750, 13950)",
+          "characterRange": [
+            12750,
+            13950
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo separa fases de Egipto y examina qué generalizaciones se pueden aplicar a todo el período."
         }
       ],
       "documentaryReferences": [
@@ -73210,6 +73275,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46180, 47950)",
+          "characterRange": [
+            46180,
+            47950
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se menciona la distinción entre cesarismo, dictaduras y alianza de César, Pompeyo y Craso."
         }
       ],
       "documentaryReferences": [
@@ -73248,6 +73326,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51240, 53270)",
+          "characterRange": [
+            51240,
+            53270
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se advierte que los Comentarios sobre las Galias se leen considerando la autorrepresentación de César."
         }
       ],
       "documentaryReferences": [
@@ -73324,6 +73415,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50170, 50850)",
+          "characterRange": [
+            50170,
+            50850
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo considera discutida la autenticidad de las palabras finales que se atribuyen a César."
         }
       ],
       "documentaryReferences": [
@@ -73519,6 +73623,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [67300, 69010)",
+          "characterRange": [
+            67300,
+            69010
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista diferencia el incendio del año 64, su atribución a Nerón y las imágenes populares posteriores."
         }
       ],
       "documentaryReferences": [
@@ -73981,6 +74098,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [74130, 76420)",
+          "characterRange": [
+            74130,
+            76420
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se explica la necesidad de considerar formación y coste de los gladiadores al evaluar cómo se organizaba el espectáculo."
         }
       ]
     },
@@ -74051,6 +74181,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76320, 78400)",
+          "characterRange": [
+            76320,
+            78400
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se distinguen procedencias sociales y condiciones diferentes de los participantes en la arena."
         }
       ]
     },
@@ -74831,6 +74974,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40120, 41420)",
+          "characterRange": [
+            40120,
+            41420
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado menciona la incertidumbre sobre los grupos conocidos como pueblos del mar."
         }
       ],
       "documentaryReferences": [
@@ -74924,6 +75080,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación distingue especialización, organización y potenciales tipos de trabajo forzado sin un censo de constructores."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15010, 17210)",
+          "characterRange": [
+            15010,
+            17210
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado distingue obligaciones laborales, propiedad sobre una persona y condiciones de distintos trabajadores."
         }
       ],
       "documentaryReferences": [
@@ -75046,6 +75215,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17490, 18080)",
+          "characterRange": [
+            17490,
+            18080
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista cita la protesta documentada de trabajadores del Reino Nuevo como indicio sobre organización laboral."
         }
       ],
       "documentaryReferences": [
@@ -75725,6 +75907,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30920, 35580)",
+          "characterRange": [
+            30920,
+            35580
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje identifica distintos soportes, recopilaciones y usos de textos funerarios."
         }
       ],
       "documentaryReferences": [
@@ -75952,6 +76147,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La primera respuesta presenta la cadena narrativa de Sais a Critias a través de Solón."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93600, 96250)",
+          "characterRange": [
+            93600,
+            96250
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación recurre al texto platónico como punto de partida del relato en lugar de aportar un registro histórico externo."
         }
       ],
       "documentaryReferences": [
@@ -76268,6 +76476,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42450, 45290)",
+          "characterRange": [
+            42450,
+            45290
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación discute cómo se proyectan sobre Cleopatra motivos personales y caracterizaciones cinematográficas."
         }
       ]
     },
@@ -76440,6 +76661,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27610, 29500)",
+          "characterRange": [
+            27610,
+            29500
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo introduce límites al inferir cámaras y conexiones aún no comprobadas."
         }
       ]
     },
@@ -81575,6 +81809,2086 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Perseus Digital Library · Critias, traducción de Robert Gregg Bury",
           "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1822",
+      "title": "Escala cronológica del juicio sobre la Edad Media",
+      "statement": "De Lys discute la etiqueta de oscuridad para un milenio y señala contactos de larga distancia. Comparar por región, fecha y práctica permite precisar qué continuidad o cambio se afirma.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3220, 4480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores permitirían evaluar una fase específica sin extender su tendencia a todos los siglos?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3220, 4480)",
+          "characterRange": [
+            3220,
+            4480
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1823",
+      "title": "Obras de cultura popular como entrada a preguntas históricas",
+      "statement": "De Lys relata cómo canciones, películas y videojuegos le sirven para plantear preguntas y contrastes. Su popularidad puede facilitar el acceso a un asunto que después requiere otras fuentes.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7890, 9820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elemento de la obra suscita la pregunta y cómo rastrear el contexto que quedó fuera de su narración?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7890, 9820)",
+          "characterRange": [
+            7890,
+            9820
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1824",
+      "title": "Identificación profesional y alcance de una atribución divulgativa",
+      "statement": "La entrevista distingue formación académica, actividad profesional y divulgación, y señala que un título abreviado puede desdibujar esas diferencias. Los argumentos históricos se comprueban por separado.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10330, 11820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acredita la firma del contenido y qué partes exigen examinar los documentos en que se apoya?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10330, 11820)",
+          "characterRange": [
+            10330,
+            11820
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1825",
+      "title": "Cálculo del personal y dependencia de un testimonio tardío",
+      "statement": "Las cifras para la obra de Guiza se atribuyen en parte a Heródoto y a estimaciones posteriores. Su comparación requiere especificar duración, turnos, tareas y método de cómputo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15640, 17430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cifra se refiere a trabajadores simultáneos, a personas movilizadas por turno o a una estimación total?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15640, 17430)",
+          "characterRange": [
+            15640,
+            17430
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1826",
+      "title": "Registro de ausencias en Deir el-Medina y distancia temporal de Guiza",
+      "statement": "La entrevista aproxima una lista de ausencias a una fecha muy antigua. El ostracón del British Museum se fecha en la dinastía XIX y aporta evidencia sobre el lugar y la época de sus trabajadores.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17490, 18635)",
+        "exactQuote": false
+      },
+      "inquiry": "¿A qué cuadrilla y período pertenece cada documento y qué extrapolación exigiría prueba adicional?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17490, 18635)",
+          "characterRange": [
+            17490,
+            18635
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "British Museum · ostracón con el registro de ausencias de trabajadores",
+          "url": "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg?hl=en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1827",
+      "title": "Una lectura de papiro como indicio de un enterramiento",
+      "statement": "Se presenta la nueva lectura de Filodemo como si se hubiera hallado la tumba de Platón. El proyecto de recuperación de los papiros aporta una interpretación textual sobre el jardín de la Academia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19120, 20480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hallazgo físico y qué cadena de identificación harían falta para afirmar que se localizó la tumba?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19120, 20480)",
+          "characterRange": [
+            19120,
+            20480
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "The Herculaneum Society · nueva lectura sobre los últimos días y enterramiento de Platón",
+          "url": "https://www.herculaneum.ox.ac.uk/index.php/2024/05/03/platos-last-days/"
+        },
+        {
+          "label": "Consiglio Nazionale delle Ricerche · proyecto GreekSchools y testimonios de Filodemo",
+          "url": "https://www.ilc.cnr.it/en/progetti/greekschools/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1828",
+      "title": "Cauce antiguo delimitado con datos remotos y testigos sedimentarios",
+      "statement": "La conversación menciona detección remota junto a las pirámides. El estudio de la rama Ahramat combina geometría observada por radar con datos de campo para reconstruir un cauce y proponer usos logísticos.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20340, 21780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puntos del trazado están comprobados y qué evidencia fecha su navegabilidad durante una obra concreta?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20340, 21780)",
+          "characterRange": [
+            20340,
+            21780
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ghoneim y colaboradores · ramal Ahramat del Nilo, teledetección y sedimentología",
+          "url": "https://www.nature.com/articles/s43247-024-01379-7"
+        }
+      ]
+    },
+    {
+      "id": "idea-1829",
+      "title": "Barreras funerarias y expectativas creadas por la ficción",
+      "statement": "La entrevista contrapone accesos y cierres difíciles de atravesar con trampas de aventura. La función de una barrera se investiga a partir de su posición, desgaste, reapertura y contexto constructivo.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26910, 29060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rastros distinguen cierre, protección ritual, control de acceso y reutilización del espacio?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26910, 29060)",
+          "characterRange": [
+            26910,
+            29060
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1830",
+      "title": "Título editorial del Libro de los Muertos y soportes antiguos",
+      "statement": "La conversación asocia el título moderno a Lepsius. El repertorio funerario circuló en combinaciones y soportes antiguos, y sus textos se relacionan con tradiciones anteriores sin corresponder a un ejemplar único.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [30900, 35400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia entre Textos de las Pirámides, Textos de los Sarcófagos y corpus del Libro de los Muertos por época, soporte y uso?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30900, 35400)",
+          "characterRange": [
+            30900,
+            35400
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "University College London · títulos, transmisión y compilación del Libro de los Muertos",
+          "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bdquestions.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1831",
+      "title": "Ascendencia documentada y asignación moderna de una apariencia a Cleopatra",
+      "statement": "La conversación distingue la dinastía ptolemaica de las imágenes contemporáneas. Descendencia, representación monetaria y apariencia física deben evaluarse según qué personas y objetos están identificados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41620, 45130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ramas familiares siguen abiertas y qué valor representativo puede atribuirse a monedas, estatuas y restos con identidad discutida?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41620, 45130)",
+          "characterRange": [
+            41620,
+            45130
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1832",
+      "title": "Memoria fundacional y evidencia del poblamiento temprano de Roma",
+      "statement": "La entrevista contrapone leyendas sobre Eneas y Rómulo con el poblamiento anterior. Los relatos fundacionales y la evidencia arqueológica responden a preguntas diferentes sobre el surgimiento de la ciudad.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48000, 49640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite datar arqueológicamente un asentamiento y qué presenta la tradición literaria como acto fundador?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48000, 49640)",
+          "characterRange": [
+            48000,
+            49640
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1833",
+      "title": "Exónimo bárbaro como categoría del observador",
+      "statement": "El entrevistado explica el uso de una etiqueta para grupos externos y la distancia entre el término y el estereotipo moderno. Una denominación común puede abarcar comunidades y formas políticas distintas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57510, 59780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién aplica la denominación en cada pasaje y cómo se puede identificar a las poblaciones descritas?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57510, 59780)",
+          "characterRange": [
+            57510,
+            59780
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1834",
+      "title": "Derrota concreta y proyección retrospectiva sobre una frontera",
+      "statement": "De Lys vincula Teutoburgo con los límites de la expansión romana y con diferencias culturales posteriores. La continuidad de una frontera y sus efectos a largo plazo requieren evidencias de más períodos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59980, 61450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios posteriores presentan continuidad con la campaña y cuáles tienen causas documentadas propias?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59980, 61450)",
+          "characterRange": [
+            59980,
+            61450
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1835",
+      "title": "Anecdotario de corte y caracterización política de un emperador",
+      "statement": "La entrevista enumera episodios pintorescos de emperadores. Evaluar las intenciones atribuidas exige comparar fuentes literarias, fechas de composición y convenciones sobre el mal gobernante.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [61480, 65690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos corroboran una decisión pública y qué parte depende de una anécdota hostil o tardía?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [61480, 65690)",
+          "characterRange": [
+            61480,
+            65690
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1836",
+      "title": "Inauguración del anfiteatro y capacidad estimada de un espectáculo",
+      "statement": "La entrevista vacila sobre fecha y aforo. El anfiteatro flavio se inauguró en el año 80 bajo Tito. La capacidad debe explicitarse como estimación de plazas y no confundirse con la asistencia de una jornada.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70330, 72140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del aforo puede estimarse a partir del edificio y qué depende de datos sobre distribución y ocupación?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70330, 72140)",
+          "characterRange": [
+            70330,
+            72140
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parco archeologico del Colosseo · historia del anfiteatro flavio",
+          "url": "https://colosseo.it/en/area/the-colosseum/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1837",
+      "title": "Un gesto pictórico como fuente de recepción y no de protocolo romano",
+      "statement": "Pollice Verso, obra de Gérôme de 1872, fijó una imagen moderna del veredicto al gladiador. El sentido de las expresiones latinas y el gesto antiguo requieren cotejos independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80160, 82470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sabemos por el cuadro sobre recepción decimonónica y qué permiten inferir los testimonios antiguos sobre el gesto?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80160, 82470)",
+          "characterRange": [
+            80160,
+            82470
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Phoenix Art Museum · Pollice Verso, Jean-Léon Gérôme, 1872",
+          "url": "https://phxart.org/blog/pollice-verso/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1838",
+      "title": "Categorías eróticas antiguas y alcance de las etiquetas modernas",
+      "statement": "La entrevista compara vocabulario griego, normas de estatus y lecturas posteriores de vínculos literarios. Una categoría moderna no puede inferirse directamente de un papel social o un pasaje aislado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [82700, 88280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué describe cada testimonio sobre afecto, práctica, edad, estatus y género literario, y qué clasificación añade el intérprete?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82700, 88280)",
+          "characterRange": [
+            82700,
+            88280
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1839",
+      "title": "Función de un edificio y contexto de la iconografía en Pompeya",
+      "statement": "La entrevista conecta imágenes y recuentos de posibles establecimientos. Importa distinguir habitaciones, edificios y piezas movidas de su lugar de hallazgo, además de explicitar los criterios de identificación.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [89160, 92300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinación de distribución, inscripciones y contexto material sostiene una clasificación funcional?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [89160, 92300)",
+          "characterRange": [
+            89160,
+            92300
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Archeologico Nazionale di Napoli · Gabinete Secreto y procedencias",
+          "url": "https://www.museoarcheologiconapoli.it/en/portfolio-item/secret-room/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1840",
+      "title": "Censura museística y procedencias de los objetos vesubianos",
+      "statement": "El Gabinete Secreto de Nápoles reúne piezas de varios contextos y pasó por restricciones de exhibición. Su historia permite distinguir el uso antiguo de los objetos y su clasificación moderna.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [90220, 91780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la interpretación al recuperar las procedencias domésticas, públicas o de otra clase que reunió el museo?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [90220, 91780)",
+          "characterRange": [
+            90220,
+            91780
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Archeologico Nazionale di Napoli · Gabinete Secreto y procedencias",
+          "url": "https://www.museoarcheologiconapoli.it/en/portfolio-item/secret-room/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1841",
+      "title": "Confusión entre la Atenas ideal y su rival atlante",
+      "statement": "Al resumir la Atlántida, la entrevista le atribuye el papel de sociedad perfecta. En Timeo y Critias, Atenas encarna el modelo político que afronta el conflicto y la prosperidad atlante se asocia a una historia de expansión y decadencia.",
+      "kind": "objecion",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [93710, 96310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasajes caracterizan a cada ciudad y de qué manera distingue el relato abundancia de excelencia?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93710, 96310)",
+          "characterRange": [
+            93710,
+            96310
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Perseus Digital Library · Platón, Timeo",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg031.perseus-eng2/"
+        },
+        {
+          "label": "Perseus Digital Library · Platón, Critias",
+          "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0059.tlg032.perseus-eng2/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1842",
+      "title": "Compatibilidad geográfica y evidencia independiente para una identificación",
+      "statement": "La entrevista recorre candidaturas a Atlántida asociadas con rasgos compartidos, como cercanía al mar o inundaciones. Una identificación requiere predicciones específicas que permitan diferenciar lugares candidatos y verificar sus fechas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [96480, 99510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conjunto de evidencias independientes podría descartar candidatos pese a parecidos superficiales?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [96480, 99510)",
+          "characterRange": [
+            96480,
+            99510
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1843",
+      "title": "Función de una inscripción rúnica y forma de conservar memoria",
+      "statement": "La conversación contrasta el uso de runas con la existencia de una historiografía escrita. Una inscripción testimonial conserva nombres, relaciones o actos de memoria aun cuando el corpus conservado sea de alcance limitado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [102820, 105170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué géneros de escritura sobreviven en piedra y qué prácticas de escritura quedan fuera de ese registro?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102820, 105170)",
+          "characterRange": [
+            102820,
+            105170
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1844",
+      "title": "Crónica exterior, saga tardía y traducción de experiencias nórdicas",
+      "statement": "La entrevista combina el testimonio de Ibn Fadlan sobre los rus con relatos orales fijados posteriormente. Procedencia, población observada y tiempo transcurrido delimitan lo que puede generalizarse.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [105250, 107920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aportan por separado un testigo de una ruta concreta y una saga puesta por escrito generaciones después?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [105250, 107920)",
+          "characterRange": [
+            105250,
+            107920
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1845",
+      "title": "Redes fluviales y heterogeneidad de las expediciones nórdicas",
+      "statement": "El invitado enumera comercio, asentamiento, incursión y servicio al emperador oriental. Esos fines pueden coexistir en una trayectoria sin que cada expedición represente una conquista territorial.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [108550, 111250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se distingue un asentamiento de tránsito, un mercado, un enclave político y un canal de reclutamiento?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [108550, 111250)",
+          "characterRange": [
+            108550,
+            111250
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1846",
+      "title": "Diversidad de la población vikinga frente a una imagen homogénea",
+      "statement": "El trabajo de Margaryan y colaboradores documenta estructura regional y ascendencias diversas en individuos de época vikinga. Los restos aportan evidencia poblacional sin definir una identidad social por rasgos físicos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [113550, 115630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se relacionan muestras de regiones y períodos distintos con las categorías que emplean las fuentes escritas?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [113550, 115630)",
+          "characterRange": [
+            113550,
+            115630
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Margaryan y colaboradores · estructura poblacional de época vikinga",
+          "url": "https://www.nature.com/articles/s41586-020-2688-8"
+        }
+      ]
+    },
+    {
+      "id": "idea-1847",
+      "title": "Sexo identificado y actividad interpretada en la tumba Bj.581 de Birka",
+      "statement": "Los análisis identifican como mujer a la persona enterrada. El ajuar y contexto sustentan una interpretación individual y abren preguntas sobre frecuencia, roles y diferencias regionales.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [117230, 119420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué patrones comparables harían falta para pasar de este entierro a una estimación para el conjunto de la población?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [117230, 119420)",
+          "characterRange": [
+            117230,
+            119420
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Price y colaboradores · reevaluación contextual de la tumba Bj.581 de Birka",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/viking-warrior-women-reassessing-birka-chamber-grave-bj581/7CC691F69FAE51DDE905D27E049FADCD"
+        }
+      ]
+    },
+    {
+      "id": "idea-1848",
+      "title": "Un casco conservado y la iconografía popular de cuernos",
+      "statement": "Los cascos conservados y sus fechas son evidencias materiales, mientras que los cuernos de la iconografía popular requieren rastrear una recepción artística posterior. El registro preserva una muestra incompleta.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [119500, 120600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué apoyan los hallazgos sobre el diseño conocido y qué queda abierto sobre equipo perdido o representaciones rituales?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [119500, 120600)",
+          "characterRange": [
+            119500,
+            120600
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Museum of Denmark · cascos de época vikinga conservados",
+          "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1849",
+      "title": "Presencia nórdica fechada y atribución personal de una llegada",
+      "statement": "En L’Anse aux Meadows hay restos arqueológicos nórdicos. La datación de madera trabajada sitúa una actividad en 1021, mientras la identidad del participante no se deduce de la fecha.",
+      "kind": "objecion",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [120790, 123160)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pruebas conectan el enclave con una expedición nombrada por las sagas y qué establece la fecha material por sí sola?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [120790, 123160)",
+          "characterRange": [
+            120790,
+            123160
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · sitio histórico nacional de L’Anse aux Meadows",
+          "url": "https://whc.unesco.org/en/list/4/"
+        },
+        {
+          "label": "Kuitems y colaboradores · prueba de presencia europea en América en 1021",
+          "url": "https://www.nature.com/articles/s41586-021-03972-8"
+        }
+      ]
+    },
+    {
+      "id": "idea-1850",
+      "title": "Conversión colectiva, relato de ruptura y persistencia de costumbres",
+      "statement": "La conversación menciona la adopción del cristianismo en la asamblea islandesa y un relato local sobre abandonar símbolos antiguos. Un acuerdo público y la transformación de prácticas privadas pueden seguir ritmos diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [123780, 124980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se puede reconstruir sobre la decisión de la asamblea y qué testimonios muestran la continuidad de usos anteriores?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [123780, 124980)",
+          "characterRange": [
+            123780,
+            124980
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1851",
+      "title": "Cruzada, inquisición medieval y fundación del tribunal español",
+      "statement": "La entrevista agrupa persecución de los cátaros, inquisiciones y política de los Reyes Católicos. Sus autoridades, instrumentos y fechas deben distinguirse al reconstruir quién ordenó cada proceso.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [125520, 131330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mandato y jurisdicción justificaban la actuación en cada caso y qué parte correspondía a autoridades civiles?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [125520, 131330)",
+          "characterRange": [
+            125520,
+            131330
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · antecedentes medievales y Santo Oficio español",
+          "url": "https://press.vatican.va/roman_curia/congregations/cfaith/storia/documents/rc_con_cfaith_storia_20150319_promuovere-custodire-fede_sp.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1852",
+      "title": "Comparación de procesos por brujería entre jurisdicciones",
+      "statement": "Para cotejar España, territorios alemanes o Escocia conviene definir qué autoridades reciben denuncias, abren procesos y dictan penas. Los registros conservados permiten comparar casos con criterios uniformes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [132770, 135110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción corresponde a acusaciones, condenas y ejecuciones, y qué parte del archivo se conserva para cada lugar?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [132770, 135110)",
+          "characterRange": [
+            132770,
+            135110
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Edimburgo · fuentes del Survey of Scottish Witchcraft",
+          "url": "https://witches.hca.ed.ac.uk/sources/"
+        },
+        {
+          "label": "Archivo Histórico Provincial de Álava · catálogo con memorial de Alonso de Salazar Frías y expedientes de la época",
+          "url": "https://web.araba.eus/documents/1247685/1249244/AHPA_Brujas-Sorginak_catalogo%2Bexpo.pdf/24f05f35-573b-359c-f799-2c0fd046a3a6#page=102"
+        }
+      ]
+    },
+    {
+      "id": "idea-1853",
+      "title": "Denuncias repetidas y examen de corroboración en Zugarramurdi",
+      "statement": "La entrevista alude a acusaciones locales y a respuestas institucionales distintas. El memorial de Alonso de Salazar Frías permite estudiar qué comprobaciones se intentaron después del proceso de Logroño.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [133020, 134740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo distingue el expediente una denuncia de la constatación independiente de un hecho?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [133020, 134740)",
+          "characterRange": [
+            133020,
+            134740
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivo Histórico Provincial de Álava · catálogo con memorial de Alonso de Salazar Frías y expedientes de la época",
+          "url": "https://web.araba.eus/documents/1247685/1249244/AHPA_Brujas-Sorginak_catalogo%2Bexpo.pdf/24f05f35-573b-359c-f799-2c0fd046a3a6#page=102"
+        }
+      ]
+    },
+    {
+      "id": "idea-1854",
+      "title": "Disponibilidad de un tratado y prueba de su aplicación judicial",
+      "statement": "La conversación presenta el Malleus maleficarum como repertorio de creencias y criterios de sospecha. Datar su impresión y localizar citas en expedientes permite evaluar su influencia caso por caso.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [137350, 139860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos prueban que un tribunal utilizó sus categorías o procedimientos?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [137350, 139860)",
+          "characterRange": [
+            137350,
+            139860
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Library of Congress · ficha y reproducción del Malleus maleficarum",
+          "url": "https://www.loc.gov/item/2012663406/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1855",
+      "title": "Tratamiento funerario y atribución de una práctica apotropaica",
+      "statement": "La entrevista menciona enterramientos interpretados como precauciones ante el regreso de los muertos. La interpretación se evalúa mediante su contexto, cronología y comparación con otras prácticas de la región.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [140650, 141840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia local permite vincular la disposición de un entierro con una creencia determinada?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [140650, 141840)",
+          "characterRange": [
+            140650,
+            141840
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1856",
+      "title": "Vlad III, el Drácula literario y recepción nacional",
+      "statement": "La conversación conecta al gobernante de Valaquia con relatos de violencia, la novela de Bram Stoker y un uso político posterior. Las notas del escritor y la historia de recepción permiten probar qué rasgos llegaron a cada versión.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [143800, 150040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos se remontan a la biografía, cuáles a tradiciones literarias y cuáles aparecen en usos políticos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [143800, 150040)",
+          "characterRange": [
+            143800,
+            150040
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Rosenbach Museum and Library · guía de los materiales y notas de Bram Stoker",
+          "url": "https://www.rosenbach.org/s/Bram-Stoker-Collection-Guide.pdf"
+        },
+        {
+          "label": "English Heritage · investigación de Stoker, Whitby y formación de la novela",
+          "url": "https://www.english-heritage.org.uk/visit/places/whitby-abbey/history-and-stories/dracula/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1857",
+      "title": "Higiene medieval y representatividad de casos memorables",
+      "statement": "La conversación contrapone casos particulares, objetos y costumbres para discutir un estereotipo europeo. Comparar lugares y grupos requiere distinguir existencia de baños, acceso y frecuencia de uso.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [150050, 155180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tipos de documentos sirven para pasar de una práctica atestiguada a una estimación de su frecuencia?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [150050, 155180)",
+          "characterRange": [
+            150050,
+            155180
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1858",
+      "title": "Origen documentado de la peste negra y reconstrucción de su llegada a Europa",
+      "statement": "La entrevista narra una única secuencia y excluye Escandinavia. Los estudios históricos y de restos antiguos permiten examinar rutas múltiples y documentan peste en el norte de Europa.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [155180, 157230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué establecen por separado los testimonios de cada puerto y la datación de restos de epidemias contemporáneas?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [155180, 157230)",
+          "characterRange": [
+            155180,
+            157230
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OpenStax · reconstrucción histórica de la peste negra entre Asia y Europa",
+          "url": "https://openstax.org/books/world-history-volume-1/pages/16-3-the-black-death-from-east-to-west"
+        },
+        {
+          "label": "Guellil y colaboradores · dispersión histórica de la peste y muestras de Europa septentrional",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8488627/"
+        },
+        {
+          "label": "Hannah Barker · rutas y registros de la peste en el mar Negro",
+          "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/711596"
+        }
+      ]
+    },
+    {
+      "id": "idea-1859",
+      "title": "Ritmos sectoriales de innovación y transmisión medieval",
+      "statement": "De Lys discute la imagen de retroceso uniforme mediante ejemplos técnicos y culturales y con la transmisión de textos. Su evaluación exige una cronología para cada dominio y un mapa de los mediadores.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [157250, 161980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el balance si se comparan conservación, traducción e innovación con indicadores específicos para cada siglo?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [157250, 161980)",
+          "characterRange": [
+            157250,
+            161980
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1860",
+      "title": "Derecho alegado, práctica y abuso en relaciones señoriales",
+      "statement": "La conversación pone en duda un derecho general de pernada y distingue pactos e idealizaciones del feudalismo. Cada caso debe separarse por jurisdicción, norma, registro de aplicación y coerción efectiva.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [162360, 165580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clase de documento sostendría un derecho formal y qué testimonios registrarían un abuso al margen de ese derecho?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [162360, 165580)",
+          "characterRange": [
+            162360,
+            165580
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1861",
+      "title": "Un texto normativo tardío y la diversidad de prácticas samuráis",
+      "statement": "El Hagakure recoge enseñanzas de Yamamoto Tsunetomo en el siglo XVIII. Su condición de testimonio normativo permite estudiar un ideal de conducta en su contexto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [165550, 169020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corroboración necesitaría inferir de ese texto un código seguido varios siglos antes en distintas casas?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [165550, 169020)",
+          "characterRange": [
+            165550,
+            169020
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Columbia University · extractos de Hagakure y contexto de Yamamoto Tsunetomo",
+          "url": "https://www.columbia.edu/itc/eacp/japanworks/ps/japan/hakagure_wilson_version.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1862",
+      "title": "Reformas del Estado y pérdida de privilegios en el Japón Meiji",
+      "statement": "La entrevista contrapone una lectura heroica del final samurái a los cambios de estatus y estipendios. Las reformas permiten formular hipótesis directas sobre los intereses en conflicto.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [171480, 172600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decretos afectaron a los grupos movilizados y qué diferencias locales muestran sus reclamaciones?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [171480, 172600)",
+          "characterRange": [
+            171480,
+            172600
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National Diet Library · reformas iniciales del Estado moderno japonés",
+          "url": "https://www.ndl.go.jp/modern/e/cha1/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1863",
+      "title": "Oficios de información en guerra y arquetipo moderno del ninja",
+      "statement": "El invitado y su referencia a un novelista distinguen los agentes históricos de información del personaje vestido y caracterizado por la ficción. Para comparar ambos hay que datar usos, fuentes y motivos representados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [172680, 175250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos atribuyen un papel histórico específico y cuándo aparecen sus convenciones visuales posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [172680, 175250)",
+          "characterRange": [
+            172680,
+            175250
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1864",
+      "title": "Apropiación moderna de un código antiguo en la propaganda militar",
+      "statement": "La entrevista relaciona la memoria de los samuráis con discursos del Japón del siglo XX. El parentesco retórico se examina mediante documentos de propaganda y recepción, conservando el contexto de cada período.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [175320, 177820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué expresiones aparecen documentadas en ambos momentos y qué añade un contexto de movilización estatal muy posterior?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [175320, 177820)",
+          "characterRange": [
+            175320,
+            177820
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1865",
+      "title": "Autoría discutida y transmisión de relatos sobre la piratería atlántica",
+      "statement": "La obra firmada por Charles Johnson empezó a publicarse en 1724 y su atribución a Defoe es discutida. La novela de Stevenson, publicada como libro en 1883, representa una etapa posterior de recepción literaria.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [179840, 182650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relatos se corroboran mediante archivos contemporáneos y cuáles se repiten desde una misma tradición editorial?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [179840, 182650)",
+          "characterRange": [
+            179840,
+            182650
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Southampton · Rebecca James, ediciones y atribución de A General History of the Pyrates",
+          "url": "https://eprints.soton.ac.uk/452410/"
+        },
+        {
+          "label": "Edición de Edimburgo de Stevenson · cronología de las obras",
+          "url": "https://robert-louis-stevenson.org/works-chronology/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1866",
+      "title": "Desmovilización y oportunidad económica en regiones de piratería",
+      "statement": "La entrevista conecta el final de la guerra de Sucesión española con desplazamientos de marineros. Esa explicación requiere examinar cambios de empleo, fechas y distintos puertos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [181230, 182620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes permitirían comparar trayectorias laborales a ambos lados de los acuerdos de paz?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [181230, 182620)",
+          "characterRange": [
+            181230,
+            182620
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1867",
+      "title": "Patente de corso y alcance jurisdiccional de un mandato",
+      "statement": "La conversación distingue actividades autorizadas por una corona y actos calificados como piratería. La vigencia y las condiciones de la patente forman parte de la clasificación de cada caso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [184540, 187800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué persona, objetivo, plazo y zona abarca cada autorización conservada y quién reconoce su validez?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [184540, 187800)",
+          "characterRange": [
+            184540,
+            187800
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1868",
+      "title": "Tamaño de una confederación pirata y diferencia entre flota y mando directo",
+      "statement": "Se cita a Cheng I Sao con cifras agregadas de barcos y personas. Reconstruir una confederación requiere distinguir sus escuadras, alianzas y liderazgo así como el alcance de la rendición negociada.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [188260, 191760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué momento y qué componente de la organización cuentan cada una de las estimaciones?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [188260, 191760)",
+          "characterRange": [
+            188260,
+            191760
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Queen Anne’s Revenge Project · Cheng I Sao y la confederación pirata de China",
+          "url": "https://www.qaronline.org/blog/2020-06-20/pirate-profile-cheng-i-sao"
+        }
+      ]
+    },
+    {
+      "id": "idea-1869",
+      "title": "Acusaciones, condenas y ejecuciones en Salem como recuentos diferentes",
+      "statement": "La conversación reúne alegaciones iniciales, expansión de denuncias y condenas. Los expedientes de Massachusetts distinguen etapas del proceso y permiten verificar las diecinueve ejecuciones por ahorcamiento de 1692.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [192550, 197050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el balance al contar por separado a personas denunciadas, procesadas, ejecutadas o fallecidas en custodia?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [192550, 197050)",
+          "characterRange": [
+            192550,
+            197050
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Massachusetts Archives · expedientes judiciales de Salem",
+          "url": "https://digitalarchives.sec.state.ma.us/uncategorised/SO_c029b931-fbfa-49d0-b95c-7030a64d37e8/"
+        },
+        {
+          "label": "Massachusetts Archives · cronología, composición y resultados de los juicios de Salem",
+          "url": "https://digitalarchives.sec.state.ma.us/the-trials/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1870",
+      "title": "Tribunal colonial de Salem y atribución a ministros religiosos",
+      "statement": "La entrevista atribuye el tribunal a reverendos. La documentación identifica una comisión colonial, el Court of Oyer and Terminer, y permite estudiar la influencia religiosa por separado de la autoridad judicial.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [197430, 200410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién nombra, acusa, testifica y decide en los documentos contemporáneos?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [197430, 200410)",
+          "characterRange": [
+            197430,
+            200410
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Massachusetts Archives · expedientes judiciales de Salem",
+          "url": "https://digitalarchives.sec.state.ma.us/uncategorised/SO_c029b931-fbfa-49d0-b95c-7030a64d37e8/"
+        },
+        {
+          "label": "Massachusetts Archives · cronología, composición y resultados de los juicios de Salem",
+          "url": "https://digitalarchives.sec.state.ma.us/the-trials/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1871",
+      "title": "Estatura histórica, unidad de medida y caricatura política",
+      "statement": "La conversación discute la imagen de un Napoleón muy bajo. Su estatura requiere considerar el sistema de medidas y un grupo contemporáneo comparable, mientras las imágenes documentan cómo circuló el estereotipo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [200750, 203000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros de estatura son comparables y qué aportan las imágenes sobre su recepción?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [200750, 203000)",
+          "characterRange": [
+            200750,
+            203000
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1872",
+      "title": "Codificación napoleónica y continuidad de la esclavitud colonial",
+      "statement": "El Código civil de 1804 y la ley colonial de 1802 documentan decisiones de ámbitos distintos. Su coexistencia permite examinar qué derechos se ampliaron, limitaron o excluyeron según territorio y condición jurídica.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [204160, 208980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ámbitos y poblaciones abarca cada texto y cómo varió su aplicación en las colonias?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [204160, 208980)",
+          "characterRange": [
+            204160,
+            208980
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondation Napoléon · promulgación del Código civil francés",
+          "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-promulgation-du-code-civil-des-francais-21-mars-1804"
+        },
+        {
+          "label": "Fondation Napoléon · ley colonial francesa de 20 de mayo de 1802",
+          "url": "https://www.napoleon.org/histoire-des-2-empires/articles/document-loi-relative-a-la-traite-des-noirs-et-au-regime-des-colonies-20-mai-1802-30-floreal-an-x"
+        }
+      ]
+    },
+    {
+      "id": "idea-1873",
+      "title": "Reparto formal del poder y consolidación política en el Consulado",
+      "statement": "La conversación cuenta una anécdota sobre el nombre de Bonaparte al explicar su primacía. Los actos consulares y la cronología de cambios de régimen permiten comprobar decisiones institucionales al margen de esa anécdota.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [209600, 213370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias se asignaron mediante normas y qué mecanismo documentado convirtió una primacía en gobierno imperial?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [209600, 213370)",
+          "characterRange": [
+            209600,
+            213370
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondation Napoléon · cronología del Consulado y del Primer Imperio",
+          "url": "https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1874",
+      "title": "Dos abdicaciones y pruebas para explicar la caída napoleónica",
+      "statement": "La conversación separa la intervención aliada de 1814, el retorno desde Elba y la nueva abdicación en 1815. Las hipótesis sobre una batalla o sobre la salud del emperador tienen menor alcance que identificar la secuencia política.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [214100, 217420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos documentan cada cambio de poder y qué evidencia independiente apoyaría una causa particular de la derrota?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [214100, 217420)",
+          "characterRange": [
+            214100,
+            217420
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondation Napoléon · cronología del Consulado y del Primer Imperio",
+          "url": "https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1875",
+      "title": "Acceso a la corte e influencia atribuida a Rasputín",
+      "statement": "La entrevista vincula la confianza de los Romanov en Rasputín con una posible influencia sobre decisiones. Proximidad, reputación y autoría efectiva de una decisión requieren documentos diferenciados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [218850, 222350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombramientos, cartas o decisiones dejan una atribución comprobable y qué rumores quedan sin corroboración?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [218850, 222350)",
+          "characterRange": [
+            218850,
+            222350
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1876",
+      "title": "Litigio por un personaje reconocible y origen de una convención cinematográfica",
+      "statement": "La entrevista vincula el pleito de Irina Youssoupoff por su representación en una película sobre Rasputín con los avisos de ficción. El caso está documentado y la historia general de esos avisos exige revisar otros precedentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [223760, 225380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resolvió el tribunal y qué documentos de producción vinculan el pleito con un cambio en el uso de avisos?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [223760, 225380)",
+          "characterRange": [
+            223760,
+            225380
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Hansard · mención parlamentaria de Youssoupoff contra Metro-Goldwyn-Mayer",
+          "url": "https://hansard.parliament.uk/lords/1966-05-25/debates/28139179-bfbc-4a12-a010-eba705f3bdb0/LordsChamber"
+        }
+      ]
+    },
+    {
+      "id": "idea-1877",
+      "title": "Dos hallazgos de restos Romanov y alcance de la identificación familiar",
+      "statement": "La conversación mezcla la primera exhumación con el hallazgo de otros dos restos en 2007. El estudio genético vincula estos últimos con Alexéi y una hermana y descarta la supervivencia de una de las hijas.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [225420, 227440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué establece el parentesco en cada hallazgo y qué identidad individual requiere evidencia adicional?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [225420, 227440)",
+          "characterRange": [
+            225420,
+            227440
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Coble y colaboradores · identificación de los dos hijos Romanov localizados en 2007",
+          "url": "https://doi.org/10.1371/journal.pone.0004838"
+        }
+      ]
+    },
+    {
+      "id": "idea-1878",
+      "title": "Simetría de facciones como decisión narrativa de un videojuego",
+      "statement": "La conversación critica que un videojuego organice la Revolución francesa en dos bandos comparables. Los intereses, competencias y responsabilidades de los actores históricos requieren fuentes que no dependen de la estructura jugable.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [229800, 232940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué simplifica la selección de dos facciones y qué diferencias históricas desaparecen al equipararlas?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [229800, 232940)",
+          "characterRange": [
+            229800,
+            232940
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1879",
+      "title": "Experiencia ártica y alcance de una generalización nacional",
+      "statement": "En el cierre, el invitado distingue su vida en el norte de Suecia de la experiencia en otras ciudades. Los testimonios locales deben situarse según lugar, momento y condiciones personales.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F50",
+        "title": "The Wild Project #284 - Miguel de Lys | La verdad sobre las Pirámides, La Atlántida, Quema de brujas",
+        "author": "Miguel de Lys y Jordi Wild",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [240400, 246210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué haría falta para comparar un patrón observado en una ciudad pequeña con una afirmación sobre todo el país?",
+      "evidence": [
+        {
+          "sourceId": "F50",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [240400, 246210)",
+          "characterRange": [
+            240400,
+            246210
+          ],
+          "speaker": "Miguel de Lys y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -105762,6 +108076,528 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Una denominación traducida conserva una mediación que conviene documentar al hacer una identificación material.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2640",
+      "from": "idea-1822",
+      "to": "idea-0468",
+      "kind": "ejemplifica",
+      "note": "Una periodización amplia no describe por sí sola el comportamiento de cada fase.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2641",
+      "from": "idea-1823",
+      "to": "idea-0586",
+      "kind": "relaciona",
+      "note": "La función de entrada a la investigación puede coexistir con licencias de ficción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2642",
+      "from": "idea-1824",
+      "to": "idea-1823",
+      "kind": "precisa",
+      "note": "La entrada divulgativa requiere identificar el contexto y la autoridad que respalda cada afirmación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2643",
+      "from": "idea-1825",
+      "to": "idea-1656",
+      "kind": "precisa",
+      "note": "Un número de trabajadores sólo puede compararse si están definidas sus condiciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2644",
+      "from": "idea-1826",
+      "to": "idea-1651",
+      "kind": "matiza",
+      "note": "Los documentos del Reino Nuevo tienen un alcance laboral y cronológico específico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2645",
+      "from": "idea-1827",
+      "to": "idea-1562",
+      "kind": "permite_contrastar",
+      "note": "Un indicio sobre un lugar y el descubrimiento material requieren registros diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2646",
+      "from": "idea-1828",
+      "to": "idea-1411",
+      "kind": "precisa",
+      "note": "Un cauce identificado aporta restricciones para reconstruir rutas de transporte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2647",
+      "from": "idea-1829",
+      "to": "idea-1432",
+      "kind": "relaciona",
+      "note": "Reconstruir función o itinerario exige comprobar relaciones físicas entre pasajes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2648",
+      "from": "idea-1830",
+      "to": "idea-1668",
+      "kind": "precisa",
+      "note": "El acceso a los textos depende de sus soportes y versiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2649",
+      "from": "idea-1831",
+      "to": "idea-1608",
+      "kind": "precisa",
+      "note": "La autorrepresentación tiene un alcance distinto de una reconstrucción fenotípica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2650",
+      "from": "idea-1832",
+      "to": "idea-1822",
+      "kind": "relaciona",
+      "note": "Las divisiones generales requieren precisar qué hechos y tipos de prueba definen sus comienzos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2651",
+      "from": "idea-1833",
+      "to": "idea-1685",
+      "kind": "relaciona",
+      "note": "El punto de referencia forma parte del significado de las categorías geográficas e históricas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2652",
+      "from": "idea-1834",
+      "to": "idea-1833",
+      "kind": "relaciona",
+      "note": "Una frontera política y las categorías que usan los actores deben reconstruirse según época y contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2653",
+      "from": "idea-1835",
+      "to": "idea-1607",
+      "kind": "relaciona",
+      "note": "La circulación de una versión memorable no fija su fiabilidad como testimonio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2654",
+      "from": "idea-1836",
+      "to": "idea-1629",
+      "kind": "precisa",
+      "note": "La cronología de construcción antecede al análisis de sesiones y fases del anfiteatro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2655",
+      "from": "idea-1837",
+      "to": "idea-1624",
+      "kind": "matiza",
+      "note": "El funcionamiento económico del espectáculo y la iconografía de su recepción son evidencias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2656",
+      "from": "idea-1838",
+      "to": "idea-1833",
+      "kind": "relaciona",
+      "note": "Las categorías históricas dependen de su agente y contexto de uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2657",
+      "from": "idea-1839",
+      "to": "idea-1829",
+      "kind": "relaciona",
+      "note": "Una función arquitectónica requiere evidencias adicionales a una impresión visual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2658",
+      "from": "idea-1840",
+      "to": "idea-1839",
+      "kind": "precisa",
+      "note": "Las decisiones de colección pueden separar piezas de las relaciones contextuales necesarias para interpretar su uso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2659",
+      "from": "idea-1841",
+      "to": "idea-1807",
+      "kind": "permite_contrastar",
+      "note": "La decadencia atlante se entiende respecto de una jerarquía de valores en el propio diálogo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2660",
+      "from": "idea-1842",
+      "to": "idea-1420",
+      "kind": "precisa",
+      "note": "Fechar por separado el relato y los depósitos evita interpretar una coincidencia como identificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2661",
+      "from": "idea-1843",
+      "to": "idea-1842",
+      "kind": "relaciona",
+      "note": "Reconocer las propiedades de un tipo de prueba ayuda a valorar su capacidad de corroboración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2662",
+      "from": "idea-1844",
+      "to": "idea-1843",
+      "kind": "precisa",
+      "note": "La perspectiva y el soporte determinan qué aspectos se conservan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2663",
+      "from": "idea-1845",
+      "to": "idea-1844",
+      "kind": "matiza",
+      "note": "El testimonio de una ruta aporta información local sobre una red más amplia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2664",
+      "from": "idea-1846",
+      "to": "idea-1845",
+      "kind": "permite_contrastar",
+      "note": "La movilidad de las redes puede compararse con patrones poblacionales sin identificarlos automáticamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2665",
+      "from": "idea-1847",
+      "to": "idea-1846",
+      "kind": "matiza",
+      "note": "La resolución de una atribución individual no establece por sí sola frecuencias sociales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2666",
+      "from": "idea-1848",
+      "to": "idea-1837",
+      "kind": "ejemplifica",
+      "note": "Un motivo de recepción moderna necesita una cadena de evidencia para atribuirse a la época representada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2667",
+      "from": "idea-1849",
+      "to": "idea-1844",
+      "kind": "permite_contrastar",
+      "note": "La arqueología puede corroborar presencia y cronología sin validar todos los nombres de un relato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2668",
+      "from": "idea-1850",
+      "to": "idea-1844",
+      "kind": "relaciona",
+      "note": "Los relatos retrospectivos preservan versiones de un cambio religioso que conviene cotejar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2669",
+      "from": "idea-1851",
+      "to": "idea-1822",
+      "kind": "precisa",
+      "note": "La unidad cronológica adecuada depende de la institución y de la jurisdicción que se estudia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2670",
+      "from": "idea-1852",
+      "to": "idea-1851",
+      "kind": "precisa",
+      "note": "Comparar tribunales exige identificar primero sus competencias y documentación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2671",
+      "from": "idea-1853",
+      "to": "idea-1852",
+      "kind": "ejemplifica",
+      "note": "Un expediente localizado permite reconstruir la distancia entre acusación y conclusión judicial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2672",
+      "from": "idea-1854",
+      "to": "idea-1851",
+      "kind": "precisa",
+      "note": "La circulación de un tratado y la competencia institucional se verifican por registros diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2673",
+      "from": "idea-1855",
+      "to": "idea-1839",
+      "kind": "relaciona",
+      "note": "La función atribuida a un contexto material se establece mediante relaciones y comparaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2674",
+      "from": "idea-1856",
+      "to": "idea-1837",
+      "kind": "ejemplifica",
+      "note": "Una imagen cultural posterior puede fijar la lectura de un personaje histórico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2675",
+      "from": "idea-1857",
+      "to": "idea-1822",
+      "kind": "precisa",
+      "note": "La generalización sobre un milenio requiere datos ajustados por región y práctica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2676",
+      "from": "idea-1858",
+      "to": "idea-1857",
+      "kind": "matiza",
+      "note": "La higiene urbana y la distribución de una epidemia son hipótesis con evidencias y alcances diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2677",
+      "from": "idea-1859",
+      "to": "idea-1822",
+      "kind": "ejemplifica",
+      "note": "El marco medieval contiene procesos que avanzan a escalas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2678",
+      "from": "idea-1860",
+      "to": "idea-1851",
+      "kind": "relaciona",
+      "note": "Determinar quién tenía competencia es previo a comparar prácticas atribuidas a una época.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2679",
+      "from": "idea-1861",
+      "to": "idea-1859",
+      "kind": "matiza",
+      "note": "Una tradición textual documenta su contexto de formulación y requiere pruebas para remontarla.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2680",
+      "from": "idea-1862",
+      "to": "idea-1861",
+      "kind": "matiza",
+      "note": "El ideal de conducta y los intereses institucionales son dimensiones diferentes de la explicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2681",
+      "from": "idea-1863",
+      "to": "idea-1837",
+      "kind": "ejemplifica",
+      "note": "Una convención visual puede sobrevivir con independencia de las funciones históricas que dice representar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2682",
+      "from": "idea-1864",
+      "to": "idea-1861",
+      "kind": "relaciona",
+      "note": "La recepción tardía puede seleccionar y transformar elementos de un texto anterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2683",
+      "from": "idea-1865",
+      "to": "idea-1856",
+      "kind": "ejemplifica",
+      "note": "La repetición de rasgos literarios se puede rastrear al distinguir ediciones y archivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2684",
+      "from": "idea-1866",
+      "to": "idea-1865",
+      "kind": "relaciona",
+      "note": "La cronología de los relatos puede cotejarse con transiciones laborales verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2685",
+      "from": "idea-1867",
+      "to": "idea-1851",
+      "kind": "relaciona",
+      "note": "La denominación jurídica depende de un mandato y de la autoridad que lo aplica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2686",
+      "from": "idea-1868",
+      "to": "idea-1867",
+      "kind": "matiza",
+      "note": "El estatuto y el tamaño de una organización marítima pueden cambiar según el acuerdo y su fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2687",
+      "from": "idea-1869",
+      "to": "idea-1852",
+      "kind": "permite_contrastar",
+      "note": "Un mismo criterio de recuento permite comparar expedientes sin equiparar sistemas judiciales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2688",
+      "from": "idea-1870",
+      "to": "idea-1869",
+      "kind": "precisa",
+      "note": "Identificar al órgano que procesa permite verificar las decisiones del expediente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2689",
+      "from": "idea-1871",
+      "to": "idea-1837",
+      "kind": "relaciona",
+      "note": "La cronología de una imagen repetida permite estudiar la memoria visual por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2690",
+      "from": "idea-1872",
+      "to": "idea-1867",
+      "kind": "relaciona",
+      "note": "El alcance territorial y personal de cada norma debe comprobarse expresamente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2691",
+      "from": "idea-1873",
+      "to": "idea-1610",
+      "kind": "permite_contrastar",
+      "note": "Comparar transiciones políticas exige examinar cómo se alteran instituciones bajo formas de continuidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2692",
+      "from": "idea-1874",
+      "to": "idea-1873",
+      "kind": "precisa",
+      "note": "La cronología de actos públicos permite distinguir cambios de régimen de anécdotas causales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2693",
+      "from": "idea-1875",
+      "to": "idea-1835",
+      "kind": "relaciona",
+      "note": "Las anécdotas de corte requieren contrastar su circulación con efectos políticos documentados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2694",
+      "from": "idea-1876",
+      "to": "idea-1823",
+      "kind": "precisa",
+      "note": "La atribución cinematográfica puede tener consecuencias comprobables que van más allá de la licencia narrativa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2695",
+      "from": "idea-1877",
+      "to": "idea-1875",
+      "kind": "permite_contrastar",
+      "note": "El análisis de los restos permite cotejar un episodio que circuló asociado a leyendas sobre la corte.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2696",
+      "from": "idea-1878",
+      "to": "idea-1823",
+      "kind": "ejemplifica",
+      "note": "La plausibilidad narrativa de un producto cultural se puede examinar junto a sus omisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2697",
+      "from": "idea-1879",
+      "to": "idea-1846",
+      "kind": "relaciona",
+      "note": "Las poblaciones reunidas bajo un nombre general conservan diferencias de lugar y período.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -109060,6 +111896,100 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 12.554 caracteres UTF-16 de la conversación recuperada. Se distingue la síntesis generada de sus contrastes con los diálogos y las fuentes de historia de la filosofía."
+    },
+    "F50": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "b5236bc8ccaa08fbc4181a3c408cbd53a1afead81f5c304196a00e41ed55b111",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 251787,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 22000,
+          "sha256": "3dfaa8b13999cfe65177e9f43bdaeb6711a04e9ae7041224c8f192aabc7f6613",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Apertura, divulgación, periodización egipcia, mano de obra, archivos, papiros, prospección y transporte."
+        },
+        {
+          "start": 22000,
+          "end": 47500,
+          "sha256": "24ebe35ec650693ed9e732182cb5c5f1dae812c17f18e81a97dec53497ba47f4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Construcción monumental, contextos funerarios, textos, cronología egipcia, Cleopatra y transición a Roma."
+        },
+        {
+          "start": 47500,
+          "end": 72200,
+          "sha256": "622e75a772a9d05add0ff4114d8046cad1c2dfff215d48e987d67313136baf56",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Fundación de Roma, República, César, Augusto, expansión, corte imperial, incendio y anfiteatro."
+        },
+        {
+          "start": 72200,
+          "end": 96800,
+          "sha256": "2823cbce32949fad19e01a753f77d0d60b1c952dfe1e62e311141bc38c878634",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Espectáculo y gladiadores, recepción, sexualidad antigua, Pompeya, narrativa atlante y cultura popular."
+        },
+        {
+          "start": 96800,
+          "end": 121800,
+          "sha256": "185ef43d3a1aed6730e8b7e462dabf93817fb405bc8371f2598010d9ccb0b545",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Localizaciones de Atlántida, límites de la inferencia, escritura rúnica, testigos, movilidad, Birka y cascos."
+        },
+        {
+          "start": 121800,
+          "end": 147000,
+          "sha256": "693d7757b42c9c67b9b6382b7960ed14663df3535876a78962b5620fae16a4a2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Presencia nórdica en América, cristianización, inquisiciones, Zugarramurdi, Malleus y tradiciones sobre Vlad."
+        },
+        {
+          "start": 147000,
+          "end": 171600,
+          "sha256": "c1be636c6cf2255b7df5a464421199e49870120d9c64cbb79ef5481d6ebd5c9c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Recepción de Drácula, higiene y peste, tecnología medieval, delegación señorial y códigos samuráis."
+        },
+        {
+          "start": 171600,
+          "end": 197000,
+          "sha256": "b082cef8bd62bbf23a59e5121659e04832d55ec4f9081220dd1d2f193c83836d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Reformas Meiji, figuras del espionaje, apropiación militar, piratería, fuentes y primeras acusaciones de Salem."
+        },
+        {
+          "start": 197000,
+          "end": 223000,
+          "sha256": "16b4e5f88d7e2599e1d81017acd5e444d9b74b4f9309a1585af04992beb44c82",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Autoridad colonial de Salem, tópicos napoleónicos, derecho y transiciones, corte rusa y rumores sobre Rasputín."
+        },
+        {
+          "start": 223000,
+          "end": 251787,
+          "sha256": "b5286806977626600efd54fc93e7b00348874f7c2e51d6b8eb65a1f6df158b8d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Recepción cinematográfica, restos Romanov, facciones en videojuegos, coda cultural y cierre de la entrevista."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 251.787 caracteres UTF-16 de los subtítulos recuperados sin minutaje. Las fichas identifican afirmaciones de la conversación y enlazan documentos para contrastar fechas, instituciones, registros materiales y recepción cultural. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
