@@ -1,0 +1,128 @@
+import assert from "node:assert/strict";
+import {execFileSync} from "node:child_process";
+import fs from "node:fs";
+import vm from "node:vm";
+import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
+
+const {nodes, edges, entries, aliases, tracker, window, html} = loadTelaranaGraph();
+const graph = window.IdeaLabGraph3D;
+const reviews = window.IDEA_TELARANA_THEME_REVIEW;
+const canonicals = new Set(nodes.map(node => node.id));
+const topics = new Set(graph.topics.map(topic => topic.id));
+assert.equal(canonicals.size, nodes.length, "IDs canónicos duplicados");
+assert.ok(Object.keys(reviews).length > 0, "Falta el registro editorial");
+assert.equal(new Set(graph.topics.map(topic => topic.label)).size, topics.size, "Etiquetas temáticas duplicadas");
+const globalCriteria = new Set(["diplomacia", "cooperacion", "fuente_geopolitica"]);
+const generalCriteria = new Set([
+ "actividad", "contexto_documentado", "contexto_historico", "contexto_insuficiente",
+ "contexto_regional", "disciplina", "documentacion_espanola", "ficcion", "identidad",
+ "identidad_pendiente", "instituciones_civiles", "instituciones_eclesiasticas",
+ "obra_fuente", "publicacion", ...globalCriteria
+]);
+for (const [id, entry] of Object.entries(reviews)) {
+ assert(canonicals.has(id) || canonicals.has(aliases[id]), "Revisión huérfana: "+id);
+ assert(Array.isArray(entry) && entry.length === 2, "Formato de revisión inválido: "+id);
+ const [topic, reason] = entry;
+ assert(topics.has(topic) && typeof reason === "string" && generalCriteria.has(reason.split(": ")[0]),
+        "Tema o criterio inválido: "+id);
+ if (topic === "global")
+  assert(globalCriteria.has(reason.split(": ")[0]), "Asignación global sin un criterio geopolítico: "+id);
+ if (topic === "pendiente")
+  assert(["contexto_insuficiente", "identidad_pendiente"].includes(reason.split(": ")[0]),
+         "Debe explicarse la incertidumbre: "+id);
+}
+const conflicts = graph.setEntityAliases(Object.entries(aliases));
+assert.equal(conflicts.length, 0, "Temas explícitos incompatibles tras fusionar alias: "+JSON.stringify(conflicts));
+const aliasesReviewed = new Map(Object.entries(aliases)
+ .filter(([alias]) => Object.hasOwn(reviews, alias))
+ .map(([alias, id]) => [id, reviews[alias]]));
+for (const node of nodes) {
+ const review = Object.hasOwn(reviews,node.id) ? reviews[node.id] : aliasesReviewed.get(node.id);
+ assert(review,"Entidad nueva sin revisar: "+node.id);
+ assert.equal(graph.classifyTopic(node),review[0],"Se perdió el tema revisado: "+node.id);
+}
+// Nombres normalizados equivalentes se auditan sin fusionar ni modificar sus registros.
+const byName = new Map();
+for (const node of nodes) {
+ const key = node.name.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+ const topic = graph.classifyTopic(node);
+ if (byName.has(key)) assert.equal(topic,byName.get(key),"Identidad repetida con temas distintos: "+node.name);
+ byName.set(key,topic);
+}
+assert.equal(graph.classifyTopic({name:"Perfil sin identificar",topic3d:"global",note:"espionaje"}),"pendiente");
+assert.equal(graph.classifyTopic({name:"Ejemplo de corte medieval",topic3d:"global"}),"historia");
+assert.equal(graph.classifyTopic({name:"Tratado internacional de cooperación",topic3d:"global"}),"global");
+
+for (const [id, expected] of [
+ ["f76-almutaman","historia"], ["on-donald-trump","global"], ["f05-abalos","espana"],
+ ["f75-nvidia","tecnologia"], ["libro-sapiens-homo-sapiens","ciencia"],
+ ["libro-esto-no-existe-ana-orantes","sociedad"], ["libro-1984","cultura"],
+ ["f29-elizabeth-lane","pendiente"], ["on-x-twitter","tecnologia"], ["f82-x-twitter","tecnologia"]
+]) {
+ const node = nodes.find(item => item.id === id);
+ assert(node,"Caso de referencia ausente: "+id);
+ assert.equal(graph.classifyTopic({...node,topic3d:"global"}),expected);
+}
+const rawAliases = Object.entries(aliases).filter(([alias,id])=>alias!==id);
+const example = rawAliases.find(([alias,id])=>!Object.hasOwn(reviews,alias) && Object.hasOwn(reviews,id));
+assert(example,"Falta un alias de prueba real");
+const [exampleAlias,exampleId] = example;
+const isolatedWindow = {IDEA_TELARANA_THEME_REVIEW:{
+ [exampleAlias]: ["global","diplomacia"],
+ [exampleId]: ["historia","identidad"],
+ alternate: ["ciencia","disciplina"]
+}};
+vm.runInNewContext(fs.readFileSync("la-telarana/graph-3d.js","utf8"),{window:isolatedWindow});
+const isolatedGraph = isolatedWindow.IdeaLabGraph3D;
+const relationAliases = [[exampleAlias,exampleId],["alternate","incoming"],[exampleAlias,"incoming"]];
+assert.equal(isolatedGraph.setEntityAliases(relationAliases).length,2,"Debe informar conflictos de los alias");
+assert.equal(isolatedGraph.classifyTopic({id:exampleId,topic3d:"global"}),"historia","Gana el ID canónico");
+assert.equal(isolatedGraph.classifyTopic({id:"incoming",topic3d:"global"}),"pendiente","Conflicto sin criterio canónico");
+isolatedGraph.setEntityAliases([...relationAliases].reverse());
+assert.equal(isolatedGraph.classifyTopic({id:exampleId}),"historia","La decisión no depende del orden de carga");
+isolatedGraph.setEntityAliases([["alternate","new-canonical"]]);
+assert.equal(isolatedGraph.classifyTopic({id:"new-canonical",topic3d:"global"}),"ciencia","Se conserva un tema explícito del alias");
+
+const topicCounts = Object.fromEntries([...topics].map(id=>[id,0]));
+for (const id of topics) {
+ const subset = graph.filterByTopic(nodes,edges,id);
+ const ids = new Set(subset.nodes.map(node=>node.id));
+ assert(subset.edges.every(edge=>ids.has(edge.a) && ids.has(edge.b)),"Arista fuera del filtro");
+ assert(subset.nodes.every(node=>graph.classifyTopic(node)===id),"Tema incongruente");
+ topicCounts[id] = subset.nodes.length;
+}
+assert.equal(Object.values(topicCounts).reduce((a,b)=>a+b,0),nodes.length);
+assert(html.includes('graph.topics.find(') && html.includes('engine.filterByTopic('),
+       "El listado y el filtro temático deben usar el clasificador del grafo");
+
+function anomalousGlobalBatch(assigned) {
+ const global = assigned.filter(item => item?.[0] === "global");
+ if (global.length < 12 || global.length / assigned.length < 0.8) return false;
+ const explicitReasons = new Set(global.filter(([, reason])=>reason.includes(": "))
+  .map(([, reason])=>reason.split(": ")[1].trim().toLowerCase()));
+ return explicitReasons.size <= global.length / 2;
+}
+assert(anomalousGlobalBatch(Array.from({length:20},()=>["global","diplomacia"])));
+assert(anomalousGlobalBatch(Array.from({length:20},()=>["global","diplomacia: Misma explicación copiada"])));
+assert(!anomalousGlobalBatch(Array.from({length:20},(_,i)=>["global","diplomacia: Expediente específico de política exterior "+i])));
+for (const entry of entries) {
+ const visible = tracker.filter(nodes,edges,new Set([entry.id])).nodes;
+ assert(!anomalousGlobalBatch(visible.map(node=>reviews[node.id] || aliasesReviewed.get(node.id))),
+        "Concentración global sin justificación individual en "+entry.id);
+}
+
+const base = process.argv[2] || "";
+if (/^[0-9a-f]{40}$/i.test(base) && !/^0+$/.test(base)) {
+ const location = base+":la-telarana/entity-theme-review.js";
+ const file = execFileSync("git",["ls-tree","--name-only",base,"la-telarana/entity-theme-review.js"],{encoding:"utf8"});
+ if (file.trim()) {
+  const prior = {window:{}};
+  vm.runInNewContext(execFileSync("git",["show",location],{encoding:"utf8"}),prior);
+  const old = prior.window.IDEA_TELARANA_THEME_REVIEW;
+  for (const [id, [topic,reason]] of Object.entries(reviews)) {
+   if (topic==="global" && (!Object.hasOwn(old,id) || old[id][0]!=="global"))
+    assert(reason.split(": ")[1]?.length>=18,"Alta global sin justificación individual: "+id);
+  }
+ }
+}
+console.log("Temas verificados:",nodes.length,"entidades,",rawAliases.length,"alias y",entries.length,"entradas de procedencia.",topicCounts);

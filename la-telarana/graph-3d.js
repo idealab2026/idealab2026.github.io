@@ -1,32 +1,86 @@
 (function(){
 "use strict";
-const topics=[["inteligencia","Inteligencia","#76d0ec"],["oriente","Oriente Medio","#e6b978"],["espana","España","#b9a3ea"],["historia","Historia","#ec8f89"],["iglesia","Iglesia y Vaticano","#d4bbef"],["tecnologia","Tecnología","#8bdbbd"],["finanzas","Finanzas y poder","#bbd68c"],["global","Política internacional","#e6ad91"]];
-const groups={
-inteligencia:"mossad kidón metsada shin-bet servicio-cni cia mi6 unidad-8200 dgst-marruecos dgse-francia si-australia policia-guardia-civil eric-frattini jorge-dezcallar meir-amit danny-yatom yossi-cohen meir-dagan david-barnea tamir-pardo roman-gofman alberto-saiz john-ratcliffe",
-oriente:"david-ben-gurion golda-meir ali-hassan-salameh ilich-ramirez-sanchez ahmed-bouchiki shimon-peres hussein-jordania ahmed-yassin abdel-aziz-al-rantisi yitzhak-shamir mahmoud-abbas ehud-barak yasser-arafat ariel-sharon benjamin-netanyahu ali-khamenei mojtaba-khamenei gamal-abdel-nasser hamas hizbula septiembre-negro autoridad-palestina fuerzas-israel guardia-revolucionaria sayeret-matkal",
-espana:"roberto-vaquero jose-maria-irujo alberto-martin-artajo david-rubio denis-paredes pau-botella alicia-sanz juan-carlos-gumucio fernando-grande-marlaska manuel-llamas pedro-sanchez begona-gomez pablo-iglesias hispantv",
-historia:"meir-tobianski adolf-eichmann herbert-cukurs otto-skorzeny wolfgang-lotz josef-mengele benito-mussolini adolf-hitler francisco-franco leon-degrelle",
-iglesia:"vaticano santa-sede curia-romana benedicto-xvi francisco-papa leon-xiv paolo-gabriele jorge-mario-bergoglio iglesia-catolica instituto-obras-religion",
-tecnologia:"elon-musk peter-thiel alex-karp sam-altman palantir tesla spacex x-twitter openai",
-finanzas:"robert-maxwell ghislaine-maxwell jeffrey-epstein howard-lutnick george-soros scott-bessent larry-fink jamie-dimon open-society cantor-fitzgerald blackrock jpmorgan rothschild",
-global:"donald-trump jd-vance marco-rubio felipe-gonzalez emmanuel-macron peter-magyar nicolas-maduro delcy-rodriguez angela-merkel bill-clinton george-w-bush agencia-alemania"
-};
-const tagged={};for(const [topic,names] of Object.entries(groups))for(const slug of names.split(" ")){tagged["on-"+slug]=topic;tagged["vf150-"+slug]=topic}
+const topics = [
+ ["inteligencia", "Inteligencia", "#76d0ec"],
+ ["oriente", "Oriente Medio", "#e6b978"],
+ ["espana", "España", "#b9a3ea"],
+ ["historia", "Historia", "#ec8f89"],
+ ["iglesia", "Iglesia y Vaticano", "#d4bbef"],
+ ["tecnologia", "Tecnología", "#8bdbbd"],
+ ["finanzas", "Finanzas y poder", "#bbd68c"],
+ ["global", "Política internacional", "#e6ad91"],
+ ["ciencia", "Ciencia y salud", "#73c7d2"],
+ ["cultura", "Cultura y medios", "#dd9ebe"],
+ ["sociedad", "Sociedad e instituciones", "#c1c8ed"],
+ ["pendiente", "Tema por revisar", "#a9b5b8"]
+];
+const topicIds = new Set(topics.map(([id]) => id));
+const publishedReviews = new Map(Object.entries(window.IDEA_TELARANA_THEME_REVIEW || {}));
+const isReview = entry => Array.isArray(entry) && topicIds.has(entry[0]) && typeof entry[1] === "string" && entry[1].trim();
+let reviewById = publishedReviews;
 const clip=(n,a,b)=>Math.max(a,Math.min(b,n));
-// Identidad y jurisdicción prevalecen sobre etiquetas antiguas heredadas al
-// fusionar fuentes. No inferir el tema de una persona por acusaciones en sus notas.
-function classifyTopic(n){
- if(!n)return "global";
- const normalized=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
- const name=normalized(n.name),kind=normalized(n.kind),subtitle=normalized(n.subtitle);
- const spanishParty=/^(?:partido popular(?: pp| espana)?|pp|psoe|partido socialista obrero espanol|vox|podemos|sumar|ciudadanos|eh bildu|junts per catalunya)$/;
- const spanishCase=/^caso (?:gurtel|koldo|kitchen|noos|ere(?: de andalucia)?)$/;
- if(spanishParty.test(name)||spanishCase.test(name)||
-    (kind==="partido politico"&&/\bespanol\b/.test(subtitle)))return "espana";
- if(n.topic3d&&topics.some(t=>t[0]===n.topic3d))return n.topic3d;
- if(tagged[n.id])return tagged[n.id];
- const text=(String(n.name||"")+" "+String(n.subtitle||"")).toLowerCase();
- return /mossad|inteligenc|espionaj|secreto/.test(text)?"inteligencia":/israel|iran|palestin|hamás|hamas|egipt/.test(text)?"oriente":/españ|congreso|gobierno español/.test(text)?"espana":/nazi|guerra mundial/.test(text)?"historia":/tecnol|software|digital/.test(text)?"tecnologia":/banc|financ|invers/.test(text)?"finanzas":"global";
+
+// Un registro canónico tiene prioridad. Una revisión de un alias sólo se hereda
+// si las revisiones registradas para esa identidad coinciden en el tema.
+function setEntityAliases(aliases) {
+ const resolved = new Map(publishedReviews);
+ const candidates = new Map();
+ for (const [alias, canonical] of aliases) {
+  const review = publishedReviews.get(alias);
+  if (alias === canonical || !isReview(review)) continue;
+  if (!candidates.has(canonical)) candidates.set(canonical, []);
+  candidates.get(canonical).push({alias, review});
+ }
+ const conflicts = [];
+ for (const [id, entries] of candidates) {
+  const direct = publishedReviews.get(id);
+  const choices = new Set(entries.map(({review}) => review[0]));
+  if (isReview(direct)) choices.add(direct[0]);
+  if (choices.size > 1) {
+   conflicts.push({id, entries, direct});
+   if (!isReview(direct)) resolved.delete(id);
+  } else if (!isReview(direct)) {
+   resolved.set(id, entries[0].review);
+  }
+ }
+ reviewById = resolved;
+ return conflicts;
+}
+
+const normalize = value => String(value || "").normalize("NFD")
+ .replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const spanishIdentity = /^(?:partido popular(?: pp| espana)?|pp|psoe|partido socialista obrero espanol|vox|podemos|sumar|ciudadanos|eh bildu|junts per catalunya|caso (?:gurtel|koldo|kitchen|noos|ere(?: de andalucia)?))$/;
+const signals = [
+ ["historia", /\b(?:medieval|taifa|antiguo egipto|arqueolog\w*|segunda guerra mundial|nazi\w*)\b/],
+ ["iglesia", /\b(?:vaticano|santa sede|curia romana|pontificado)\b/],
+ ["inteligencia", /\b(?:mossad|contrainteligencia|espionaje|servicios? de inteligencia|servicios? secretos)\b/],
+ ["tecnologia", /\b(?:inteligencia artificial|software|semiconductores|aprendizaje automatico|robotica)\b/],
+ ["ciencia", /\b(?:biologia|genetica|epidemiologia|bioquimica|especie|genero biologico)\b/],
+ ["finanzas", /\b(?:banca|banco central|finanzas|economista|mercados financieros)\b/],
+ ["oriente", /\b(?:gaza|israel|palestin\w*|iran|libano|oriente medio)\b/],
+ ["cultura", /\b(?:literatura|poeta|novelista|personaje ficticio|cineasta|periodista)\b/],
+ ["sociedad", /\b(?:demografia|politica social|bienestar social|sociedad civil|derechos civiles)\b/],
+ ["global", /\b(?:politica exterior|relaciones internacionales|tratado internacional|organizacion intergubernamental|alianza transatlantica|organismo supranacional|partido popular europeo)\b/]
+];
+
+// La revisión explícita prevalece. Un tema legado orienta si es específico;
+// «global» sin revisión requiere indicios positivos. Las notas no se clasifican.
+function classifyTopic(node) {
+ if (!node) return "pendiente";
+ const review = reviewById.get(node.id);
+ if (isReview(review)) return review[0];
+ const name = normalize(node.name), subtitle = normalize(node.subtitle), kind = normalize(node.kind);
+ if (spanishIdentity.test(name) || (kind === "partido politico" && /\bespanol\b/.test(subtitle))) return "espana";
+ if (node.topic3d !== "global" && topicIds.has(node.topic3d)) return node.topic3d;
+ const identity = name + " " + subtitle + " " + kind;
+ return signals.find(([, pattern]) => pattern.test(identity))?.[0] || "pendiente";
+}
+
+function filterByTopic(nodes, edges, topic) {
+ if (!topicIds.has(topic)) return {nodes, edges};
+ const visible = nodes.filter(node => classifyTopic(node) === topic);
+ const ids = new Set(visible.map(node => node.id));
+ return {nodes: visible, edges: edges.filter(edge => ids.has(edge.a) && ids.has(edge.b))};
 }
 const defaultTopics=topics;
 function make(options){
@@ -259,8 +313,11 @@ function make(options){
    const count=caps.get(group(a.n))?.count||1;
    a.want=visualRadius(a.p)*clip(1.05-.13*Math.log10(Math.max(1,count/70)),.72,1);
   }
-  const maxShift=clip(10+zoom*10,10,26);
-  for(let iter=0;iter<6;iter++){
+  // En un disco denso y estrecho, más margen mantiene visibles los marcadores.
+  const denseMobileGalaxy=!conceptualRelations&&representation==="galaxy"&&w<600&&items.length>2400;
+  const maxShift = denseMobileGalaxy ? 27 : clip(10+zoom*10,10,26);
+  const passes = denseMobileGalaxy ? 12 : 6;
+  for(let iter=0;iter<passes;iter++){
    const delta=items.map(()=>({x:0,y:0}));
    nearbyPairs(items,14,2,(i,j)=>{
     const a=items[i],b=items[j];let x=b.p.x-a.p.x,y=b.p.y-a.p.y,d=Math.hypot(x,y);
@@ -276,12 +333,13 @@ function make(options){
     if(len>maxShift){p.x=a.ox+x*maxShift/len;p.y=a.oy+y*maxShift/len}
    });
   }
+  const gap = denseMobileGalaxy ? .38 : .55;
   let largest=0;
   for(const a of items){a.outer=a.want+Math.min(1.5,a.want*.35);largest=Math.max(largest,a.outer)}
   nearbyPairs(items,Math.max(8,largest*2.3+2),2,(i,j)=>{
    const a=items[i],b=items[j],d=Math.hypot(a.p.x-b.p.x,a.p.y-b.p.y);
    // Painted radius <= 1.14 times the path radius; leave a visible gap.
-   const max=Math.max(.035,(d-.55)/2.30);
+   const max=Math.max(.035,(d-gap)/2.30);
    a.outer=Math.min(a.outer,max);b.outer=Math.min(b.outer,max);
   });
   for(const a of items){
@@ -742,7 +800,7 @@ function make(options){
  canvas.addEventListener("gestureend",e=>{e.preventDefault();lastGestureScale=1},{passive:false});
  new ResizeObserver(redraw).observe(canvas);
  return {
-  topics:topics.map(t=>({id:t[0],label:t[1]})),
+  topics:topics.map(([id,label,color])=>({id,label,color})),
   setData(a,b){
    nodes=a;edges=b;index.clear();for(const n of a)index.set(n.id,n);
    // Al cambiar el subgrafo, limpiar etiquetas y zonas de clic del estado previo.
@@ -786,5 +844,5 @@ function make(options){
   isMotionEnabled(){return motionEnabled},redraw
  };
 }
-window.IdeaLabGraph3D={create:make,topics:topics.map(t=>({id:t[0],label:t[1]})),classifyTopic};
+window.IdeaLabGraph3D={create:make,topics:topics.map(([id,label,color])=>({id,label,color})),classifyTopic, filterByTopic, setEntityAliases};
 })();

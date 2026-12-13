@@ -537,6 +537,7 @@ body.graph-expanded{overflow:hidden}
 /* El listado reúne todas las entidades: debe desplazarse dentro del panel,
    cuya altura permanece fija para preservar la disposición del cuaderno lateral. */
 .graph-panel.entity-list-view{overflow:hidden}
+.graph-panel[data-entity-theme].entity-list-view #motion3d,.graph-panel[data-entity-theme].entity-list-view #dimension-toggle{display:none}
 .graph-panel.entity-list-view #gallery{
  display:grid;
  width:100%;
@@ -553,6 +554,7 @@ body.graph-expanded{overflow:hidden}
  grid-auto-rows:max-content;
  padding:43px 18px 20px;
 }
+.graph-panel[data-entity-theme].entity-list-view #gallery{padding-top:63px}
 .graph-panel.entity-list-view #gallery:focus-visible{
  outline:2px solid var(--warm);
  outline-offset:-4px;
@@ -708,7 +710,7 @@ body.graph-expanded{overflow:hidden}
 <aside class="panel inspector" id="inspector" aria-label="Información de la idea seleccionada"><button type="button" id="inspector-drawer-close" class="inspector-drawer-close" aria-label="Deseleccionar idea o relación" title="Cerrar ficha" hidden>×</button><span class="sectionlabel">Cuaderno de investigación</span><div class="overview"><div class="metric"><b id="stat-ideas">0</b><span>Ideas</span></div><div class="metric"><b id="stat-links">0</b><span>Enlaces totales</span></div><div class="metric"><b id="stat-evidence">0</b><span>Con referencias</span></div></div><div id="details" aria-live="polite"></div></aside></div>
 <p class="privacy"><strong>Privacidad:</strong> La Telaraña es una consulta pública de solo lectura. Las ideas, sus relaciones y el progreso de análisis conceptual se cargan desde archivos de IDEA LAB, independientemente de los datos de entidades. Las referencias a fuentes documentan argumentos y testimonios, no hechos corroborados. La nota de lectura inicial sigue pendiente de identificación bibliográfica.</p>
 </main>
-<script src="../graph-3d.js?v=20261208-ideas-shared"></script>
+<script src="../graph-3d.js?v=20261213-temas1"></script>
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
 <script src="../biblioteca-capitulos.js?v=20261213-f88-06"></script>

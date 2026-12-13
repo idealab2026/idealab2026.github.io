@@ -70,6 +70,10 @@ jobs:
         run: node scripts/test_telarana_fullscreen_search.mjs
       - name: Validar distribución 3D y gestos de zoom
         run: node scripts/test_telarana_3d.mjs
+      - name: Validar clasificación temática y deduplicación de todas las entidades
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: node scripts/test_telarana_themes.mjs "$BASE_SHA"
       - name: Validar evidencia arqueológica F37 (2026) y límites de atribución
         run: node scripts/test_telarana_f37_nuevas_fuentes_20261124.mjs
       - name: Validar esquema 2D de vecinos directos y navegación
@@ -454,6 +458,7 @@ jobs:
           cp la-telarana/fuente-37-contrastes-20261124.js dist/la-telarana/fuente-37-contrastes-20261124.js
           cp la-telarana/person-biographies.js dist/la-telarana/person-biographies.js
           cp la-telarana/layout-seed-v2.js dist/la-telarana/layout-seed-v2.js
+          cp la-telarana/entity-theme-review.js dist/la-telarana/entity-theme-review.js
           cp la-telarana/graph-3d.js dist/la-telarana/graph-3d.js
           cp la-telarana/local-relations-2d.js dist/la-telarana/local-relations-2d.js
           cp la-telarana/source-catalog-public.js dist/la-telarana/source-catalog-public.js

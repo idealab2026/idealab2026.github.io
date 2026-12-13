@@ -14,7 +14,9 @@ assert(canvasFill&&/height:\s*100%;/.test(canvasFill[1]),'3D canvas must fill it
 let time=0;
 const frames=[];
 const env={
- window:{matchMedia(){return{matches:false}}},
+ window:{matchMedia(){return{matches:false}}, IDEA_TELARANA_THEME_REVIEW: Object.fromEntries(
+  Array.from({length:138},(_,i)=>i).flatMap(i=>[
+   ['global-'+i,['global','diplomacia']], ['dense-global'+i,['global','diplomacia']]]))},
  document:{hidden:false},
  performance:{now:()=>time},
  requestAnimationFrame(fn){frames.push(fn);return frames.length},
@@ -24,7 +26,7 @@ const env={
 };
 vm.runInNewContext(source,env);
 const Graph=env.window.IdeaLabGraph3D;
-assert.equal(Graph.topics.length,8);
+assert.equal(Graph.topics.length,12);
 assert.equal(Graph.topics.find(x=>x.id==="iglesia")?.label,"Iglesia y Vaticano","Falta sector Vaticano");
 assert.equal(Graph.topics.find(x=>x.id==='historia')?.label,'Historia','la categoría no debe nombrarse Historia y nazismo');
 
@@ -36,7 +38,11 @@ const topicCases=[
  [{id:"rd26-vox",name:"Vox",kind:"Partido político",subtitle:"Partido político español",topic3d:"global"},"espana"],
  [{id:"psoe",name:"PSOE",kind:"Organización",topic3d:"global"},"espana"],
  [{id:"epp",name:"Partido Popular Europeo",kind:"Organización",topic3d:"global"},"global"],
- [{id:"historic",name:"Batalla de Stalingrado",kind:"Acontecimiento",topic3d:"historia"},"historia"]
+ [{id:"historic",name:"Batalla de Stalingrado",kind:"Acontecimiento",topic3d:"historia"},"historia"],
+ [{id:"reino-taifa",name:"Rey de la taifa",subtitle:"Monarca medieval",topic3d:"global"},"historia"],
+ [{id:"ambiguo",name:"Mención sin identificar",note:"Tratado internacional; no describe a la entidad",topic3d:"global"},"pendiente"],
+ [{id:"biologia",name:"Homo sapiens",kind:"Especie",topic3d:"global"},"ciencia"],
+ [{id:"publicacion",name:"Novelista",kind:"Persona",topic3d:"global"},"cultura"]
 ];
 for(const [entity,expected] of topicCases)
  assert.equal(Graph.classifyTopic(entity),expected,"Tema 3D incorrecto: "+entity.name);
@@ -70,10 +76,7 @@ const edges=nodes.slice(1).map((n,i)=>({
  id:'edge'+i,a:nodes[i].id,b:n.id,
  confidence:i%4===0?'hipotesis':'documentado',type:'Prueba'
 }));
-const tint=new Set(Graph.topics.map(({id})=>({
- inteligencia:'#76d0ec',oriente:'#e6b978',espana:'#b9a3ea',
- historia:'#ec8f89',iglesia:'#d4bbef',tecnologia:'#8bdbbd',
- finanzas:'#bbd68c',global:'#e6ad91'}[id])));
+const tint=new Set(Graph.topics.map(topic=>topic.color));
 
 for(const [width,height] of [[1600,900],[1280,720],[1000,660],[820,600],[600,540],[390,844]]){
  let rings=[],pillBoxes=[],sphere=[],labels=[],lastArc=null,photoRequests=0,gradients=0;
@@ -208,10 +211,10 @@ console.log('OK: seis geometrías 3D, vista 2D, etiquetas, filtros y zoom en sei
 
 // Synthetic real-scale population from the screenshot. Test painted boundaries.
 const dense=[];
-for(const [topic,total] of Object.entries({historia:985,global:389,oriente:170,inteligencia:129,iglesia:116,espana:84,finanzas:60,tecnologia:25})){
+for(const [topic,total] of Object.entries({historia:1283,global:138,oriente:207,inteligencia:156,iglesia:139,espana:633,finanzas:184,tecnologia:108,ciencia:61,cultura:144,sociedad:197,pendiente:5})){
  for(let i=0;i<total;i++)dense.push({id:"dense-"+topic+i,name:topic+" "+i,topic3d:topic,kind:"Persona",note:""});
 }
-assert.equal(dense.length,1958);
+assert.equal(dense.length,3255);
 const denseEdges=dense.slice(1).map((n,i)=>({id:"de"+i,a:dense[i].id,b:n.id,confidence:"documentado",type:"Test"}));
 function overlapRate(points){
  const grid=new Map(),cell=28;let overlap=new Set();
