@@ -49,6 +49,11 @@ for(const node of graph.nodes){
  assert(statuses.has(node.status),"Estado no reconocido: "+node.id);
  assert(node.title&&node.statement&&node.origin&&node.inquiry,"Ficha incompleta: "+node.id);
  assert(Array.isArray(node.evidence),"Evidencias no especificadas: "+node.id);
+ for(const ref of node.documentaryReferences||[]){
+  const url=new URL(ref.url);
+  assert(ref.label&&url.protocol==="https:"&&!url.username&&!url.password,"Contraste documental público inválido: "+node.id);
+  assert(!["drive.google.com","docs.google.com"].includes(url.hostname),"No exponer el Drive canónico en el contraste: "+node.id);
+ }
  if(node.origin==="nota_de_lectura"){
   assert(node.source&&node.source.label,"Nota de lectura sin indicación de procedencia: "+node.id);
  }

@@ -705,7 +705,7 @@ body.graph-expanded{overflow:hidden}
 <script src="../graph-3d.js?v=20261208-ideas-shared"></script>
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
-<script src="./data.js?v=20261213-f13-completa"></script>
+<script src="./data.js?v=20261213-f14-completa"></script>
 <script>
 (function(){
 "use strict";
@@ -892,6 +892,17 @@ function drawInspector(){
  inspector.appendChild(dom("h3",null,"Referencias y atribución · "+(n.evidence||[]).length));
  if(!n.evidence?.length)inspector.appendChild(dom("p","muted","Sin referencias documentales localizadas todavía."));
  (n.evidence||[]).forEach(e=>appendReference(inspector,e));
+ const documents=(n.documentaryReferences||[]).filter(ref=>ref.label&&/^https:\/\//.test(ref.url));
+ if(documents.length){
+  inspector.appendChild(dom("h3",null,"Contraste documental"));
+  const list=dom("ul");
+  for(const ref of documents){
+   const item=dom("li"),link=dom("a","source-link",ref.label);
+   link.href=ref.url;link.target="_blank";link.rel="noopener noreferrer";
+   item.appendChild(link);list.appendChild(item);
+  }
+  inspector.appendChild(list);
+ }
  inspector.appendChild(prop("Qué hay que comprobar",n.inquiry||"Sin pregunta de contraste registrada"));
  if(n.editorial)inspector.appendChild(prop("Precaución",n.editorial));
  var es=validEdges.filter(function(e){return e.from===n.id||e.to===n.id});
