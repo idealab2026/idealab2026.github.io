@@ -99543,6 +99543,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [7340, 9840)",
+          "characterRange": [
+            7340,
+            9840
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se relaciona a Marruecos con los acuerdos de normalización de 2020. Los instrumentos fechados permiten distinguir a los participantes de cada etapa."
         }
       ],
       "documentaryReferences": [
@@ -104358,6 +104371,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El caso de Amán se presenta como un coste diplomático derivado de un atentado fallido."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [41020, 44330)",
+          "characterRange": [
+            41020,
+            44330
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado reitera la crisis diplomática de Amán como ejemplo de un coste internacional."
         }
       ],
       "documentaryReferences": [
@@ -104757,6 +104783,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El pasaje ofrece cifras distintas sobre el impacto de Stuxnet y atribuye participación a varios servicios. Las cifras y el nexo causal requieren contraste."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [55220, 60360)",
+          "characterRange": [
+            55220,
+            60360
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se ofrecen estimaciones del alcance de Stuxnet distintas de las de otras entrevistas y se atribuyen perjuicios adicionales."
         }
       ]
     },
@@ -104802,6 +104841,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado vincula decisiones y episodios de distintas décadas a un plan que considera continuo."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [32600, 35120)",
+          "characterRange": [
+            32600,
+            35120
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación sitúa la elaboración de un plan de largo alcance en los primeros años de la década de 2000."
         }
       ]
     },
@@ -104834,6 +104886,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [109520, 111020)",
+          "characterRange": [
+            109520,
+            111020
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se alude a la represión de manifestaciones en un periodo distinto del documentado en el informe utilizado en la ficha inicial."
         }
       ],
       "documentaryReferences": [
@@ -104930,6 +104995,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado atribuye a varios servicios una contribución al caso de Sokoa. La documentación de cada contribución debe comprobarse."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [116940, 119030)",
+          "characterRange": [
+            116940,
+            119030
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado atribuye a varios servicios episodios de cooperación con información pública limitada."
         }
       ]
     },
@@ -105026,6 +105104,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se enlazan rumores con decisiones diplomáticas sin aportar un documento que demuestre causalidad."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [9780, 13970)",
+          "characterRange": [
+            9780,
+            13970
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se presentan versiones divergentes de una alegación y se vinculan a actuaciones de actores distintos."
         }
       ],
       "documentaryReferences": [
@@ -107984,6 +108075,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [73810, 76340)",
+          "characterRange": [
+            73810,
+            76340
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado considera decisiva la autorización ejecutiva. La ficha identifica qué otras cuestiones jurídicas plantea."
         }
       ],
       "documentaryReferences": [
@@ -108022,6 +108126,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [13930, 15460)",
+          "characterRange": [
+            13930,
+            15460
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado atribuye una adquisición de software y un uso concreto a la administración tributaria."
         }
       ]
     },
@@ -108124,6 +108241,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [34860, 38190)",
+          "characterRange": [
+            34860,
+            38190
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista usa origen y lengua en una caracterización de colaboradores. Cada atribución de conducta requiere prueba individual."
         }
       ]
     },
@@ -108156,6 +108286,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [45530, 47850)",
+          "characterRange": [
+            45530,
+            47850
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vuelve a contrastar la obtención de información técnica y humana, con alegaciones sobre cambios organizativos."
         }
       ]
     },
@@ -108188,6 +108331,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [99270, 101850)",
+          "characterRange": [
+            99270,
+            101850
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista estima las consecuencias del ataque contra dispositivos. Es necesario corroborar identidad, exposición civil y contexto."
         }
       ],
       "documentaryReferences": [
@@ -108230,6 +108386,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [105320, 107490)",
+          "characterRange": [
+            105320,
+            107490
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se alegan efectos digitales sobre servicios de tránsito y suministro. La evaluación depende de registros de disponibilidad e impacto."
         }
       ]
     },
@@ -108342,6 +108511,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [51270, 53610)",
+          "characterRange": [
+            51270,
+            53610
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se describe la presentación pública de 2018 de material atribuido a un archivo iraní."
         }
       ],
       "documentaryReferences": [
@@ -108418,6 +108600,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [65320, 68160)",
+          "characterRange": [
+            65320,
+            68160
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado ofrece otra estimación de resultados de una supuesta lista estadounidense y formula un juicio sobre responsabilidad."
         }
       ],
       "documentaryReferences": [
@@ -108488,6 +108683,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [26100, 29100)",
+          "characterRange": [
+            26100,
+            29100
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje examina el cambio en las relaciones bilaterales después de 1979 y atribuye continuidad a algunos vínculos."
         }
       ],
       "documentaryReferences": [
@@ -108596,6 +108804,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [68890, 71580)",
+          "characterRange": [
+            68890,
+            71580
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Las cifras de víctimas y de posibles efectos sobre el programa requieren una comprobación caso a caso."
         }
       ]
     },
@@ -108704,6 +108925,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [82070, 86800)",
+          "characterRange": [
+            82070,
+            86800
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Frattini propone otra versión sobre avisos previos al 7 de octubre y declara que deduce conocimientos e intención a partir de esos relatos."
         }
       ],
       "documentaryReferences": [
@@ -108904,6 +109138,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [112440, 114930)",
+          "characterRange": [
+            112440,
+            114930
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación vuelve a distinguir rutas de petróleo, encarecimiento de transporte y efecto sobre costes de combustible."
         }
       ],
       "documentaryReferences": [
@@ -108980,6 +109227,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [10850, 13000)",
+          "characterRange": [
+            10850,
+            13000
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista interpreta el cambio de posición española como reconocimiento de soberanía. La formulación en la declaración conjunta de 2022 requiere cotejo directo."
         }
       ],
       "documentaryReferences": [
@@ -109094,6 +109354,828 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "BOE · Constitución española, artículos 76 y 99",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2487",
+      "title": "Septiembre y diciembre de 2020 en los acuerdos de normalización",
+      "statement": "La entrevista atribuye al Gobierno de Marruecos un papel decisivo en la normalización de otros Estados. Los documentos distinguen los instrumentos firmados por Emiratos y Baréin en septiembre y la declaración con Marruecos en diciembre de 2020. Una mediación alegada requiere testimonios contemporáneos que la documenten.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [7450, 10000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasos documenta cada instrumento y qué evidencia acreditaría una mediación anterior?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [7450, 10000)",
+          "characterRange": [
+            7450,
+            10000
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Departamento de Estado de Estados Unidos · documentos de los Acuerdos de Abraham",
+          "url": "https://2017-2021.state.gov/the-abraham-accords"
+        },
+        {
+          "label": "ONU, Peacemaker · declaración conjunta de Marruecos, Estados Unidos e Israel de diciembre de 2020",
+          "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/joint-declaration-us-morrocco-israel.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2488",
+      "title": "Variantes de un rumor e independencia de la corroboración",
+      "statement": "Frattini relata versiones divergentes de una misma acusación política. Dos versiones con origen posiblemente común pueden multiplicar la difusión sin añadir corroboración. Verificar requiere reconstruir cuándo apareció cada versión, de dónde procede y si existe evidencia directa de la afirmación.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [9760, 14080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente respalda de forma independiente cada elemento y qué versiones derivan de una misma cadena?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [9760, 14080)",
+          "characterRange": [
+            9760,
+            14080
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "España y Marruecos · declaración conjunta del 7 de abril de 2022",
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2022/070422-declaracion-conjunta-Espana-Marruecos.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2489",
+      "title": "Encuesta, proyección de escaños y resultado certificado",
+      "statement": "La entrevista propone resultados de futuras elecciones y ofrece una explicación de la campaña de 2023. Para analizar un pronóstico se necesita identificar estudio, trabajo de campo y método de conversión de votos a escaños. Los resultados oficiales son el contraste posterior y no demuestran por sí solos efectos de campaña.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [21410, 25950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos y supuestos permiten reproducir cada previsión y qué acta fija el resultado observado?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [21410, 25950)",
+          "characterRange": [
+            21410,
+            25950
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · resultados oficiales del 23 de julio de 2023",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907"
+        }
+      ]
+    },
+    {
+      "id": "idea-2490",
+      "title": "Fragmentación parlamentaria y formación de gobierno en Israel",
+      "statement": "Los interlocutores atribuyen peso negociador a partidos pequeños y hablan de elección del primer ministro. La Knéset describe el procedimiento de formación y la necesidad de confianza parlamentaria. La capacidad de negociación de cada partido depende de los escaños y de las combinaciones viables en esa legislatura.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [18110, 22450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mayoría se necesita y qué alternativas existen con los escaños observados?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [18110, 22450)",
+          "characterRange": [
+            18110,
+            22450
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Knéset · procedimiento de formación de gobierno",
+          "url": "https://main.knesset.gov.il/EN/About/Lexicon/Pages/formation-government.aspx"
+        }
+      ]
+    },
+    {
+      "id": "idea-2491",
+      "title": "Revolución de 1979 y guerra entre Irán e Irak desde 1980",
+      "statement": "La entrevista sitúa la guerra entre Irán e Irak ya en el momento revolucionario de 1979. La cronología de Naciones Unidas fecha el comienzo del conflicto en 1980. Fechar por separado el cambio de régimen, el inicio de hostilidades y los contactos internacionales permite evaluar su relación.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [26780, 29330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acontecimientos preceden a la guerra y cuáles explican decisiones tomadas ya durante ella?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [26780, 29330)",
+          "characterRange": [
+            26780,
+            29330
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · cronología inicial del conflicto entre Irán e Irak",
+          "url": "https://dppa.un.org/en/special-representative-of-the-secretary-general-for-the-iran-iraq-conflict-1980-1983"
+        }
+      ]
+    },
+    {
+      "id": "idea-2492",
+      "title": "Líder supremo, Asamblea de Expertos y presidencia en Irán",
+      "statement": "La entrevista pregunta cómo se elige al líder supremo y le atribuye su elección al Parlamento. El artículo 107 de la Constitución de Irán asigna esa función a la Asamblea de Expertos. El texto reformado de 1989 sitúa funciones ejecutivas en la presidencia y los ministros y distingue las atribuciones del líder.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [30790, 32990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano nombra y qué funciones atribuye la Constitución a cada cargo?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [30790, 32990)",
+          "characterRange": [
+            30790,
+            32990
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Constitute Project · Constitución de Irán con las reformas de 1989, artículos 107 y 110",
+          "url": "https://www.constituteproject.org/constitution/Iran_1989"
+        }
+      ]
+    },
+    {
+      "id": "idea-2493",
+      "title": "Nombramiento público de responsables de inteligencia y cambio de práctica",
+      "statement": "El entrevistado recuerda que la prensa usaba iniciales y vincula los cambios de publicidad a un caso histórico. Puede verificarse cuándo aparece un nombre en comunicados y hemerotecas. Atribuir el cambio a una actuación judicial exige localizar la decisión y fechar su efecto.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [38520, 45200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombramientos tienen anuncio público y qué norma o decisión explica el cambio?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [38520, 45200)",
+          "characterRange": [
+            38520,
+            45200
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2494",
+      "title": "Exhibición de documentos, respuesta internacional y alcance de salvaguardias",
+      "statement": "Frattini interpreta la reacción a una presentación de material nuclear como falta de respuesta. La OIEA ya había publicado una evaluación de cuestiones anteriores en 2015. Para explicar medidas posteriores conviene separar inspecciones, decisiones de sanciones y comunicados y fecharlos independientemente.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [51300, 55020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acción tomó cada institución, con qué mandato y respecto de qué evidencia?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [51300, 55020)",
+          "characterRange": [
+            51300,
+            55020
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OIEA · evaluación final de las cuestiones pendientes sobre el programa de Irán de 2015",
+          "url": "https://www.iaea.org/sites/default/files/gov-2015-68.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2495",
+      "title": "Cifras de un incidente informático repetidas en entrevistas",
+      "statement": "El mismo invitado ofrece cifras diferentes para un incidente industrial en varias entrevistas. La comparación sirve para identificar discrepancias y exigir que se defina si se cuentan detecciones, equipos, daños o tiempo de interrupción. Para corroborar se requieren registros independientes del entrevistado.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [56800, 60500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué representa cada cifra y qué prueba puede respaldar daños y duración sin depender de una misma versión?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [56800, 60500)",
+          "characterRange": [
+            56800,
+            60500
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2496",
+      "title": "Automatización alegada, verificación del control humano y responsabilidad",
+      "statement": "La entrevista atribuye automatización a un uso concreto de la fuerza. Para acreditar la función de la tecnología hay que verificar fuentes independientes sobre la decisión y sobre quién la controló. El CICR distingue grados de autonomía y subraya las obligaciones de quienes autorizan y emplean estos sistemas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [60540, 65460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del proceso está corroborada y quién ejerció control sobre la decisión y sus consecuencias?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [60540, 65460)",
+          "characterRange": [
+            60540,
+            65460
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CICR · posición sobre sistemas de armas autónomos",
+          "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems"
+        },
+        {
+          "label": "CICR · conducción de hostilidades y protección de civiles",
+          "url": "https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians"
+        }
+      ]
+    },
+    {
+      "id": "idea-2497",
+      "title": "Eufemismo institucional y clasificación de un uso de la fuerza",
+      "statement": "El invitado propone distinguir matar y liquidar según el actor. La elección de palabras permite analizar cómo una organización presenta su actuación. Clasificar jurídicamente una muerte depende de hechos, autoridad, régimen aplicable y obligaciones de protección.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [65200, 67600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos permiten evaluar la acción con independencia de cómo la nombre quien la describe?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [65200, 67600)",
+          "characterRange": [
+            65200,
+            67600
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CICR · conducción de hostilidades y protección de civiles",
+          "url": "https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians"
+        }
+      ]
+    },
+    {
+      "id": "idea-2498",
+      "title": "Variación entre recuentos de un episodio y comprobación por caso",
+      "statement": "El invitado da para un episodio de 2026 un recuento diferente al ofrecido en otra entrevista. La comparación señala qué debe aclararse sobre fechas, definición de víctima y fuente de cada cifra. No permite decidir por sí sola cuál es correcto.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [69130, 71960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué listado documenta los casos y qué diferencias de periodo o definición podrían explicar la discrepancia?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [69130, 71960)",
+          "characterRange": [
+            69130,
+            71960
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2499",
+      "title": "Recreación televisiva y prueba contemporánea de una respuesta militar",
+      "statement": "Frattini usa una serie dramatizada para ilustrar dudas sobre los tiempos de respuesta. La obra permite estudiar cómo se representa un acontecimiento. Reconstruir qué unidades respondieron y cuándo requiere cronologías contemporáneas, testimonios identificados e investigaciones.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [83840, 88020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tiempo asigna cada documento a los hechos y qué parte de la serie es una decisión narrativa?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [83840, 88020)",
+          "characterRange": [
+            83840,
+            88020
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fuerzas de Defensa de Israel · investigaciones sobre el 7 de octubre de 2023",
+          "url": "https://www.idf.il/en/mini-sites/710-the-inquiries/"
+        },
+        {
+          "label": "Comisión Internacional Independiente de Investigación de la ONU · informe A/HRC/56/26 sobre hechos de 2023 y comienzos de 2024",
+          "url": "https://www.un.org/unispal/document/coi-report-a-hrc-56-26-27may24/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2500",
+      "title": "Ceses, dimisiones y atribución de fallos de mando",
+      "statement": "La entrevista usa cambios de cargos para proponer una explicación de la responsabilidad por el 7 de octubre. Contabilizar dimisiones requiere identificar cargo, fecha, carácter de la salida y motivo documentado. La atribución de una decisión anterior necesita pruebas adicionales.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [88220, 91530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios se documentaron, cuándo y con qué explicación institucional?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [88220, 91530)",
+          "characterRange": [
+            88220,
+            91530
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fuerzas de Defensa de Israel · investigaciones sobre el 7 de octubre de 2023",
+          "url": "https://www.idf.il/en/mini-sites/710-the-inquiries/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2501",
+      "title": "Auckland y Mururoa en el expediente del Rainbow Warrior",
+      "statement": "La entrevista localiza el incidente en Mururoa. La documentación arbitral sitúa el hundimiento del Rainbow Warrior en Auckland en 1985. Mururoa corresponde al contexto de la protesta antinuclear en la que intervenía Greenpeace.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [93810, 95860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué sucedió en cada lugar y qué cuestión resolvió la actuación internacional?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [93810, 95860)",
+          "characterRange": [
+            93810,
+            95860
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · decisión sobre la controversia franco-neozelandesa del Rainbow Warrior",
+          "url": "https://legal.un.org/riaa/cases/vol_XIX/199-221.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2502",
+      "title": "Investigación técnica de un apagón y responsabilidad institucional",
+      "statement": "La entrevista utiliza el apagón ibérico como ejemplo de rendición de cuentas. ENTSO-E publica un expediente que reconstruye hechos técnicos de abril de 2025. Para pasar de la causa técnica a una responsabilidad administrativa o política deben comprobarse competencias, decisiones y procedimientos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [95100, 96480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué explica el informe técnico y qué documentos permitirían atribuir decisiones o incumplimientos?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [95100, 96480)",
+          "characterRange": [
+            95100,
+            96480
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ENTSO-E · documentación y cronología del apagón ibérico del 28 de abril de 2025",
+          "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2503",
+      "title": "Posesión de un dispositivo y atribución de condición jurídica",
+      "statement": "Frattini usa la posesión de un dispositivo como indicio de pertenencia a una organización. La protección de civiles se examina mediante hechos verificables y con arreglo al derecho aplicable. La sola posesión de un objeto no determina actividad, identidad ni condición jurídica de una persona.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [100030, 102180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se sabía sobre cada persona y qué prueba respalda la atribución que se hace de su papel?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [100030, 102180)",
+          "characterRange": [
+            100030,
+            102180
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alto Comisionado de las Naciones Unidas para los Derechos Humanos · declaración tras las explosiones en Líbano y Siria de septiembre de 2024",
+          "url": "https://lebanon.un.org/en/278971-comment-un-high-commissioner-human-rights-volker-t%C3%BCrk-explosions-across-lebanon-and-syria"
+        },
+        {
+          "label": "CICR · conducción de hostilidades y protección de civiles",
+          "url": "https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians"
+        }
+      ]
+    },
+    {
+      "id": "idea-2504",
+      "title": "Porcentajes de daños militares y comprobación del denominador",
+      "statement": "La entrevista cita dos porcentajes de daños de la guerra de junio de 2025. La comparación necesita distinguir tipo de objeto, cantidad inicial, naturaleza del daño y fecha de observación. Los informes de salvaguardias examinan un ámbito diferente al de esos recuentos militares.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [103150, 105320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestra cada inventario, de qué universo parte y qué daño queda corroborado?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [103150, 105320)",
+          "characterRange": [
+            103150,
+            105320
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OIEA · informe GOV/2025/50 sobre verificación y vigilancia en Irán de septiembre de 2025",
+          "url": "https://www.iaea.org/sites/default/files/documents/gov2025-50.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2505",
+      "title": "Protesta interna y prueba de un efecto de actores externos",
+      "statement": "El invitado conecta protestas y represión en Irán con una estrategia exterior alegada. La documentación de la ONU permite identificar fechas y denuncias relativas a manifestaciones. Probar dirección externa o un cálculo político concreto requiere documentos de los actores implicados.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [108420, 111280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué está documentado sobre la protesta y qué evidencia demostraría que una decisión externa cambió su evolución?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [108420, 111280)",
+          "characterRange": [
+            108420,
+            111280
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Procedimientos especiales de la ONU · comunicación IRN 1/2026 sobre represión de manifestaciones en Irán",
+          "url": "https://spcommreports.ohchr.org/TmSearch/RelCom?code=IRN+1%2F2026"
+        }
+      ]
+    },
+    {
+      "id": "idea-2506",
+      "title": "Flujos por Ormuz y transmisión de costes a una actividad local",
+      "statement": "La entrevista plantea que una interrupción puede encarecer transporte asiático y combustible para la pesca aun con poca importación directa. Las series de flujos y precios permiten separar rutas, elevación del coste energético, márgenes y duración del cambio.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [112130, 115050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten identificar un efecto en combustible y cuáles explicarían el coste por jornada de un barco concreto?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [112130, 115050)",
+          "characterRange": [
+            112130,
+            115050
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia de Información Energética de Estados Unidos · tránsito y destinos de petróleo por estrechos",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+        }
+      ]
+    },
+    {
+      "id": "idea-2507",
+      "title": "Ranking de servicios de inteligencia y criterios de desempeño",
+      "statement": "Frattini ordena servicios según presupuesto, tecnología o eficacia. Esas dimensiones no son sustituibles y la falta de información sobre operaciones observadas condiciona cualquier comparación. Un ranking verificable necesita definir de antemano unidad, indicador y evidencia.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [115150, 117780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Con qué datos se compararían recursos, cumplimiento del mandato y resultados sin convertir unos en otros?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [115150, 117780)",
+          "characterRange": [
+            115150,
+            117780
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2508",
+      "title": "Experiencia de guerra y motivación declarada de una postura agnóstica",
+      "statement": "En el cierre, Frattini relaciona su experiencia de corresponsal con su postura ante la fe. El relato documenta cómo explica su posición. La validez de una afirmación filosófica o la trayectoria de otras personas requieren argumentos y evidencias diferentes.",
+      "kind": "concepto",
+      "domain": "Filosofía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F73",
+        "title": "Mossad, Irán, Marruecos y Gaza | Eric Frattini",
+        "author": "Eric Frattini y Luis, presentador de ConPdePodcast",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [119050, 120800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué explica una experiencia en el relato de quien la vivió y qué conclusiones adicionales exigirían otros argumentos?",
+      "evidence": [
+        {
+          "sourceId": "F73",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [119050, 120800)",
+          "characterRange": [
+            119050,
+            120800
+          ],
+          "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -139266,6 +140348,204 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El alcance de una herramienta de fiscalización depende de su norma y de cómo se activa en el caso concreto.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3305",
+      "from": "idea-2487",
+      "to": "idea-2243",
+      "kind": "precisa",
+      "note": "Una marca política común no sustituye las fechas, partes y obligaciones de cada instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3306",
+      "from": "idea-2488",
+      "to": "idea-2379",
+      "kind": "precisa",
+      "note": "Un expediente judicial y los rumores posteriores tienen procedencias y alcances diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3307",
+      "from": "idea-2489",
+      "to": "idea-2485",
+      "kind": "precisa",
+      "note": "Medir un cambio electoral y atribuirlo a un hecho requieren comparaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3308",
+      "from": "idea-2490",
+      "to": "idea-0161",
+      "kind": "precisa",
+      "note": "La capacidad de un socio de sostener o bloquear una coalición se verifica según reglas y números.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3309",
+      "from": "idea-2491",
+      "to": "idea-2470",
+      "kind": "precisa",
+      "note": "La evolución bilateral se interpreta mejor cuando la revolución y el comienzo de la guerra conservan su propia fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3310",
+      "from": "idea-2492",
+      "to": "idea-2491",
+      "kind": "relaciona",
+      "note": "La cronología de un cambio de régimen se completa identificando la arquitectura institucional que introdujo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3311",
+      "from": "idea-2493",
+      "to": "idea-2451",
+      "kind": "relaciona",
+      "note": "Las normas sobre secreto y las prácticas de publicación pueden evolucionar en momentos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3312",
+      "from": "idea-2494",
+      "to": "idea-2466",
+      "kind": "precisa",
+      "note": "Una presentación pública y otros procedimientos de comprobación tienen cronologías y propósitos propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3313",
+      "from": "idea-2495",
+      "to": "idea-2373",
+      "kind": "precisa",
+      "note": "Repetir una atribución no aporta una observación independiente, y los impactos pueden referirse a unidades diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3314",
+      "from": "idea-2496",
+      "to": "idea-2456",
+      "kind": "precisa",
+      "note": "Un sistema técnico no elimina la necesidad de identificar autoridad, decisión y protección de terceros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3315",
+      "from": "idea-2497",
+      "to": "idea-2496",
+      "kind": "relaciona",
+      "note": "La terminología de un actor y el funcionamiento supuesto de una tecnología exigen pruebas distintas de la valoración jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3316",
+      "from": "idea-2498",
+      "to": "idea-2473",
+      "kind": "precisa",
+      "note": "Para comparar totales hay que comprobar unidad, periodo y atribución en cada lista.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3317",
+      "from": "idea-2499",
+      "to": "idea-2476",
+      "kind": "precisa",
+      "note": "Una recreación puede formular preguntas sin reemplazar los registros necesarios para contestarlas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3318",
+      "from": "idea-2500",
+      "to": "idea-2499",
+      "kind": "relaciona",
+      "note": "La cronología de reacción inmediata y la de rendición posterior corresponden a hechos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3319",
+      "from": "idea-2501",
+      "to": "idea-2363",
+      "kind": "permite_contrastar",
+      "note": "Un incidente en territorio extranjero puede generar un expediente entre Estados cuyo lugar y objeto conviene identificar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3320",
+      "from": "idea-2502",
+      "to": "idea-2500",
+      "kind": "relaciona",
+      "note": "Una conclusión sobre un fallo y la respuesta institucional posterior se documentan en expedientes diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3321",
+      "from": "idea-2503",
+      "to": "idea-2462",
+      "kind": "precisa",
+      "note": "La exposición de terceras personas se evalúa sin presumir su condición o conducta por el objeto que llevaban.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3322",
+      "from": "idea-2504",
+      "to": "idea-2498",
+      "kind": "relaciona",
+      "note": "Porcentajes y recuentos requieren categorías constantes y registros que permitan repetir el cálculo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3323",
+      "from": "idea-2505",
+      "to": "idea-2375",
+      "kind": "precisa",
+      "note": "Un informe de derechos humanos documenta represión en un ámbito y no acredita por sí solo quién impulsó una movilización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3324",
+      "from": "idea-2506",
+      "to": "idea-2481",
+      "kind": "precisa",
+      "note": "El precio agregado y el coste observado por un productor necesitan periodos y componentes comparables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3325",
+      "from": "idea-2507",
+      "to": "idea-2361",
+      "kind": "precisa",
+      "note": "La selección pública de casos impide ordenar resultados sin fijar cómo se observaron.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3326",
+      "from": "idea-2508",
+      "to": "idea-2117",
+      "kind": "precisa",
+      "note": "Una posición de creencia, su motivación biográfica y las prácticas de una comunidad son planos distintos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -144248,6 +145528,92 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 217.722 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. El identificador del vídeo concuerda con el catálogo, que usa un título editorial distinto. Se atribuyen las alegaciones y se distingue la verificación documental de responsabilidades y consecuencias. Sigue pendiente el cotejo audiovisual."
+    },
+    "F73": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "f50f1ae8ac245f5eceb53c8b3602219d3342bf7fd3232669130a26af8f37ff0e",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 122310,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 17000,
+          "sha256": "4055ea3abd35752854c55446a22d2ec15a38fc7c73ed0c4e89581d0f3568d897",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, presentación, publicidad, normalización diplomática, Pegasus, atribuciones políticas y verificación periodística."
+        },
+        {
+          "start": 17000,
+          "end": 26150,
+          "sha256": "37ab6b1e0379b038c4d80f7867c7ac67ff4468a1b21ce4377af295e36315d451",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Formación de mayorías, encuestas, previsiones electorales y explicaciones sobre la campaña de 2023."
+        },
+        {
+          "start": 26150,
+          "end": 40350,
+          "sha256": "4d17803237ceea20450f0a30e8069ed496a8530fc4c86167bb7d11a08b18f8a5",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cronología de las relaciones entre Irán e Israel, instituciones de la República Islámica, atribuciones de inteligencia y visibilidad pública."
+        },
+        {
+          "start": 40350,
+          "end": 54000,
+          "sha256": "2da39dc2b5ca5d6250cb6f1ff204195493b9f14838b720d896348b19d814ea9d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Crisis de Amán, publicación de nombramientos, selección de fuentes, archivo nuclear y reacciones internacionales alegadas."
+        },
+        {
+          "start": 54000,
+          "end": 68500,
+          "sha256": "d2fb84dfafe3b59734eda0b4d1225f9d9ac141440aee72d82e146ec016a0e84b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cifras sobre Stuxnet, automatización alegada en el uso de la fuerza, efectos sobre científicos y responsabilidad institucional."
+        },
+        {
+          "start": 68500,
+          "end": 77550,
+          "sha256": "6e2ec815dedbcb6ffb8368ff3a237bacbd2ee6839edc4d79e9190185aa1cd8bd",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cifras comparables, nombres de operaciones, procedimientos judiciales y atribución de responsabilidades."
+        },
+        {
+          "start": 77550,
+          "end": 96000,
+          "sha256": "1f09eea41d5797e89778ec04fdde73632f7f056c3e00adf00f408a1ff488a0fb",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Advertencias y respuesta del 7 de octubre, dramatización, dimisiones, hipótesis sobre incentivos políticos y analogías."
+        },
+        {
+          "start": 96000,
+          "end": 111100,
+          "sha256": "96bc86012a840e3cbd58ede49fb9d25cfa7cf74236e0b2f6901a5e534fb2e562",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ataques contra dispositivos, exposición civil, estimaciones sobre operaciones de 2025 y 2026 y represión de protestas."
+        },
+        {
+          "start": 111100,
+          "end": 122310,
+          "sha256": "5dff8f41b82b3ed5c7e5e11a84559cda9f3b925e0e18261a376a5a68773d6aee",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Pronósticos sobre Irán, petróleo, costes pesqueros, cooperación entre servicios, experiencia de guerra, fe y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 122.310 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Las fichas incorporan coincidencias y divergencias con otras entrevistas del mismo invitado y contrastes con documentos públicos. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
