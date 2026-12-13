@@ -66293,6 +66293,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se plantea la estabilidad de la forma escalonada como explicación de su presencia en varios lugares."
+        },
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1150, 2010)",
+          "characterRange": [
+            1150,
+            2010
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas presenta requisitos estructurales compartidos como explicación de geometrías semejantes."
         }
       ]
     },
@@ -67326,6 +67339,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33830, 36190)",
+          "characterRange": [
+            33830,
+            36190
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado propone que la monumentalidad ritual temprana obliga a revisar el orden entre organización y gran agricultura."
         }
       ],
       "documentaryReferences": [
@@ -68434,6 +68460,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado relaciona los conductos y la orientación celeste sin precisar el mismo tipo de prueba para cada conducto."
+        },
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37100, 38650)",
+          "characterRange": [
+            37100,
+            38650
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas recurre al horizonte local y a ciclos celestes para explicar el objeto de la arqueoastronomía."
         }
       ],
       "documentaryReferences": [
@@ -84519,6 +84558,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3810, 4850)",
+          "characterRange": [
+            3810,
+            4850
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación distingue el enterramiento comprobado de la función funeraria interpretada."
         }
       ],
       "documentaryReferences": [
@@ -84561,6 +84613,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44900, 46900)",
+          "characterRange": [
+            44900,
+            46900
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vivas contrasta la posibilidad de un hecho común con la elaboración de relatos análogos ante temores comunes."
         }
       ],
       "documentaryReferences": [
@@ -87857,6 +87922,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17570, 19040)",
+          "characterRange": [
+            17570,
+            19040
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista usa la Biblioteca de Alejandría como analogía de pérdida y conservación sin aportar una datación del incendio."
         }
       ],
       "documentaryReferences": [
@@ -88443,6 +88521,854 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Internet Classics Archive, MIT · Tito Livio, Historia de Roma",
           "url": "https://classics.mit.edu/Livy/liv.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1992",
+      "title": "Patrones históricos como advertencias sujetas a comparación",
+      "statement": "Tito Vivas propone que la arqueología ayuda a reconocer secuencias de error y condiciones de vulnerabilidad. Para trasladar un patrón al presente debe identificarse qué mecanismo se comparte y qué circunstancias cambian.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [365, 1120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones posteriores a un cambio ambiental permiten distinguir antecedentes comparables de una semejanza retrospectiva?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [365, 1120)",
+          "characterRange": [
+            365,
+            1120
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1993",
+      "title": "Altura simbólica y función documentada en formas piramidales",
+      "statement": "Vivas propone que la elevación visual puede tener valor ritual en sociedades lejanas. Las construcciones de Caral y las egipcias muestran que una forma escalonada o piramidal admite conjuntos de usos distintos, cuya identificación depende del contexto de cada edificio.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1990, 3890)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicios de uso, depósitos y circulación distinguen una plataforma ceremonial de una tumba?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1990, 3890)",
+          "characterRange": [
+            1990,
+            3890
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Ciudad Sagrada de Caral-Supe",
+          "url": "https://whc.unesco.org/en/list/1269"
+        },
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        }
+      ]
+    },
+    {
+      "id": "idea-1994",
+      "title": "Cambio de programa funerario en la construcción de pirámides",
+      "statement": "Vivas vincula la evolución de estas construcciones con transformaciones de creencias y costes. Los ajuares, textos y edificios relacionados permiten distinguir el papel ritual de un conjunto y su secuencia constructiva.",
+      "kind": "concepto",
+      "domain": "Arqueología",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3830, 5640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios documentales acompañaron la modificación de forma, escala o ubicación de los complejos funerarios?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3830, 5640)",
+          "characterRange": [
+            3830,
+            5640
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        }
+      ]
+    },
+    {
+      "id": "idea-1995",
+      "title": "Adhesión emotiva a explicaciones alternativas de monumentos",
+      "statement": "Vivas interpreta el atractivo de los relatos de extraterrestres como una combinación de entretenimiento y pertenencia. Sitúa una difusión importante en la cultura de la carrera espacial de los años sesenta y vincula su persistencia con la disponibilidad de formatos atractivos.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5970, 8400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permitiría comparar la recepción de estos relatos con la exposición a pruebas arqueológicas equivalentes?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5970, 8400)",
+          "characterRange": [
+            5970,
+            8400
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1996",
+      "title": "Capacidad técnica antigua y atribución de construcciones",
+      "statement": "Vivas critica la premisa de que sociedades antiguas no tenían capacidad para sus monumentos y muestra que esa premisa se suele derivar de criterios modernos. Materiales, logística y antecedentes observables permiten poner a prueba explicaciones humanas concretas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8840, 11150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la secuencia constructiva están documentadas y cuáles admiten todavía varias reconstrucciones?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8840, 11150)",
+          "characterRange": [
+            8840,
+            11150
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        }
+      ]
+    },
+    {
+      "id": "idea-1997",
+      "title": "Cine histórico y expectativas de rigor según el formato",
+      "statement": "Vivas propone valorar una película según sus convenciones narrativas y comprobar de forma independiente los datos que su puesta en escena sugiere. Usa el caso de la Cleopatra de Elizabeth Taylor como ejemplo de decisiones ligadas a su época y público.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11410, 13090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué detalles vienen de una fuente antigua y cuáles se incorporaron en la adaptación?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11410, 13090)",
+          "characterRange": [
+            11410,
+            13090
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1998",
+      "title": "Ficción histórica como inicio de una investigación pública",
+      "statement": "Vivas atribuye al cine, el teatro y la literatura la capacidad de despertar interés que después puede orientarse a documentos, patrimonio e investigación. En la entrevista el uso de una obra depende de la pregunta que la persona quiera responder.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13280, 15000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite saber si una representación lleva a consultar fuentes o si se toma como respuesta definitiva?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13280, 15000)",
+          "characterRange": [
+            13280,
+            15000
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1999",
+      "title": "Huella material, inferencia mínima y explicación social",
+      "statement": "Vivas usa el ejemplo de las colillas para ilustrar el paso de un objeto visible a la inferencia de una acción. Las causas de su presencia y las motivaciones de quienes actuaron exigen ampliar el conjunto inicial de observaciones.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15650, 16800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué alteraciones del contexto permitirían distinguir un depósito original de residuos trasladados?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15650, 16800)",
+          "characterRange": [
+            15650,
+            16800
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2000",
+      "title": "Rapa Nui y prueba de un colapso demográfico anterior al contacto",
+      "statement": "Vivas recurre a Rapa Nui como analogía de crisis ambiental. Una investigación genómica publicada en 2024 no encontró un cuello de botella en el siglo XVII de la magnitud esperada por el relato del colapso. Impacto ecológico, demografía y consecuencias coloniales requieren cronologías distintas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16600, 17560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué marcadores corresponden a cambios ambientales, tamaño poblacional y contacto europeo?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16600, 17560)",
+          "characterRange": [
+            16600,
+            17560
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Moreno-Mayar y colaboradores · genomas antiguos, resiliencia y contacto preeuropeo en Rapa Nui",
+          "url": "https://www.nature.com/articles/s41586-024-07881-4"
+        }
+      ]
+    },
+    {
+      "id": "idea-2001",
+      "title": "Abundancia de datos digitales y posibilidad de lectura futura",
+      "statement": "Vivas contrapone volumen de información digital y fragilidad de soportes y dispositivos. La preservación incorpora integridad de bits, formatos interpretables y procedencia para que los datos conserven significado al cambiar la tecnología.",
+      "kind": "mecanismo",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17590, 18990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué preserva cada medida y qué metadatos permiten interpretar el conjunto en el futuro?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17590, 18990)",
+          "characterRange": [
+            17590,
+            18990
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca del Congreso de Estados Unidos · preservación de bits y usabilidad a largo plazo",
+          "url": "https://www.loc.gov/programs/digital-collections-management/digital-formats/bit-level-preservation-and-long-term-usability/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2002",
+      "title": "Conservación selectiva y sesgo de élite en Egipto",
+      "statement": "Vivas señala el peso de ajuares, tumbas y templos de élite en el registro conservado. Las preguntas sobre vida cotidiana requieren comparar ese conjunto con sitios de trabajo, viviendas, restos orgánicos y textos de otras procedencias.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18970, 21020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué formas de vida tienden a quedar fuera de cada tipo de material conservado?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18970, 21020)",
+          "characterRange": [
+            18970,
+            21020
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford Handbook of Egyptology · arte y arqueología de la meseta de Guiza",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132852"
+        }
+      ]
+    },
+    {
+      "id": "idea-2003",
+      "title": "Expedición científica, primacía y conocimiento de habitantes locales",
+      "statement": "Vivas enumera viajeros que le inspiran, entre ellos Pedro Páez. Para evaluar afirmaciones de descubrimiento conviene distinguir documentación en un circuito editorial, presencia de otros visitantes y conocimiento previo de poblaciones locales.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21340, 22860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuente permite identificar el itinerario de Páez, su público previsto y los conocimientos que registró en Etiopía?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21340, 22860)",
+          "characterRange": [
+            21340,
+            22860
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2004",
+      "title": "Archivo biográfico y límites de un diagnóstico retrospectivo",
+      "statement": "Vivas cuenta que una afirmación leída en una web local cambió su lectura del carácter de Howard Carter. Los dibujos y registros conservados permiten investigar su trayectoria profesional y aportan un tipo de prueba distinto de la anécdota biográfica.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23450, 25610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones contemporáneas pueden corroborarse en el archivo y cuáles siguen dependiendo de apreciaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23450, 25610)",
+          "characterRange": [
+            23450,
+            25610
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Griffith Institute, Universidad de Oxford · archivo de Carter y de la excavación de Tutankamón",
+          "url": "https://www.griffith.ox.ac.uk/discoveringTut/?level=1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2005",
+      "title": "Explorar un lugar conocido y atribuirse un descubrimiento",
+      "statement": "Vivas diferencia la experiencia personal de viajar a lugares desconocidos para él y la pretensión de haberlos descubierto. El valor cultural de un viaje puede situarse en qué aprende y registra quien lo realiza.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26020, 27520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados produce una expedición para sus participantes y cuáles constituyen información contrastable nueva?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26020, 27520)",
+          "characterRange": [
+            26020,
+            27520
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2006",
+      "title": "Preocupaciones existenciales compartidas y lecturas interculturales",
+      "statement": "Vivas interpreta la fascinación por la espiritualidad antigua como un efecto de inquietudes sobre muerte y sentido que tienen expresiones diversas. La analogía puede orientar una comparación de prácticas, cuya historicidad se establece por testimonios situados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27800, 30680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo distinguir una semejanza propuesta por un visitante actual de significados que atribuyeron quienes practicaban un rito?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27800, 30680)",
+          "characterRange": [
+            27800,
+            30680
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2007",
+      "title": "Experiencia religiosa y adaptación a la oscuridad en Karnak",
+      "statement": "Vivas describe visitantes que atribuyen a una estatua una iluminación gradual al entrar en un espacio oscuro. La anécdota ilustra cómo una misma experiencia visual admite una explicación fisiológica comprobable y puede recibir un significado religioso personal.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31080, 33320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones de luz y tiempos permitirían evaluar la adaptación visual observada?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31080, 33320)",
+          "characterRange": [
+            31080,
+            33320
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2008",
+      "title": "Significado de que el ritual preceda a ciertas formas de agricultura",
+      "statement": "Vivas lee Göbekli Tepe como una inversión de la secuencia según la cual un excedente estable da lugar a instituciones rituales. Los estudios del lugar revisan la cronología de monumentalidad, subsistencia y ocupación; la motivación inicial y la naturaleza de cada espacio siguen requiriendo prueba.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33770, 36150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se ha fechado de manera independiente y qué usos compatibles con los restos se proponen hoy?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33770, 36150)",
+          "characterRange": [
+            33770,
+            36150
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "UNESCO · Göbekli Tepe",
+          "url": "https://whc.unesco.org/en/list/1572/"
+        },
+        {
+          "label": "Instituto Arqueológico Alemán · estado de la investigación en Göbekli Tepe",
+          "url": "https://www.dainst.org/blogs/current-state-of-research-at-goebekli-tepe-interviewed/601"
+        },
+        {
+          "label": "Dietrich y colaboradores · culto y comensalidad en las comunidades neolíticas de Göbekli Tepe",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/role-of-cult-and-feasting-in-theemergence-of-neolithic-communities-new-evidence-from-gobekli-tepe-southeasternturkey/A1AA4FB20657599F859860D94CCD090E"
+        }
+      ]
+    },
+    {
+      "id": "idea-2009",
+      "title": "Paisaje visible y selección de blancos en arqueoastronomía",
+      "statement": "Vivas incluye el horizonte y el movimiento aparente del cielo en el paisaje que percibían constructores y observadores antiguos. Evaluar una alineación exige precisar horizonte local, fecha, tolerancia y posibles explicaciones topográficas.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [37220, 38740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué patrón tendría valor si se especifica de antemano y se comprueba en un conjunto de edificios?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37220, 38740)",
+          "characterRange": [
+            37220,
+            38740
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2010",
+      "title": "Muografía, cavidades y función arquitectónica",
+      "statement": "La entrevista distingue detectar un hueco de identificar una cámara con un uso. Los trabajos de ScanPyramids emplearon muones producidos por cascadas de rayos cósmicos en la atmósfera; informan por separado de un gran vacío y de un corredor en la zona norte.",
+      "kind": "metodo",
+      "domain": "Arqueología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38700, 40310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medidas sostienen la geometría de cada anomalía y qué pruebas faltan para atribuir un uso?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38700, 40310)",
+          "characterRange": [
+            38700,
+            40310
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Morishima y colaboradores · gran vacío detectado por muografía en la pirámide de Keops",
+          "url": "https://www.nature.com/articles/nature24647"
+        },
+        {
+          "label": "Procureur y colaboradores · caracterización de un corredor en la cara norte de la pirámide de Keops",
+          "url": "https://www.nature.com/articles/s41467-023-36351-0"
+        }
+      ]
+    },
+    {
+      "id": "idea-2011",
+      "title": "Posibilidad de otras civilizaciones y pruebas de un contacto",
+      "statement": "Vivas separa la posibilidad de vida o sociedades en otro lugar de la demostración de una visita, y diferencia ambas preguntas de la existencia de sociedades terrestres aún desconocidas. Cada afirmación tiene evidencias necesarias distintas.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40420, 42090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación aportaría una prueba de contacto y cómo se descartaría un origen conocido?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40420, 42090)",
+          "characterRange": [
+            40420,
+            42090
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2012",
+      "title": "San Borondón y uso de un mito como pregunta de investigación",
+      "statement": "Vivas presenta la isla canaria legendaria como ejemplo de cómo relatos y observaciones alegadas pueden motivar expediciones. La persistencia del relato es un fenómeno documentable y la geografía de la isla es una afirmación distinta.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42330, 44590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fichas cartográficas, relatos de navegación u observaciones reproducibles aportarían información a cada pregunta?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42330, 44590)",
+          "characterRange": [
+            42330,
+            44590
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2013",
+      "title": "Relato de diluvio y codificación de un temor compartido",
+      "statement": "Vivas interpreta la repetición de diluvios como posible respuesta de culturas distintas al miedo a una destrucción colectiva. Una hipótesis de inundación común requiere fechar depósitos y establecer la transmisión entre textos o contextos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [45270, 47850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados apoyarían un origen geológico compartido y cuáles una reelaboración independiente?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45270, 47850)",
+          "characterRange": [
+            45270,
+            47850
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2014",
+      "title": "Tabot y reelaboración etíope de una tradición sobre el Arca",
+      "statement": "El invitado destaca el significado local de las tablillas consagradas y del relato de Menelik para interpretar la tradición del Arca. Conviene distinguir objetos litúrgicos, narrativas de legitimación y fecha de cada testimonio conservado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [47970, 49620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué usos están documentados para el tabot y qué versiones están atestiguadas en el Kebra Nagast y sus manuscritos?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [47970, 49620)",
+          "characterRange": [
+            47970,
+            49620
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Academia de Ciencias y Humanidades de Hamburgo · Kǝbra nagaśt y manuscritos",
+          "url": "https://betamasaheft.awhamburg.de/works/LIT1709Kebran/main"
+        },
+        {
+          "label": "Ralph Lee, SOAS · interpretaciones simbólicas en la literatura etíope",
+          "url": "https://eprints.soas.ac.uk/12742/1/Lee_3262.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2015",
+      "title": "Valor de las humanidades como memoria de decisiones culturales",
+      "statement": "Vivas recurre a un experimento imaginario que atribuye a Edward O. Wilson para sostener que las humanidades documentan respuestas humanas específicas sobre miedo, creencia y convivencia. Vincula ese trabajo con la posibilidad de examinar decisiones futuras desde experiencias previas.",
+      "kind": "tesis",
+      "domain": "Filosofía",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F53",
+        "title": "¿Qué sabemos de verdad sobre las pirámides y el antiguo Egipto? | Tito Vivas, arqueólogo",
+        "author": "Tito Vivas y participantes de la conversación",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50110, 52750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones del presente pueden compararse con precedentes históricos preservando las diferencias sociales y técnicas?",
+      "evidence": [
+        {
+          "sourceId": "F53",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50110, 52750)",
+          "characterRange": [
+            50110,
+            52750
+          ],
+          "speaker": "Tito Vivas y participantes de la conversación",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -114160,6 +115086,222 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Un autor puede interrumpir una secuencia histórica para construir deliberadamente otra clase de argumento.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2810",
+      "from": "idea-1992",
+      "to": "idea-0254",
+      "kind": "relaciona",
+      "note": "Una advertencia contrastable necesita describir qué evidencia alteraría la interpretación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2811",
+      "from": "idea-1993",
+      "to": "idea-1429",
+      "kind": "precisa",
+      "note": "La convergencia formal permite comparar soluciones estructurales sin fijar por sí sola el significado de cada monumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2812",
+      "from": "idea-1994",
+      "to": "idea-1887",
+      "kind": "precisa",
+      "note": "El programa ritual puede reconocerse en varios elementos incluso cuando falta un cuerpo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2813",
+      "from": "idea-1995",
+      "to": "idea-0254",
+      "kind": "relaciona",
+      "note": "La aceptación emocional y la capacidad de contrastar una afirmación siguen criterios diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2814",
+      "from": "idea-1996",
+      "to": "idea-1409",
+      "kind": "relaciona",
+      "note": "El diario de Merer aporta un caso observable para estudiar una parte de la logística.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2815",
+      "from": "idea-1997",
+      "to": "idea-1975",
+      "kind": "ejemplifica",
+      "note": "Una forma visual de representar el encuentro de Cleopatra puede convertirse en un recuerdo histórico popular.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2816",
+      "from": "idea-1998",
+      "to": "idea-1997",
+      "kind": "relaciona",
+      "note": "Las convenciones del formato importan para distinguir inspiración y corroboración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2817",
+      "from": "idea-1999",
+      "to": "idea-1992",
+      "kind": "presupone",
+      "note": "El uso responsable de un patrón histórico depende de la solidez de las inferencias que lo identifican.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2818",
+      "from": "idea-2000",
+      "to": "idea-1458",
+      "kind": "permite_contrastar",
+      "note": "El análisis genómico de Rapa Nui sirve para evaluar hipótesis de población diferentes del contacto preeuropeo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2819",
+      "from": "idea-2001",
+      "to": "idea-1999",
+      "kind": "relaciona",
+      "note": "Una huella puede sobrevivir y seguir siendo ambigua si se pierde su contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2820",
+      "from": "idea-2002",
+      "to": "idea-1652",
+      "kind": "precisa",
+      "note": "La escena funeraria conserva a la vez información material y un retrato social seleccionado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2821",
+      "from": "idea-2003",
+      "to": "idea-1999",
+      "kind": "relaciona",
+      "note": "La evidencia de un viaje y su designación como descubrimiento responden a preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2822",
+      "from": "idea-2004",
+      "to": "idea-2002",
+      "kind": "permite_contrastar",
+      "note": "La abundancia de registros de excavación no garantiza la misma cobertura de la biografía personal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2823",
+      "from": "idea-2005",
+      "to": "idea-2003",
+      "kind": "precisa",
+      "note": "La exploración personal, la documentación y la primacía deben evaluarse de modo diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2824",
+      "from": "idea-2006",
+      "to": "idea-1378",
+      "kind": "precisa",
+      "note": "La coincidencia de temas permite comparar sin establecer de entrada una transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2825",
+      "from": "idea-2007",
+      "to": "idea-2006",
+      "kind": "permite_contrastar",
+      "note": "Una interpretación espiritual de la experiencia y su descripción fisiológica responden a preguntas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2826",
+      "from": "idea-2008",
+      "to": "idea-1455",
+      "kind": "precisa",
+      "note": "La prioridad cronológica de un edificio sobre una forma de subsistencia no identifica por sí sola qué motivó la cooperación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2827",
+      "from": "idea-2009",
+      "to": "idea-1478",
+      "kind": "precisa",
+      "note": "La selección de direcciones y astros condiciona la comparación de orientaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2828",
+      "from": "idea-2010",
+      "to": "idea-1881",
+      "kind": "permite_contrastar",
+      "note": "Los resultados instrumentales deben traducirse en interpretaciones arquitectónicas con sus incertidumbres.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2829",
+      "from": "idea-2011",
+      "to": "idea-1996",
+      "kind": "relaciona",
+      "note": "Una propuesta sobre autoría necesita descartar explicaciones que ya disponen de testimonios propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2830",
+      "from": "idea-2012",
+      "to": "idea-1998",
+      "kind": "permite_contrastar",
+      "note": "Una leyenda puede impulsar una investigación como lo hace una obra de ficción, con un origen cultural diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2831",
+      "from": "idea-2013",
+      "to": "idea-1888",
+      "kind": "permite_contrastar",
+      "note": "Comparar fechas y transmisión permite distinguir narraciones parecidas de un mismo evento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2832",
+      "from": "idea-2014",
+      "to": "idea-2013",
+      "kind": "ejemplifica",
+      "note": "Los textos transmitidos transforman un motivo al incorporarlo a una historia y prácticas locales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2833",
+      "from": "idea-2015",
+      "to": "idea-1992",
+      "kind": "relaciona",
+      "note": "Las humanidades conservan experiencias que pueden formularse como advertencias justificadas por su contexto.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -117756,6 +118898,60 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 235.957 caracteres UTF-16 de los subtítulos recuperados sin minutaje. Las fichas distinguen relatos ejemplares, testimonios materiales, hipótesis biográficas y cambios institucionales. Se mantiene pendiente el cotejo audiovisual."
+    },
+    "F53": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "cbb9eecb3d48119b60441d0f1db9075ebb4821a489336660a1a68e8f5ab5e954",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 52911,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 11360,
+          "sha256": "5285a8804835279846e715bc59849a213de8fbe11446694d159523dbdad27723",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, arqueología, arquitectura piramidal, uso funerario y atribuciones pseudohistóricas."
+        },
+        {
+          "start": 11360,
+          "end": 21900,
+          "sha256": "39caa6086a36c64273bf15cfb4b392d9ed5d992bfe1ff06acb06b5de634331e5",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Películas, investigación histórica, pronóstico, preservación digital, sesgo social y exploración."
+        },
+        {
+          "start": 21900,
+          "end": 33700,
+          "sha256": "fd065a97380d7f1c9f125659dfde1c5fe997c430b8327b0e79122dfdf0cda5ab",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Expediciones y Howard Carter, espiritualidad comparada y experiencia de visitantes en Karnak."
+        },
+        {
+          "start": 33700,
+          "end": 42300,
+          "sha256": "314fb2c25e58768d6f60692ccca52d02b0829bb39dd3d5a351eed4edaa034798",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Göbekli Tepe, horizonte, arqueoastronomía, muografía y exigencias de prueba."
+        },
+        {
+          "start": 42300,
+          "end": 52911,
+          "sha256": "cbafc72f2f8d2c96cd9d941bb4dc7063154b3001002a8cdc0b7853e0e1b747d7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Islas legendarias, diluvios, recepción etíope de la tradición del Arca y valor de las humanidades."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 52.911 caracteres UTF-16 del archivo de subtítulos recuperados sin minutaje, incluida su cabecera interna. Las fichas contrastan construcciones, preservación, cronología y uso de analogías. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
