@@ -109759,6 +109759,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se cuestiona si el resultado electoral cambia efectivamente quién decide. Las reglas de investidura siguen siendo comprobables."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [1540, 4220)",
+          "characterRange": [
+            1540,
+            4220
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo enlaza resultados y mayorías con previsiones sobre composición y comportamiento del gobierno."
         }
       ],
       "documentaryReferences": [
@@ -109948,6 +109961,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La discusión agrupa investigaciones y versiones sobre sus orígenes, con estados procesales distintos."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [18300, 24300)",
+          "characterRange": [
+            18300,
+            24300
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se comparan denuncias de distintas épocas y se infieren resultados futuros. Hay que separar el estado procesal y las pruebas."
         }
       ],
       "documentaryReferences": [
@@ -109986,6 +110012,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [8760, 10800)",
+          "characterRange": [
+            8760,
+            10800
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los participantes mezclan estimaciones de campaña con un resultado. Se pueden cotejar publicación, fecha y escaños."
         }
       ],
       "documentaryReferences": [
@@ -110845,6 +110884,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [81800, 86100)",
+          "characterRange": [
+            81800,
+            86100
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje presenta una versión sobre negociaciones monárquicas y transición de dirigentes."
         }
       ]
     },
@@ -111927,6 +111979,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [74930, 77550)",
+          "characterRange": [
+            74930,
+            77550
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los invitados atribuyen decisiones políticas comunes a incentivos de los dirigentes y financiadores."
         }
       ]
     },
@@ -112023,6 +112088,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [116120, 119260)",
+          "characterRange": [
+            116120,
+            119260
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores proponen valorar su tesis con los resultados futuros, pero todavía deben concretar el indicador y el plazo."
         }
       ]
     },
@@ -112305,6 +112383,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [41300, 44770)",
+          "characterRange": [
+            41300,
+            44770
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación atribuye un hallazgo a una publicación y deriva conclusiones más amplias que requieren actas y fuentes propias."
         }
       ]
     },
@@ -113164,6 +113255,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [56700, 64600)",
+          "characterRange": [
+            56700,
+            64600
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión distingue unidad histórica, unidad jurídica y el significado atribuido a un texto constituyente."
         }
       ]
     },
@@ -114931,6 +115035,898 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2623",
+      "title": "Alternancia electoral y criterios de cambio estructural",
+      "statement": "Los participantes prevén continuidad en la organización territorial y el poder de los partidos tras las elecciones del 29 de noviembre. La permanencia de normas, la formación de gobierno y los cambios de políticas son resultados diferentes.",
+      "kind": "tesis",
+      "domain": "Política institucional",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [1600, 4630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se podría medir al cabo de una legislatura para comprobar la previsión?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [1600, 4630)",
+          "characterRange": [
+            1600,
+            4630
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Real Decreto 806/2026 de convocatoria de elecciones",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742"
+        },
+        {
+          "label": "RTVE · resultados publicados de las elecciones generales del 29 de noviembre de 2026",
+          "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso"
+        }
+      ]
+    },
+    {
+      "id": "idea-2624",
+      "title": "Reconstrucción de una serie histórica de escaños",
+      "statement": "En la conversación hay cifras discordantes sobre Vox en 2019. Las tablas oficiales distinguen los 24 escaños de abril y los 52 de noviembre. Las comparaciones temporales necesitan identificar convocatoria y cámara.",
+      "kind": "objecion",
+      "domain": "Elecciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [4690, 6050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué serie se obtiene con los mismos criterios en todas las convocatorias citadas?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [4690, 6050)",
+          "characterRange": [
+            4690,
+            6050
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Junta Electoral Central · resultados oficiales del 28 de abril de 2019",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8070"
+        },
+        {
+          "label": "Junta Electoral Central · corrección del resumen oficial de noviembre de 2019",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2019-18147"
+        }
+      ]
+    },
+    {
+      "id": "idea-2625",
+      "title": "Costes de una coalición para una formación menor",
+      "statement": "Los invitados pronostican que la participación de un socio menor en el poder reducirá su apoyo. Sugieren como mecanismos la pérdida de diferenciación y los compromisos de gobierno.",
+      "kind": "tesis",
+      "domain": "Política institucional",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [10840, 15890)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se verifica el cambio a través de entradas o salidas de coaliciones y comparaciones con partidos similares?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [10840, 15890)",
+          "characterRange": [
+            10840,
+            15890
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2626",
+      "title": "Subvención electoral, financiación ordinaria y uso fiscalizable",
+      "statement": "El diálogo contrasta la crítica a la financiación de partidos con la decisión de acogerse a ella. Los flujos ordinarios, los de campaña y los proyectos de organizaciones vinculadas tienen normas y rendiciones identificables.",
+      "kind": "metodo",
+      "domain": "Financiación política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [17200, 20430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué importe corresponde a cada categoría y qué documento acredita su destino?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [17200, 20430)",
+          "characterRange": [
+            17200,
+            20430
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 8/2007 sobre financiación de partidos políticos",
+          "url": "https://www.boe.es/eli/es/lo/2007/07/04/8"
+        },
+        {
+          "label": "BOE · Ley Orgánica 5/1985 del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        }
+      ]
+    },
+    {
+      "id": "idea-2627",
+      "title": "Indulto, condena y pronóstico sobre otros expedientes",
+      "statement": "El programa compara procesos distantes y pronostica resultados futuros. El indulto de Barrionuevo de 1999 consta en un decreto. La similitud política alegada carece por sí sola de fuerza para determinar el desenlace de otro expediente.",
+      "kind": "metodo",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [20700, 24640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resoluciones y competencias existen en cada caso por separado?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [20700, 24640)",
+          "characterRange": [
+            20700,
+            24640
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · indulto de José Barrionuevo de mayo de 1999",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1999-11600"
+        }
+      ]
+    },
+    {
+      "id": "idea-2628",
+      "title": "Criterio normativo de constitución y vigencia jurídica",
+      "statement": "Los interlocutores definen una constitución por su capacidad efectiva de limitar el poder. El texto se promulgó como Constitución Española en 1978. Evaluar la tesis exige distinguir el criterio teórico, el contenido jurídico y su funcionamiento.",
+      "kind": "objecion",
+      "domain": "Teoría constitucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [29200, 31960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Con qué indicadores puede evaluarse la eficacia de cada límite establecido en el texto?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [29200, 31960)",
+          "characterRange": [
+            29200,
+            31960
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2629",
+      "title": "Mandato electoral de 1977 y funciones constituyentes ejercidas",
+      "statement": "Los invitados reservan el nombre constituyente para elecciones con un mandato exclusivo de redacción. La ley de reforma y el archivo del Congreso permiten estudiar la elección de las Cortes de 1977 y las funciones constituyentes que ejercieron.",
+      "kind": "metodo",
+      "domain": "Historia constitucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [31730, 34060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencia preveía la ley y qué actos efectuaron después las cámaras elegidas?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [31730, 34060)",
+          "characterRange": [
+            31730,
+            34060
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 1/1977 para la Reforma Política",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-1977-165"
+        },
+        {
+          "label": "Congreso de los Diputados · Cortes Constituyentes",
+          "url": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes"
+        }
+      ]
+    },
+    {
+      "id": "idea-2630",
+      "title": "Reserva inicial y etapas documentadas del proceso de redacción",
+      "statement": "El programa recuerda la divulgación de un borrador y atribuye secreto al proceso. Las distintas fases, la composición de la ponencia y la fecha de difusión deben compararse con actas y publicaciones parlamentarias.",
+      "kind": "metodo",
+      "domain": "Historia constitucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [33150, 36480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos eran públicos en cada fecha y qué parte se negociaba reservadamente?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [33150, 36480)",
+          "characterRange": [
+            33150,
+            36480
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso de los Diputados · actas de la Ponencia Constitucional",
+          "url": "https://www.congreso.es/constitucion/ficheros/actas/actas.pdf"
+        },
+        {
+          "label": "Congreso de los Diputados · antecedentes y cronología de la Constitución de 1978",
+          "url": "https://www.congreso.es/es/cem/const1978"
+        }
+      ]
+    },
+    {
+      "id": "idea-2631",
+      "title": "Pactos entre negociadores y trazabilidad de una enmienda",
+      "statement": "La conversación asigna a un pacto informal un papel decisivo. Comparar un borrador, una enmienda y su texto final permite localizar el cambio y comprobar qué intervención está acreditada.",
+      "kind": "metodo",
+      "domain": "Historia constitucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [41100, 45060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición concreta cambió y dónde consta su tramitación?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [41100, 45060)",
+          "characterRange": [
+            41100,
+            45060
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso de los Diputados · actas de la Ponencia Constitucional",
+          "url": "https://www.congreso.es/constitucion/ficheros/actas/actas.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2632",
+      "title": "Reconocimiento territorial y despliegue del Estado autonómico",
+      "statement": "Los invitados atribuyen a la Constitución un efecto territorial pernicioso. El artículo 2 contiene unidad, autonomía y solidaridad. La hipótesis de efectos requiere seguir estatutos, transferencias y resultados.",
+      "kind": "objecion",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [44800, 46940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio puede vincularse con una disposición concreta y qué parte depende de decisiones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [44800, 46940)",
+          "characterRange": [
+            44800,
+            46940
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2633",
+      "title": "Adhesión europea y atribución de un motivo principal",
+      "statement": "El diálogo vincula el ingreso en las Comunidades Europeas con la financiación del Estado autonómico. El tratado acredita adhesión y fecha. Para estimar el peso del motivo alegado se necesitan expedientes y datos presupuestarios.",
+      "kind": "objecion",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [47000, 49040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia relaciona una decisión de adhesión con esa motivación específica?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [47000, 49040)",
+          "characterRange": [
+            47000,
+            49040
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de la UE · tratado de adhesión de España y Portugal a las Comunidades Europeas",
+          "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=1985005"
+        }
+      ]
+    },
+    {
+      "id": "idea-2634",
+      "title": "Separación de poderes y control de un nombramiento judicial",
+      "statement": "Los interlocutores argumentan que un diseño constitucional debe limitar a sus titulares. El análisis puede distinguir independencia en el ejercicio jurisdiccional, normas sobre el Consejo General del Poder Judicial y control de una decisión.",
+      "kind": "metodo",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [50500, 53400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disponen los artículos 117 y 122 y cómo se implementan en los procedimientos de nombramiento?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [50500, 53400)",
+          "characterRange": [
+            50500,
+            53400
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2635",
+      "title": "Democracia militante, actividades y cláusula de intangibilidad",
+      "statement": "El diálogo compara Alemania con España. La STC 48/2003 distingue las ideas de las actividades partidarias relevantes para esa ley. En Alemania, el artículo 21 regula partidos y el 79.3 fija límites específicos a la reforma.",
+      "kind": "concepto",
+      "domain": "Derecho comparado",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [53150, 56830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto verifica cada jurisdicción y quién decide la consecuencia jurídica?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [53150, 56830)",
+          "characterRange": [
+            53150,
+            56830
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tribunal Constitucional · STC 48/2003 sobre la Ley de Partidos",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-T-2003-5300"
+        },
+        {
+          "label": "República Federal de Alemania · Ley Fundamental, artículos 21 y 79",
+          "url": "https://www.gesetze-im-internet.de/englisch_gg/print_englisch_gg.html"
+        },
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2636",
+      "title": "Constitución material y traducción de prácticas al texto",
+      "statement": "Los interlocutores recurren a la distinción entre prácticas y organización política efectiva, por un lado, y reglas escritas, por otro. La comparación requiere precisar autores, periodos e instituciones observadas.",
+      "kind": "concepto",
+      "domain": "Teoría constitucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [57410, 62110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas persistieron a través de cambios de texto y cuáles se modificaron con ellos?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [57410, 62110)",
+          "characterRange": [
+            57410,
+            62110
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2637",
+      "title": "Consulta territorial, sujeto de la soberanía y reforma",
+      "statement": "Los participantes discuten un referéndum sobre independencia y a quién se consultaría. La STC 114/2017 se pronunció sobre una ley catalana específica. El análisis de otras propuestas debe identificar la competencia y el procedimiento que invocan.",
+      "kind": "metodo",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [66600, 70070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué consulta, órgano convocante y efecto contempla cada propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [66600, 70070)",
+          "characterRange": [
+            66600,
+            70070
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tribunal Constitucional · STC 114/2017 sobre el referéndum de autodeterminación",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-12206"
+        },
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2638",
+      "title": "Oposición monárquica y reconstrucción de negociaciones de la Transición",
+      "statement": "Los invitados ofrecen una versión basada en testimonios propios o transmitidos sobre reuniones y decisiones. Para comprobarla conviene distinguir recuerdos, correspondencia contemporánea y acuerdos fechados.",
+      "kind": "metodo",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [80640, 85470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actores y propuestas tienen respaldo documental independiente?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [80640, 85470)",
+          "characterRange": [
+            80640,
+            85470
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2639",
+      "title": "Ruptura democrática y reforma como programas históricos",
+      "statement": "El programa contrasta la ruptura defendida por García-Trevijano con la vía de reforma de las instituciones. Los programas deben compararse en plazos, órgano encargado, procedimiento y participación política.",
+      "kind": "concepto",
+      "domain": "Historia contemporánea",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [85100, 89540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos constan en cada documento y cuáles se realizaron?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [85100, 89540)",
+          "characterRange": [
+            85100,
+            89540
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 1/1977 para la Reforma Política",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-1977-165"
+        },
+        {
+          "label": "Congreso de los Diputados · Cortes Constituyentes",
+          "url": "https://constitucion.congreso.es/constitucion-1978/elaboracion/cortesconstituyentes"
+        }
+      ]
+    },
+    {
+      "id": "idea-2640",
+      "title": "Testimonio inédito, memoria y comprobación pendiente",
+      "statement": "El presentador anuncia documentos y entrevistas aún no disponibles en ese pasaje. La afirmación se puede registrar como atribución al entrevistador y someterla a examen cuando exista un material consultable.",
+      "kind": "metodo",
+      "domain": "Historiografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [90070, 93750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se podría revisar de manera reproducible al publicarse el documento completo?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [90070, 93750)",
+          "characterRange": [
+            90070,
+            93750
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2641",
+      "title": "Consejo Parlamentario alemán y uso histórico de Ley Fundamental",
+      "statement": "El diálogo explica la denominación de la ley alemana con una atribución personal. El Bundestag documenta al Consejo Parlamentario que aprobó y promulgó el texto en 1949. El uso del nombre se puede analizar con la secuencia completa.",
+      "kind": "objecion",
+      "domain": "Derecho comparado",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [93770, 97080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órganos intervinieron y qué significación se atribuyó entonces a la denominación?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [93770, 97080)",
+          "characterRange": [
+            93770,
+            97080
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bundestag · el Consejo Parlamentario y la promulgación de la Ley Fundamental en 1949",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/1949-05-23-grundgesetz-641776"
+        },
+        {
+          "label": "República Federal de Alemania · Ley Fundamental, artículos 21 y 79",
+          "url": "https://www.gesetze-im-internet.de/englisch_gg/print_englisch_gg.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2642",
+      "title": "Circunscripción, listas y reforma por legislación electoral",
+      "statement": "El invitado propone cambiar el sistema electoral y la financiación como reformas estructurales. Las reglas de reparto y de presentación de candidaturas se pueden comparar con alternativas respetando los requisitos fijados constitucionalmente.",
+      "kind": "metodo",
+      "domain": "Derecho electoral",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [101000, 103930)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios admite la ley electoral y cuáles requerirían reforma constitucional?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [101000, 103930)",
+          "characterRange": [
+            101000,
+            103930
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 5/1985 del Régimen Electoral General",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+        },
+        {
+          "label": "BOE · Ley Orgánica 8/2007 sobre financiación de partidos políticos",
+          "url": "https://www.boe.es/eli/es/lo/2007/07/04/8"
+        },
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2643",
+      "title": "Revisión total y procedimiento agravado del artículo 168",
+      "statement": "El presentador propone iniciar una revisión total. El artículo 168 regula aprobación inicial por dos tercios de cada cámara, disolución, ratificación por nuevas cámaras, aprobación del nuevo texto y referéndum.",
+      "kind": "metodo",
+      "domain": "Derecho constitucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [103280, 105660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones y mayorías se requieren en cada etapa y cómo difiere del artículo 167?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [103280, 105660)",
+          "characterRange": [
+            103280,
+            105660
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        }
+      ]
+    },
+    {
+      "id": "idea-2644",
+      "title": "Coordinación de grupos con tamaño e intereses diferentes",
+      "statement": "Los participantes invocan la teoría de élites para explicar por qué grupos reducidos pueden coordinarse mejor. El argumento requiere observar número de miembros, heterogeneidad de preferencias y mecanismos organizativos.",
+      "kind": "mecanismo",
+      "domain": "Política institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [106730, 110250)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué casos permitirían separar el efecto de tamaño y el de estructura interna?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [106730, 110250)",
+          "characterRange": [
+            106730,
+            110250
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2645",
+      "title": "Distribución de facultades durante una transición constituyente propuesta",
+      "statement": "Una pregunta del público plantea si un gobierno provisional podría capturar el proceso. La respuesta atribuye el poder a las Cortes en el modelo defendido. Para evaluar el riesgo conviene especificar atribuciones, control y relevo.",
+      "kind": "metodo",
+      "domain": "Derecho constitucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F78",
+        "title": "El TEXTO del 78 NO ES UNA CONSTITUCIÓN y SOLO PUEDE DAÑAR a la NACIÓN ESPAÑOLA con Pedro Gallego",
+        "author": "Rubén Gisbert y Pedro Gallego",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [128280, 129840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué límites jurídicos y prácticos fijaría el modelo para el ejecutivo provisional?",
+      "evidence": [
+        {
+          "sourceId": "F78",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [128280, 129840)",
+          "characterRange": [
+            128280,
+            129840
+          ],
+          "speaker": "Rubén Gisbert y Pedro Gallego",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, incluidas sus disposiciones finales y reformas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
         }
       ]
     }
@@ -146327,6 +147323,213 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La autoridad de un testimonio depende de su relación específica con el hecho relatado.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3441",
+      "from": "idea-2623",
+      "to": "idea-2484",
+      "kind": "precisa",
+      "note": "La aritmética parlamentaria admite verificación anterior a las consecuencias de la investidura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3442",
+      "from": "idea-2624",
+      "to": "idea-2489",
+      "kind": "precisa",
+      "note": "Se distinguen escrutinio oficial, estimación de campaña y narración retrospectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3443",
+      "from": "idea-2625",
+      "to": "idea-2623",
+      "kind": "relaciona",
+      "note": "El pronóstico sobre el sistema y el pronóstico sobre un partido pueden evaluarse en resultados distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3444",
+      "from": "idea-2626",
+      "to": "idea-2534",
+      "kind": "relaciona",
+      "note": "La procedencia y el uso de fondos requieren registros con perímetro definido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3445",
+      "from": "idea-2627",
+      "to": "idea-2540",
+      "kind": "precisa",
+      "note": "La secuencia documentada de actos judiciales y ejecutivos permite evaluar la comparación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3446",
+      "from": "idea-2628",
+      "to": "idea-2623",
+      "kind": "matiza",
+      "note": "La crítica de resultados institucionales se puede plantear junto con el examen de la norma vigente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3447",
+      "from": "idea-2629",
+      "to": "idea-2628",
+      "kind": "precisa",
+      "note": "La clasificación teórica del mandato se contrasta con su ejercicio documentado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3448",
+      "from": "idea-2630",
+      "to": "idea-2629",
+      "kind": "precisa",
+      "note": "La competencia y la publicidad del trabajo tienen evidencias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3449",
+      "from": "idea-2631",
+      "to": "idea-2630",
+      "kind": "precisa",
+      "note": "Reconstruir una enmienda ofrece una prueba acotada para distinguir negociación y decisión formal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3450",
+      "from": "idea-2632",
+      "to": "idea-2628",
+      "kind": "precisa",
+      "note": "La arquitectura jurídica puede separarse analíticamente de sus consecuencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3451",
+      "from": "idea-2633",
+      "to": "idea-2632",
+      "kind": "matiza",
+      "note": "Una secuencia temporal de decisiones no establece por sí sola su causa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3452",
+      "from": "idea-2634",
+      "to": "idea-2628",
+      "kind": "precisa",
+      "note": "Una dimensión concreta de independencia puede contrastarse con reglas y prácticas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3453",
+      "from": "idea-2635",
+      "to": "idea-2634",
+      "kind": "relaciona",
+      "note": "Los controles de diseño son distintos según el poder, el acto y la jurisdicción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3454",
+      "from": "idea-2636",
+      "to": "idea-2629",
+      "kind": "matiza",
+      "note": "La forma del procedimiento y la continuidad material son dimensiones que pueden evolucionar de manera distinta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3455",
+      "from": "idea-2637",
+      "to": "idea-2632",
+      "kind": "precisa",
+      "note": "Separa el reconocimiento de instituciones autónomas y el régimen jurídico de una consulta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3456",
+      "from": "idea-2638",
+      "to": "idea-2631",
+      "kind": "relaciona",
+      "note": "Las negociaciones reservadas se evalúan siguiendo documentos y cambios concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3457",
+      "from": "idea-2639",
+      "to": "idea-2629",
+      "kind": "matiza",
+      "note": "Un programa preconstituyente y lo que luego hicieron las Cortes pueden examinarse con sus propias fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3458",
+      "from": "idea-2640",
+      "to": "idea-2638",
+      "kind": "precisa",
+      "note": "La referencia a un testimonio privado no establece todavía su independencia ni el texto de lo declarado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3459",
+      "from": "idea-2641",
+      "to": "idea-2635",
+      "kind": "precisa",
+      "note": "La génesis institucional y los mecanismos jurídicos vigentes de la norma son comprobaciones separadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3460",
+      "from": "idea-2642",
+      "to": "idea-2626",
+      "kind": "precisa",
+      "note": "La financiación y el método electoral son reglas distintas aunque ambas afecten a los partidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3461",
+      "from": "idea-2643",
+      "to": "idea-2642",
+      "kind": "permite_contrastar",
+      "note": "El itinerario de una reforma electoral ordinaria difiere del de una revisión constitucional total.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3462",
+      "from": "idea-2644",
+      "to": "idea-2539",
+      "kind": "precisa",
+      "note": "Compartir incentivos y poder coordinarse son mecanismos relacionados que admiten pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3463",
+      "from": "idea-2645",
+      "to": "idea-2643",
+      "kind": "matiza",
+      "note": "El gobierno provisional pertenece a la propuesta política que debe distinguirse del procedimiento vigente.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -151651,6 +152854,68 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 108.472 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas registran divergencias entre entrevistas, trazabilidad documental, atribuciones y protección civil. Sigue pendiente el cotejo audiovisual."
+    },
+    "F78": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "05fe5ac9403bd95d3907434389a09cd903f89eefc59d97ed5cb028e37e605ee1",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 131663,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "1b8c37bbee3c651ceb740354baa65ab5897ef0aacb1a2d457060611b889e6307",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Elecciones del 29 de noviembre, pactos, cifras de representación, financiación y alusiones a procedimientos judiciales."
+        },
+        {
+          "start": 24900,
+          "end": 50000,
+          "sha256": "e3b454544f7216d0c7296e78ecbca3f4fe4c702af6b08a1c395b1841e6d1cdea",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Función de una constitución, mandato de las Cortes, ponencia, negociación, autonomías y cronología de la adhesión europea."
+        },
+        {
+          "start": 50000,
+          "end": 74800,
+          "sha256": "a59a59910a7894de7fcac9abd260b62ef1cb3b4008101e09e3b69c0b094d502b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Democracia militante, límites de reforma, constitución material, nación y consultas territoriales."
+        },
+        {
+          "start": 74800,
+          "end": 98700,
+          "sha256": "653e6dd984be37a9230f7dcfc35c4b62269245b0427e388d39ef73dd66d227b2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Organización del poder, oposición al franquismo, Junta Democrática, testimonios, comparación con Alemania y garantías de derechos."
+        },
+        {
+          "start": 98700,
+          "end": 123600,
+          "sha256": "585f758f56b57d60eeeff994b52a7cb4bc7c4468c04c296fcdbe146ddd7903f4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Reforma electoral, revisión constitucional, movilización, coordinación de grupos y rendición de cuentas."
+        },
+        {
+          "start": 123600,
+          "end": 131663,
+          "sha256": "1f91aa1f564ec8603d778bbdbbfcb9154fcee1abb22eede9f5fe2ab2c611927a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Preguntas finales sobre soberanía económica y gobierno provisional, apoyo a la emisión y cierre cultural."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 131.663 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas atribuyen las tesis de teoría política y las cotejan con el texto constitucional, documentos parlamentarios, resoluciones y registros electorales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
