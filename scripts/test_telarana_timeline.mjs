@@ -65,9 +65,10 @@ const normal=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").to
 for(const e of feed.items){
  assert(!feedIds.has(e.id),"ID duplicado: "+e.id);
  assert(!ids.has(e.id),"ID ya presente en la línea histórica: "+e.id);
- assert(/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(e.id),"ID editorial sin prefijo de fuente");
- feedIds.add(e.id);
  const inv=e.investigation||{};
+ const book=bookContext.window.IdeaLabBibliography.find(b=>b.id===inv.bookSourceId);
+ assert(book?e.id.startsWith("study-"+book.id+"-"):/^study-(?:v\d+|vf\d+|f\d+|twp253)-[a-z0-9-]+$/.test(e.id),"ID editorial sin prefijo de fuente");
+ feedIds.add(e.id);
  assert(inv.status==="hecho_documentado"||(inv.status==="hecho_documentado_por_prensa"&&inv.sourceOrder===6),"Solo se admiten hechos documentados o referencias de prensa identificadas de F06");
  const year=inv.datePrecision==="año_ac"?-Number.parseInt(inv.date,10):Number(inv.date.slice(0,4));
  if(inv.datePrecision==="año_ac"){
@@ -82,7 +83,11 @@ for(const e of feed.items){
  assert(e.d&&e.d.length>120,"Descripción insuficiente");
  assert(Array.isArray(e.g)&&e.g.every(v=>["Europa","Asia","África","América","Oceanía","Antártida","Mundial"].includes(v)),"Geografía inválida");
  assert(inv.confirmedBy&&/^https:\/\//.test(inv.confirmedBy.url),"Falta fuente contrastada externa");
- if(inv.sourceType==="pdf_document")assert(/^https:\/\/www\.whitehouse\.gov\/wp-content\/uploads\/2025\/12\/2025-National-Security-Strategy\.pdf$/.test(inv.sourceUrl),"Falta PDF institucional original");
+ if(book){
+  assert.equal(inv.sourceUrl,book.sourceUrl,"El hito debe enlazar a la ficha de biblioteca");
+  assert(inv.relatedTelarana.every(id=>book.entityGraph.nodes.some(node=>node.id===id)),"Falta una entidad bibliográfica enlazada");
+ }
+ else if(inv.sourceType==="pdf_document")assert(/^https:\/\/www\.whitehouse\.gov\/wp-content\/uploads\/2025\/12\/2025-National-Security-Strategy\.pdf$/.test(inv.sourceUrl),"Falta PDF institucional original");
  else if(inv.sourceOrder===5)assert.equal(inv.sourceUrl,"https://latramapsoe.es/","Falta fuente editorial F05");
  else assert(/^https:\/\/www\.youtube\.com\/watch\?v=/.test(inv.sourceUrl),"Falta episodio");
  assert(Array.isArray(inv.relatedTelarana)&&inv.relatedTelarana.length>=1,"Sin enlace a La Telaraña");
@@ -90,7 +95,7 @@ for(const e of feed.items){
  const key=normal(e.t)+"|"+year;
  assert(!dedupKeys.has(key),"Evento repetido: "+key);
  dedupKeys.add(key);
- const sourceKey=inv.sourceOrder===null?"suplementaria":inv.sourceOrder;
+ const sourceKey=book?.id??(inv.sourceOrder===null?"suplementaria":inv.sourceOrder);
  if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
@@ -610,6 +615,12 @@ assert.equal(bySource[8],2,"Archivo de 2022 y declaracion de culpabilidad Carvaj
 assert.equal(bySource.suplementaria,7,"Siete hechos contrastados de fuente no numerada");
 assert.equal(progress.timeline.committedVerifiedEvents,feed.items.length,"Progreso histórico inconsistente");
 assert.equal(progress.timeline.fromSupplementalResearch,bySource.suplementaria,"La investigación suplementaria debe contabilizarse por separado");
+const bookStudies=feed.items.filter(e=>e.investigation.bookSourceId);
+assert.equal(progress.timeline.fromBibliography,bookStudies.length,"Falta contabilizar los hitos de los libros");
+for(const book of bookContext.window.IdeaLabBibliography){
+ const expected=bookStudies.filter(e=>e.investigation.bookSourceId===book.id).map(e=>e.id).sort();
+ assert.deepEqual((progress.timeline.eventsBySource[book.id]||[]).slice().sort(),expected);
+}
 assert.equal(progress.counts.reviewedPublished,3,"El cierre 18 y 21 es documental; el resto de fuentes continúa en revisión");
 assert(timeline.includes('readJSON("./estudios-telarana.json")'),"El visor no consume el catálogo");
 assert(timeline.includes("function showStudyNote("),"Faltan fichas documentales");
@@ -626,7 +637,7 @@ assert(graphModules,"Falta el registro de carga del grafo");
 const registry=JSON.parse(graphModules[1]);
 assert(registry.some(m=>m.key==="IDEA_TELARANA_FRATTINI_EXTERNAL"&&m.kind==="mergePodcastStudy"),"El contexto Frattini no está conectado al registro de carga");
 assert(graphHTML.includes('mergePodcastStudy(doc)'),"El registro no ejecuta la fusión documental");
-assert(graphHTML.includes('study-(?:v\\d+|vf\\d+|f\\d+|twp253)-'),"La Telaraña no admite las identidades de hitos documentales y fuentes recientes");
+assert(graphHTML.includes('study-(?:v\\d+|vf\\d+|f\\d+|twp253|libro)-'),"La Telaraña no admite hitos de fuentes numeradas y libros");
 assert(historyHTML.includes("timeline-v4.js?v="),"No se actualizó la caché del visor");
 console.log("OK: "+feed.items.length+" acontecimientos contrastados, sin duplicados ni alegaciones convertidas en hechos");
 

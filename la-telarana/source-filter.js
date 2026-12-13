@@ -244,8 +244,8 @@ function entityType(node){
  if(/^(norma|normativa|ley|decreto|reglamento|marco juridico|tratado|acuerdos?|contrato|resolucion|sentencia|convenio|constitucion|politica publica|protocolo|directiva|regulacion|acto administrativo)(?: |$)/.test(kind))return "Norma / acuerdo";
  if(/^(acontecimiento|evento|hecho|periodo|epoca|etapa|conflicto|guerra|batalla|revolucion|crisis|eleccion|resultado electoral|reunion|cumbre|atentado|hallazgo arqueologico|descubrimiento|suceso|hito)(?: |$)/.test(kind))return "Acontecimiento";
  if(/^(procedimiento|proceso|actuacion|actualizacion procesal|investigacion|operacion|proyecto|trama|expediente|efecto procesal|causa|analisis|evaluacion|contraste|secuencia|fallo|hallazgo de auditoria|hallazgo institucional|alcance de investigacion|trayectoria|movimiento investigado)(?: |$)/.test(kind))return "Proceso / actuación";
- if(/^(colectivo|grupo|comunidad|civilizacion|pueblo|etnia|dinastia|familia|red|movimiento|tribu|poblacion)(?: |$)/.test(kind))return "Colectivo";
- if(/^(objeto|tecnologia|tecnica|metodo|herramienta|instrumento|producto|activo|fideicomiso|fondo|vehiculo financiero|evidencia forense|pieza|farmaco|animal|artefacto|reliquia|recurso|material|sistema tecnico|arma|especie|infraestructura)(?: |$)/.test(kind))return "Objeto / tecnología";
+ if(/^(colectivo|grupo|comunidad|poblacion|civilizacion|pueblo|etnia|dinastia|familia|red|movimiento|tribu|poblacion)(?: |$)/.test(kind))return "Colectivo";
+ if(/^(objeto|tecnologia|tecnica|metodo|herramienta|instrumento|producto|activo|fideicomiso|fondo|vehiculo financiero|evidencia forense|pieza|farmaco|animal|genero biologico|artefacto|reliquia|recurso|material|sistema tecnico|arma|especie|infraestructura)(?: |$)/.test(kind))return "Objeto / tecnología";
  if(/^(tema|concepto|termino|problema|contexto|corriente|religion|tradicion|rito|mito|ideologia|doctrina|indicador|comparacion|fenomeno|teoria|modelo|disciplina|principio|practica|estrategia|sistema|cuestion)(?: |$)/.test(kind))return "Tema";
  // Cerrado incluso cuando una fuente futura introduce un subtipo desconocido.
  return "Otro";

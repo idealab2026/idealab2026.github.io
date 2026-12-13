@@ -11871,9 +11871,10 @@
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 644,
+    "committedVerifiedEvents": 648,
     "fromReviewedSource": 126,
     "fromSourceInReview": 511,
+    "fromBibliography": 4,
     "publishedInPages": false,
     "eventsBySource": {
       "1": [
@@ -12646,6 +12647,12 @@
       "82": [
         "study-f82-colau-alcaldesa-2015",
         "study-f82-collboni-alcalde-2023"
+      ],
+      "libro-sapiens": [
+        "study-libro-sapiens-genoma-neandertal",
+        "study-libro-sapiens-genoma-denisova",
+        "study-libro-sapiens-revision-flores",
+        "study-libro-sapiens-automoviles-peugeot"
       ],
       "pendiente-de-numero-frattini-150": [
         "study-vf150-eichmann-1960",

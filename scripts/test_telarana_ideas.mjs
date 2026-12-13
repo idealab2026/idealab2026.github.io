@@ -16,6 +16,8 @@ assert(ideas.includes('aria-current="page"') && ideas.includes("Telaraña de ide
 assert(!ideas.includes("one-note-seed.js")&&!ideas.includes("layout-seed-v2.js"),"La red de ideas no debe cargar datos de entidades");
 assert(ideas.includes('src="../graph-3d.js?'),"Las dos redes deben compartir el motor 3D, no sus datos");
 assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio modelo");
+assert(home.includes('src="./biblioteca-capitulos.js')&&ideas.includes('src="../biblioteca-capitulos.js'),"Falta el despliegue de capítulos en una red");
+assert(pages.includes("cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js"),"Falta el índice de capítulos en Pages");
 assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
 assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="sources-directory"')&&ideas.includes('id="source-filter"'),"Catálogo común y filtros de ideas requeridos");
 assert(ideas.includes('id="network"')&&ideas.includes('id="inspector"')&&ideas.includes('id="gallery"'),"Faltan interacciones del mapa");
@@ -35,6 +37,7 @@ assert.equal(scripts.length,1,"El motor independiente debe tener un único scrip
 new vm.Script(scripts[0][1],{filename:"la-telarana/ideas/index.html"});
 const context={window:{}};
 vm.runInNewContext(dataset,context,{timeout:3000});
+vm.runInNewContext(fs.readFileSync("la-telarana/biblioteca-capitulos.js","utf8"),context);
 vm.runInNewContext(fs.readFileSync("la-telarana/fuentes-biblioteca.js","utf8"),context);
 const books=context.window.IdeaLabBibliography;
 const bookIds=new Set(books.map(b=>b.id));
@@ -82,6 +85,11 @@ const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
 assert(catalog.length>=82 && canonical.size>=79,"No se puede perder el catálogo de fuentes existente");
 for(const id of bookIds)canonical.add(id);
 const progress=graph.sourceProgress||{};
+const sapiens=books.find(book=>book.slug==="sapiens");
+const measure=context.window.IdeaLabBookChapters.measure;
+const ideasChapters=measure(sapiens.slug,progress[sapiens.id]);
+assert.deepEqual(Array.from(ideasChapters.sections.slice(0,3),chapter=>chapter.percent),[100,100,0]);
+assert(measure(sapiens.slug,{...progress[sapiens.id],batches:progress[sapiens.id].batches.slice(0,1)}).textCoverage<sapiens.progress.textCoverage);
 const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 for(const [id,p] of Object.entries(progress)){
  assert(canonical.has(id),"El progreso de ideas debe pertenecer a una fuente canónica");

@@ -120683,6 +120683,568 @@ window.IDEALAB_IDEAS_GRAPH = {
           "speaker": "Iván Espinosa de los Monteros"
         }
       ]
+    },
+    {
+      "id": "idea-2759",
+      "title": "Evolución humana ramificada",
+      "statement": "El capítulo rechaza la sucesión lineal de una sola especie humana. Describe un linaje ramificado en el que varias poblaciones y especies coexistieron.",
+      "domain": "Evolución humana",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué coincidencias temporales y geográficas pueden reconstruirse con fósiles datados y paleogenomas?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            10931,
+            11954
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo rechaza la sucesión lineal de una sola especie humana. Describe un linaje ramificado en el que varias poblaciones y especies coexistieron.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Smithsonian · Homo sapiens",
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+        },
+        {
+          "label": "Smithsonian · Homo neanderthalensis",
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis"
+        }
+      ]
+    },
+    {
+      "id": "idea-2760",
+      "title": "El coste energético de un cerebro grande",
+      "statement": "Harari plantea que el consumo energético del cerebro impone costes adaptativos. El pasaje distingue la utilidad actual de esas capacidades de las presiones que favorecieron su evolución.",
+      "domain": "Evolución humana",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios en la obtención y asignación de energía permiten explicar un aumento del gasto cerebral?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            13088,
+            14857
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari plantea que el consumo energético del cerebro impone costes adaptativos. El pasaje distingue la utilidad actual de esas capacidades de las presiones que favorecieron su evolución.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Navarrete et al. · Nature, 2011",
+          "url": "https://www.nature.com/articles/nature10629"
+        }
+      ]
+    },
+    {
+      "id": "idea-2761",
+      "title": "Dependencia infantil y cooperación en la crianza",
+      "statement": "El autor vincula la larga dependencia infantil con la necesidad de cuidado cooperativo. Su explicación de la duración de la gestación a partir del bipedismo admite alternativas relacionadas con el coste metabólico materno.",
+      "domain": "Evolución humana",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué observaciones compararían la contribución relativa de los factores pélvicos, metabólicos y sociales?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            16341,
+            18325
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor vincula la larga dependencia infantil con la necesidad de cuidado cooperativo. Su explicación de la duración de la gestación a partir del bipedismo admite alternativas relacionadas con el coste metabólico materno.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Dunsworth et al. · PNAS, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22932870/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2762",
+      "title": "Los utensilios líticos y la atribución de su autoría",
+      "statement": "Harari usa los útiles de piedra para identificar actividad humana antigua. Lomekwi 3 aporta un candidato anterior a la fecha que cita. Una fecha del yacimiento no identifica por sí sola a sus fabricantes.",
+      "domain": "Evolución humana",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué asociación estratigráfica con restos fósiles permitiría atribuir estos utensilios con más seguridad?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            15454,
+            15658
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari usa los útiles de piedra para identificar actividad humana antigua. Lomekwi 3 aporta un candidato anterior a la fecha que cita. Una fecha del yacimiento no identifica por sí sola a sus fabricantes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Harmand et al. · Nature, 2015",
+          "url": "https://www.nature.com/articles/nature14464"
+        }
+      ]
+    },
+    {
+      "id": "idea-2763",
+      "title": "Cocción e hipótesis de los tejidos costosos",
+      "statement": "El capítulo recoge la hipótesis de que procesar alimentos con calor hizo posible redistribuir energía hacia el cerebro. Los indicios de combustión, de uso habitual y de cocción son evidencias diferentes. Estudios comparativos cuestionan un intercambio simple entre intestino y cerebro.",
+      "domain": "Evolución humana",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué poblaciones se puede situar la cocción habitual y cómo se comparan sus fechas con los cambios anatómicos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            22864,
+            24183
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo recoge la hipótesis de que procesar alimentos con calor hizo posible redistribuir energía hacia el cerebro. Los indicios de combustión, de uso habitual y de cocción son evidencias diferentes. Estudios comparativos cuestionan un intercambio simple entre intestino y cerebro.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Berna et al. · PNAS, 2012",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3356665/"
+        },
+        {
+          "label": "Navarrete et al. · Nature, 2011",
+          "url": "https://www.nature.com/articles/nature10629"
+        }
+      ]
+    },
+    {
+      "id": "idea-2764",
+      "title": "Flujo genético sin fusión de poblaciones",
+      "statement": "Harari interpreta los primeros paleogenomas como evidencia de mezcla limitada entre linajes distintos. Los resultados son incompatibles con una sustitución sin ningún intercambio genético, y no establecen una fusión completa.",
+      "domain": "Evolución humana",
+      "kind": "tesis",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia la estimación del flujo genético al incorporar nuevas muestras, fechas y modelos demográficos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            31065,
+            34404
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari interpreta los primeros paleogenomas como evidencia de mezcla limitada entre linajes distintos. Los resultados son incompatibles con una sustitución sin ningún intercambio genético, y no establecen una fusión completa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Green et al. · Science, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20448178/"
+        },
+        {
+          "label": "Reich et al. · Nature, 2010",
+          "url": "https://www.nature.com/articles/nature09710"
+        }
+      ]
+    },
+    {
+      "id": "idea-2765",
+      "title": "Causas abiertas de la desaparición neandertal",
+      "statement": "El libro propone la competencia por recursos y la violencia entre poblaciones como explicaciones posibles. La coexistencia y las fechas de desaparición permiten acotar escenarios, pero no identifican un mecanismo causal único.",
+      "domain": "Evolución humana",
+      "kind": "concepto",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencias distinguirían la competencia, la violencia y otros mecanismos demográficos en cada región?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 1 · Un animal sin importancia",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 1 · Un animal sin importancia",
+          "characterRange": [
+            34404,
+            35951
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro propone la competencia por recursos y la violencia entre poblaciones como explicaciones posibles. La coexistencia y las fechas de desaparición permiten acotar escenarios, pero no identifican un mecanismo causal único.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Higham et al. · Nature, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25143113/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2766",
+      "title": "La mutación propuesta para la revolución cognitiva",
+      "statement": "Harari presenta una reorganización cerebral por mutaciones como explicación hipotética de cambios culturales. La acumulación de indicios simbólicos en África en fechas diferentes permite discutir una ruptura única y tardía.",
+      "domain": "Cultura y cooperación",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia genética y cronológica distinguiría un cambio biológico puntual de una acumulación cultural distribuida?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            42844,
+            43695
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari presenta una reorganización cerebral por mutaciones como explicación hipotética de cambios culturales. La acumulación de indicios simbólicos en África en fechas diferentes permite discutir una ruptura única y tardía.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "McBrearty y Brooks · Journal of Human Evolution, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11102266/"
+        },
+        {
+          "label": "Henshilwood et al. · Nature, 2018",
+          "url": "https://www.nature.com/articles/s41586-018-0514-3"
+        }
+      ]
+    },
+    {
+      "id": "idea-2767",
+      "title": "Información reputacional y cooperación",
+      "statement": "El capítulo plantea que comunicar la conducta de terceros ayuda a escoger colaboradores y a responder al engaño. La eficacia actual de ese mecanismo no demuestra cuándo se originó el lenguaje.",
+      "domain": "Cultura y cooperación",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo separar el efecto de la información reputacional de otras causas de la cohesión en grupos comparables?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            46184,
+            48950
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo plantea que comunicar la conducta de terceros ayuda a escoger colaboradores y a responder al engaño. La eficacia actual de ese mecanismo no demuestra cuándo se originó el lenguaje.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2768",
+      "title": "El umbral de 150 personas como estimación",
+      "statement": "Harari cita unas 150 personas como umbral aproximado para grupos cohesionados por relaciones personales. Las estimaciones comparativas tienen intervalos amplios y no justifican tratar 150 como un máximo universal.",
+      "domain": "Cultura y cooperación",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué tamaño y qué clase de vínculo se miden y cuánto dependen de las instituciones o del contexto?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            55741,
+            57267
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari cita unas 150 personas como umbral aproximado para grupos cohesionados por relaciones personales. Las estimaciones comparativas tienen intervalos amplios y no justifican tratar 150 como un máximo universal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Lindenfors et al. · Biology Letters, 2021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2769",
+      "title": "Convenciones compartidas y cooperación entre desconocidos",
+      "statement": "El libro propone que el reconocimiento colectivo de instituciones, derechos y símbolos permite coordinar acciones entre personas que no se conocen.",
+      "domain": "Cultura y cooperación",
+      "kind": "mecanismo",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué peso tienen las convenciones frente a la coerción, los incentivos materiales y la repetición de interacciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            50597,
+            51651
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro propone que el reconocimiento colectivo de instituciones, derechos y símbolos permite coordinar acciones entre personas que no se conocen.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2770",
+      "title": "Personalidad jurídica y continuidad de una empresa",
+      "statement": "Harari usa Peugeot para mostrar que una organización jurídica puede continuar pese a cambios de empleados, accionistas o bienes. La alusión a una ficción jurídica describe ese ejemplo institucional.",
+      "domain": "Cultura y cooperación",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué procedimientos y registros permiten seguir a una organización cuando cambian sus miembros y activos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            60515,
+            62518
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari usa Peugeot para mostrar que una organización jurídica puede continuar pese a cambios de empleados, accionistas o bienes. La alusión a una ficción jurídica describe ese ejemplo institucional.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Historia de Peugeot · Archivo de la marca",
+          "url": "https://www.peugeot.fr/marque/aventure-familiale.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2771",
+      "title": "Realidad compartida y engaño son conceptos distintos",
+      "statement": "Harari distingue una convención que las personas reconocen y ponen en práctica de una afirmación que alguien emite sabiendo que es falsa.",
+      "domain": "Cultura y cooperación",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo reconocer una convención cuando sus participantes la obedecen, pero discrepan sobre lo que representa?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            68805,
+            70321
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari distingue una convención que las personas reconocen y ponen en práctica de una afirmación que alguien emite sabiendo que es falsa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
+    },
+    {
+      "id": "idea-2772",
+      "title": "Cambio cultural dentro de límites biológicos",
+      "statement": "El capítulo sostiene que normas e instituciones pueden transmitirse y cambiar sin requerir una mutación genética en cada caso. La evidencia de tradiciones entre comunidades de chimpancés aconseja comparar formas y escalas de transmisión en vez de asumir su ausencia en otros primates.",
+      "domain": "Cultura y cooperación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo distinguir aprendizaje social y variación genética o ambiental al comparar tradiciones entre grupos?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            73969,
+            76357
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo sostiene que normas e instituciones pueden transmitirse y cambiar sin requerir una mutación genética en cada caso. La evidencia de tradiciones entre comunidades de chimpancés aconseja comparar formas y escalas de transmisión en vez de asumir su ausencia en otros primates.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Whiten et al. · Nature, 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10385119/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2773",
+      "title": "Transporte de materiales y comercio son inferencias diferentes",
+      "statement": "Harari interpreta la procedencia no local de la obsidiana como indicio de comercio entre islas. Identificar dónde se formó el material puede demostrar que se transportó, pero no identifica por sí solo si hubo intercambio o aprovisionamiento directo.",
+      "domain": "Cultura y cooperación",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué distribución de materiales y evidencias de navegación permitirían discriminar entre esas explicaciones?",
+      "source": {
+        "sourceId": "libro-sapiens",
+        "title": "Sapiens. De animales a dioses",
+        "author": "Yuval Noah Harari",
+        "location": "Capítulo 2 · El árbol del saber",
+        "exactQuote": false
+      },
+      "evidence": [
+        {
+          "sourceId": "libro-sapiens",
+          "anchor": "Capítulo 2 · El árbol del saber",
+          "characterRange": [
+            77657,
+            78310
+          ],
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Harari interpreta la procedencia no local de la obsidiana como indicio de comercio entre islas. Identificar dónde se formó el material puede demostrar que se transportó, pero no identifica por sí solo si hubo intercambio o aprovisionamiento directo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Yuval Noah Harari"
+        }
+      ]
     }
   ],
   "edges": [
@@ -153236,6 +153798,70 @@ window.IDEALAB_IDEAS_GRAPH = {
       "kind": "relaciona",
       "note": "El argumento del ensayo es una aplicación posible del encuadre a cómo se evalúan amenazas. La conexión editorial no corrobora la atribución causal que hace el ensayista.",
       "evidence": []
+    },
+    {
+      "id": "r-3570",
+      "from": "idea-2759",
+      "to": "idea-2764",
+      "kind": "matiza",
+      "note": "Los linajes coexistentes no estuvieron genética y totalmente aislados, según los estudios que cita el capítulo.",
+      "evidence": []
+    },
+    {
+      "id": "r-3571",
+      "from": "idea-2764",
+      "to": "idea-2765",
+      "kind": "precisa",
+      "note": "La evidencia de intercambio genético responde a una pregunta de parentesco, mientras que los procesos demográficos requieren contrastes diferentes.",
+      "evidence": []
+    },
+    {
+      "id": "r-3572",
+      "from": "idea-2763",
+      "to": "idea-2760",
+      "kind": "relaciona",
+      "note": "La hipótesis de la cocción ofrece una de las explicaciones energéticas que el autor discute al abordar el coste cerebral.",
+      "evidence": []
+    },
+    {
+      "id": "r-3573",
+      "from": "idea-2768",
+      "to": "idea-2767",
+      "kind": "matiza",
+      "note": "La contribución hipotética de la reputación a la cooperación no establece un tamaño óptimo o máximo común a todos los grupos.",
+      "evidence": []
+    },
+    {
+      "id": "r-3574",
+      "from": "idea-2770",
+      "to": "idea-2769",
+      "kind": "ejemplifica",
+      "note": "La personalidad jurídica es el caso que Harari utiliza para explicar reglas compartidas entre participantes que no se conocen.",
+      "evidence": []
+    },
+    {
+      "id": "r-3575",
+      "from": "idea-2771",
+      "to": "idea-2769",
+      "kind": "precisa",
+      "note": "La cooperación del ejemplo presupone que los participantes actúan según convenciones comunes. Ese reconocimiento se distingue del engaño deliberado.",
+      "evidence": []
+    },
+    {
+      "id": "r-3576",
+      "from": "idea-2772",
+      "to": "idea-2766",
+      "kind": "matiza",
+      "note": "Los cambios culturales pueden propagarse después de que existan capacidades de aprendizaje. Su rapidez no identifica por sí sola una mutación que las originase.",
+      "evidence": []
+    },
+    {
+      "id": "r-3577",
+      "from": "idea-2773",
+      "to": "idea-2769",
+      "kind": "requiere_prueba",
+      "note": "Determinar que hubo traslado no identifica comercio ni permite inferir automáticamente la convención que habría coordinado a los agentes.",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -158906,6 +159532,22 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: Tres revoluciones como esquema de la historia humana."
+        },
+        {
+          "start": 2050,
+          "end": 39070,
+          "sha256": "3a02382ed8d6771857c48cb1be51897b3ae9b60be0df68b131ade364dd86228d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+          "findings": "Ramificación, intercambio genético, costes adaptativos y alternativas para la desaparición neandertal."
+        },
+        {
+          "start": 39070,
+          "end": 87703,
+          "sha256": "1e60ae53550bf7db2c7974ff49d369852fbd93398d01441427b68b85e1fe114d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de Drive institucional, bytes verificados y revisión editorial del capítulo; sin minutaje.",
+          "findings": "Lenguaje, cooperación, límites reputacionales, personalidad jurídica y transmisión cultural."
         }
       ]
     },

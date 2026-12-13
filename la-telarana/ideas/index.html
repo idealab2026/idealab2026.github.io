@@ -494,6 +494,12 @@ body.graph-expanded{overflow:hidden}
 .sources-none{text-align:center;color:#b3c7d8!important;padding:28px!important}
 .sources-entity-list{margin:0;padding-inline-start:1.15em}
 .sources-entity-list li+li{margin-top:3px}
+.book-chapters summary{cursor:pointer;color:inherit;font-weight:750}
+.book-chapters summary:hover,.book-chapters summary:focus-visible{color:var(--warm)}
+.book-chapter-list{list-style:none;margin:8px 0;padding:0;max-height:15rem;overflow:auto;overscroll-behavior:contain}
+.book-chapter-list li{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px;padding:5px 3px;border-top:1px solid #405365}
+.book-chapter-list strong{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--warm)}
+.book-chapters .idea-source-button{display:block;margin-top:8px;text-decoration:underline}
 .sources-entity-details{margin-top:5px}
 .sources-entity-details summary{width:fit-content;color:#abd7f1;cursor:pointer;font-weight:650}
 .sources-entity-details summary:hover{text-decoration:underline;text-underline-offset:3px}
@@ -705,8 +711,9 @@ body.graph-expanded{overflow:hidden}
 <script src="../graph-3d.js?v=20261208-ideas-shared"></script>
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
-<script src="../fuentes-biblioteca.js?v=1"></script>
-<script src="./data.js?v=20261213-f82-completa"></script>
+<script src="../biblioteca-capitulos.js?v=1"></script>
+<script src="../fuentes-biblioteca.js?v=2"></script>
+<script src="./data.js?v=20261213-sapiens-01-02"></script>
 <script>
 (function(){
 "use strict";
@@ -931,7 +938,8 @@ function drawSearch(){
  if(!found.length)row.appendChild(dom("span","search-results-empty","Sin coincidencias"));
  found.slice(0,24).forEach(n=>{var b=dom("button","search-result"+(n.id===state.selected?" is-selected":""));b.type="button";b.appendChild(dom("span","search-result-badge",(n.title||"?").charAt(0)));var t=dom("span");t.appendChild(dom("strong","search-result-name",n.title));t.appendChild(dom("small","search-result-sub",(category[n.kind]||n.kind)+" · "+n.domain));b.appendChild(t);b.addEventListener("click",()=>{state.search="";search.value="";state.focus=true;select(n.id);if(is3d()&&!listMode)graph3d.focusNode(n.id)});row.appendChild(b)});
 }
-function coverage(id){var p=progress[id];if(!p||!p.totalUnits)return 0;var end=(p.batches||[]).reduce(function(x,b){return x+(b.end-b.start)},0);return Math.round(10000*end/p.totalUnits)/100}
+var chapterProgress=new Map(bibliography.map(function(book){return[book.id,window.IdeaLabBookChapters?.measure(book.slug,progress[book.id])]}));
+function coverage(id){var chapters=chapterProgress.get(id);if(chapters)return chapters.textCoverage;var p=progress[id];if(!p||!p.totalUnits)return 0;var end=(p.batches||[]).reduce(function(x,b){return x+(b.end-b.start)},0);return Math.round(10000*end/p.totalUnits)/100}
 
 function selectSource(id){state.source=id;sourceFilter.value=id;state.selected=null;edgeSelection=null;state.focus=false;resetCamera();render()}
 function drawSources(){
@@ -943,8 +951,18 @@ function drawSources(){
  rows.forEach(s=>{
   var tr=dom("tr",s.duplicateOf?"sources-is-duplicate":""),id=canonicalId(s),p=coverage(id),ideas=nodes.filter(n=>sourcesFor(n).has(id));
   tr.appendChild(dom("td","sources-id",sourceLabel(s)));
-  var title=dom("td","sources-title-cell"),button=dom("button","idea-source-button",s.title);button.type="button";button.addEventListener("click",()=>{selectSource(id);openPanel(null);panel.scrollIntoView({block:"start"})});title.appendChild(button);if(s.duplicateOf)title.appendChild(dom("small","sources-duplicate","Duplicado de "+id));tr.appendChild(title);
-  var cell=dom("td","sources-coverage");cell.appendChild(dom("strong",null,p.toLocaleString("es-ES",{maximumFractionDigits:2})+" %"));var bar=dom("div","sources-progress-bar"),fill=dom("span");fill.style.width=p+"%";bar.appendChild(fill);cell.appendChild(bar);if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+(s.book?" caracteres del texto disponible":" unidades")));tr.appendChild(cell);
+  var title=dom("td","sources-title-cell"),chapters=chapterProgress.get(id);
+  var button=dom("button","idea-source-button",chapters?"Ver ideas de esta obra":s.title);
+  button.type="button";button.addEventListener("click",()=>{selectSource(id);openPanel(null);panel.scrollIntoView({block:"start"})});
+  if(chapters){
+   var chapterDetails=window.IdeaLabBookChapters.render(s.title,chapters,s.sourceUrl);
+   chapterDetails.appendChild(button);title.appendChild(chapterDetails);
+  }else title.appendChild(button);
+  if(s.duplicateOf)title.appendChild(dom("small","sources-duplicate","Duplicado de "+id));tr.appendChild(title);
+  var cell=dom("td","sources-coverage");cell.appendChild(dom("strong",null,p.toLocaleString("es-ES",{maximumFractionDigits:2})+" %"));var bar=dom("div","sources-progress-bar"),fill=dom("span");fill.style.width=p+"%";bar.appendChild(fill);cell.appendChild(bar);
+  if(chapters)cell.appendChild(dom("small",null,chapters.reviewedUnits+" / "+chapters.totalUnits+" caracteres del texto disponible"));
+  else if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+" unidades"));
+  tr.appendChild(cell);
   tr.appendChild(dom("td","sources-type",s.type||"—"));tr.appendChild(dom("td","sources-creator",s.creator||"—"));tr.appendChild(dom("td",null,(s.participants||[]).join(", ")||"—"));
   var ideaCell=dom("td","sources-entities");ideaCell.appendChild(dom("strong",null,ideas.length));if(ideas.length){var details=dom("details","sources-entity-details"),summary=dom("summary",null,"Ver ideas"),ul=dom("ul","sources-entity-list");details.appendChild(summary);ideas.forEach(n=>ul.appendChild(dom("li",null,n.title)));details.appendChild(ul);ideaCell.appendChild(details)}tr.appendChild(ideaCell);
   var original=dom("td");if(s.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var link=dom("a","sources-open-link","Abrir ↗");link.href=s.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";original.appendChild(link)}else original.textContent="—";tr.appendChild(original);body.appendChild(tr)
