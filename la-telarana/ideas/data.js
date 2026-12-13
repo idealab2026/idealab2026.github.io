@@ -89601,6 +89601,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [38600, 40900)",
+          "characterRange": [
+            38600,
+            40900
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El pasaje interpreta retrospectivamente síntomas visibles y relatos sobre la salud."
         }
       ],
       "documentaryReferences": [
@@ -91165,6 +91178,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El entrevistado afirma que el Holocausto fue un genocidio y rechaza su negación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [109000, 111600)",
+          "characterRange": [
+            109000,
+            111600
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se alude al exterminio nazi. La ficha agrupa contrastes sobre documentación y órdenes de magnitud."
         }
       ],
       "documentaryReferences": [
@@ -95413,6 +95439,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [80000, 84000)",
+          "characterRange": [
+            80000,
+            84000
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El análisis de la difusión de propaganda se amplía con la discusión sobre el papel del cine."
         }
       ],
       "documentaryReferences": [
@@ -104032,6 +104071,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [148000, 149470)",
+          "characterRange": [
+            148000,
+            149470
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión sobre nazis refugiados en otros países vuelve al caso documentado de Josef Mengele."
         }
       ],
       "documentaryReferences": [
@@ -104904,6 +104956,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [15600, 17650)",
+          "characterRange": [
+            15600,
+            17650
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El relato contrapone acreditación oficial y acceso periodístico a través de fuentes."
         }
       ]
     },
@@ -104936,6 +105001,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [13260, 15000)",
+          "characterRange": [
+            13260,
+            15000
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye a los prefectos continuidad en sede vacante. La ficha contrasta esa afirmación con la norma."
         }
       ],
       "documentaryReferences": [
@@ -105134,6 +105212,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [6410, 8820)",
+          "characterRange": [
+            6410,
+            8820
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se habla del umbral de edad de los electores y de la composición del colegio antes del cónclave."
         }
       ],
       "documentaryReferences": [
@@ -105496,6 +105587,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [19690, 20940)",
+          "characterRange": [
+            19690,
+            20940
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado vuelve al caso Vatileaks y ofrece otro recuento de documentos recibidos."
         }
       ],
       "documentaryReferences": [
@@ -105996,6 +106100,1438 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Dicasterio para la Doctrina de la Fe · declaración Fiducia supplicans sobre bendiciones",
           "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2023/12/18/0901/01963.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2413",
+      "title": "Partes médicos públicos y comparación de observaciones fechadas",
+      "statement": "La entrevista interpreta variaciones entre noticias sobre la salud de Francisco. Antes de inferir ocultación o evolución clínica conviene comparar el texto y la hora de cada parte, el indicador al que se refiere y el alcance del comunicado.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [4100, 6820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones comparten periodo e indicador y cuáles se refieren a observaciones distintas?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [4100, 6820)",
+          "characterRange": [
+            4100,
+            6820
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2414",
+      "title": "Cardenales habilitados, asistencia y distribución de escaños de elección",
+      "statement": "Frattini estima el número de electores antes de una eventual sede vacante y distingue nombramientos por pontífice. Para comparar la composición con una elección realizada hay que fijar fecha de corte, umbral de edad y asistencia efectiva.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [6800, 8920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué lista corresponde a cada fecha y qué cálculo verifica las cifras por procedencia o nombramiento?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [6800, 8920)",
+          "characterRange": [
+            6800,
+            8920
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2415",
+      "title": "Asesoría histórica en cine y diferencia entre verosimilitud y registro",
+      "statement": "El invitado cuenta que propuso correcciones a la película Cónclave y que parte de ellas se descartó por exigencias dramáticas. Diferenciar guion, asesoría y norma permite estudiar la representación cinematográfica sin tomarla como acta de lo sucedido.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [9100, 12990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos proceden de reglas documentadas y cuáles cumplen una función en la trama?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [9100, 12990)",
+          "characterRange": [
+            9100,
+            12990
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        },
+        {
+          "label": "Santa Sede · constitución apostólica Praedicate Evangelium",
+          "url": "https://press.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2416",
+      "title": "Acreditación documental, revisión editorial y atribución de denuncias",
+      "statement": "Frattini describe una revisión jurídica de su texto sobre la ONU y recuerda casos de denuncias. Para publicar una imputación concreta importan la procedencia de la prueba, la forma de resolución, el derecho de respuesta y la distinción entre denuncia e investigación concluida.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [21020, 24230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué explica cada documento sobre quién denunció, qué se investigó y cómo concluyó el trámite?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [21020, 24230)",
+          "characterRange": [
+            21020,
+            24230
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ACNUR · comunicación sobre la dimisión de Ruud Lubbers en 2005",
+          "url": "https://www.unhcr.org/news/press-releases/high-commissioner-lubbers-advises-staff-resignation"
+        }
+      ]
+    },
+    {
+      "id": "idea-2417",
+      "title": "Interés público de un documento y exposición de fuentes humanas",
+      "statement": "Los interlocutores discuten el daño que puede producir revelar identidades al difundir documentos. Una revisión editorial puede evaluar la necesidad de cada dato para sostener la afirmación y el riesgo que introduce para otras personas.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [23940, 27100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos son indispensables para verificar la afirmación y cuáles pueden omitirse sin afectar su prueba?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [23940, 27100)",
+          "characterRange": [
+            23940,
+            27100
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2418",
+      "title": "Desclasificación, catalogación y difusión digital de expedientes",
+      "statement": "El relato sobre el diario de Morell distingue el anuncio de documentos y su consulta. Los Archivos Nacionales conservan fondos con trayectorias diferentes. Para fechar su disponibilidad hay que comprobar transferencia, desclasificación, asignación de signatura y digitalización.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [28570, 31480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fecha y signatura corresponden a cada volumen y qué piezas estuvieron efectivamente disponibles?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [28570, 31480)",
+          "characterRange": [
+            28570,
+            31480
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archivos Nacionales de Estados Unidos · fondo 242 de documentos extranjeros incautados",
+          "url": "https://www.archives.gov/research/guide-fed-records/groups/242.html"
+        },
+        {
+          "label": "Archivos Nacionales de Estados Unidos · programa de desclasificación de crímenes de guerra",
+          "url": "https://www.archives.gov/iwg"
+        }
+      ]
+    },
+    {
+      "id": "idea-2419",
+      "title": "Cronología clínica y cronología militar en una misma reconstrucción",
+      "statement": "Frattini alinea notas médicas con hechos militares fechados. La coincidencia sirve para plantear preguntas sobre el estado de salud en ciertos días. Hay que contrastar cada fecha y buscar evidencia adicional para atribuir efectos a una medicación. La ofensiva de las Ardenas comenzó el 16 de diciembre de 1944.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [31330, 34390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pudo registrarse de forma contemporánea y qué nexo necesitaría demostrarse para atribuir un efecto?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [31330, 34390)",
+          "characterRange": [
+            31330,
+            34390
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National WWII Museum · cronología de la batalla de las Ardenas",
+          "url": "https://www.nationalww2museum.org/war/topics/battle-bulge"
+        },
+        {
+          "label": "Royal College of Physicians of Edinburgh · revisión de la atención médica a Hitler",
+          "url": "https://www.rcpe.ac.uk/sites/default/files/hitlers_medical_care.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2420",
+      "title": "Silencio de biografías y relevancia de un actor secundario",
+      "statement": "El invitado refiere pocas menciones del médico personal en varias biografías e infiere posibles motivos. Un recuento debe indicar ediciones, variantes del nombre y criterio de búsqueda. La ausencia admite también explicaciones por selección temática, fuentes disponibles o decisiones editoriales.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [34690, 37340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corpus muestra el silencio y qué señalaría que los autores omitieron deliberadamente un papel relevante?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [34690, 37340)",
+          "characterRange": [
+            34690,
+            37340
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2421",
+      "title": "Informe de Walter Langer y alcance de un perfil indirecto",
+      "statement": "La entrevista destaca el perfil preparado para la OSS bajo mandato de guerra. El documento permite estudiar sus fuentes, las hipótesis que planteó y su fin institucional. La reconstrucción a distancia se distingue de una evaluación clínica directa.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [37130, 38780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué citas proceden de testigos, cuáles son inferencias y qué alternativas planteó el informe?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [37130, 38780)",
+          "characterRange": [
+            37130,
+            38780
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo de la CIA · informe de Walter Langer para la OSS",
+          "url": "https://www.cia.gov/legacy/museum/artifact/a-psychological-analysis-of-adolph-hitler-by-walter-langer"
+        }
+      ]
+    },
+    {
+      "id": "idea-2422",
+      "title": "Temblores observables y atribución clínica retrospectiva",
+      "statement": "El entrevistado conecta imágenes, anotaciones y testimonios con parkinsonismo. La literatura médica propone explicaciones retrospectivas. El registro visual permite describir un signo y examinar su trayectoria sin resolver por sí mismo su etiología.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [38610, 41460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos y fechas se observan y qué signos permitirían distinguir las hipótesis clínicas?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [38610, 41460)",
+          "characterRange": [
+            38610,
+            41460
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Journal of the History of the Neurosciences · hipótesis clínica retrospectiva sobre el parkinsonismo de Hitler",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18591024/"
+        },
+        {
+          "label": "Royal College of Physicians of Edinburgh · revisión de la atención médica a Hitler",
+          "url": "https://www.rcpe.ac.uk/sites/default/files/hitlers_medical_care.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2423",
+      "title": "Interrogatorios de posguerra y expedientes clínicos contemporáneos",
+      "statement": "Frattini utiliza declaraciones de médicos obtenidas por autoridades aliadas. Esos testimonios pueden identificar intervenciones o profesionales y se deben evaluar por fecha y condiciones de declaración. Compararlos con expedientes contemporáneos aclara coincidencias y omisiones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [41420, 43320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vio cada testigo, cuándo declaró y qué comprobación ofrecen otras piezas del archivo?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [41420, 43320)",
+          "characterRange": [
+            41420,
+            43320
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Duquesne · informe de Theodor Morell en el fondo Musmanno",
+          "url": "https://digital.library.duq.edu/digital/collection/mussinter/id/1079/"
+        },
+        {
+          "label": "Royal College of Physicians of Edinburgh · revisión de la atención médica a Hitler",
+          "url": "https://www.rcpe.ac.uk/sites/default/files/hitlers_medical_care.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2424",
+      "title": "Conducta pública, vida privada y diagnóstico psiquiátrico atribuido",
+      "statement": "La entrevista interpreta la diferencia entre imágenes públicas y descripciones privadas. Una representación, una reacción personal o una anécdota no bastan para diagnosticar un trastorno. La explicación histórica de decisiones exige además examinar instituciones, órdenes y acciones documentadas.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [43300, 45590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aporta cada observación de conducta y qué evidencia permite describir decisiones y responsabilidad?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [43300, 45590)",
+          "characterRange": [
+            43300,
+            45590
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2425",
+      "title": "Registro de administración, composición de preparados y efecto documentado",
+      "statement": "Los interlocutores enumeran tratamientos y se preguntan por sus efectos. Hay que distinguir preparados anotados, lo que contenían en esa época, dependencias alegadas y evidencias de cambios clínicos. La historia de un tratamiento no convierte la coincidencia temporal en explicación causal.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [45600, 49310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento identifica cada preparado y qué evidencia se necesitaría para atribuirle un efecto observado?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [45600, 49310)",
+          "characterRange": [
+            45600,
+            49310
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Royal College of Physicians of Edinburgh · revisión de la atención médica a Hitler",
+          "url": "https://www.rcpe.ac.uk/sites/default/files/hitlers_medical_care.pdf"
+        },
+        {
+          "label": "National WWII Museum · análisis crítico de la historiografía del consumo de drogas en la Alemania nazi",
+          "url": "https://www.nationalww2museum.org/war/articles/long-bad-trip"
+        }
+      ]
+    },
+    {
+      "id": "idea-2426",
+      "title": "Diagnóstico individual y responsabilidad de instituciones y participantes",
+      "statement": "Frattini cuestiona explicaciones que reducen el nazismo al estado mental de Hitler. Para estudiar responsabilidades se necesitan órdenes, estructuras, decisiones, participación y respuestas sociales diferenciadas. La hipótesis clínica deja esas preguntas abiertas.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [49120, 51370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes identifican a quienes ordenaron, ejecutaron, apoyaron o resistieron políticas concretas?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [49120, 51370)",
+          "characterRange": [
+            49120,
+            51370
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · ascenso de Hitler y nombramiento como canciller",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · documentación del número de víctimas del Holocausto y de la persecución nazi",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution"
+        }
+      ]
+    },
+    {
+      "id": "idea-2427",
+      "title": "Disponibilidad de estimulantes y medición de prevalencia histórica",
+      "statement": "La entrevista pasa de una historia de venta y distribución a una estimación de dependencia en la población alemana. Disponibilidad, unidades vendidas, personas expuestas y diagnóstico de dependencia son medidas diferentes. Cada cifra necesita fuente, fecha y denominador.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [50910, 54220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros permiten estimar exposición y qué datos demostrarían prevalencia de dependencia?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [50910, 54220)",
+          "characterRange": [
+            50910,
+            54220
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "National WWII Museum · análisis crítico de la historiografía del consumo de drogas en la Alemania nazi",
+          "url": "https://www.nationalww2museum.org/war/articles/long-bad-trip"
+        }
+      ]
+    },
+    {
+      "id": "idea-2428",
+      "title": "Precios, pobreza energética y visibilidad de la protesta",
+      "statement": "La entrevista atribuye cambios de movilización social a precios y a la situación material. Para evaluar la comparación hacen falta series homogéneas de precios y pobreza energética, periodos iguales y una medida consistente de las acciones públicas observadas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [54310, 58860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia al comparar el mismo tipo de tarifa, indicador social y periodo?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [54310, 58860)",
+          "characterRange": [
+            54310,
+            58860
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2429",
+      "title": "Ayuda tras una catástrofe y evaluación de una generalización generacional",
+      "statement": "El invitado cita la participación de jóvenes en tareas de recuperación tras una DANA al reconsiderar un juicio sobre generaciones. Un caso observable cuestiona afirmaciones absolutas. Para estimar participación por edades se necesitan registros comparables y una delimitación de funciones.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [58910, 61060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué formas de ayuda se observaron y qué datos permitirían medir la participación de diferentes edades?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [58910, 61060)",
+          "characterRange": [
+            58910,
+            61060
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2430",
+      "title": "Poses ensayadas e imágenes públicas como documentos de representación",
+      "statement": "La entrevista recuerda fotografías de Hitler ensayando gestos y las distingue de su circulación pública. Para usarlas como evidencia se debe identificar autor, fecha, encargo, selección y publicación. La imagen permite estudiar una representación construida y su contexto.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [63530, 67080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Para qué se hicieron y conservaron las imágenes y cuándo fueron mostradas a un público?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [63530, 67080)",
+          "characterRange": [
+            63530,
+            67080
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2431",
+      "title": "Bosnia en 1995 y bombardeo de Belgrado en 1999",
+      "statement": "La entrevista une en una secuencia el final de la guerra de Bosnia y el ataque a la embajada china. La cronología de la OTAN documenta las operaciones vinculadas a Bosnia en 1995. El Departamento de Estado registra el bombardeo de Belgrado en 1999, en el contexto de Kosovo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [69240, 71240)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conflictos, actores y decisiones corresponden a cada episodio y qué secuencia documenta su desenlace?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [69240, 71240)",
+          "characterRange": [
+            69240,
+            71240
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · operaciones en Bosnia y Herzegovina de 1995 a 2004",
+          "url": "https://www.nato.int/en/what-we-do/operations-and-missions/nato-operations-and-missions/peace-support-operations-in-bosnia-and-herzegovina-1995-2004"
+        },
+        {
+          "label": "Departamento de Estado de Estados Unidos · declaración sobre el ataque a la embajada china en Belgrado en 1999",
+          "url": "https://1997-2001.state.gov/policy_remarks/1999/990617_pickering_emb.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2432",
+      "title": "Analogía entre Múnich de 1938 y crisis contemporáneas",
+      "statement": "Frattini compara la anexión de los Sudetes con acontecimientos posteriores en Ucrania. Para evaluar una analogía se deben declarar qué elementos son comparables y qué diferencias introducen las instituciones, alianzas y consecuencias propias de cada caso.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [71650, 73940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismo se quiere comparar y qué observaciones limitarían o refutarían la analogía?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [71650, 73940)",
+          "characterRange": [
+            71650,
+            73940
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2433",
+      "title": "Autoría artística y función institucional de la propaganda nazi",
+      "statement": "La entrevista comenta la defensa retrospectiva de Riefenstahl y el papel de sus películas en la creación de una imagen del régimen. El estudio puede distinguir contrato, decisiones de producción, distribución, encuadre del público y declaraciones posteriores de la directora.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [80330, 83600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran los registros de producción y circulación sobre la función que cumplió cada obra?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [80330, 83600)",
+          "characterRange": [
+            80330,
+            83600
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · Leni Riefenstahl y propaganda nazi",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/leni-riefenstahl"
+        }
+      ]
+    },
+    {
+      "id": "idea-2434",
+      "title": "Biografía oficial, independencia editorial y función del encargo",
+      "statement": "Frattini relata el rechazo de un encargo biográfico y discute el uso de su nombre como garantía. Una biografía financiada o encargada debe evaluarse por acceso a fuentes, controles del comitente y posibilidad de publicar conclusiones adversas.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [83420, 86330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones del encargo afectarían a la selección de fuentes y a lo que llega a publicarse?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [83420, 86330)",
+          "characterRange": [
+            83420,
+            86330
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2435",
+      "title": "Imágenes de un entorno privado y límites de inferir una personalidad",
+      "statement": "Los interlocutores comparan actuaciones públicas con películas privadas. El material puede documentar momentos y elecciones de quien lo filmó, con muestras incompletas de conducta. La comparación necesita distinguir situación, encuadre y preservación de la evidencia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [86600, 88980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué escenas conserva cada archivo y qué sesgos introducen el rodaje y la conservación?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [86600, 88980)",
+          "characterRange": [
+            86600,
+            88980
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2436",
+      "title": "Reelaboración visual de un golpe fallido",
+      "statement": "Frattini comenta una imagen que atribuye a la propaganda posterior sobre el intento de golpe de 1923. Para verificarla hay que identificar la pieza exacta, su formato, fecha y autor. Los expedientes y cronologías del golpe sirven de contraste para evaluar cómo lo representó.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [89090, 92770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actores y lugares están documentados y qué cambios introduce la imagen posterior?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [89090, 92770)",
+          "characterRange": [
+            89090,
+            92770
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · golpe de Múnich de noviembre de 1923",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/beer-hall-putsch-munich-putsch"
+        }
+      ]
+    },
+    {
+      "id": "idea-2437",
+      "title": "Votos del partido nazi y nombramiento de Hitler como canciller",
+      "statement": "El entrevistado alude a la falta de mayoría parlamentaria y a la intervención de Hindenburg. Los resultados electorales, las negociaciones y el nombramiento de enero de 1933 son pasos distintos. El desmantelamiento posterior de garantías democráticas se puede seguir por sus propios actos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [93190, 95820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados tuvo el partido, por qué vía llegó Hitler a la cancillería y qué medidas consolidaron el régimen?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [93190, 95820)",
+          "characterRange": [
+            93190,
+            95820
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · ascenso de Hitler y nombramiento como canciller",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power"
+        }
+      ]
+    },
+    {
+      "id": "idea-2438",
+      "title": "Pasewalk y transmisión de una hipótesis sobre la ceguera",
+      "statement": "La entrevista compara versiones sobre la pérdida de visión al final de la Primera Guerra Mundial. Estudios historiográficos discuten la evidencia de un tratamiento psiquiátrico en Pasewalk. Distinguir relatos autobiográficos, registros médicos y versiones retrospectivas evita convertir una hipótesis en un diagnóstico.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [95700, 98280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos contemporáneos se conservan y a partir de cuándo circula cada versión?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [95700, 98280)",
+          "characterRange": [
+            95700,
+            98280
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Archives of Clinical Psychiatry · revisión crítica de la hipótesis de Pasewalk",
+          "url": "https://revistas.usp.br/acp/pt_BR/article/download/121757/118631/227392"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · años iniciales de Hitler",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler-early-years-1889-1921"
+        }
+      ]
+    },
+    {
+      "id": "idea-2439",
+      "title": "Entorno social y límites de una inferencia sobre orientación sexual",
+      "statement": "La entrevista usa lugares, relaciones sociales y relatos posteriores para proponer hipótesis sobre la vida privada de Hitler. La residencia compartida y la presencia en ciertos espacios documentan contextos. Atribuir una orientación personal requiere evidencia distinta y no permite inferir responsabilidad política.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [98260, 103640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede corroborarse sobre lugares y contactos, y qué afirmaciones siguen siendo inferencias?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [98260, 103640)",
+          "characterRange": [
+            98260,
+            103640
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2440",
+      "title": "Relato íntimo transmitido por terceros y prueba de una atribución",
+      "statement": "La entrevista presenta episodios íntimos atribuidos a declaraciones indirectas. Antes de usarlos biográficamente se debe identificar el primer registro, quién estuvo presente, cuántas transmisiones hubo y si existen versiones independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [103820, 108150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué versión es la más próxima al hecho y qué detalles aparecen solo en relatos posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [103820, 108150)",
+          "characterRange": [
+            103820,
+            108150
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2441",
+      "title": "Escala del Holocausto y conjunto de métodos de asesinato documentados",
+      "statement": "El pasaje alude a seis millones de judíos asesinados y los refiere a un solo método. La documentación histórica distingue el total estimado del Holocausto y las distintas modalidades, lugares y etapas del asesinato y la persecución.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [109420, 111590)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros se combinan para documentar el total y cómo se desglosan por lugar, periodo y forma de persecución?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [109420, 111590)",
+          "characterRange": [
+            109420,
+            111590
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · documentación del número de víctimas del Holocausto y de la persecución nazi",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution"
+        }
+      ]
+    },
+    {
+      "id": "idea-2442",
+      "title": "Párrafo 175 y persecución nazi de hombres homosexuales",
+      "statement": "La discusión junta casos de dirigentes con políticas de represión. La reforma de 1935 del párrafo 175 y la documentación sobre condenas ilustran una política institucional. Las alegaciones sobre la vida privada de dirigentes no explican por sí mismas esa política.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [111400, 114790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió en 1935 y qué fuentes permiten estimar el alcance de la persecución?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [111400, 114790)",
+          "characterRange": [
+            111400,
+            114790
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · párrafo 175 y persecución nazi",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/paragraph-175-and-the-nazi-campaign-against-homosexuality"
+        }
+      ]
+    },
+    {
+      "id": "idea-2443",
+      "title": "Pronósticos de un perfil y evaluación sin selección retrospectiva",
+      "statement": "La entrevista destaca escenarios formulados por Langer que se parecen a hechos posteriores. Evaluar la capacidad de anticipación requiere leer todas las alternativas del informe, sus condiciones y su grado de precisión antes de comprobar qué ocurrió.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [118790, 121550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué escenarios estaban definidos de antemano y qué coincidencias sobreviven al evaluar el conjunto completo?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [118790, 121550)",
+          "characterRange": [
+            118790,
+            121550
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo de la CIA · informe de Walter Langer para la OSS",
+          "url": "https://www.cia.gov/legacy/museum/artifact/a-psychological-analysis-of-adolph-hitler-by-walter-langer"
+        }
+      ]
+    },
+    {
+      "id": "idea-2444",
+      "title": "Acceso clínico, conflictos de intereses e influencia atribuida a Morell",
+      "statement": "Frattini considera que la cercanía de Morell podía darle ventajas económicas o influencia. Para sostener una atribución concreta se deben comprobar contratos, titularidad, decisiones, autorizaciones y relación con su posición. La influencia sobre una decisión se investiga por separado.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [121870, 126510)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué trato económico está documentado y qué evidencia lo conectaría con el cargo o con una decisión del paciente?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [121870, 126510)",
+          "characterRange": [
+            121870,
+            126510
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Duquesne · informe de Theodor Morell en el fondo Musmanno",
+          "url": "https://digital.library.duq.edu/digital/collection/mussinter/id/1079/"
+        },
+        {
+          "label": "Royal College of Physicians of Edinburgh · revisión de la atención médica a Hitler",
+          "url": "https://www.rcpe.ac.uk/sites/default/files/hitlers_medical_care.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2445",
+      "title": "Informe clínico parcial y límites de la reconstrucción anatómica",
+      "statement": "La conversación cita observaciones atribuidas a Morell e intérpretes posteriores. Describir cómo se obtuvo la observación, si hubo examen directo y qué conservan los registros permite diferenciar una anotación de una inferencia posterior.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [129580, 133000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué quedó observado por un médico y qué detalles dependen de relatos que requieren autenticación?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [129580, 133000)",
+          "characterRange": [
+            129580,
+            133000
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Royal College of Physicians of Edinburgh · revisión de la atención médica a Hitler",
+          "url": "https://www.rcpe.ac.uk/sites/default/files/hitlers_medical_care.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2446",
+      "title": "Custodia de restos e identificación por comparación odontológica",
+      "statement": "La entrevista describe versiones sobre lo ocurrido con los restos. El análisis publicado en 2018 estudió piezas dentales conservadas y comparó su evidencia con registros anteriores. El alcance de esa identificación y la historia de custodia de otros restos deben examinarse por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [135730, 140140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué piezas se examinaron, con qué registro se compararon y qué cuestiones quedaron fuera de ese análisis?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [135730, 140140)",
+          "characterRange": [
+            135730,
+            140140
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Charlier y colaboradores, European Journal of Internal Medicine · análisis de los restos dentales",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29779904/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2447",
+      "title": "Testimonio directo, interrogatorio y síntesis posterior sobre el búnker",
+      "statement": "Frattini cuestiona cómo se atribuyeron entrevistas y testimonios al reconstruir la muerte de Hitler. Comparar una declaración original con un interrogatorio resumido y una obra posterior permite saber qué vio cada persona y qué añadió el historiador.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [140050, 142540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué declaración conserva el expediente y qué parte se transmite mediante intermediarios?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [140050, 142540)",
+          "characterRange": [
+            140050,
+            142540
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · biografía de Adolf Hitler",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler"
+        }
+      ]
+    },
+    {
+      "id": "idea-2448",
+      "title": "Avisos sobre una supuesta huida y corroboración de un hecho",
+      "statement": "Hay registros de avisos y rumores de una supuesta huida de Hitler. Un expediente puede documentar que la autoridad recibió un aviso sin confirmar su contenido. El Museo Conmemorativo del Holocausto sitúa su muerte en Berlín y el estudio odontológico aporta evidencia material pertinente. Las huidas acreditadas de otros nazis requieren expedientes propios.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [142410, 149050)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros documentan el aviso, qué confirmación independiente existe y cómo se compara con la evidencia de la muerte?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [142410, 149050)",
+          "characterRange": [
+            142410,
+            149050
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "FBI Vault · expedientes y comunicaciones sobre Adolf Hitler",
+          "url": "https://vault.fbi.gov/adolf-hitler"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · biografía de Adolf Hitler",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler"
+        },
+        {
+          "label": "Charlier y colaboradores, European Journal of Internal Medicine · análisis de los restos dentales",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29779904/"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · huida e identificación de Josef Mengele",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/josef-mengele"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · caso Eichmann",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/eichmann-trial"
+        }
+      ]
+    },
+    {
+      "id": "idea-2449",
+      "title": "Apoyo empresarial y capacidad de controlar un gobierno",
+      "statement": "La entrevista atribuye a la financiación de industriales un papel importante y propone que su poder de control disminuyó después. Reconstruir esa relación exige ordenar donaciones, nombramientos, contratos y decisiones públicas por fecha, actor y capacidad efectiva de imponer condiciones.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [151710, 154080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditan apoyo y cuáles permiten evaluar si se tradujo en control sobre decisiones concretas?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [151710, 154080)",
+          "characterRange": [
+            151710,
+            154080
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · ascenso de Hitler y nombramiento como canciller",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power"
+        }
+      ]
+    },
+    {
+      "id": "idea-2450",
+      "title": "Memoria familiar de perpetradores y testimonio de supervivientes",
+      "statement": "La entrevista comenta un documental que reúne generaciones de la familia de un comandante de Auschwitz y el testimonio de una superviviente. Las narraciones familiares y los testimonios de las víctimas deben situarse según el papel de quien habla, su relación con los hechos y las evidencias del archivo.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F71",
+        "title": "Las perversiones y adicciones de Hitler | Eric Frattini",
+        "author": "Eric Frattini y Álex Fidalgo",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [153850, 157020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué recuerdos pertenecen a cada generación y cómo se contrastan con los registros de persecución?",
+      "evidence": [
+        {
+          "sourceId": "F71",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [153850, 157020)",
+          "characterRange": [
+            153850,
+            157020
+          ],
+          "speaker": "Eric Frattini y Álex Fidalgo",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Warner Bros. · presentación del documental The Commandant’s Shadow",
+          "url": "https://www.youtube.com/watch?v=vRHB2ORPDbc"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · documentación del número de víctimas del Holocausto y de la persecución nazi",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution"
         }
       ]
     }
@@ -135502,6 +137038,348 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La distribución de competencias explica qué actos pueden decidirse institucionalmente y qué pruebas necesitan las prácticas locales.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3231",
+      "from": "idea-2413",
+      "to": "idea-0423",
+      "kind": "precisa",
+      "note": "Un documento auténtico debe interpretarse dentro de lo que declara y del contexto de publicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3232",
+      "from": "idea-2414",
+      "to": "idea-2389",
+      "kind": "precisa",
+      "note": "La norma electoral y el censo que resulta de aplicarla a una fecha se pueden comprobar por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3233",
+      "from": "idea-2415",
+      "to": "idea-2414",
+      "kind": "relaciona",
+      "note": "La normativa sirve de contraste para una obra que reconstruye un procedimiento reservado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3234",
+      "from": "idea-2416",
+      "to": "idea-2383",
+      "kind": "precisa",
+      "note": "La vía de acceso a un documento y la firmeza de la conclusión deben quedar claras para el lector.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3235",
+      "from": "idea-2417",
+      "to": "idea-2416",
+      "kind": "relaciona",
+      "note": "El acceso a información no autoriza automáticamente a difundir todos los datos que la acompañan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3236",
+      "from": "idea-2418",
+      "to": "idea-0048",
+      "kind": "precisa",
+      "note": "La existencia de un expediente, el permiso de consultarlo y su presencia en línea son tres hechos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3237",
+      "from": "idea-2419",
+      "to": "idea-2418",
+      "kind": "relaciona",
+      "note": "La calidad de una sincronización depende de datar e identificar cada registro antes de combinarlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3238",
+      "from": "idea-2420",
+      "to": "idea-1751",
+      "kind": "precisa",
+      "note": "La selección de testimonios y la conservación de documentos distorsionan de maneras distintas lo que se puede observar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3239",
+      "from": "idea-2421",
+      "to": "idea-0882",
+      "kind": "ejemplifica",
+      "note": "Una evaluación estratégica aporta hipótesis sobre conducta y debe examinarse según su modo de elaboración.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3240",
+      "from": "idea-2422",
+      "to": "idea-0622",
+      "kind": "precisa",
+      "note": "Una hipótesis diagnóstica se fortalece al comparar varios indicios independientes y sus límites.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3241",
+      "from": "idea-2423",
+      "to": "idea-2419",
+      "kind": "precisa",
+      "note": "Una anotación coetánea y una declaración posterior proporcionan cronologías que conviene comparar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3242",
+      "from": "idea-2424",
+      "to": "idea-2421",
+      "kind": "matiza",
+      "note": "El propósito de un perfil condiciona el alcance clínico e histórico de sus inferencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3243",
+      "from": "idea-2425",
+      "to": "idea-2419",
+      "kind": "precisa",
+      "note": "Un calendario de notas clínicas ayuda a situar exposiciones y síntomas, con límites para atribuir causalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3244",
+      "from": "idea-2426",
+      "to": "idea-2424",
+      "kind": "relaciona",
+      "note": "La conducta personal y la responsabilidad política se investigan en niveles que requieren evidencia propia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3245",
+      "from": "idea-2427",
+      "to": "idea-2425",
+      "kind": "precisa",
+      "note": "Los datos sobre una persona y las series sobre población se deben interpretar con criterios distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3246",
+      "from": "idea-2428",
+      "to": "idea-2427",
+      "kind": "relaciona",
+      "note": "Las generalizaciones de población requieren indicadores cuya definición no cambia entre casos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3247",
+      "from": "idea-2429",
+      "to": "idea-2428",
+      "kind": "matiza",
+      "note": "La acción colectiva puede hacerse visible en formas distintas de una manifestación política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3248",
+      "from": "idea-2430",
+      "to": "idea-0520",
+      "kind": "precisa",
+      "note": "Las decisiones de producción y circulación contribuyen a la formación de una imagen pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3249",
+      "from": "idea-2431",
+      "to": "idea-2403",
+      "kind": "precisa",
+      "note": "La comparación de episodios balcánicos requiere conservar sus fechas, escenarios y contextos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3250",
+      "from": "idea-2432",
+      "to": "idea-0178",
+      "kind": "ejemplifica",
+      "note": "La similitud narrativa entre episodios requiere comprobar el contexto y la secuencia causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3251",
+      "from": "idea-2433",
+      "to": "idea-2144",
+      "kind": "relaciona",
+      "note": "Radio y cine formaron parte del repertorio propagandístico, con formas de producción y recepción diferenciadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3252",
+      "from": "idea-2434",
+      "to": "idea-2433",
+      "kind": "relaciona",
+      "note": "La función de la obra ayuda a evaluar qué significan su financiación, autoría y distribución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3253",
+      "from": "idea-2435",
+      "to": "idea-2430",
+      "kind": "permite_contrastar",
+      "note": "Un encargo público y una película privada documentan comportamientos en contextos y selecciones distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3254",
+      "from": "idea-2436",
+      "to": "idea-2430",
+      "kind": "ejemplifica",
+      "note": "La datación y procedencia de una pieza permiten separar el acontecimiento de su reconstrucción pública.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3255",
+      "from": "idea-2437",
+      "to": "idea-2426",
+      "kind": "ejemplifica",
+      "note": "La secuencia institucional identifica decisiones y actores que una explicación psicológica deja fuera.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3256",
+      "from": "idea-2438",
+      "to": "idea-2422",
+      "kind": "permite_contrastar",
+      "note": "Ambas reconstrucciones clínicas dependen de si se dispone de testimonios médicos fechados y próximos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3257",
+      "from": "idea-2439",
+      "to": "idea-2435",
+      "kind": "precisa",
+      "note": "Una observación situada de vida privada tiene un alcance menor que una reconstrucción de identidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3258",
+      "from": "idea-2440",
+      "to": "idea-2423",
+      "kind": "precisa",
+      "note": "El grado de proximidad a los hechos y las circunstancias en que se registra una declaración determinan su alcance.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3259",
+      "from": "idea-2441",
+      "to": "idea-2045",
+      "kind": "precisa",
+      "note": "La convergencia de archivos permite comprobar un orden de magnitud sin reducir el exterminio a un único procedimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3260",
+      "from": "idea-2442",
+      "to": "idea-2439",
+      "kind": "permite_contrastar",
+      "note": "La documentación legal y represiva acredita actuaciones del régimen, mientras que las atribuciones íntimas necesitan otras pruebas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3261",
+      "from": "idea-2443",
+      "to": "idea-2421",
+      "kind": "precisa",
+      "note": "El contraste de un informe exige mantener a la vista su universo de hipótesis y no solo las que se recuerdan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3262",
+      "from": "idea-2444",
+      "to": "idea-2425",
+      "kind": "relaciona",
+      "note": "Los registros clínicos permiten estudiar tratamientos y no bastan para establecer un motivo económico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3263",
+      "from": "idea-2445",
+      "to": "idea-2422",
+      "kind": "relaciona",
+      "note": "La evaluación de un diagnóstico retrospectivo depende del tipo de observación y de los datos conservados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3264",
+      "from": "idea-2446",
+      "to": "idea-0016",
+      "kind": "ejemplifica",
+      "note": "La prueba material depende de documentar qué se conservó y cómo se hizo la identificación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3265",
+      "from": "idea-2447",
+      "to": "idea-2423",
+      "kind": "ejemplifica",
+      "note": "Los interrogatorios de posguerra deben identificarse como fuentes propias antes de reutilizarlos como observación directa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3266",
+      "from": "idea-2448",
+      "to": "idea-2446",
+      "kind": "permite_contrastar",
+      "note": "La procedencia de un aviso y la identificación de restos responden a niveles de evidencia distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3267",
+      "from": "idea-2449",
+      "to": "idea-2437",
+      "kind": "relaciona",
+      "note": "El apoyo de élites es una parte del proceso de acceso al poder y puede estudiarse junto con mecanismos constitucionales y coercitivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3268",
+      "from": "idea-2450",
+      "to": "idea-2441",
+      "kind": "relaciona",
+      "note": "El examen de experiencias particulares complementa la documentación histórica del exterminio y su escala.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -140216,6 +142094,124 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 114.045 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Los tiempos del documento son indicativos. Las fichas contrastan afirmaciones de la entrevista con normas, catálogos y actuaciones públicas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F71": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "cbf4e87c61538dad4b02113d894d6c4175c35603104f6a1ab81f7bb154f4d1ab",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 158239,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13200,
+          "sha256": "d943999ca893cc5d6b6112826cb3c76f9f021d5c23786765963d531180d19d13",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, presentación de El paciente A, comunicación sobre la salud del pontífice, electores y asesoría cinematográfica."
+        },
+        {
+          "start": 13200,
+          "end": 25000,
+          "sha256": "7f70fd6ac22538494055f8bc3fc3fec5c7958eea9805ff9e35faee71a3e2bdf2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Transición pontificia, acreditación y filtraciones, denuncias en Naciones Unidas y selección editorial."
+        },
+        {
+          "start": 25000,
+          "end": 38200,
+          "sha256": "ce1c8886fc983c39e1ec4036f43141441a55c8744f693a893638ccdd2336039f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Riesgo de divulgar fuentes, acceso a archivos, diario de Morell, alineación cronológica e informe de Walter Langer."
+        },
+        {
+          "start": 38200,
+          "end": 49500,
+          "sha256": "21b88a1bbe33845d437429019ac0361cd819c616898ee0d11b890f0d8f81d5bf",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Registros posteriores a julio de 1944, síntomas, testimonios de médicos, imagen pública y tratamientos mencionados."
+        },
+        {
+          "start": 49500,
+          "end": 63600,
+          "sha256": "5bace80c5bfebae72efdf00264fc3f8d0a0e54891829843bcd0d2936611dd1ca",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Responsabilidad histórica, medicación y analogías con movilización social, protestas, precios y competencias."
+        },
+        {
+          "start": 63600,
+          "end": 74800,
+          "sha256": "8ebea7b2daf00942407b3400ccef4bd3331282a65287b01c003ac1b9fdbdfbbc",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Oratoria documentada, participación de Estados Unidos en guerras europeas, Balcanes y analogías de seguridad contemporánea."
+        },
+        {
+          "start": 74800,
+          "end": 86900,
+          "sha256": "09a5a9037ef1b545f1c47d621313225357cdbfc3fcb86ea3b4f95f90f5cdc19e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Difusión de ideas, propaganda nazi, obras de Riefenstahl, autobiografía y encargos de biografías."
+        },
+        {
+          "start": 86900,
+          "end": 98500,
+          "sha256": "f7161109ebe05eaa5e9d5be52b59074d74b714aae8307fa46043cb843b571f3b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Diferencias entre imágenes públicas y privadas, propaganda sobre los años veinte, llegada al poder y relato de Pasewalk."
+        },
+        {
+          "start": 98500,
+          "end": 111500,
+          "sha256": "ae446076421c354ddc7d3f13a09d54989be42dacf78b5762d6a5de07de151910",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alegaciones biográficas, testimonios indirectos, límites de la inferencia sobre la vida privada y contraste con la persecución estatal."
+        },
+        {
+          "start": 111500,
+          "end": 123200,
+          "sha256": "5bd3ffc90d92ca1d72cfc3bce49f90df689997f47f18c0d3174bb947f8764d74",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Represión de hombres homosexuales, rumores biográficos, atribuciones al informe psicológico y dependencia del médico personal."
+        },
+        {
+          "start": 123200,
+          "end": 135800,
+          "sha256": "224417b1c93f4d440929251cdb90d3679b63a8734b61c7f4fd42f9e00624da9a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Intereses económicos atribuidos, autoridad de un médico, interrogatorios de posguerra y reconstrucciones sobre género."
+        },
+        {
+          "start": 135800,
+          "end": 147500,
+          "sha256": "1288c2b4dbd6db6bfedc2827fbd9f9d5f3446ed4b057b9604bf6ea915f2ec76e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Documentación soviética alegada, restos, testimonios sobre la muerte y registros de rumores de huida."
+        },
+        {
+          "start": 147500,
+          "end": 158239,
+          "sha256": "76863d3a4ad31fd948f47a0af280586b248a821234e04e42f586aa44f71e494a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Nazis huidos a Sudamérica, apoyos empresariales, memoria familiar, testimonio de supervivientes, bibliografía y despedida."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 158.239 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Los tiempos del documento son indicativos. Las fichas distinguen registros contemporáneos, testimonios de segunda mano, propaganda e interpretaciones retrospectivas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
