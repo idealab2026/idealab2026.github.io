@@ -71008,6 +71008,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El ponente distingue Belén como parte del relato y Nazaret como propuesta sobre el contexto de la infancia."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11380, 12670)",
+          "characterRange": [
+            11380,
+            12670
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado compara Belén y Nazaret. Los dos textos canónicos que narran el nacimiento lo sitúan en Belén."
         }
       ],
       "documentaryReferences": [
@@ -71295,6 +71308,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26300, 28150)",
+          "characterRange": [
+            26300,
+            28150
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discute el periodo entre las escenas de infancia y el comienzo del ministerio."
         }
       ],
       "documentaryReferences": [
@@ -71396,6 +71422,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28680, 30700)",
+          "characterRange": [
+            28680,
+            30700
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado vincula hipotéticamente a Juan Bautista con grupos esenios y distingue Qumrán de otros posibles asentamientos."
         }
       ],
       "documentaryReferences": [
@@ -71476,6 +71515,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23700, 26150)",
+          "characterRange": [
+            23700,
+            26150
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo describe la división del territorio tras Herodes y distingue Judea de la Galilea de Antipas."
         }
       ],
       "documentaryReferences": [
@@ -71728,6 +71780,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48980, 50930)",
+          "characterRange": [
+            48980,
+            50930
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación compara escritos que atribuyen prodigios a Jesús y permite estudiar la difusión de esa creencia."
         }
       ]
     },
@@ -71881,6 +71946,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31000, 33090)",
+          "characterRange": [
+            31000,
+            33090
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se proponen asociaciones políticas a partir de un sobrenombre y se ensaya una interpretación de la motivación de Judas."
         }
       ]
     },
@@ -72263,6 +72341,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se atribuye a Pablo la ampliación de la misión a los gentiles y se distingue la autoría discutida de algunas cartas."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [123730, 125010)",
+          "characterRange": [
+            123730,
+            125010
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El cierre atribuye un peso decisivo a la misión de Pablo en la extensión del movimiento."
         }
       ],
       "documentaryReferences": [
@@ -95936,6 +96027,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [35480, 37300)",
+          "characterRange": [
+            35480,
+            37300
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se reconoce que Mateo ofrece el testimonio canónico explícito de la huida a Egipto."
         }
       ],
       "documentaryReferences": [
@@ -96184,6 +96288,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33300, 35480)",
+          "characterRange": [
+            33300,
+            35480
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La referencia de Mateo es el punto de partida para evaluar la matanza alegada, su escala y el silencio de las otras fuentes."
         }
       ],
       "documentaryReferences": [
@@ -100310,6 +100427,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista propone un recuento de autores antiguos que podrían mencionar a Jesús, con límites de selección que requieren explicitarse."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2470, 4590)",
+          "characterRange": [
+            2470,
+            4590
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista apela a la cantidad de literatura cristiana y no cristiana. La ficha distingue volumen de testimonios y procedencia."
         }
       ]
     },
@@ -100477,6 +100607,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19110, 19940)",
+          "characterRange": [
+            19110,
+            19940
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista menciona los disturbios vinculados a Chrestus. La referencia está en Suetonio, Claudio 25.4."
         }
       ],
       "documentaryReferences": [
@@ -100629,6 +100772,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17700, 19220)",
+          "characterRange": [
+            17700,
+            19220
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se citan los dos pasajes de Josefo y la interpretación de las frases elogiosas del libro XVIII."
         }
       ],
       "documentaryReferences": [
@@ -100751,6 +100907,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19830, 21180)",
+          "characterRange": [
+            19830,
+            21180
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuyen al Talmud alusiones polémicas cuya identificación y cronología requieren examen propio."
         }
       ],
       "documentaryReferences": [
@@ -100840,6 +101009,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [112880, 114100)",
+          "characterRange": [
+            112880,
+            114100
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista cita a Santiago como hermano del Señor. La expresión figura en Gálatas y requiere examinar su alcance."
         }
       ],
       "documentaryReferences": [
@@ -101306,6 +101488,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [60200, 66150)",
+          "characterRange": [
+            60200,
+            66150
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se propone distinguir acusaciones de carácter religioso y político y estudiar la intervención romana."
         }
       ],
       "documentaryReferences": [
@@ -102052,6 +102247,1324 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Sapienza Università di Roma · informe preliminar de excavación del Santo Sepulcro, campaña de 2025",
           "url": "https://iris.uniroma1.it/handle/11573/1763575"
+        }
+      ]
+    },
+    {
+      "id": "idea-2319",
+      "title": "Difusión de un movimiento y reconstrucción de su figura de origen",
+      "statement": "Antequera apela al número de creyentes y la literatura posterior al discutir la historicidad de Jesús. Estos datos sirven para estudiar la expansión y recepción del movimiento. Reconstruir su origen exige fechar, atribuir y comparar los testimonios más próximos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2560, 4580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos describen la difusión posterior y qué información permiten obtener sobre las primeras décadas?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2560, 4580)",
+          "characterRange": [
+            2560,
+            4580
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2320",
+      "title": "Era cristiana, cómputo pascual y fecha histórica del nacimiento",
+      "statement": "La entrevista relaciona el año inicial convencional con Dionisio el Exiguo y con indicios reunidos a partir de Lucas y Josefo. La era se difundió a través del cómputo pascual. Estimar un nacimiento histórico requiere explicitar qué fechas y sincronismos se aceptan.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4800, 8410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos fijan la convención cronológica y qué fuentes sustentan las propuestas sobre el nacimiento?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4800, 8410)",
+          "characterRange": [
+            4800,
+            8410
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oxford University Press · historia del cómputo pascual y de la era cristiana",
+          "url": "https://academic.oup.com/book/25620"
+        },
+        {
+          "label": "USCCB · Lucas 3",
+          "url": "https://bible.usccb.org/bible/luke/3"
+        }
+      ]
+    },
+    {
+      "id": "idea-2321",
+      "title": "Veinticinco de diciembre como fecha festiva de origen debatido",
+      "statement": "El entrevistado explica la fecha por el solsticio y por una práctica de cristianizar fiestas existentes. La investigación debate la relación con festividades romanas y las explicaciones por cómputo cristiano. Los pastores de Lucas aportan un elemento narrativo del que no se obtiene una fecha precisa.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [8600, 10900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes indican cuándo empezó la celebración y qué indicios distinguen las explicaciones de su fecha?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [8600, 10900)",
+          "characterRange": [
+            8600,
+            10900
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "The Journal of Ecclesiastical History · circulación de la Navidad en el Oriente griego",
+          "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/travelling-festivals-in-late-antiquity-how-christmas-came-to-the-greek-east/14E309530669870F53A47E440CBE7C77"
+        },
+        {
+          "label": "Biblioteca de arqueología bíblica · hipótesis sobre el 25 de diciembre",
+          "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/how-december-25-became-christmas/"
+        },
+        {
+          "label": "USCCB · Lucas 2",
+          "url": "https://bible.usccb.org/bible/luke/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2322",
+      "title": "Belén en Mateo y Lucas y diferencias en el itinerario familiar",
+      "statement": "La entrevista atribuye a Mateo un nacimiento en Nazaret. Mateo 2 abre situando el nacimiento en Belén y narra después la marcha a Egipto y la instalación en Nazaret. Lucas parte de Nazaret y conecta el viaje a Belén con un censo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11440, 12720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué puntos coinciden los relatos y qué recorrido construye cada uno?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11440, 12720)",
+          "characterRange": [
+            11440,
+            12720
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Mateo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "USCCB · Lucas 2",
+          "url": "https://bible.usccb.org/bible/luke/2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2323",
+      "title": "De los magos de Mateo a la iconografía de tres reyes",
+      "statement": "La entrevista repasa interpretaciones sobre número, realeza y procedencia de los magos. Mateo habla de magos de Oriente y enumera tres dones sin fijar cuántos viajeros eran. Los catálogos de arte documentan tradiciones posteriores y cambios en la representación de Baltasar.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13810, 17580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué elementos aparecen en Mateo y cuándo se documentan sus desarrollos artísticos?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13810, 17580)",
+          "characterRange": [
+            13810,
+            17580
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Mateo 2",
+          "url": "https://bible.usccb.org/bible/matthew/2"
+        },
+        {
+          "label": "Getty Museum · iconografía medieval y renacentista de Baltasar",
+          "url": "https://www.getty.edu/news/exhibition-to-examine-balthazar-a-black-african-king-in-medieval-and-renaissance-european-art/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2324",
+      "title": "Judea romana, Galilea de Antipas y alcance de una jurisdicción",
+      "statement": "Antequera explica que Judea pasó a administración romana directa y que Galilea quedó bajo Antipas. Josefo y Lucas contribuyen a fijar esa configuración. La Decápolis, mencionada en la entrevista, se debe distinguir de las tetrarquías herodianas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24080, 26220)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué territorios gobernó cada autoridad y qué episodios se sitúan en cada jurisdicción?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24080, 26220)",
+          "characterRange": [
+            24080,
+            26220
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Chicago, LacusCurtius · Josefo, Antigüedades judías XVIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-18.html"
+        },
+        {
+          "label": "USCCB · Lucas 3",
+          "url": "https://bible.usccb.org/bible/luke/3"
+        }
+      ]
+    },
+    {
+      "id": "idea-2325",
+      "title": "Conocer una tradición y haber pertenecido a su grupo",
+      "statement": "El invitado infiere una posible cercanía de Jesús a los fariseos por su conocimiento de debates y prácticas. Para evaluar la hipótesis se puede comparar la familiaridad discursiva con testimonios sobre contactos, educación y afiliaciones.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26880, 28280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permitiría identificar una formación con un grupo concreto dentro de un entorno de debates compartidos?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26880, 28280)",
+          "characterRange": [
+            26880,
+            28280
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2326",
+      "title": "Fecha de un manuscrito y fecha de una traducción bíblica",
+      "statement": "Al hablar de Qumrán y de la Septuaginta, la entrevista compara antigüedad de documentos e historia de la traducción. Un fragmento conserva un testimonio datable de una lectura. Las etapas de traducción y difusión del corpus griego requieren otra cronología, con testimonios anteriores al periodo imperial citado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29620, 30740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué está fechado en cada caso, el soporte conservado, la versión textual o el proceso de traducción?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29620, 30740)",
+          "characterRange": [
+            29620,
+            30740
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo de Israel · manuscritos del Mar Muerto",
+          "url": "https://dss.collections.imj.org.il/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2327",
+      "title": "Iglesias coptas y etíopes dentro de una familia de iglesias",
+      "statement": "La entrevista reúne comunidades egipcias y etíopes al hablar de la memoria de la huida. El Consejo Mundial de Iglesias identifica a la Iglesia Copta Ortodoxa y a la Iglesia Ortodoxa Etíope Tewahedo como iglesias de la familia ortodoxa oriental con trayectorias propias.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36210, 37540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tradiciones comparten estas iglesias y en cuáles se puede documentar una recepción local específica?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36210, 37540)",
+          "characterRange": [
+            36210,
+            37540
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo Mundial de Iglesias · iglesias ortodoxas orientales",
+          "url": "https://www.oikoumene.org/church-families/orthodox-churches-oriental"
+        }
+      ]
+    },
+    {
+      "id": "idea-2328",
+      "title": "Estimación del aspecto de Jesús y premisas de identificación",
+      "statement": "Antequera propone un aspecto físico a partir de los desplazamientos narrados y de la figura del lienzo de Turín. La estimación depende de itinerarios que el texto reconstruye de manera parcial y de una atribución del objeto que necesita justificación independiente.",
+      "kind": "objecion",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38700, 42500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué descripciones permitirían inferir un rasgo y qué historia material tiene el objeto que se usa como referencia?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38700, 42500)",
+          "characterRange": [
+            38700,
+            42500
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Damon y colaboradores, Nature 337 (1989) · datación de la Sábana de Turín por radiocarbono",
+          "url": "https://www.nature.com/articles/337611a0"
+        }
+      ]
+    },
+    {
+      "id": "idea-2329",
+      "title": "Motivo atribuido a la presencia de Pilato en Jerusalén",
+      "statement": "El invitado vincula el desplazamiento del prefecto con el seguimiento de Jesús. Para evaluar esa interpretación conviene estudiar si la presencia de las autoridades durante la Pascua era habitual y buscar registros que identifiquen la razón de esa visita concreta.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44320, 47320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes documentan la práctica regular del gobierno provincial y qué dato explicaría ese desplazamiento en particular?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44320, 47320)",
+          "characterRange": [
+            44320,
+            47320
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Chicago, LacusCurtius · Josefo, Antigüedades judías XVIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-18.html"
+        },
+        {
+          "label": "USCCB · Juan 18",
+          "url": "https://bible.usccb.org/bible/john/18"
+        }
+      ]
+    },
+    {
+      "id": "idea-2330",
+      "title": "Multitudes narradas e identidad de quienes participaron",
+      "statement": "La entrevista pregunta si la gente que recibió a Jesús y quienes pidieron su ejecución eran las mismas personas. Dos escenas colectivas pueden mostrar grupos diferentes y ninguna ofrece un censo de participantes. Las cifras de población festiva y los cambios de opinión exigen evidencia propia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [50020, 52430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué detalles identifica cada narración y qué datos permitirían seguir la participación de un grupo entre las escenas?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [50020, 52430)",
+          "characterRange": [
+            50020,
+            52430
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2331",
+      "title": "Pascuas mencionadas y duración inferida del ministerio",
+      "statement": "La entrevista intenta reconciliar la duración propuesta para el ministerio en los sinópticos y en Juan. El recuento de fiestas en Juan establece una secuencia interna. Asumir que los demás relatos resumen un periodo final concreto requiere justificar los puntos de correspondencia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52820, 54140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fiestas y sincronismos se narran y qué duración mínima se puede inferir de cada secuencia?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52820, 54140)",
+          "characterRange": [
+            52820,
+            54140
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2332",
+      "title": "Última cena, preparación de Pascua y divergencia entre relatos",
+      "statement": "Antequera advierte que la cena tiene un encuadre pascual distinto en los sinópticos y Juan. Marcos 14 la sitúa en relación con la comida pascual y Juan 19 presenta la ejecución en la preparación de la Pascua. Las diferencias se deben conservar al reconstruir la fecha.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [54200, 56730)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo usa cada texto las referencias a Pascua y a la preparación, y qué presupone una armonización?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [54200, 56730)",
+          "characterRange": [
+            54200,
+            56730
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Marcos 14",
+          "url": "https://bible.usccb.org/bible/mark/14"
+        },
+        {
+          "label": "USCCB · Juan 19",
+          "url": "https://bible.usccb.org/bible/john/19"
+        }
+      ]
+    },
+    {
+      "id": "idea-2333",
+      "title": "Propuestas 30 y 33 y supuestos del calendario antiguo",
+      "statement": "El entrevistado prefiere el año 30 y menciona el 33. Las reconstrucciones académicas prueban correspondencias entre un viernes, los inicios de mes y distintas lecturas de la fecha pascual. La precisión depende de esos supuestos y de la imprecisión sobre la edad al comienzo del ministerio.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56310, 58310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuáles son los supuestos de calendario y qué observaciones los cambiarían?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56310, 58310)",
+          "characterRange": [
+            56310,
+            58310
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Humphreys y Waddington · calendario judío y propuestas de datación para la crucifixión",
+          "url": "https://www.tyndalebulletin.org/article/30487-the-jewish-calendar-a-lunar-eclipse-and-the-date-of-christ_s-crucifixion.pdf"
+        },
+        {
+          "label": "USCCB · Lucas 3",
+          "url": "https://bible.usccb.org/bible/luke/3"
+        }
+      ]
+    },
+    {
+      "id": "idea-2334",
+      "title": "Relato del proceso y alcance del poder penal provincial",
+      "statement": "La entrevista usa el diálogo de Juan 18 para proponer una limitación del poder capital de ciertas autoridades locales. El pasaje registra una afirmación de los interlocutores. Extenderla a la administración ordinaria requiere contrastar otros casos, fechas y géneros documentales.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59060, 65980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas están documentadas para Judea bajo administración romana y cómo se ha interpretado el episodio?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59060, 65980)",
+          "characterRange": [
+            59060,
+            65980
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 18",
+          "url": "https://bible.usccb.org/bible/john/18"
+        },
+        {
+          "label": "Universidad de Chicago, LacusCurtius · Josefo, Antigüedades judías XVIII",
+          "url": "https://penelope.uchicago.edu/Josephus/ant-18.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2335",
+      "title": "Transmisión de la perícopa de la adúltera y cronología propuesta",
+      "statement": "La entrevista usa la escena de Juan 8 para inferir la ausencia de soldados romanos pocos días antes del proceso. La nota de la edición identifica problemas de transmisión y posición manuscrita del episodio. La escena no permite fechar por sí sola el desplazamiento de autoridades.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [61420, 64100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué manuscritos conservan el pasaje, en qué posición y qué indicio independiente fecharía la presencia romana?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [61420, 64100)",
+          "characterRange": [
+            61420,
+            64100
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 8, con nota sobre la transmisión manuscrita del episodio inicial",
+          "url": "https://bible.usccb.org/bible/john/8"
+        }
+      ]
+    },
+    {
+      "id": "idea-2336",
+      "title": "Lengua de un diálogo y uso del silencio narrativo",
+      "statement": "Antequera infiere que Jesús y Pilato hablaron griego porque la narración omite un intérprete. La lengua de redacción atestigua cómo se transmitió la conversación. Deducir la lengua de un encuentro requiere indicios sobre repertorios lingüísticos y sobre el modo de componer el diálogo.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65820, 68420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información sobre hablantes e intermediarios aportan otras fuentes del entorno provincial?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65820, 68420)",
+          "characterRange": [
+            65820,
+            68420
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 18",
+          "url": "https://bible.usccb.org/bible/john/18"
+        }
+      ]
+    },
+    {
+      "id": "idea-2337",
+      "title": "Detalles de una ejecución repartidos entre escenas",
+      "statement": "El invitado destaca la brevedad de la escena de ejecución y busca detalles en el relato posterior sobre Tomás. Comparar episodios, variantes y funciones de cada referencia permite registrar qué detalles están expresos y cuáles forman parte de una reconstrucción.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69250, 72230)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma cada escena y qué pasos interpretativos unen pasajes de géneros o momentos distintos?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69250, 72230)",
+          "characterRange": [
+            69250,
+            72230
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 20",
+          "url": "https://bible.usccb.org/bible/john/20"
+        },
+        {
+          "label": "USCCB · Marcos 15",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2338",
+      "title": "Escarnio, primeras imágenes y convenciones del arte cristiano",
+      "statement": "La entrevista contrasta relatos del castigo con representaciones protectoras de la dignidad del personaje. El grafito de Alexámenos se puede documentar como una pieza satírica y contextualizar al lado de conjuntos cristianos de otros periodos. Cada imagen requiere datación y análisis de su función.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [76280, 80430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite distinguir sátira, representación devocional, convención del taller y recuerdo de un procedimiento antiguo?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [76280, 80430)",
+          "characterRange": [
+            76280,
+            80430
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parque Arqueológico del Coliseo · grafito de Alexámenos",
+          "url": "https://colosseo.it/en/opere/scratched-graffito-with-blasphemous-crucifix/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2339",
+      "title": "Adaptación cinematográfica y relatos visionarios de la Pasión",
+      "statement": "La entrevista pone en relación la película de Mel Gibson, los relatos evangélicos y la tradición de las visiones atribuidas a Ana Catalina Emmerick. Identificar qué detalle procede de cada tradición permite estudiar la composición de una obra contemporánea y su transmisión devocional.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [81030, 83120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué escenas tienen fuente textual antigua y qué decisiones responden a recepciones modernas?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [81030, 83120)",
+          "characterRange": [
+            81030,
+            83120
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2340",
+      "title": "Episodio de Barrabás y prueba de una práctica estable",
+      "statement": "El invitado observa que la narración de una liberación pascual no acredita por sí sola una costumbre periódica y propone una explicación local. Para probar una práctica se necesitan casos comparables, términos administrativos o declaraciones independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [84450, 86370)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba permitiría pasar de un episodio narrado a una costumbre recurrente?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84450, 86370)",
+          "characterRange": [
+            84450,
+            86370
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Marcos 15",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        },
+        {
+          "label": "USCCB · Juan 18",
+          "url": "https://bible.usccb.org/bible/john/18"
+        }
+      ]
+    },
+    {
+      "id": "idea-2341",
+      "title": "Audiencia de Antipas en Lucas y motivo de una remisión",
+      "statement": "La entrevista sitúa la audiencia de Antipas en la secuencia de Lucas y propone que Pilato quiso evitar la decisión. La singularidad del episodio dentro del conjunto permite examinar la función narrativa y buscar información independiente sobre relaciones y competencias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [86180, 87910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué describe Lucas y qué datos permitirían inferir el motivo de la remisión?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [86180, 87910)",
+          "characterRange": [
+            86180,
+            87910
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Lucas 23",
+          "url": "https://bible.usccb.org/bible/luke/23"
+        }
+      ]
+    },
+    {
+      "id": "idea-2342",
+      "title": "Diagnóstico retrospectivo y límites de una duración narrada",
+      "statement": "Antequera atribuye a lesiones anteriores una muerte que considera rápida. Una revisión médica recoge hipótesis diferentes y señala limitaciones de las fuentes para decidir entre ellas. La duración estimada y la causa fisiológica deben justificarse con evidencias distintas.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [90460, 92310)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos clínicos serían necesarios para distinguir las hipótesis y cuáles están disponibles en los testimonios?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [90460, 92310)",
+          "characterRange": [
+            90460,
+            92310
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Maslen y Mitchell · revisión de hipótesis médicas sobre la muerte en la crucifixión",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16574970/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2343",
+      "title": "Vía crucis y elaboración devocional de una secuencia",
+      "statement": "El invitado separa las caídas representadas en el vía crucis de los episodios narrados en los evangelios. El itinerario devocional puede estudiarse mediante datación de estaciones, descripciones de peregrinos y comparación con textos de la Pasión.",
+      "kind": "concepto",
+      "domain": "Patrimonio",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [94210, 95700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuándo se documentan las estaciones y qué episodios muestran añadidos o interpretaciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [94210, 95700)",
+          "characterRange": [
+            94210,
+            95700
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Marcos 15",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        },
+        {
+          "label": "USCCB · Juan 19",
+          "url": "https://bible.usccb.org/bible/john/19"
+        }
+      ]
+    },
+    {
+      "id": "idea-2344",
+      "title": "Martirio de Andrés e identificación de una convención iconográfica",
+      "statement": "Antequera compara la cruz en aspa de la tradición con la solución de Caravaggio. La obra conservada en Cleveland permite documentar una representación alternativa. Fechar el origen de la convención requiere una serie de testimonios visuales y escritos, además de distinguir la historia del emblema.",
+      "kind": "metodo",
+      "domain": "Patrimonio",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [97630, 99420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes sitúan cada motivo y permiten seguir su adopción en regiones y usos diferentes?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [97630, 99420)",
+          "characterRange": [
+            97630,
+            99420
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Cleveland Museum of Art · martirio de san Andrés, por Caravaggio",
+          "url": "https://www.clevelandart.org/art/1976.2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2345",
+      "title": "Inscripción de la cruz y caracterización del gobernador",
+      "statement": "La entrevista lee la inscripción narrada en Juan como reproche de Pilato. El texto y las variantes de los otros relatos permiten comparar su formulación. Atribuir una intención al gobernador requiere evidencia adicional a las palabras transmitidas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [101740, 103400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la inscripción de un relato a otro y qué indicios permiten evaluar su función literaria o política?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [101740, 103400)",
+          "characterRange": [
+            101740,
+            103400
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 19",
+          "url": "https://bible.usccb.org/bible/john/19"
+        },
+        {
+          "label": "USCCB · Marcos 15",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2346",
+      "title": "Horas narradas en Marcos y Juan y límites de la sincronización",
+      "statement": "La entrevista propone reconstruir las horas combinando relatos. Marcos 15 distingue la hora tercera de la ejecución y un periodo de oscuridad desde la sexta. Juan 19 sitúa en torno a la sexta el momento en que Pilato presenta a Jesús. Un cálculo preciso exige explicar esas diferencias.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [103420, 104460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acontecimiento sitúa cada autor a cada hora y qué convenciones temporales utiliza?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [103420, 104460)",
+          "characterRange": [
+            103420,
+            104460
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Marcos 15",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        },
+        {
+          "label": "USCCB · Juan 19",
+          "url": "https://bible.usccb.org/bible/john/19"
+        }
+      ]
+    },
+    {
+      "id": "idea-2347",
+      "title": "Discípulo amado, presencia narrativa y atribución de autoría",
+      "statement": "El entrevistado interpreta al discípulo amado como Juan y como una firma narrativa. El evangelio presenta al discípulo mediante esa designación. Identificarlo con una persona, con un testigo presencial y con el autor final requiere examinar cada proposición y su documentación.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [104490, 106920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué permite afirmar el texto y cuándo aparece la atribución externa de autoría?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104490, 106920)",
+          "characterRange": [
+            104490,
+            106920
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 19",
+          "url": "https://bible.usccb.org/bible/john/19"
+        }
+      ]
+    },
+    {
+      "id": "idea-2348",
+      "title": "Sepultura narrada y diversidad de prácticas funerarias",
+      "statement": "La entrevista contrapone un entierro excepcional, con José de Arimatea, a un destino común que considera probable. Comparar las fuentes sobre sepultura romana y local permite distinguir el relato de un caso de una regla general. La existencia de una tumba y la atribución a una persona requieren pruebas diferentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [108080, 110400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas acreditan el texto y la arqueología, y qué permitiría identificar una tumba concreta?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [108080, 110400)",
+          "characterRange": [
+            108080,
+            110400
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 19",
+          "url": "https://bible.usccb.org/bible/john/19"
+        },
+        {
+          "label": "USCCB · Marcos 15",
+          "url": "https://bible.usccb.org/bible/mark/15"
+        }
+      ]
+    },
+    {
+      "id": "idea-2349",
+      "title": "Cómputo inclusivo de días y distinción entre escenas del sepulcro",
+      "statement": "El invitado explica que la fórmula de tres días puede contar como días de la secuencia el de inicio y el de término. La convención se distingue del cómputo de horas transcurridas. Juan 20 permite separar la visita al sepulcro de las apariciones que el texto relata después.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [110030, 112180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué unidad temporal emplea el relato y qué testigos asigna a cada escena?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [110030, 112180)",
+          "characterRange": [
+            110030,
+            112180
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Juan 20",
+          "url": "https://bible.usccb.org/bible/john/20"
+        }
+      ]
+    },
+    {
+      "id": "idea-2350",
+      "title": "Parentesco en Marcos y Gálatas y tradiciones de interpretación",
+      "statement": "El invitado presenta varias lecturas de la palabra hermano, entre ellas parentesco estrecho, medios hermanos y un uso más amplio. Marcos 6 y Gálatas 1 permiten comprobar las formas de referencia. Para adjudicar una relación biológica hay que estudiar el uso contextual, la tradición textual y posibles identificaciones entre personas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [113180, 116280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué lectura permite el vocabulario de cada texto y qué premisas añaden las tradiciones posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [113180, 116280)",
+          "characterRange": [
+            113180,
+            116280
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "USCCB · Marcos 6",
+          "url": "https://bible.usccb.org/bible/mark/6"
+        },
+        {
+          "label": "USCCB · Gálatas 1",
+          "url": "https://bible.usccb.org/bible/galatians/1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2351",
+      "title": "María Magdalena, autoridad narrativa y afirmaciones biográficas",
+      "statement": "La entrevista invoca apócrifos al discutir la relación entre Jesús y María Magdalena. Para evaluar la afirmación conviene separar cercanía narrativa, disputa de autoridad y relación de pareja, y fechar qué dice cada texto conservado antes de reconstruir una biografía.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [116350, 118540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué relaciones nombra cada pasaje y cuáles son inferencias de lectores posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [116350, 118540)",
+          "characterRange": [
+            116350,
+            118540
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2352",
+      "title": "Clasificación confesional de apócrifos y análisis de su transmisión",
+      "statement": "Antequera reúne textos llamados píos y heréticos según su compatibilidad con tradiciones de la Iglesia. La clasificación sirve para examinar recepción confesional. Para ordenar los textos históricamente también importan género, fecha, circulación, manuscritos y relaciones con los relatos de infancia.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F68",
+        "title": "La HISTORIA DESCONOCIDA de JESÚS DE NAZARET - Luis Antequera | Aladetres 130",
+        "author": "Luis Antequera y entrevista de Aladetres",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [118120, 122100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué rasgos clasifican la recepción de un texto y cuáles permiten reconstruir su fecha y lugar de circulación?",
+      "evidence": [
+        {
+          "sourceId": "F68",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [118120, 122100)",
+          "characterRange": [
+            118120,
+            122100
+          ],
+          "speaker": "Luis Antequera y entrevista de Aladetres",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -130712,6 +132225,312 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La estratigrafía reciente permite revisar de forma específica la historia de la cantera y los usos posteriores.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3137",
+      "from": "idea-2319",
+      "to": "idea-2272",
+      "kind": "precisa",
+      "note": "La amplitud de la recepción y la independencia documental son medidas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3138",
+      "from": "idea-2320",
+      "to": "idea-1536",
+      "kind": "relaciona",
+      "note": "La convención de datación y la ubicación del acontecimiento exigen pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3139",
+      "from": "idea-2321",
+      "to": "idea-2320",
+      "kind": "permite_contrastar",
+      "note": "Un calendario litúrgico y una cronología biográfica se reconstruyen con evidencias diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3140",
+      "from": "idea-2322",
+      "to": "idea-1536",
+      "kind": "precisa",
+      "note": "Comparar los capítulos directamente permite corregir el lugar atribuido a Mateo y examinar diferencias reales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3141",
+      "from": "idea-2323",
+      "to": "idea-2322",
+      "kind": "relaciona",
+      "note": "El mismo capítulo permite distinguir las afirmaciones del relato de sus reelaboraciones devocionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3142",
+      "from": "idea-2324",
+      "to": "idea-1547",
+      "kind": "precisa",
+      "note": "El contraste de autoridades permite contextualizar traslados y relatos de una audiencia provincial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3143",
+      "from": "idea-2325",
+      "to": "idea-1543",
+      "kind": "matiza",
+      "note": "El vacío biográfico admite hipótesis cuya plausibilidad depende de evidencia adicional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3144",
+      "from": "idea-2326",
+      "to": "idea-1545",
+      "kind": "precisa",
+      "note": "Comprender qué se ha datado ayuda a situar la biblioteca antes de inferir filiaciones personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3145",
+      "from": "idea-2327",
+      "to": "idea-2163",
+      "kind": "precisa",
+      "note": "La identificación de comunidades permite atribuir correctamente una práctica o una tradición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3146",
+      "from": "idea-2328",
+      "to": "idea-2316",
+      "kind": "ejemplifica",
+      "note": "Una hipótesis biográfica basada en el objeto hereda la incertidumbre de su atribución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3147",
+      "from": "idea-2329",
+      "to": "idea-2324",
+      "kind": "matiza",
+      "note": "La geografía administrativa sitúa un desplazamiento y deja abierto el motivo concreto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3148",
+      "from": "idea-2330",
+      "to": "idea-2329",
+      "kind": "relaciona",
+      "note": "Ambas reconstrucciones exigen evidencias distintas de las motivaciones sugeridas por los relatos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3149",
+      "from": "idea-2331",
+      "to": "idea-2284",
+      "kind": "precisa",
+      "note": "Comparar la secuencia aporta información más concreta que dar por equivalentes dos cronologías.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3150",
+      "from": "idea-2332",
+      "to": "idea-2331",
+      "kind": "ejemplifica",
+      "note": "Los mismos calendarios requieren conservar el orden interno de cada relato antes de compararlo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3151",
+      "from": "idea-2333",
+      "to": "idea-2332",
+      "kind": "requiere_prueba",
+      "note": "Cada propuesta astronómica depende primero de qué fecha festiva se infiere de los textos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3152",
+      "from": "idea-2334",
+      "to": "idea-2298",
+      "kind": "precisa",
+      "note": "La clase de acusación y el alcance de la competencia del prefecto se deben investigar por vías propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3153",
+      "from": "idea-2335",
+      "to": "idea-2329",
+      "kind": "cuestiona",
+      "note": "El ejemplo en que se apoya una cronología del desplazamiento tiene una historia textual propia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3154",
+      "from": "idea-2336",
+      "to": "idea-1540",
+      "kind": "precisa",
+      "note": "Un repertorio plausible de lenguas no fija por sí solo cuál se utilizó en un encuentro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3155",
+      "from": "idea-2337",
+      "to": "idea-2294",
+      "kind": "precisa",
+      "note": "El análisis localizado reduce el riesgo de atribuir a la escena principal un detalle procedente de otra tradición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3156",
+      "from": "idea-2338",
+      "to": "idea-2279",
+      "kind": "precisa",
+      "note": "Un grafito de recepción hostil se puede comparar con arte devocional sin adjudicarles una función común.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3157",
+      "from": "idea-2339",
+      "to": "idea-1562",
+      "kind": "relaciona",
+      "note": "Una tradición visionaria se estudia según su propio testimonio y los contrastes disponibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3158",
+      "from": "idea-2340",
+      "to": "idea-2334",
+      "kind": "relaciona",
+      "note": "Una facultad jurisdiccional y una tradición de clemencia requieren documentarse en cada contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3159",
+      "from": "idea-2341",
+      "to": "idea-2324",
+      "kind": "ejemplifica",
+      "note": "Dos jurisdicciones conocidas dan contexto a un episodio que requiere una prueba específica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3160",
+      "from": "idea-2342",
+      "to": "idea-2337",
+      "kind": "matiza",
+      "note": "Una secuencia resumida de episodios no aporta por sí sola un diagnóstico individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3161",
+      "from": "idea-2343",
+      "to": "idea-2339",
+      "kind": "permite_contrastar",
+      "note": "Un itinerario ritual y una película elaboran secuencias según tradiciones y medios distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3162",
+      "from": "idea-2344",
+      "to": "idea-2338",
+      "kind": "ejemplifica",
+      "note": "La forma conocida por recepción artística debe documentarse según época, artista y contexto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3163",
+      "from": "idea-2345",
+      "to": "idea-2341",
+      "kind": "relaciona",
+      "note": "Las dos escenas atribuyen motivos políticos a una figura cuya caracterización varía entre relatos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3164",
+      "from": "idea-2346",
+      "to": "idea-2333",
+      "kind": "precisa",
+      "note": "El problema de datación aparece tanto al comparar años y días como al sincronizar horas narradas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3165",
+      "from": "idea-2347",
+      "to": "idea-2304",
+      "kind": "precisa",
+      "note": "La atribución tradicional se compara con el testimonio interno sin fundir tres papeles que pueden ser distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3166",
+      "from": "idea-2348",
+      "to": "idea-1551",
+      "kind": "relaciona",
+      "note": "Un caso funerario documentado delimita qué cabe inferir sobre otros individuos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3167",
+      "from": "idea-2349",
+      "to": "idea-2346",
+      "kind": "relaciona",
+      "note": "Comparar unidades y escenas impide sumar duraciones que remiten a narraciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3168",
+      "from": "idea-2350",
+      "to": "idea-2285",
+      "kind": "precisa",
+      "note": "La mención paulina se puede comparar con otra lista sin dar por resueltas las identidades de todos los personajes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3169",
+      "from": "idea-2351",
+      "to": "idea-2347",
+      "kind": "permite_contrastar",
+      "note": "La función narrativa de un discípulo y una atribución biográfica se deben justificar con evidencias propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3170",
+      "from": "idea-2352",
+      "to": "idea-2304",
+      "kind": "relaciona",
+      "note": "Los criterios de recepción se complementan con la historia independiente de cada escrito.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -135136,6 +136955,108 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 112.829 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Los pasajes de historia, exégesis y estudio material se contrastan con ediciones de textos, catálogos y publicaciones de investigación. Sigue pendiente el cotejo audiovisual."
+    },
+    "F68": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "1d7abfc5927c3a33ccf0dcb539dfa4acc12d2123329c74fd0da713c9d9e65bd9",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 125314,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13200,
+          "sha256": "2f8ab433d4b8dafc9ab67eb3610da521240e3d274a620b7848cebe554fbbf5d1",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, recepción cristiana, cronología del nacimiento, tradiciones navideñas y relatos de Mateo y Lucas."
+        },
+        {
+          "start": 13200,
+          "end": 21600,
+          "sha256": "f36241ba20a99756d01bf97c7af8d71f5f27a5c8cd034828e220690dfdae1b59",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Epifanía, magos, iconografía, Josefo, testimonios romanos y textos rabínicos."
+        },
+        {
+          "start": 21600,
+          "end": 33300,
+          "sha256": "aa44009ed5c8599575d047b65cf32801311a63ac8d5e72903bc6b13649f01f58",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Reinado de Herodes, jurisdicciones, fariseos, saduceos, esenios, manuscritos y atribuciones sobre Judas."
+        },
+        {
+          "start": 33300,
+          "end": 44400,
+          "sha256": "d95bf1a26bca1fd9d9fd45933b2f4008a4f321b61871bd67b383968d3f2f734d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Relatos de infancia, tradición copta, nombres, aspecto físico y atribución de imágenes."
+        },
+        {
+          "start": 44400,
+          "end": 52600,
+          "sha256": "8cf3c7d3963d689508cfff0259b361966550482d44c42981b0ae0e7a490d4bce",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Recepción del predicador por grupos, relatos de prodigios y composición de las multitudes."
+        },
+        {
+          "start": 52600,
+          "end": 59300,
+          "sha256": "a6a361db76cde2ae51db030d3e9e610e74c6e964c32a1f49a938c398309bb4c2",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Última cena, Pascua y cronología propuesta para la ejecución."
+        },
+        {
+          "start": 59300,
+          "end": 72400,
+          "sha256": "e191c9b05f0083132a3969372fa27c3fd791316c255d9ab896429fec93cc6513",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Reconstrucción del proceso, límites de la jurisdicción, Pilato y alcance de los relatos de ejecución."
+        },
+        {
+          "start": 72400,
+          "end": 83300,
+          "sha256": "0f242c497c89bc0f8f35298761fcc790af1bb2577d78a94cbfad6b6c1210d7ac",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Función pública del castigo, duración alegada, representaciones cristianas y adaptación cinematográfica."
+        },
+        {
+          "start": 83300,
+          "end": 97200,
+          "sha256": "f504847d449d7037af2b30a054b641f3093c3376f6f10874545c77d0f393f5f3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Indulto pascual, relato de Lucas, interpretación de Pilato, tradición del vía crucis y límites documentales."
+        },
+        {
+          "start": 97200,
+          "end": 109600,
+          "sha256": "095e6fa54e60abb6929e3240755df74fd45232476634646bfbf6d7eefa182c6c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Iconografía del martirio de Andrés, inscripción narrativa, cronología horaria, testigos y sepultura."
+        },
+        {
+          "start": 109600,
+          "end": 125314,
+          "sha256": "89f9680403dc5502094d18a80f5a76ee0b26d42bd986bc1e97c8fd87c1585f4d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cómputo de días, sepulcro vacío, Santiago, Magdalena, apócrifos y conclusión."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 125.314 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. El análisis compara los pasajes citados con sus textos y registra las inferencias cronológicas, históricas y artísticas como tales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
