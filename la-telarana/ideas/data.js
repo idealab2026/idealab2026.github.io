@@ -1,7 +1,7 @@
 /* LA TELARAÑA DE LAS IDEAS — grafo conceptual independiente. */
 window.IDEALAB_IDEAS_GRAPH = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-13",
   "editorialNotice": "Las referencias acreditan que un discurso o argumento aparece en una fuente; no prueban su validez. Los vínculos conceptuales no son pruebas empíricas.",
   "nodes": [
     {
@@ -35145,6 +35145,1491 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorial": "Formulación editorial basada en F13. Las interpretaciones históricas permanecen atribuidas y no constituyen corroboración independiente; no se legitiman el nazismo, la persecución ni la agresión."
+    },
+    {
+      "id": "idea-0584",
+      "title": "Visibilidad pública frente a peso histórico comparado",
+      "statement": "La entrevista contrapone la popularidad de Normandía en el relato occidental y la menor notoriedad de campañas del frente oriental. La presencia de un episodio en la memoria pública y su peso en el desenlace se evalúan con evidencias distintas.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:31:09–01:32:54",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar presencia en manuales y medios con medidas de impacto histórico y comprobar si distintos criterios producen el mismo orden.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:31:09–01:32:54",
+          "segmentRange": [
+            2400,
+            2443
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0585",
+      "title": "Decisiones con varias condiciones simultáneas y coste de demora",
+      "statement": "El invitado reconstruye una decisión histórica condicionada por variables inciertas y por el coste de aplazarla. Las restricciones pueden cambiar juntas y el tiempo de espera puede alterar el conjunto de opciones.",
+      "kind": "mecanismo",
+      "domain": "Método",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:33:06–01:35:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones constaban antes de decidir y cómo cambiaba el margen de actuación si se aplazaba la decisión?",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:33:06–01:35:38",
+          "segmentRange": [
+            2450,
+            2515
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0586",
+      "title": "Realismo cinematográfico y precisión documental",
+      "statement": "Los interlocutores comparan una película sobre Normandía con la vivencia de quienes participaron. La capacidad de una escena para transmitir confusión o miedo puede evaluarse por separado de la fidelidad de su geografía, secuencia y acciones concretas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:35:23–01:37:10",
+        "exactQuote": false
+      },
+      "inquiry": "Cotejar escenas representativas con testimonios de procedencias distintas, mapas y registros de producción.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:35:23–01:37:10",
+          "segmentRange": [
+            2510,
+            2555
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0587",
+      "title": "Validez de una prueba en condiciones representativas",
+      "statement": "La entrevista recuerda un ensayo cuyo resultado, según el invitado, se trasladó a un entorno muy distinto. La conclusión obtenida bajo condiciones controladas depende de qué exigencias del uso real estaban representadas en el ensayo.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:36:59–01:38:03",
+        "exactQuote": false
+      },
+      "inquiry": "Definir qué variaciones del entorno importan y buscar resultados de pruebas que las reproduzcan.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:36:59–01:38:03",
+          "segmentRange": [
+            2550,
+            2577
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0588",
+      "title": "Éxito en un hito frente a desenlace de una campaña",
+      "statement": "El invitado distingue el desembarco de la campaña que siguió. Alcanzar un objetivo inicial deja abiertas la duración, los costes y las consecuencias de las fases posteriores.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:37:46–01:39:29",
+        "exactQuote": false
+      },
+      "inquiry": "Definir la unidad de análisis y comparar resultados y costes por fase.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:37:46–01:39:29",
+          "segmentRange": [
+            2570,
+            2611
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0589",
+      "title": "Interoperabilidad y significados incompatibles",
+      "statement": "La entrevista atribuye incidentes históricos a convenciones de comunicación incompatibles entre organizaciones aliadas. Una señal comprendida dentro de un grupo puede inducir en otro la lectura contraria.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:39:10–01:41:29",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar documentación contemporánea sobre las convenciones, su coordinación y la reconstrucción de los errores.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:39:10–01:41:29",
+          "segmentRange": [
+            2604,
+            2662
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0590",
+      "title": "Indicadores de rendimiento y sesgos de registro entre poblaciones",
+      "statement": "Hernández alude a un cálculo comparativo de desempeño y a diferencias registradas de sufrimiento psicológico. La comparación depende de criterios, exposiciones y prácticas de registro. El pasaje carece de base para inferir rasgos nacionales innatos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:41:46–01:43:53",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar el diseño de la comparación, la comparabilidad de los archivos y los cambios de criterio en el registro del daño.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:41:46–01:43:53",
+          "segmentRange": [
+            2670,
+            2722
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0591",
+      "title": "Coincidencia clínica y explicación causal de una decisión",
+      "statement": "Los interlocutores consideran y ponen en duda que un tratamiento explique una decisión de alto nivel. La coincidencia temporal abre una pregunta y admite explicaciones alternativas sobre deliberación, incentivos y contexto.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:45:37–01:46:42",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir la secuencia con testimonios y documentos contemporáneos y evaluar hipótesis rivales.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:45:37–01:46:42",
+          "segmentRange": [
+            2764,
+            2792
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0592",
+      "title": "Desintegración de decisiones colectivas al faltar el centro de autoridad",
+      "statement": "El relato del búnker contrapone la espera de un giro de situación y la posterior dispersión de sus ocupantes. La dependencia del centro personal de mando puede posponer decisiones autónomas hasta que ese centro desaparece.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:48:47–01:51:56",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar memorias de los ocupantes con comunicaciones contemporáneas y reconstruir qué decisiones se tomaban fuera del círculo central.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:48:47–01:51:56",
+          "segmentRange": [
+            2849,
+            2930
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0593",
+      "title": "Independencia de testimonios y relatos de supervivencia extraordinaria",
+      "statement": "El invitado contrapone una historia de supervivencia popularizada en libros a la convergencia de declaraciones de personas que estuvieron presentes. La comparación exige comprobar si los relatos fueron independientes y qué otras pruebas sostienen la reconstrucción.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:52:52–01:55:14",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar fechas, condiciones y dependencias de las declaraciones y buscar documentación material y archivística coincidente.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:52:52–01:55:14",
+          "segmentRange": [
+            2955,
+            3015
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0594",
+      "title": "Atribución de máximas propagandísticas a figuras históricas",
+      "statement": "En la conversación se presenta como conocida una fórmula atribuida a un propagandista nazi. Su repetición en divulgación puede explicar la familiaridad de la atribución y deja abierta su autoría.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "01:58:30–02:01:08",
+        "exactQuote": false
+      },
+      "inquiry": "Rastrear la primera aparición verificable en el idioma original y distinguir autoría, paráfrasis y atribución posterior.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "01:58:30–02:01:08",
+          "segmentRange": [
+            3097,
+            3161
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0595",
+      "title": "Indicios materiales y límites al reconstruir una intención ritual",
+      "statement": "El invitado describe un edificio asociado a la cúpula nazi y señala lagunas en los documentos sobre su uso previsto. Los elementos materiales acotan posibles usos y permiten varias lecturas de una intención.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:03:04–02:05:34",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar planos, encargos, correspondencia e historial de obras con registros de usos efectivos.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:03:04–02:05:34",
+          "segmentRange": [
+            3210,
+            3275
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0596",
+      "title": "Burocracias rivales bajo una autoridad compartida",
+      "statement": "La entrevista interpreta el crecimiento de organizaciones con competencias paralelas como fuente de rivalidad interna. La superposición de funciones puede distorsionar la rendición de cuentas y las vías de decisión.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:05:48–02:07:35",
+        "exactQuote": false
+      },
+      "inquiry": "Cartografiar competencias formales, presupuestos y dependencias reales a lo largo del tiempo.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:05:48–02:07:35",
+          "segmentRange": [
+            3282,
+            3328
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0597",
+      "title": "Compromiso doctrinal e interés material dentro de una élite",
+      "statement": "La conversación propone diferencias de motivación entre dirigentes del mismo régimen. La participación en una institución y los beneficios que se obtienen de ella permiten plantear preguntas distintas sobre conducta y creencias.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "pregunta",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:07:10–02:10:12",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar actuaciones, correspondencia y decisiones patrimoniales evitando deducir una motivación privada a partir de una sola anécdota.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:07:10–02:10:12",
+          "segmentRange": [
+            3318,
+            3395
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0598",
+      "title": "Reputación militar, recursos y exculpación retrospectiva",
+      "statement": "El pasaje combina juicios sobre capacidad de mando, limitaciones materiales y elogios de adversarios. La reputación profesional, la contribución efectiva al resultado y la responsabilidad por el régimen reclaman exámenes separados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:12:18–02:16:58",
+        "exactQuote": false
+      },
+      "inquiry": "Confrontar partes, archivos logísticos y discursos públicos con documentación sobre decisiones y responsabilidades.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:12:18–02:16:58",
+          "segmentRange": [
+            3446,
+            3569
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0599",
+      "title": "Certeza sobre un hecho con incertidumbre acerca de su reconstrucción",
+      "statement": "El invitado distingue la existencia documentada de una conspiración histórica de las lagunas sobre algunos episodios de su reconstrucción. Una escena coherente puede dar una impresión de detalle superior a la que permiten los archivos conservados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:18:34–02:21:10",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar para cada elemento narrado el documento disponible, su procedencia y el grado de corroboración.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:18:34–02:21:10",
+          "segmentRange": [
+            3609,
+            3672
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0600",
+      "title": "Contingencia histórica frente a consecuencias contrafactuales seguras",
+      "statement": "La entrevista imagina cómo habría cambiado la guerra después de un desenlace alternativo. Cambiar un episodio modifica algunas condiciones iniciales y deja abiertas las respuestas de otros actores y las consecuencias posteriores.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:24:09–02:26:17",
+        "exactQuote": false
+      },
+      "inquiry": "Explicitar los supuestos, ofrecer varios escenarios y comprobar cuáles sobreviven a cambios plausibles de esos supuestos.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:24:09–02:26:17",
+          "segmentRange": [
+            3748,
+            3801
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0601",
+      "title": "Oposición a un gobernante y desacuerdo con su política",
+      "statement": "El invitado interpreta la oposición de algunos mandos en términos pragmáticos. Motivos, programas alternativos y desacuerdos morales son preguntas separadas, incluso si varias personas participaron en la misma acción.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:25:01–02:26:27",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar correspondencia, programas y conductas previas de cada participante.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:25:01–02:26:27",
+          "segmentRange": [
+            3770,
+            3805
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0602",
+      "title": "Responsabilidad institucional y convergencia documental",
+      "statement": "Al abordar el Holocausto, los interlocutores distinguen preguntas sobre órdenes específicas y la coordinación visible en distintos registros. Los crímenes del régimen nazi están documentados y la discusión sobre decisiones concretas exige reunir series documentales convergentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:26:37–02:32:35",
+        "exactQuote": false
+      },
+      "inquiry": "Consultar actas, registros administrativos, testimonios y documentación de los juicios y delimitar qué decisión permite reconstruir cada conjunto.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:26:37–02:32:35",
+          "segmentRange": [
+            3810,
+            3962
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0603",
+      "title": "Presión del grupo y margen de negativa en instituciones coercitivas",
+      "statement": "El invitado, apoyándose en un estudio de policía auxiliar, propone la presión de pares como factor de obediencia y menciona personas que se negaron. Comparar ambos comportamientos permite examinar responsabilidad individual, sanciones efectivas y contexto.",
+      "kind": "mecanismo",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:34:54–02:38:36",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar el estudio citado y los registros de órdenes, negativas y consecuencias, sin generalizar a otros contextos.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:34:54–02:38:36",
+          "segmentRange": [
+            4022,
+            4113
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0604",
+      "title": "Límites al extrapolar experimentos de roles a violencia histórica",
+      "statement": "La conversación establece analogías con experimentos sociales a propósito de crímenes históricos. Un paralelismo puede generar hipótesis sobre conformidad y exige revisar el diseño experimental y comparar instituciones y contextos antes de generalizar.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:38:08–02:40:36",
+        "exactQuote": false
+      },
+      "inquiry": "Revisar las críticas de diseño y la evidencia histórica directa de cada mecanismo propuesto.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:38:08–02:40:36",
+          "segmentRange": [
+            4101,
+            4165
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0605",
+      "title": "Topografía histórica como control de una escena dramatizada",
+      "statement": "El invitado contrasta la disposición que presenta una película con la que observó en un antiguo campo de concentración. La localización del lugar y las transformaciones desde la época del hecho son indispensables para comprobar una discrepancia espacial.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:41:44–02:43:38",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar planos y fotografías de época, cambios posteriores y guion de la película.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:41:44–02:43:38",
+          "segmentRange": [
+            4196,
+            4245
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0606",
+      "title": "Disciplina interna selectiva y responsabilidad por abusos",
+      "statement": "La entrevista describe un caso en el que, según el invitado, un régimen criminal investigó apropiaciones privadas. Una sanción administrativa revela qué conducta se persiguió y deja abierta la responsabilidad por otros abusos dentro de la misma institución.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:46:04–02:47:18",
+        "exactQuote": false
+      },
+      "inquiry": "Separar en el expediente el motivo de la investigación, los hechos conocidos por la jerarquía y lo que se sancionó.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:46:04–02:47:18",
+          "segmentRange": [
+            4309,
+            4341
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0607",
+      "title": "Responsabilidad documentada frente a resultado penal de posguerra",
+      "statement": "La conversación diferencia el conocimiento de abusos, la posibilidad de llevar a responsables a juicio y el cumplimiento efectivo de condenas. Un recuento de sentencias depende de jurisdicción, periodo y universo de casos.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:50:49–02:53:29",
+        "exactQuote": false
+      },
+      "inquiry": "Reconciliar archivos judiciales y penitenciarios por expediente, evitando generalizar una cifra mencionada de memoria.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:50:49–02:53:29",
+          "segmentRange": [
+            4428,
+            4495
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0608",
+      "title": "Consentimiento, supervisión y rendición de cuentas en la investigación",
+      "statement": "El pasaje sobre experimentación criminal en campos plantea la necesidad de examinar las condiciones éticas e institucionales en que se practica la investigación. La formación profesional y la pretensión de producir conocimiento son insuficientes para justificar una intervención sobre personas.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:53:27–02:56:48",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar consentimiento libre, protección de participantes, supervisión independiente y vías de denuncia al evaluar un programa.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:53:27–02:56:48",
+          "segmentRange": [
+            4495,
+            4580
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0609",
+      "title": "Decisiones bajo coacción y límites de la atribución colectiva",
+      "statement": "El invitado comenta decisiones de personas sometidas a coerción nazi. Las circunstancias individuales, el margen de actuación y la responsabilidad de quienes imponen la violencia deben registrarse por separado. Los casos seleccionados carecen de valor para atribuir conducta o culpa a un colectivo.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "02:58:52–03:05:54",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar testimonios de víctimas y archivos de la ocupación, diferenciando amenazas, alternativas y consecuencias por caso.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "02:58:52–03:05:54",
+          "segmentRange": [
+            4634,
+            4810
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0610",
+      "title": "Rectificación editorial de una historia sobre reliquias",
+      "statement": "El invitado retira una interpretación que había reproducido en un libro tras revisar su respaldo. Registrar qué evidencia se sobrevaloró permite documentar la rectificación y distinguir tradición popular de hechos comprobados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:08:59–03:11:01",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar las ediciones y sus fuentes y documentar el cambio para lectores que conocieron la primera versión.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:08:59–03:11:01",
+          "segmentRange": [
+            4890,
+            4946
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0611",
+      "title": "Pronósticos seleccionados a posteriori y prueba de capacidad predictiva",
+      "statement": "El relato pasa de estudios estadísticos sobre astrología a supuestos aciertos puntuales. Para valorar un pronóstico hacen falta criterios fijados antes del resultado, la serie de fallos y un comparador de azar.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:11:35–03:15:03",
+        "exactQuote": false
+      },
+      "inquiry": "Reunir pronósticos fechados antes de los hechos, fijar un criterio de acierto y comparar todos los resultados con una referencia aleatoria.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:11:35–03:15:03",
+          "segmentRange": [
+            4963,
+            5048
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0612",
+      "title": "Creencia personal y explotación institucional de un relato",
+      "statement": "La conversación distingue el papel de convicciones privadas del uso propagandístico de supuestas profecías. Circular un relato puede responder a cálculos institucionales aunque su promotor no comparta la creencia.",
+      "kind": "concepto",
+      "domain": "Lenguaje y poder",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:15:07–03:17:37",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar documentación interna, textos difundidos y testimonios independientes sobre los fines de cada uso.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:15:07–03:17:37",
+          "segmentRange": [
+            5051,
+            5112
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0613",
+      "title": "Controles contra señales involuntarias en una demostración",
+      "statement": "El invitado describe un supuesto acierto de radiestesia y ofrece una explicación basada en señales procedentes de quien dirigía la prueba. Antes de atribuir el resultado a un método, hay que excluir la transmisión inadvertida de información y repetir la prueba con controles.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:18:15–03:20:27",
+        "exactQuote": false
+      },
+      "inquiry": "Definir previamente qué cuenta como acierto, cegar a participantes y observadores y registrar repeticiones y comparadores.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:18:15–03:20:27",
+          "segmentRange": [
+            5130,
+            5185
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0614",
+      "title": "Inventario de suministros y conducta individual inferida",
+      "statement": "Al discutir anécdotas de conferencias diplomáticas, los interlocutores pasan de expediciones de suministros a conjeturas sobre consumo. Las cantidades despachadas, las cantidades disponibles y el consumo de personas concretas son magnitudes diferentes.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:22:44–03:26:20",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar inventarios, devoluciones, tamaño de las delegaciones y testimonios contemporáneos.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:22:44–03:26:20",
+          "segmentRange": [
+            5245,
+            5329
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0615",
+      "title": "Coordinación de coaliciones y perfil del mando",
+      "statement": "El invitado atribuye parte del papel de Eisenhower a su capacidad de coordinar actores con prioridades distintas. El desempeño del liderazgo se puede examinar por su contribución a decisiones comunes y a la gestión de desacuerdos.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:30:12–03:31:16",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir desacuerdos y acuerdos institucionales sin depender de un único retrato biográfico.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:30:12–03:31:16",
+          "segmentRange": [
+            5421,
+            5448
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0616",
+      "title": "Memorias publicadas tarde y corroboración de relatos biográficos",
+      "statement": "El invitado identifica unas memorias como fuente de una historia privada y señala su incertidumbre. La fecha de escritura, el acceso del autor y la existencia de testimonios independientes afectan a la fuerza del relato.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:33:28–03:35:06",
+        "exactQuote": false
+      },
+      "inquiry": "Comprobar edición, fechas, declaraciones de otros testigos y documentos que permitan separar acceso directo y recuerdos tardíos.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:33:28–03:35:06",
+          "segmentRange": [
+            5503,
+            5544
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0617",
+      "title": "Proceso de rodaje y valor documental de una imagen",
+      "statement": "La entrevista cita elementos de producción de una película bélica para mostrar que grabar una acción real durante un rodaje no la convierte en testimonio directo del hecho representado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:39:29–03:42:00",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar créditos, materiales de rodaje y contexto de la película antes de usar una secuencia como fuente histórica.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:39:29–03:42:00",
+          "segmentRange": [
+            5654,
+            5716
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0618",
+      "title": "Testimonios heterogéneos y límites a un retrato biográfico único",
+      "statement": "El invitado privilegia los testimonios de personas cercanas y reconoce que describen conductas distintas. El acceso personal aporta observaciones situadas y requiere considerar el contexto, los sesgos y posibles selecciones interesadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "03:42:33–03:44:36",
+        "exactQuote": false
+      },
+      "inquiry": "Clasificar testimonios por periodo, relación e interés y comparar sus patrones con documentación independiente.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "03:42:33–03:44:36",
+          "segmentRange": [
+            5731,
+            5783
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0619",
+      "title": "Testimonio atribuido a través de un intermediario",
+      "statement": "El invitado usa documentos y testimonios de intermediarios para apoyar episodios de vida privada. Distinguir quién observó, quién contó y quién registra un relato ayuda a evaluar qué partes son comprobables.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:00:11–04:02:10",
+        "exactQuote": false
+      },
+      "inquiry": "Rastrear el documento original, verificar la cadena de transmisión y abstenerse de completar conjeturas sobre motivos o intimidad.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:00:11–04:02:10",
+          "segmentRange": [
+            6184,
+            6230
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0620",
+      "title": "Adhesión transnacional a una ideología y lealtades en conflicto",
+      "statement": "El episodio describe un caso de adhesión a un movimiento extranjero y el choque entre esa identificación y la posición del Estado de origen. El caso permite preguntar cómo se forman redes transnacionales sin deducir representatividad social.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:09:04–04:11:43",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar correspondencia y archivos de la época y separar un caso individual del alcance del movimiento.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:09:04–04:11:43",
+          "segmentRange": [
+            6400,
+            6465
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0621",
+      "title": "Nueva lectura de un archivo y revisión de una biografía",
+      "statement": "El invitado presenta la interpretación reciente de unas notas médicas como fuente de preguntas biográficas. Una lectura novedosa se evalúa con la calidad de la transcripción, identificación de términos y corroboración por otras fuentes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:14:03–04:15:46",
+        "exactQuote": false
+      },
+      "inquiry": "Comparar transcripciones de las notas, procedencia de las entradas y límites de lo que permite inferir el registro.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:14:03–04:15:46",
+          "segmentRange": [
+            6527,
+            6572
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0622",
+      "title": "Diagnóstico retrospectivo y explicaciones clínicas alternativas",
+      "statement": "La conversación ofrece interpretaciones incompatibles de síntomas descritos en el pasado. Imágenes, recuerdos y notas incompletas aportan observaciones que deben distinguirse de un diagnóstico y de la atribución de decisiones políticas a una condición de salud.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:20:04–04:22:24",
+        "exactQuote": false
+      },
+      "inquiry": "Registrar la fecha y procedencia de las observaciones, explicitar qué información clínica falta y mantener separadas las hipótesis causales.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:20:04–04:22:24",
+          "segmentRange": [
+            6685,
+            6744
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0623",
+      "title": "Centralización de autoridad y fragmentación administrativa",
+      "statement": "El invitado contrapone la imagen de mando rígido con su descripción de un régimen con competencias dispersas y decisiones aplazadas. La concentración de autoridad formal puede coexistir con una administración fragmentada.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:22:38–04:23:45",
+        "exactQuote": false
+      },
+      "inquiry": "Reconstruir qué órganos podían decidir, cuándo se resolvían conflictos y qué asuntos dependían de intervención directa.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:22:38–04:23:45",
+          "segmentRange": [
+            6751,
+            6783
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0624",
+      "title": "Sesgo de selección en grabaciones de una figura pública",
+      "statement": "El episodio compara discursos conservados con una grabación de conversación. Los usos y contextos de grabación influyen en la imagen que un corpus sonoro permite reconstruir.",
+      "kind": "metodo",
+      "domain": "Lenguaje y poder",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:23:36–04:25:51",
+        "exactQuote": false
+      },
+      "inquiry": "Inventariar géneros, fechas y circunstancias de conservación y evaluar cuán representativo es cada tipo de registro.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:23:36–04:25:51",
+          "segmentRange": [
+            6780,
+            6833
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0625",
+      "title": "Castigo impuesto desde el poder y garantías judiciales",
+      "statement": "En el relato de un caso penal, el invitado describe intervención del gobernante en la respuesta de los tribunales. La severidad de la sanción y la independencia judicial son dimensiones distintas de un sistema de justicia.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:29:04–04:30:54",
+        "exactQuote": false
+      },
+      "inquiry": "Verificar el expediente y establecer quién ordenó cada intervención y qué recursos y garantías estaban disponibles.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:29:04–04:30:54",
+          "segmentRange": [
+            6910,
+            6955
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0626",
+      "title": "Memoria preventiva y detección de escaladas represivas",
+      "statement": "El invitado interpreta la memoria del nazismo como advertencia ante la acumulación de medidas represivas. El uso preventivo de esa memoria requiere indicadores observables y comparación histórica que respete diferencias entre casos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:33:06–04:34:47",
+        "exactQuote": false
+      },
+      "inquiry": "Identificar cambios concretos en derechos y contrapesos y comparar contextos en los que las instituciones frenaron o permitieron la escalada.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:33:06–04:34:47",
+          "segmentRange": [
+            7012,
+            7052
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0627",
+      "title": "Genealogía tecnológica, composición y usos comerciales",
+      "statement": "El cierre encadena historias de productos actuales con supuestos antecedentes industriales de la guerra. El origen de un proceso, la composición de una formulación moderna y la historia de una marca son cuestiones verificables con fuentes diferentes.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:35:33–04:41:29",
+        "exactQuote": false
+      },
+      "inquiry": "Contrastar patentes, cronologías empresariales, etiquetado y normas de época antes de sostener continuidad material o comercial.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:35:33–04:41:29",
+          "segmentRange": [
+            7070,
+            7226
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
+    },
+    {
+      "id": "idea-0628",
+      "title": "Reconversión industrial y demanda de posguerra",
+      "statement": "El invitado presenta excedentes y capacidades productivas de guerra como posibles antecedentes de usos civiles. Esta hipótesis se puede examinar sin dar por probadas las genealogías comerciales que se citan como ejemplo.",
+      "kind": "mecanismo",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F13",
+        "title": "The Wild Project #293 — Entrevista a Jesús Hernández",
+        "author": "Jesús Hernández y Jordi Wild",
+        "location": "04:38:41–04:42:46",
+        "exactQuote": false
+      },
+      "inquiry": "Buscar contratos de liquidación, fechas de lanzamiento previas y posteriores y series de producción y demanda civil.",
+      "evidence": [
+        {
+          "sourceId": "F13",
+          "anchor": "04:38:41–04:42:46",
+          "segmentRange": [
+            7150,
+            7260
+          ],
+          "speaker": "Jesús Hernández y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje de la entrevista en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "editorial": "Lectura del texto de F13. La referencia localiza el argumento y su contraste documental se indica en la ficha."
     }
   ],
   "edges": [
@@ -48188,6 +49673,411 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El potencial productivo no se traduce automáticamente en resultados si existen cuellos de botella.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1402",
+      "from": "idea-0584",
+      "to": "idea-0109",
+      "kind": "matiza",
+      "note": "La memoria colectiva puede jerarquizar episodios de manera distinta al análisis de sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1403",
+      "from": "idea-0585",
+      "to": "idea-0526",
+      "kind": "relaciona",
+      "note": "La combinación de condiciones observables limita las explicaciones por un único factor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1404",
+      "from": "idea-0586",
+      "to": "idea-0558",
+      "kind": "matiza",
+      "note": "La distinción entre simulación y experiencia también se aplica al cine histórico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1405",
+      "from": "idea-0587",
+      "to": "idea-0582",
+      "kind": "relaciona",
+      "note": "Las especificaciones de un componente y el rendimiento en el sistema completo dependen de condiciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1406",
+      "from": "idea-0588",
+      "to": "idea-0526",
+      "kind": "matiza",
+      "note": "La selección de un punto de inflexión requiere examinar lo que ocurrió después.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1407",
+      "from": "idea-0589",
+      "to": "idea-0580",
+      "kind": "ejemplifica",
+      "note": "Una incompatibilidad entre procedimientos ofrece una explicación organizativa que se puede comprobar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1408",
+      "from": "idea-0590",
+      "to": "idea-0583",
+      "kind": "precisa",
+      "note": "La heterogeneidad de experiencias afecta tanto al promedio como a la forma de registrar los casos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1409",
+      "from": "idea-0591",
+      "to": "idea-0526",
+      "kind": "matiza",
+      "note": "Una explicación biográfica compite con factores institucionales y materiales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1410",
+      "from": "idea-0592",
+      "to": "idea-0565",
+      "kind": "relaciona",
+      "note": "La capacidad de un grupo para supervisar o actuar depende de su autonomía frente al dirigente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1411",
+      "from": "idea-0593",
+      "to": "idea-0053",
+      "kind": "relaciona",
+      "note": "Los incentivos de los narradores y la independencia de sus testimonios inciden en el valor probatorio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1412",
+      "from": "idea-0594",
+      "to": "idea-0001",
+      "kind": "requiere_prueba",
+      "note": "La atribución de una práctica discursiva exige localizar su formulación y su uso efectivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1413",
+      "from": "idea-0595",
+      "to": "idea-0007",
+      "kind": "requiere_prueba",
+      "note": "Los indicios arquitectónicos se interpretan con documentación primaria sobre decisiones y usos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1414",
+      "from": "idea-0596",
+      "to": "idea-0577",
+      "kind": "relaciona",
+      "note": "Los cambios de organización pueden consolidar estructuras paralelas y aumentar sus costes de coordinación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1415",
+      "from": "idea-0597",
+      "to": "idea-0567",
+      "kind": "matiza",
+      "note": "La pertenencia y la circulación de doctrina requieren indicadores propios de adhesión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1416",
+      "from": "idea-0598",
+      "to": "idea-0582",
+      "kind": "matiza",
+      "note": "Los juicios sobre una persona pueden perder de vista la contribución de los recursos y la coordinación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1417",
+      "from": "idea-0599",
+      "to": "idea-0272",
+      "kind": "precisa",
+      "note": "Una reconstrucción documental puede atribuir distintos grados de certeza a partes de un mismo episodio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1418",
+      "from": "idea-0600",
+      "to": "idea-0526",
+      "kind": "precisa",
+      "note": "Una inflexión contrafactual requiere considerar los factores que seguirían actuando.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1419",
+      "from": "idea-0601",
+      "to": "idea-0565",
+      "kind": "matiza",
+      "note": "La ruptura con un líder no permite deducir por sí sola el programa del grupo opositor.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1420",
+      "from": "idea-0602",
+      "to": "idea-0568",
+      "kind": "precisa",
+      "note": "La escalada de persecución requiere seguir decisiones y responsabilidades a lo largo de varias instituciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1421",
+      "from": "idea-0603",
+      "to": "idea-0568",
+      "kind": "relaciona",
+      "note": "Los cambios institucionales y las decisiones individuales son escalas complementarias para explicar el daño.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1422",
+      "from": "idea-0604",
+      "to": "idea-0558",
+      "kind": "matiza",
+      "note": "La similitud de un modelo o una recreación con un elemento del caso no establece equivalencia de conjunto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1423",
+      "from": "idea-0605",
+      "to": "idea-0586",
+      "kind": "ejemplifica",
+      "note": "La topografía proporciona una comprobación separada del realismo emocional o moral de una escena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1424",
+      "from": "idea-0606",
+      "to": "idea-0361",
+      "kind": "relaciona",
+      "note": "Para interpretar una actuación disciplinaria importa el alcance efectivo de la revisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1425",
+      "from": "idea-0607",
+      "to": "idea-0563",
+      "kind": "relaciona",
+      "note": "Los procedimientos judiciales tienen resultados observables distintos de los hechos que motivaron su apertura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1426",
+      "from": "idea-0608",
+      "to": "idea-0007",
+      "kind": "relaciona",
+      "note": "La evaluación de una investigación incluye sus documentos y las condiciones en las que produjo evidencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1427",
+      "from": "idea-0609",
+      "to": "idea-0574",
+      "kind": "relaciona",
+      "note": "Las opciones formales pueden ocultar restricciones decisivas para quienes se encuentran bajo persecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1428",
+      "from": "idea-0610",
+      "to": "idea-0458",
+      "kind": "ejemplifica",
+      "note": "La rectificación puede dejar constancia pública de qué cambió y por qué.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1429",
+      "from": "idea-0611",
+      "to": "idea-0254",
+      "kind": "precisa",
+      "note": "Una predicción que solo se interpreta después del resultado admite demasiadas lecturas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1430",
+      "from": "idea-0612",
+      "to": "idea-0567",
+      "kind": "matiza",
+      "note": "El alcance de una publicación no informa directamente sobre la adhesión del emisor o del público.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1431",
+      "from": "idea-0613",
+      "to": "idea-0611",
+      "kind": "precisa",
+      "note": "El cegamiento controla un mecanismo alternativo de acierto distinto de la selección retrospectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1432",
+      "from": "idea-0614",
+      "to": "idea-0582",
+      "kind": "relaciona",
+      "note": "Los registros de entrega y el uso final miden etapas distintas de un proceso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1433",
+      "from": "idea-0615",
+      "to": "idea-0589",
+      "kind": "relaciona",
+      "note": "La interoperabilidad de una coalición depende tanto de acuerdos de mando como de procedimientos compartidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1434",
+      "from": "idea-0616",
+      "to": "idea-0128",
+      "kind": "precisa",
+      "note": "La cercanía de una persona a los hechos no elimina la necesidad de distinguir lo presenciado de lo reconstruido.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1435",
+      "from": "idea-0617",
+      "to": "idea-0586",
+      "kind": "precisa",
+      "note": "El origen de la imagen fija qué afirmaciones puede respaldar sobre un episodio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1436",
+      "from": "idea-0618",
+      "to": "idea-0566",
+      "kind": "matiza",
+      "note": "El problema de la autojustificación se extiende a las memorias de quienes rodean al personaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1437",
+      "from": "idea-0619",
+      "to": "idea-0128",
+      "kind": "ejemplifica",
+      "note": "La cadena de transmisión de un episodio biográfico define su grado de cercanía a los hechos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1438",
+      "from": "idea-0620",
+      "to": "idea-0567",
+      "kind": "relaciona",
+      "note": "La circulación internacional de una ideología y el compromiso efectivo de sus simpatizantes son observaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1439",
+      "from": "idea-0621",
+      "to": "idea-0007",
+      "kind": "relaciona",
+      "note": "Un documento primario requiere verificar qué contiene y si admite la interpretación propuesta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1440",
+      "from": "idea-0622",
+      "to": "idea-0591",
+      "kind": "precisa",
+      "note": "Comprobar el estado clínico y demostrar que causó una decisión son operaciones probatorias distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1441",
+      "from": "idea-0623",
+      "to": "idea-0596",
+      "kind": "precisa",
+      "note": "Las competencias rivales son un mecanismo concreto de fragmentación en un sistema de autoridad concentrada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1442",
+      "from": "idea-0624",
+      "to": "idea-0618",
+      "kind": "relaciona",
+      "note": "En fuentes sonoras y memorias biográficas el contexto de producción limita las generalizaciones sobre una persona.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1443",
+      "from": "idea-0625",
+      "to": "idea-0361",
+      "kind": "matiza",
+      "note": "La revisión judicial formal debe distinguirse de la alteración de una resolución por presión externa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1444",
+      "from": "idea-0626",
+      "to": "idea-0055",
+      "kind": "precisa",
+      "note": "El aprendizaje preventivo adquiere contenido al examinar secuencias de cambios y respuestas institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1445",
+      "from": "idea-0627",
+      "to": "idea-0571",
+      "kind": "matiza",
+      "note": "Una transferencia tecnológica requiere demostrar qué cambió y qué permaneció a lo largo de su cadena industrial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1446",
+      "from": "idea-0628",
+      "to": "idea-0627",
+      "kind": "relaciona",
+      "note": "La hipótesis macroeconómica de reconversión puede examinarse incluso si algunas historias de productos resultan inexactas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -49038,10 +50928,74 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-09",
           "method": "Lectura directa consecutiva del TXT canónico de Drive. Hash SHA-256 íntegro y hashes de cada lote calculados sobre texto UTF-8 y líneas de segmentos unidas con LF sin LF final, respectivamente. Extracción conceptual, deduplicación y referencias localizadas; sin contraste factual ni audiovisual. Se omiten detalles gráficos u operativos de violencia, estereotipos, propaganda extremista reproducible y acusaciones como hechos.",
           "findings": "Expansión y exclusión, límites de evaluación de resiliencia, costes percibidos de intervención, errores frente a conspiración, restricciones de suministro, potencial industrial y absorción logística, heterogeneidad de experiencias. Sin cifras ni procedimientos operativos de violencia; el argumento final continúa en el siguiente lote."
+        },
+        {
+          "start": 2400,
+          "end": 3000,
+          "sha256": "c66b9f5589a497fb79f8ded87cf538cafbd5f7d160e8e883f8e40762e07f274d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Memoria comparada de los frentes, condiciones de validez de un ensayo, coordinación entre aliados, comparabilidad de registros y dependencia de un centro de mando."
+        },
+        {
+          "start": 3000,
+          "end": 3600,
+          "sha256": "df5bdeef6e09e4b4f1fbfd67c88753bf0789f1aebcebaf997efdd13fc65cf3ee",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Procedencia de fórmulas propagandísticas, interpretación de indicios materiales, instituciones rivales y diferencias entre reputación, recursos y responsabilidad."
+        },
+        {
+          "start": 3600,
+          "end": 4200,
+          "sha256": "1a7cb652c5751c9c0e6d7ce920cfb5101a6ab950fe25a344174fbf4ad3d27e93",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Lagunas documentales, contingencia histórica, motivos de oposición, responsabilidad por el Holocausto, presión de pares y límites de analogías experimentales."
+        },
+        {
+          "start": 4200,
+          "end": 4800,
+          "sha256": "2113d70ffcbda307a71a652665118504207f213986ea3292929a0e7fd9bbd8b4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Topografía y dramatización, responsabilidad disciplinaria y penal, ética de investigación y limitaciones para juzgar decisiones bajo coerción."
+        },
+        {
+          "start": 4800,
+          "end": 5400,
+          "sha256": "60b13d2fc690b68cfcba2e033f3c530b6fdc5c562de5f0ed8da1852552c4c827",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Rectificación de un relato sobre reliquias, selección retrospectiva de pronósticos, uso institucional de creencias, ceguera experimental y diferencia entre inventarios y consumo."
+        },
+        {
+          "start": 5400,
+          "end": 6000,
+          "sha256": "85702ce0217d139eff42d66f9bcf5c633460a43d14d81e922af54494f154e41d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Coordinación de coaliciones, memorias tardías, procedencia de escenas cinematográficas y variación entre testimonios biográficos."
+        },
+        {
+          "start": 6000,
+          "end": 6600,
+          "sha256": "bc894b62159de07ed9c463f9367e63def3a04c0f59bec93adb78d3ec7f5e3c59",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Testimonios indirectos, adhesión ideológica internacional y lectura posterior de archivos médicos."
+        },
+        {
+          "start": 6600,
+          "end": 7278,
+          "sha256": "4bfd1693f324022374a554cdb97eda1946e7c0758fd031c9bf0ed85c591c5711",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico contrastado por identidad SHA-256 con Drive. Paráfrasis conceptual con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Límites del diagnóstico retrospectivo, fragmentación administrativa, sesgo de grabaciones, independencia judicial, memoria preventiva y genealogías industriales."
         }
       ],
-      "editorialTextComplete": false,
-      "reviewNote": "Cobertura textual parcial: 2400/7278 segmentos hasta 01:31:11 (aproximadamente 32,98%). Reanudar desde el índice 2400, comprobando la identidad SHA-256 de la fuente y lotes anteriores. Las interpretaciones de Jesús Hernández y Jordi Wild permanecen atribuidas; no se validan cifras, juicios históricos, contrafactuales ni cronologías jurídicas sin documentos independientes. Quedan 4878 segmentos por leer, contraste factual y cotejo audiovisual. No se ha modificado la telaraña de entidades."
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 7278 de 7278 segmentos hasta 04:43:18. Las formulaciones se atribuyen al episodio y las referencias documentan su aparición. Quedan pendientes el cotejo audiovisual y los contrastes documentales indicados en las fichas."
     }
   }
 };
