@@ -105117,6 +105117,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se presentan versiones divergentes de una alegación y se vinculan a actuaciones de actores distintos."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [115270, 117500)",
+          "characterRange": [
+            115270,
+            117500
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se formula una hipótesis sobre autoría y motivación diplomática que excede la constatación de una intrusión."
         }
       ],
       "documentaryReferences": [
@@ -105550,6 +105563,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se habla del umbral de edad de los electores y de la composición del colegio antes del cónclave."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [95600, 97800)",
+          "characterRange": [
+            95600,
+            97800
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se describe la elección papal y el papel transitorio del camarlengo."
         }
       ],
       "documentaryReferences": [
@@ -106109,6 +106135,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [102900, 105200)",
+          "characterRange": [
+            102900,
+            105200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se atribuye al acuerdo un cambio de autoridad que requiere cotejo con las comunicaciones públicas."
         }
       ],
       "documentaryReferences": [
@@ -106681,6 +106720,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [24800, 32200)",
+          "characterRange": [
+            24800,
+            32200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El relato vincula decisiones y estado clínico en junio de 1944. Es necesario alinear las cronologías sin inferir por sí sola causalidad."
         }
       ],
       "documentaryReferences": [
@@ -106755,6 +106807,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [250, 6100)",
+          "characterRange": [
+            250,
+            6100
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La presentación atribuye capacidad explicativa a un perfil remoto. Sus fuentes y fecha condicionan cómo puede ponerse a prueba."
         }
       ],
       "documentaryReferences": [
@@ -106993,6 +107058,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [32000, 39000)",
+          "characterRange": [
+            32000,
+            39000
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se extrapola la presencia de estimulantes a una población amplia sin definir denominador ni método de medición."
         }
       ],
       "documentaryReferences": [
@@ -107169,6 +107247,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [16700, 22300)",
+          "characterRange": [
+            16700,
+            22300
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se compara retrospectivamente la política de anexiones con una crisis posterior. La analogía exige identificar sus límites."
         }
       ]
     },
@@ -107201,6 +107292,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [56500, 59000)",
+          "characterRange": [
+            56500,
+            59000
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista recuerda la reivindicación de autonomía artística de Riefenstahl y la revisa a la luz de la función de su obra."
         }
       ],
       "documentaryReferences": [
@@ -107341,6 +107445,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [6200, 14200)",
+          "characterRange": [
+            6200,
+            14200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo vuelve sobre el acceso al poder y alterna explicaciones electorales y políticas."
         }
       ],
       "documentaryReferences": [
@@ -107453,6 +107570,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [44200, 55600)",
+          "characterRange": [
+            44200,
+            55600
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se relatan hipótesis íntimas de valor documental desigual, que requieren corroboración específica."
         }
       ]
     },
@@ -107599,6 +107729,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [38200, 45700)",
+          "characterRange": [
+            38200,
+            45700
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión vuelve a la autonomía de Morell y a la influencia que el autor atribuye al acceso cotidiano."
         }
       ],
       "documentaryReferences": [
@@ -107679,6 +107822,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [87500, 89900)",
+          "characterRange": [
+            87500,
+            89900
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se mezclan resultados atribuidos a restos diferentes. El estudio odontológico de 2018 atañe a las piezas que examinó."
         }
       ],
       "documentaryReferences": [
@@ -107717,6 +107873,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [77000, 80200)",
+          "characterRange": [
+            77000,
+            80200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los desacuerdos atribuidos a testigos señalan la necesidad de reconstruir presencia, fecha y procedencia."
         }
       ],
       "documentaryReferences": [
@@ -107755,6 +107924,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [83600, 87500)",
+          "characterRange": [
+            83600,
+            87500
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los informes sobre posibles huídas se presentan junto con versiones de viaje sin corroboración contemporánea suficiente."
         }
       ],
       "documentaryReferences": [
@@ -107809,6 +107991,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [59000, 61600)",
+          "characterRange": [
+            59000,
+            61600
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El relato asigna un papel causal al respaldo empresarial. Hay que distinguir aportaciones, colaboración posterior y control de decisiones."
         }
       ],
       "documentaryReferences": [
@@ -108299,6 +108494,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se vuelve a contrastar la obtención de información técnica y humana, con alegaciones sobre cambios organizativos."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [131200, 132320)",
+          "characterRange": [
+            131200,
+            132320
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se valora el peso relativo de la información humana y técnica en afirmaciones sobre la guerra."
         }
       ]
     },
@@ -109151,6 +109359,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La conversación vuelve a distinguir rutas de petróleo, encarecimiento de transporte y efecto sobre costes de combustible."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [133350, 134210)",
+          "characterRange": [
+            133350,
+            134210
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Las cifras de petróleo se usan para inferir la presión sobre la política china."
         }
       ],
       "documentaryReferences": [
@@ -109240,6 +109461,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista interpreta el cambio de posición española como reconocimiento de soberanía. La formulación en la declaración conjunta de 2022 requiere cotejo directo."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [113900, 115250)",
+          "characterRange": [
+            113900,
+            115250
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se relaciona la posición española sobre el Sáhara con relaciones energéticas y migratorias."
         }
       ],
       "documentaryReferences": [
@@ -109580,6 +109814,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [136130, 137300)",
+          "characterRange": [
+            136130,
+            137300
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación confunde brevemente la jefatura suprema con la presidencia y distingue luego a sus titulares."
         }
       ],
       "documentaryReferences": [
@@ -110172,6 +110419,940 @@ window.IDEALAB_IDEAS_GRAPH = {
             120800
           ],
           "speaker": "Eric Frattini y Luis, presentador de ConPdePodcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2509",
+      "title": "Ascenso autoritario y responsabilidad de instituciones intermedias",
+      "statement": "La entrevista discute cómo una sociedad llegó a sostener a Hitler. La pregunta requiere distinguir votantes, élites que facilitaron el nombramiento y organismos que ejecutaron las medidas posteriores.",
+      "kind": "objecion",
+      "domain": "Historia política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [6220, 10120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros permiten estimar el efecto separado de esos actores?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [6220, 10120)",
+          "characterRange": [
+            6220,
+            10120
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2510",
+      "title": "Franquicia ateniense y categorías en una analogía democrática",
+      "statement": "La comparación con Atenas usa la participación política como punto de contraste. Las reglas de ciudadanía, las exclusiones y la población de referencia determinan el alcance de la comparación.",
+      "kind": "metodo",
+      "domain": "Historia política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [13120, 16670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿A quién incluye el denominador de cada caso?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [13120, 16670)",
+          "characterRange": [
+            13120,
+            16670
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2511",
+      "title": "Reparaciones, refinanciación y último vencimiento de deuda",
+      "statement": "La conversación remite a pagos alemanes concluidos en 2010. La afirmación exige identificar el instrumento, si eran intereses aplazados y qué vínculo conservaba con las obligaciones del periodo de entreguerras.",
+      "kind": "metodo",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [16420, 21700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vencimiento y concepto figura en el registro financiero pertinente?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [16420, 21700)",
+          "characterRange": [
+            16420,
+            21700
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2512",
+      "title": "Cronología de un tratamiento y decisión militar del 6 de junio",
+      "statement": "El relato asocia el descanso y la medicación de Hitler con una decisión durante el desembarco. Para atribuirle un efecto se necesitan horas registradas, cadena de órdenes y alternativas disponibles.",
+      "kind": "objecion",
+      "domain": "Historia de la medicina",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [24940, 30200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué secuencia resulta al cotejar partes médicos y comunicaciones del mando?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [24940, 30200)",
+          "characterRange": [
+            24940,
+            30200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2513",
+      "title": "Traducción asistida de nombres comerciales antiguos",
+      "statement": "Al reconstruir tratamientos a partir de notas, la equivalencia propuesta por una herramienta de traducción requiere una ficha histórica de composición, fabricante y fecha. Dos nombres similares pueden designar preparados distintos.",
+      "kind": "metodo",
+      "domain": "Historia de la medicina",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [31040, 36520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿La identificación se puede reproducir desde un catálogo farmacéutico contemporáneo?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [31040, 36520)",
+          "characterRange": [
+            31040,
+            36520
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2514",
+      "title": "Presencia final de Morell y relatos biográficos discordantes",
+      "statement": "En F74 aparece una versión en que Morell se separa de Hitler antes de la muerte. En F71 se sugirió una presencia más tardía. Conviene señalar por separado la fecha del último tratamiento, de la salida y del interrogatorio.",
+      "kind": "objecion",
+      "domain": "Historia de la medicina",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [38500, 44400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuál es la última presencia respaldada por un documento fechado?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [38500, 44400)",
+          "characterRange": [
+            38500,
+            44400
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2515",
+      "title": "Separación entre círculos privados y protocolo público",
+      "statement": "Frattini interpreta la ausencia de Eva Braun en registros de recepciones como parte de una representación pública. La selección de quién aparecía y qué material se conservó condiciona la evidencia.",
+      "kind": "mecanismo",
+      "domain": "Representación política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [49600, 52300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Existen agendas y materiales fechados de una misma visita que permitan comprobar la selección?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [49600, 52300)",
+          "characterRange": [
+            49600,
+            52300
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2516",
+      "title": "Publicación de alegaciones biográficas sensibles",
+      "statement": "La entrevista formula alegaciones personales con distintos grados de atribución. Una reconstrucción histórica requiere identificar testimonio directo, dependencia entre relatos y límites de inferir conductas a partir de un expediente clínico.",
+      "kind": "metodo",
+      "domain": "Historia de la medicina",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [52950, 55630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirmaciones admiten confirmación independiente y cuáles solo constan como dichos de terceros?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [52950, 55630)",
+          "characterRange": [
+            52950,
+            55630
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2517",
+      "title": "Públicos diferenciados y producción de una imagen oficial",
+      "statement": "La conversación menciona discursos adaptados a distintos públicos y películas que consolidaban la imagen del régimen. El museo del Holocausto documenta los encargos y el contenido propagandístico de las películas de Riefenstahl.",
+      "kind": "mecanismo",
+      "domain": "Historia de los medios",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [56070, 59430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias se observan entre la pieza acabada y el acto registrado?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [56070, 59430)",
+          "characterRange": [
+            56070,
+            59430
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "United States Holocaust Memorial Museum · Leni Riefenstahl y sus películas",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/leni-riefenstahl"
+        }
+      ]
+    },
+    {
+      "id": "idea-2518",
+      "title": "Explicación militar retrospectiva de una derrota",
+      "statement": "El invitado destaca la invasión de la Unión Soviética y el desgaste en ese frente. Esa explicación requiere comparar decisiones estratégicas, recursos y pérdidas en periodos delimitados.",
+      "kind": "objecion",
+      "domain": "Historia contemporánea",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [61460, 65500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros permiten medir el peso del frente oriental dentro del esfuerzo total?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [61460, 65500)",
+          "characterRange": [
+            61460,
+            65500
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2519",
+      "title": "Conmemoración de la resistencia y trayectorias heterogéneas",
+      "statement": "El pasaje sobre la placa del Bendlerblock registra un desacuerdo entre el homenaje público y la evaluación del invitado sobre motivaciones y oportunidad. Las trayectorias de los participantes requieren examen individual.",
+      "kind": "objecion",
+      "domain": "Memoria histórica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [67500, 71000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pruebas respaldan las motivaciones atribuidas a cada participante y cómo las presenta el memorial?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [67500, 71000)",
+          "characterRange": [
+            67500,
+            71000
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2520",
+      "title": "Inventario de testigos y cadena de transmisión del relato del búnker",
+      "statement": "La conversación contrapone entrevistas atribuidas a una reconstrucción británica con memorias posteriores. La localización del testigo, su momento de declaración y el acceso del historiador determinan qué parte podría corroborarse.",
+      "kind": "metodo",
+      "domain": "Historiografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [75850, 80030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué archivo se conserva el registro más próximo a cada entrevista invocada?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [75850, 80030)",
+          "characterRange": [
+            75850,
+            80030
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2521",
+      "title": "Hallazgo, enterramientos sucesivos y custodia de restos",
+      "statement": "Frattini menciona actas y órdenes soviéticas atribuidas a distintos años. Para reconstruir la cadena se necesita vincular cada registro con el lugar y la pieza correspondiente.",
+      "kind": "metodo",
+      "domain": "Historiografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [80430, 83460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Las actas permiten seguir la misma muestra entre hallazgo y examen posterior?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [80430, 83460)",
+          "characterRange": [
+            80430,
+            83460
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2522",
+      "title": "Itinerario naval comprobable e identidad de pasajeros alegados",
+      "statement": "La conversación une relatos de vuelos, referencias de navegación y avisos recibidos por el FBI. Un itinerario registrado puede sostener una etapa del viaje de un buque. La identidad de supuestos pasajeros exige evidencia propia.",
+      "kind": "objecion",
+      "domain": "Historiografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [84400, 87550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Existe una fuente contemporánea que una de forma verificable a una persona concreta con el viaje?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [84400, 87550)",
+          "characterRange": [
+            84400,
+            87550
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "FBI · colección desclasificada sobre Adolf Hitler",
+          "url": "https://vault.fbi.gov/adolf-hitler"
+        }
+      ]
+    },
+    {
+      "id": "idea-2523",
+      "title": "Fragmento craneal y piezas dentales como objetos forenses distintos",
+      "statement": "El episodio agrupa informes de análisis de materiales diferentes. El examen publicado en 2018 identifica piezas dentales mediante comparación. Una atribución disputada de otro fragmento requiere su propio expediente y no invalida por sí sola ese cotejo.",
+      "kind": "objecion",
+      "domain": "Historia de la medicina",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [87560, 89980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestra exacta y qué cadena de custodia documenta cada publicación?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [87560, 89980)",
+          "characterRange": [
+            87560,
+            89980
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Charlier y colaboradores · examen biomédico de los restos, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29779904/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2524",
+      "title": "Pluralidad de versiones y peso relativo de las pruebas",
+      "statement": "El invitado defiende presentar versiones enfrentadas y menciona una colección posterior de entrevistas. Su valor comparativo depende de corroboración, independencia y proximidad, aun si todas aparecen en el mismo libro.",
+      "kind": "metodo",
+      "domain": "Historiografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [90530, 94800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambiaría al ordenar las versiones por fuerza probatoria en vez de enumerarlas?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [90530, 94800)",
+          "characterRange": [
+            90530,
+            94800
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Charlier y colaboradores · examen biomédico de los restos, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29779904/"
+        },
+        {
+          "label": "FBI · colección desclasificada sobre Adolf Hitler",
+          "url": "https://vault.fbi.gov/adolf-hitler"
+        }
+      ]
+    },
+    {
+      "id": "idea-2525",
+      "title": "Cobertura de un cónclave y alcance público de una institución",
+      "statement": "Frattini usa la atención mediática y el número de católicos como indicios de influencia. La audiencia potencial, el seguimiento efectivo y la capacidad diplomática son dimensiones distintas. Las normas de elección papal son públicas.",
+      "kind": "concepto",
+      "domain": "Diplomacia",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [96600, 99700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicadores aproximan el efecto de un mensaje sobre decisiones públicas?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [96600, 99700)",
+          "characterRange": [
+            96600,
+            99700
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2526",
+      "title": "Procedimiento episcopal alegado y texto público del acuerdo con China",
+      "statement": "La entrevista describe un supuesto cambio en quién propone y ratifica. La nota de octubre de 2024 confirma cuatro años adicionales de vigencia y deja por precisar las reglas internas invocadas por el invitado.",
+      "kind": "objecion",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [102930, 105320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué nombramientos y actos publicados permiten contrastar el procedimiento en una serie de casos?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [102930, 105320)",
+          "characterRange": [
+            102930,
+            105320
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · prórroga del acuerdo provisional con China, octubre de 2024",
+          "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2024/10/22/0813/01615.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2527",
+      "title": "Acceso a reuniones y medición de influencia exterior",
+      "statement": "Los participantes interpretan una ausencia en una reunión como pérdida de influencia de España. La asistencia, atribuciones del foro, acuerdos con efectos y presencia en otras instancias miden aspectos diferentes.",
+      "kind": "metodo",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [108250, 112680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia la conclusión al comparar varios foros y periodos?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [108250, 112680)",
+          "characterRange": [
+            108250,
+            112680
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2528",
+      "title": "Posición sobre autonomía y evolución de un vínculo energético",
+      "statement": "El relato atribuye consecuencias energéticas y migratorias al giro diplomático español. La declaración de 2022 califica la propuesta marroquí de autonomía. Para medir efectos hacen falta datos de volúmenes, contratos y rutas con fechas.",
+      "kind": "objecion",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [113990, 115480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué varió en suministro y comercio tras la declaración y qué otros cambios ocurrieron en paralelo?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [113990, 115480)",
+          "characterRange": [
+            113990,
+            115480
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "España y Marruecos · declaración conjunta del 7 de abril de 2022",
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2022/070422-declaracion-conjunta-Espana-Marruecos.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2529",
+      "title": "Nacionalidad, condenas y alcance de comparaciones causales",
+      "statement": "La conversación formula una generalización sobre seguridad a partir de población reclusa y migración. Las condenas, los ingresos en prisión, la nacionalidad y el estatus administrativo son variables distintas. Edad, sexo y periodo cambian la comparación.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [119180, 121030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede inferirse con tasas comparables y qué datos faltan sobre estatus y otras variables?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [119180, 121030)",
+          "characterRange": [
+            119180,
+            121030
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · condenas registradas y composición demográfica en 2024",
+          "url": "https://www.ine.es/dyngs/Prensa/es/ECAECM2024.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2530",
+      "title": "Regularización, solicitudes y efectos posteriores medibles",
+      "statement": "El diálogo mezcla una previsión de beneficiarios, carga consular y efectos sobre movilidad. Los requisitos del decreto, las solicitudes, las resoluciones y los movimientos observados pueden verificarse por separado.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [123850, 126020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series permiten comprobar cada eslabón con documentos y fechas?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [123850, 126020)",
+          "characterRange": [
+            123850,
+            126020
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Real Decreto 316/2026 y supuestos de acceso a la autorización",
+          "url": "https://www.boe.es/eli/es/rd/2026/04/14/316"
+        }
+      ]
+    },
+    {
+      "id": "idea-2531",
+      "title": "Tránsito por Ormuz, destinos y pronóstico de presión diplomática",
+      "statement": "Frattini pronostica presión china sobre Irán a partir de la exposición energética. La proporción debe indicar serie, periodo, producto y si el denominador es tránsito total o envíos a un mercado.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [132400, 134300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el pronóstico si se usan destinos medidos y opciones alternativas de suministro?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [132400, 134300)",
+          "characterRange": [
+            132400,
+            134300
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Agencia de Información Energética de Estados Unidos · principales estrechos y destinos del petróleo",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+        }
+      ]
+    },
+    {
+      "id": "idea-2532",
+      "title": "Cargo constitucional y corroboración de partes de guerra",
+      "statement": "El diálogo formula cifras y versiones institucionales cambiantes. La Constitución permite distinguir presidencia y jefatura suprema. El estado de una persona exige confirmaciones fechadas y procedimientos distintos.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [136000, 138610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos siguieron confirmados pasada la primera cobertura?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [136000, 138610)",
+          "characterRange": [
+            136000,
+            138610
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Constitute Project · Constitución de Irán, artículos 107, 110 y 113",
+          "url": "https://www.constituteproject.org/constitution/Iran_1989"
+        }
+      ]
+    },
+    {
+      "id": "idea-2533",
+      "title": "Reconstrucción comercial y acceso a la vivienda en Beirut",
+      "statement": "Frattini contrasta dos visitas al centro de Beirut y atribuye la transformación a capital externo y al comercio de lujo. Para medir salida de residentes hacen falta indicadores de vivienda, población y uso del suelo de la misma zona.",
+      "kind": "mecanismo",
+      "domain": "Reconstrucción urbana",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [139920, 142420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué serie local puede distinguir cambio comercial, desplazamiento y variación demográfica?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [139920, 142420)",
+          "characterRange": [
+            139920,
+            142420
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2534",
+      "title": "Recaudación agregada y ejecución por función",
+      "statement": "La conversación contrasta el énfasis en recaudación con el destino de los fondos. Se puede desagregar la ejecución por administración, ejercicio y función para contestar una pregunta sobre usos.",
+      "kind": "metodo",
+      "domain": "Comunicación pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [144400, 146950)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Los importes citados usan el mismo perímetro y criterio contable?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [144400, 146950)",
+          "characterRange": [
+            144400,
+            146950
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2535",
+      "title": "Visitas a restos y cementerios como prácticas de memoria pública",
+      "statement": "En el cierre, los interlocutores recuerdan visitas a lugares funerarios y campos históricos. Las instituciones, el acceso y la interpretación ofrecida permiten comparar conmemoración, testimonio personal y turismo histórico.",
+      "kind": "concepto",
+      "domain": "Memoria histórica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F74",
+        "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [147120, 151270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué lecturas históricas permite cada lugar y qué actores decidieron su presentación?",
+      "evidence": [
+        {
+          "sourceId": "F74",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [147120, 151270)",
+          "characterRange": [
+            147120,
+            151270
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -140546,6 +141727,249 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Una posición de creencia, su motivación biográfica y las prácticas de una comunidad son planos distintos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3327",
+      "from": "idea-2509",
+      "to": "idea-2437",
+      "kind": "matiza",
+      "note": "El nombramiento formal establece un hecho y deja abierto el peso causal de los apoyos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3328",
+      "from": "idea-2510",
+      "to": "idea-2509",
+      "kind": "precisa",
+      "note": "Una comparación institucional necesita declarar si trata de selección de gobernantes o de alcance de la participación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3329",
+      "from": "idea-2511",
+      "to": "idea-2432",
+      "kind": "matiza",
+      "note": "La analogía histórica debe partir de obligaciones y acontecimientos fechados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3330",
+      "from": "idea-2512",
+      "to": "idea-2419",
+      "kind": "precisa",
+      "note": "El episodio de junio de 1944 admite una prueba temporal concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3331",
+      "from": "idea-2513",
+      "to": "idea-2425",
+      "kind": "requiere_prueba",
+      "note": "La normalización del nombre condiciona qué sustancia puede atribuírsele al registro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3332",
+      "from": "idea-2514",
+      "to": "idea-2423",
+      "kind": "permite_contrastar",
+      "note": "El itinerario contemporáneo puede comprobarse frente a la reconstrucción de posguerra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3333",
+      "from": "idea-2515",
+      "to": "idea-2435",
+      "kind": "precisa",
+      "note": "La distinción entre escenas privadas y públicas ayuda a delimitar lo que prueba cada imagen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3334",
+      "from": "idea-2516",
+      "to": "idea-2440",
+      "kind": "precisa",
+      "note": "El parentesco o el acceso de quien relata no sustituye la trazabilidad del episodio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3335",
+      "from": "idea-2517",
+      "to": "idea-2433",
+      "kind": "ejemplifica",
+      "note": "El encargo, los recursos y la distribución aclaran la función de una obra.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3336",
+      "from": "idea-2518",
+      "to": "idea-2512",
+      "kind": "relaciona",
+      "note": "La causalidad militar requiere fechas y explicaciones competidoras a escalas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3337",
+      "from": "idea-2519",
+      "to": "idea-2450",
+      "kind": "relaciona",
+      "note": "La interpretación de los actos conmemorativos depende de quién habla y con qué testimonios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3338",
+      "from": "idea-2520",
+      "to": "idea-2447",
+      "kind": "precisa",
+      "note": "Una matriz de testimonios distingue observaciones de primera mano, relatos de terceros y citas posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3339",
+      "from": "idea-2521",
+      "to": "idea-2446",
+      "kind": "requiere_prueba",
+      "note": "La identidad histórica de una pieza depende de su custodia y sus características.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3340",
+      "from": "idea-2522",
+      "to": "idea-2448",
+      "kind": "cuestiona",
+      "note": "Que se archivara o investigara un aviso establece la existencia del aviso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3341",
+      "from": "idea-2523",
+      "to": "idea-2446",
+      "kind": "precisa",
+      "note": "La inferencia se limita a la muestra examinada en cada estudio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3342",
+      "from": "idea-2524",
+      "to": "idea-2520",
+      "kind": "relaciona",
+      "note": "Clasificar testimonios permite comparar hipótesis sin asignarles automáticamente el mismo peso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3343",
+      "from": "idea-2525",
+      "to": "idea-2389",
+      "kind": "matiza",
+      "note": "El secreto de las deliberaciones convive con un procedimiento publicado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3344",
+      "from": "idea-2526",
+      "to": "idea-2404",
+      "kind": "precisa",
+      "note": "La prórroga documenta vigencia y alcance temático del acuerdo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3345",
+      "from": "idea-2527",
+      "to": "idea-2525",
+      "kind": "relaciona",
+      "note": "La visibilidad y la influencia sobre resultados requieren indicadores distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3346",
+      "from": "idea-2528",
+      "to": "idea-2483",
+      "kind": "precisa",
+      "note": "Se distinguen el contenido de la declaración y los efectos alegados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3347",
+      "from": "idea-2529",
+      "to": "idea-2527",
+      "kind": "relaciona",
+      "note": "Un indicador de contexto no permite por sí solo atribuir causas de un resultado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3348",
+      "from": "idea-2530",
+      "to": "idea-2529",
+      "kind": "relaciona",
+      "note": "La situación administrativa exige una clasificación distinta de la nacionalidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3349",
+      "from": "idea-2531",
+      "to": "idea-2481",
+      "kind": "precisa",
+      "note": "La exposición económica se puede contrastar de forma independiente de la predicción política.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3350",
+      "from": "idea-2532",
+      "to": "idea-2492",
+      "kind": "precisa",
+      "note": "La atribución correcta de un cargo es previa a interpretar su continuidad institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3351",
+      "from": "idea-2533",
+      "to": "idea-2527",
+      "kind": "ejemplifica",
+      "note": "Una observación visual puede abrir una hipótesis que necesita seguimiento cuantitativo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3352",
+      "from": "idea-2534",
+      "to": "idea-2527",
+      "kind": "relaciona",
+      "note": "La medición de resultados requiere una variable y un periodo explícitos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3353",
+      "from": "idea-2535",
+      "to": "idea-2519",
+      "kind": "relaciona",
+      "note": "Placas, cementerios y ritos son testimonios de memorias públicas situadas.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -145614,6 +147038,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 122.310 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Las fichas incorporan coincidencias y divergencias con otras entrevistas del mismo invitado y contrastes con documentos públicos. Sigue pendiente el cotejo audiovisual."
+    },
+    "F74": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "902a767678b3b6abf7371b28af2114da9019500bd3d87f43e8675c0bef1d846d",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 151308,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "d8c3d3fbe41a9a6bbeabb21ea70bfd007ee9828177d01775309f52b5e6cbd938",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, propaganda y oratoria, ascenso del nazismo, expansionismo y comienzo de la relación clínica."
+        },
+        {
+          "start": 24900,
+          "end": 49400,
+          "sha256": "1caa4629f5dd217d957774af8d5337836534998ec15f7b53eed9f0be3d84ce35",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Registros de Morell, cronología militar, traducción, efectos atribuidos al consumo y límites de relatos sobre vida privada."
+        },
+        {
+          "start": 49400,
+          "end": 73700,
+          "sha256": "4142d5719e10e30035a78a26085c96c0c6eec19e91cfabae7de984c77db22a73",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Representación pública, propaganda visual, apoyo empresarial, mando militar y memoria de las resistencias."
+        },
+        {
+          "start": 73700,
+          "end": 98000,
+          "sha256": "d696aeba5f3b5b2d8e4f11ef0a023afc6d11e9c7e27085a12754092197a87bc0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Relatos sobre la muerte en Berlín, custodia, análisis forense, avisos de huida y comienzo del bloque sobre el Vaticano."
+        },
+        {
+          "start": 98000,
+          "end": 122500,
+          "sha256": "1faa3804e7d1c4df03cd72c524e2e96dfbd9d2fd3f434df475ac3dbb6dcc601a",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Influencia papal, nombramientos episcopales, diplomacia española, Sáhara y afirmaciones migratorias."
+        },
+        {
+          "start": 122500,
+          "end": 147000,
+          "sha256": "17a5b8b6a01af1e4477e0ed7734c68f2bb795957e86da098f3f085ab3f3a33f0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Procedimientos de extranjería, cambio político, conflicto en Irán, petróleo, Beirut y transparencia presupuestaria."
+        },
+        {
+          "start": 147000,
+          "end": 151308,
+          "sha256": "1106d743c533242e6d0a257a7cb943dd27c0730248695fd9d5c4de2108022bc6",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Memoria de la dictadura, cementerios, turismo histórico, cierre y notas de la transcripción."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 151.308 caracteres UTF-16 de la transcripción del Google Doc institucional, coincidente con la referencia archivada. Las fichas atribuyen las hipótesis, distinguen las pruebas e identifican divergencias con otras entrevistas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
