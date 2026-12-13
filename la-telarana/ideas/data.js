@@ -5907,6 +5907,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discute percepción pública de una imagen institucional en un contexto de duelo."
+        },
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72520, 74600)",
+          "characterRange": [
+            72520,
+            74600
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado explica cómo el encuadre visual y la repetición pueden dar alcance a imputaciones colectivas falsas."
         }
       ],
       "editorial": "La reiteración relatada no prueba una intención editorial común ni su efecto causal."
@@ -37132,6 +37145,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [71600, 74300)",
+          "characterRange": [
+            71600,
+            74300
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista cita comentarios falsos y ofrece un caso para contrastar repetición y comprobación con expedientes históricos."
         }
       ],
       "documentaryReferences": [
@@ -60411,6 +60437,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69600, 70930)",
+          "characterRange": [
+            69600,
+            70930
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo usa una proyección sin detallar si se refiere a lugar de nacimiento, nacionalidad o variables de otro tipo."
         }
       ],
       "documentaryReferences": [
@@ -89371,6 +89410,1384 @@ window.IDEALAB_IDEAS_GRAPH = {
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
+    },
+    {
+      "id": "idea-2016",
+      "title": "Conocidos de un entrevistador y distribución de ingresos",
+      "statement": "El título generaliza a partir del círculo de conocidos del entrevistador. La encuesta de Pew sobre Estados Unidos identifica gran dispersión de ingresos y hogares con dificultades económicas; describe una población, un país y un momento concretos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1450, 2600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué población y muestreo se necesitan para estimar cada distribución sin confundir ingresos, riqueza y fama?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1450, 2600)",
+          "characterRange": [
+            1450,
+            2600
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · situación económica y bienestar entre judíos de Estados Unidos",
+          "url": "https://www.pewresearch.org/religion/2021/05/11/economics-and-well-being-among-u-s-jews/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2017",
+      "title": "Patriarcas bíblicos y lectura religiosa de la prosperidad",
+      "statement": "El entrevistado interpreta la riqueza de figuras de la tradición bíblica como precedente moral. Su ejemplo pertenece al plano de la interpretación del relato; traducir ese rango social a fortunas modernas requeriría equivalencias y evidencia que la entrevista no aporta.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1880, 2940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasajes describen posesión y qué papel cumple la riqueza en cada relato?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1880, 2940)",
+          "characterRange": [
+            1880,
+            2940
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2018",
+      "title": "Deber de dar y efectos económicos como preguntas distintas",
+      "statement": "El entrevistado presenta la ayuda comunitaria como valor religioso y le atribuye un efecto en el éxito económico. Maimónides ofrece un testimonio normativo sobre la ayuda y la autonomía del receptor; estimar efectos requiere observar aportaciones y resultados.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2810, 5380)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del vínculo es una obligación ética y qué medidas permitirían evaluar sus efectos en receptores o donantes?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2810, 5380)",
+          "characterRange": [
+            2810,
+            5380
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Maimónides · Mishné Torá, reglas de ayuda, 10.7–14",
+          "url": "https://www.chabad.org/library/article_cdo/aid/45907/jewish/Eight-Levels-of-Charity.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2019",
+      "title": "Innovación de Israel y variables del ecosistema tecnológico",
+      "statement": "El entrevistado atribuye a experiencias de necesidad una parte del emprendimiento tecnológico israelí. Los informes sectoriales permiten contrastar empleo, inversión, políticas de I+D y concentración empresarial; no justifican extrapolar capacidades por religión o ascendencia.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5110, 6670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia distingue la influencia de financiación, investigación, tamaño de mercado, migración y políticas industriales?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5110, 6670)",
+          "characterRange": [
+            5110,
+            6670
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OCDE · estudio económico de Israel de 2025",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-israel-2025_d6dd02bc-en.html"
+        },
+        {
+          "label": "Autoridad de Innovación de Israel · informe del sector tecnológico de 2025",
+          "url": "https://innovationisrael.org.il/en/press_release/innovation-report-2025/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2020",
+      "title": "Modelos cercanos y expectativas de acceso al emprendimiento",
+      "statement": "El entrevistado recuerda que conocer a emprendedores de su escuela o comunidad le hizo pensar que podría recorrer una trayectoria semejante. El ejemplo plantea un mecanismo de aprendizaje por pares que puede examinarse en redes de orígenes diversos.",
+      "kind": "mecanismo",
+      "domain": "Economía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6575, 8320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados cambiarían al comparar a personas con distinta exposición y recursos de partida semejantes?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6575, 8320)",
+          "characterRange": [
+            6575,
+            8320
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2021",
+      "title": "Inversión en una empresa en crisis y evidencia de resultados",
+      "statement": "El entrevistado narra una inversión en una empresa de Sderot para ilustrar el respaldo de sus socios en un periodo adverso. La anécdota no identifica en detalle qué métrica cambió ni las condiciones de inversión.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9360, 11100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cuentas, fechas y clases de inversión se necesitarían para medir el desempeño y compararlo con otras empresas?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9360, 11100)",
+          "characterRange": [
+            9360,
+            11100
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2022",
+      "title": "Mentoría, crédito y capital como tipos de apoyo distintos",
+      "statement": "La entrevista distingue formación entre conocidos, préstamos, inversión y referencias entre inversores. Cada vía tiene destinatarios, riesgos y efectos distintos. Las reglas religiosas sobre intereses son otra cuestión que exige precisar fuente, época y jurisdicción.",
+      "kind": "mecanismo",
+      "domain": "Economía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [11330, 13320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aporta cada mecanismo a personas con distinto acceso previo a financiación y conocimiento?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [11330, 13320)",
+          "characterRange": [
+            11330,
+            13320
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2023",
+      "title": "Aprendizaje informal de finanzas y currículo de la escuela",
+      "statement": "El entrevistado presenta conversaciones familiares y amistades como formas de adquirir familiaridad con productos financieros. Declara que desconoce en qué medida se incluyen en el currículo escolar.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14510, 16930)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué instrumentos permitirían distinguir currículo, conocimientos en el hogar y acceso efectivo a información financiera fiable?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14510, 16930)",
+          "characterRange": [
+            14510,
+            16930
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2024",
+      "title": "Propósito empresarial, eficacia y acceso territorial a oportunidades",
+      "statement": "La entrevista vincula la decisión de invertir en la periferia con una finalidad comunitaria. Ese propósito puede guiar decisiones observables; su efecto sobre empleo, salud o resultados de la empresa requiere medidas independientes.",
+      "kind": "concepto",
+      "domain": "Economía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17440, 20170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios atribuyen los trabajadores, clientes y balances al proyecto y frente a qué alternativa se pueden comparar?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17440, 20170)",
+          "characterRange": [
+            17440,
+            20170
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2025",
+      "title": "Referencias, confianza y apertura de redes de socios",
+      "statement": "El entrevistado relaciona la proximidad con información previa sobre potenciales socios y ofrece un ejemplo de colaboración fuera de su comunidad. El mecanismo es común a redes profesionales y permite estudiar por separado acceso, confianza y criterios de selección.",
+      "kind": "mecanismo",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [20210, 22600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comparaciones permitirían observar el efecto de una referencia sin confundirla con competencia profesional o capital previo?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [20210, 22600)",
+          "characterRange": [
+            20210,
+            22600
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2026",
+      "title": "Ofertas escolares y heterogeneidad de competencias",
+      "statement": "El diálogo reconoce diferencias importantes entre escuelas israelíes en la combinación de enseñanza religiosa y materias generales. Las estadísticas educativas y laborales exigen distinguir tipo de centro, nivel y condiciones de acceso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23020, 24500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contenidos curriculares se observan por sistema escolar y cómo se relacionan con posibles trayectorias posteriores?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23020, 24500)",
+          "characterRange": [
+            23020,
+            24500
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OCDE · estudio económico de Israel de 2025",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-israel-2025_d6dd02bc-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2027",
+      "title": "Discusión talmúdica y evidencia para evaluar transferencia de aprendizaje",
+      "statement": "La entrevista describe un modo de estudio basado en objeciones y aplicación a casos. La Mishná conserva discusiones sobre daños, útiles para observar el tipo de razonamiento. Atribuirle resultados empresariales generales requeriría comparación independiente.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [25130, 27880)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué destrezas se practicarían en un caso y cómo se mediría si se transfieren a un problema ajeno a la enseñanza?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25130, 27880)",
+          "characterRange": [
+            25130,
+            27880
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Mishná, Bava Kamma 2",
+          "url": "https://www.sefaria.org/Mishnah_Bava_Kamma.2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2028",
+      "title": "Preguntas al docente y participación en un equipo innovador",
+      "statement": "El entrevistado traslada el sentido de descaro atribuido a la chutzpá desde conversaciones de aula a equipos de tecnología. La discusión abierta se puede estudiar mediante prácticas organizativas como quién cuestiona decisiones y cómo se recibe la objeción.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27090, 28300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones permiten clasificar el desacuerdo como contribución productiva y estimar su efecto?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27090, 28300)",
+          "characterRange": [
+            27090,
+            28300
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2029",
+      "title": "Fecundidad nacional e inferencias sobre ingresos de hogares",
+      "statement": "Los interlocutores usan un gráfico de países para afirmar una relación dentro de hogares. La OCDE identifica una fecundidad agregada relativamente alta en Israel, pero una correlación de países no proporciona la asociación interna por renta ni demuestra causalidad.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [30010, 32060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué microdatos permitirían estimar la asociación dentro de cada país ajustando por edad, educación y decisiones familiares?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30010, 32060)",
+          "characterRange": [
+            30010,
+            32060
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Sociedad de un vistazo 2024, fecundidad comparada",
+          "url": "https://www.oecd.org/en/publications/society-at-a-glance-2024_918d8db3-en/full-report/executive-summary_412b52a0.html"
+        },
+        {
+          "label": "OCDE · condiciones y bienestar de la infancia en Israel",
+          "url": "https://www.oecd.org/en/publications/unlocking-opportunities-for-children-in-israel_57cedfef-en/full-report/child-well-being-in-israel_c323a983.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2030",
+      "title": "Tamaño de familia e interpretaciones sobre comunidad y legado",
+      "statement": "El entrevistado interpreta la familia numerosa a partir de sus valores de continuidad y propósito colectivo. Para explicar resultados de población se necesita separar motivos autodeclarados de costes de crianza, acceso a servicios y composición por grupos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31720, 34280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué encuestas y estadísticas permiten comparar razones declaradas y decisiones reproductivas en hogares distintos?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31720, 34280)",
+          "characterRange": [
+            31720,
+            34280
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OCDE · condiciones y bienestar de la infancia en Israel",
+          "url": "https://www.oecd.org/en/publications/unlocking-opportunities-for-children-in-israel_57cedfef-en/full-report/child-well-being-in-israel_c323a983.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2031",
+      "title": "Trabajo femenino y barreras de participación en alta tecnología",
+      "statement": "El diálogo menciona trabajo remunerado, emprendimiento y presencia en sectores tecnológicos. Sus impresiones sobre la causa deben contrastarse con participación, acceso, formación, tipo de puesto y sesgos medidos, en lugar de derivarlas de la biología.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33710, 35570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencias se observan por sector y puesto, y qué diseños permiten medir mecanismos concretos?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33710, 35570)",
+          "characterRange": [
+            33710,
+            35570
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Autoridad de Innovación de Israel · mujeres en alta tecnología, informe de 2025",
+          "url": "https://innovationisrael.org.il/en/press_release/women-in-high-tech-2025-status-report/"
+        },
+        {
+          "label": "OCDE · estudio económico de Israel de 2025",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-israel-2025_d6dd02bc-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2032",
+      "title": "Autoidentificación judía y pertenencias nacionales simultáneas",
+      "statement": "El entrevistado describe cómo sus prácticas y su historia familiar cuentan en su propia identificación. Encuestas separan religiosidad, cultura, vínculos familiares y formas de autoidentificación, dimensiones que pueden coexistir.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36530, 38480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo cambia el recuento al formular una pregunta por religión frente a ascendencia o identificación cultural?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36530, 38480)",
+          "characterRange": [
+            36530,
+            38480
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · identificación religiosa por cultura y antecedentes familiares",
+          "url": "https://www.pewresearch.org/religion/2025/02/26/identifying-with-a-religion-because-of-culture-ethnicity-or-family-background/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2033",
+      "title": "Especialización ocupacional y límites de una enumeración informal",
+      "statement": "El diálogo ofrece una lista mnemotécnica de sectores que relaciona con grupos judíos y pasa luego a la alta tecnología en Israel. Para evaluarla se requieren país, periodo, población y distribución sectorial, además de antecedentes de acceso y exclusión ocupacional.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38900, 41060)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué censos laborales y registros históricos permiten estimar presencia sectorial sin elegir solo casos célebres?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38900, 41060)",
+          "characterRange": [
+            38900,
+            41060
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Autoridad de Innovación de Israel · informe del sector tecnológico de 2025",
+          "url": "https://innovationisrael.org.il/en/press_release/innovation-report-2025/"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia del antisemitismo",
+          "url": "https://www.ushmm.org/antisemitism/what-is-antisemitism/why-the-jews-history-of-antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2034",
+      "title": "Acceso a contactos y diferencia entre red disponible y oportunidades realizadas",
+      "statement": "El entrevistado describe referencias personales en actividades distintas y matiza que conocer a alguien no asegura que preste atención o recursos. Se pueden distinguir el alcance declarado de una red y las transacciones resultantes.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41800, 44070)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información permitiría comparar una posible presentación con el apoyo recibido tras el contacto?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41800, 44070)",
+          "characterRange": [
+            41800,
+            44070
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2035",
+      "title": "Clasificación racial nazi y categorías de la Ley del Retorno",
+      "statement": "En este pasaje se aproximan criterios de ascendencia de dos marcos con orígenes y efectos diferentes. La clasificación nazi sirvió a la exclusión y la persecución. La modificación israelí de 1970 distingue definición a efectos de la ley y extensión de derechos a familiares.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [45340, 47910)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué categoría aplicaba cada texto, con qué fecha y qué consecuencia jurídica concreta?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45340, 47910)",
+          "characterRange": [
+            45340,
+            47910
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · leyes de Núremberg",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws"
+        },
+        {
+          "label": "Knesset · texto de la modificación de 1970 a la Ley del Retorno",
+          "url": "https://main.knesset.gov.il/EN/about/history/documents/kns7_return_eng.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "idea-2036",
+      "title": "Filiación y diferencias de reconocimiento entre corrientes judías",
+      "statement": "El entrevistado describe el criterio matrilineal habitual en el marco rabínico ortodoxo y reconoce formas distintas de práctica. Una resolución de la CCAR contempla la filiación de un progenitor judío con condiciones relacionadas con la identificación religiosa.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [46080, 48630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Quién define el reconocimiento y qué actos, afiliaciones y condiciones exige en cada marco?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [46080, 48630)",
+          "characterRange": [
+            46080,
+            48630
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Central Conference of American Rabbis · resolución de 1983 sobre filiación",
+          "url": "https://www.ccarnet.org/ccar-resolutions/status-of-children-of-mixed-marriages-1983/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2037",
+      "title": "Conversión religiosa como incorporación a una comunidad",
+      "statement": "El rabino entrevistado describe estudio, práctica y recepción al tratar la conversión; Yevamot 47a permite localizar la tradición de informar al aspirante del coste de incorporarse.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48800, 52100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pasos corresponde atribuir al pasaje y cuáles dependen de una comunidad contemporánea concreta?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48800, 52100)",
+          "characterRange": [
+            48800,
+            52100
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Talmud de Babilonia, Yevamot 47a",
+          "url": "https://www.sefaria.org/Yevamot.47a"
+        }
+      ]
+    },
+    {
+      "id": "idea-2038",
+      "title": "Estudio religioso como práctica continuada y forma de razonamiento",
+      "statement": "El rabino presenta el estudio como precepto y describe el seguimiento de digresiones dentro de una discusión talmúdica. Una misma práctica cumple en su relato una función religiosa y otra pedagógica.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51550, 56700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partes de la secuencia argumentativa se pueden reconstruir a partir de un pasaje y qué sentido le atribuyen sus estudiantes?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51550, 56700)",
+          "characterRange": [
+            51550,
+            56700
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Mishná, Bava Kamma 2",
+          "url": "https://www.sefaria.org/Mishnah_Bava_Kamma.2"
+        }
+      ]
+    },
+    {
+      "id": "idea-2039",
+      "title": "Tradiciones de diáspora y corrientes religiosas como ejes distintos",
+      "statement": "La entrevista menciona asquenazíes, sefardíes, judíos yemeníes y etíopes y luego clasifica corrientes de práctica contemporánea. Una categoría cultural o genealógica puede cruzarse con más de una corriente y sus nombres varían históricamente.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [57110, 59300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunidad, región y periodo describe cada denominación y quién la emplea?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [57110, 59300)",
+          "characterRange": [
+            57110,
+            59300
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2040",
+      "title": "Formación en yeshivá, empleo y obligaciones públicas en Israel",
+      "statement": "El entrevistado relaciona la dedicación al estudio con tensiones sobre trabajo remunerado, ayudas y servicio militar. Conviene distinguir tipos de formación, género, edad, empleo y reglas vigentes en cada periodo.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59400, 62330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series separan empleo e ingresos por grupo y qué normas describen la situación jurídica para cada cohorte?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59400, 62330)",
+          "characterRange": [
+            59400,
+            62330
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OCDE · estudio económico de Israel de 2025",
+          "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-israel-2025_d6dd02bc-en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2041",
+      "title": "Cábala como conjunto de tradiciones interpretativas judías",
+      "statement": "El rabino presenta la cábala como un modo de leer la Torá a partir de significados espirituales. El Zohar constituye un testimonio concreto dentro de una tradición más amplia que incluye contextos históricos y corrientes distintas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [64180, 66650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obra y qué escuela respaldan una interpretación concreta cuando se presenta como enseñanza cabalística?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [64180, 66650)",
+          "characterRange": [
+            64180,
+            66650
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Nacional de Israel · el Zohar",
+          "url": "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar"
+        }
+      ]
+    },
+    {
+      "id": "idea-2042",
+      "title": "Secularización, retorno a la práctica y continuidad de vínculos",
+      "statement": "El entrevistado usa su trayectoria para distinguir práctica religiosa, continuidad cultural e identificación familiar. La frecuencia y dirección de esos cambios requiere datos que permitan seguir cohortes y distinguir afiliación de observancia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [66910, 70090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cómo se mide un retorno a la práctica y cómo se compara con cambios de autoidentificación entre generaciones?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [66910, 70090)",
+          "characterRange": [
+            66910,
+            70090
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · cambios de afiliación religiosa de judíos de Estados Unidos e Israel",
+          "url": "https://www.pewresearch.org/religion/2025/03/26/religious-switching-into-and-out-of-judaism/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2043",
+      "title": "Proyección demográfica y diferencia entre nacimiento y nacionalidad",
+      "statement": "El presentador anticipa cambios de mayoría en España sin identificar fuente ni categoría. Las proyecciones del INE son escenarios sujetos a supuestos y distinguen lugar de nacimiento y población residente; el lugar de nacimiento tampoco determina por sí solo la nacionalidad.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69630, 71200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué variable y qué supuestos sobre migración, fecundidad y nacionalización permitirían evaluar una afirmación concreta?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69630, 71200)",
+          "characterRange": [
+            69630,
+            71200
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Instituto Nacional de Estadística · proyecciones de población de España 2024–2074",
+          "url": "https://www.ine.es/dyngs/Prensa/es/PROP20242074.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2044",
+      "title": "Reaparición del libelo de sangre y lectura de su difusión",
+      "statement": "El entrevistado describe haber encontrado en redes acusaciones de crímenes rituales. El Museo del Holocausto documenta que el libelo de sangre es falso y cómo se utilizó históricamente para perseguir a poblaciones judías. Su frecuencia actual exige una serie propia.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [71590, 74400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismos relacionan difusión en plataformas, repetición de falsas acusaciones y daño a personas concretas?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [71590, 74400)",
+          "characterRange": [
+            71590,
+            74400
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia e impacto del libelo de sangre",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/blood-libel"
+        }
+      ]
+    },
+    {
+      "id": "idea-2045",
+      "title": "Negación del Holocausto y conjunto de registros independientes",
+      "statement": "El entrevistado menciona comentarios negacionistas. El asesinato de unos seis millones de judíos está documentado mediante registros de perpetradores, archivos de deportación, censos y testimonios, con el recuento reconstruido en investigaciones históricas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [72290, 73620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aporta cada clase de registro y cómo se resuelven diferencias de cobertura entre regiones y periodos?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72290, 73620)",
+          "characterRange": [
+            72290,
+            73620
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · introducción al Holocausto",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+        },
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · pruebas y documentación del Holocausto",
+          "url": "https://www.ushmm.org/antisemitism/holocaust-denial-and-distortion/evidence-documentation-holocaust"
+        }
+      ]
+    },
+    {
+      "id": "idea-2046",
+      "title": "De un participante empresarial a una atribución colectiva falsa",
+      "statement": "El entrevistado identifica el salto entre la participación alegada de una persona en un negocio y la imputación de coordinación a todos los miembros de una religión. Las dos afirmaciones necesitan pruebas distintas y los motivos antisemitas de control colectivo tienen una historia documentada.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [72900, 74680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pruebas identificarían a quienes decidieron sobre una empresa y cómo se podría falsar una imputación más amplia?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [72900, 74680)",
+          "characterRange": [
+            72900,
+            74680
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · historia del antisemitismo",
+          "url": "https://www.ushmm.org/antisemitism/what-is-antisemitism/why-the-jews-history-of-antisemitism"
+        }
+      ]
+    },
+    {
+      "id": "idea-2047",
+      "title": "Conducta empresarial observada y juicios sobre prácticas aceptables",
+      "statement": "El rabino describe juicios diferentes sobre actividades empresariales y reconoce variación entre personas y comunidades. Una regla moral, la reacción de un grupo y el comportamiento observado constituyen tres clases de datos.",
+      "kind": "metodo",
+      "domain": "Economía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [75660, 78500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes permitirían conocer qué se prescribe, cómo se aplica y qué conducta se observa?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [75660, 78500)",
+          "characterRange": [
+            75660,
+            78500
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2048",
+      "title": "Interpretación de goy y goyim según texto y situación",
+      "statement": "El entrevistado relaciona la palabra con nación o pueblos y discute el sentido al aplicarla a no judíos. Para comprobar un significado histórico o descriptivo conviene identificar el texto hebreo, su fecha y el contexto de uso.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80840, 84750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestran los usos bíblicos y otros testimonios sobre los diferentes sentidos y el tono posible?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80840, 84750)",
+          "characterRange": [
+            80840,
+            84750
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Números 23.9 en su contexto",
+          "url": "https://www.sefaria.org/Numbers.23.9"
+        }
+      ]
+    },
+    {
+      "id": "idea-2049",
+      "title": "Prendas, alimentación y observancia como marcadores situados",
+      "statement": "La entrevista explica significados que atribuye a la kipá y a normas alimentarias de su entorno. Estas prácticas pueden expresar observancia, memoria y pertenencia, sin que una prenda permita deducir por sí sola la identidad de una persona.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [84670, 87660)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué significados declaran quienes observan cada práctica y cómo varían con contexto y corriente?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [84670, 87660)",
+          "characterRange": [
+            84670,
+            87660
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2050",
+      "title": "Presentaciones de pareja, consentimiento y alcance de una norma",
+      "statement": "El entrevistado describe la presentación por una tercera persona en entornos ortodoxos y la distingue de la imposición del matrimonio. Su testimonio permite preguntar qué decisiones conservan las personas y cómo se aplican reglas y costumbres en cada comunidad.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [87700, 90750)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia permitiría conocer la diferencia entre el consentimiento prescrito y las prácticas en distintos contextos?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [87700, 90750)",
+          "characterRange": [
+            87700,
+            90750
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2051",
+      "title": "Enseñanza rabínica y traducción de formatos a redes sociales",
+      "statement": "El rabino explica su labor como transmisión de una tradición y la adapta a vídeos breves. El alcance en plataformas permite medir difusión, mientras comprensión y fidelidad del mensaje exigen otras evidencias.",
+      "kind": "mecanismo",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [93600, 95470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mantiene un vídeo breve del texto que comenta y qué puede perderse al cambiar de formato?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93600, 95470)",
+          "characterRange": [
+            93600,
+            95470
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2052",
+      "title": "Reserva sobre prosperidad y recepción de la creencia del mal de ojo",
+      "statement": "El entrevistado interpreta una anécdota de humor a partir de una preferencia por la discreción y cita una tradición sobre bendición de lo no expuesto. El pasaje talmúdico documenta el motivo, sin convertirlo en una descripción de todas las personas.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [96340, 98000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué afirma el pasaje y cómo explica el entrevistado su propia recepción de la anécdota?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [96340, 98000)",
+          "characterRange": [
+            96340,
+            98000
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Sefaria · Talmud de Babilonia, Bava Metzia 42a",
+          "url": "https://www.sefaria.org/Bava_Metzia.42a"
+        }
+      ]
+    },
+    {
+      "id": "idea-2053",
+      "title": "Abundancia como metáfora de preparación y presupuesto de un proyecto",
+      "statement": "El cierre usa una metáfora visual del flujo de recursos y la preparación personal. La analogía expresa una creencia y puede orientar un relato motivacional. La viabilidad de proyectos comunitarios requiere financiación, calendario y obligaciones verificables.",
+      "kind": "metodo",
+      "domain": "Filosofía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F54",
+        "title": "-¿Por qué los Judíos son Tan Ricos? RABINO JUDÍO Responde - #260",
+        "author": "Daniel Chapán y presentador de Worldcast",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [98800, 101407)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué supuestos presupuestarios respaldarían cada proyecto y qué aspectos se entienden como metáfora?",
+      "evidence": [
+        {
+          "sourceId": "F54",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [98800, 101407)",
+          "characterRange": [
+            98800,
+            101407
+          ],
+          "speaker": "Daniel Chapán y presentador de Worldcast",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
     }
   ],
   "edges": [
@@ -115302,6 +116719,348 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Las humanidades conservan experiencias que pueden formularse como advertencias justificadas por su contexto.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2834",
+      "from": "idea-2016",
+      "to": "idea-1988",
+      "kind": "permite_contrastar",
+      "note": "Seleccionar casos visibles puede ocultar la proporción de casos ordinarios en poblaciones de distinta naturaleza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2835",
+      "from": "idea-2017",
+      "to": "idea-2014",
+      "kind": "relaciona",
+      "note": "El uso religioso e histórico de tradiciones escritas exige identificar el testimonio de cada lectura.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2836",
+      "from": "idea-2018",
+      "to": "idea-2016",
+      "kind": "precisa",
+      "note": "Una convicción expresada en un entorno concreto tiene un alcance distinto del de una estimación poblacional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2837",
+      "from": "idea-2019",
+      "to": "idea-2016",
+      "kind": "precisa",
+      "note": "Una estadística de empresas de un país no estima ingresos de una población religiosa dispersa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2838",
+      "from": "idea-2020",
+      "to": "idea-2019",
+      "kind": "relaciona",
+      "note": "Los contactos de una persona explican una dimensión distinta de las condiciones de un ecosistema.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2839",
+      "from": "idea-2021",
+      "to": "idea-2020",
+      "kind": "precisa",
+      "note": "El apoyo de una red puede describirse sin convertir un caso narrado en tasa de éxito.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2840",
+      "from": "idea-2022",
+      "to": "idea-2021",
+      "kind": "precisa",
+      "note": "El respaldo a una empresa puede consistir en aportes de naturaleza diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2841",
+      "from": "idea-2023",
+      "to": "idea-2022",
+      "kind": "relaciona",
+      "note": "La circulación de conocimientos puede producirse en la familia o mediante mentoría externa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2842",
+      "from": "idea-2024",
+      "to": "idea-2021",
+      "kind": "precisa",
+      "note": "El caso de Sderot incluye un objetivo social alegado además del desempeño económico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2843",
+      "from": "idea-2025",
+      "to": "idea-2022",
+      "kind": "relaciona",
+      "note": "Una referencia puede facilitar la entrada sin cumplir la misma función que financiación o enseñanza.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2844",
+      "from": "idea-2026",
+      "to": "idea-2023",
+      "kind": "precisa",
+      "note": "La enseñanza formal requiere evidencia por tipo de centro y se distingue de lo aprendido en casa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2845",
+      "from": "idea-2027",
+      "to": "idea-2026",
+      "kind": "precisa",
+      "note": "Identificar un modo de aprendizaje es distinto de estimar su asistencia y efectos entre centros.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2846",
+      "from": "idea-2028",
+      "to": "idea-2027",
+      "kind": "precisa",
+      "note": "La práctica de argumentar puede tratarse como comportamiento sin atribuir determinismo a una tradición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2847",
+      "from": "idea-2029",
+      "to": "idea-1280",
+      "kind": "permite_contrastar",
+      "note": "Las magnitudes demográficas dependen de la escala y de los supuestos con que se interpretan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2848",
+      "from": "idea-2030",
+      "to": "idea-2029",
+      "kind": "precisa",
+      "note": "Las razones expresadas en una entrevista complementan los datos agregados con un alcance diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2849",
+      "from": "idea-2031",
+      "to": "idea-2026",
+      "kind": "relaciona",
+      "note": "Composición de la enseñanza y trayectoria profesional admiten medidas independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2850",
+      "from": "idea-2032",
+      "to": "idea-2016",
+      "kind": "precisa",
+      "note": "La definición de población cambia el denominador antes de calcular sus resultados económicos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2851",
+      "from": "idea-2033",
+      "to": "idea-2019",
+      "kind": "precisa",
+      "note": "La estructura sectorial de Israel y la trayectoria de comunidades en otros países son preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2852",
+      "from": "idea-2034",
+      "to": "idea-2025",
+      "kind": "precisa",
+      "note": "La proximidad puede facilitar acceso y su efecto depende de lo que sucede después.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2853",
+      "from": "idea-2035",
+      "to": "idea-2032",
+      "kind": "permite_contrastar",
+      "note": "La identidad declarada y las clasificaciones con efectos jurídicos tienen fuentes y propósitos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2854",
+      "from": "idea-2036",
+      "to": "idea-2035",
+      "kind": "precisa",
+      "note": "La pertenencia reconocida por una comunidad religiosa tiene criterios distintos de la elegibilidad legal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2855",
+      "from": "idea-2037",
+      "to": "idea-2036",
+      "kind": "precisa",
+      "note": "Para definir incorporación conviene separar criterios de filiación y de conversión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2856",
+      "from": "idea-2038",
+      "to": "idea-2027",
+      "kind": "precisa",
+      "note": "Un testimonio de estudio continuado ayuda a distinguir su motivación del efecto pedagógico eventual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2857",
+      "from": "idea-2039",
+      "to": "idea-2032",
+      "kind": "precisa",
+      "note": "La identificación declarada puede reunir tradiciones familiares y prácticas actuales de distinto origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2858",
+      "from": "idea-2040",
+      "to": "idea-2026",
+      "kind": "relaciona",
+      "note": "La trayectoria educativa y la inserción laboral requieren datos por población y momento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2859",
+      "from": "idea-2041",
+      "to": "idea-2038",
+      "kind": "permite_contrastar",
+      "note": "Lectura mística y análisis jurídico son prácticas con textos y preguntas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2860",
+      "from": "idea-2042",
+      "to": "idea-2032",
+      "kind": "precisa",
+      "note": "La autoidentificación puede persistir a pesar de cambios en práctica y afiliación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2861",
+      "from": "idea-2043",
+      "to": "idea-1280",
+      "kind": "precisa",
+      "note": "La proyección no permite intercambiar categorías antes de comparar sus resultados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2862",
+      "from": "idea-2044",
+      "to": "idea-0054",
+      "kind": "relaciona",
+      "note": "La repetición de un mensaje puede cambiar su visibilidad sin añadir testimonios independientes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2863",
+      "from": "idea-2045",
+      "to": "idea-0642",
+      "kind": "ejemplifica",
+      "note": "Documentos procedentes de instituciones y testigos distintos permiten evaluar una afirmación sobre un mismo proceso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2864",
+      "from": "idea-2046",
+      "to": "idea-2044",
+      "kind": "relaciona",
+      "note": "Dos relatos difamatorios trasladan a un colectivo hechos inventados o atribuidos a un individuo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2865",
+      "from": "idea-2047",
+      "to": "idea-2024",
+      "kind": "permite_contrastar",
+      "note": "El propósito declarado permite estudiar la motivación sin derivar un resultado económico o ético universal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2866",
+      "from": "idea-2048",
+      "to": "idea-2041",
+      "kind": "relaciona",
+      "note": "El análisis de traducciones y contextos es importante tanto en un término corriente como en una lectura religiosa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2867",
+      "from": "idea-2049",
+      "to": "idea-2039",
+      "kind": "precisa",
+      "note": "Tradiciones de procedencia y prácticas visibles se pueden cruzar de formas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2868",
+      "from": "idea-2050",
+      "to": "idea-2049",
+      "kind": "relaciona",
+      "note": "La entrevista presenta hábitos concretos cuya extensión depende del entorno descrito.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2869",
+      "from": "idea-2051",
+      "to": "idea-2038",
+      "kind": "permite_contrastar",
+      "note": "El estudio prolongado y la divulgación breve trabajan con tiempos, audiencias y objetivos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2870",
+      "from": "idea-2052",
+      "to": "idea-2016",
+      "kind": "permite_contrastar",
+      "note": "La visibilidad selectiva de la riqueza puede surgir tanto de exposición mediática como de decisiones personales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2871",
+      "from": "idea-2053",
+      "to": "idea-2024",
+      "kind": "precisa",
+      "note": "La convicción sobre la finalidad social puede estudiarse junto al presupuesto y los resultados.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -118952,6 +120711,84 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 52.911 caracteres UTF-16 del archivo de subtítulos recuperados sin minutaje, incluida su cabecera interna. Las fichas contrastan construcciones, preservación, cronología y uso de analogías. Sigue pendiente el cotejo audiovisual."
+    },
+    "F54": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "cc7cc5c0da68e6362db4b6cd8a4fe92187eef356a190311ccd773d3cbcae5d6a",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 101437,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 13200,
+          "sha256": "2ab6584e6b93b9f6c7f06d142de2a3711d05e00cdd3117f4aed3c60d4c84dcb7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, planteamiento, relatos bíblicos, ayuda voluntaria, economía de Israel, redes y tipos de apoyo."
+        },
+        {
+          "start": 13200,
+          "end": 25000,
+          "sha256": "a47a2709168707def44beb49e6988a6e397dfbc55022397ab2c04988377bd748",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Aprendizaje informal, propósito empresarial, criterios de asociación y diferencias curriculares."
+        },
+        {
+          "start": 25000,
+          "end": 38200,
+          "sha256": "89e685a79c21887bfcbaf55a55177ecf4735403c7d0af3153519577ead95b771",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estudio talmúdico, debate, pausas publicitarias, fecundidad, participación laboral e identidad."
+        },
+        {
+          "start": 38200,
+          "end": 51500,
+          "sha256": "3359ef60c7d3198f73af5b54cda91bd418cb7ce45733fdeb4eb6b9e33910adeb",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Sectores, acceso a referencias, pertenencia, definiciones legales y conversión."
+        },
+        {
+          "start": 51500,
+          "end": 64400,
+          "sha256": "3ef3b3cf98a86fdf5d774922260f3aa3185437ecf14c1b539bd89f110c87da95",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Estudio continuado, tradiciones de procedencia, ortodoxias y tensiones sobre trabajo y servicio."
+        },
+        {
+          "start": 64400,
+          "end": 75600,
+          "sha256": "f02fdd92fa558abc9581a360888349dda4043ca0da9d12a73255783a55399310",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cábala, secularización, continuidad de identidad, afirmaciones demográficas y antisemitismo."
+        },
+        {
+          "start": 75600,
+          "end": 88000,
+          "sha256": "99f01c4de79453b95746d92347446fea2c312014f13e5282d293a426059b8450",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ética empresarial, imputaciones colectivas, vocabulario, kipá y normas de observancia."
+        },
+        {
+          "start": 88000,
+          "end": 101437,
+          "sha256": "94813841376c5bebc76a367b8e837c2ecc1b6491ba5b9538db7198d4d2e4f15d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Pareja y consentimiento, responsabilidad del rabino, divulgación, discreción, metáfora de abundancia y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 101.437 caracteres UTF-16 de los subtítulos recuperados sin minutaje, incluida su cabecera interna. Se registra el título de la fuente y se contrasta su generalización con datos, testimonios situados y documentación sobre los estereotipos antisemitas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
