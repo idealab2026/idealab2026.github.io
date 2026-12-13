@@ -2236,6 +2236,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende la división de poderes en términos generales."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4870, 7200)",
+          "characterRange": [
+            4870,
+            7200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se describe un control interno alegado y se introduce la pregunta por su independencia y por las excepciones."
         }
       ],
       "editorial": "La crítica se dirige a un supuesto escenario relatado en la entrevista. No demuestra que se produjera la injerencia alegada."
@@ -3666,6 +3679,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Defiende pluralidad de servicios de inteligencia frente al monopolio que atribuye a uno."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1700, 3200)",
+          "characterRange": [
+            1700,
+            3200
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista explica la formación de un servicio estatal a partir de un contexto con varios organismos y propone una cronología."
         }
       ],
       "editorial": "No se valida aquí la descripción comparativa ni que la pluralidad sea siempre superior."
@@ -7461,6 +7487,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Cuestiona autonomía de decisiones exteriores y fiabilidad de alianzas; no se aceptan como hechos los escenarios hipotéticos."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [86490, 90400)",
+          "characterRange": [
+            86490,
+            90400
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado atribuye cooperación concreta a servicios de varios países, con testimonios de acceso limitado."
         }
       ],
       "editorial": "No se corroboran las operaciones ni los intereses concretos atribuidos."
@@ -25247,6 +25286,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-09",
           "description": "Discusión del coste de un conflicto y limitaciones de escalada."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80720, 82410)",
+          "characterRange": [
+            80720,
+            82410
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores debaten la disuasión y el papel atribuido a sanciones y capacidades militares."
         }
       ],
       "editorial": "No se ofrecen recomendaciones militares operativas ni se adoptan escenarios concretos como inevitables."
@@ -39866,6 +39918,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [90000, 92300)",
+          "characterRange": [
+            90000,
+            92300
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión mezcla una alerta alegada, declaraciones oficiales y la calificación política de un movimiento migratorio."
         }
       ]
     },
@@ -40090,6 +40155,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3240, 4550)",
+          "characterRange": [
+            3240,
+            4550
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se introducen generalizaciones sobre comunidades y supuestos vínculos con servicios. La ficha distingue pertenencia comunitaria de colaboración demostrada."
         }
       ]
     },
@@ -46395,6 +46473,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El ponente vuelve sobre una hipótesis de atribución de los daños de Nord Stream."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [62500, 67700)",
+          "characterRange": [
+            62500,
+            67700
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado atribuye efectos y responsables a un incidente informático conocido. La ficha distingue hechos observados, alcance y atribución."
         }
       ]
     },
@@ -57737,6 +57828,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40200, 41800)",
+          "characterRange": [
+            40200,
+            41800
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El relato emplea expresiones jurídicas y políticas al referirse a la violencia durante y después del alto el fuego."
         }
       ],
       "documentaryReferences": [
@@ -98369,6 +98473,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93200, 95900)",
+          "characterRange": [
+            93200,
+            95900
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista propone explicaciones causales sobre el cambio diplomático. La ficha permite contrastar la cronología institucional por separado."
         }
       ],
       "documentaryReferences": [
@@ -103565,6 +103682,1008 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2353",
+      "title": "Fundación, centralización y comienzo operativo de un servicio de inteligencia",
+      "statement": "Frattini hace empezar la historia del Mossad con estructuras anteriores y una reorganización en los primeros años del Estado de Israel. Distinguir creación formal, transferencia de funciones y comienzo operativo evita atribuir a una fecha decisiones de distinta naturaleza.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [1640, 3210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentan la historia oficial, los nombramientos y los registros sobre competencias?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [1640, 3210)",
+          "characterRange": [
+            1640,
+            3210
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Mossad · presentación institucional",
+          "url": "https://www.mossad.gov.il/en"
+        }
+      ]
+    },
+    {
+      "id": "idea-2354",
+      "title": "Estimaciones de personal secreto y denominador verificable",
+      "statement": "La entrevista ofrece una estimación de agentes y distingue distintos papeles, con generalizaciones sobre colaboradores. Evaluar el tamaño exige definir categorías, periodo y fuente de la cifra. La pertenencia étnica o religiosa de alguien no acredita colaboración.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [3210, 4740)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros o series independientes respaldarían una estimación sin imputar conductas por pertenencia comunitaria?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [3210, 4740)",
+          "characterRange": [
+            3210,
+            4740
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2355",
+      "title": "Revisión interna alegada y control externo de decisiones letales",
+      "statement": "Frattini describe una revisión que atribuye a un comité y admite posibles excepciones. El diseño formal de una revisión, su independencia, el registro de los motivos y la posibilidad de exigir responsabilidad son aspectos que requieren evidencia separada.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4750, 7120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mandato y decisiones verificables permitirían saber cuándo operó el control y con qué autoridad?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4750, 7120)",
+          "characterRange": [
+            4750,
+            7120
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2356",
+      "title": "Operaciones Moisés y Salomón en la historia de Beta Israel",
+      "statement": "La entrevista asocia varias evacuaciones y atribuye a una de ellas un dato de transporte perteneciente a otra. El centro de patrimonio de la comunidad documenta por separado la salida vía Sudán de la Operación Moisés y el puente aéreo desde Etiopía de la Operación Salomón.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [7850, 9670)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fechas, circunstancias y testimonios de las personas trasladadas corresponden a cada operación?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [7850, 9670)",
+          "characterRange": [
+            7850,
+            9670
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ethiopian Jewry Heritage Center · aliyá y operaciones de traslado",
+          "url": "https://ethiopianjhc.org.il/en/aliyah-and-attempts-at-aliyah/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2357",
+      "title": "Explicación retrospectiva de un cambio de prioridades de inteligencia",
+      "statement": "El entrevistado atribuye el abandono de ciertas búsquedas a una explicación privada sobre escasez de personal y cambios de prioridad. Para evaluar el cambio conviene estudiar decisiones, instrucciones y casos de antes y después, con atención a otras causas posibles.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [9590, 10400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fuentes fechan el cambio y permitirían valorar el peso de los recursos frente a otros factores?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [9590, 10400)",
+          "characterRange": [
+            9590,
+            10400
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2358",
+      "title": "Captura, juicio y controversia internacional en el caso Eichmann",
+      "statement": "La entrevista contrapone el juicio de Eichmann a otros casos de búsqueda de colaboradores nazis. El proceso de Jerusalén y la protesta de Argentina ofrecen registros distintos. La resolución 138 de 1960 documenta la intervención del Consejo de Seguridad por la cuestión de soberanía.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10880, 12640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué establece el expediente penal y qué cuestión trata la resolución internacional?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10880, 12640)",
+          "characterRange": [
+            10880,
+            12640
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · juicio a Eichmann",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/eichmann-trial"
+        },
+        {
+          "label": "Consejo de Seguridad de la ONU · resolución 138 (1960)",
+          "url": "https://digitallibrary.un.org/nanna/record/112107/files/S_RES_138%281960%29-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0"
+        }
+      ]
+    },
+    {
+      "id": "idea-2359",
+      "title": "Identificación forense de Mengele y revisión de una versión oral",
+      "statement": "Frattini relata el final de la huida de Mengele y menciona una supuesta incineración. Los restos fueron exhumados en 1985. Un análisis de ADN publicado en 1992 respaldó la identificación y ofrece una vía independiente para evaluar ese detalle del relato.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [13550, 14820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué identificaron la exhumación y el análisis genético y cuándo se publicó cada comprobación?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13550, 14820)",
+          "characterRange": [
+            13550,
+            14820
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Museo Conmemorativo del Holocausto de Estados Unidos · huida, muerte e identificación de Josef Mengele",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/josef-mengele"
+        },
+        {
+          "label": "Forensic Science International · identificación de los restos por ADN",
+          "url": "https://doi.org/10.1016/0379-0738%2892%2990148-P"
+        }
+      ]
+    },
+    {
+      "id": "idea-2360",
+      "title": "Correspondencia diplomática como prueba del refugio de antiguos nazis",
+      "statement": "El entrevistado recuerda una lista de personas localizadas en la posguerra que atribuye a la diplomacia británica. La búsqueda de un documento de archivo puede confirmar fecha, procedencia y destinatario. Acreditar protección institucional exige contrastar además el trámite y la respuesta a cada caso.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16100, 18280)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acredita la lista y qué documentación mostraría una decisión de dar refugio o impedir una entrega?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16100, 18280)",
+          "characterRange": [
+            16100,
+            18280
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2361",
+      "title": "Sesgo de visibilidad de los casos de inteligencia",
+      "statement": "Frattini transmite la observación de que la prensa conoce más errores que operaciones consideradas exitosas. El acceso a expedientes, el interés periodístico y las decisiones de desclasificación condicionan qué casos se observan. Una serie de casos públicos no estima una tasa de éxito sin conocer cómo fue seleccionada.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17890, 18990)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimientos de registro o desclasificación permitirían hacer una comparación con denominadores consistentes?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17890, 18990)",
+          "characterRange": [
+            17890,
+            18990
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2362",
+      "title": "Víctima identificada erróneamente y rendición de cuentas en Lillehammer",
+      "statement": "La entrevista presenta la muerte de Ahmed Bouchiki en Noruega como un error de identificación. La comisión noruega ofrece un expediente público para documentar el daño, las decisiones que pudieron reconstruirse y las actuaciones judiciales posteriores.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [18870, 22000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué establece la investigación sobre el error y qué preguntas de responsabilidad quedaron abiertas?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [18870, 22000)",
+          "characterRange": [
+            18870,
+            22000
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Gobierno de Noruega · informe de la comisión de investigación del caso Lillehammer",
+          "url": "https://www.regjeringen.no/no/dokumenter/nou-2000-6/id142668/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2363",
+      "title": "Consecuencias diplomáticas de la crisis de Amán de 1997",
+      "statement": "El invitado recuerda la respuesta jordana al atentado fallido contra Jaled Meshal. La crisis permite estudiar cómo un ataque atribuido a un servicio afecta negociaciones y relaciones entre Estados que habían firmado un tratado de paz.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21930, 24290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones y comunicaciones públicas permiten distinguir daños inmediatos y consecuencias diplomáticas?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21930, 24290)",
+          "characterRange": [
+            21930,
+            24290
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Associated Press · casos históricos atribuidos a Israel y crisis de Amán de 1997",
+          "url": "https://apnews.com/article/ee3e1ab5c15678f391e8763b060ea26d"
+        }
+      ]
+    },
+    {
+      "id": "idea-2364",
+      "title": "Acreditación y condiciones de acceso del corresponsal",
+      "statement": "Frattini relata restricciones y pérdida temporal de acreditación durante su trabajo como corresponsal. Para valorar el alcance de una restricción se pueden examinar normas, expedientes y experiencias de periodistas que trabajaron en el mismo periodo.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [26200, 31270)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones afectaban a la cobertura y cuáles se documentan para ese medio o periodista concreto?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [26200, 31270)",
+          "characterRange": [
+            26200,
+            31270
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2365",
+      "title": "Testimonio de detención y diferencia entre caso y patrón",
+      "statement": "El entrevistado describe una detención y el estado de menores que recuerda haber visto. El testimonio sirve para formular preguntas comprobables. Establecer qué ocurrió, si hubo un patrón y quién tomó decisiones exige contrastes médicos, judiciales o de observadores independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33510, 36940)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros pueden corroborar el caso y con qué datos podría estimarse la frecuencia de situaciones comparables?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33510, 36940)",
+          "characterRange": [
+            33510,
+            36940
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2366",
+      "title": "Prestación de servicios y explicación del respaldo electoral",
+      "statement": "La entrevista atribuye parte del respaldo a Hamás a la provisión de servicios de salud y contrasta dos relatos sobre financiación. Comprobar la historia de un proyecto requiere presupuestos, convenios y obra ejecutada. Medir su efecto electoral exige además identificar el periodo, la población y explicaciones rivales.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [37610, 40150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué demostraría quién financió y prestó un servicio y cómo se podría evaluar su efecto en el voto?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [37610, 40150)",
+          "characterRange": [
+            37610,
+            40150
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2367",
+      "title": "Alto el fuego, violencia posterior y clasificación jurídica",
+      "statement": "Frattini atribuye violencia a actores palestinos durante un alto el fuego y propone una calificación jurídica amplia. Un balance fechado puede registrar hechos y responsables alegados, mientras que cada figura jurídica exige sus propios elementos y pruebas.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [40210, 41920)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué incidente se documentó, qué atribución está corroborada y qué requisitos tendría cada calificación?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [40210, 41920)",
+          "characterRange": [
+            40210,
+            41920
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Human Rights Watch · balance fechado del alto el fuego en Gaza",
+          "url": "https://www.hrw.org/news/2026/10/10/gaza-ceasefire-anniversary-marks-year-of-failed-promises"
+        }
+      ]
+    },
+    {
+      "id": "idea-2368",
+      "title": "Camp David, parámetros de Clinton y Taba como momentos distintos",
+      "statement": "La entrevista presenta un ofrecimiento en una reunión final como explicación del fracaso de las negociaciones. La cronología documental distingue la cumbre de Camp David de julio de 2000, los parámetros de diciembre y las conversaciones de Taba de enero de 2001.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [42080, 44000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué textos existen para cada momento y qué respuestas y reservas constan?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [42080, 44000)",
+          "characterRange": [
+            42080,
+            44000
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca de la ONU · cronología de las negociaciones de 2000 y 2001",
+          "url": "https://www.un.org/unispal/document/auto-insert-202897/"
+        }
+      ]
+    },
+    {
+      "id": "idea-2369",
+      "title": "Traslado de la OLP y causalidad múltiple de la guerra civil libanesa",
+      "statement": "La entrevista conecta el enfrentamiento en Jordania, el traslado de organizaciones palestinas y la guerra en Líbano. Una cronología permite examinar interacciones con tensiones políticas libanesas, milicias, intervenciones externas y decisiones de actores distintos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [45260, 48960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué precedió a la guerra, qué factores agravaron sus fases y con qué fuentes se puede estimar el peso de cada uno?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [45260, 48960)",
+          "characterRange": [
+            45260,
+            48960
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2370",
+      "title": "Operación Litani e invasión de Líbano de 1982",
+      "statement": "Los interlocutores combinan episodios de la presencia israelí en Líbano. La historia de la ONU distingue la intervención de marzo de 1978, asociada al Litani, y la invasión de junio de 1982. Cada etapa tiene decisiones, zonas y respuestas internacionales que se deben fechar por separado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [49310, 50960)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios documenta cada fase y qué registros respaldan los fines que se le atribuyen?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [49310, 50960)",
+          "characterRange": [
+            49310,
+            50960
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "ONU · distinción entre las intervenciones en Líbano de 1978 y 1982",
+          "url": "https://www.un.org/unispal/history2/origins-and-evolution-of-the-palestine-problem/part-iii-1978-1983/"
+        },
+        {
+          "label": "Consejo de Seguridad de la ONU · resolución 1701 (2006)",
+          "url": "https://peacemaker.un.org/en/node/9420"
+        }
+      ]
+    },
+    {
+      "id": "idea-2371",
+      "title": "Observación local y alcance de una afirmación sobre control territorial",
+      "statement": "Frattini usa experiencias de viaje para describir la influencia de grupos armados en Líbano. Una observación situada puede aportar un indicio que conviene comparar con informes por fecha, zona y tipo de autoridad. Presencia, control de servicios, influencia política y soberanía legal exigen mediciones distintas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51240, 55170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten delimitar geográficamente el control de hecho y durante cuánto tiempo?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51240, 55170)",
+          "characterRange": [
+            51240,
+            55170
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Seguridad de la ONU · resolución 1701 (2006)",
+          "url": "https://peacemaker.un.org/en/node/9420"
+        }
+      ]
+    },
+    {
+      "id": "idea-2372",
+      "title": "Ataques contra dispositivos en Líbano y protección de civiles",
+      "statement": "La entrevista valora la capacidad operativa y reconoce la posibilidad de daño a terceros. El Alto Comisionado de la ONU pidió una investigación tras las explosiones de septiembre de 2024. Para evaluar el ataque importan el lugar, la exposición previsible de terceros, el daño documentado y la determinación individual de responsabilidades.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56470, 61580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información verificada permite medir la exposición civil y reconstruir las decisiones sujetas a investigación?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56470, 61580)",
+          "characterRange": [
+            56470,
+            61580
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Alto Comisionado de las Naciones Unidas para los Derechos Humanos · declaración sobre las explosiones en Líbano y Siria",
+          "url": "https://lebanon.un.org/en/278971-comment-un-high-commissioner-human-rights-volker-t%C3%BCrk-explosions-across-lebanon-and-syria"
+        }
+      ]
+    },
+    {
+      "id": "idea-2373",
+      "title": "Alcance observado de Stuxnet y atribución de responsabilidades",
+      "statement": "Frattini describe a Stuxnet como un caso de sabotaje informático industrial y afirma impactos en varios países. Las infecciones observadas, los daños físicos confirmados y la atribución a una entidad concreta requieren pruebas diferentes. La evaluación defensiva prioriza documentar incidentes y sus efectos verificados.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [62760, 66680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros distinguen detección, afectación material y atribución de responsabilidades?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [62760, 66680)",
+          "characterRange": [
+            62760,
+            66680
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2374",
+      "title": "Proyección retrospectiva de un plan de largo alcance",
+      "statement": "El invitado presenta hechos de distintos años como etapas de un plan secreto elaborado décadas antes. Para probar continuidad se requieren documentos fechados, indicios de transmisión entre responsables y decisiones que distingan una estrategia estable de respuestas a circunstancias nuevas.",
+      "kind": "objecion",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [68080, 71020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos acreditarían un plan previo con contenido suficientemente preciso y seguimiento observable?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [68080, 71020)",
+          "characterRange": [
+            68080,
+            71020
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2375",
+      "title": "Represión en Irán y escala de documentación",
+      "statement": "La entrevista combina recuerdos personales y afirmaciones sobre la represión vinculada a las protestas. La misión de la ONU distingue testimonios, hechos comprobados y periodos de investigación. Las cifras de diferentes periodos requieren conservar su fecha, fuente y definición.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [70020, 72210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones fueron corroboradas y qué población y periodo cubre cada cifra?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [70020, 72210)",
+          "characterRange": [
+            70020,
+            72210
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Misión Internacional Independiente de la ONU · informe sobre la represión en Irán de septiembre de 2024",
+          "url": "https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/ffmi-iran/FFM-Iran-Update-13-September-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2376",
+      "title": "Salvaguardias nucleares y alcance de un pronóstico",
+      "statement": "Frattini formula estimaciones sobre el programa de Irán y el posible efecto de sanciones. Evaluar un pronóstico requiere distinguir declaraciones nacionales, inspecciones, cumplimiento de obligaciones y estimaciones de capacidad futura. Cada dato debe conservar fecha y margen de incertidumbre.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [80400, 83680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se mide directamente, qué quedó sin verificar y qué supuestos definen el horizonte proyectado?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [80400, 83680)",
+          "characterRange": [
+            80400,
+            83680
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2377",
+      "title": "Cooperación de inteligencia alegada y escala de atribución",
+      "statement": "La entrevista presenta testimonios de cooperación internacional que el invitado atribuye a fuentes con acceso restringido. Corroborarlos requiere registros independientes que distingan información compartida, decisiones gubernamentales y resultado concreto de cada caso.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [86710, 90040)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué clase de documentación respaldaría cada nivel de cooperación sin inferir autoría a partir de vínculos entre Estados?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [86710, 90040)",
+          "characterRange": [
+            86710,
+            90040
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2378",
+      "title": "Ceuta en 2021, alertas alegadas y calificación política",
+      "statement": "Los interlocutores relacionan la crisis fronteriza con avisos de inteligencia que afirman conocer. El Parlamento Europeo se pronunció sobre el uso de menores durante la crisis migratoria. El contenido y el recorrido de una alerta requieren su propio expediente.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [90110, 92880)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué hechos documentó la resolución y qué registro permitiría verificar un aviso previo y su destinatario?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [90110, 92880)",
+          "characterRange": [
+            90110,
+            92880
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parlamento Europeo · resolución sobre la crisis migratoria de Ceuta de 2021",
+          "url": "https://www.europarl.europa.eu/news/es/press-room/20210604IPR05533/human-rights-breaches-at-the-spanish-moroccan-border-in-russia-and-in-sri-lanka"
+        }
+      ]
+    },
+    {
+      "id": "idea-2379",
+      "title": "Diligencias sobre Pegasus y causalidad alegada en decisiones diplomáticas",
+      "statement": "El invitado junta un procedimiento sobre intrusiones con hipótesis acerca de decisiones posteriores. La memoria de la Audiencia Nacional documenta la reapertura de diligencias en 2024. La declaración de 2022 registra la posición diplomática oficial. La existencia de ambos documentos no acredita un vínculo causal entre los episodios.",
+      "kind": "objecion",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [93160, 95710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia establecería una autoría concreta o una relación causal con una decisión diplomática?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93160, 95710)",
+          "characterRange": [
+            93160,
+            95710
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Audiencia Nacional · memoria de 2024, reapertura de diligencias sobre Pegasus",
+          "url": "https://www.poderjudicial.es/stfls/AUDIENCIA%20NACIONAL/MEMORIAS/20251008%20Memoria%20AN%202024.pdf#page=42"
+        },
+        {
+          "label": "España y Marruecos · declaración conjunta del 7 de abril de 2022",
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2022/070422-declaracion-conjunta-Espana-Marruecos.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2380",
+      "title": "Censo, circunscripción y voto por correo como registros distintos",
+      "statement": "La entrevista plantea sospechas sobre adscripción electoral y voto por correo. La ley regula inscripción censal, circunscripciones y voto postal en disposiciones diferentes. Para verificar una irregularidad concreta hacen falta cifras comparables, auditorías o resoluciones con el ámbito y periodo identificados.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F69",
+        "title": "El lado más oscuro del Mossad que nadie se atreve a contar · Eric Frattini · Vaquero #150",
+        "author": "Eric Frattini y Roberto Vaquero",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [96770, 98720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registros mostrarían un cambio censal legítimo y cuáles acreditarían una infracción verificable?",
+      "evidence": [
+        {
+          "sourceId": "F69",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [96770, 98720)",
+          "characterRange": [
+            96770,
+            98720
+          ],
+          "speaker": "Eric Frattini y Roberto Vaquero",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica del Régimen Electoral General, censo, circunscripciones y voto postal",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
         }
       ]
     }
@@ -132531,6 +133650,258 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Los criterios de recepción se complementan con la historia independiente de cada escrito.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3171",
+      "from": "idea-2353",
+      "to": "idea-0031",
+      "kind": "precisa",
+      "note": "Una reorganización puede distribuir funciones en varias etapas, aun cuando se conmemore una sola fundación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3172",
+      "from": "idea-2354",
+      "to": "idea-0728",
+      "kind": "precisa",
+      "note": "Un recuento institucional debe definir su población y acreditar cualquier atribución individual.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3173",
+      "from": "idea-2355",
+      "to": "idea-0018",
+      "kind": "precisa",
+      "note": "La existencia de una revisión previa se evalúa junto con su autonomía y con mecanismos de rendición de cuentas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3174",
+      "from": "idea-2356",
+      "to": "idea-2353",
+      "kind": "relaciona",
+      "note": "Identificar cuándo comenzó y terminó cada intervención permite seguir qué instituciones hicieron qué.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3175",
+      "from": "idea-2357",
+      "to": "idea-2354",
+      "kind": "relaciona",
+      "note": "Una estimación de recursos tiene utilidad causal cuando se puede relacionar con asignaciones y decisiones observadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3176",
+      "from": "idea-2358",
+      "to": "idea-2355",
+      "kind": "permite_contrastar",
+      "note": "Un proceso público y el examen diplomático permiten observar controles y controversias que una decisión secreta deja fuera del registro público.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3177",
+      "from": "idea-2359",
+      "to": "idea-2358",
+      "kind": "permite_contrastar",
+      "note": "Una trayectoria documentada termina en un juicio en un caso y en una identificación forense en el otro.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3178",
+      "from": "idea-2360",
+      "to": "idea-2359",
+      "kind": "relaciona",
+      "note": "La localización documental de una persona y las medidas adoptadas por autoridades requieren registros diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3179",
+      "from": "idea-2361",
+      "to": "idea-2357",
+      "kind": "requiere_prueba",
+      "note": "Explicar la selección de los casos públicos es necesario antes de inferir prioridades o desempeño.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3180",
+      "from": "idea-2362",
+      "to": "idea-2361",
+      "kind": "ejemplifica",
+      "note": "Un caso visible por sus consecuencias judiciales ayuda a entender el mecanismo que selecciona qué se conoce.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3181",
+      "from": "idea-2363",
+      "to": "idea-2362",
+      "kind": "permite_contrastar",
+      "note": "Ambos casos generaron respuestas del Estado anfitrión, con mecanismos de rendición de cuentas distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3182",
+      "from": "idea-2364",
+      "to": "idea-2361",
+      "kind": "relaciona",
+      "note": "El acceso a un lugar o un expediente condiciona qué observaciones registra la prensa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3183",
+      "from": "idea-2365",
+      "to": "idea-2364",
+      "kind": "precisa",
+      "note": "Un testimonio directo gana precisión al identificar qué observó y en qué condiciones tuvo acceso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3184",
+      "from": "idea-2366",
+      "to": "idea-2365",
+      "kind": "relaciona",
+      "note": "La observación de un caso permite formular una hipótesis que necesita datos de alcance poblacional para generalizarse.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3185",
+      "from": "idea-2367",
+      "to": "idea-1205",
+      "kind": "precisa",
+      "note": "La protección civil y la atribución jurídica deben mantenerse al cambiar el autor alegado o la fase del conflicto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3186",
+      "from": "idea-2368",
+      "to": "idea-2363",
+      "kind": "relaciona",
+      "note": "Reconstruir una negociación a través de documentos fechados permite distinguir decisiones y consecuencias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3187",
+      "from": "idea-2369",
+      "to": "idea-2368",
+      "kind": "relaciona",
+      "note": "La secuencia precisa permite probar explicaciones históricas que condensan varias etapas en una sola.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3188",
+      "from": "idea-2370",
+      "to": "idea-2369",
+      "kind": "precisa",
+      "note": "Separar intervenciones evita asignar al mismo episodio decisiones que ocurrieron en años distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3189",
+      "from": "idea-2371",
+      "to": "idea-2370",
+      "kind": "relaciona",
+      "note": "La trayectoria de las intervenciones no determina por sí sola el control que se observa en una fecha posterior.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3190",
+      "from": "idea-2372",
+      "to": "idea-2367",
+      "kind": "relaciona",
+      "note": "La identificación de víctimas y responsables se documenta por incidente y antes de avanzar a una calificación jurídica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3191",
+      "from": "idea-2373",
+      "to": "idea-0909",
+      "kind": "precisa",
+      "note": "Separar el hallazgo de software del daño verificado permite cuantificar el alcance con una base reproducible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3192",
+      "from": "idea-2374",
+      "to": "idea-2357",
+      "kind": "relaciona",
+      "note": "Un relato retrospectivo de prioridades puede formular hipótesis que se deben comprobar con decisiones fechadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3193",
+      "from": "idea-2375",
+      "to": "idea-2365",
+      "kind": "ejemplifica",
+      "note": "Un caso directamente observado aporta una clase de evidencia y una misión documenta otra escala de atribución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3194",
+      "from": "idea-2376",
+      "to": "idea-0332",
+      "kind": "precisa",
+      "note": "Las capacidades observadas y las decisiones futuras cumplen papeles distintos en un razonamiento sobre disuasión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3195",
+      "from": "idea-2377",
+      "to": "idea-0068",
+      "kind": "precisa",
+      "note": "Una relación estable no acredita por sí sola participación en un episodio específico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3196",
+      "from": "idea-2378",
+      "to": "idea-0721",
+      "kind": "ejemplifica",
+      "note": "La documentación de un episodio migratorio y la de una advertencia administrativa se verifican por caminos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3197",
+      "from": "idea-2379",
+      "to": "idea-2220",
+      "kind": "precisa",
+      "note": "Un cambio oficial y una diligencia judicial necesitan un nexo documentado para integrarse en una explicación causal.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3198",
+      "from": "idea-2380",
+      "to": "idea-2379",
+      "kind": "relaciona",
+      "note": "La existencia de un procedimiento conocido permite formular preguntas comprobables en vez de atribuir un patrón general a partir de un rumor.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -137057,6 +138428,100 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 125.314 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. El análisis compara los pasajes citados con sus textos y registra las inferencias cronológicas, históricas y artísticas como tales. Sigue pendiente el cotejo audiovisual."
+    },
+    "F69": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "2e1f648f769aabdbb941d8d29ac54c3ef88ef7ce10aac812cd285d3b5043eb1f",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 99744,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 9700,
+          "sha256": "55a0b5b92de3989d9aa2ea8688adda603a5d062d2290e755b4a7d31af91699ed",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cabecera, formación de servicios, estimaciones de personal, control alegado y evacuaciones de la comunidad Beta Israel."
+        },
+        {
+          "start": 9700,
+          "end": 18800,
+          "sha256": "09dd618c33ce2bd93b118dbd5434246ebc62a7e4a75a1bcac83baa84f7541bf3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Cambios de prioridades, Eichmann, Cukurs, Mengele, Skorzeny, refugio en España y sesgo de información pública."
+        },
+        {
+          "start": 18800,
+          "end": 26200,
+          "sha256": "14947d70a70996ff6e5dec7ea64505c7cf8186c26ace37201e538af02b08307f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Múnich, Lillehammer, crisis con Jordania y atribuciones sobre muertes en Gaza."
+        },
+        {
+          "start": 26200,
+          "end": 40200,
+          "sha256": "50dc57860e7b29ab7e9cfd8a909d440181c3c9a72285dd86a840f087290b43c3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Corresponsalía, acreditaciones, detención alegada y explicaciones del respaldo a Hamás."
+        },
+        {
+          "start": 40200,
+          "end": 48500,
+          "sha256": "89cb658d44578cfe842e93507192d0796f3c36755b65199329d1c33ef1047130",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Alto el fuego, violencia entre facciones, negociaciones de 2000, Jordania y guerra civil libanesa."
+        },
+        {
+          "start": 48500,
+          "end": 56900,
+          "sha256": "2240d79fd9aff64990746a91ef3f8de1b31ef025a05f6360a749dfd0c18e7796",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Intervenciones en Líbano, memoria de guerra, autoridad y observaciones de viaje."
+        },
+        {
+          "start": 56900,
+          "end": 67700,
+          "sha256": "45ee23bd8dd46f076494c3f3dd0ed27721c5671755e79c9db7eab3e457c6b0ad",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ataques contra dispositivos en Líbano, consecuencias civiles, secreto y daños informáticos industriales."
+        },
+        {
+          "start": 67700,
+          "end": 81150,
+          "sha256": "50fc50c54d04ca06028eb2590aed3ca918bc2b00b5ce056a2c523c6a4e7f9b9d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Irán, hipótesis sobre decisiones del gobierno, represión, disuasión y efectos alegados sobre servicios civiles."
+        },
+        {
+          "start": 81150,
+          "end": 91200,
+          "sha256": "dac3eeb9e0607227c220d4ad37efd5e9051b42e09bba49ac2d24658fae999663",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Salvaguardias, límites de pronóstico, testimonios sobre cooperación y afirmaciones sobre alertas de inteligencia."
+        },
+        {
+          "start": 91200,
+          "end": 99744,
+          "sha256": "a93069f33be3085b38b72633b0d051f3e9f571f5d077ab028bf7b3c4d6611a3d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ceuta, relaciones con Marruecos, rumores políticos, censo y voto por correo, cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 99.744 caracteres UTF-16 de los subtítulos recuperados sin minutaje, con la cabecera interna. Se documentan casos de interés histórico, límites de atribución, consecuencias para civiles y controles institucionales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
