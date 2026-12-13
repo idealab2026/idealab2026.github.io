@@ -52786,6 +52786,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El invitado recurre a su experiencia para defender su criterio. El episodio permite aplicar a esas afirmaciones la misma verificación que a las de otros divulgadores."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [104300, 106200)",
+          "characterRange": [
+            104300,
+            106200
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Frattini pide distinguir escenas imaginadas de afirmaciones históricas que pueden comprobarse con documentos."
         }
       ]
     },
@@ -52818,6 +52831,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41680, 43850)",
+          "characterRange": [
+            41680,
+            43850
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Para ilustrar la negociación previa a la votación, Frattini presenta apoyos hipotéticos entre colectivos y alude al peso de grupos de distinto tamaño."
         }
       ]
     },
@@ -55833,6 +55859,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Baños interpreta los mensajes cambiantes de Trump como una forma de mantener la atención de públicos diversos."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [53600, 55590)",
+          "characterRange": [
+            53600,
+            55590
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación compara declaraciones públicas a los fieles y gestiones de la Santa Sede por canales diplomáticos."
         }
       ]
     },
@@ -55865,6 +55904,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [13310, 14960)",
+          "characterRange": [
+            13310,
+            14960
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Frattini diferencia un encuentro oficial entre jefes de Estado y la relación personal que les atribuye."
         }
       ]
     },
@@ -55897,6 +55949,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [86160, 88270)",
+          "characterRange": [
+            86160,
+            88270
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Los interlocutores discuten hasta qué punto los comentarios de seguidores reflejan a una sociedad. La participación en los comentarios no da por sí sola una muestra representativa."
         }
       ]
     },
@@ -57544,6 +57609,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [131750, 133490)",
+          "characterRange": [
+            131750,
+            133490
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La parte final contrapone los límites que el entrevistado percibe en distintos medios y los relaciona con cambios en sus propias intervenciones."
         }
       ]
     },
@@ -58003,6 +58081,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [91800, 97430)",
+          "characterRange": [
+            91800,
+            97430
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La conversación registra perfiles propuestos para la sucesión. Sus criterios se pueden comparar con el resultado oficial."
         }
       ]
     },
@@ -58189,6 +58280,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [96300, 97230)",
+          "characterRange": [
+            96300,
+            97230
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado menciona la Agenda 2030 al hablar de prioridades de un futuro pontificado y describe temas que espera ver en su comunicación."
         }
       ],
       "documentaryReferences": [
@@ -60937,6 +61041,1396 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Edmond de Rothschild · identidad, propiedad y dimensión del grupo",
           "url": "https://www.edmond-de-rothschild.com/en/who-we-are"
+        }
+      ]
+    },
+    {
+      "id": "idea-1303",
+      "title": "Residencia de un pontífice y acceso cotidiano a la autoridad",
+      "statement": "Frattini interpreta la elección de Santa Marta como un gesto de austeridad que también modificó el contacto cotidiano con personal y visitantes. Para apreciar su alcance conviene separar decisiones sobre residencia, acceso y funciones formales del cargo.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [2450, 5530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prácticas cambiaron con el traslado y qué decisión las documenta?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [2450, 5530)",
+          "characterRange": [
+            2450,
+            5530
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1304",
+      "title": "Voluntad testamentaria y aplicación de un rito funerario",
+      "statement": "La entrevista interpreta la sencillez del funeral de Francisco como continuidad de sus decisiones personales. El testamento publicado precisa el lugar y la forma de la sepultura. Para atribuirle otros aspectos de la ceremonia conviene cotejar el testamento con el rito y el registro de lo realizado.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [5600, 6710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión se lee expresamente en el testamento y qué elemento se acredita por el acta de la ceremonia?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [5600, 6710)",
+          "characterRange": [
+            5600,
+            6710
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · testamento de Francisco sobre su sepultura",
+          "url": "https://press.vatican.va/content/francesco/es/speeches/2025/april/documents/20250421-testamento-francesco.html"
+        },
+        {
+          "label": "Acta Apostolicae Sedis · documentos de la sede vacante de 2025",
+          "url": "https://www.vatican.va/archive/aas/documents/2025/acta-sede-vacante2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1305",
+      "title": "Biografía, memoria del barrio y fuentes de una anécdota",
+      "statement": "Frattini usa recuerdos del barrio de Flores, referencias familiares y un relato sobre un viaje frustrado para presentar la infancia de Jorge Bergoglio. Cada tipo de indicio acredita algo distinto. Los episodios transmitidos oralmente se contrastan con fechas, registros y testimonios independientes.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [6810, 9790)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué detalle está respaldado por la biografía y cuál requiere un registro contemporáneo adicional?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6810, 9790)",
+          "characterRange": [
+            6810,
+            9790
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · biografía de Francisco",
+          "url": "https://www.vatican.va/content/francesco/it/biography/documents/papa-francesco-biografia-bergoglio.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1306",
+      "title": "Formación de una orden religiosa y relación con la autoridad pontificia",
+      "statement": "Frattini vincula la trayectoria jesuita de Francisco con la disciplina, la formación y el modo de gobierno de esa orden. Para examinar la relación institucional conviene identificar las reglas de formación, las competencias internas y los actos pontificios en situaciones específicas.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10110, 12520)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regla regula el nombramiento citado y qué acto oficial documenta cada intervención?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10110, 12520)",
+          "characterRange": [
+            10110,
+            12520
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1307",
+      "title": "Reunión diplomática, relación personal y calendario de viajes",
+      "statement": "La entrevista interpreta la ausencia de visitas de Francisco a ciertos países a partir de sus relaciones con autoridades civiles y eclesiásticas. Una audiencia, una invitación y la decisión de viajar se pueden documentar por separado. La motivación requiere indicios adicionales.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12565, 15930)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué viajes e invitaciones están documentados y qué evidencia permite atribuir la decisión al motivo propuesto?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12565, 15930)",
+          "characterRange": [
+            12565,
+            15930
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1308",
+      "title": "Representación de las periferias y distribución efectiva de competencias",
+      "statement": "Frattini interpreta la atención de Francisco a comunidades alejadas de Roma como una estrategia de descentralización. Para contrastar esa interpretación se pueden comparar nombramientos, procedencia de las personas designadas, facultades delegadas y capacidad efectiva de decisión de las instituciones locales.",
+      "kind": "tesis",
+      "domain": "Instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [16310, 19180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencia cambió de órgano o de ámbito territorial y qué ejercicio efectivo se puede documentar?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [16310, 19180)",
+          "characterRange": [
+            16310,
+            19180
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Praedicate Evangelium",
+          "url": "https://press.vatican.va/content/francesco/es/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1309",
+      "title": "Reformas de un pontificado, punto de partida y horizonte de evaluación",
+      "statement": "Frattini cuestiona la rapidez con que un balance periodístico atribuye reformas a un pontificado. Propone seguir la continuidad entre pontífices y el tiempo que transcurre entre norma y resultados. El punto de partida y el plazo deben hacerse explícitos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19165, 20975)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio comenzó antes del mandato y qué parte se promulgó o ejecutó dentro de él?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19165, 20975)",
+          "characterRange": [
+            19165,
+            20975
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1310",
+      "title": "Renuncia pública, fecha de efectividad y apertura de sede vacante",
+      "statement": "El entrevistado compara precedentes y noticias de posibles renuncias con la de Benedicto XVI. La declaración de 11 de febrero de 2013 anunció la renuncia y situó su efecto el 28 de febrero. Esa documentación permite distinguir intención, acto comunicado y apertura de la sede vacante.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21110, 23130)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto fue comunicado y cuál fijó el momento a partir del que actúan los órganos de la sede vacante?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21110, 23130)",
+          "characterRange": [
+            21110,
+            23130
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · declaración de renuncia de Benedicto XVI de 11 de febrero de 2013",
+          "url": "https://www.vatican.va/content/benedict-xvi/en/speeches/2013/february/documents/hf_ben-xvi_spe_20130211_declaratio.html"
+        },
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1311",
+      "title": "Comisión económica, acceso a información y seguimiento de recomendaciones",
+      "statement": "Frattini presenta a la COSEA como un intento de revisar las cuentas de los organismos vaticanos. El quirógrafo de 2013 documenta su mandato y la obligación de transmitir información. Las reformas formales de 2014 permiten seguir cambios institucionales. Cada afirmación sobre obstáculos o resultados necesita sus propios registros.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [22970, 24690)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información solicitó la comisión y qué medidas posteriores pueden relacionarse con sus recomendaciones?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [22970, 24690)",
+          "characterRange": [
+            22970,
+            24690
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución de la comisión de estudio económico de 2013",
+          "url": "https://www.vatican.va/content/francesco/es/letters/2013/documents/papa-francesco_20130718_chirografo-commissione-economica.html"
+        },
+        {
+          "label": "Santa Sede · documento de 2014 sobre competencias de la Secretaría de Asuntos Económicos",
+          "url": "https://press.vatican.va/content/francesco/es/motu_proprio/documents/papa-francesco-motu-proprio_20140708_trasferimento-apsa.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1312",
+      "title": "Discernimiento pastoral y acceso a sacramentos tras un nuevo matrimonio",
+      "statement": "El entrevistado presenta la regulación relativa a divorciados vueltos a casar como una exclusión uniforme. El capítulo octavo de Amoris laetitia y los criterios pastorales de Buenos Aires permiten precisar el alcance del discernimiento y la posible vía sacramental en casos concretos.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [24840, 27300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué corresponde a una regla general y qué debe examinarse en un caso al aplicar estos criterios?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [24840, 27300)",
+          "characterRange": [
+            24840,
+            27300
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · Amoris laetitia, capítulo octavo y nota 351",
+          "url": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf"
+        },
+        {
+          "label": "Santa Sede · carta y criterios de la región pastoral de Buenos Aires",
+          "url": "https://www.vatican.va/content/francesco/es/letters/2016/documents/papa-francesco_20160905_regione-pastorale-buenos-aires.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1313",
+      "title": "Orientación sobre el bautismo y práctica pastoral local",
+      "statement": "Frattini cita experiencias de acceso desigual al bautismo y propone una regla explícita. Las respuestas del Dicasterio para la Doctrina de la Fe de 2023 abordan el bautismo de menores con progenitores del mismo sexo bajo las condiciones generales de educación en la fe. Una decisión parroquial concreta requiere su propio contexto.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [27140, 29610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué criterio oficial se aplicaba y qué diferencia puede observarse entre la orientación y la decisión local?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [27140, 29610)",
+          "characterRange": [
+            27140,
+            29610
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Dicasterio para la Doctrina de la Fe · respuesta oficial a monseñor José Negri, pregunta 4",
+          "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_20231031-documento-mons-negri_en.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1314",
+      "title": "Plenitud de potestad formal y obstáculos de implementación",
+      "statement": "La entrevista discute el contraste entre la facultad formal del pontífice y la oposición que Frattini atribuye a sectores internos. La Ley Fundamental define la potestad del soberano de la Ciudad del Vaticano. Las competencias eclesiásticas y la ejecución de cada norma se estudian en sus instrumentos propios.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [29730, 32090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué potestad corresponde a cada institución y qué indicio documenta un obstáculo para aplicarla?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [29730, 32090)",
+          "characterRange": [
+            29730,
+            32090
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · Ley Fundamental del Estado de la Ciudad del Vaticano de 2023",
+          "url": "https://www.vatican.va/content/francesco/it/motu_proprio/documents/20230513-legge-fond-scv.html"
+        },
+        {
+          "label": "Santa Sede · constitución apostólica Praedicate Evangelium",
+          "url": "https://press.vatican.va/content/francesco/es/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1315",
+      "title": "Nombramientos, traslado de cargos y cambios efectivos de influencia",
+      "statement": "Frattini interpreta algunos traslados como instrumentos de reorganización del poder interno. Las atribuciones y el mandato de los cargos anterior y posterior permiten contrastar el cambio. La motivación de cada nombramiento exige documentación adicional.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [31500, 33135)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencias perdió o ganó la persona en cada traslado y qué motivo consta por escrito?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [31500, 33135)",
+          "characterRange": [
+            31500,
+            33135
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1316",
+      "title": "Recuento de electores, fecha de corte y asistencia al cónclave",
+      "statement": "La entrevista advierte que una lista de cardenales elegibles puede cambiar respecto al conjunto presente en la elección. La edad al comienzo de la sede vacante, la condición de elector y la asistencia efectiva son variables diferentes.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [34010, 36110)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conjunto corresponde a la fecha de la lista y qué acta identifica a quienes concurrieron?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [34010, 36110)",
+          "characterRange": [
+            34010,
+            36110
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        },
+        {
+          "label": "Acta Apostolicae Sedis · documentos de la sede vacante de 2025",
+          "url": "https://www.vatican.va/archive/aas/documents/2025/acta-sede-vacante2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1317",
+      "title": "Visibilidad de una candidatura y resultado de un voto secreto",
+      "statement": "Frattini presenta las candidaturas difundidas por la prensa como un indicio sujeto a sesgo y atribuye a la cobertura posibles efectos en apoyos. El resultado registrado y las menciones anteriores se pueden comparar. La preferencia de cada elector requiere evidencia independiente.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [36125, 38460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué candidaturas destacaron antes del cónclave y qué evidencia vincula esa cobertura con decisiones concretas?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [36125, 38460)",
+          "characterRange": [
+            36125,
+            38460
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1318",
+      "title": "Umbral cualificado y coalición capaz de impedir una elección",
+      "statement": "Frattini utiliza el caso de 2005 para ilustrar cómo un bloque puede dificultar que otra candidatura alcance una mayoría de dos tercios. El umbral documenta la posibilidad matemática. Las preferencias y negociaciones atribuidas a un escrutinio reservado requieren prueba distinta.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38535, 40290)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué tamaño de bloque impide alcanzar el umbral y qué evidencia se tiene de su existencia en el caso concreto?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38535, 40290)",
+          "characterRange": [
+            38535,
+            40290
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1319",
+      "title": "Congregaciones generales, voz consultiva y órgano elector",
+      "statement": "El episodio describe las reuniones antes del cónclave y el posible papel de cardenales que carecen de voto. La constitución regula la deliberación general y la elección. Los apoyos contados de manera informal requieren corroboración.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [41100, 46720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué participantes pueden intervenir en cada fase y qué órgano toma la decisión?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [41100, 46720)",
+          "characterRange": [
+            41100,
+            46720
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1320",
+      "title": "Secreto del escrutinio y contraste de versiones sobre apoyos",
+      "statement": "Frattini relata el uso de fuentes informales para seguir los cónclaves y aclara que existen reglas de confidencialidad. Un relato de segunda mano puede guiar preguntas. La publicación debe delimitar su atribución y qué elementos verifica por otras vías.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44280, 47815)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación directa, documento o fuente independiente respalda cada afirmación sobre las conversaciones privadas?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44280, 47815)",
+          "characterRange": [
+            44280,
+            47815
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1321",
+      "title": "Mayoría de dos tercios en el cónclave incluso en votaciones finales",
+      "statement": "Frattini plantea que tras varios días podría bastar una mayoría absoluta. Normas nonnullas restablece y confirma la exigencia de dos tercios. Si el procedimiento queda restringido a dos nombres en una fase posterior, también exige una mayoría cualificada para la elección válida.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48770, 50020)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué regla se aplica en cada fase y cómo se calcula el umbral cuando cambia quién puede votar?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48770, 50020)",
+          "characterRange": [
+            48770,
+            50020
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · Normas nonnullas de Benedicto XVI, incluidos los cambios de 2013",
+          "url": "https://www.vatican.va/content/benedict-xvi/es/motu_proprio/documents/hf_ben-xvi_motu-proprio_20130222_normas-nonnullas.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1322",
+      "title": "Audiencia religiosa, alcance del mensaje e influencia medida",
+      "statement": "La conversación aproxima el poder de un pontífice al de un comunicador con una gran audiencia. El número de fieles ofrece una medida de alcance potencial. La recepción, las variaciones locales y el efecto sobre decisiones requieren indicadores adicionales.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [51460, 53620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué proporción de la audiencia recibió el mensaje y qué cambio se puede atribuir a esa exposición?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [51460, 53620)",
+          "characterRange": [
+            51460,
+            53620
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1323",
+      "title": "Mensaje pastoral sobre migración y acción diplomática discreta",
+      "statement": "Frattini contrapone la carta sobre las deportaciones en Estados Unidos con la discreción que atribuye a otras gestiones de la Santa Sede. La carta a los obispos verifica el mensaje público. Los efectos de una gestión discreta se evalúan mediante acuerdos, resultados y testimonios contrastables.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [53655, 55350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué se puede atribuir a una carta pública y qué requiere confirmación sobre el resultado de una negociación?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [53655, 55350)",
+          "characterRange": [
+            53655,
+            55350
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · carta de Francisco a los obispos de Estados Unidos de febrero de 2025",
+          "url": "https://www.vatican.va/content/francesco/es/letters/2025/documents/20250210-lettera-vescovi-usa.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1324",
+      "title": "Papel de una autoridad religiosa durante una dictadura y evidencia archivística",
+      "statement": "Frattini repasa versiones públicas sobre la actuación de Bergoglio durante la dictadura argentina. Para valorarlas hay que distinguir las atribuciones de terceros, el momento en que se conoció cada suceso y los actos acreditados mediante testimonios o registros independientes.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56880, 59140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentos fechan el conocimiento de los hechos, las facultades disponibles y las intervenciones que se alegan?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56880, 59140)",
+          "characterRange": [
+            56880,
+            59140
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1325",
+      "title": "Traslados, registro de avisos y responsabilidad ante denuncias de abusos",
+      "statement": "La entrevista usa Boston para discutir la gestión de denuncias y los traslados de personal. El informe de la Fiscalía de Massachusetts permite contrastar cómo se recibieron y trataron avisos en esa diócesis. El análisis atiende a protección de víctimas, actuaciones documentadas y supervisión con independencia.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [60550, 65300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aviso llegó al órgano responsable y qué medida se adoptó antes de un nuevo destino?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [60550, 65300)",
+          "characterRange": [
+            60550,
+            65300
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fiscalía de Massachusetts · informe sobre la respuesta institucional en Boston",
+          "url": "https://www.mass.gov/doc/the-sexual-abuse-of-children-in-the-roman-catholic-archdiocese-of-boston/download"
+        }
+      ]
+    },
+    {
+      "id": "idea-1326",
+      "title": "Investigación externa y rectificación institucional en el caso chileno",
+      "statement": "El episodio discute cómo respondió Francisco a denuncias en Chile. En su carta de abril de 2018 reconoció errores de valoración tras recibir el informe de los enviados y convocó a los obispos. Ese acto se puede contrastar aparte de los conocimientos y responsabilidades que se atribuyen personalmente.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65600, 67760)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió tras el informe y qué medida verificable siguió a la rectificación?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65600, 67760)",
+          "characterRange": [
+            65600,
+            67760
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · carta de Francisco a los obispos de Chile tras recibir el informe",
+          "url": "https://www.vatican.va/content/francesco/es/letters/2018/documents/papa-francesco_20180408_lettera-vescovi-cile.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1327",
+      "title": "Procedimiento eclesiástico de denuncia y resultados comprobables",
+      "statement": "Frattini interpreta las respuestas a abusos como una continuidad entre pontificados. La versión de 2023 de Vos estis lux mundi establece procedimientos y categorías de personas cubiertas. Su aplicación requiere examinar acceso a canales, seguimiento, garantías y resultados en casos debidamente documentados.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [68600, 70305)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué paso se añadió o modificó y qué evidencia permite evaluar su aplicación sin exponer a las víctimas?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [68600, 70305)",
+          "characterRange": [
+            68600,
+            70305
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · texto actualizado de Vos estis lux mundi",
+          "url": "https://www.vatican.va/content/francesco/es/motu_proprio/documents/20230325-motu-proprio-vos-estis-lux-mundi-aggiornato.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1328",
+      "title": "Presidencia del Governatorato, prefectura y funciones sacramentales",
+      "statement": "La conversación reúne nombramientos de mujeres con el debate sobre ordenación. Raffaella Petrini asumió la presidencia del Governatorato y Simona Brambilla fue nombrada prefecta de un dicasterio. Los cargos administrativos, las funciones de gobierno y el acceso a la ordenación se rigen por decisiones diferentes.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [69680, 72400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones confiere cada nombramiento y qué instrumento regula la ordenación?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69680, 72400)",
+          "characterRange": [
+            69680,
+            72400
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Estado de la Ciudad del Vaticano · nombramiento de Raffaella Petrini",
+          "url": "https://vaticanstate.va/it/novita/1487-papa-francesco-ha-nominato-sr-raffaella-petrini-presidente-della-pontificia-commissione-per-lo-stato-della-citta-del-vaticano-e-presidente-del-governatorato.html"
+        },
+        {
+          "label": "Vatican News · referencia al nombramiento de Simona Brambilla",
+          "url": "https://www.vaticannews.va/en/pope/news/2025-01/pope-francis-interview-fazio-woman-governatorate-head.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1329",
+      "title": "Agenda social de un pontificado y medición de sus resultados",
+      "statement": "Frattini reclama indicadores para valorar el legado sobre pobreza, migración y ecología. Laudato si’ permite identificar propuestas sobre cuidado ambiental y vulnerabilidad social. Los programas financiados, beneficiarios, acciones y efectos deben acreditarse mediante registros distintos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [73030, 77100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetivo aparece en el documento y qué evidencia permite seguir acciones y resultados asociados?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [73030, 77100)",
+          "characterRange": [
+            73030,
+            77100
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · carta encíclica Laudato si’",
+          "url": "https://www.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1330",
+      "title": "Pontífices de ficción y criterios para evaluar a un dirigente real",
+      "statement": "El entrevistado usa pontífices literarios como referentes morales de su libro y contrapone esas expectativas al funcionamiento de instituciones reales. Las escenas de una novela permiten examinar ideales y decisiones narrativas. La evaluación histórica se hace con actos y restricciones documentados.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [77800, 81330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ideal expresa la obra de ficción y qué evidencia sería necesaria para afirmar que se realizó una decisión equivalente?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [77800, 81330)",
+          "characterRange": [
+            77800,
+            81330
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1331",
+      "title": "Diversidad de comunidades y aplicación de orientaciones religiosas",
+      "statement": "Frattini propone que una institución religiosa universal tome en cuenta contextos sociales locales al aplicar sus orientaciones. Para comprobar cómo se manifiesta esa diversidad es posible comparar prácticas, composición de las comunidades y ámbitos de decisión sin atribuirles actitudes uniformes.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [81670, 84900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión puede adaptarse al contexto local y qué práctica documentada permite comparar su aplicación?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [81670, 84900)",
+          "characterRange": [
+            81670,
+            84900
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1332",
+      "title": "Perfil esperado del sucesor y elección documentada de mayo de 2025",
+      "statement": "Grabado antes del cónclave, el episodio debate edad, experiencia y procedencia plausibles para el sucesor. El registro oficial documenta que el cónclave empezó el 7 de mayo y eligió el 8 a Robert Francis Prevost, León XIV. Se puede evaluar qué rasgos quedaron concretamente previstos.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [92175, 98210)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué atributos se habían pronosticado y cuáles identifica la biografía oficial del elegido?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [92175, 98210)",
+          "characterRange": [
+            92175,
+            98210
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · biografía de León XIV y fecha de elección",
+          "url": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html"
+        },
+        {
+          "label": "Acta Apostolicae Sedis · documentos de la sede vacante de 2025",
+          "url": "https://www.vatican.va/archive/aas/documents/2025/acta-sede-vacante2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1333",
+      "title": "Convivencia de un pontífice reinante con un papa emérito",
+      "statement": "La entrevista examina los contactos entre Francisco y Benedicto XVI tras la renuncia. La biografía oficial registra encuentros y permite establecer su cronología. Las atribuciones sobre el contenido privado de esos encuentros requieren fuentes adicionales.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [97290, 100350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué funciones conservó el emérito y qué encuentros o comunicaciones figuran en documentos contemporáneos?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [97290, 100350)",
+          "characterRange": [
+            97290,
+            100350
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · biografía de Francisco",
+          "url": "https://www.vatican.va/content/francesco/it/biography/documents/papa-francesco-biografia-bergoglio.html"
+        },
+        {
+          "label": "Santa Sede · declaración de renuncia de Benedicto XVI de 11 de febrero de 2013",
+          "url": "https://www.vatican.va/content/benedict-xvi/en/speeches/2013/february/documents/hf_ben-xvi_spe_20130211_declaratio.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1334",
+      "title": "Carta de contingencia y renuncia pontificia efectiva",
+      "statement": "El invitado distingue entre la noticia de una carta de renuncia condicional atribuida a Francisco y el cese de un pontífice. El precedente público de Benedicto XVI permite identificar una declaración libre con fecha de efecto y convocatoria posterior. Para evaluar el otro caso harían falta su texto y las condiciones jurídicas aplicables.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [100270, 102340)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto de renuncia está disponible para su examen y qué condición de efectividad se podría verificar?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [100270, 102340)",
+          "characterRange": [
+            100270,
+            102340
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · declaración de renuncia de Benedicto XVI de 11 de febrero de 2013",
+          "url": "https://www.vatican.va/content/benedict-xvi/en/speeches/2013/february/documents/hf_ben-xvi_spe_20130211_declaratio.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1335",
+      "title": "Autoría editorial, colaboración y atribución de una postura",
+      "statement": "Frattini usa una controversia sobre los créditos de un libro para discutir cuándo un texto representa la postura de un autor. Para contrastarla hay que separar el contenido aportado, el permiso de publicación, el crédito visible y las declaraciones posteriores.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [102080, 106080)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué versión de la obra precisa el aporte y qué documento autoriza el crédito atribuido?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [102080, 106080)",
+          "characterRange": [
+            102080,
+            106080
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1336",
+      "title": "Elección, aceptación del cargo y comienzo del nuevo pontificado",
+      "statement": "La entrevista señala que la persona elegida puede aceptar el cargo. La constitución sobre el cónclave prescribe quién solicita el consentimiento y cómo se documenta. Las reglas de aceptación se distinguen de las que regulan la asistencia de electores.",
+      "kind": "concepto",
+      "domain": "Derecho e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [106250, 107810)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto de aceptación establece la constitución y quién tiene la función de solicitarlo?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [106250, 107810)",
+          "characterRange": [
+            106250,
+            107810
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Santa Sede · constitución apostólica Universi Dominici Gregis",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1337",
+      "title": "Comunicado institucional y verificación mediante fuentes propias",
+      "statement": "Frattini contrapone las declaraciones de portavoces con su trabajo a través de contactos propios. Los boletines sirven para verificar lo que la institución comunicó. Para atribuir hechos fuera del comunicado importan corroboración y trazabilidad de las fuentes.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [108075, 110795)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información añade una fuente independiente y qué parte puede contrastarse con un registro fechado?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [108075, 110795)",
+          "characterRange": [
+            108075,
+            110795
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1338",
+      "title": "Coordinación editorial y ventanas de publicación en varios países",
+      "statement": "Frattini describe cómo la preparación del capítulo final y la distribución de su libro dependieron de calendarios de distintas editoriales. El proceso distingue cierre de manuscrito, imprenta, distribución y ventas en cada mercado.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [110795, 117480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión condicionó el calendario y qué etapa puede verificarse en cada país?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [110795, 117480)",
+          "characterRange": [
+            110795,
+            117480
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1339",
+      "title": "Participación en una expedición y alcance de los testimonios de bienestar",
+      "statement": "El entrevistado describe expediciones colectivas como actividades de acompañamiento y superación. Los relatos permiten conocer experiencias individuales. Para evaluar el efecto de un programa se requiere definir qué se mide y proteger los datos de las personas participantes.",
+      "kind": "concepto",
+      "domain": "Sociedad",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [118520, 120515)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué indicador de participación o bienestar puede recogerse con consentimiento y cómo se compara con el punto de partida?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [118520, 120515)",
+          "characterRange": [
+            118520,
+            120515
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1340",
+      "title": "Formato de entrevista y autocontención según el medio",
+      "statement": "En el cierre, Frattini atribuye diferencias en sus intervenciones al contexto de cada medio y al formato del programa. La comparación puede revisar tiempo de respuesta, política de edición y contenido publicado antes de inferir el motivo de esas diferencias.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F34",
+        "title": "Luces y Sombras del Papa Francisco - Eric Frattini",
+        "author": "Eric Frattini y el entrevistador",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [131610, 133710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio se observa al comparar respuestas a la misma pregunta y cómo se puede comprobar si se originó en edición o en la respuesta?",
+      "evidence": [
+        {
+          "sourceId": "F34",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [131610, 133710)",
+          "characterRange": [
+            131610,
+            133710
+          ],
+          "speaker": "Eric Frattini y el entrevistador",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -80453,6 +81947,348 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Para interpretar una cifra consolidada hay que identificar primero qué sociedades forman el grupo.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-2121",
+      "from": "idea-1303",
+      "to": "idea-1067",
+      "kind": "ejemplifica",
+      "note": "Una decisión organizativa puede afectar al acceso a una autoridad sin redefinir sus facultades.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2122",
+      "from": "idea-1304",
+      "to": "idea-1303",
+      "kind": "relaciona",
+      "note": "La simbología atribuida a una decisión personal se puede comprobar a partir del documento que la expresa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2123",
+      "from": "idea-1305",
+      "to": "idea-1076",
+      "kind": "ejemplifica",
+      "note": "La familiaridad con el tema orienta el contraste, que se realiza con documentos de cada hecho.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2124",
+      "from": "idea-1306",
+      "to": "idea-1067",
+      "kind": "precisa",
+      "note": "Las competencias de una orden religiosa y las de una autoridad externa requieren instrumentos identificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2125",
+      "from": "idea-1307",
+      "to": "idea-1162",
+      "kind": "ejemplifica",
+      "note": "La conducta protocolaria proporciona señales cuyo significado se contrasta con otras fuentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2126",
+      "from": "idea-1308",
+      "to": "idea-1181",
+      "kind": "ejemplifica",
+      "note": "La representación geográfica y la capacidad de decidir en común requieren indicadores diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2127",
+      "from": "idea-1309",
+      "to": "idea-1308",
+      "kind": "precisa",
+      "note": "Para valorar una reforma organizativa hay que fijar cuándo comienza y cuándo se observan sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2128",
+      "from": "idea-1310",
+      "to": "idea-1220",
+      "kind": "ejemplifica",
+      "note": "Un relevo institucional exige localizar el acto, su validez y la fecha de sus efectos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2129",
+      "from": "idea-1311",
+      "to": "idea-1067",
+      "kind": "ejemplifica",
+      "note": "Las facultades de asesoría y supervisión se definen en actos distintos de su ejecución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2130",
+      "from": "idea-1312",
+      "to": "idea-1309",
+      "kind": "ejemplifica",
+      "note": "La evaluación de un cambio doctrinal exige identificar el documento y comprobar su aplicación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2131",
+      "from": "idea-1313",
+      "to": "idea-1312",
+      "kind": "relaciona",
+      "note": "Una orientación pastoral y su aplicación a una persona concreta dejan evidencia distinta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2132",
+      "from": "idea-1314",
+      "to": "idea-1308",
+      "kind": "precisa",
+      "note": "La capacidad de decidir en el orden formal puede examinarse frente a la ejecución observable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2133",
+      "from": "idea-1315",
+      "to": "idea-1314",
+      "kind": "ejemplifica",
+      "note": "El alcance de una decisión se aprecia comparando las facultades de los puestos que modifica.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2134",
+      "from": "idea-1316",
+      "to": "idea-1156",
+      "kind": "precisa",
+      "note": "Las cifras y pronósticos sobre un proceso electoral necesitan periodo y población de referencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2135",
+      "from": "idea-1317",
+      "to": "idea-1201",
+      "kind": "ejemplifica",
+      "note": "El acceso a la atención puede medirse aparte del efecto que se atribuye al mensaje.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2136",
+      "from": "idea-1318",
+      "to": "idea-1317",
+      "kind": "precisa",
+      "note": "La regla de elección permite estudiar los posibles resultados sin presumir preferencias individuales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2137",
+      "from": "idea-1319",
+      "to": "idea-1077",
+      "kind": "ejemplifica",
+      "note": "Separar consulta y voto ayuda a identificar cómo se distribuye la intervención en una decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2138",
+      "from": "idea-1320",
+      "to": "idea-1075",
+      "kind": "precisa",
+      "note": "La cobertura periodística puede documentar actos observados y también debe identificar qué información solo le fue transmitida.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2139",
+      "from": "idea-1321",
+      "to": "idea-1318",
+      "kind": "permite_contrastar",
+      "note": "La norma electoral determina tanto el umbral ordinario como el aplicable tras varios escrutinios sin resultado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2140",
+      "from": "idea-1322",
+      "to": "idea-1201",
+      "kind": "precisa",
+      "note": "El volumen de atención y la capacidad de producir un cambio son magnitudes diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2141",
+      "from": "idea-1323",
+      "to": "idea-1161",
+      "kind": "ejemplifica",
+      "note": "Una autoridad puede comunicar mensajes a públicos distintos mediante canales con evidencia propia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2142",
+      "from": "idea-1324",
+      "to": "idea-1207",
+      "kind": "ejemplifica",
+      "note": "La atribución de responsabilidades exige registros independientes de las etiquetas aplicadas a cada persona.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2143",
+      "from": "idea-1325",
+      "to": "idea-0016",
+      "kind": "ejemplifica",
+      "note": "La secuencia y custodia de registros ayudan a evaluar el conocimiento y las decisiones de una institución.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2144",
+      "from": "idea-1326",
+      "to": "idea-1325",
+      "kind": "relaciona",
+      "note": "Los avisos y las investigaciones pueden modificar una respuesta institucional si se documentan sus efectos posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2145",
+      "from": "idea-1327",
+      "to": "idea-1326",
+      "kind": "precisa",
+      "note": "La respuesta a casos específicos se puede estudiar junto con las reglas generales que ordenan su tramitación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2146",
+      "from": "idea-1328",
+      "to": "idea-1315",
+      "kind": "precisa",
+      "note": "El alcance de un nombramiento se identifica por las responsabilidades del puesto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2147",
+      "from": "idea-1329",
+      "to": "idea-1225",
+      "kind": "ejemplifica",
+      "note": "Los resultados de una agenda se comprueban a través de medidas y métricas concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2148",
+      "from": "idea-1330",
+      "to": "idea-1309",
+      "kind": "relaciona",
+      "note": "Un balance histórico requiere criterios explícitos y fuentes sobre hechos observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2149",
+      "from": "idea-1331",
+      "to": "idea-1313",
+      "kind": "precisa",
+      "note": "Las diferencias entre comunidades se observan en decisiones y prácticas verificables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2150",
+      "from": "idea-1332",
+      "to": "idea-1317",
+      "kind": "permite_contrastar",
+      "note": "La elección efectiva permite cotejar los nombres y los criterios que aparecieron en las conversaciones previas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2151",
+      "from": "idea-1333",
+      "to": "idea-1310",
+      "kind": "precisa",
+      "note": "Tras la eficacia de la renuncia, el estatuto del anterior titular y su influencia se examinan por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2152",
+      "from": "idea-1334",
+      "to": "idea-1310",
+      "kind": "precisa",
+      "note": "Una previsión para una contingencia y una renuncia que abre la sede vacante exigen evidencia diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2153",
+      "from": "idea-1335",
+      "to": "idea-1055",
+      "kind": "ejemplifica",
+      "note": "La transparencia editorial exige mostrar quién aportó qué texto y con qué autorización.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2154",
+      "from": "idea-1336",
+      "to": "idea-1319",
+      "kind": "precisa",
+      "note": "La convocatoria de los electores y la aceptación del elegido son fases con órganos y funciones distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2155",
+      "from": "idea-1337",
+      "to": "idea-1320",
+      "kind": "precisa",
+      "note": "El acceso privilegiado a versiones informales exige el mismo contraste que la información oficial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2156",
+      "from": "idea-1338",
+      "to": "idea-0927",
+      "kind": "ejemplifica",
+      "note": "Un plan editorial y una publicación comercial efectiva dejan rastros documentales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2157",
+      "from": "idea-1339",
+      "to": "idea-1168",
+      "kind": "relaciona",
+      "note": "Los efectos percibidos y los efectos medidos pueden evaluarse en dimensiones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-2158",
+      "from": "idea-1340",
+      "to": "idea-1208",
+      "kind": "ejemplifica",
+      "note": "El contenido, la moderación y las decisiones de difusión deben atribuirse por separado.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -82611,6 +84447,92 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 24.879 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. El análisis contextualiza los mitos antisemitas y contrasta afirmaciones históricas y financieras con documentación identificable. Sigue pendiente el cotejo audiovisual."
+    },
+    "F34": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "9e4dcdb3945f7e8ddd7fc06b417290c8ef71fc628e3e725e923c91bc13ed7e7e",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 135278,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 17000,
+          "sha256": "a1591056bc3ea2b9c900c8feb21b401ef02ad6a88c087263807a268d571747ba",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Introducción, residencia, funeral, biografía, formación jesuita, audiencias y viajes."
+        },
+        {
+          "start": 17000,
+          "end": 33500,
+          "sha256": "61a3aa1c94b060eaca2a6a44f2c773b92d122d03f4db6da96f79978a15d24c0f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Periferias, gobierno de la Curia, revisión de reformas, renuncia, cuentas, orientaciones pastorales y nombramientos."
+        },
+        {
+          "start": 33500,
+          "end": 50000,
+          "sha256": "2a6c9ae774ba491539645e11a2f875566851984830febb3d6ccaf6c2d05a147e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Edición del libro, electores, candidaturas, precedente de 2005, congregaciones, confidencialidad y votación."
+        },
+        {
+          "start": 50000,
+          "end": 66000,
+          "sha256": "b7df85193279b6ea49bbf73cf54514fef412c8bb8605016c900e50669fa80d2e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Gobierno de la Curia, públicos, migración, diplomacia, lecturas políticas y responsabilidad institucional ante abusos."
+        },
+        {
+          "start": 66000,
+          "end": 81500,
+          "sha256": "7f894bf04219062b787ce41b0f7ea8141bbcd7f5ef1bcf69d486545c31f0f0bd",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Respuesta en Chile, continuidad normativa, acceso a responsabilidades, evaluación del legado y ficción."
+        },
+        {
+          "start": 81500,
+          "end": 97500,
+          "sha256": "162e9921b0726cd83ef5fcc2799196c474b9b1267037a3b49a2b33474076546d",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Comunidades locales, candidaturas, polarización pública, sucesión, salud y criterios del perfil esperado."
+        },
+        {
+          "start": 97500,
+          "end": 113000,
+          "sha256": "b4dccc23e892ddedba015e19c21b7530fc01d797171b8774f68699a371dd398e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Resultado de elecciones anteriores, papa emérito, renuncia eventual, autoría, aceptación y cobertura periodística."
+        },
+        {
+          "start": 113000,
+          "end": 127000,
+          "sha256": "ed70fd021e31a8f161252887ae9086d3c31583a86b31ac559533ff9da555c2f3",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Difusión editorial, producción internacional, escritura, actividades sociales y testimonios de participación."
+        },
+        {
+          "start": 127000,
+          "end": 135278,
+          "sha256": "0a04ed4378de74ffb02dd1cd102ea1ddc4a0a8c8cba3ec3355f471b780077ffe",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Relatos de expediciones, experiencia personal, formatos de entrevista, investigación periodística y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 135.278 caracteres UTF-16 del TXT canónico. Los subtítulos recuperados carecen de minutaje y el rango se cuenta desde el inicio del archivo. La entrevista de abril de 2025 se contrasta con documentos sobre el pontificado y la elección posterior. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
