@@ -4687,6 +4687,226 @@
           207706
         ],
         "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "john-deere",
+        "name": "John Deere",
+        "kind": "Persona",
+        "note": "6. La ola más amplia. El relato contrapone el arado del herrero y la automatización incorporada por la empresa que lleva su nombre.",
+        "characterRange": [
+          218524,
+          218567
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "proteus",
+        "name": "Proteus",
+        "kind": "Robot",
+        "note": "6. La ola más amplia. Robot móvil que Amazon presenta para entornos logísticos, utilizado en el libro como ejemplo de autonomía en espacios de trabajo definidos.",
+        "characterRange": [
+          223175,
+          223222
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "sparrow",
+        "name": "Sparrow",
+        "kind": "Robot",
+        "note": "6. La ola más amplia. Ejemplo documentado de manipulación de artículos individuales en un centro logístico.",
+        "characterRange": [
+          223414,
+          223446
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "kilobots",
+        "name": "Kilobots",
+        "kind": "Plataforma robótica",
+        "note": "6. La ola más amplia. El ensayo presenta su coordinación colectiva como un ejemplo que abre preguntas sobre escalabilidad y supervisión.",
+        "characterRange": [
+          225488,
+          225529
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "nif",
+        "name": "National Ignition Facility",
+        "kind": "Infraestructura científica",
+        "note": "6. La ola más amplia. Instalación del Lawrence Livermore National Laboratory donde se obtuvo la ganancia científica de energía de 2022.",
+        "characterRange": [
+          239097,
+          239140
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "cesar-hidalgo",
+        "name": "César Hidalgo",
+        "kind": "Persona",
+        "note": "7. Cuatro rasgos de la ola que viene. Su interpretación de la información incorporada en objetos sirve al autor para conectar diseño computacional y fabricación.",
+        "characterRange": [
+          260588,
+          260620
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "audrey-kurth-cronin",
+        "name": "Audrey Kurth Cronin",
+        "kind": "Persona",
+        "note": "7. Cuatro rasgos de la ola que viene. Investigadora citada en relación con la difusión abierta de capacidades y sus efectos sobre el poder.",
+        "characterRange": [
+          253423,
+          253466
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "stuart-russell",
+        "name": "Stuart Russell",
+        "kind": "Persona",
+        "note": "7. Cuatro rasgos de la ola que viene. Investigador a quien se atribuye la comparación con los gorilas para explorar un escenario de pérdida de control.",
+        "characterRange": [
+          279201,
+          279237
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "gato",
+        "name": "Gato",
+        "kind": "Modelo de IA",
+        "note": "7. Cuatro rasgos de la ola que viene. Ejemplo de un modelo evaluado en varios tipos de tareas, con desempeño que depende de los entornos probados.",
+        "characterRange": [
+          268929,
+          268992
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "ke-jie",
+        "name": "Ke Jie",
+        "kind": "Persona",
+        "note": "8. Incentivos imparables. Jugador de go que se enfrentó a AlphaGo en la Cumbre del Futuro del Go de Wuzhen en 2017.",
+        "characterRange": [
+          285794,
+          285830
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "sputnik-1",
+        "name": "Sputnik 1",
+        "kind": "Satélite",
+        "note": "8. Incentivos imparables. Su lanzamiento soviético sirve en el libro como antecedente de un acontecimiento científico que altera prioridades estatales.",
+        "characterRange": [
+          288876,
+          288924
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "nasa",
+        "name": "NASA",
+        "kind": "Organización",
+        "note": "8. Incentivos imparables. El libro la cita entre las instituciones surgidas durante la respuesta estadounidense a la competencia espacial.",
+        "characterRange": [
+          289621,
+          289669
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "plan-ia-china",
+        "name": "Plan chino de desarrollo de la IA de nueva generación",
+        "kind": "Documento",
+        "note": "8. Incentivos imparables. Documento estratégico publicado por el Consejo de Estado chino en 2017. Su objetivo para 2030 se registra como objetivo gubernamental.",
+        "characterRange": [
+          292485,
+          292556
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "ferrocarril-liverpool-manchester",
+        "name": "Ferrocarril Liverpool–Manchester",
+        "kind": "Infraestructura",
+        "note": "8. Incentivos imparables. El libro lo emplea para contrastar el riesgo de una burbuja y la permanencia de la infraestructura que se financia durante ella.",
+        "characterRange": [
+          320364,
+          320417
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "francisco-mojica",
+        "name": "Francisco Martínez Mojica",
+        "kind": "Persona",
+        "note": "8. Incentivos imparables. El capítulo asocia su investigación básica al origen de una línea de trabajo que cobró importancia más adelante.",
+        "characterRange": [
+          317210,
+          317254
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "vaclav-smil",
+        "name": "Vaclav Smil",
+        "kind": "Persona",
+        "note": "8. Incentivos imparables. Autor citado para identificar industrias materiales difíciles de descarbonizar.",
+        "characterRange": [
+          340835,
+          340877
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "ayuntamiento-londres",
+        "name": "Ayuntamiento de Londres",
+        "kind": "Institución",
+        "note": "9. El gran pacto. La experiencia del autor examina la distancia entre obligaciones formales y respuesta administrativa.",
+        "characterRange": [
+          357235,
+          357277
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "pew-research-center",
+        "name": "Pew Research Center",
+        "kind": "Institución",
+        "note": "9. El gran pacto. Entidad que publica series de encuesta sobre confianza política y que el libro cita para examinar su evolución.",
+        "characterRange": [
+          365233,
+          365285
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "langdon-winner",
+        "name": "Langdon Winner",
+        "kind": "Persona",
+        "note": "9. El gran pacto. Investigador citado sobre el papel de los artefactos en la formación de estructuras sociales y políticas.",
+        "characterRange": [
+          373915,
+          373958
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "franklin-roosevelt",
+        "name": "Franklin D. Roosevelt",
+        "kind": "Persona",
+        "note": "9. El gran pacto. El ensayo emplea sus mensajes radiofónicos como ejemplo de un momento público compartido.",
+        "characterRange": [
+          376946,
+          376993
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
       }
     ],
     "canonicalDriveReview": {
@@ -4745,6 +4965,38 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Historia de la genómica, aplicaciones terapéuticas, evaluación de estructuras, revisión de afirmaciones y supervisión de edición heredable. El tratamiento de seguridad es de alcance regulatorio."
+        },
+        {
+          "start": 215836,
+          "end": 245491,
+          "sha256": "f16a35de502170ddb2f0a835e2ef10e0c7db247ef01fedc6f504246639294902",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Robótica agrícola, centros logísticos, computación cuántica, renovables y fusión. Hay líneas entremezcladas en la transcripción del tramo energético y nanotecnológico."
+        },
+        {
+          "start": 245491,
+          "end": 281505,
+          "sha256": "67900919dabd5d899e9c4ef17ea7aa2e8a5e1a20b4566d803bc199c974e6ec9a",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Asimetría, aceleración, omnicanalidad y autonomía. Se registra la distinción entre episodios documentados, analogías e hipótesis; los casos de seguridad se tratan mediante sus implicaciones de gobernanza."
+        },
+        {
+          "start": 281505,
+          "end": 354480,
+          "sha256": "6b5d70ebe2f7c4b1aef8d7ad5908f17bf8656dda2b58ff3f3a311741dafed270",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Rivalidad internacional, ecosistema científico, financiación, retos colectivos y reconocimiento individual. La transcripción cambia de orden en algunos pliegos."
+        },
+        {
+          "start": 354480,
+          "end": 383399,
+          "sha256": "40ee24589543a7f904ff279d2d5189fd088335cbe9354dbc130131aa2583d4dc",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "El pacto del Estado, derechos, confianza, desigualdad, medios y alternativas políticas. Las páginas 170 y 171 faltan en el TXT y se localizaron en el escaneo privado."
         }
       ]
     },

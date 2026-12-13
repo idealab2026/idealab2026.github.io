@@ -136017,6 +136017,1237 @@ window.IDEALAB_IDEAS_GRAPH = {
           "url": "https://predictioncenter.org/casp16/doc/CASP16_Meeting_Program.pdf"
         }
       ]
+    },
+    {
+      "id": "idea-3174",
+      "title": "La robótica permite automatizar tareas agrícolas de forma diferenciada",
+      "statement": "El ensayo describe la sustitución parcial de tareas de campo y una adaptación más fina a variaciones del entorno. La utilidad depende del tipo de tarea y de su integración en la explotación.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ahorro y qué efectos sobre trabajo, suelo y recursos son observables respecto a una explotación comparable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            220611,
+            220652
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ensayo describe la sustitución parcial de tareas de campo y una adaptación más fina a variaciones del entorno. La utilidad depende del tipo de tarea y de su integración en la explotación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3175",
+      "title": "La autonomía logística acotada deja abierta la generalización",
+      "statement": "La capacidad de un robot de almacén depende de operaciones y entornos relativamente estructurados. Una cocina doméstica o un servicio de cuidados plantean variabilidad con consecuencias distintas.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cambios de entorno conservan un nivel de riesgo y fiabilidad aceptable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            223638,
+            223678
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La capacidad de un robot de almacén depende de operaciones y entornos relativamente estructurados. Una cocina doméstica o un servicio de cuidados plantean variabilidad con consecuencias distintas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Amazon Robotics · Proteus y Sparrow",
+          "url": "https://www.aboutamazon.com/news/operations/amazon-robotics-headquarters-tour-westborough-massachusetts"
+        }
+      ]
+    },
+    {
+      "id": "idea-3176",
+      "title": "La automatización de una acción física exige atribuir responsabilidad",
+      "statement": "La justificación y las consecuencias de una intervención física dependen de la autoridad humana que decide y de la supervisión del sistema. El caso policial que relata el capítulo abre una pregunta sobre límites de uso.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué autorización y qué trazabilidad son exigibles antes de emplear sistemas robóticos en una intervención de alto impacto?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            229883,
+            229915
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La justificación y las consecuencias de una intervención física dependen de la autoridad humana que decide y de la supervisión del sistema. El caso policial que relata el capítulo abre una pregunta sobre límites de uso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3177",
+      "title": "La demostración cuántica de Sycamore midió una tarea específica",
+      "statement": "El artículo de 2019 documentó un resultado de muestreo y comparó su duración con una estimación de simulación clásica. El resultado depende de la tarea, el método de comparación y los recursos que se consideran.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué beneficios sobreviven a una comparación con mejores métodos clásicos o en otras tareas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            231380,
+            231443
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El artículo de 2019 documentó un resultado de muestreo y comparó su duración con una estimación de simulación clásica. El resultado depende de la tarea, el método de comparación y los recursos que se consideran.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Nature · Arute y colaboradores, 2019",
+          "url": "https://doi.org/10.1038/s41586-019-1666-5"
+        }
+      ]
+    },
+    {
+      "id": "idea-3178",
+      "title": "La energía es un condicionante de la escala tecnológica",
+      "statement": "El capítulo conecta el despliegue de centros de datos, transporte y robótica con la disponibilidad de energía. Distingue el coste del suministro limpio y su integración en una red que debe seguir siendo fiable.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué cuellos de botella quedan cuando baja el coste de instalar capacidad de generación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            237261,
+            237342
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo conecta el despliegue de centros de datos, transporte y robótica con la disponibilidad de energía. Distingue el coste del suministro limpio y su integración en una red que debe seguir siendo fiable.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3179",
+      "title": "La previsión eléctrica exige separar generación, capacidad y consumo de energía",
+      "statement": "El libro anticipa el ascenso de las renovables en la generación eléctrica. Los informes de la AIE diferencian electricidad generada, capacidad instalada y energía total, y explicitan los supuestos de cada previsión.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué dato observado y qué fecha permitirían evaluar la previsión de participación en generación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            237565,
+            237654
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro anticipa el ascenso de las renovables en la generación eléctrica. Los informes de la AIE diferencian electricidad generada, capacidad instalada y energía total, y explicitan los supuestos de cada previsión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Agencia Internacional de la Energía · previsión de renovables de 2022",
+          "url": "https://www.iea.org/reports/renewables-2022/executive-summary"
+        }
+      ]
+    },
+    {
+      "id": "idea-3180",
+      "title": "La ganancia científica en fusión se mide en un límite de sistema concreto",
+      "statement": "NIF registró más energía de fusión que energía láser incidente en el blanco. El hito científico deja abiertas la eficiencia eléctrica completa, la repetición y la viabilidad comercial.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué pérdidas adicionales deben medirse para pasar del experimento a la producción neta de electricidad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            239741,
+            239760
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "NIF registró más energía de fusión que energía láser incidente en el blanco. El hito científico deja abiertas la eficiencia eléctrica completa, la repetición y la viabilidad comercial.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "ARPA-E · significado de la ganancia científica de energía de NIF",
+          "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights/significance-achievement-scientific-energy-gain-national-ignition-facility"
+        }
+      ]
+    },
+    {
+      "id": "idea-3181",
+      "title": "La nueva ola rebaja el coste de actuar además del de comunicar",
+      "statement": "La interacción entre software y equipos físicos puede afectar directamente a bienes, entornos y procesos. El autor considera esta extensión un cambio tanto para su utilidad como para su supervisión.",
+      "domain": "Tecnología industrial y energía",
+      "kind": "tesis",
+      "status": "sin_contrastar",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Dónde se mantiene la necesidad de equipos, personas o energía que limitan el salto de lo digital a lo físico?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "6. La ola más amplia",
+          "characterRange": [
+            243011,
+            243060
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La interacción entre software y equipos físicos puede afectar directamente a bienes, entornos y procesos. El autor considera esta extensión un cambio tanto para su utilidad como para su supervisión.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "6. La ola más amplia",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3182",
+      "title": "La asimetría describe efectos grandes con recursos iniciales pequeños",
+      "statement": "Uno de los cuatro rasgos reúne cambios en el coste y en la distribución de capacidades. El contraste entre tamaños de actores sirve para discutir cambios de poder y contingencias, sin fijar una relación universal.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué condiciones una capacidad barata altera decisivamente una relación de poder y cuándo pesan más otros factores?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            251300,
+            251328
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Uno de los cuatro rasgos reúne cambios en el coste y en la distribución de capacidades. El contraste entre tamaños de actores sirve para discutir cambios de poder y contingencias, sin fijar una relación universal.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3183",
+      "title": "Las dependencias compartidas pueden convertir fallos locales en correlacionados",
+      "statement": "El autor compara un fallo aislado en un vehículo con el de una flota que comparte sistemas. La interconexión cambia el número de usuarios expuestos al mismo fallo y el margen de recuperación.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué aislamiento o redundancia reduce la propagación entre usuarios de una misma tecnología?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            255909,
+            255954
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor compara un fallo aislado en un vehículo con el de una flota que comparte sistemas. La interconexión cambia el número de usuarios expuestos al mismo fallo y el margen de recuperación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3184",
+      "title": "Los ciclos digitales pueden acortar parte de la innovación material",
+      "statement": "El capítulo argumenta que un diseño virtual reutilizable reduce algunos costes de iteración. El paso a soluciones materiales conserva la necesidad de validar, industrializar y desplegar.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte del tiempo total pasa de meses a días y qué etapas siguen sujetas a restricciones materiales?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            260110,
+            260182
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo argumenta que un diseño virtual reutilizable reduce algunos costes de iteración. El paso a soluciones materiales conserva la necesidad de validar, industrializar y desplegar.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3185",
+      "title": "La omnicanalidad amplía el conjunto de usos que requiere supervisión",
+      "statement": "El término describe capacidades reutilizables para más de dos finalidades. Herramientas útiles en medicina, logística o creación también plantean riesgos cuando cambian sus usuarios o entornos de uso.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo evaluar una capacidad general cuando el uso posterior es ajeno al diseño original?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            267920,
+            268000
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El término describe capacidades reutilizables para más de dos finalidades. Herramientas útiles en medicina, logística o creación también plantean riesgos cuando cambian sus usuarios o entornos de uso.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3186",
+      "title": "Gato muestra amplitud de tareas dentro de una evaluación definida",
+      "statement": "El trabajo documenta un modelo multiformato y multitarea. La cantidad de tareas se interpreta junto con su selección, su dificultad y el rendimiento en cada entorno.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuántas tareas admiten transferencia sin reentrenar y cuántas repiten una misma estructura de fondo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            269015,
+            269078
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El trabajo documenta un modelo multiformato y multitarea. La cantidad de tareas se interpreta junto con su selección, su dificultad y el rendimiento en cada entorno.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Reed y colaboradores · A Generalist Agent",
+          "url": "https://arxiv.org/abs/2205.06175"
+        }
+      ]
+    },
+    {
+      "id": "idea-3187",
+      "title": "La autonomía se mide por el alcance de las acciones sin aprobación inmediata",
+      "statement": "El capítulo desplaza la atención de una simple respuesta a lo que un sistema puede hacer en un entorno durante un periodo de tiempo. La aceptabilidad dependerá del ámbito y del control humano disponible.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué decisiones requieren aprobación, cuáles se pueden revertir y cómo se interrumpe el sistema?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            272239,
+            272299
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo desplaza la atención de una simple respuesta a lo que un sistema puede hacer en un entorno durante un periodo de tiempo. La aceptabilidad dependerá del ámbito y del control humano disponible.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3188",
+      "title": "Explicabilidad y control son dimensiones distintas de un sistema autónomo",
+      "statement": "Suleyman señala que utilizar un sistema complejo puede ser más fácil que reconstruir con detalle sus decisiones. El argumento motiva evaluación, trazabilidad y supervisión, también en situaciones nuevas.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué explicaciones necesitan las personas afectadas y qué mecanismos se requieren para detener un comportamiento imprevisto?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            276984,
+            277031
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman señala que utilizar un sistema complejo puede ser más fácil que reconstruir con detalle sus decisiones. El argumento motiva evaluación, trazabilidad y supervisión, también en situaciones nuevas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3189",
+      "title": "El problema del gorila es una analogía sobre pérdida de control",
+      "statement": "El autor toma de Russell una comparación para preguntar qué ocurriría si un sistema superara capacidades humanas relevantes. La analogía plantea una posibilidad y no determina su probabilidad ni su horizonte.",
+      "domain": "Evaluación de riesgos tecnológicos",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué supuestos sobre objetivos, autonomía y poder deben cumplirse para que la comparación sea trasladable?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "7. Cuatro rasgos de la ola que viene",
+          "characterRange": [
+            279591,
+            279656
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor toma de Russell una comparación para preguntar qué ocurriría si un sistema superara capacidades humanas relevantes. La analogía plantea una posibilidad y no determina su probabilidad ni su horizonte.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "7. Cuatro rasgos de la ola que viene",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3190",
+      "title": "Un hito público puede actuar como señal estratégica",
+      "statement": "Suleyman compara la recepción de AlphaGo en Asia con la reacción al Sputnik. Las interpretaciones políticas de una demostración pueden afectar prioridades aunque su motivación inicial fuera científica.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué decisiones documentadas siguieron a la señal y qué políticas ya estaban en preparación?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            290586,
+            290655
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman compara la recepción de AlphaGo en Asia con la reacción al Sputnik. Las interpretaciones políticas de una demostración pueden afectar prioridades aunque su motivación inicial fuera científica.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Google DeepMind · AlphaGo's next move",
+          "url": "https://deepmind.google/blog/alphagos-next-move/"
+        },
+        {
+          "label": "Consejo de Estado de China · plan de IA de nueva generación",
+          "url": "https://app.www.gov.cn/govdata/gov/201707/20/408540/article.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-3191",
+      "title": "Publicaciones, patentes y capacidad industrial miden formas distintas de liderazgo",
+      "statement": "El libro compara capacidades estatales con métricas heterogéneas. Una evaluación rigurosa necesita fijar país, fecha y campo, además de distinguir calidad, volumen y capacidad de despliegue.",
+      "domain": "Economía política de la innovación",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué conclusión se mantiene al cambiar el indicador de publicaciones a uso industrial o autonomía de suministro?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            293718,
+            293756
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro compara capacidades estatales con métricas heterogéneas. Una evaluación rigurosa necesita fijar país, fecha y campo, además de distinguir calidad, volumen y capacidad de despliegue.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3192",
+      "title": "La expectativa de una carrera puede endurecer la propia competencia",
+      "statement": "El capítulo advierte que la respuesta a expectativas sobre los rivales puede intensificar la rivalidad y elevar el coste político de acordar límites comunes.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se distinguiría una reacción a capacidades verificadas de una reacción a expectativas estratégicas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            303061,
+            303115
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo advierte que la respuesta a expectativas sobre los rivales puede intensificar la rivalidad y elevar el coste político de acordar límites comunes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3193",
+      "title": "Publicación, revisión y reconocimiento distribuyen la innovación",
+      "statement": "El autor vincula la transparencia con la capacidad de verificar y difundir hallazgos. La competencia por divulgar primero también puede acelerar la circulación y reducir el control unilateral.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo protegen las instituciones la revisión y el acceso sin convertir velocidad de difusión en el único incentivo?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            310454,
+            310507
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El autor vincula la transparencia con la capacidad de verificar y difundir hallazgos. La competencia por divulgar primero también puede acelerar la circulación y reducir el control unilateral.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3194",
+      "title": "Los descubrimientos fundamentales pueden proceder de investigaciones imprevistas",
+      "statement": "El capítulo usa la historia de la genómica y el origen de las GPU para explicar que los desarrollos adquieren usos alejados de los que motivaron su investigación o financiación.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué margen de experimentación se preserva cuando se gobiernan aplicaciones de alto impacto?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            317060,
+            317116
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo usa la historia de la genómica y el origen de las GPU para explicar que los desarrollos adquieren usos alejados de los que motivaron su investigación o financiación.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3195",
+      "title": "Una burbuja puede dejar infraestructura útil tras destruir valor financiero",
+      "statement": "El relato distingue la caída de precios de activos de la permanencia de redes físicas financiadas durante el auge. La maduración industrial y el rendimiento para cada inversor son resultados distintos.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué infraestructura sobrevive al ajuste y qué parte de la inversión resulta improductiva?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            324066,
+            324131
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El relato distingue la caída de precios de activos de la permanencia de redes físicas financiadas durante el auge. La maduración industrial y el rendimiento para cada inversor son resultados distintos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Science and Industry Museum · apertura del ferrocarril Liverpool–Manchester",
+          "url": "https://blog.scienceandindustrymuseum.org.uk/1830-a-rebellious-year/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3196",
+      "title": "Las proyecciones de valor económico dependen de adopción y alcance",
+      "statement": "El capítulo reúne cifras de consultoras y escenarios de crecimiento. Estas estimaciones ayudan a explicar el incentivo inversor, pero no constituyen producción, beneficios ni retornos observados.",
+      "domain": "Economía política de la innovación",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué horizonte, contrafactual, sectores y posibles solapamientos usa cada proyección?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            331545,
+            331582
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo reúne cifras de consultoras y escenarios de crecimiento. Estas estimaciones ayudan a explicar el incentivo inversor, pero no constituyen producción, beneficios ni retornos observados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3197",
+      "title": "La transición industrial exige actuar más allá de la electricidad",
+      "statement": "Suleyman distingue entre generación limpia y usos materiales que dependen de combustibles y cadenas industriales difíciles de sustituir. Por ello, la mejora en una parte del sistema no arrastra automáticamente a todas las demás.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cuáles son las fuentes de emisiones y los límites de sustitución en cada actividad?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            340460,
+            340516
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman distingue entre generación limpia y usos materiales que dependen de combustibles y cadenas industriales difíciles de sustituir. Por ello, la mejora en una parte del sistema no arrastra automáticamente a todas las demás.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3198",
+      "title": "El reconocimiento personal impulsa decisiones de investigación",
+      "statement": "El capítulo distingue el prestigio, la prioridad de publicar y el deseo de legado de la rentabilidad financiera. Examina cómo se combinan con incentivos empresariales y estatales.",
+      "domain": "Economía política de la innovación",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué sistemas de reconocimiento podrían premiar la robustez y la responsabilidad junto al primer resultado?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            346451,
+            346498
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo distingue el prestigio, la prioridad de publicar y el deseo de legado de la rentabilidad financiera. Examina cómo se combinan con incentivos empresariales y estatales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3199",
+      "title": "Limitar una ola exige intervenir sobre varios incentivos simultáneos",
+      "statement": "El cierre sostiene que carreras nacionales, empresariales y académicas se refuerzan. Una restricción aplicada a un solo actor puede desplazar la investigación o el despliegue a otros.",
+      "domain": "Economía política de la innovación",
+      "kind": "tesis",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué condiciones permiten coordinar actores con distintos motivos y verificar que respetan un límite?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "8. Incentivos imparables",
+          "characterRange": [
+            353473,
+            353522
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El cierre sostiene que carreras nacionales, empresariales y académicas se refuerzan. Una restricción aplicada a un solo actor puede desplazar la investigación o el despliegue a otros.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "8. Incentivos imparables",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3200",
+      "title": "El pacto estatal combina capacidad de acción y límites al poder",
+      "statement": "Suleyman presenta el Estado soberano como una concentración de capacidad para aplicar la ley y prestar servicios, sostenida por contrapesos, controles y mecanismos distributivos.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué combinación institucional permite capacidad de respuesta y rendición de cuentas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            355690,
+            355746
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Suleyman presenta el Estado soberano como una concentración de capacidad para aplicar la ley y prestar servicios, sostenida por contrapesos, controles y mecanismos distributivos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3201",
+      "title": "Una obligación de derechos necesita capacidad administrativa para hacerse efectiva",
+      "statement": "La narración del trabajo de Suleyman contrapone una obligación estatal susceptible de reclamación con experiencias de demora y falta de respuesta. El caso ilustra la diferencia entre reconocer derechos y poder garantizarlos.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "objecion",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué mecanismos de queja y supervisión ayudan a salvar esa distancia en la práctica?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            357023,
+            357077
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La narración del trabajo de Suleyman contrapone una obligación estatal susceptible de reclamación con experiencias de demora y falta de respuesta. El caso ilustra la diferencia entre reconocer derechos y poder garantizarlos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Parlamento del Reino Unido · Human Rights Act 1998, texto en vigor el 2 de octubre de 2000",
+          "url": "https://www.legislation.gov.uk/ukpga/1998/42/2000-10-02"
+        }
+      ]
+    },
+    {
+      "id": "idea-3202",
+      "title": "La serie de Pew mide confianza en el Gobierno federal estadounidense",
+      "statement": "La pregunta histórica examina la frecuencia con que se confía en que Washington haga lo correcto. La serie registra una caída prolongada y fluctuaciones, incluida una estimación de 16 % en junio de 2023.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué matices pierde el análisis si la serie se interpreta como aprobación personal de cada presidente?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            364974,
+            365018
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La pregunta histórica examina la frecuencia con que se confía en que Washington haga lo correcto. La serie registra una caída prolongada y fluctuaciones, incluida una estimación de 16 % en junio de 2023.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Pew Research Center · serie histórica de confianza en el Gobierno federal",
+          "url": "https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3203",
+      "title": "La cifra de renta del 1 % exige verificar grupo y denominador",
+      "statement": "El pasaje atribuye al 1 % superior una cuota cercana a la mitad de la renta nacional. El informe WID de 2022 sitúa en torno al 45 % la cuota de renta antes de impuestos del 10 % superior estadounidense, por lo que conviene comprobar grupo, variable y serie antes de usar la cifra del TXT.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "objecion",
+      "status": "indeterminada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿El pasaje confunde el 1 % y el 10 %, o procede de una variable y población distintas de las de WID?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            367480,
+            367545
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El pasaje atribuye al 1 % superior una cuota cercana a la mitad de la renta nacional. El informe WID de 2022 sitúa en torno al 45 % la cuota de renta antes de impuestos del 10 % superior estadounidense, por lo que conviene comprobar grupo, variable y serie antes de usar la cifra del TXT.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "World Inequality Report 2022 · Estados Unidos",
+          "url": "https://wid.world/document/world-inequality-report-2022/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3204",
+      "title": "La evidencia sobre medios digitales y democracia incluye efectos heterogéneos",
+      "statement": "La revisión citada reúne 496 artículos con resultados causales y correlacionales. Registra asociaciones adversas en variables como confianza y polarización, junto con otros resultados que dependen del entorno político y de la medida usada.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué resultados tienen diseños causales creíbles, en qué países y bajo qué definiciones de uso?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            371843,
+            371867
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La revisión citada reúne 496 artículos con resultados causales y correlacionales. Registra asociaciones adversas en variables como confianza y polarización, junto con otros resultados que dependen del entorno político y de la medida usada.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Lorenz-Spreen y colaboradores · Nature Human Behaviour",
+          "url": "https://www.nature.com/articles/s41562-022-01460-1"
+        }
+      ]
+    },
+    {
+      "id": "idea-3205",
+      "title": "El diseño tecnológico puede modificar las opciones políticas disponibles",
+      "statement": "La tesis asocia controles, herramientas y normas de uso con la posibilidad de ejercer determinadas capacidades o participar en ciertos espacios. El texto subraya que el resultado depende también de instituciones y prácticas.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "tesis",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué posibilidades abre o cierra un diseño, quién decide el acceso y qué resultados se pueden medir?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            375243,
+            375308
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La tesis asocia controles, herramientas y normas de uso con la posibilidad de ejercer determinadas capacidades o participar en ciertos espacios. El texto subraya que el resultado depende también de instituciones y prácticas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3206",
+      "title": "Los medios compartidos pueden coordinar experiencias públicas",
+      "statement": "El ejemplo de las charlas de Roosevelt presenta la radio como infraestructura para dirigir la misma comunicación a una audiencia dispersa en un tiempo compartido. El impacto depende de su recepción y del contexto.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "mecanismo",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se mide la coordinación pública que produce una comunicación compartida?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            376826,
+            376884
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El ejemplo de las charlas de Roosevelt presenta la radio como infraestructura para dirigir la misma comunicación a una audiencia dispersa en un tiempo compartido. El impacto depende de su recepción y del contexto.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Presidencial Franklin D. Roosevelt · primera charla radiofónica",
+          "url": "https://fdr.blogs.archives.gov/2010/03/08/this-week-in-roosevelt-history-march-8-14/"
+        }
+      ]
+    },
+    {
+      "id": "idea-3207",
+      "title": "El desgaste de servicios y la concentración de poder son escenarios distintos",
+      "statement": "El capítulo imagina, por un lado, instituciones que conservan las formas y pierden capacidad efectiva y, por otro, gobiernos que amplían el control mediante la tecnología. Los presenta como tendencias posibles y no como resultados observados.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué indicadores distinguirían falta de capacidad, concentración de poder y coexistencia de ambas?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            381163,
+            381227
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo imagina, por un lado, instituciones que conservan las formas y pierden capacidad efectiva y, por otro, gobiernos que amplían el control mediante la tecnología. Los presenta como tendencias posibles y no como resultados observados.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-3208",
+      "title": "La contención exige administraciones capaces y sujetas a control democrático",
+      "statement": "La conclusión del capítulo reclama experiencia técnica, decisiones públicas eficaces, rendición de cuentas y coordinación internacional. Bajo el gran pacto, mejorar la capacidad estatal también exige preservar los contrapesos.",
+      "domain": "Gobierno y confianza pública",
+      "kind": "tesis",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se mide capacidad de intervención sin reducir transparencia, derechos y control democrático?",
+      "evidence": [
+        {
+          "sourceId": "libro-la-ola-que-viene",
+          "anchor": "9. El gran pacto",
+          "characterRange": [
+            382724,
+            382759
+          ],
+          "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La conclusión del capítulo reclama experiencia técnica, decisiones públicas eficaces, rendición de cuentas y coordinación internacional. Bajo el gran pacto, mejorar la capacidad estatal también exige preservar los contrapesos.",
+          "verifiedFromCanonical": true,
+          "speaker": "Mustafa Suleyman"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-la-ola-que-viene",
+        "title": "La ola que viene",
+        "author": "Mustafa Suleyman",
+        "location": "9. El gran pacto",
+        "exactQuote": false
+      }
     }
   ],
   "edges": [
@@ -170250,6 +171481,110 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-3172",
       "to": "idea-3171"
+    },
+    {
+      "id": "r-3780",
+      "kind": "requisito_probatorio",
+      "note": "La utilidad agrícola fuera de entornos controlados depende de probar variabilidad y fallos de integración.",
+      "evidence": [],
+      "from": "idea-3175",
+      "to": "idea-3174"
+    },
+    {
+      "id": "r-3781",
+      "kind": "derivacion",
+      "note": "El paso de producir información a intervenir en el mundo amplía lo que debe evaluar una prueba de agencia.",
+      "evidence": [],
+      "from": "idea-3181",
+      "to": "idea-3161"
+    },
+    {
+      "id": "r-3782",
+      "kind": "derivacion",
+      "note": "Un fallo local puede adquirir un efecto asimétrico si muchos servicios comparten una dependencia.",
+      "evidence": [],
+      "from": "idea-3183",
+      "to": "idea-3182"
+    },
+    {
+      "id": "r-3783",
+      "kind": "derivacion",
+      "note": "La versatilidad que aumenta el valor de una tecnología general extiende también el espacio de riesgos.",
+      "evidence": [],
+      "from": "idea-3185",
+      "to": "idea-3128"
+    },
+    {
+      "id": "r-3784",
+      "kind": "requisito_probatorio",
+      "note": "Ante acciones con baja intervención, la capacidad de observar y corregir adquiere importancia para la supervisión.",
+      "evidence": [],
+      "from": "idea-3188",
+      "to": "idea-3187"
+    },
+    {
+      "id": "r-3785",
+      "kind": "ejemplo",
+      "note": "La lectura estratégica de una demostración puede incentivar reacciones que refuerzan la competición.",
+      "evidence": [],
+      "from": "idea-3190",
+      "to": "idea-3192"
+    },
+    {
+      "id": "r-3786",
+      "kind": "apoyo",
+      "note": "La circulación de resultados entre campos permite usos que serían difíciles de planificar de antemano.",
+      "evidence": [],
+      "from": "idea-3194",
+      "to": "idea-3193"
+    },
+    {
+      "id": "r-3787",
+      "kind": "apoyo",
+      "note": "La prioridad de publicar muestra un incentivo personal que se superpone con el valor público de la revisión.",
+      "evidence": [],
+      "from": "idea-3198",
+      "to": "idea-3193"
+    },
+    {
+      "id": "r-3788",
+      "kind": "derivacion",
+      "note": "El problema de imponer moratorias unilaterales se extiende a varias capas con incentivos cruzados.",
+      "evidence": [],
+      "from": "idea-3199",
+      "to": "idea-3123"
+    },
+    {
+      "id": "r-3789",
+      "kind": "ejemplo",
+      "note": "La diferencia entre derecho formal y aplicación muestra uno de los requisitos de capacidad del Estado.",
+      "evidence": [],
+      "from": "idea-3201",
+      "to": "idea-3200"
+    },
+    {
+      "id": "r-3790",
+      "kind": "requisito_probatorio",
+      "note": "La evidencia sobre plataformas pone a prueba una vía concreta por la que un diseño altera el contexto político.",
+      "evidence": [],
+      "from": "idea-3204",
+      "to": "idea-3205"
+    },
+    {
+      "id": "r-3791",
+      "kind": "objecion",
+      "note": "Ambas trayectorias pueden romper el equilibrio entre capacidad y límites por mecanismos distintos.",
+      "evidence": [],
+      "from": "idea-3207",
+      "to": "idea-3200"
+    },
+    {
+      "id": "r-3792",
+      "kind": "objecion",
+      "note": "El control democrático permite distinguir capacidad regulatoria de acumulación intrusiva de poder.",
+      "evidence": [],
+      "from": "idea-3208",
+      "to": "idea-3122"
     }
   ],
   "sourceProgress": {
@@ -176558,6 +177893,38 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "Capítulo 5. Coste y comparabilidad de la genómica, terapias frente a previsiones, edición heredable, validación de predicciones y control de efectos ecológicos."
+        },
+        {
+          "start": 215836,
+          "end": 245491,
+          "sha256": "f16a35de502170ddb2f0a835e2ef10e0c7db247ef01fedc6f504246639294902",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 6. Se distinguen prototipos, disponibilidad industrial y previsiones. Los ejemplos de uso de la fuerza se analizan al nivel de supervisión institucional."
+        },
+        {
+          "start": 245491,
+          "end": 281505,
+          "sha256": "67900919dabd5d899e9c4ef17ea7aa2e8a5e1a20b4566d803bc199c974e6ec9a",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 7. Impacto distribuido, fallos correlacionados, ritmo material y digital, usos múltiples, límites de la supervisión y escenarios de control."
+        },
+        {
+          "start": 281505,
+          "end": 354480,
+          "sha256": "6b5d70ebe2f7c4b1aef8d7ad5908f17bf8656dda2b58ff3f3a311741dafed270",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 8. Incentivos públicos y privados que se refuerzan, coordinación, límites de proyecciones y dependencia de métricas para evaluar liderazgo."
+        },
+        {
+          "start": 354480,
+          "end": 383399,
+          "sha256": "40ee24589543a7f904ff279d2d5189fd088335cbe9354dbc130131aa2583d4dc",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Capítulo 9. Se distingue la experiencia del autor de los resultados de encuestas y revisiones. Se explicita el límite de cobertura en el tramo ausente."
         }
       ]
     },
