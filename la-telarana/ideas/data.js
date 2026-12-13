@@ -48040,6 +48040,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F29",
+          "anchor": "00:52:50–00:54:15",
+          "segmentRange": [
+            1356,
+            1393
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio menciona posibles sanciones personales y motiva comprobar el acto que las habría autorizado."
         }
       ]
     },
@@ -50146,6 +50159,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F29",
+          "anchor": "00:12:29–00:14:33",
+          "segmentRange": [
+            305,
+            355
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El autor distingue comunidades y posiciones religiosas de las organizaciones concretas a las que atribuye actuaciones."
         }
       ]
     },
@@ -54346,6 +54372,591 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F29",
+          "anchor": "00:07:59–00:09:16",
+          "segmentRange": [
+            193,
+            224
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El vídeo afirma que las agrupaciones de su esquema pueden coincidir en unos intereses y enfrentarse en otros."
+        }
+      ]
+    },
+    {
+      "id": "idea-1128",
+      "title": "Integridad de un fragmento audiovisual y contexto de la declaración",
+      "statement": "Baños teme que cortes o alteraciones de sus intervenciones cambien el sentido del mensaje. La revisión puede conservar el original, cotejar el tramo y comprobar si faltan condiciones expresadas antes o después.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:00:43–00:03:31",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué versión se puede autenticar y qué palabra, corte o contexto cambia la interpretación?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:00:43–00:03:31",
+          "segmentRange": [
+            18,
+            83
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1129",
+      "title": "Anuncio de documentos y evidencia disponible para revisión",
+      "statement": "El autor anuncia futuras entregas con información que dice conservar. Probar una afirmación requiere identificar qué documento está disponible, cómo se obtuvo y qué extremo concreto respalda.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:03:58–00:06:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la hipótesis puede evaluarse con elementos que ya estén disponibles para el lector?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:03:58–00:06:14",
+          "segmentRange": [
+            95,
+            151
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1130",
+      "title": "Una tipología de poderes como marco de análisis",
+      "statement": "Baños organiza su relato en cuatro agrupaciones y les atribuye efectos comunes. Para comparar la propuesta con otros marcos es necesario precisar sus miembros, límites, competencias y relaciones documentadas.",
+      "kind": "concepto",
+      "domain": "Geopolítica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:08:08–00:10:11",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión concreta se explica mejor con esta clasificación y qué caso sería un contraejemplo?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:08:08–00:10:11",
+          "segmentRange": [
+            197,
+            248
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1131",
+      "title": "Alianza formal y cooperación entre servicios nacionales",
+      "statement": "El vídeo agrupa países y servicios al hablar de una esfera de influencia. El tratado identifica a los miembros de la OTAN y sus obligaciones. Una actividad atribuida a un servicio nacional requiere documentación de quien la decidió.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:09:39–00:11:55",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué autoridad tenía competencia en el asunto y qué acto permite atribuirle la actuación?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:09:39–00:11:55",
+          "segmentRange": [
+            235,
+            290
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "OTAN · Tratado del Atlántico Norte",
+          "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1132",
+      "title": "Presencia de una fundación y prueba de una decisión política",
+      "statement": "Baños vincula la presencia territorial de fundaciones con movimientos políticos. La hipótesis se puede estudiar con registros de subvención, proyectos, personas con facultades y actos que prueben influencia efectiva.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:15:13–00:17:10",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué transferencia o acuerdo se relaciona con una decisión específica y qué condiciones establecía?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:15:13–00:17:10",
+          "segmentRange": [
+            370,
+            420
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1133",
+      "title": "Reacción de audiencias y prueba de promoción coordinada",
+      "statement": "El autor interpreta algunas cifras de audiencia como indicios de promoción. Los datos pueden comprobarse distinguiendo distribución orgánica, campañas declaradas, recomendaciones y propagación por terceros.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:18:20–00:19:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro vincula un aumento de alcance con un pago, una recomendación o una campaña concreta?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:18:20–00:19:58",
+          "segmentRange": [
+            453,
+            498
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1134",
+      "title": "Afirmación comprobable y calificación de la persona que la formula",
+      "statement": "El vídeo inserta una entrevista cuyos participantes distinguen la reputación de una fuente de la comprobación de lo que afirma. El análisis puede revisar evidencia, conocimiento directo e intereses de cada testimonio.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:21:47–00:24:19",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba se puede examinar con independencia de las etiquetas aplicadas al interlocutor?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:21:47–00:24:19",
+          "segmentRange": [
+            550,
+            615
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1135",
+      "title": "Consideración para un puesto y nombramiento formal",
+      "statement": "Un fragmento citado vincula la consideración de Baños para un cargo a una controversia mediática. La reconstrucción debe distinguir candidatura, propuesta, nombramiento y justificación pública de la decisión final.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:25:18–00:27:57",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro acredita cada etapa y cuál permite verificar el motivo de un eventual cambio?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:25:18–00:27:57",
+          "segmentRange": [
+            642,
+            703
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1136",
+      "title": "Financiación pública documentada y evidencia de encargos individuales",
+      "statement": "Baños presenta una entrevista sobre Integrity Initiative como indicio de participación individual. Una respuesta escrita en el Parlamento británico permite verificar financiación y fines declarados. Los encargos a personas concretas requieren documentos propios.",
+      "kind": "objecion",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:27:36–00:29:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué contrato, comunicación o entregable permitiría atribuir una función a cada participante?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:27:36–00:29:21",
+          "segmentRange": [
+            697,
+            741
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Parlamento británico · respuesta escrita sobre Integrity Initiative",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2018-11-27/196177"
+        }
+      ]
+    },
+    {
+      "id": "idea-1137",
+      "title": "Referencias cruzadas y origen común de un testimonio",
+      "statement": "La entrevistada del fragmento cuenta que consultó a varias personas antes de interpretar una controversia. La comprobación necesita saber si describían hechos observados personalmente o remitían a una misma fuente.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:29:19–00:32:06",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuántas observaciones independientes sostienen la afirmación y en qué puntos discrepan?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:29:19–00:32:06",
+          "segmentRange": [
+            741,
+            814
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1138",
+      "title": "Secuencia de publicaciones y evidencia de coordinación editorial",
+      "statement": "Baños enlaza las fechas de una entrevista y de un artículo crítico para inferir una respuesta coordinada. La cercanía temporal orienta una búsqueda de encargos, comunicaciones y procesos editoriales.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:33:26–00:38:34",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué prueba vincula la decisión de publicar con una solicitud o financiación identificable?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:33:26–00:38:34",
+          "segmentRange": [
+            852,
+            979
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1139",
+      "title": "Anonimato de fuentes y verificación de una información controvertida",
+      "statement": "El autor discrepa de un artículo que cita a fuentes sin nombrarlas. La evaluación puede examinar el conocimiento directo de la fuente, la corroboración del medio y si se dio oportunidad de responder.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:37:56–00:42:34",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué aspecto concreto está respaldado por documentos o testimonios independientes y qué contestó la parte aludida?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:37:56–00:42:34",
+          "segmentRange": [
+            964,
+            1091
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Federación de Asociaciones de Periodistas de España · Código Deontológico",
+          "url": "https://fape.es/home/codigo-deontologico-1/"
+        },
+        {
+          "label": "BOE · Ley Orgánica 2/1984 sobre el derecho de rectificación",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-7248"
+        }
+      ]
+    },
+    {
+      "id": "idea-1140",
+      "title": "Invitación académica, retirada y motivo documentado",
+      "statement": "Baños describe cambios en invitaciones docentes y los atribuye a presiones. Para contrastarlo se puede seguir el calendario, la decisión del organizador y la correspondencia relativa a cada actividad.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:39:22–00:43:18",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué institución cambió el programa y qué razón documentó para el cambio?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:39:22–00:43:18",
+          "segmentRange": [
+            1000,
+            1111
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1141",
+      "title": "Formación internacional y prueba de una relación de dependencia",
+      "statement": "Baños presenta cursos en distintos países como parte de su trayectoria. Evaluar una formación como indicador de dependencia requiere conocer su carácter institucional, patrocinio y obligaciones posteriores.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:47:06–00:49:50",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento acredita la comisión de servicio y qué evidencia adicional relaciona el curso con una decisión atribuida?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:47:06–00:49:50",
+          "segmentRange": [
+            1209,
+            1276
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1142",
+      "title": "Situación de retiro y efectos sobre el empleo militar",
+      "statement": "El autor discute el sentido de retirado al responder a un artículo. La Ley de la carrera militar permite identificar la relación profesional que cesa, la condición militar y los derechos que subsisten en el retiro.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:52:37–00:54:23",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué efecto atribuye el artículo 114 al retiro y qué parte del debate corresponde a usos periodísticos?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:52:37–00:54:23",
+          "segmentRange": [
+            1350,
+            1396
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 39/2007 de la carrera militar, artículo 114",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19880#a114"
+        }
+      ]
+    },
+    {
+      "id": "idea-1143",
+      "title": "Comentarios públicos como indicio de difusión y origen por verificar",
+      "statement": "Baños interpreta varios comentarios como producto de una campaña. Para contrastarlo se pueden documentar patrones de publicación, coincidencias y procedencia sin atribuir identidades o mandatos por el contenido del mensaje.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:54:35–00:56:24",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué patrón distingue una coincidencia de una actividad coordinada y qué observaciones lo contradicen?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:54:35–00:56:24",
+          "segmentRange": [
+            1403,
+            1450
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1144",
+      "title": "Lealtad institucional y posibilidad de disentir por cauces formales",
+      "statement": "Baños defiende que discrepar del criterio de un superior puede ser compatible con la lealtad. La reflexión puede examinarse por los cauces para registrar objeciones y corregir decisiones en una institución jerárquica.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F29",
+        "title": "Operación: Destruir a Pedro Baños (Parte 1)",
+        "author": "Pedro Baños y participantes del fragmento de entrevista citado",
+        "location": "00:56:16–00:57:29",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimiento permite expresar y revisar una objeción y qué obligación conserva cada parte?",
+      "evidence": [
+        {
+          "sourceId": "F29",
+          "anchor": "00:56:16–00:57:29",
+          "segmentRange": [
+            1447,
+            1483
+          ],
+          "speaker": "Pedro Baños y participantes del fragmento de entrevista citado",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -72287,6 +72898,159 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La coincidencia parcial de incentivos permite examinar acuerdos específicos sin inferir coordinación universal.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1946",
+      "from": "idea-1128",
+      "to": "idea-1052",
+      "kind": "relaciona",
+      "note": "La procedencia verificable permite detectar cambios de sentido en materiales derivados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1947",
+      "from": "idea-1129",
+      "to": "idea-1076",
+      "kind": "precisa",
+      "note": "La credibilidad que motiva una búsqueda y la prueba que el lector puede examinar cumplen funciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1948",
+      "from": "idea-1130",
+      "to": "idea-1127",
+      "kind": "relaciona",
+      "note": "El análisis de actores influyentes requiere definir dónde coinciden y dónde compiten.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1949",
+      "from": "idea-1131",
+      "to": "idea-0900",
+      "kind": "precisa",
+      "note": "El tratado, las decisiones de una alianza y las actuaciones nacionales tienen cauces distinguibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1950",
+      "from": "idea-1132",
+      "to": "idea-0915",
+      "kind": "precisa",
+      "note": "La financiación y el control efectivo dejan rastros documentales diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1951",
+      "from": "idea-1133",
+      "to": "idea-0917",
+      "kind": "precisa",
+      "note": "Una cifra de alcance mide exposición y necesita información adicional para atribuir su procedencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1952",
+      "from": "idea-1134",
+      "to": "idea-1129",
+      "kind": "relaciona",
+      "note": "Comprobar el respaldo disponible permite evaluar la afirmación con un criterio explícito.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1953",
+      "from": "idea-1135",
+      "to": "idea-1111",
+      "kind": "precisa",
+      "note": "La documentación formal permite establecer hasta dónde avanzó un nombramiento y qué queda por explicar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1954",
+      "from": "idea-1136",
+      "to": "idea-1132",
+      "kind": "precisa",
+      "note": "Verificar una línea de financiación permite estudiar su alcance sin extrapolarlo a todas las personas citadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1955",
+      "from": "idea-1137",
+      "to": "idea-0892",
+      "kind": "precisa",
+      "note": "El número de testimonios y su independencia proporcionan información diferente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1956",
+      "from": "idea-1138",
+      "to": "idea-0922",
+      "kind": "ejemplifica",
+      "note": "Una pieza específica permite examinar la trazabilidad temporal y financiera de la hipótesis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1957",
+      "from": "idea-1139",
+      "to": "idea-1137",
+      "kind": "precisa",
+      "note": "Una fuente anónima puede someterse a control de independencia y conocimiento directo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1958",
+      "from": "idea-1140",
+      "to": "idea-1135",
+      "kind": "relaciona",
+      "note": "Un cambio de planes requiere distinguir el acto formal de una hipótesis sobre su motivo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1959",
+      "from": "idea-1141",
+      "to": "idea-0958",
+      "kind": "precisa",
+      "note": "Las relaciones profesionales pueden investigarse por sus condiciones y mandatos documentados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1960",
+      "from": "idea-1142",
+      "to": "idea-1140",
+      "kind": "relaciona",
+      "note": "El papel de la institución debe examinarse conforme a las competencias y a la situación jurídica aplicable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1961",
+      "from": "idea-1143",
+      "to": "idea-1133",
+      "kind": "precisa",
+      "note": "El volumen de respuestas tampoco establece por sí solo su origen.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1962",
+      "from": "idea-1144",
+      "to": "idea-0975",
+      "kind": "precisa",
+      "note": "La capacidad de oposición depende de reglas que permitan registrar y revisar el desacuerdo.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -74103,6 +74867,44 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 4491 de 4491 segmentos hasta 02:21:26. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F29": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "330137e2a6e8ee4bc294f3a7f96cf0b977f11cae659746e5471caab06fe0cd31",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 1541,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 530,
+          "sha256": "bfa512701fa2f5682150041927a55143c4ca157fdc9b27dd5c2e1f515d9867f5",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Apertura, edición audiovisual, anuncio de documentación, tipología del poder, atribución institucional y cifras de audiencia."
+        },
+        {
+          "start": 530,
+          "end": 1040,
+          "sha256": "adf570501f0a66b22777f1ce6483597530b6c097a435454497632cf4b02117e3",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Entrevista insertada, procedencia de pruebas, nombramientos, financiación de Integrity Initiative y secuencia de publicaciones."
+        },
+        {
+          "start": 1040,
+          "end": 1541,
+          "sha256": "4d3eca376c5b33d7b2a14a91918323c93198373b1441e580b556950b042f5172",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico de Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Invitaciones académicas, fuentes anónimas, trayectoria de formación, retiro militar, comentarios y cierre de la primera parte."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual completa del TXT canónico. Se han revisado 1.541 segmentos hasta 00:59:51. Las fichas distinguen testimonios, atribuciones y pruebas documentales. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
