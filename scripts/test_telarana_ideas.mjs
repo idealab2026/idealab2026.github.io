@@ -88,7 +88,7 @@ const progress=graph.sourceProgress||{};
 const sapiens=books.find(book=>book.slug==="sapiens");
 const measure=context.window.IdeaLabBookChapters.measure;
 const ideasChapters=measure(sapiens.slug,progress[sapiens.id]);
-assert.deepEqual(Array.from(ideasChapters.sections.slice(0,4),chapter=>chapter.percent),[100,100,100,0]);
+assert.deepEqual(Array.from(ideasChapters.sections.slice(0,4),chapter=>chapter.percent),[100,100,100,100]);
 assert(measure(sapiens.slug,{...progress[sapiens.id],batches:progress[sapiens.id].batches.slice(0,1)}).textCoverage<sapiens.progress.textCoverage);
 const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 for(const [id,p] of Object.entries(progress)){
@@ -103,7 +103,8 @@ for(const [id,p] of Object.entries(progress)){
 }
 function checkReference(e){
  assert(canonical.has(e.sourceId),"Referencia a fuente canónica inexistente");
- const p=progress[e.sourceId];
+ const current=progress[e.sourceId];
+ const p=e.archiveSha256&&e.archiveSha256!==current?.sha256?current?.previousReviews?.[e.archiveSha256]:current;
  assert(p&&e.anchor&&e.verifiedFromCanonical===true&&e.description&&e.readAt&&e.role,"Referencia textual sin procedencia ni función");
  const r=p.unit==="caption_segments"?e.segmentRange:e.characterRange;
  assert(Array.isArray(r)&&r.length===2&&Number.isSafeInteger(r[0])&&Number.isSafeInteger(r[1])&&r[0]>=0&&r[0]<r[1]&&r[1]<=p.batches.at(-1).end,"Pasaje fuera de la cobertura conceptual");
@@ -121,7 +122,8 @@ for(const book of books){
  assert(graph.nodes.some(n=>n.evidence.some(e=>e.sourceId===book.id)),"Falta la lectura conceptual de "+book.id);
  const review=book.canonicalDriveReview;
  assert(review.readbackVerified&&review.sha256===progress[book.id].sha256&&review.totalUnits===progress[book.id].totalUnits);
- assert(hash(review.batches.at(-1).sha256)&&book.progress.textCoverage>0&&book.progress.textCoverage<100);
+ assert(hash(review.batches.at(-1).sha256)&&book.progress.textCoverage>0&&book.progress.textCoverage<=100);
+ if(book.progress.textCoverage===100)assert.equal(review.batches.at(-1).end,review.totalUnits);
 }
 assert(progress.F01?.batches?.at(-1)?.end>=302,"No perder el primer lote conceptual de F01");
 assert(graph.nodes.filter(n=>n.evidence.some(e=>e.sourceId==="F01")).length>=8,"No perder las ocho ideas del primer lote");

@@ -19759,6 +19759,251 @@
         "bookSourceId": "libro-sapiens",
         "methodologicalLimits": "La fecha corresponde a la publicación. La antigüedad de las muestras acota la distribución conocida de perros tempranos."
       }
+    },
+    {
+      "id": "study-libro-sapiens-datacion-moa",
+      "y": 2014.849315068493,
+      "t": "Nueva cronología de la extinción de las moas en Nueva Zelanda",
+      "c": "Acontecimientos",
+      "d": "El estudio combinó fechas de radiocarbono de restos de moas, indicios de poblamiento polinesio y referencias geológicas para acotar un intervalo breve de coexistencia y explotación.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Oceanía"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2014-11-07",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Perry et al. · Nature Communications, 2014",
+          "url": "https://www.nature.com/articles/ncomms6436"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-nueva-zelanda",
+          "libro-sapiens-maories"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha indica la publicación. El resultado corresponde a Nueva Zelanda y a las especies y materiales estudiados."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-patrimonio-gobekli-tepe",
+      "y": 2018,
+      "t": "Inscripción de Göbekli Tepe en el Patrimonio Mundial",
+      "c": "Acontecimientos",
+      "d": "El Comité del Patrimonio Mundial inscribió Göbekli Tepe en 2018 por su arquitectura y sus testimonios del Neolítico temprano. La decisión también registra indicios de construcciones de posible carácter doméstico.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "UNESCO · Decisión 42 COM 8B.34, 2018",
+          "url": "https://whc.unesco.org/en/decisions/7148"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-gobekli-tepe"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha se refiere a la inscripción. El expediente reconoce el valor del sitio y la investigación continúa sobre funciones y fases de ocupación."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-estela-hammurabi-louvre",
+      "y": 1904,
+      "t": "Exhibición del Código de Hammurabi en el Louvre",
+      "c": "Acontecimientos",
+      "d": "El Museo del Louvre indica que exhibe la estela desde 1904. El monumento conserva sentencias de la Babilonia de Hammurabi sobre propiedad, labores, comercio y familia.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1904",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Museo del Louvre · El Código de Hammurabi",
+          "url": "https://www.louvre.fr/en/the-code-of-hammurabi"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-hammurabi",
+          "libro-sapiens-codigo-hammurabi"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La fecha corresponde a su exhibición moderna. La estela pertenece al período paleobabilónico."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-estudio-quipus-collata",
+      "y": 2017,
+      "t": "Publicación del estudio de los quipus de San Juan de Collata",
+      "c": "Acontecimientos",
+      "d": "El estudio examinó dos quipus conservados en Collata y propuso que sus rasgos podían codificar información accesible al desciframiento lingüístico.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Hyland · Current Anthropology, 2017",
+          "url": "https://doi.org/10.1086/691682"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-quipu"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito es la publicación de una propuesta. Su interpretación no se traslada automáticamente a todo el corpus de quipus."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-ratificacion-enmienda-14",
+      "y": 1868.51912568306,
+      "t": "Ratificación de la Decimocuarta Enmienda de Estados Unidos",
+      "c": "Acontecimientos",
+      "d": "Estados Unidos ratificó la enmienda que estableció ciudadanía para las personas nacidas o naturalizadas en el país y dispuso la protección igualitaria de las leyes.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1868-07-09",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "National Archives · Decimocuarta Enmienda, 1868",
+          "url": "https://www.archives.gov/milestone-documents/14th-amendment"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-decimocuarta-enmienda"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "La ratificación se produjo en 1868. Las prácticas segregacionistas y el cumplimiento efectivo siguieron trayectorias diferentes."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-ratificacion-enmienda-19",
+      "y": 1920.6284153005465,
+      "t": "Ratificación de la Decimonovena Enmienda de Estados Unidos",
+      "c": "Acontecimientos",
+      "d": "La reforma constitucional prohibió denegar el sufragio por razón de sexo. El hito precisa la secuencia del cambio jurídico que Harari ilustra al comparar los inicios del siglo XX con 2013.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1920-08-18",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "National Archives · Decimonovena Enmienda, 1920",
+          "url": "https://www.archives.gov/historical-docs/19th-amendment"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-decimonovena-enmienda"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "Las barreras de acceso persistieron para parte de la población, entre ellas restricciones de carácter racial."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-llegada-tikal-378",
+      "y": 378,
+      "t": "Llegada de Siyaj K’ahk’ a Tikal",
+      "c": "Acontecimientos",
+      "d": "La cronología del Metropolitan sitúa en el año 378 la llegada a Tikal del personaje identificado con Siyaj K’ahk’ y registra la muerte de Chak Tok Ich’aak I ese mismo día.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "0378",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Metropolitan Museum of Art · Cronología maya, 1–500 d. C.",
+          "url": "https://www.metmuseum.org/ja/toah/ht/05/caa"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-tikal",
+          "libro-sapiens-teotihuacan"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El episodio está fechado en 378 d. C. La naturaleza exacta de la intervención vinculada a Teotihuacán sigue siendo objeto de estudio."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-asentamiento-risdon",
+      "y": 1803.6986301369864,
+      "t": "Establecimiento británico en Risdon Cove, Tasmania",
+      "c": "Acontecimientos",
+      "d": "La cronología oficial de Tasmania recoge el establecimiento en Risdon Cove bajo el mando de John Bowen. La fecha concreta precisa la incorporación colonial tratada en el capítulo.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Oceanía"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1803-09-13",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Gobierno de Tasmania · Notas históricas",
+          "url": "https://www.legislation.tas.gov.au/lt/historicalnotes"
+        },
+        "relatedTelarana": [
+          "libro-sapiens",
+          "libro-sapiens-tasmania"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito fecha el asentamiento británico. La isla tenía una larga historia de población y organización indígenas."
+      }
+    },
+    {
+      "id": "study-libro-sapiens-funciones-dinero-banco-inglaterra",
+      "y": 2014.1972602739727,
+      "t": "Publicación de la introducción del Banco de Inglaterra al dinero moderno",
+      "c": "Acontecimientos",
+      "d": "El Banco de Inglaterra publicó una introducción al dinero moderno y distinguió sus funciones como unidad de cuenta, medio de intercambio y depósito de valor. También explicó el papel de la aceptación esperada.",
+      "s": "Biblioteca de Montecristo · Sapiens · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2014-03-14",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=sapiens",
+        "confirmedBy": {
+          "label": "Banco de Inglaterra · Introducción al dinero, 2014",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-in-the-modern-economy-an-introduction"
+        },
+        "relatedTelarana": [
+          "libro-sapiens"
+        ],
+        "bookSourceId": "libro-sapiens",
+        "methodologicalLimits": "El hito fecha la publicación. Su marco describe dinero moderno y sirve de contraste conceptual para los ejemplos históricos del libro."
+      }
     }
   ]
 }
