@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { exportCatalog } from './export-public-sources.mjs';
-import { choose } from './select-central-catalog.mjs';
+import { choose, fetchResource } from './select-central-catalog.mjs';
 
 const source = fs.readFileSync(process.argv[2], 'utf8');
 const bytes = exportCatalog(source);
@@ -19,3 +19,24 @@ const changedHash = createHash('sha256').update(changed).digest('hex');
 const changedManifest = JSON.stringify({ schema: 'idealab.dataset.snapshot.v1', dataset_id: 'telarana.sources.public', sha256: changedHash, snapshot: `snapshots/${changedHash}.json` });
 assert.equal((await choose(source, async url => url.endsWith('manifest.json') ? changedManifest : changed)).origin, 'producer_fallback');
 console.log('Selección: igualdad, ausencia, alteración y divergencia verificadas.');
+
+const testUrl = 'https://example.org/catalog.js';
+const attempts = [];
+const noWait = async () => {};
+assert.equal(await fetchResource(testUrl, async (url, options) => {
+  attempts.push(url);
+  assert.equal(options.redirect, 'error');
+  if (attempts.length===1) throw new Error('timeout');
+  if (attempts.length===2) return new Response('');
+  if (attempts.length===3) return new Response('', {status:503});
+  return new Response(source);
+}, noWait), source);
+assert.equal(attempts.length,4);
+assert.equal(attempts[0],testUrl);
+assert(attempts.slice(1).every(u=>u.startsWith(testUrl+'?retry=')));
+let empty = 0;
+await assert.rejects(fetchResource(testUrl,async()=>{empty++;return new Response(' ')},noWait),/vacía/);
+assert.equal(empty,4);
+await assert.rejects(fetchResource(testUrl,async()=>new Response('',{status:404}),noWait),/HTTP 404/);
+await assert.rejects(fetchResource(testUrl,async()=>new Response('x'.repeat(2000001)),noWait),/demasiado grande/);
+console.log('Transporte del catálogo comprobado con respuesta vacía, corte y fallo persistente.');

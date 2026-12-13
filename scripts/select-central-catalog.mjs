@@ -26,12 +26,29 @@ export async function choose(localSource, fetchResource) {
   }
 }
 
-async function fetchResource(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(6000), redirect: 'error' });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const bytes = await response.text();
-  if (Buffer.byteLength(bytes, 'utf8') > 2_000_000) throw new Error('Respuesta demasiado grande');
-  return bytes;
+// El servidor puede contestar HTTP 200 con cero bytes. Reintentar solo fallos
+// de transporte, sin saltarse la validación del contenido que recibe choose().
+export async function fetchResource(url, request = fetch, wait = ms => new Promise(resolve => setTimeout(resolve, ms))) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    if (attempt) await wait(500 * 2 ** (attempt - 1));
+    const target = new URL(url);
+    if (attempt) target.searchParams.set('retry', String(Date.now()));
+    let response, body;
+    try {
+      response = await request(target.href, {signal: AbortSignal.timeout(10000), redirect: 'error'});
+      if (response.ok) body = await response.text();
+    } catch (error) {
+      if (attempt === 3) throw error;
+      continue;
+    }
+    if (!response.ok) {
+      if (response.status >= 500 && attempt < 3) continue;
+      throw new Error(`HTTP ${response.status}`);
+    }
+    if (Buffer.byteLength(body, 'utf8') > 2_000_000) throw new Error('Respuesta demasiado grande');
+    if (body.trim()) return body;
+  }
+  throw new Error('Respuesta vacía tras cuatro intentos');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
