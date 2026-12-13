@@ -719,6 +719,589 @@
           469509
         ],
         "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "numancia",
+        "name": "Numancia",
+        "kind": "Yacimiento arqueológico",
+        "note": "Capítulo 11 · VISIONES IMPERIALES. El capítulo abre con el asedio y examina la recuperación posterior de Numancia como símbolo.",
+        "characterRange": [
+          480792,
+          480855
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "escipion-emiliano",
+        "name": "Escipión Emiliano",
+        "kind": "Persona",
+        "note": "Capítulo 11 · VISIONES IMPERIALES. Comandante romano al que Harari vincula con los episodios de Numancia y Cartago.",
+        "characterRange": [
+          481439,
+          481465
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "ciro-grande",
+        "name": "Ciro el Grande",
+        "kind": "Persona",
+        "note": "Capítulo 11 · VISIONES IMPERIALES. El autor lo usa para explicar una justificación del poder imperial que invoca el beneficio de los pueblos gobernados.",
+        "characterRange": [
+          497185,
+          497218
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "qin-shi-huang",
+        "name": "Qin Shi Huang",
+        "kind": "Persona",
+        "note": "Capítulo 11 · VISIONES IMPERIALES. El capítulo recurre al primer emperador Qin para analizar la pretensión universal del poder imperial.",
+        "characterRange": [
+          501484,
+          501511
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "claudio",
+        "name": "Claudio",
+        "kind": "Persona",
+        "note": "Capítulo 11 · VISIONES IMPERIALES. El discurso del 48 sirve como evidencia de un debate romano sobre el acceso de notables galos a cargos.",
+        "characterRange": [
+          510237,
+          510278
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "terminal-mumbai",
+        "name": "Chhatrapati Shivaji Terminus",
+        "kind": "Edificio",
+        "note": "Capítulo 11 · VISIONES IMPERIALES. La estación y sus influencias arquitectónicas sirven para examinar la resignificación de una infraestructura colonial.",
+        "characterRange": [
+          520247,
+          520303
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "kaaba",
+        "name": "Kaaba",
+        "kind": "Edificio",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. La peregrinación sirve como ejemplo de coordinación religiosa de personas procedentes de regiones diferentes.",
+        "characterRange": [
+          526791,
+          526824
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "akenaton",
+        "name": "Akenatón",
+        "kind": "Persona",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. El capítulo utiliza su reforma religiosa para discutir etapas del monoteísmo.",
+        "characterRange": [
+          546292,
+          546325
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "aton",
+        "name": "Atón",
+        "kind": "Deidad",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. La adoración del disco solar ocupa un lugar central en la reforma de Akenatón.",
+        "characterRange": [
+          546464,
+          546497
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "gautama",
+        "name": "Siddharta Gautama",
+        "kind": "Persona",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. El capítulo le atribuye la formulación de enseñanzas sobre el sufrimiento, el deseo y la liberación.",
+        "characterRange": [
+          562578,
+          562613
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "pablo-tarso",
+        "name": "Pablo de Tarso",
+        "kind": "Persona",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. Harari destaca su papel en una orientación cristiana dirigida a oyentes más allá de la comunidad judía.",
+        "characterRange": [
+          547559,
+          547583
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "zoroastro",
+        "name": "Zoroastro",
+        "kind": "Persona",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. El capítulo recurre a la tradición zoroástrica para ilustrar el dualismo religioso. La fecha atribuida se presenta como aproximación del autor.",
+        "characterRange": [
+          556413,
+          556441
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "nazismo",
+        "name": "Nacionalsocialismo",
+        "kind": "Movimiento",
+        "note": "Capítulo 12 · LA LEY DE LA RELIGIÓN. El autor incorpora el nazismo en una tipología propia. Las categorías raciales nazis eran pseudocientíficas y se convirtieron en instrumentos de persecución.",
+        "characterRange": [
+          581022,
+          581086
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "constantino",
+        "name": "Constantino I",
+        "kind": "Persona",
+        "note": "Capítulo 13 · EL SECRETO DEL ÉXITO. El capítulo utiliza su política religiosa para explorar las alternativas que siguen abiertas antes de conocer un desenlace.",
+        "characterRange": [
+          596578,
+          596611
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "mubarak",
+        "name": "Hosni Mubarak",
+        "kind": "Persona",
+        "note": "Capítulo 13 · EL SECRETO DEL ÉXITO. El ejemplo de un pronóstico que provoca una reacción del gobierno se introduce como ficción metodológica.",
+        "characterRange": [
+          600945,
+          600982
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "newton",
+        "name": "Isaac Newton",
+        "kind": "Persona",
+        "note": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA. El capítulo recurre a Newton para explicar el enlace entre observación, matematización y predicción.",
+        "characterRange": [
+          631111,
+          631140
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "principia",
+        "name": "Principia mathematica",
+        "kind": "Obra",
+        "note": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA. La obra ejemplifica la formulación matemática de leyes y su aplicación a casos diferentes.",
+        "characterRange": [
+          631141,
+          631189
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "halley",
+        "name": "Edmond Halley",
+        "kind": "Persona",
+        "note": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA. El capítulo menciona sus tablas de mortalidad como insumo para cálculos actuariales.",
+        "characterRange": [
+          635050,
+          635112
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "francis-bacon",
+        "name": "Francis Bacon",
+        "kind": "Persona",
+        "note": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA. El autor lo cita al discutir la relación entre producción de conocimiento y capacidad de intervención.",
+        "characterRange": [
+          641098,
+          641128
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "leeuwenhoek",
+        "name": "Anton van Leeuwenhoek",
+        "kind": "Persona",
+        "note": "Capítulo 14 · EL DESCUBRIMIENTO DE LA IGNORANCIA. La observación microscópica ilustra cómo los instrumentos amplían el campo de lo observable.",
+        "characterRange": [
+          615389,
+          615433
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "james-cook",
+        "name": "James Cook",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. Dirigió la expedición del Endeavour, que aunó observación astronómica y misiones de la Corona.",
+        "characterRange": [
+          681100,
+          681133
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "joseph-banks",
+        "name": "Joseph Banks",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. El capítulo lo sitúa entre los naturalistas que participaron en la expedición.",
+        "characterRange": [
+          680752,
+          680782
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "endeavour",
+        "name": "HMS Endeavour",
+        "kind": "Embarcación",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. La expedición a Tahití ilustra el cruce entre objetivos de investigación, financiación estatal y expansión.",
+        "characterRange": [
+          681064,
+          681099
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "trukanini",
+        "name": "Trukanini",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. Figura palawa cuya historia permite contrastar la desposesión, la exhibición de restos y la restitución reivindicada por la comunidad.",
+        "characterRange": [
+          687148,
+          687173
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "waldseemuller",
+        "name": "Martin Waldseemüller",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. Cartógrafo que incluyó el nombre América en su mapamundi de 1507.",
+        "characterRange": [
+          708401,
+          708429
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "zheng-he",
+        "name": "Zheng He",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. El capítulo lo usa para comparar capacidad naval y formas diferentes de expansión y contacto.",
+        "characterRange": [
+          713537,
+          713575
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "behistun",
+        "name": "Inscripción de Behistún",
+        "kind": "Monumento",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. El monumento trilingüe de Darío I es un caso de desciframiento comparativo.",
+        "characterRange": [
+          732831,
+          732861
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "rawlinson",
+        "name": "Henry Rawlinson",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. Harari menciona su estudio de la inscripción y el papel de colaboradores locales.",
+        "characterRange": [
+          732548,
+          732589
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "william-jones",
+        "name": "William Jones",
+        "kind": "Persona",
+        "note": "Capítulo 15 · EL MATRIMONIO DE CIENCIA E IMPERIO. El libro cita su trabajo comparativo sobre sánscrito, latín y griego.",
+        "characterRange": [
+          734956,
+          735005
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "adam-smith",
+        "name": "Adam Smith",
+        "kind": "Persona",
+        "note": "Capítulo 16 · EL CREDO CAPITALISTA. El capítulo utiliza su análisis de beneficios, reinversión y empleo como punto de partida del credo del crecimiento.",
+        "characterRange": [
+          761009,
+          761050
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "riqueza-naciones",
+        "name": "La riqueza de las naciones",
+        "kind": "Obra",
+        "note": "Capítulo 16 · EL CREDO CAPITALISTA. Harari extrae de la obra un argumento sobre el uso de excedentes para ampliar la producción.",
+        "characterRange": [
+          761036,
+          761083
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "voc",
+        "name": "Compañía Neerlandesa de las Indias Orientales",
+        "kind": "Empresa",
+        "note": "Capítulo 16 · EL CREDO CAPITALISTA. El caso conecta la financiación por acciones con facultades comerciales y territoriales.",
+        "characterRange": [
+          786894,
+          786956
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "east-india-company",
+        "name": "Compañía Británica de las Indias Orientales",
+        "kind": "Empresa",
+        "note": "Capítulo 16 · EL CREDO CAPITALISTA. El libro la usa para explicar cómo una compañía privada ejerció autoridad territorial antes de la transferencia a la Corona.",
+        "characterRange": [
+          795770,
+          795842
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "john-law",
+        "name": "John Law",
+        "kind": "Persona",
+        "note": "Capítulo 16 · EL CREDO CAPITALISTA. Harari lo sitúa en la intersección del sistema bancario francés y la Compañía del Mississippi.",
+        "characterRange": [
+          791112,
+          791148
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "estado-libre-congo",
+        "name": "Estado Libre del Congo",
+        "kind": "Estado",
+        "note": "Capítulo 16 · EL CREDO CAPITALISTA. El capítulo contrapone la justificación humanitaria declarada con la explotación colonial.",
+        "characterRange": [
+          814252,
+          814311
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "vapor",
+        "name": "Máquina de vapor",
+        "kind": "Técnica",
+        "note": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA. El capítulo la sigue desde las aplicaciones en minas hasta su expansión industrial y ferroviaria.",
+        "characterRange": [
+          825837,
+          825869
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "liverpool-manchester",
+        "name": "Ferrocarril de Liverpool a Manchester",
+        "kind": "Infraestructura",
+        "note": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA. La apertura de la línea se presenta como hito de difusión de la tracción a vapor.",
+        "characterRange": [
+          827813,
+          827847
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "aluminio",
+        "name": "Aluminio",
+        "kind": "Material",
+        "note": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA. El metal permite distinguir el conocimiento de un material de la capacidad de fabricarlo a escala.",
+        "characterRange": [
+          833856,
+          833896
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "harlow",
+        "name": "Harry Harlow",
+        "kind": "Persona",
+        "note": "Capítulo 17 · LAS RUEDAS DE LA INDUSTRIA. Harari usa su investigación histórica sobre el vínculo en primates como contraste al reducir bienestar a alimentación.",
+        "characterRange": [
+          844146,
+          844193
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "observatorio-greenwich",
+        "name": "Observatorio de Greenwich",
+        "kind": "Institución",
+        "note": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE. El capítulo vincula el observatorio con la adopción de una referencia horaria común en Gran Bretaña.",
+        "characterRange": [
+          864413,
+          864460
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "mijail-gorbachov",
+        "name": "Mijaíl Gorbachov",
+        "kind": "Persona",
+        "note": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE. Harari discute sus decisiones al narrar el fin de la hegemonía soviética en Europa oriental.",
+        "characterRange": [
+          903922,
+          903967
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "naciones-unidas",
+        "name": "Naciones Unidas",
+        "kind": "Organización",
+        "note": "Capítulo 18 · UNA REVOLUCIÓN PERMANENTE. El autor utiliza el reconocimiento internacional para acotar un argumento sobre la continuidad de los Estados desde 1945.",
+        "characterRange": [
+          905483,
+          905542
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "daniel-kahneman",
+        "name": "Daniel Kahneman",
+        "kind": "Persona",
+        "note": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS. El capítulo utiliza su investigación sobre la reconstrucción de episodios cotidianos para examinar cómo se mide la experiencia.",
+        "characterRange": [
+          953801,
+          953838
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "aldous-huxley",
+        "name": "Aldous Huxley",
+        "kind": "Persona",
+        "note": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS. Harari toma su distopía como experimento moral sobre la búsqueda de placer y el orden político.",
+        "characterRange": [
+          952391,
+          952427
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "un-mundo-feliz",
+        "name": "Un mundo feliz",
+        "kind": "Obra",
+        "note": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS. La novela figura como un ejemplo literario de una sociedad organizada en torno a una forma programada de satisfacción.",
+        "characterRange": [
+          952370,
+          952410
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "templo-apolo-delfos",
+        "name": "Templo de Apolo en Delfos",
+        "kind": "Lugar",
+        "note": "Capítulo 19 · Y VIVIERON FELICES POR SIEMPRE JAMÁS. Harari introduce el motivo del autoconocimiento atribuido al santuario griego para discutir la autoridad de la experiencia personal.",
+        "characterRange": [
+          960774,
+          960811
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "eduardo-kac",
+        "name": "Eduardo Kac",
+        "kind": "Persona",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. Harari usa la obra de Kac como ejemplo de la confluencia entre decisiones artísticas y uso de seres vivos.",
+        "characterRange": [
+          974932,
+          974968
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "jesse-sullivan",
+        "name": "Jesse Sullivan",
+        "kind": "Persona",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. El capítulo utiliza su experiencia con prótesis de brazo para ilustrar la aplicación de dispositivos en rehabilitación.",
+        "characterRange": [
+          991138,
+          991188
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "claudia-mitchell",
+        "name": "Claudia Mitchell",
+        "kind": "Persona",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. Aparece junto a Jesse Sullivan en la discusión sobre prótesis y funcionalidad.",
+        "characterRange": [
+          991963,
+          992016
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "human-brain-project",
+        "name": "Human Brain Project",
+        "kind": "Proyecto",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. El proyecto europeo comenzó en 2013. El libro atribuye al programa la fecha de inicio del proyecto suizo Blue Brain, uno de sus antecedentes.",
+        "characterRange": [
+          999151,
+          999197
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "proyecto-genoma-humano",
+        "name": "Proyecto Genoma Humano",
+        "kind": "Proyecto",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. El capítulo utiliza la obtención de una secuencia de referencia humana para discutir perspectivas y riesgos de la medicina basada en el genoma.",
+        "characterRange": [
+          1001303,
+          1001346
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "mary-shelley",
+        "name": "Mary Shelley",
+        "kind": "Persona",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. Su novela aporta al capítulo un marco literario para pensar sobre los efectos imprevistos de las decisiones del creador.",
+        "characterRange": [
+          1006633,
+          1006662
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
+      },
+      {
+        "id": "frankenstein",
+        "name": "Frankenstein o el moderno Prometeo",
+        "kind": "Obra",
+        "note": "Capítulo 20 · EL FINAL DE HOMO SAPIENS. El cierre recurre a la novela para discutir responsabilidad y escenarios de transformación tecnológica.",
+        "characterRange": [
+          1006642,
+          1006677
+        ],
+        "archiveSha256": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed"
       }
     ],
     "canonicalDriveReview": {
@@ -809,6 +1392,94 @@
           "readAt": "2026-12-13",
           "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
           "findings": "Lidia, Aliates, conchas cauri, siclo y denario."
+        },
+        {
+          "start": 480301,
+          "end": 525558,
+          "sha256": "93b7d3f3357b5628d0ae77adf9ab363eadde2b792ceb75889998f2ecab2b6071",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Numancia, Escipión, Claudio, Ciro y arquitectura de Mumbai."
+        },
+        {
+          "start": 525558,
+          "end": 590864,
+          "sha256": "837a534c120fecf55257abeaa89fef617b8a637ba6911f4e5b11362b35b32e9b",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Akenatón, Atón, Gautama, Pablo, Kaaba y documentos racistas del siglo XX."
+        },
+        {
+          "start": 590864,
+          "end": 610639,
+          "sha256": "a5ccbc4bcb96d8d6bb823cc5c55db1c4841eb1ce5be0b3875822921e56bbda11",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Constantino, Hosni Mubarak y periodizaciones usadas como ejemplos."
+        },
+        {
+          "start": 610639,
+          "end": 678529,
+          "sha256": "954bb5a6a7e8adbcf156c00af5f07901c772bc1e96aa22c2801036e5e42ef96e",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Newton, Principia, Halley, Bacon y sistemas de patrocinio científico."
+        },
+        {
+          "start": 678529,
+          "end": 747668,
+          "sha256": "4d9c23b1c2ff3b9367b0d11ec6be322fe4f8fb804e4f283a46e0e7957afa0967",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Endeavour, expedición científica, cartografía, Behistún y Trukanini. Se documenta la continuidad palawa."
+        },
+        {
+          "start": 747668,
+          "end": 818062,
+          "sha256": "18fe6602c262c3ce53a2479cd30a2b53aa57fd3a987df9fc5e64868322502fd1",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Adam Smith, VOC, Compañía de las Indias Orientales, John Law y Estado Libre del Congo."
+        },
+        {
+          "start": 818062,
+          "end": 855418,
+          "sha256": "b329da81ef0b8d115ba197b16521545390c7e5000f579e01d615c849f1362a32",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Máquina de vapor, ferrocarril, aluminio y Harlow."
+        },
+        {
+          "start": 855418,
+          "end": 916752,
+          "sha256": "b8f46ee58cd2ed5529dcf1d6a55f478bcc925297dc4f5ef67e97ae17f8acce05",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Observatorio de Greenwich, ferrocarril, Mijaíl Gorbachov y Naciones Unidas."
+        },
+        {
+          "start": 916752,
+          "end": 970317,
+          "sha256": "5b3f52243fcba8f08853f0d32d14e92cc4a43e4d7d81df925c2152135f17c75f",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Daniel Kahneman, Aldous Huxley, Un mundo feliz y el templo de Apolo en Delfos."
+        },
+        {
+          "start": 970317,
+          "end": 1013739,
+          "sha256": "824d7af70e8a9d9dcc5c3e4d0d27b325d10eb18f118d9a2b301723c124b1d9c5",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "Eduardo Kac, Jesse Sullivan, Claudia Mitchell, Human Brain Project, Proyecto Genoma Humano, Mary Shelley y Frankenstein."
+        },
+        {
+          "start": 1013739,
+          "end": 1015975,
+          "sha256": "593e28715ff82382ee988c837328640560ec44c9312a77a82fa642d0bfee6bab",
+          "readAt": "2026-12-13",
+          "method": "Lectura y revisión de la edición cotejada con PDF, recuperada desde el Drive institucional. Lectura secuencial del capítulo.",
+          "findings": "El epílogo vuelve sobre Homo sapiens, ya identificado en el capítulo inicial. No introduce entidades propias ni acontecimientos fechados."
         }
       ],
       "previousReviews": {
@@ -934,6 +1605,48 @@
         "type": "Registro administrativo",
         "source": "https://americanindian.si.edu/nk360/inka/pdf/inka-teachers-guide.pdf",
         "note": "El Smithsonian documenta el empleo de cuerdas anudadas para registrar cantidades de cosechas, hogares y recursos en el ámbito inca."
+      },
+      {
+        "a": "akenaton",
+        "b": "aton",
+        "type": "Reforma religiosa",
+        "source": "https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c",
+        "note": "El Metropolitan Museum documenta la primacía del culto de Atón bajo Akenatón y su expresión en el arte de Amarna."
+      },
+      {
+        "a": "newton",
+        "b": "principia",
+        "type": "Autoría documentada",
+        "source": "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/sirisaacnewtonprincipia/",
+        "note": "La edición que conserva y documenta la Universidad de Glasgow identifica a Newton como autor de los Principia."
+      },
+      {
+        "a": "james-cook",
+        "b": "endeavour",
+        "type": "Mando de la expedición",
+        "source": "https://www.nhm.ac.uk/discover/hms-endeavour-250.html",
+        "note": "El Natural History Museum documenta que la expedición salió en 1768 bajo el mando de James Cook."
+      },
+      {
+        "a": "adam-smith",
+        "b": "riqueza-naciones",
+        "type": "Autoría documentada",
+        "source": "https://era.ed.ac.uk/items/05952b5d-a2bf-4091-ae41-6cc5bf874aa2/full",
+        "note": "El facsímil universitario registra a Adam Smith como autor de la edición de 1776."
+      },
+      {
+        "a": "aldous-huxley",
+        "b": "un-mundo-feliz",
+        "type": "Autoría documentada",
+        "source": "https://openlibrary.org/books/OL6770033M/Brave_new_world",
+        "note": "El registro bibliográfico de 1932 atribuye la novela a Aldous Huxley."
+      },
+      {
+        "a": "mary-shelley",
+        "b": "frankenstein",
+        "type": "Autoría documentada",
+        "source": "https://english.web.ox.ac.uk/node/1278201",
+        "note": "Oxford documenta la autoría de Mary Shelley y conserva una versión manuscrita temprana en la Bodleian Library."
       }
     ]
   },

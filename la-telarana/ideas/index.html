@@ -712,8 +712,8 @@ body.graph-expanded{overflow:hidden}
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
 <script src="../source-catalog-public.js"></script>
 <script src="../biblioteca-capitulos.js?v=2"></script>
-<script src="../fuentes-biblioteca.js?v=4"></script>
-<script src="./data.js?v=20261213-sapiens-10"></script>
+<script src="../fuentes-biblioteca.js?v=5"></script>
+<script src="./data.js?v=20261213-sapiens-21"></script>
 <script>
 (function(){
 "use strict";
@@ -736,7 +736,7 @@ var canonicalId=function(s){return s.duplicateOf?"F"+String(s.duplicateOf).padSt
 var sourceById=new Map(catalog.map(function(s){return[sourceId(s),s]}));
 var NS="http://www.w3.org/2000/svg";
 var category={tesis:"Tesis",mecanismo:"Mecanismo",concepto:"Concepto",objecion:"Objeción",metodo:"Método"};
-var status={sin_contrastar:"Sin contrastar",marco_analitico:"Marco analítico",pregunta:"Pregunta abierta",criterio:"Criterio metodológico"};
+var status={sin_contrastar:"Sin contrastar",marco_analitico:"Marco analítico",pregunta:"Pregunta abierta",criterio:"Criterio metodológico",contrastada:"Contrastada",refutada:"Refutada",indeterminada:"Indeterminada"};
 var edgeText={presupone:"Presupone",relaciona:"Se relaciona con",ejemplifica:"Ejemplifica",cuestiona:"Cuestiona",matiza:"Matiza",requiere_prueba:"Requiere pruebas",permite_contrastar:"Permite contrastar",precisa:"Precisa"};
 function dom(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=String(txt);return e}
 function svgEl(tag,attrs){var e=document.createElementNS(NS,tag);Object.keys(attrs||{}).forEach(function(k){e.setAttribute(k,attrs[k])});return e}

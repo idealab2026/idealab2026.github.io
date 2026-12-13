@@ -88,7 +88,11 @@ const progress=graph.sourceProgress||{};
 const sapiens=books.find(book=>book.slug==="sapiens");
 const measure=context.window.IdeaLabBookChapters.measure;
 const ideasChapters=measure(sapiens.slug,progress[sapiens.id]);
-assert.deepEqual(Array.from(ideasChapters.sections.slice(0,4),chapter=>chapter.percent),[100,100,100,100]);
+assert.equal(ideasChapters.textCoverage,100);
+assert.equal(ideasChapters.sections.length,21);
+assert(ideasChapters.sections.every(chapter=>chapter.percent===100));
+assert.equal(progress[sapiens.id].batches.length,21);
+assert.equal(progress[sapiens.id].batches.at(-1).end,progress[sapiens.id].totalUnits);
 assert(measure(sapiens.slug,{...progress[sapiens.id],batches:progress[sapiens.id].batches.slice(0,1)}).textCoverage<sapiens.progress.textCoverage);
 const hash=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 for(const [id,p] of Object.entries(progress)){
