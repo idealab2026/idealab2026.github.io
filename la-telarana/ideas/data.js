@@ -105156,6 +105156,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se formula una hipótesis sobre autoría y motivación diplomática que excede la constatación de una intrusión."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [53500, 57650)",
+          "characterRange": [
+            53500,
+            57650
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sánchez declara que denunció una intrusión. Las atribuciones del operador y de influencia política requieren pruebas separadas."
         }
       ],
       "documentaryReferences": [
@@ -109734,6 +109747,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se relaciona la posición española sobre el Sáhara con relaciones energéticas y migratorias."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [134100, 136330)",
+          "characterRange": [
+            134100,
+            136330
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El candidato enmarca su posición en resoluciones internacionales y se menciona el cambio de formulación desde 2018."
         }
       ],
       "documentaryReferences": [
@@ -112141,6 +112167,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se formulan preguntas, denuncias y atribuciones sobre financiación que requieren expedientes y resoluciones concretos."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [105900, 114980)",
+          "characterRange": [
+            105900,
+            114980
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se exponen pagos alegados y expedientes de objeto distinto, con una valoración personal del candidato."
         }
       ]
     },
@@ -112571,6 +112610,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [74000, 89700)",
+          "characterRange": [
+            74000,
+            89700
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La discusión distingue actividad laboral, cotizaciones y efectos locales alegados sobre servicios."
         }
       ]
     },
@@ -114993,6 +115045,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se mencionan magnitudes de redes y de entradas que precisan denominador y comprobación por episodio."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [42000, 54200)",
+          "characterRange": [
+            42000,
+            54200
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se habla expresamente de julio de 2026 y de flujos de entrada, salida y acogida, con distintos recuentos."
         }
       ],
       "documentaryReferences": [
@@ -116953,6 +117018,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [5, 4820)",
+          "characterRange": [
+            5,
+            4820
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Vuelve la introducción compartida y se anuncia verificación para afirmaciones de entrevistador y candidato."
         }
       ]
     },
@@ -116985,6 +117063,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [10030, 17860)",
+          "characterRange": [
+            10030,
+            17860
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El presentador reitera la responsabilidad bidireccional y Sánchez defiende asimetría."
         }
       ]
     },
@@ -117401,6 +117492,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [146200, 148200)",
+          "characterRange": [
+            146200,
+            148200
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El candidato menciona su postura sobre el porcentaje de gasto de defensa dentro de un balance de compromisos."
         }
       ],
       "documentaryReferences": [
@@ -117477,6 +117581,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [40200, 48200)",
+          "characterRange": [
+            40200,
+            48200
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado distingue el aviso de un aumento previo y la ausencia alegada de una previsión de la magnitud de la crisis."
         }
       ],
       "documentaryReferences": [
@@ -117629,6 +117746,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [72020, 83400)",
+          "characterRange": [
+            72020,
+            83400
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio alterna procedencia de flujos, país de nacimiento en el stock de residentes y proyecciones."
         }
       ],
       "documentaryReferences": [
@@ -117671,6 +117801,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [91840, 104260)",
+          "characterRange": [
+            91840,
+            104260
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se invocan imágenes, publicaciones y recuerdos de actos compartidos para valorar una relación y el conocimiento de hechos posteriores."
         }
       ]
     },
@@ -117837,12 +117980,1037 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [3600, 9170)",
+          "characterRange": [
+            3600,
+            9170
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Sánchez sostiene la valoración opuesta sobre las condiciones de vida entre 2018 y 2026."
         }
       ],
       "documentaryReferences": [
         {
           "label": "INE · contabilidad nacional anual, 2023 a 2025",
           "url": "https://www.ine.es/dyngs/Prensa/CNA2025.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2691",
+      "title": "Motivación declarada y evaluación de una gestión",
+      "statement": "Sánchez invoca servicio público y raíces de su vocación política para explicar que se presente otra vez. La decisión personal y la valoración de resultados requieren evidencias y criterios diferentes.",
+      "kind": "concepto",
+      "domain": "Política institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [4590, 9170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué objetivos del balance pueden medirse con el periodo y las variables declaradas?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [4590, 9170)",
+          "characterRange": [
+            4590,
+            9170
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2692",
+      "title": "Insulto circulante y conducta de responsables públicos",
+      "statement": "Los interlocutores distinguen difusión social de insultos y obligaciones del representante. Para evaluar la hipótesis de asimetría conviene fijar categorías comunes y separar cuentas, amplificación y episodios.",
+      "kind": "objecion",
+      "domain": "Comunicación política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [9500, 13540)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué patrón cambia si se observa la misma clase de lenguaje, plataforma y periodo en todos los partidos?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [9500, 13540)",
+          "characterRange": [
+            9500,
+            13540
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2693",
+      "title": "Atribución de un catálogo propagandístico y observación de técnicas",
+      "statement": "Sánchez alude a un listado atribuido a Goebbels y aplica tres categorías al debate. La comprobación de la autoría del listado requiere una edición documental. La identificación de una técnica en discursos actuales requiere criterios propios.",
+      "kind": "metodo",
+      "domain": "Comunicación política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [13560, 16410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué texto permite autenticar la atribución y cómo se codificaría el uso de cada técnica?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [13560, 16410)",
+          "characterRange": [
+            13560,
+            16410
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2694",
+      "title": "Inversión, volumen de viajes y tasas de incidentes",
+      "statement": "Sánchez afirma que aumentaron inversión y uso del ferrocarril y reconoce incidencias. La seguridad y la fiabilidad exigen medidas por tren-kilómetro o viajeros, series de incidentes y ámbitos comparables.",
+      "kind": "metodo",
+      "domain": "Transporte ferroviario",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [19770, 23330)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambió en cada indicador, por tramo y periodo, al ajustar por uso?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [19770, 23330)",
+          "characterRange": [
+            19770,
+            23330
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CNMC · informe de evolución del servicio ferroviario en 2025",
+          "url": "https://www.cnmc.es/prensa/inf-anual-ferro-25-20260717"
+        }
+      ]
+    },
+    {
+      "id": "idea-2695",
+      "title": "Auditoría, control humano y evaluación de una salvaguarda",
+      "statement": "Se proponen verificaciones adicionales y cambios de formación tras los accidentes. Su evaluación requiere precisar cuál es el fallo que cubren, cuándo se implantan y cómo se mide la reducción de riesgo.",
+      "kind": "metodo",
+      "domain": "Transporte ferroviario",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [23660, 26620)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados permiten verificar la eficacia de la salvaguarda sin dar por resuelta la causa del accidente?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [23660, 26620)",
+          "characterRange": [
+            23660,
+            26620
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · estatuto de la autoridad independiente de investigación técnica de accidentes",
+          "url": "https://www.boe.es/eli/es/rd/2026/02/25/141"
+        }
+      ]
+    },
+    {
+      "id": "idea-2696",
+      "title": "Investigación técnica, proceso judicial y dimisión tras una tragedia",
+      "statement": "La entrevista distingue pesquisas, decisiones políticas y medidas de apoyo. La autoridad técnica analiza causas y prevención. Las autoridades competentes en cada procedimiento determinan responsabilidades y las ayudas siguen su norma.",
+      "kind": "metodo",
+      "domain": "Responsabilidad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [25950, 30530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué pregunta resuelve cada expediente y qué permanecía abierto en la fecha de la entrevista?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [25950, 30530)",
+          "characterRange": [
+            25950,
+            30530
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · estatuto de la autoridad independiente de investigación técnica de accidentes",
+          "url": "https://www.boe.es/eli/es/rd/2026/02/25/141"
+        },
+        {
+          "label": "BOE · Real Decreto-ley 32/2026 de ayudas a las víctimas del accidente de Urda",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23104"
+        }
+      ]
+    },
+    {
+      "id": "idea-2697",
+      "title": "Actuación, omisión y respuesta posterior como criterios de responsabilidad",
+      "statement": "Sánchez propone tres criterios y los aplica a accidentes y otras crisis. Para evaluar consistencia conviene consultar decisiones previas, competencias y medidas posteriores de cada caso.",
+      "kind": "concepto",
+      "domain": "Responsabilidad pública",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [30550, 37500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Se aplica el mismo criterio si cambiamos el partido responsable y mantenemos comparable el tipo de actuación?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [30550, 37500)",
+          "characterRange": [
+            30550,
+            37500
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2698",
+      "title": "Volumen advertido y volumen observado durante la crisis de Ceuta",
+      "statement": "Sánchez afirma que las alertas apuntaban a un aumento y que no anticipaban la escala del 30 y 31 de julio. Feijóo y otros entrevistados atribuyen a los informes un alcance distinto. Una reconciliación requiere documentos fechados y criterios de recuento.",
+      "kind": "metodo",
+      "domain": "Protección civil",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [40600, 47680)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conocía cada responsable en la fecha de su decisión y qué se estimó posteriormente?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [40600, 47680)",
+          "characterRange": [
+            40600,
+            47680
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Europa · investigación parlamentaria sobre derechos en Ceuta en 2026",
+          "url": "https://rm.coe.int/migration-com-report-ceuta-2026-with-appendices-2026-12-06-en/48802f257e"
+        },
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · cronología de la crisis de Ceuta de 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481"
+        }
+      ]
+    },
+    {
+      "id": "idea-2699",
+      "title": "Entradas, fallecimientos, salidas y acogida en series diferentes",
+      "statement": "La entrevista comunica magnitudes heterogéneas de la crisis de julio. Los registros de rescates, entradas y salidas pueden cubrir tiempos y poblaciones distintas. La documentación humanitaria puede ayudar a cotejarlos.",
+      "kind": "metodo",
+      "domain": "Protección civil",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [47580, 53830)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué periodo, unidad y grado de confirmación figuran para cada conjunto?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [47580, 53830)",
+          "characterRange": [
+            47580,
+            53830
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Europa · investigación parlamentaria sobre derechos en Ceuta en 2026",
+          "url": "https://rm.coe.int/migration-com-report-ceuta-2026-with-appendices-2026-12-06-en/48802f257e"
+        },
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · cronología de la crisis de Ceuta de 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481"
+        }
+      ]
+    },
+    {
+      "id": "idea-2700",
+      "title": "Intrusión en un dispositivo y atribución de una decisión diplomática",
+      "statement": "Sánchez declara haber denunciado una intrusión y discute las inferencias sobre Marruecos. Corroborar el incidente, identificar al responsable y demostrar un efecto diplomático son preguntas diferentes.",
+      "kind": "metodo",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [53900, 58500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto judicial o comunicación fechada permitiría sostener cada afirmación?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [53900, 58500)",
+          "characterRange": [
+            53900,
+            58500
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2701",
+      "title": "Presencia pública, mando único y coordinación efectiva",
+      "statement": "El presentador contrasta visitas y tiempos de convocatoria del Consejo de Seguridad Nacional. Sánchez sostiene que existía coordinación antes de formalizar un mando único. Se pueden comparar convocatorias, decisiones y sus efectos operativos observables.",
+      "kind": "metodo",
+      "domain": "Gestión de crisis",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [60140, 66780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión se tomó, con qué órgano y en qué momento de la crisis?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [60140, 66780)",
+          "characterRange": [
+            60140,
+            66780
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 36/2015 de Seguridad Nacional",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10389"
+        },
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · cronología de la crisis de Ceuta de 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481"
+        }
+      ]
+    },
+    {
+      "id": "idea-2702",
+      "title": "Control fronterizo, examen de asilo y protección de menores",
+      "statement": "Sánchez afirma que protección fronteriza y derechos se pueden hacer compatibles. El acceso a asilo, la determinación individual y las obligaciones relativas a menores se pueden contrastar con reglas y casos documentados.",
+      "kind": "concepto",
+      "domain": "Protección internacional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [67900, 70410)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué procedimiento se aplicó y cómo quedó registrado el acceso efectivo a cada derecho?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [67900, 70410)",
+          "characterRange": [
+            67900,
+            70410
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 12/2009 sobre asilo y protección subsidiaria",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242"
+        },
+        {
+          "label": "Consejo de Europa · investigación parlamentaria sobre derechos en Ceuta en 2026",
+          "url": "https://rm.coe.int/migration-com-report-ceuta-2026-with-appendices-2026-12-06-en/48802f257e"
+        }
+      ]
+    },
+    {
+      "id": "idea-2703",
+      "title": "Población, uso de servicios y presión local sobre capacidad",
+      "statement": "Los interlocutores discuten si una población en promedio más joven utiliza menos sanidad y si el crecimiento puede tensionar otros servicios. Edad, uso por persona y capacidad instalada son indicadores distintos.",
+      "kind": "metodo",
+      "domain": "Política pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [73250, 77000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia al comparar por municipio, servicio y edad?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [73250, 77000)",
+          "characterRange": [
+            73250,
+            77000
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · estadística continua de población, octubre de 2026",
+          "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2704",
+      "title": "Flujo de llegada y composición de la población residente",
+      "statement": "Durante la entrevista se rectifica o matiza una comparación de procedencias. Los flujos de entrada de un periodo y el stock de residentes por nacionalidad o nacimiento requieren sus propias series.",
+      "kind": "metodo",
+      "domain": "Demografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [77700, 81400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Las cifras comparadas se refieren a país anterior de residencia, nacionalidad o nacimiento?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [77700, 81400)",
+          "characterRange": [
+            77700,
+            81400
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · estadística continua de población, octubre de 2026",
+          "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2705",
+      "title": "Envejecimiento, natalidad, migración y empleo en escenarios distintos",
+      "statement": "El candidato propone combinar políticas familiares y migración para sostener la fuerza laboral. La normativa ya regula permisos y las proyecciones del INE dependen de supuestos. La participación y la productividad también influyen.",
+      "kind": "mecanismo",
+      "domain": "Demografía",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [81450, 85120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado cambia al variar por separado fecundidad, saldo migratorio y participación laboral?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [81450, 85120)",
+          "characterRange": [
+            81450,
+            85120
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · proyecciones demográficas 2024–2074",
+          "url": "https://www.ine.es/dyngs/Prensa/PROP20242074.htm"
+        },
+        {
+          "label": "BOE · Real Decreto-ley 9/2025 sobre permiso de nacimiento y cuidado",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-15741"
+        }
+      ]
+    },
+    {
+      "id": "idea-2706",
+      "title": "Regularización anunciada, resoluciones y cotizaciones verificadas",
+      "statement": "Sánchez cita cifras de regularización y empleo posterior. La norma permite comprobar requisitos y categorías. Las solicitudes, resoluciones, altas y su momento de observación deben desagregarse.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [86500, 89970)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuál es el denominador de cada cifra y qué fecha tiene el dato de cotización?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [86500, 89970)",
+          "characterRange": [
+            86500,
+            89970
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Real Decreto 316/2026 sobre autorizaciones de residencia",
+          "url": "https://www.boe.es/eli/es/rd/2026/04/14/316"
+        }
+      ]
+    },
+    {
+      "id": "idea-2707",
+      "title": "Fecha del nombramiento, relevo y conocimiento de una irregularidad",
+      "statement": "En la discusión se mencionan elogios, cargos y una remodelación. Datar cada uno permite comprobar la secuencia. La atribución de conocimiento exige documentos o testimonios sobre comunicaciones concretas.",
+      "kind": "metodo",
+      "domain": "Responsabilidad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [96900, 104560)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué podía saber una autoridad en la fecha de cada nombramiento o relevo?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [96900, 104560)",
+          "characterRange": [
+            96900,
+            104560
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2708",
+      "title": "Intermediación de un contrato y atribución de un encargo",
+      "statement": "La entrevista distingue servicios contratados por un partido, actividad alegada de terceros y lo que conocía quién dio el encargo. Para atribuir una instrucción concreta se necesita un expediente que vincule esos actos.",
+      "kind": "metodo",
+      "domain": "Contratación pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [106930, 110460)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Coinciden objeto, destinatario y autorización en los documentos de cada tramo?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [106930, 110460)",
+          "characterRange": [
+            106930,
+            110460
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2709",
+      "title": "Préstamo de solvencia y alegaciones de influencia en su concesión",
+      "statement": "El candidato describe apoyos reembolsables a empresas durante la pandemia y expresa confianza personal en un exmandatario. El fondo, las condiciones de préstamo y los procedimientos abiertos deben examinarse por separado.",
+      "kind": "metodo",
+      "domain": "Finanzas públicas",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [110480, 114440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué muestra el expediente sobre criterios, aprobación, agentes intervinientes y cumplimiento?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [110480, 114440)",
+          "characterRange": [
+            110480,
+            114440
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SEPI · informe anual 2021 y Fondo de Apoyo a la Solvencia de Empresas Estratégicas",
+          "url": "https://www.sepi.es/sites/default/files/2022-12/informe_anual_2021_grupo_sepi.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2710",
+      "title": "Accesibilidad de un alquiler y comparación de dos mercados",
+      "statement": "Sánchez compara Málaga y Manresa y atribuye una diferencia de precios al alquiler turístico. Datos de renta, tamaño de vivienda, oferta, contratos y usos temporales permiten probar la explicación.",
+      "kind": "metodo",
+      "domain": "Vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [114340, 118630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué variable explica cuánto del diferencial si se comparan viviendas y hogares equivalentes?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [114340, 118630)",
+          "characterRange": [
+            114340,
+            118630
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de España · Informe Anual 2025",
+          "url": "https://www.bde.es/wbe/es/publicaciones/informes-memorias-anuales/informe-anual/informe-anual-2025.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2711",
+      "title": "Vivienda comprometida, obra terminada y alquiler ocupado",
+      "statement": "El entrevistador pide cuántas viviendas prometidas están ocupadas y Sánchez agrega entregadas y en proceso. Las cifras se pueden conciliar por anuncio, adquisición o construcción, adjudicación y ocupación efectiva.",
+      "kind": "metodo",
+      "domain": "Vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [118900, 125480)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro permite seguir las mismas unidades por etapa sin incluirlas dos veces?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [118900, 125480)",
+          "characterRange": [
+            118900,
+            125480
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 12/2023 por el derecho a la vivienda",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203"
+        },
+        {
+          "label": "Casa 47 · condiciones de la convocatoria de alquiler de noviembre de 2026",
+          "url": "https://www.casa47.es/documents/d/guest/2-008_448-acuerdo-aprob-normas-comer-consejo-29_10_2026?download=true"
+        }
+      ]
+    },
+    {
+      "id": "idea-2712",
+      "title": "Control del alquiler, evolución de precios y composición de contratos",
+      "statement": "Sánchez atribuye una contención de precios a la aplicación de la Ley de Vivienda. El efecto requiere distinguir contratos nuevos, antiguos y temporales y comparar zonas con resultados previos semejantes.",
+      "kind": "tesis",
+      "domain": "Vivienda",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [124450, 129890)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia en precios, volumen de contratos y acceso al aplicar el mismo método a zonas comparables?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [124450, 129890)",
+          "characterRange": [
+            124450,
+            129890
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 12/2023 por el derecho a la vivienda",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203"
+        },
+        {
+          "label": "Banco de España · Informe Anual 2025",
+          "url": "https://www.bde.es/wbe/es/publicaciones/informes-memorias-anuales/informe-anual/informe-anual-2025.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2713",
+      "title": "Indulto, amnistía y efecto atribuido sobre convivencia",
+      "statement": "Sánchez explica un cambio de criterio y atribuye mejoras a la decisión. La ley y la sentencia constitucional documentan alcance y condiciones jurídicas. La evolución política y su causa deben verificarse con otras series.",
+      "kind": "metodo",
+      "domain": "Derecho público",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [130100, 134450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio de resultados se observa y qué hipótesis alternativas pueden explicarlo?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [130100, 134450)",
+          "characterRange": [
+            130100,
+            134450
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 1/2024 de amnistía",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11776"
+        },
+        {
+          "label": "BOE · sentencia del Tribunal Constitucional 137/2025",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15939"
+        }
+      ]
+    },
+    {
+      "id": "idea-2714",
+      "title": "Posición bilateral y secuencia de resoluciones sobre el Sáhara",
+      "statement": "Sánchez presenta su posición como coherente con la del Consejo de Seguridad. La declaración bilateral de abril de 2022 y la resolución de octubre de 2025 son actos con fecha, autoridades y formulaciones diferentes.",
+      "kind": "metodo",
+      "domain": "Diplomacia",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [134310, 136610)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fórmula figura en cada documento y cómo cambió el respaldo internacional?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [134310, 136610)",
+          "characterRange": [
+            134310,
+            136610
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "España y Marruecos · declaración conjunta del 7 de abril de 2022",
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2022/070422-declaracion-conjunta-Espana-Marruecos.pdf"
+        },
+        {
+          "label": "Consejo de Seguridad de la ONU · resolución 2797 de octubre de 2025",
+          "url": "https://digitallibrary.un.org/record/4093660/files/S_RES_2797_%282025%29-EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2715",
+      "title": "Promesa, propuesta registrada y ley aprobada",
+      "statement": "El entrevistador discute la promesa de derogar la Ley de Seguridad Ciudadana y Sánchez invoca trámites y apoyos pendientes. Se pueden distinguir compromiso, iniciativa registrada, aprobación y entrada en vigor.",
+      "kind": "concepto",
+      "domain": "Política institucional",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [136990, 140450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿En qué fase quedó la propuesta y qué cambió efectivamente en el texto vigente?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [136990, 140450)",
+          "characterRange": [
+            136990,
+            140450
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley Orgánica 4/2015 de protección de la seguridad ciudadana",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3442"
+        }
+      ]
+    },
+    {
+      "id": "idea-2716",
+      "title": "Cambio de criterio declarado y condiciones del mandato electoral",
+      "statement": "El cierre del debate de hemeroteca contrapone consistencia de la palabra pública y adaptación a mayorías. Para comparar se necesitan la declaración original, su contexto y el acto posterior.",
+      "kind": "metodo",
+      "domain": "Comunicación política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [140530, 148530)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones expresó el candidato inicialmente y cuáles invocó al tomar la decisión posterior?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [140530, 148530)",
+          "characterRange": [
+            140530,
+            148530
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2717",
+      "title": "Alegato de movilización y resultados que se podrían evaluar",
+      "statement": "En el alegato final Sánchez contrapone la alternancia con un retroceso que atribuye a otros gobiernos y pide una mayoría para actuar. Las comparaciones y las previsiones admiten criterios propios de política pública.",
+      "kind": "concepto",
+      "domain": "Comunicación política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F81",
+        "title": "The Wild Project #393 · Jordi Wild entrevista a Pedro Sánchez",
+        "author": "Pedro Sánchez y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [151650, 154030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué variable y qué decisión permitirían comprobar cada comparación exterior?",
+      "evidence": [
+        {
+          "sourceId": "F81",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [151650, 154030)",
+          "characterRange": [
+            151650,
+            154030
+          ],
+          "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -149851,6 +151019,249 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "El crecimiento agregado no determina las condiciones de todos los grupos.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3509",
+      "from": "idea-2691",
+      "to": "idea-2690",
+      "kind": "precisa",
+      "note": "Una valoración de bienestar se puede contrastar de forma independiente de la motivación del candidato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3510",
+      "from": "idea-2692",
+      "to": "idea-2667",
+      "kind": "precisa",
+      "note": "La réplica aporta una hipótesis explícita de asimetría dentro del mismo debate.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3511",
+      "from": "idea-2693",
+      "to": "idea-2517",
+      "kind": "relaciona",
+      "note": "La procedencia de una pieza de propaganda y su función en un acto son cuestiones comprobables por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3512",
+      "from": "idea-2694",
+      "to": "idea-2671",
+      "kind": "relaciona",
+      "note": "Un agregado creciente puede acompañar variaciones de resultados por unidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3513",
+      "from": "idea-2695",
+      "to": "idea-2694",
+      "kind": "precisa",
+      "note": "Relaciona un indicador de riesgo con la comprobación de una medida concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3514",
+      "from": "idea-2696",
+      "to": "idea-2686",
+      "kind": "relaciona",
+      "note": "Las responsabilidades técnicas, judiciales y políticas se examinan por vías distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3515",
+      "from": "idea-2697",
+      "to": "idea-2696",
+      "kind": "precisa",
+      "note": "Un juicio sobre responsabilidad política necesita indicar qué conducta y deber se evalúan.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3516",
+      "from": "idea-2698",
+      "to": "idea-2680",
+      "kind": "permite_contrastar",
+      "note": "Coinciden en alertas previas y difieren en lo que esas alertas permitían concluir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3517",
+      "from": "idea-2699",
+      "to": "idea-2616",
+      "kind": "precisa",
+      "note": "El episodio de 2026 requiere una reconciliación propia, separada de las llegadas de 2021.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3518",
+      "from": "idea-2700",
+      "to": "idea-2379",
+      "kind": "precisa",
+      "note": "El origen comercial de una herramienta y la identidad de su operador requieren comprobaciones distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3519",
+      "from": "idea-2701",
+      "to": "idea-2698",
+      "kind": "relaciona",
+      "note": "Para evaluar respuestas hay que alinear la información disponible y el momento de la decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3520",
+      "from": "idea-2702",
+      "to": "idea-2699",
+      "kind": "precisa",
+      "note": "Un recuento de llegadas carece de información suficiente sobre acceso a protección.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3521",
+      "from": "idea-2703",
+      "to": "idea-2551",
+      "kind": "precisa",
+      "note": "El análisis de presión sobre servicios requiere ajustar por composición y lugar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3522",
+      "from": "idea-2704",
+      "to": "idea-2684",
+      "kind": "precisa",
+      "note": "Añade la distinción entre altas durante un periodo y composición en una fecha.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3523",
+      "from": "idea-2705",
+      "to": "idea-2672",
+      "kind": "relaciona",
+      "note": "La proporción de cotizantes y perceptores afecta a la discusión sobre sostenibilidad de prestaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3524",
+      "from": "idea-2706",
+      "to": "idea-2530",
+      "kind": "precisa",
+      "note": "Amplía el seguimiento desde el acto administrativo hasta la inserción laboral documentada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3525",
+      "from": "idea-2707",
+      "to": "idea-2685",
+      "kind": "precisa",
+      "note": "El material público puede fechar una relación y tiene límites al establecer qué se conocía.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3526",
+      "from": "idea-2708",
+      "to": "idea-2687",
+      "kind": "relaciona",
+      "note": "El contacto indirecto requiere evidencia propia para atribuir un encargo o acuerdo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3527",
+      "from": "idea-2709",
+      "to": "idea-2677",
+      "kind": "relaciona",
+      "note": "La naturaleza reembolsable de un instrumento y las condiciones de decisión son verificaciones diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3528",
+      "from": "idea-2710",
+      "to": "idea-2690",
+      "kind": "ejemplifica",
+      "note": "Una medida concreta de bienestar puede combinar ingresos y coste de vivienda con periodos definidos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3529",
+      "from": "idea-2711",
+      "to": "idea-2688",
+      "kind": "precisa",
+      "note": "La incorporación de un activo al parque y su uso posterior requieren pruebas distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3530",
+      "from": "idea-2712",
+      "to": "idea-2710",
+      "kind": "precisa",
+      "note": "Una comparación territorial debe considerar diferencias iniciales de oferta y composición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3531",
+      "from": "idea-2713",
+      "to": "idea-2637",
+      "kind": "relaciona",
+      "note": "El contexto territorial y los efectos jurídicos tienen evidencias propias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3532",
+      "from": "idea-2714",
+      "to": "idea-2483",
+      "kind": "precisa",
+      "note": "Permite contrastar la cronología de formulaciones antes de inferir continuidad o cambio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3533",
+      "from": "idea-2715",
+      "to": "idea-2668",
+      "kind": "relaciona",
+      "note": "La iniciativa política y su aprobación dependen de actos parlamentarios distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3534",
+      "from": "idea-2716",
+      "to": "idea-2547",
+      "kind": "precisa",
+      "note": "Registrar las condiciones iniciales de un compromiso permite verificar una justificación retrospectiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3535",
+      "from": "idea-2717",
+      "to": "idea-2691",
+      "kind": "relaciona",
+      "note": "La valoración de un proyecto político puede concretarse mediante objetivos y resultados observables.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -155337,6 +156748,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 111.193 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas atribuyen declaraciones de campaña y localizan comparaciones con normas, datos y resoluciones. Sigue pendiente el cotejo audiovisual."
+    },
+    "F81": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "08ea7385d6afc80fa3d9befa59168a32f1a0bbdc269a48ca2e2cd1b9279cb6c1",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 154071,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "88e893022bfd101437837c1f8d114f909a4e287837f5504a4aec602fa813b454",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Formato, razones declaradas para seguir, polarización, incidentes ferroviarios, inversión y seguridad."
+        },
+        {
+          "start": 24900,
+          "end": 50000,
+          "sha256": "daa573d5e030115b1218f83c171f673c8d0a7621a8193035d87c419acd898199",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Investigación técnica y judicial, responsabilidad política, avisos y primeras decisiones en Ceuta."
+        },
+        {
+          "start": 50000,
+          "end": 74800,
+          "sha256": "0c79909693e981277b40be6c6f456f65ba34d2655cc5e8b34addbe6b7c2bbf92",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Recuentos, acogida y salidas, cooperación con Marruecos, coordinación institucional e integración."
+        },
+        {
+          "start": 74800,
+          "end": 99400,
+          "sha256": "2c5e0de46b8df4fc70bb9429fe87dc213b2a7aab74868e20a860717e3669a11b",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Flujos migratorios, proyección demográfica, trabajo y servicios, nombramientos y comienzo de casos judiciales."
+        },
+        {
+          "start": 99400,
+          "end": 124200,
+          "sha256": "bfab5d45b0fb07930035713253d20c9bc35b2a03a0d75baabf3c569f7d4328c4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Responsabilidad de nombramientos, contratos y préstamos, alquileres, parque asequible y entregas de viviendas."
+        },
+        {
+          "start": 124200,
+          "end": 148700,
+          "sha256": "ac7ad1693b0ac2e69239cf2b4923772089eaf13f60edca0885b8d8a13e14dd82",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Regulación de vivienda, promesas y cambios de posición, amnistía, acuerdos parlamentarios y Sáhara."
+        },
+        {
+          "start": 148700,
+          "end": 154071,
+          "sha256": "9ec28c59003a05d811ffb246232fcb01254b90722f40e125fa0b8575ebd898d7",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Valoraciones de otros candidatos, razones declaradas para la movilización y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 154.071 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas contrastan afirmaciones de campaña con los documentos disponibles y registran diferencias con otras entrevistas. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
