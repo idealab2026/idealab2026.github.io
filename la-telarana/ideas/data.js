@@ -45411,6 +45411,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Ramírez describe presiones de anunciantes sobre la elección y publicación de temas en prensa económica."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:02:45–00:04:26",
+          "segmentRange": [
+            70,
+            127
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Durante la introducción se discute cómo los anunciantes pueden afectar a lo que publica una redacción."
         }
       ]
     },
@@ -45546,6 +45559,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El ponente vuelve a invocar RAND 2019 como explicación de decisiones posteriores que habría que verificar por separado."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "01:23:58–01:25:42",
+          "segmentRange": [
+            2545,
+            2601
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado invoca nuevamente el informe de RAND de 2019 como antecedente de decisiones posteriores."
         }
       ],
       "documentaryReferences": [
@@ -45827,6 +45853,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se discuten hipótesis sobre condiciones financieras e infraestructura en contratos con países receptores."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "01:45:27–01:46:33",
+          "segmentRange": [
+            3204,
+            3240
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado compara financiación exterior y oferta de infraestructuras y tecnología a gobiernos africanos."
         }
       ]
     },
@@ -45994,6 +46033,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Ramírez vuelve a defender la cooperación selectiva a partir de dependencias entre Estados Unidos y China."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:56:48–00:59:09",
+          "segmentRange": [
+            1740,
+            1812
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se destaca la posibilidad de acuerdos comerciales a partir de dependencias entre economías rivales."
         }
       ]
     },
@@ -46058,6 +46110,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "01:46:31–01:48:03",
+          "segmentRange": [
+            3240,
+            3288
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se plantea el impacto comercial de la navegabilidad estacional en el Ártico."
         }
       ]
     },
@@ -46264,6 +46329,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El diálogo vuelve sobre el contexto de nombramientos públicos y las fuentes necesarias para valorar alegaciones sobre cargos."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:19:05–00:21:19",
+          "segmentRange": [
+            585,
+            652
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado mezcla controversias, procedimientos y nombramientos. Se aplica el criterio de verificar cada acto por su cauce y estado."
         }
       ],
       "documentaryReferences": [
@@ -47145,6 +47223,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "01:10:53–01:13:27",
+          "segmentRange": [
+            2155,
+            2230
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve a conjeturar remuneración negativa y restricciones sobre el euro digital."
         }
       ],
       "documentaryReferences": [
@@ -48258,6 +48349,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El entrevistado amplía la comparación del complejo militar-industrial al sector tecnológico contemporáneo."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:23:27–00:24:48",
+          "segmentRange": [
+            721,
+            761
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vuelve a enunciar que el sector tecnológico participa en el ámbito del complejo militar-industrial."
         }
       ],
       "documentaryReferences": [
@@ -48576,6 +48680,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:44:57–00:46:30",
+          "segmentRange": [
+            1372,
+            1418
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a citar las memorias de un inversor para atribuir un efecto en una elección rusa."
         }
       ]
     },
@@ -49276,6 +49393,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:30:40–00:32:10",
+          "segmentRange": [
+            939,
+            980
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista presenta la etapa inicial de competencia de las empresas chinas como contraste de estrategias industriales."
         }
       ]
     },
@@ -50136,6 +50266,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:02:45–00:03:55",
+          "segmentRange": [
+            70,
+            108
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve a plantear autocensura ante las reglas percibidas de una plataforma."
         }
       ]
     },
@@ -50618,6 +50761,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:09:24–00:11:27",
+          "segmentRange": [
+            279,
+            341
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a distinguir procesos de intercambio internacional y proyectos de gobierno internacional."
         }
       ]
     },
@@ -50898,6 +51054,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:21:56–00:23:15",
+          "segmentRange": [
+            674,
+            715
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El invitado atribuye peso en la política monetaria a los foros de banqueros centrales."
         }
       ],
       "documentaryReferences": [
@@ -50936,6 +51105,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "01:39:33–01:41:10",
+          "segmentRange": [
+            3022,
+            3072
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vuelve a vincular las sanciones financieras con incentivos de diversificación de reservas."
         }
       ]
     },
@@ -51006,6 +51188,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:51:17–00:52:54",
+          "segmentRange": [
+            1559,
+            1610
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La presentación de Bilderberg vuelve a distinguir reunión, discusión y capacidad de decidir."
         }
       ],
       "documentaryReferences": [
@@ -51114,6 +51309,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:15:55–00:17:10",
+          "segmentRange": [
+            480,
+            520
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo vuelve a cuestionar la atribución humana del calentamiento. La ficha conserva el contraste con los estudios de atribución física."
         }
       ],
       "documentaryReferences": [
@@ -51630,6 +51838,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "00:05:35–00:07:00",
+          "segmentRange": [
+            166,
+            207
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se describe la función periodística de seleccionar y ordenar hechos relevantes para el público."
         }
       ]
     },
@@ -51844,6 +52065,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F27",
+          "anchor": "01:04:09–01:05:29",
+          "segmentRange": [
+            1951,
+            1994
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a usar el efecto Cantillon para hablar de la distribución inicial de liquidez."
         }
       ]
     },
@@ -52156,6 +52390,910 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Penguin Random House · Empire of AI, de Karen Hao",
           "url": "https://www.penguinrandomhouse.com/books/743569/empire-of-ai-by-karen-hao/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1076",
+      "title": "Credibilidad del divulgador y decisión de verificar sus afirmaciones",
+      "statement": "Ramírez describe cómo la confianza en un comunicador puede motivar una búsqueda de documentación. La solidez de la conclusión depende de la evidencia que el lector pueda abrir y evaluar, incluso si comparte la perspectiva del narrador.",
+      "kind": "concepto",
+      "domain": "Información e instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:05:39–00:07:10",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la afirmación puede verificarse directamente después de abrir la fuente indicada?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:05:39–00:07:10",
+          "segmentRange": [
+            168,
+            213
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1077",
+      "title": "Número de centros de decisión y coste de coordinación",
+      "statement": "Ramírez sostiene que concentrar decisiones en menos instituciones reduce el número de interlocutores necesarios para dirigir una política. Determinar el efecto exige observar competencias, vetos y canales de representación.",
+      "kind": "tesis",
+      "domain": "Política",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:10:37–00:12:53",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propuesta cambió de procedimiento y cuántos actores podían modificarla antes y después?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:10:37–00:12:53",
+          "segmentRange": [
+            315,
+            384
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1078",
+      "title": "Problemas transfronterizos y grados de cooperación institucional",
+      "statement": "El episodio infiere que los problemas globales favorecen autoridades globales. La comparación puede distinguir intercambio de información, coordinación de medidas, obligaciones comunes y delegación de poder de decisión.",
+      "kind": "objecion",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:13:58–00:15:29",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué competencia se delegó expresamente y qué parte de la respuesta sigue en manos nacionales?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:13:58–00:15:29",
+          "segmentRange": [
+            417,
+            466
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1079",
+      "title": "Intereses parcialmente convergentes y preferencias sobre instrumentos",
+      "statement": "Ramírez describe agentes que coinciden en un objetivo y discrepan sobre qué tecnologías emplear. Sus incentivos se pueden identificar estudiando los recursos, costes y condiciones que cada uno enfrenta.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:16:29–00:17:55",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué divergencia predice mejor la elección de instrumentos cuando dos agentes comparten el objetivo general?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:16:29–00:17:55",
+          "segmentRange": [
+            500,
+            545
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1080",
+      "title": "Acuerdo sanitario multilateral y potestades nacionales",
+      "statement": "El entrevistado plantea una pérdida de autonomía asociada a un acuerdo de preparación ante pandemias. El texto y la explicación oficial permiten delimitar qué compromisos contempla y qué facultades de los Estados quedan reguladas por su propio derecho.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:17:51–00:18:48",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué disposición atribuye una facultad identificable y cómo operaría en cada ordenamiento?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:17:51–00:18:48",
+          "segmentRange": [
+            544,
+            575
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Organización Mundial de la Salud · preguntas sobre el Acuerdo sobre Pandemias",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/pandemic-prevention--preparedness-and-response-accord"
+        }
+      ]
+    },
+    {
+      "id": "idea-1081",
+      "title": "Coincidencia temporal y prueba de origen institucional de una plataforma",
+      "statement": "El episodio vincula el cierre de un programa de investigación con el lanzamiento de una red social. La hipótesis de continuidad requiere rastrear financiación, personal, participantes y transferencias, además de verificar las fechas.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:26:44–00:28:55",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento acredita una transferencia o un mandato compartido entre los dos proyectos?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:26:44–00:28:55",
+          "segmentRange": [
+            820,
+            884
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1082",
+      "title": "Tipo oficial, liquidez bancaria y precios bursátiles",
+      "statement": "La entrevista vincula decisiones monetarias chinas con movimientos bursátiles. Para examinar el efecto hay que distinguir tipos, facilidades de liquidez, expectativas y noticias simultáneas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:31:51–00:33:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reacción se observa alrededor de una decisión inesperada y qué otras noticias afectan al mismo horizonte?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:31:51–00:33:37",
+          "segmentRange": [
+            972,
+            1028
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1083",
+      "title": "Combinaciones de política monetaria y fiscal",
+      "statement": "Ramírez describe un escenario con tipos más altos y gasto público creciente. Su efecto puede medirse por demanda, tipos reales, estructura de gasto y condiciones de financiación.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:33:26–00:34:25",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué componentes de la demanda reaccionaron a cada instrumento y con qué retardo?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:33:26–00:34:25",
+          "segmentRange": [
+            1024,
+            1055
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1084",
+      "title": "Titularidad de una gestora y voto ejercido por sus fondos",
+      "statement": "El episodio equipara dos gestoras a partir de participaciones. La estructura declarada de Vanguard y el registro de votos de fondos permiten distinguir titularidad corporativa, activos gestionados y ejercicio de voto sobre otras compañías.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:36:24–00:38:26",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué entidad posee cada participación, por cuenta de quién y qué voto ejerció efectivamente?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:36:24–00:38:26",
+          "segmentRange": [
+            1112,
+            1167
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Vanguard · estructura de propiedad declarada",
+          "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/sets-us-apart/ownership.html"
+        },
+        {
+          "label": "SEC · registro anual de votos de fondos de inversión",
+          "url": "https://www.sec.gov/submit-filings/forms-index/annual-report-proxy-voting-record-registered-management-investment-company"
+        }
+      ]
+    },
+    {
+      "id": "idea-1085",
+      "title": "Políticas de voto de una gestora y decisiones sobre consejeros",
+      "statement": "La entrevista atribuye efectos de gobierno corporativo a compromisos de sostenibilidad anunciados por una gestora. Los resultados se pueden examinar con políticas de voto, posiciones publicadas y votaciones concretas.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:38:13–00:39:56",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué política existía en el periodo y en qué votación se hizo efectiva?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:38:13–00:39:56",
+          "segmentRange": [
+            1162,
+            1216
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SEC · registro anual de votos de fondos de inversión",
+          "url": "https://www.sec.gov/submit-filings/forms-index/annual-report-proxy-voting-record-registered-management-investment-company"
+        }
+      ]
+    },
+    {
+      "id": "idea-1086",
+      "title": "Asesoría de inversión, decisiones públicas y conflictos de mandato",
+      "statement": "Ramírez usa contratos de asesoría para argumentar sobre el poder de las gestoras. El mandato de compra del programa corporativo de la Reserva Federal de Nueva York permite identificar alcance, facultades y controles del contratista.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:40:22–00:42:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión podía tomar el asesor y qué límites o controles establecía el contrato?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:40:22–00:42:08",
+          "segmentRange": [
+            1230,
+            1284
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Reserva Federal de Nueva York · términos del encargo de gestión en el programa corporativo",
+          "url": "https://www.newyorkfed.org/medialibrary/media/markets/special_facilities/SMCCF_Terms_BlackRock.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1087",
+      "title": "Beneficios de una resolución bancaria y autoría de la decisión",
+      "statement": "La entrevista interpreta ventajas de una entidad tras una crisis como prueba de influencia sobre la respuesta. Conviene distinguir las medidas de las autoridades, el proceso de adjudicación y los flujos que se producen después.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:47:22–00:48:51",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión adoptó la autoridad y qué parte de la ganancia puede vincularse a esa decisión?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:47:22–00:48:51",
+          "segmentRange": [
+            1446,
+            1494
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1088",
+      "title": "Ayuda pública y localización de capacidad productiva",
+      "statement": "Ramírez vincula subvenciones con decisiones sobre ubicación industrial. El efecto se puede estudiar comparando coste, demanda, economías de escala y localizaciones consideradas antes de conocerse la ayuda.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:54:31–00:56:47",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué inversión cambió de ubicación tras una ayuda concreta y qué alternativas estaban documentadas?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:54:31–00:56:47",
+          "segmentRange": [
+            1665,
+            1738
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1089",
+      "title": "Métricas de energía primaria y transición sectorial",
+      "statement": "El ponente usa el peso de los combustibles fósiles para juzgar la transición energética. El indicador requiere especificar si se habla de energía primaria, consumo final o generación eléctrica, además de definir región y periodo.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:59:19–01:00:49",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del diagnóstico se mantiene al usar la medida pertinente para el sector evaluado?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "00:59:19–01:00:49",
+          "segmentRange": [
+            1818,
+            1854
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1090",
+      "title": "Deuda emitida por la UE, reparto de obligaciones y usos de fondos",
+      "statement": "Ramírez presenta NextGenerationEU como un ejemplo de financiación común. La documentación de la Comisión permite identificar quién capta fondos, cómo se reparten los desembolsos y qué mecanismos sirven para devolver las obligaciones.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:01:01–01:02:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del programa está compuesta por préstamos, qué parte por subvenciones y quién soporta cada pago?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:01:01–01:02:38",
+          "segmentRange": [
+            1860,
+            1901
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · financiación de NextGenerationEU",
+          "url": "https://commission.europa.eu/strategy-and-policy/eu-budget/eu-borrower-investor-relations/nextgenerationeu_en"
+        }
+      ]
+    },
+    {
+      "id": "idea-1091",
+      "title": "Exposición a bitcoin mediante un producto cotizado y custodia del subyacente",
+      "statement": "Los interlocutores distinguen comprar una participación negociada en bolsa y custodiar bitcoin directamente. La comparación depende de derechos de reembolso, custodia, comisiones y riesgos descritos en el folleto.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:05:46–01:08:12",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué puede reclamar cada titular y ante qué entidad si hay una interrupción de la operativa?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:05:46–01:08:12",
+          "segmentRange": [
+            2004,
+            2076
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "SEC · declaración sobre productos cotizados vinculados al bitcoin al contado",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+        }
+      ]
+    },
+    {
+      "id": "idea-1092",
+      "title": "Automatización, empleo y evaluación de una transferencia de ingresos",
+      "statement": "Ramírez vincula previsiones de automatización con propuestas de renta básica. Un contraste debe distinguir tareas expuestas, empleos desplazados, empleos creados y efectos de una transferencia en periodos comparables.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:09:35–01:11:13",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado permitiría distinguir cambio ocupacional y cambio causado por el programa de ingresos?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:09:35–01:11:13",
+          "segmentRange": [
+            2114,
+            2164
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1093",
+      "title": "Regla de política monetaria, meta de inflación y decisión discrecional",
+      "statement": "El episodio relaciona la regla de Taylor con posibles cambios de objetivo. La comparación debe identificar la fórmula de reacción que se investiga, la meta publicada y la decisión efectivamente adoptada.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:12:27–01:14:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué diferencia se observa entre lo que sugiere la regla y la decisión y qué razones publicó la autoridad?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:12:27–01:14:21",
+          "segmentRange": [
+            2201,
+            2255
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1094",
+      "title": "Costes de cumplimiento y efectos según tamaño de empresa",
+      "statement": "Ramírez atribuye efectos competitivos diferentes a una misma medida para empresas grandes y pequeñas. El análisis requiere comparar costes relativos, productividad, empleo, márgenes y capacidad para trasladar el coste a precios.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:16:28–01:18:11",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambios difieren según el tamaño de empresas comparables tras la medida?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:16:28–01:18:11",
+          "segmentRange": [
+            2315,
+            2360
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1095",
+      "title": "Cuota de mercado y origen de las barreras de entrada",
+      "statement": "La entrevista distingue concentraciones atribuidas a economías de mercado y a privilegios regulatorios. Para evaluarlas se pueden identificar economías de escala, exclusividades, licencias y entrada de competidores a lo largo del tiempo.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:17:58–01:19:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué barrera restringe la entrada y qué efecto tuvo eliminarla o modificarla?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:17:58–01:19:27",
+          "segmentRange": [
+            2354,
+            2401
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1096",
+      "title": "Explicaciones flexibles que necesitan una condición de refutación",
+      "statement": "Ramírez propone que distintos caminos pueden conducir a un objetivo estratégico. Para comprobar la hipótesis se necesita especificar qué sucesos y plazos serían incompatibles con ella y qué decisión demostraría el objetivo.",
+      "kind": "objecion",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:25:20–01:27:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultado observado permitiría descartar la hipótesis en lugar de añadirle otro camino?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:25:20–01:27:20",
+          "segmentRange": [
+            2590,
+            2653
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1097",
+      "title": "Límites de información inferida y ambición de planificación total",
+      "statement": "El episodio enlaza teorías sobre conocimiento completo con tecnologías de IA. La capacidad de inferencia se puede contrastar en tareas acotadas con medidas de error y sesgo, incluidas preferencias que el sistema no observa de forma directa.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:30:41–01:33:52",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué preferencias se pueden predecir en pruebas nuevas y qué incertidumbre conserva la estimación?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:30:41–01:33:52",
+          "segmentRange": [
+            2752,
+            2847
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1098",
+      "title": "Solicitudes de autoridades, órdenes y decisiones de plataformas",
+      "statement": "Ramírez usa contactos entre plataformas y autoridades para explicar decisiones de contenido. Un contraste considera solicitudes documentadas, obligaciones jurídicas y decisiones internas de cada plataforma.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:33:33–01:36:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué instrucción recibió el servicio, a qué norma se acogió y qué decisión adoptó en cada caso?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:33:33–01:36:16",
+          "segmentRange": [
+            2840,
+            2924
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1099",
+      "title": "Capacidad de entrada y capacidad de exportación en redes de gas",
+      "statement": "La entrevista expone un escenario en el que España podría abastecer más a otros países. Evaluarlo requiere separar suministro, regasificación, capacidad de almacenamiento y transporte hacia cada mercado.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:48:45–01:52:10",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué capacidad física y contractual limita el flujo adicional en el periodo evaluado?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:48:45–01:52:10",
+          "segmentRange": [
+            3312,
+            3405
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1100",
+      "title": "Intereses en activos comentados y divulgación editorial",
+      "statement": "Ramírez explica su postura sobre invertir en activos que comenta. El criterio general consiste en declarar exposiciones relevantes, explicar las salvaguardas y registrar cambios de situación.",
+      "kind": "metodo",
+      "domain": "Información e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:54:39–01:56:56",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué información necesita un lector para saber si el autor puede beneficiarse del efecto de su publicación?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "01:54:39–01:56:56",
+          "segmentRange": [
+            3474,
+            3540
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1101",
+      "title": "Carga de publicación y tiempo de comprobación en una redacción",
+      "statement": "El entrevistado sostiene que una mayor frecuencia de publicación reduce el tiempo disponible para contrastar información. El análisis puede medir carga de trabajo, acceso a archivos y tasa de correcciones por tipo de pieza.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:02:06–02:03:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué ocurre con indicadores de calidad cuando cambia la carga sin variar el tipo de cobertura?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "02:02:06–02:03:27",
+          "segmentRange": [
+            3697,
+            3741
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1102",
+      "title": "Testimonio nuevo y hallazgo judicial sobre el 11-M",
+      "statement": "El entrevistado dice que su libro examina el sumario y propone ampliar testimonios. La evaluación separa hechos establecidos en resoluciones, datos preservados en el expediente y relatos que todavía requieren comprobación.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F27",
+        "title": "La VERDAD Detrás de las organizaciones de PODER | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:11:28–02:13:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento pertenece al sumario, qué resolución lo valoró y cómo puede contrastarse la nueva aportación?",
+      "evidence": [
+        {
+          "sourceId": "F27",
+          "anchor": "02:11:28–02:13:38",
+          "segmentRange": [
+            3986,
+            4045
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -69629,6 +70767,249 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "Investigar ideas y prácticas empresariales requiere conocer el tipo y el alcance de cada testimonio.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1894",
+      "from": "idea-1076",
+      "to": "idea-0892",
+      "kind": "precisa",
+      "note": "La calidad de la verificación depende de qué fuentes se consultan y de su independencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1895",
+      "from": "idea-1077",
+      "to": "idea-0966",
+      "kind": "precisa",
+      "note": "La distribución de competencias permite comprobar el mecanismo institucional propuesto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1896",
+      "from": "idea-1078",
+      "to": "idea-1077",
+      "kind": "matiza",
+      "note": "Reducir costes de coordinación admite fórmulas con diferentes atribuciones y niveles de representación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1897",
+      "from": "idea-1079",
+      "to": "idea-0991",
+      "kind": "precisa",
+      "note": "El enfoque de elección pública puede aplicarse a las preferencias por un instrumento específico.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1898",
+      "from": "idea-1080",
+      "to": "idea-1078",
+      "kind": "ejemplifica",
+      "note": "Un acuerdo con texto público permite identificar el grado de cooperación pactado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1899",
+      "from": "idea-1081",
+      "to": "idea-0897",
+      "kind": "ejemplifica",
+      "note": "Una coincidencia de fechas abre una pregunta y requiere corroboración independiente.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1900",
+      "from": "idea-1082",
+      "to": "idea-0990",
+      "kind": "relaciona",
+      "note": "El estudio de eventos puede distinguir noticias simultáneas en mercados diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1901",
+      "from": "idea-1083",
+      "to": "idea-0983",
+      "kind": "precisa",
+      "note": "Una combinación de políticas permite observar cómo interactúan competencias fiscales y monetarias.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1902",
+      "from": "idea-1084",
+      "to": "idea-0952",
+      "kind": "precisa",
+      "note": "Distinguir gestión y propiedad ayuda a interpretar los registros accionariales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1903",
+      "from": "idea-1085",
+      "to": "idea-1084",
+      "kind": "precisa",
+      "note": "El registro de votos permite pasar de una participación a una actuación comprobable.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1904",
+      "from": "idea-1086",
+      "to": "idea-0925",
+      "kind": "ejemplifica",
+      "note": "Los términos escritos de un encargo ayudan a examinar posibles conflictos de interés.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1905",
+      "from": "idea-1087",
+      "to": "idea-1027",
+      "kind": "precisa",
+      "note": "La resolución y los movimientos de depósitos requieren registros diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1906",
+      "from": "idea-1088",
+      "to": "idea-1002",
+      "kind": "relaciona",
+      "note": "La viabilidad de una ubicación depende también de acceso a insumos y capacidad disponible.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1907",
+      "from": "idea-1089",
+      "to": "idea-0978",
+      "kind": "precisa",
+      "note": "Cada etapa de suministro y consumo necesita una unidad de análisis propia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1908",
+      "from": "idea-1090",
+      "to": "idea-1014",
+      "kind": "precisa",
+      "note": "La financiación mutualizada se evalúa identificando las obligaciones reales de cada participante.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1909",
+      "from": "idea-1091",
+      "to": "idea-1010",
+      "kind": "precisa",
+      "note": "La custodia, el precio y los derechos del titular pueden variar según el instrumento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1910",
+      "from": "idea-1092",
+      "to": "idea-1053",
+      "kind": "relaciona",
+      "note": "La adopción de IA puede producir efectos heterogéneos que requieren comparar tareas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1911",
+      "from": "idea-1093",
+      "to": "idea-1033",
+      "kind": "precisa",
+      "note": "El mandato legal y las reglas de orientación son capas distintas de una decisión monetaria.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1912",
+      "from": "idea-1094",
+      "to": "idea-1088",
+      "kind": "relaciona",
+      "note": "La respuesta de una empresa depende de sus costes y opciones reales de inversión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1913",
+      "from": "idea-1095",
+      "to": "idea-1016",
+      "kind": "precisa",
+      "note": "Las ventajas regulatorias se estudian identificando mecanismos y beneficiarios concretos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1914",
+      "from": "idea-1096",
+      "to": "idea-0956",
+      "kind": "precisa",
+      "note": "Una hipótesis anticipatoria requiere condiciones que también permitan identificar un fallo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1915",
+      "from": "idea-1097",
+      "to": "idea-1052",
+      "kind": "precisa",
+      "note": "La fiabilidad de una inferencia requiere verificar el origen y la calidad de la información empleada.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1916",
+      "from": "idea-1098",
+      "to": "idea-0919",
+      "kind": "precisa",
+      "note": "La responsabilidad institucional y el procedimiento de reclamación dependen del acto que se pueda identificar.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1917",
+      "from": "idea-1099",
+      "to": "idea-0837",
+      "kind": "precisa",
+      "note": "La integración de mercados requiere capacidad utilizable en ambos extremos de la red.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1918",
+      "from": "idea-1100",
+      "to": "idea-1086",
+      "kind": "relaciona",
+      "note": "Divulgar intereses aclara qué incentivo debe examinarse en una actividad con capacidad de influir.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1919",
+      "from": "idea-1101",
+      "to": "idea-1060",
+      "kind": "relaciona",
+      "note": "El coste de seleccionar y comprobar información depende de los recursos disponibles para cada tarea.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1920",
+      "from": "idea-1102",
+      "to": "idea-0909",
+      "kind": "relaciona",
+      "note": "La atribución de responsabilidades requiere distinguir hallazgos, testimonios e hipótesis.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -71305,6 +72686,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 2289 de 2289 segmentos hasta 01:11:08. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F27": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "dc6baef162e867e6c8369dd587b9137b21c67c4b6d9c9b22171616e01254004a",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 4073,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 600,
+          "sha256": "b0663fbcc0a86acf446450beac282a27ea29aed438e1878d33a75516ced14dd0",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Introducción, autocensura, fuentes, integración económica, cooperación y atribución climática y sanitaria."
+        },
+        {
+          "start": 600,
+          "end": 1200,
+          "sha256": "41b6324c93c593a10cfaf3a9a3a3e7b2fa544fbe6afa46751f9819e7a3d66b22",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Nombramientos, incentivos, organizaciones financieras, orígenes alegados de plataformas, política monetaria y voto societario."
+        },
+        {
+          "start": 1200,
+          "end": 1800,
+          "sha256": "1cbd62eba3d1bb4f7c7963fa3b29ed0d2f318acc064153da293f372b7f4e6515",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Asesoría, regulación, resolución bancaria, foros, financiación exterior, subvenciones y cadenas industriales."
+        },
+        {
+          "start": 1800,
+          "end": 2400,
+          "sha256": "1bdee2ef1b8de3574fc2dd10d1001fe453f5ab82bc3f47aac4021fff22c8fad8",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Métricas de energía, obligaciones de financiación europea, convertibilidad, incidencia monetaria, bitcoin, empleo y competencia."
+        },
+        {
+          "start": 2400,
+          "end": 2950,
+          "sha256": "b8ddac7bd23466fc8ec9bb869a247f5a1eef6815b75a16d747ce798e1942766c",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Estructura bancaria, escenarios y condiciones de refutación, planificación, plataformas y papel de las autoridades."
+        },
+        {
+          "start": 2950,
+          "end": 3500,
+          "sha256": "afd0b89baf03103dc8c023e731821ee081e6d7b4129a36ec4cf290c8f4384215",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Sanciones y reservas, rutas, financiación y capacidades de suministro, proyectos energéticos y conflictos en el periodismo."
+        },
+        {
+          "start": 3500,
+          "end": 4073,
+          "sha256": "38f8734ddf19d4b2ca0598aeb323fe87971d5b1656a87db7f0c0c4b0c4dbcc9f",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Independencia, recomendaciones de lectura, carga editorial, evidencia primaria, apertura a revisión y proyectos sobre el 11-M."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 4073 de 4073 segmentos hasta 02:14:37. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
