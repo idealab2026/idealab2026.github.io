@@ -23240,6 +23240,222 @@
         "bookSourceId": "libro-la-ola-que-viene",
         "methodologicalLimits": "Se registra la indicación estadounidense original de diciembre de 2023, posterior a la primera edición del libro."
       }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-sycamore",
+      "y": 2019.8082191780823,
+      "t": "Nature publica la demostración experimental de Sycamore",
+      "c": "Acontecimientos",
+      "d": "El equipo de Google informó de un experimento de muestreo con su procesador cuántico Sycamore. El resultado se presentó para una tarea de referencia delimitada y se comparó con una estimación de coste clásico.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2019-10-23",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Nature · Arute y colaboradores, 2019",
+          "url": "https://doi.org/10.1038/s41586-019-1666-5"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde a la publicación del artículo. La ventaja estimada depende de la tarea y del método clásico de referencia."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-ignicion-nif",
+      "y": 2022.9260273972602,
+      "t": "NIF alcanza ganancia científica de energía en fusión",
+      "c": "Acontecimientos",
+      "d": "El experimento del National Ignition Facility en Livermore liberó más energía de fusión que energía láser recibida por el blanco. El Departamento de Energía comunicó el resultado el 13 de diciembre.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2022-12-05",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "ARPA-E · significado de la ganancia científica de energía de NIF",
+          "url": "https://arpa-e.energy.gov/news-and-events/news-and-insights/significance-achievement-scientific-energy-gain-national-ignition-facility"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-nif"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El hito se mide en el blanco experimental. El balance energético total de la instalación y la producción comercial son umbrales distintos."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-lanzamiento-sputnik",
+      "y": 1957.7561643835616,
+      "t": "La Unión Soviética pone en órbita Sputnik 1",
+      "c": "Acontecimientos",
+      "d": "Sputnik 1 fue lanzado el 4 de octubre de 1957 desde Baikonur. El primer satélite artificial en órbita abrió una nueva fase de competencia científica, industrial y espacial.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1957-10-04",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "NASA · Sputnik y los orígenes de la era espacial",
+          "url": "https://www.nasa.gov/history/sputnik/sputorig.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-sputnik-1"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha corresponde al lanzamiento. Sus efectos políticos fueron procesos posteriores, con varios antecedentes y causas."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-creacion-nasa",
+      "y": 1958.572602739726,
+      "t": "Se promulga la ley que establece la NASA",
+      "c": "Acontecimientos",
+      "d": "La National Aeronautics and Space Act fue firmada el 29 de julio de 1958. La agencia civil comenzó a operar el 1 de octubre, en el contexto de la respuesta de Estados Unidos al programa espacial soviético.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1958-07-29",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "NASA · Sputnik y los orígenes de la era espacial",
+          "url": "https://www.nasa.gov/history/sputnik/sputorig.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-nasa",
+          "libro-la-ola-que-viene-sputnik-1"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se registra la promulgación de la ley. El inicio de operaciones de la agencia ocurrió después."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-alphago-ke-jie",
+      "y": 2017.4,
+      "t": "Concluye el encuentro de AlphaGo con Ke Jie en Wuzhen",
+      "c": "Acontecimientos",
+      "d": "La Cumbre del Futuro del Go incluyó un encuentro de AlphaGo y el gran maestro Ke Jie. El informe de DeepMind del 27 de mayo documenta el final del torneo y la posterior colaboración con el jugador.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-05-27",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Google DeepMind · AlphaGo's next move",
+          "url": "https://deepmind.google/blog/alphagos-next-move/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-alphago",
+          "libro-la-ola-que-viene-ke-jie"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El episodio demuestra un resultado en el juego. La comparación con la carrera espacial corresponde a la interpretación histórica del autor."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-plan-ia-china",
+      "y": 2017.5479452054794,
+      "t": "China publica su plan de desarrollo de IA de nueva generación",
+      "c": "Acontecimientos",
+      "d": "El Consejo de Estado publicó una estrategia nacional que combina objetivos de investigación, industria y aplicaciones hasta 2030. Suleyman compara su recepción con la conmoción política tras demostraciones de IA.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-07-20",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Consejo de Estado de China · plan de IA de nueva generación",
+          "url": "https://app.www.gov.cn/govdata/gov/201707/20/408540/article.html"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-plan-ia-china"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "La fecha es la publicación oficial. La proximidad al torneo de go no demuestra que este fuera la causa del plan."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-primera-charla-radio-roosevelt",
+      "y": 1933.1917808219177,
+      "t": "Roosevelt emite su primera charla radiofónica junto al fuego",
+      "c": "Acontecimientos",
+      "d": "Franklin D. Roosevelt habló por radio sobre la crisis bancaria en la primera de las charlas conocidas como Fireside Chats. El episodio le sirve al libro como ejemplo de comunicación política simultánea.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1933-03-12",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Biblioteca Presidencial Franklin D. Roosevelt · primera charla radiofónica",
+          "url": "https://fdr.blogs.archives.gov/2010/03/08/this-week-in-roosevelt-history-march-8-14/"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene",
+          "libro-la-ola-que-viene-franklin-roosevelt"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "Se fecha la primera de la serie. La documentación de la emisión no mide su impacto causal sobre la confianza pública."
+      }
+    },
+    {
+      "id": "study-libro-la-ola-que-viene-human-rights-act-vigor",
+      "y": 2000.7513661202186,
+      "t": "Entran en vigor las disposiciones principales de la Human Rights Act",
+      "c": "Acontecimientos",
+      "d": "El Reino Unido puso en vigor las disposiciones restantes de su ley de derechos humanos de 1998 el 2 de octubre de 2000. El capítulo usa este marco para discutir la distancia entre obligaciones y respuesta administrativa.",
+      "s": "Biblioteca de Montecristo · La ola que viene · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2000-10-02",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=la-ola-que-viene",
+        "confirmedBy": {
+          "label": "Parlamento del Reino Unido · Human Rights Act 1998, texto en vigor el 2 de octubre de 2000",
+          "url": "https://www.legislation.gov.uk/ukpga/1998/42/2000-10-02"
+        },
+        "relatedTelarana": [
+          "libro-la-ola-que-viene"
+        ],
+        "bookSourceId": "libro-la-ola-que-viene",
+        "methodologicalLimits": "El evento fecha la entrada en vigor de las disposiciones principales. La aprobación de la ley y algunas previsiones procedimentales son anteriores."
+      }
     }
   ]
 }
