@@ -4907,6 +4907,182 @@
           376993
         ],
         "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "nhs-inglaterra",
+        "name": "NHS de Inglaterra",
+        "kind": "Institución",
+        "note": "10. Amplificadores de la fragilidad. Servicio público que sufrió interrupciones asistenciales durante el incidente de mayo de 2017. La investigación posterior evaluó la preparación y la respuesta.",
+        "characterRange": [
+          384615,
+          384646
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "marcus-hutchins",
+        "name": "Marcus Hutchins",
+        "kind": "Persona",
+        "note": "10. Amplificadores de la fragilidad. Investigador de seguridad que contribuyó a limitar el incidente de mayo de 2017.",
+        "characterRange": [
+          385746,
+          385782
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "keynes",
+        "name": "John Maynard Keynes",
+        "kind": "Persona",
+        "note": "10. Amplificadores de la fragilidad. Economista citado para introducir el desempleo tecnológico y la expectativa de liberar tiempo mediante aumentos de productividad.",
+        "characterRange": [
+          432033,
+          432063
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "david-autor",
+        "name": "David Autor",
+        "kind": "Persona",
+        "note": "10. Amplificadores de la fragilidad. Economista que estudia la complementariedad entre automatización y trabajo humano y la aparición de nuevas tareas.",
+        "characterRange": [
+          435911,
+          435939
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "daron-acemoglu",
+        "name": "Daron Acemoğlu",
+        "kind": "Persona",
+        "note": "10. Amplificadores de la fragilidad. Coautor del estudio sobre exposición local a robots industriales en Estados Unidos.",
+        "characterRange": [
+          435264,
+          435297
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "pascual-restrepo",
+        "name": "Pascual Restrepo",
+        "kind": "Persona",
+        "note": "10. Amplificadores de la fragilidad. Coautor del análisis que relaciona la adopción de robots industriales con empleo y salarios en mercados de trabajo locales.",
+        "characterRange": [
+          435248,
+          435297
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "wendy-brown",
+        "name": "Wendy Brown",
+        "kind": "Persona",
+        "note": "11. El futuro de las naciones. Autora que estudia transformaciones de soberanía y legitimidad en un contexto de poderes transnacionales.",
+        "characterRange": [
+          451330,
+          451372
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "compania-indias-britanica",
+        "name": "Compañía Británica de las Indias Orientales",
+        "kind": "Institución",
+        "note": "11. El futuro de las naciones. Compañía comercial con potestades públicas en el subcontinente indio. El libro recurre a ella para comparar formas de concentración de poder económico y político.",
+        "characterRange": [
+          452229,
+          452300
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "apple-plataforma",
+        "name": "Apple",
+        "kind": "Empresa",
+        "note": "11. El futuro de las naciones. Empresa utilizada para estudiar el alcance transversal de los ecosistemas de dispositivos y servicios.",
+        "characterRange": [
+          455288,
+          455314
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "samsung-grupo",
+        "name": "Grupo Samsung",
+        "kind": "Empresa",
+        "note": "11. El futuro de las naciones. Conglomerado que ilustra la presencia de un mismo grupo empresarial en varios sectores de una economía nacional.",
+        "characterRange": [
+          458694,
+          458724
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "hugging-face",
+        "name": "Hugging Face",
+        "kind": "Empresa",
+        "note": "11. El futuro de las naciones. Plataforma que el libro menciona como intermediaria para compartir modelos, datos y herramientas de aprendizaje automático.",
+        "characterRange": [
+          487970,
+          488006
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "sinkiang",
+        "name": "Sinkiang",
+        "kind": "Lugar",
+        "note": "11. El futuro de las naciones. Región abordada por el libro al examinar derechos y vigilancia. El ACNUDH publicó una evaluación de derechos humanos en 2022.",
+        "characterRange": [
+          477223,
+          477250
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "thomas-hobbes",
+        "name": "Thomas Hobbes",
+        "kind": "Persona",
+        "note": "12. El dilema. Autor invocado para situar la tensión entre seguridad y libertad en la teoría del Estado.",
+        "characterRange": [
+          526621,
+          526653
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "lewis-mumford",
+        "name": "Lewis Mumford",
+        "kind": "Persona",
+        "note": "12. El dilema. Historiador de la técnica que proporciona un concepto para examinar la coordinación de organizaciones, personas y máquinas bajo un poder central.",
+        "characterRange": [
+          528956,
+          528999
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "john-von-neumann",
+        "name": "John von Neumann",
+        "kind": "Persona",
+        "note": "12. El dilema. Matemático cuyo ensayo de 1955 pregunta por la capacidad social de convivir con una aceleración técnica.",
+        "characterRange": [
+          539758,
+          539793
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
+      },
+      {
+        "id": "chernobil",
+        "name": "Chornóbil",
+        "kind": "Lugar",
+        "note": "12. El dilema. Lugar del accidente nuclear de abril de 1986 que el autor toma como referencia de consecuencias graves y transfronterizas.",
+        "characterRange": [
+          515931,
+          515953
+        ],
+        "archiveSha256": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0"
       }
     ],
     "canonicalDriveReview": {
@@ -4997,6 +5173,30 @@
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
           "findings": "El pacto del Estado, derechos, confianza, desigualdad, medios y alternativas políticas. Las páginas 170 y 171 faltan en el TXT y se localizaron en el escaneo privado."
+        },
+        {
+          "start": 383399,
+          "end": 444968,
+          "sha256": "76de7caac6c4d9ac676d2583a1a47bf15397aceee744ca04f438e49c6ea2baf3",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Ciberincidentes históricos, integridad de la información, gobernanza de la bioseguridad y mercados laborales. Se han cotejado cifras y se ha tratado el riesgo de uso indebido desde la prevención."
+        },
+        {
+          "start": 444968,
+          "end": 502035,
+          "sha256": "62cda7507b3286d95b72c1c2eb6833674e672886add0771c87d87b3e6832d98d",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Soberanía, conglomerados, plataformas, vigilancia y capacidad local. Los ejemplos históricos y actuales tienen alcance distinto de los escenarios sobre posibles formas de Estado."
+        },
+        {
+          "start": 502035,
+          "end": 543271,
+          "sha256": "719e6e07c27ffe301bf8291a71eadba1c7ab4826d3e6331cd80731541a675d6b",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del TXT de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Riesgo sistémico, derechos, estancamiento y opciones de gobernanza. Los escenarios dañinos se tratan en términos de prevención, instituciones y protección de libertades."
         }
       ]
     },
@@ -5049,6 +5249,13 @@
         "type": "Colaboración científica",
         "source": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
         "note": "EMBL-EBI documenta la colaboración con DeepMind en la publicación de las predicciones de AlphaFold."
+      },
+      {
+        "a": "daron-acemoglu",
+        "b": "pascual-restrepo",
+        "type": "Coautoría",
+        "source": "https://www.journals.uchicago.edu/doi/10.1086/705716",
+        "note": "Publicaron conjuntamente el estudio sobre empleo, salarios y exposición local a robots industriales."
       }
     ]
   },
