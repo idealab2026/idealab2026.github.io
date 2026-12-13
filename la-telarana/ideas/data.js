@@ -109455,6 +109455,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [169000, 175830)",
+          "characterRange": [
+            169000,
+            175830
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Colau vincula una iniciativa civil con presión sobre la política de ayuda y los posicionamientos europeos."
         }
       ],
       "documentaryReferences": [
@@ -111700,6 +111713,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se extrapola una impresión visual a una población con composición demográfica no establecida."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [136450, 140450)",
+          "characterRange": [
+            136450,
+            140450
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se comparan detenciones de un tipo penal con datos recordados de otros universos e indicadores."
         }
       ],
       "documentaryReferences": [
@@ -115006,7 +115032,7 @@ window.IDEALAB_IDEAS_GRAPH = {
     {
       "id": "idea-2616",
       "title": "Reconciliación de recuentos sobre llegadas a Ceuta",
-      "statement": "El entrevistado repite una cifra de 82.000. La OIM informó de un orden de magnitud menor para el episodio de mayo de 2021. Comparar episodios exige fijar fechas, área, duplicados y qué clase de registro se cuenta.",
+      "statement": "El entrevistado repite una cifra de 82.000 llegadas. La OIM informó de un orden de magnitud menor para el episodio de mayo de 2021. Un informe del Consejo de Europa recoge que, según las cifras comunicadas, más de 80.000 personas llegaron en dos días en julio de 2026. Para cotejar ambos episodios hay que fijar fechas, área y unidad de recuento.",
       "kind": "objecion",
       "domain": "Migraciones",
       "status": "criterio",
@@ -115064,6 +115090,10 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "ONU · seguimiento de la OIM a las llegadas a Ceuta en mayo de 2021",
           "url": "https://brasil.un.org/pt-br/129006-oim-acompanha-chegada-sem-precedentes-de-migrantes-em-ceuta"
+        },
+        {
+          "label": "Consejo de Europa · informe sobre la crisis de Ceuta de julio de 2026",
+          "url": "https://rm.coe.int/migration-com-report-ceuta-2026-with-appendices-2026-12-06-en/48802f257e"
         }
       ]
     },
@@ -117031,6 +117061,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Vuelve la introducción compartida y se anuncia verificación para afirmaciones de entrevistador y candidato."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [5, 5210)",
+          "characterRange": [
+            5,
+            5210
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La introducción repite las reglas de la serie y después el presentador anuncia una extensión de tiempo."
         }
       ]
     },
@@ -117076,6 +117119,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El presentador reitera la responsabilidad bidireccional y Sánchez defiende asimetría."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [6400, 11680)",
+          "characterRange": [
+            6400,
+            11680
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevistada atribuye parte de la polarización al modelo de recomendación y debate los incentivos de los propietarios."
         }
       ]
     },
@@ -117150,6 +117206,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [30040, 36260)",
+          "characterRange": [
+            30040,
+            36260
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se examina el poder de decisión de un socio menor y las condiciones para permanecer en una coalición."
         }
       ],
       "documentaryReferences": [
@@ -117846,6 +117915,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [35600, 45600)",
+          "characterRange": [
+            35600,
+            45600
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se distinguen atribuciones individuales, partido, archivo de un procedimiento y responsabilidad política."
         }
       ],
       "documentaryReferences": [
@@ -118063,6 +118145,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [177100, 184550)",
+          "characterRange": [
+            177100,
+            184550
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discuten atribución de expresiones públicas, límites del lenguaje y posibles consecuencias sobre terceros."
         }
       ]
     },
@@ -118127,6 +118222,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [54140, 63460)",
+          "characterRange": [
+            54140,
+            63460
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se contrapone la expansión del servicio a la supervisión y conservación de la infraestructura."
         }
       ],
       "documentaryReferences": [
@@ -118203,6 +118311,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [50880, 66300)",
+          "characterRange": [
+            50880,
+            66300
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se discuten la reacción política y la independencia de la investigación sobre accidentes."
         }
       ],
       "documentaryReferences": [
@@ -118277,6 +118398,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [67670, 74360)",
+          "characterRange": [
+            67670,
+            74360
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Colau atribuye responsabilidades diferenciadas y declara que no dispone de todo el material oficial."
         }
       ],
       "documentaryReferences": [
@@ -118393,6 +118527,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [70070, 78120)",
+          "characterRange": [
+            70070,
+            78120
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se compara la respuesta inicial con la fase posterior y con otro contexto de coordinación e intervención."
         }
       ],
       "documentaryReferences": [
@@ -118515,6 +118662,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [112050, 118600)",
+          "characterRange": [
+            112050,
+            118600
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se citan natalidad por país de nacimiento de la madre y una proyección sobre residentes nacidos fuera de España."
         }
       ],
       "documentaryReferences": [
@@ -118815,6 +118975,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [140800, 146700)",
+          "characterRange": [
+            140800,
+            146700
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevistada propone bajar precios y distinguir tamaños de propietario, con un mecanismo de índice."
         }
       ],
       "documentaryReferences": [
@@ -118979,6 +119152,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [11840, 16100)",
+          "characterRange": [
+            11840,
+            16100
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Jordi Wild confronta una declaración de 2025 con la candidatura y Colau explica un cambio de circunstancias."
         }
       ]
     },
@@ -119007,6 +119193,1202 @@ window.IDEALAB_IDEAS_GRAPH = {
             154030
           ],
           "speaker": "Pedro Sánchez y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2718",
+      "title": "Acceso a audiencias jóvenes mediante formatos no institucionales",
+      "statement": "Colau justifica asistir al podcast por su alcance entre jóvenes. La composición de audiencia y el efecto sobre participación política requieren evidencias distintas de la audiencia total.",
+      "kind": "concepto",
+      "domain": "Comunicación política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [3900, 6780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten estimar a qué público nuevo llegó la entrevista y si tuvo algún efecto posterior?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [3900, 6780)",
+          "characterRange": [
+            3900,
+            6780
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2719",
+      "title": "Uso personal y uso electoral de una plataforma con incentivos alegados",
+      "statement": "Colau distingue abandonar el uso personal de una plataforma y usarla durante la campaña. Propone que el algoritmo premia la polarización. La selección de publicaciones, usuarios y cambios de recomendación se puede observar por separado.",
+      "kind": "mecanismo",
+      "domain": "Comunicación digital",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [6770, 11100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué datos permiten separar incentivos del canal y las decisiones de publicación de una campaña?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [6770, 11100)",
+          "characterRange": [
+            6770,
+            11100
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2720",
+      "title": "Declaración de intención y decisión posterior de concurrir",
+      "statement": "El presentador cita una entrevista de 2025 y Colau admite que cambió su decisión sobre volver a competir. La verificación requiere la formulación original, fecha y circunstancias invocadas posteriormente.",
+      "kind": "metodo",
+      "domain": "Política institucional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [11650, 16200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromiso describía la declaración y en qué momento cambió la decisión?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [11650, 16200)",
+          "characterRange": [
+            11650,
+            16200
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2721",
+      "title": "Movilización por un desalojo y tramitación de medidas de alquiler",
+      "statement": "Colau presenta una movilización como motivo de su candidatura y vincula la secuencia con decretos de vivienda. La respuesta política, la votación de convalidación y la decisión de convocar elecciones son actos distinguibles.",
+      "kind": "tesis",
+      "domain": "Vivienda",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [16130, 19550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento permite fechar cada decisión y qué conexión causal consta en él?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [16130, 19550)",
+          "characterRange": [
+            16130,
+            19550
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso · debate de convalidación de dos decretos de vivienda",
+          "url": "https://www.congreso.es/es/notas-de-prensa?_notasprensa_mvcPath=detalle&_notasprensa_notaId=52473"
+        }
+      ]
+    },
+    {
+      "id": "idea-2722",
+      "title": "Negociación, reglas internas y registro de una candidatura común",
+      "statement": "La entrevistada atribuye la falta de unanimidad a la negociación entre formaciones y explica por qué no hubo primarias conjuntas. El registro electoral muestra candidaturas proclamadas. La selección interna exige acuerdos y fechas propios.",
+      "kind": "metodo",
+      "domain": "Elecciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [23790, 30980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acuerdos públicos indican quién propuso, decidió y registró la candidatura?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [23790, 30980)",
+          "characterRange": [
+            23790,
+            30980
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · candidaturas proclamadas para las elecciones de 2026",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+        }
+      ]
+    },
+    {
+      "id": "idea-2723",
+      "title": "Separación de un cargo y condiciones de continuidad de una coalición",
+      "statement": "Colau distingue reacción ante una responsabilidad individual e hipótesis de afectación al partido en su conjunto. Expone que la continuidad dependería de esas pruebas y de las medidas de control exigidas.",
+      "kind": "concepto",
+      "domain": "Responsabilidad pública",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [33200, 39300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué umbral y qué procedimiento activarían una decisión de abandonar el gobierno?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [33200, 39300)",
+          "characterRange": [
+            33200,
+            39300
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2724",
+      "title": "Archivo de una querella y prueba de un uso abusivo del proceso",
+      "statement": "Colau relata querellas archivadas y atribuye motivaciones a denunciantes. El archivo, la ausencia de indicios, la causa para interponer una querella y una conclusión de abuso requieren examinar cada resolución.",
+      "kind": "metodo",
+      "domain": "Responsabilidad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [39110, 45030)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actuaciones y fundamentos constan en cada expediente?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [39110, 45030)",
+          "characterRange": [
+            39110,
+            45030
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2725",
+      "title": "Conflictos de interés poscargo y alcance de restricciones legales",
+      "statement": "La conversación cuestiona el paso de cargos públicos a sectores privados. Para evaluar un caso se distinguen la norma aplicable, decisiones previas que afectaron a la empresa y las condiciones del puesto posterior.",
+      "kind": "concepto",
+      "domain": "Ética pública",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [45360, 50640)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué deber y plazo se aplicaban y qué autorización consta en cada caso?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [45360, 50640)",
+          "characterRange": [
+            45360,
+            50640
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 3/2015 de ejercicio del alto cargo, artículo 15",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3444"
+        }
+      ]
+    },
+    {
+      "id": "idea-2726",
+      "title": "Mantenimiento contratado y deber de supervisión de la infraestructura",
+      "statement": "Colau atribuye riesgos a la subcontratación y el presentador insiste en la supervisión pública. La condición de operador, titular de la infraestructura y responsable del contrato se puede comprobar sin atribuir de antemano la causa de un accidente.",
+      "kind": "metodo",
+      "domain": "Transporte ferroviario",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [52040, 57840)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligaciones de supervisión y qué comprobaciones se documentan en el tramo analizado?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [52040, 57840)",
+          "characterRange": [
+            52040,
+            57840
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Autoridad Administrativa Independiente de Investigación Técnica de Accidentes",
+          "url": "https://www.boe.es/eli/es/rd/2026/02/25/141"
+        }
+      ]
+    },
+    {
+      "id": "idea-2727",
+      "title": "Liberalización, capacidad y evolución de los indicadores de seguridad",
+      "statement": "La candidata relaciona aumento de circulaciones, personal y mantenimiento con un problema de modelo. Para probarlo se necesitan series de tráfico, experiencia, recursos de infraestructura y tasas de incidentes comparables.",
+      "kind": "objecion",
+      "domain": "Transporte ferroviario",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [58130, 63600)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Las series cubren el mismo tramo, servicio y periodo y respaldan la relación propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [58130, 63600)",
+          "characterRange": [
+            58130,
+            63600
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "CNMC · informe anual del sector ferroviario de 2025",
+          "url": "https://www.cnmc.es/prensa/inf-anual-ferro-25-20260717"
+        },
+        {
+          "label": "BOE · Autoridad Administrativa Independiente de Investigación Técnica de Accidentes",
+          "url": "https://www.boe.es/eli/es/rd/2026/02/25/141"
+        }
+      ]
+    },
+    {
+      "id": "idea-2728",
+      "title": "Responsabilidad institucional y papel de las víctimas en actos públicos",
+      "statement": "Colau defiende separar el apoyo y la memoria de las víctimas de la disputa partidaria. Sus ejemplos permiten distinguir asistencia, representación en actos y rendición de cuentas.",
+      "kind": "concepto",
+      "domain": "Atención a víctimas",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [63900, 67000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reglas de participación y qué medidas de reparación se aplicaron en cada caso?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [63900, 67000)",
+          "characterRange": [
+            63900,
+            67000
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Real Decreto-ley 32/2026 de ayudas a las víctimas de Urda",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-23104"
+        }
+      ]
+    },
+    {
+      "id": "idea-2729",
+      "title": "Cooperación con terceros países y dependencia en la gestión fronteriza",
+      "statement": "Colau atribuye una responsabilidad indirecta a la externalización de controles y distingue esa tesis de imputar una actuación concreta. Las competencias, los acuerdos y lo ocurrido en julio de 2026 requieren evidencias distintas.",
+      "kind": "tesis",
+      "domain": "Protección civil",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [67760, 72440)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reparto de competencias consta en los convenios y qué mecanismo pudo fallar en este episodio?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [67760, 72440)",
+          "characterRange": [
+            67760,
+            72440
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Consejo de Europa · investigación parlamentaria sobre derechos en Ceuta en 2026",
+          "url": "https://rm.coe.int/migration-com-report-ceuta-2026-with-appendices-2026-12-06-en/48802f257e"
+        },
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · crisis de Ceuta de 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481"
+        }
+      ]
+    },
+    {
+      "id": "idea-2730",
+      "title": "Comparación de capacidades de acogida bajo regímenes diferentes",
+      "statement": "Colau compara coordinación y tiempos de respuesta de Ceuta con la acogida de población de Ucrania. La protección temporal, los plazos, la geografía y el número de llegadas deben compararse de forma explícita.",
+      "kind": "metodo",
+      "domain": "Protección internacional",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [73500, 78390)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué unidad hace comparable la capacidad de alojamiento o asistencia en cada episodio?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [73500, 78390)",
+          "characterRange": [
+            73500,
+            78390
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Unión Europea · Decisión de Ejecución 2022/382 sobre protección temporal",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022D0382"
+        },
+        {
+          "label": "Consejo de Europa · investigación parlamentaria sobre derechos en Ceuta en 2026",
+          "url": "https://rm.coe.int/migration-com-report-ceuta-2026-with-appendices-2026-12-06-en/48802f257e"
+        }
+      ]
+    },
+    {
+      "id": "idea-2731",
+      "title": "Responsabilidad atribuida y revisión de una relación bilateral",
+      "statement": "Colau propone revisar acuerdos y no afirma conocer las gestiones reservadas. La cooperación con Marruecos tiene instrumentos concretos y las atribuciones del episodio de Ceuta requieren prueba propia.",
+      "kind": "concepto",
+      "domain": "Diplomacia",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [78840, 83470)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acuerdos serían revisables y qué decisión institucional acreditaría su modificación?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [78840, 83470)",
+          "characterRange": [
+            78840,
+            83470
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Servicio de Estudios del Parlamento Europeo · crisis de Ceuta de 2026",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791481"
+        }
+      ]
+    },
+    {
+      "id": "idea-2732",
+      "title": "Designación conjunta de anfitriones y decisión sobre una sede concreta",
+      "statement": "La entrevista trata la posibilidad de que Marruecos albergue la final. La decisión publicada por FIFA identifica una organización conjunta de Marruecos, Portugal y España y los partidos de centenario. La sede de una final requiere una decisión específica.",
+      "kind": "objecion",
+      "domain": "Gobernanza deportiva",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [83900, 87550)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano decide la sede y qué documentación acredita si ya se tomó esa decisión?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [83900, 87550)",
+          "characterRange": [
+            83900,
+            87550
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "FIFA · designación de países anfitriones para el Mundial de 2030",
+          "url": "https://legal.fifa.com/organisation/congress/media-releases/extraordinary-congress-appoints-hosts-of-2030-and-2034-editions-of-fifa-world-cup"
+        }
+      ]
+    },
+    {
+      "id": "idea-2733",
+      "title": "Comparación entre migración interna y cambios barriales recientes",
+      "statement": "Colau compara relatos de los barrios actuales con la migración interna hacia Barcelona. La analogía puede orientar preguntas sobre vivienda, empleo, acceso a servicios y discriminación. Requiere identificar condiciones de cada periodo.",
+      "kind": "metodo",
+      "domain": "Migraciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [93520, 98140)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observaciones permiten distinguir mecanismos comunes y diferencias de contexto?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [93520, 98140)",
+          "characterRange": [
+            93520,
+            98140
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2734",
+      "title": "Diagnóstico local y elección entre mediación, servicios y seguridad",
+      "statement": "La entrevista contrapone causas generales con situaciones concretas. Colau propone distinguir conflictos de convivencia, falta de recursos y delitos para escoger una respuesta que corresponda a lo observado.",
+      "kind": "mecanismo",
+      "domain": "Política municipal",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [99750, 105430)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados permiten verificar la intervención más adecuada en un caso localizado?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [99750, 105430)",
+          "characterRange": [
+            99750,
+            105430
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2735",
+      "title": "Natalidad por lugar de nacimiento y proyección de residentes",
+      "statement": "Se comparan nacimientos según país de nacimiento de la madre con una proporción futura de residentes nacidos fuera. Son indicadores con denominadores distintos. El segundo es un escenario dependiente de sus premisas.",
+      "kind": "metodo",
+      "domain": "Demografía",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [112150, 117420)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambia al modificar fecundidad, mortalidad y saldo migratorio en el escenario?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [112150, 117420)",
+          "characterRange": [
+            112150,
+            117420
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · estadística de nacimientos",
+          "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177007&idp=1254735573002&menu=ultiDatos"
+        },
+        {
+          "label": "INE · proyecciones demográficas 2024–2074",
+          "url": "https://www.ine.es/dyngs/Prensa/PROP20242074.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2736",
+      "title": "Cotizaciones y gasto atribuido a una población con distinto perímetro",
+      "statement": "Colau cita proporciones de cotizaciones y gasto para una población migrante. Afiliación, personas nacidas fuera, nacionalidad, contribución y gasto en servicios no comparten necesariamente universo ni metodología.",
+      "kind": "objecion",
+      "domain": "Finanzas públicas",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [120500, 123890)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estudio permite comparar entradas y salidas con la misma población y el mismo ejercicio?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [120500, 123890)",
+          "characterRange": [
+            120500,
+            123890
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Seguridad Social · estadísticas de afiliación de extranjeros",
+          "url": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST305/EST307"
+        }
+      ]
+    },
+    {
+      "id": "idea-2737",
+      "title": "Barómetro municipal y valoración atribuible a la gestión",
+      "statement": "El presentador cita calificaciones y Colau apunta a polarización y contexto. La comparación debe usar series con la misma pregunta, fecha, ponderación y universo, y distinguir resultados de causas alegadas.",
+      "kind": "metodo",
+      "domain": "Política municipal",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [123200, 127720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del cambio aparece también en la valoración de servicios específicos y en datos de su desempeño?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [123200, 127720)",
+          "characterRange": [
+            123200,
+            127720
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ayuntamiento de Barcelona · barómetro municipal, segunda ola de 2022",
+          "url": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/128115/1/Bar%C3%B2metre%20Barcelona%202a%20Onada%202022_%20Resum%20resultats.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2738",
+      "title": "Implantación de recogida selectiva y carga para hogares",
+      "statement": "Colau reconoce que aplicar recogida de residuos con nuevas rutinas al salir de la pandemia fue un mal momento en un barrio. La evaluación puede distinguir objetivo ambiental, coste de cumplimiento y condiciones de implantación.",
+      "kind": "concepto",
+      "domain": "Política municipal",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [127720, 131800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué resultados, quejas y correcciones se observaron antes y después en el mismo barrio?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [127720, 131800)",
+          "characterRange": [
+            127720,
+            131800
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2739",
+      "title": "Hurto, detenciones y composición de poblaciones expuestas",
+      "statement": "El presentador cita una proporción de detenidos por hurto y Colau recuerda datos de otro alcance. Hurto, robo, detención y condena no son equivalentes. Comparar tasas exige definir área, periodo, residentes, visitantes y otros factores relevantes.",
+      "kind": "objecion",
+      "domain": "Seguridad pública",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [134800, 140400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento respalda la cifra de detención y qué comparación sería válida con los datos anteriores?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [134800, 140400)",
+          "characterRange": [
+            134800,
+            140400
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ayuntamiento de Barcelona · balance de seguridad de 2024",
+          "url": "https://ajuntament.barcelona.cat/premsa/wp-content/uploads/2025/02/2025_02_14_JLS.pdf"
+        },
+        {
+          "label": "INE · estadística de condenados, 2024 y metodología",
+          "url": "https://www.ine.es/dyngs/Prensa/es/ECAECM2024.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2740",
+      "title": "Tope de alquiler según salarios e incentivos por tipo de propietario",
+      "statement": "Colau propone un índice ligado a salarios, ayudas a pequeños propietarios y desincentivos al precio excesivo. El efecto se puede evaluar por precio de contratos, oferta y carga de alquiler sobre el ingreso.",
+      "kind": "tesis",
+      "domain": "Vivienda",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [140250, 143850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fórmula y qué series permitirían evaluar precios y disponibilidad en el mismo mercado?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [140250, 143850)",
+          "characterRange": [
+            140250,
+            143850
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 12/2023 por el derecho a la vivienda",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203"
+        }
+      ]
+    },
+    {
+      "id": "idea-2741",
+      "title": "Adquisición, tanteo y retracto, y expropiación con justiprecio",
+      "statement": "El diálogo alterna formas de incorporar inmuebles al parque público y la entrevistada formula una propuesta de expropiación. Un derecho de adquisición preferente y una expropiación exigen bases y expedientes distintos.",
+      "kind": "metodo",
+      "domain": "Vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [143050, 146200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto se utilizó en cada inmueble y cómo se determinó su contraprestación?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [143050, 146200)",
+          "characterRange": [
+            143050,
+            146200
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Constitución Española, artículos 31, 33 y 47",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+        },
+        {
+          "label": "BOE · Decreto-ley de Cataluña 1/2015 sobre movilización de viviendas",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-6016"
+        }
+      ]
+    },
+    {
+      "id": "idea-2742",
+      "title": "Vivienda vacía y accesibilidad en mercados locales distintos",
+      "statement": "El presentador señala la distribución geográfica del parque vacío. Las estimaciones censales pueden cruzarse con accesibilidad, habitabilidad, empleo y servicios para medir qué parte constituye oferta real para cada tipo de demanda.",
+      "kind": "metodo",
+      "domain": "Vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [145800, 148710)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué viviendas son compatibles con la localización y las necesidades de los hogares que las demandan?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [145800, 148710)",
+          "characterRange": [
+            145800,
+            148710
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "INE · Censo de Población y Viviendas de 2021 y estimación de vivienda vacía",
+          "url": "https://www.ine.es/prensa/censo_2021_jun.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2743",
+      "title": "Allanamiento, usurpación y mediación municipal en casos diferentes",
+      "statement": "La entrevista discute el plazo de recuperación de un inmueble heredado y desocupado. El tipo aplicable depende de los hechos. La mediación puede facilitar una solución y las medidas cautelares o la ejecución judicial tienen procedimientos propios.",
+      "kind": "metodo",
+      "domain": "Derecho de vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [149020, 155860)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué vía corresponde al caso y qué plazo consta para cada fase en los expedientes observados?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [149020, 155860)",
+          "characterRange": [
+            149020,
+            155860
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Circular 1/2025 de la Fiscalía sobre usurpación y allanamiento",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-17153"
+        },
+        {
+          "label": "BOE · Ley de Enjuiciamiento Civil, artículos 250 y 440",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323"
+        }
+      ]
+    },
+    {
+      "id": "idea-2744",
+      "title": "Umbral propuesto y definición legal de gran tenedor",
+      "statement": "Colau usa un umbral diferente del recogido en la ley para definir a un pequeño propietario. La Ley 12/2023 contiene una definición general y una posible particularización para zonas tensionadas.",
+      "kind": "objecion",
+      "domain": "Vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [155920, 159360)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Cuál es el umbral vigente en cada zona y qué obligaciones cambiarían con la propuesta?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [155920, 159360)",
+          "characterRange": [
+            155920,
+            159360
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Ley 12/2023 por el derecho a la vivienda",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-12203"
+        }
+      ]
+    },
+    {
+      "id": "idea-2745",
+      "title": "Impago contractual, aval y realojamiento como mecanismos distintos",
+      "statement": "La candidata invoca garantías municipales a propietarios y actuaciones frente a la vulnerabilidad. Se pueden distinguir el impago contractual, las condiciones de garantía y el horizonte de una alternativa habitacional.",
+      "kind": "metodo",
+      "domain": "Vivienda",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [160040, 163850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué condiciones activan una garantía y qué expedientes miden la duración y el resultado del apoyo?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [160040, 163850)",
+          "characterRange": [
+            160040,
+            163850
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ayuntamiento de Barcelona · bolsa municipal y garantías del alquiler",
+          "url": "https://www.barcelona.cat/habitatge/es/ayudas-y-servicios/bolsa-de-vivienda-de-alquiler"
+        },
+        {
+          "label": "BOE · Ley de Enjuiciamiento Civil, artículos 250 y 440",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323"
+        }
+      ]
+    },
+    {
+      "id": "idea-2746",
+      "title": "Decisión política de revisar bases y requisitos de un convenio",
+      "statement": "Colau dice que desearía cerrar las bases de uso estadounidense y reconoce que no sería inmediato. El convenio de defensa y sus enmiendas permiten examinar alcance, vigencia y procedimientos.",
+      "kind": "concepto",
+      "domain": "Diplomacia",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [165050, 167350)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto jurídico correspondería a cada opción y qué obligaciones seguirían vigentes?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [165050, 167350)",
+          "characterRange": [
+            165050,
+            167350
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "BOE · Convenio de Cooperación para la Defensa entre España y Estados Unidos",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-1989-10178"
+        },
+        {
+          "label": "BOE · protocolo de enmienda del convenio de defensa de 2015",
+          "url": "https://www.boe.es/eli/es/ai/2015/06/17/%281%29/dof/spa/pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2747",
+      "title": "Comunicado multilateral, coste consular y cambio de política atribuido",
+      "statement": "Colau considera que la flotilla contribuyó a la presión política y el presentador cuestiona el efecto y el coste. Los comunicados, la asistencia consular y las decisiones posteriores son observables distintos. Las cuestiones judiciales siguen sus propios procedimientos.",
+      "kind": "metodo",
+      "domain": "Movilización social",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [167800, 175980)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida fechada se vincula explícitamente con la movilización y cómo se comprueba su ejecución?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [167800, 175980)",
+          "characterRange": [
+            167800,
+            175980
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Ministerio de Asuntos Exteriores · comunicado sobre la Global Sumud Flotilla",
+          "url": "https://www.exteriores.gob.es/es/Comunicacion/Comunicados/Paginas/2025_COMUNICADOS/Comunicado-sobre-la-Global-Sumud-Flotilla.aspx"
+        },
+        {
+          "label": "Corte Internacional de Justicia · actuaciones del caso 192 y medidas provisionales",
+          "url": "https://www.icj-cij.org/case/192"
+        }
+      ]
+    },
+    {
+      "id": "idea-2748",
+      "title": "Calificación política, posición oficial y atribución de violencia",
+      "statement": "Al valorar rivales se discute la diferencia entre comentarios particulares y posiciones del partido. Atribuir responsabilidad por una agresión requiere prueba adicional de conducta, vínculo y contexto.",
+      "kind": "metodo",
+      "domain": "Comunicación política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [176630, 183400)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento acredita la posición exacta y qué hecho permite estudiar su relación con un incidente?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [176630, 183400)",
+          "characterRange": [
+            176630,
+            183400
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-2749",
+      "title": "Crítica al moralismo y evaluación pública de propuestas",
+      "statement": "En su alegato Colau defiende discutir iniciativas con respeto y admite errores del espacio al que pertenece. El contraste electoral se puede sostener en propuestas verificables y resultados por materia.",
+      "kind": "concepto",
+      "domain": "Deliberación pública",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F82",
+        "title": "The Wild Project #391 · Jordi Wild entrevista a Ada Colau",
+        "author": "Ada Colau y Jordi Wild",
+        "location": "Subtítulos conservados en Drive, caracteres UTF-16 [189900, 195200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué compromisos quedarían sujetos al mismo criterio de revisión en las tres entrevistas?",
+      "evidence": [
+        {
+          "sourceId": "F82",
+          "anchor": "Subtítulos conservados en Drive, caracteres UTF-16 [189900, 195200)",
+          "characterRange": [
+            189900,
+            195200
+          ],
+          "speaker": "Ada Colau y Jordi Wild",
           "role": "atribucion_textual",
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
@@ -151262,6 +152644,294 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La valoración de un proyecto político puede concretarse mediante objetivos y resultados observables.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-3536",
+      "from": "idea-2718",
+      "to": "idea-2666",
+      "kind": "precisa",
+      "note": "Una serie comparable puede medir públicos además de cuestiones y correcciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3537",
+      "from": "idea-2719",
+      "to": "idea-2667",
+      "kind": "matiza",
+      "note": "El entorno de publicación puede influir en el lenguaje de actores distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3538",
+      "from": "idea-2720",
+      "to": "idea-2716",
+      "kind": "permite_contrastar",
+      "note": "Un cambio de intención y una modificación de una promesa de gobierno se pueden evaluar con la misma cronología.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3539",
+      "from": "idea-2721",
+      "to": "idea-2715",
+      "kind": "precisa",
+      "note": "Un decreto propuesto, su votación y su continuidad jurídica corresponden a hitos diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3540",
+      "from": "idea-2722",
+      "to": "idea-2669",
+      "kind": "relaciona",
+      "note": "La negociación entre formaciones se puede seguir por actos y compromisos fechados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3541",
+      "from": "idea-2723",
+      "to": "idea-2686",
+      "kind": "precisa",
+      "note": "Un fallo sobre una persona, una imputación al partido y un juicio político son resultados distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3542",
+      "from": "idea-2724",
+      "to": "idea-2540",
+      "kind": "precisa",
+      "note": "El significado de una resolución depende de la fase procesal y del motivo registrado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3543",
+      "from": "idea-2725",
+      "to": "idea-2538",
+      "kind": "relaciona",
+      "note": "Los vínculos de una persona con una entidad requieren fecha y contexto para atribuir un efecto.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3544",
+      "from": "idea-2726",
+      "to": "idea-2696",
+      "kind": "precisa",
+      "note": "La investigación de causas requiere identificar la responsabilidad de cada función y contrato.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3545",
+      "from": "idea-2727",
+      "to": "idea-2694",
+      "kind": "permite_contrastar",
+      "note": "Plantea una causa posible para cambios de incidencias que requiere ajuste por el volumen de servicio.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3546",
+      "from": "idea-2728",
+      "to": "idea-2697",
+      "kind": "relaciona",
+      "note": "Una respuesta política contiene obligaciones hacia las víctimas además de explicaciones públicas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3547",
+      "from": "idea-2729",
+      "to": "idea-2698",
+      "kind": "matiza",
+      "note": "La atribución de una respuesta fronteriza necesita situar tanto las alertas como las funciones institucionales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3548",
+      "from": "idea-2730",
+      "to": "idea-2702",
+      "kind": "precisa",
+      "note": "El régimen de protección aplicable condiciona la comparación de respuestas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3549",
+      "from": "idea-2731",
+      "to": "idea-2714",
+      "kind": "relaciona",
+      "note": "Las posiciones sobre el Sáhara y los instrumentos de cooperación bilateral no equivalen a una única decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3550",
+      "from": "idea-2732",
+      "to": "idea-2731",
+      "kind": "precisa",
+      "note": "Una candidatura conjunta y la asignación de un partido son decisiones de ámbitos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3551",
+      "from": "idea-2733",
+      "to": "idea-2594",
+      "kind": "relaciona",
+      "note": "El acceso a servicios y los lazos de barrio pueden variar independientemente de los orígenes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3552",
+      "from": "idea-2734",
+      "to": "idea-2703",
+      "kind": "relaciona",
+      "note": "La capacidad y la demanda local pueden variar entre barrios de una misma ciudad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3553",
+      "from": "idea-2735",
+      "to": "idea-2705",
+      "kind": "precisa",
+      "note": "Distingue una observación anual de un escenario demográfico de largo plazo.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3554",
+      "from": "idea-2736",
+      "to": "idea-2551",
+      "kind": "precisa",
+      "note": "La afiliación es comprobable y constituye un dato distinto de un saldo fiscal total.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3555",
+      "from": "idea-2737",
+      "to": "idea-2690",
+      "kind": "precisa",
+      "note": "Las valoraciones y resultados materiales son dimensiones diferentes de una comparación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3556",
+      "from": "idea-2738",
+      "to": "idea-2734",
+      "kind": "ejemplifica",
+      "note": "Una intervención local puede evaluarse con sus propios resultados y condiciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3557",
+      "from": "idea-2739",
+      "to": "idea-2529",
+      "kind": "precisa",
+      "note": "El universo de una categoría penal limita qué inferencia puede hacerse sobre toda la población.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3558",
+      "from": "idea-2740",
+      "to": "idea-2712",
+      "kind": "precisa",
+      "note": "Concreta un diseño propuesto diferente del efecto atribuido a las medidas ya aplicadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3559",
+      "from": "idea-2741",
+      "to": "idea-2711",
+      "kind": "precisa",
+      "note": "Para contar incorporaciones al parque se debe verificar el mecanismo y la fase de adquisición.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3560",
+      "from": "idea-2742",
+      "to": "idea-2710",
+      "kind": "precisa",
+      "note": "En vivienda importan la localización y el tipo de uso además del número agregado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3561",
+      "from": "idea-2743",
+      "to": "idea-2741",
+      "kind": "relaciona",
+      "note": "La situación posesoria y la titularidad requieren comprobaciones jurídicas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3562",
+      "from": "idea-2744",
+      "to": "idea-2740",
+      "kind": "precisa",
+      "note": "Los incentivos dependen de la clasificación jurídica de los sujetos a quienes se aplican.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3563",
+      "from": "idea-2745",
+      "to": "idea-2743",
+      "kind": "precisa",
+      "note": "Un impago de una relación contractual requiere un procedimiento diferente de una ocupación sin título.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3564",
+      "from": "idea-2746",
+      "to": "idea-2614",
+      "kind": "relaciona",
+      "note": "La presencia de instalaciones y la autoridad sobre su uso requieren lectura de los acuerdos aplicables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3565",
+      "from": "idea-2747",
+      "to": "idea-2477",
+      "kind": "matiza",
+      "note": "El posicionamiento político y las actuaciones de un tribunal internacional requieren textos diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3566",
+      "from": "idea-2748",
+      "to": "idea-2692",
+      "kind": "precisa",
+      "note": "La atribución debe seguir la declaración, el papel de cada actor y la evidencia del efecto alegado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-3567",
+      "from": "idea-2749",
+      "to": "idea-2666",
+      "kind": "relaciona",
+      "note": "La verificabilidad posterior ayuda a comparar entrevistas aunque tengan duraciones y énfasis diferentes.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -154505,7 +156175,7 @@ window.IDEALAB_IDEAS_GRAPH = {
         }
       ],
       "editorialTextComplete": true,
-      "reviewNote": "Lectura completa de los 504.912 caracteres UTF-16 del OCR institucional de Diálogos VI, Gredos (1992, primera reimpresión de 1997), con 296 páginas y las pp. 280–281 presentes. Las fichas distinguen diálogos e introducciones. Los rangos empiezan en el archivo OCR, que conserva saltos de página. El cotejo visual con el PDF completo queda pendiente. El Critias termina en la interrupción del relato transmitido."
+      "reviewNote": "Lectura completa de los 504.912 caracteres UTF-16 del OCR institucional de Diálogos VI, Gredos (1992, primera reimpresión de 1997), con 296 páginas y las pp. 280–281 presentes. Las fichas distinguen diálogos e introducciones. Los rangos empiezan en el archivo OCR, que conserva saltos de página. El registro archivado documenta el cotejo con el facsímil institucional de 296 páginas. Se verificaron las huellas SHA-256 del PDF y del OCR. El Critias termina en la interrupción del relato transmitido."
     },
     "F49": {
       "version": 1,
@@ -156818,6 +158488,84 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura completa de los 154.071 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas contrastan afirmaciones de campaña con los documentos disponibles y registran diferencias con otras entrevistas. Sigue pendiente el cotejo audiovisual."
+    },
+    "F82": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "b57455adc3c509f7786de2295ea85aa8a1756d8732cd78233ce2ecee23581527",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 195307,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 24900,
+          "sha256": "b4f719e6c7de1fbdf2d3c7528c4059483ee5d16185aba45375a2c5c45480910c",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Formato común, acceso a audiencias jóvenes, redes, retorno a la política, movilización de vivienda y candidatura."
+        },
+        {
+          "start": 24900,
+          "end": 50000,
+          "sha256": "b0a0fbbd881787ae0396d291c96a8a8e8d4fe43f1c2f3e0cae30e54cd4b80d0e",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Negociaciones de coalición, selección de candidatura, responsabilidad política, expedientes y conflictos de intereses."
+        },
+        {
+          "start": 50000,
+          "end": 74800,
+          "sha256": "885a2b8d9acab17703f010dfe0838b306c10ee33e8c5cd0c6aa625b9663a2290",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ferrocarril, inversión, responsabilidad en accidentes, víctimas, Ceuta y gestión fronteriza."
+        },
+        {
+          "start": 74800,
+          "end": 99400,
+          "sha256": "75f33476c7bccdd2eb50e8e5e1bf281c043ad8fa8b243364a80c71592c657606",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Respuesta humanitaria, relaciones con Marruecos, Mundial de 2030, responsabilidades y convivencia."
+        },
+        {
+          "start": 99400,
+          "end": 124200,
+          "sha256": "74ed82a3b488378345d9fb042b74437789198ac3dd1814812c9c628982899031",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Conflictos locales, percepciones, igualdad, evolución demográfica, bienestar y cotizaciones."
+        },
+        {
+          "start": 124200,
+          "end": 149100,
+          "sha256": "151d4469bfb1445164f381d24ed1304e53af619e044acb144783c704f9493b64",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Gestión municipal, encuestas, seguridad, limpieza, vivienda, regulación de alquileres y viviendas vacías."
+        },
+        {
+          "start": 149100,
+          "end": 173800,
+          "sha256": "100500ebc3ff8cf01619db5307e84551f3cea8c856d6f3e6909543ff4bffa884",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Ocupación, mediación, impagos, grandes propietarios, acuerdos de defensa y flotilla."
+        },
+        {
+          "start": 173800,
+          "end": 195307,
+          "sha256": "70e57d87acda4852dd720837b65b6b7bc54a7620507b9ed6c036f7dc46c6a4ba",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del texto nativo del Google Doc institucional, en el orden de sus fragmentos de texto. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo.",
+          "findings": "Efectos políticos atribuidos a la movilización, valoración de rivales, discurso, autocrítica y alegato final."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 195.307 caracteres UTF-16 de la transcripción del Google Doc institucional. Las fichas registran propuestas y objeciones, cotejan normativa y estadísticas, y relacionan las tres entrevistas electorales sin confundir sus afirmaciones. Sigue pendiente el cotejo audiovisual."
     }
   }
 };
