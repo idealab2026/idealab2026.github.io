@@ -127756,6 +127756,470 @@ window.IDEALAB_IDEAS_GRAPH = {
         "location": "VI. La reacción",
         "exactQuote": false
       }
+    },
+    {
+      "id": "idea-2945",
+      "title": "El Banco Mundial estimó un 10 % de pobreza extrema mundial en 2015",
+      "statement": "La edición de 2018 estimó esa proporción con el umbral histórico de 1,90 dólares diarios en paridad de poder adquisitivo de 2011. El dato requiere conservar el umbral y la edición para compararlo con series revisadas.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la diferencia entre estimaciones corresponde al cambio de precios, línea de pobreza o cobertura de encuestas?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            2555,
+            2604
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La edición de 2018 estimó esa proporción con el umbral histórico de 1,90 dólares diarios en paridad de poder adquisitivo de 2011. El dato requiere conservar el umbral y la edición para compararlo con series revisadas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco Mundial · Poverty and Shared Prosperity 2018",
+          "url": "https://www.worldbank.org/en/publication/poverty-and-shared-prosperity-2018"
+        }
+      ]
+    },
+    {
+      "id": "idea-2946",
+      "title": "La edición 2018 de la ECV mide la renta del año anterior",
+      "statement": "La serie del INE asigna 33,2 puntos de Gini a la encuesta de 2018, cuya renta de referencia es la de 2017. Etiquetar ambas fechas hace comparable el indicador con otras publicaciones que usan el año de la encuesta.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué año identifica la etiqueta de cada registro y qué concepto de renta utiliza?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            3097,
+            3141
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La serie del INE asigna 33,2 puntos de Gini a la encuesta de 2018, cuya renta de referencia es la de 2017. Etiquetar ambas fechas hace comparable el indicador con otras publicaciones que usan el año de la encuesta.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "INE · Serie del coeficiente de Gini de la renta disponible",
+          "url": "https://www.ine.es/consul/serie.do?d=true&s=ECV4838"
+        },
+        {
+          "label": "INE · Encuesta de Condiciones de Vida 2018",
+          "url": "https://www.ine.es/prensa/ecv_2018.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2947",
+      "title": "El riesgo de pobreza usa la mediana y AROPE incluye otras dimensiones",
+      "statement": "El libro presenta un umbral relativo a la renta media para el riesgo de pobreza o exclusión. En la ECV, el umbral de ingresos se calcula con el 60 % de la mediana equivalente. AROPE incorpora además indicadores de privación y baja intensidad de empleo.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "objecion",
+      "status": "refutada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambian las tasas si se mantiene fijo el umbral real o si cambia la mediana de la población?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            5136,
+            5180
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro presenta un umbral relativo a la renta media para el riesgo de pobreza o exclusión. En la ECV, el umbral de ingresos se calcula con el 60 % de la mediana equivalente. AROPE incorpora además indicadores de privación y baja intensidad de empleo.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "INE · Encuesta de Condiciones de Vida 2018",
+          "url": "https://www.ine.es/prensa/ecv_2018.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-2948",
+      "title": "Lacalle vincula la libertad de elección con la responsabilidad",
+      "statement": "El argumento del capítulo pone en relación la posibilidad de elegir, la responsabilidad por las decisiones y las condiciones para el desarrollo de capacidades. Se apoya en referencias filosóficas y literarias para formular una premisa normativa.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿En qué situaciones entran en conflicto la libertad de decisión individual y la protección de otras personas?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            10839,
+            10891
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El argumento del capítulo pone en relación la posibilidad de elegir, la responsabilidad por las decisiones y las condiciones para el desarrollo de capacidades. Se apoya en referencias filosóficas y literarias para formular una premisa normativa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Project Gutenberg · Sobre la libertad, de John Stuart Mill",
+          "url": "https://www.gutenberg.org/ebooks/34901"
+        }
+      ]
+    },
+    {
+      "id": "idea-2949",
+      "title": "La investigación oficial estadounidense reconstruyó varios mecanismos de la crisis financiera",
+      "statement": "Lacalle da un peso decisivo a la política monetaria y la promoción previa del crédito. El informe de la comisión recoge fallos regulatorios, de gobernanza y de gestión del riesgo, además de votos discrepantes. La atribución causal exige contrastar su importancia relativa.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "objecion",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué evidencia distingue el efecto de las condiciones de financiación, la originación de hipotecas, la titulización y el apalancamiento?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            17432,
+            17493
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle da un peso decisivo a la política monetaria y la promoción previa del crédito. El informe de la comisión recoge fallos regulatorios, de gobernanza y de gestión del riesgo, además de votos discrepantes. La atribución causal exige contrastar su importancia relativa.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Publicaciones de Estados Unidos · Informe de la Comisión de Investigación de la Crisis Financiera",
+          "url": "https://www.govinfo.gov/app/details/GPO-FCIC"
+        }
+      ]
+    },
+    {
+      "id": "idea-2950",
+      "title": "Una expansión de la producción permite ganancias agregadas con efectos distributivos diversos",
+      "statement": "El libro usa el ejemplo de la electrónica de consumo para cuestionar una visión de suma cero. La suma de ganancias de consumidores y productores y su distribución entre trabajadores, empresas y países requieren medidas específicas.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "concepto",
+      "status": "marco_analitico",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo se pueden comparar salarios, precios, empleo y beneficios en los distintos lugares de la cadena de producción?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            23923,
+            23980
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El libro usa el ejemplo de la electrónica de consumo para cuestionar una visión de suma cero. La suma de ganancias de consumidores y productores y su distribución entre trabajadores, empresas y países requieren medidas específicas.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2951",
+      "title": "La analogía del presupuesto familiar requiere explicitar qué restricciones comparten los gobiernos",
+      "statement": "El capítulo aplica a los gobiernos una regla de prudencia basada en la experiencia de los hogares. Su examen exige distinguir el presupuesto anual, la capacidad tributaria, la moneda de la deuda y los efectos sobre el conjunto de la economía.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué parte de la analogía se mantiene para un gobierno subnacional, un miembro de una unión monetaria y un emisor de moneda propia?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            28380,
+            28426
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo aplica a los gobiernos una regla de prudencia basada en la experiencia de los hogares. Su examen exige distinguir el presupuesto anual, la capacidad tributaria, la moneda de la deuda y los efectos sobre el conjunto de la economía.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      }
+    },
+    {
+      "id": "idea-2952",
+      "title": "La cuña fiscal sobre el trabajo se mide respecto al coste laboral",
+      "statement": "La medida de la OCDE relaciona los impuestos y cotizaciones sobre el empleo con el coste laboral del empleador para perfiles definidos. Compararla entre países exige conservar el nivel salarial y el tipo de hogar.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "metodo",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Cómo cambia la cuña con el salario, la composición del hogar y las prestaciones monetarias incluidas en cada caso?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            38196,
+            38251
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "La medida de la OCDE relaciona los impuestos y cotizaciones sobre el empleo con el coste laboral del empleador para perfiles definidos. Compararla entre países exige conservar el nivel salarial y el tipo de hogar.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Definición y serie de la cuña fiscal",
+          "url": "https://www.oecd.org/en/data/indicators/tax-wedge.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2953",
+      "title": "La paradoja de la redistribución considera cobertura y tamaño del presupuesto",
+      "statement": "Korpi y Palme plantean que la redistribución efectiva depende también de cómo afecta el diseño del programa a sus apoyos y a los recursos disponibles. Lacalle cita este trabajo desde su crítica a ciertas políticas asistenciales.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "concepto",
+      "status": "contrastada",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué programas comparables permiten comprobar los efectos de la focalización, la cobertura y el presupuesto sobre la renta disponible?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            50190,
+            50246
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Korpi y Palme plantean que la redistribución efectiva depende también de cómo afecta el diseño del programa a sus apoyos y a los recursos disponibles. Lacalle cita este trabajo desde su crítica a ciertas políticas asistenciales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Luxembourg Income Study · Korpi y Palme, The Paradox of Redistribution and Strategies of Equality",
+          "url": "https://ideas.repec.org/p/lis/liswps/174.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-2954",
+      "title": "La concentración de renta y la de patrimonio utilizan unidades y fuentes distintas",
+      "statement": "Lacalle compara estudios sobre las participaciones de los grupos de mayores recursos. Bricker y colaboradores documentan diferencias por unidad de observación, concepto de ingresos y modo de combinar encuestas y registros tributarios.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué proporción de las diferencias entre estudios se mantiene al armonizar población, activos, ingresos y años?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            63240,
+            63293
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle compara estudios sobre las participaciones de los grupos de mayores recursos. Bricker y colaboradores documentan diferencias por unidad de observación, concepto de ingresos y modo de combinar encuestas y registros tributarios.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Reserva Federal · Measuring Income and Wealth at the Top Using Administrative and Survey Data",
+          "url": "https://www.federalreserve.gov/econres/feds/measuring-income-and-wealth-at-the-top-using-administrative-and-survey-data.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-2955",
+      "title": "La desigualdad relativa debe interpretarse junto al nivel de ingresos",
+      "statement": "El capítulo compara economías con diferentes niveles de renta y desigualdad. Un coeficiente de Gini resume la dispersión de la distribución. Comparar niveles de vida requiere otras medidas, como la renta disponible, el consumo o la pobreza bajo umbrales comunes.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "metodo",
+      "status": "criterio",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué ocurre con la comparación si se añaden los niveles de renta de los distintos tramos y una paridad de poder adquisitivo consistente?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            58591,
+            58658
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "El capítulo compara economías con diferentes niveles de renta y desigualdad. Un coeficiente de Gini resume la dispersión de la distribución. Comparar niveles de vida requiere otras medidas, como la renta disponible, el consumo o la pobreza bajo umbrales comunes.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "Banco Mundial · Poverty and Shared Prosperity 2018",
+          "url": "https://www.worldbank.org/en/publication/poverty-and-shared-prosperity-2018"
+        },
+        {
+          "label": "INE · Serie del coeficiente de Gini de la renta disponible",
+          "url": "https://www.ine.es/consul/serie.do?d=true&s=ECV4838"
+        }
+      ]
+    },
+    {
+      "id": "idea-2956",
+      "title": "¿Cómo influyen las reglas de retirada de prestaciones en la renta al empezar a trabajar?",
+      "statement": "Lacalle plantea que ciertos umbrales de elegibilidad pueden reducir la ganancia neta de aceptar un empleo o aumentar las horas trabajadas. La evaluación depende de la modalidad de la prestación, su retirada y las opciones de empleo reales.",
+      "domain": "Libertad, pobreza y distribución",
+      "kind": "mecanismo",
+      "status": "pregunta",
+      "origin": "fuente_primaria",
+      "inquiry": "¿Qué perfiles y reglas producen una caída de la renta disponible cuando aumenta el ingreso bruto?",
+      "evidence": [
+        {
+          "sourceId": "libro-libertad-igualdad",
+          "anchor": "1. Cómo hemos llegado hasta aquí",
+          "characterRange": [
+            51817,
+            51879
+          ],
+          "archiveSha256": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+          "readAt": "2026-12-13",
+          "role": "atribucion_textual",
+          "description": "Lacalle plantea que ciertos umbrales de elegibilidad pueden reducir la ganancia neta de aceptar un empleo o aumentar las horas trabajadas. La evaluación depende de la modalidad de la prestación, su retirada y las opciones de empleo reales.",
+          "verifiedFromCanonical": true,
+          "speaker": "Daniel Lacalle"
+        }
+      ],
+      "source": {
+        "sourceId": "libro-libertad-igualdad",
+        "title": "Libertad o igualdad",
+        "author": "Daniel Lacalle",
+        "location": "1. Cómo hemos llegado hasta aquí",
+        "exactQuote": false
+      },
+      "documentaryReferences": [
+        {
+          "label": "OCDE · Definición y serie de la cuña fiscal",
+          "url": "https://www.oecd.org/en/data/indicators/tax-wedge.html"
+        }
+      ]
     }
   ],
   "edges": [
@@ -161069,6 +161533,46 @@ window.IDEALAB_IDEAS_GRAPH = {
       "evidence": [],
       "from": "idea-2943",
       "to": "idea-2944"
+    },
+    {
+      "id": "r-3665",
+      "kind": "precisa",
+      "note": "La fecha de referencia y el concepto de renta se conservan al interpretar medidas de dispersión y de nivel de vida.",
+      "evidence": [],
+      "from": "idea-2946",
+      "to": "idea-2955"
+    },
+    {
+      "id": "r-3666",
+      "kind": "matiza",
+      "note": "Los indicadores responden a definiciones, poblaciones y umbrales diferentes que se deben conservar en la comparación.",
+      "evidence": [],
+      "from": "idea-2947",
+      "to": "idea-2945"
+    },
+    {
+      "id": "r-3667",
+      "kind": "precisa",
+      "note": "Los inventarios de activos y los flujos de renta permiten examinar dimensiones distributivas diferentes.",
+      "evidence": [],
+      "from": "idea-2954",
+      "to": "idea-2955"
+    },
+    {
+      "id": "r-3668",
+      "kind": "relaciona",
+      "note": "La retirada de prestaciones y el diseño de la cobertura influyen en dimensiones distintas del resultado de un programa.",
+      "evidence": [],
+      "from": "idea-2956",
+      "to": "idea-2953"
+    },
+    {
+      "id": "r-3669",
+      "kind": "relaciona",
+      "note": "El libro conecta dos premisas normativas para evaluar la libertad de decisión y los resultados de reglas colectivas.",
+      "evidence": [],
+      "from": "idea-2948",
+      "to": "idea-2753"
     }
   ],
   "sourceProgress": {
@@ -167094,8 +167598,17 @@ window.IDEALAB_IDEAS_GRAPH = {
           "readAt": "2026-12-13",
           "method": "Lectura directa del TXT descargado de Drive institucional y comprobado byte a byte; sin minutaje.",
           "findings": "Extracción conceptual y formulación de una pregunta de contraste: Igualdad de trato e igualación de resultados."
+        },
+        {
+          "start": 2050,
+          "end": 85177,
+          "sha256": "919064d1da996d38e34d12bf23e7695afbafcbe8a1a67e1f868e8a49615d5895",
+          "readAt": "2026-12-13",
+          "method": "Lectura directa del archivo de IDEA LAB recuperado de Drive y cotejado por huella.",
+          "findings": "Pobreza extrema y relativa, referencia de las encuestas, causas de la crisis financiera, cuña fiscal, incidencia de prestaciones y comparabilidad de la desigualdad."
         }
-      ]
+      ],
+      "appendices": {}
     },
     "libro-utopia": {
       "version": 1,

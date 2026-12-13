@@ -21431,6 +21431,115 @@
         "bookSourceId": "libro-esto-no-existe",
         "methodologicalLimits": "El hito corresponde a la publicación de la ley. Los efectos de una inscripción se examinan en relación con la situación jurídica concreta."
       }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-publicacion-sobre-la-libertad",
+      "y": 1859,
+      "t": "Publicación de Sobre la libertad de John Stuart Mill",
+      "c": "Acontecimientos",
+      "d": "John Stuart Mill publicó On Liberty en 1859. Lacalle cita el ensayo al defender la libertad individual como condición para el desarrollo de capacidades e iniciativas.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1859",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Project Gutenberg · Sobre la libertad, de John Stuart Mill",
+          "url": "https://www.gutenberg.org/ebooks/34901"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-john-stuart-mill",
+          "libro-libertad-igualdad-sobre-la-libertad"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El año corresponde a la publicación de la obra. La lectura económica de sus argumentos se atribuye al autor de F86."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-publicacion-camino-de-servidumbre",
+      "y": 1944,
+      "t": "Publicación de Camino de servidumbre de Friedrich Hayek",
+      "c": "Acontecimientos",
+      "d": "La primera edición de The Road to Serfdom apareció en 1944. La obra discute la relación entre dirección estatal de la producción y libertad política, uno de los debates citados por Lacalle.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "1944",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "University of Chicago Press · The Road to Serfdom",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo4138549.html"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-friedrich-hayek",
+          "libro-libertad-igualdad-camino-servidumbre"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El hito fecha la edición original. Las hipótesis económicas de Lacalle sobre casos posteriores requieren evidencia propia."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-informe-comision-crisis-financiera-eeuu",
+      "y": 2011,
+      "t": "Informe final de la comisión estadounidense sobre la crisis financiera",
+      "c": "Acontecimientos",
+      "d": "La Comisión de Investigación de la Crisis Financiera publicó en 2011 su informe sobre las causas de la crisis en Estados Unidos. Incluyó las conclusiones de la mayoría y opiniones discrepantes.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2011",
+        "datePrecision": "año",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Oficina de Publicaciones de Estados Unidos · Informe de la Comisión de Investigación de la Crisis Financiera",
+          "url": "https://www.govinfo.gov/app/details/GPO-FCIC"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "El año identifica el informe. Las explicaciones de la comisión y los votos discrepantes se pueden consultar en el documento."
+      }
+    },
+    {
+      "id": "study-libro-libertad-igualdad-informe-pobreza-compartida-2018",
+      "y": 2018.7917808219179,
+      "t": "El Banco Mundial presenta Poverty and Shared Prosperity 2018",
+      "c": "Acontecimientos",
+      "d": "El Banco Mundial lanzó su informe de 2018 sobre pobreza y prosperidad compartida. Presentó sus estimaciones internacionales de pobreza extrema y amplió el análisis a otros indicadores de privación y nivel de vida.",
+      "s": "Biblioteca de Montecristo · Libertad o igualdad · contraste documental",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2018-10-17",
+        "datePrecision": "dia",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=libertad-igualdad",
+        "confirmedBy": {
+          "label": "Banco Mundial · Seminario sobre la edición de 2018 de Poverty and Shared Prosperity",
+          "url": "https://thedocs.worldbank.org/en/doc/504181549440291773-0090022019/original/020619morningseminar25PovertyandSharedProsperity2018.pdf#page=2"
+        },
+        "relatedTelarana": [
+          "libro-libertad-igualdad",
+          "libro-libertad-igualdad-banco-mundial"
+        ],
+        "bookSourceId": "libro-libertad-igualdad",
+        "methodologicalLimits": "La fecha corresponde al lanzamiento. Las cifras se interpretan con las metodologías y umbrales de esa edición."
+      }
     }
   ]
 }
