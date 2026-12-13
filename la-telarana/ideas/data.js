@@ -44360,6 +44360,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "El anuncio comercial del episodio sirve como ejemplo de promesas de desempeño y acceso que requieren revisar sus condiciones."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:26:40–00:29:09",
+          "segmentRange": [
+            822,
+            890
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El anuncio financiero incluido en el episodio ofrece un caso para examinar las condiciones de una promesa comercial."
         }
       ]
     },
@@ -45514,6 +45527,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Ramírez propone examinar la permanencia de determinados cargos a través de cambios de administración."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:29:03–00:30:40",
+          "segmentRange": [
+            889,
+            941
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El diálogo vuelve sobre la permanencia de determinados cargos a través de distintos gobiernos."
         }
       ]
     },
@@ -46046,6 +46072,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se destaca la posibilidad de acuerdos comerciales a partir de dependencias entre economías rivales."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "02:05:40–02:07:46",
+          "segmentRange": [
+            3980,
+            4048
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado vuelve a anticipar cooperación selectiva a pesar de la rivalidad entre Estados Unidos y China."
         }
       ]
     },
@@ -46885,6 +46924,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Se plantea si los intereses comerciales pueden coexistir con la adopción de una decisión pública."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:38:57–00:40:02",
+          "segmentRange": [
+            1216,
+            1253
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El entrevistado plantea el conflicto potencial cuando una entidad privada asesora sobre inversiones en empresas en que puede tener intereses."
         }
       ]
     },
@@ -47064,6 +47116,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista vuelve a equiparar funciones de monedas estables y monedas digitales públicas. La ficha conserva el contraste entre tipos de emisor."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "01:12:47–01:14:40",
+          "segmentRange": [
+            2281,
+            2342
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se vuelve a comparar una moneda estable privada con dinero emitido por un banco central."
         }
       ],
       "documentaryReferences": [
@@ -49137,6 +49202,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:21:43–00:23:36",
+          "segmentRange": [
+            668,
+            724
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio retoma la tesis sobre aportaciones de sectores regulados a las normas europeas."
         }
       ]
     },
@@ -50196,6 +50274,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "02:06:00–02:06:39",
+          "segmentRange": [
+            3990,
+            4012
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vuelve a plantear una sustitución de capacidad en semiconductores y su efecto más amplio."
         }
       ],
       "documentaryReferences": [
@@ -50279,6 +50370,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "La entrevista vuelve a plantear autocensura ante las reglas percibidas de una plataforma."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:03:27–00:05:11",
+          "segmentRange": [
+            108,
+            157
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El presentador describe cómo la expectativa de menor alcance influye en la elección de nombres y temas."
         }
       ]
     },
@@ -51398,6 +51502,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:43:16–00:45:32",
+          "segmentRange": [
+            1351,
+            1423
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se repite la hipótesis de que objetivos cambiarios motivan parte de la política arancelaria."
         }
       ]
     },
@@ -51468,6 +51585,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:41:32–00:42:47",
+          "segmentRange": [
+            1297,
+            1337
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio vuelve sobre la elaboración de las tasas anunciadas y los informes utilizados."
         }
       ],
       "documentaryReferences": [
@@ -51570,6 +51700,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "00:35:11–00:36:06",
+          "segmentRange": [
+            1095,
+            1124
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez contrapone abrir una fuente y pedir a una herramienta de IA que evalúe su veracidad."
         }
       ],
       "documentaryReferences": [
@@ -51883,6 +52026,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "02:19:15–02:21:11",
+          "segmentRange": [
+            4420,
+            4483
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La recomendación final es atender a evidencias que cuestionen las propias conclusiones."
         }
       ]
     },
@@ -52142,6 +52298,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "01:01:06–01:02:34",
+          "segmentRange": [
+            1914,
+            1958
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve sobre volumen, rapidez y competencia entre informaciones durante una controversia."
         }
       ]
     },
@@ -52244,6 +52413,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F28",
+          "anchor": "01:05:25–01:06:58",
+          "segmentRange": [
+            2057,
+            2103
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Se plantean los contratos de software de administraciones y la hipótesis de influencia del contratista."
         }
       ]
     },
@@ -53288,6 +53470,876 @@ window.IDEALAB_IDEAS_GRAPH = {
           "segmentRange": [
             3986,
             4045
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1103",
+      "title": "Aprobación presidencial y apoyo de votantes anteriores",
+      "statement": "La entrevista combina declaraciones de antiguos partidarios y series de aprobación para caracterizar un cambio electoral. Comprobarlo exige medir la misma población con preguntas comparables e identificar quién votó al candidato anteriormente.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:05:06–00:06:38",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué encuesta permite distinguir la aprobación general de un cambio de opinión en sus propios votantes?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:05:06–00:06:38",
+          "segmentRange": [
+            155,
+            203
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1104",
+      "title": "Confianza de hogares y valoración de mercados de acciones",
+      "statement": "Los interlocutores comparan el sentimiento del consumidor en Michigan con los precios bursátiles. Cada serie mide fenómenos distintos, con horizontes, variables y poblaciones propios.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:07:01–00:08:28",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comportamiento del consumo efectivo acompaña a la divergencia entre ambos indicadores?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:07:01–00:08:28",
+          "segmentRange": [
+            216,
+            262
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Universidad de Michigan · metodología de la encuesta de consumidores",
+          "url": "https://data.sca.isr.umich.edu/survey-description.php"
+        }
+      ]
+    },
+    {
+      "id": "idea-1105",
+      "title": "Fideicomiso familiar, fideicomiso ciego y exposición patrimonial",
+      "statement": "La entrevista discute el uso de fideicomisos durante un mandato. Evaluar las salvaguardas requiere distinguir patrimonio, facultades del administrador, comunicaciones y conocimiento de los activos poseídos.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:08:28–00:10:08",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documentación permite identificar quién decide y qué información conserva el titular del interés?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:08:28–00:10:08",
+          "segmentRange": [
+            263,
+            315
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Ética del Gobierno de Estados Unidos · fideicomisos cualificados",
+          "url": "https://www.oge.gov/web/oge.nsf/Resources/Qualified%2BTrusts"
+        }
+      ]
+    },
+    {
+      "id": "idea-1106",
+      "title": "Financiación inmobiliaria y dependencia de acreedores",
+      "statement": "Ramírez examina el acceso a financiación como condición de la actividad promotora. Los términos de deuda, garantías y refinanciación pueden indicar qué decisiones quedan condicionadas por el acreedor.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:09:45–00:11:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cláusula limita la actuación del promotor y cuándo se activó, si llegó a activarse?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:09:45–00:11:32",
+          "segmentRange": [
+            304,
+            357
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1107",
+      "title": "Secuencia entre contribuciones electorales, nombramiento y decisión pública",
+      "statement": "La entrevista interpreta nombramientos de donantes como indicios de influencia. La comprobación puede seguir cada contribución, el procedimiento del cargo y el acto posterior que afectó al contribuyente.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:13:09–00:15:16",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro vincula las tres fechas y qué evidencia permite atribuir un trato específico?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:13:09–00:15:16",
+          "segmentRange": [
+            406,
+            469
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Federal Electoral de Estados Unidos · límites de contribución",
+          "url": "https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1108",
+      "title": "Contribuciones a una campaña, financiación de partidos y gasto independiente",
+      "statement": "Los interlocutores agrupan varias vías de financiación política. Para comprobar límites y obligaciones de información hay que identificar donante, comité, tipo de desembolso, periodo y norma aplicable.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:18:24–00:21:00",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué categoría declara el registro y qué límite correspondía a ese donante y periodo?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:18:24–00:21:00",
+          "segmentRange": [
+            561,
+            645
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Federal Electoral de Estados Unidos · límites de contribución",
+          "url": "https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/"
+        },
+        {
+          "label": "Comisión Federal Electoral de Estados Unidos · registros de financiación electoral",
+          "url": "https://www.fec.gov/data/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1109",
+      "title": "Legitimidad electoral, resultado certificado y aceptación política",
+      "statement": "El episodio presenta resultados electorales y reacciones como elementos de una hipótesis sobre legitimación. Una evaluación puede distinguir certificación, impugnaciones resueltas y confianza de los votantes.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:23:27–00:26:20",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte de la afirmación se refiere al expediente electoral y cuál puede medirse mediante encuestas?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:23:27–00:26:20",
+          "segmentRange": [
+            720,
+            812
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1110",
+      "title": "Información parcial y calibración de una previsión política",
+      "statement": "Ramírez describe cómo combina fuentes heterogéneas y admite lagunas sobre conversaciones privadas. Un pronóstico verificable indica qué se sabe, qué se infiere y qué resultado obligaría a revisarlo.",
+      "kind": "metodo",
+      "domain": "Epistemología",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:29:41–00:32:03",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evento se anticipó, con qué fecha y qué evidencia podría cambiar la estimación?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:29:41–00:32:03",
+          "segmentRange": [
+            908,
+            991
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1111",
+      "title": "Nominación formal, confirmación y apoyo privado a un candidato",
+      "statement": "El entrevistado atribuye a Wall Street influencia sobre el Tesoro. Distinguir nominación, confirmación y consultas privadas permite evaluar tanto las atribuciones legales como la evidencia de apoyos concretos.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:36:42–00:39:35",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto identifica al nominador y al órgano de confirmación, y qué registro recoge la intervención de un tercero?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:36:42–00:39:35",
+          "segmentRange": [
+            1142,
+            1237
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso de Estados Unidos · texto de la Constitución y sus enmiendas",
+          "url": "https://constitution.congress.gov/constitution/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1112",
+      "title": "Relato autobiográfico y formación de una base política",
+      "statement": "Ramírez presenta un libro autobiográfico como vehículo de identificación de determinados votantes. El vínculo puede estudiarse con fechas, recepción pública, composición de audiencia y comportamiento electoral.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:46:51–00:49:19",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia muestra que esa recepción precedió a una movilización específica?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:46:51–00:49:19",
+          "segmentRange": [
+            1463,
+            1538
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1113",
+      "title": "Límite a la reelección y escenarios de sucesión partidaria",
+      "statement": "Ramírez infiere que una vicepresidencia en el segundo mandato puede preparar una candidatura. La Constitución limita el número de elecciones presidenciales ganadas. El acceso a una candidatura futura se decide mediante otros procedimientos.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:50:06–00:51:22",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto del partido o de los votantes permite comprobar que la sucesión prevista se concretó?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:50:06–00:51:22",
+          "segmentRange": [
+            1562,
+            1604
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso de Estados Unidos · texto de la Constitución y sus enmiendas",
+          "url": "https://constitution.congress.gov/constitution/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1114",
+      "title": "Participantes en una negociación y mandato efectivo de representación",
+      "statement": "La entrevista compara el papel de autoridades y emisarios en negociaciones internacionales. Para atribuir decisiones hay que identificar quién fue acreditado, qué podía comprometer y qué instancia aprobó lo acordado.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:53:06–00:57:40",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué comunicado, mandato o firma acredita la capacidad de cada participante para comprometer al Estado?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:53:06–00:57:40",
+          "segmentRange": [
+            1658,
+            1804
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1115",
+      "title": "Operaciones previas a un anuncio y evidencia de uso ilícito de información",
+      "statement": "El episodio interpreta movimientos de mercado como indicios de información privilegiada. Evaluar una infracción requiere registros de operaciones, materialidad de la información, acceso y ley aplicable.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "00:58:33–01:02:21",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué dato permite distinguir acceso indebido a un anuncio de una apuesta basada en información pública?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "00:58:33–01:02:21",
+          "segmentRange": [
+            1832,
+            1952
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1116",
+      "title": "Alcance de una sentencia arancelaria y derecho efectivo a devolución",
+      "statement": "El episodio enlaza una sentencia con posibles cesiones de derechos de cobro. La resolución del Tribunal Supremo sobre la IEEPA permite delimitar la cuestión jurídica decidida. Para atribuir pagos o beneficios se necesitan expedientes y contratos específicos.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:02:37–01:05:28",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué norma y resolución rigen el cobro, quién es su titular y qué monto se devolvió efectivamente?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:02:37–01:05:28",
+          "segmentRange": [
+            1960,
+            2058
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tribunal Supremo de Estados Unidos · Learning Resources, Inc. v. Trump",
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1117",
+      "title": "Activos admisibles de respaldo de monedas estables",
+      "statement": "El diálogo interpreta la regulación estadounidense como incentivo a comprar deuda del Tesoro. El texto de la GENIUS Act permite distinguir requisitos de reserva, composición admisible y obligaciones de información.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:12:24–01:15:15",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué combinación de activos permite cumplir la norma y cuál declara usar cada emisor?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:12:24–01:15:15",
+          "segmentRange": [
+            2270,
+            2361
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Congreso de Estados Unidos · texto de la GENIUS Act",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1582/text"
+        }
+      ]
+    },
+    {
+      "id": "idea-1118",
+      "title": "Funciones bancarias bajo distintos diseños de dinero digital",
+      "statement": "Ramírez anticipa que el dinero digital puede cambiar la función de la banca. El efecto se puede evaluar por separado en custodia, pagos, financiación, distribución y servicios de cumplimiento.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:15:24–01:17:58",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué entidades conservan cada función y qué depende de los límites o intermediarios previstos en el diseño?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:15:24–01:17:58",
+          "segmentRange": [
+            2367,
+            2450
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1119",
+      "title": "Estrategia publicada y acuerdos con condiciones de política interna",
+      "statement": "El episodio interpreta la estrategia estadounidense de 2025 como un cambio en el modo de negociar con terceros países. La evaluación puede cotejar el objetivo declarado, las condiciones de cada acuerdo y las medidas adoptadas.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:19:05–01:21:27",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acuerdo incluye una condición interna y qué cláusula permite comprobar si coincide con la estrategia declarada?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:19:05–01:21:27",
+          "segmentRange": [
+            2486,
+            2565
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Casa Blanca · Estrategia de Seguridad Nacional de noviembre de 2025",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1120",
+      "title": "Crítica de una política estatal y atribuciones sobre comunidades",
+      "statement": "El diálogo corrige una formulación general al precisar que está hablando de decisiones de un gobierno. Atribuir responsabilidad requiere identificar el cargo, el acto y su competencia. Las identidades de una población se estudian con evidencia distinta.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:26:33–01:28:14",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué órgano dictó el acto y qué dato acredita su responsabilidad?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:26:33–01:28:14",
+          "segmentRange": [
+            2720,
+            2774
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1121",
+      "title": "Ingresos petroleros, carteras de activos y reinversión exterior",
+      "statement": "La entrevista enlaza acuerdos de la década de 1970 con inversiones de exportadores en otros mercados. El contraste histórico puede separar ingresos en divisas, acumulación de reservas y compras por fondos soberanos.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:32:01–01:34:30",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué series distinguen el ingreso bruto de exportación, el monto reservado por el Estado y su reinversión?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:32:01–01:34:30",
+          "segmentRange": [
+            2896,
+            2974
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1122",
+      "title": "Registros de apoyo político y medida de influencia legislativa",
+      "statement": "El episodio atribuye influencia a un grupo de presión a partir de sus apoyos electorales. La comprobación exige identificar el comité, la vía del gasto, modulación por candidatura y decisiones legislativas que se quieren explicar.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:38:33–01:39:53",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro permite seguir los importes y qué datos se necesitan para evaluar cambios en el voto?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:38:33–01:39:53",
+          "segmentRange": [
+            3106,
+            3146
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Federal Electoral de Estados Unidos · registros de financiación electoral",
+          "url": "https://www.fec.gov/data/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1123",
+      "title": "Costo electoral, incentivos y prueba sobre el momento de una decisión",
+      "statement": "Los interlocutores preguntan por qué se toma una decisión exterior que consideran costosa electoralmente. Comparar hipótesis exige fijar la fecha de decisión, sus alternativas y la información disponible para cada actor.",
+      "kind": "metodo",
+      "domain": "Geopolítica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:45:16–01:49:19",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué evidencia contemporánea distingue una presión externa de una razón estratégica o electoral?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:45:16–01:49:19",
+          "segmentRange": [
+            3321,
+            3440
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1124",
+      "title": "Persistencia de un shock de oferta tras reabrir una ruta",
+      "statement": "Ramírez prevé que el tránsito comercial pueda recuperarse con mayor rapidez que la producción. La evaluación económica debe seguir capacidad de producción, transformación e inventarios por separado.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "01:59:42–02:02:41",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué volumen vuelve al mercado y cuándo, según datos de producción, utilización y transporte?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "01:59:42–02:02:41",
+          "segmentRange": [
+            3778,
+            3883
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1125",
+      "title": "Transmisión de un shock energético a productos industriales y agrícolas",
+      "statement": "La entrevista asocia un problema de oferta energética con encarecimiento de insumos de otros sectores. El análisis puede identificar dependencia de cada insumo, inventarios, sustitutos y plazo de traslado a precios.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:02:06–02:03:32",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cadena de precios y cantidades permite comprobar el traslado a un producto determinado?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "02:02:06–02:03:32",
+          "segmentRange": [
+            3864,
+            3909
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1126",
+      "title": "Secuencia entre un anuncio nacional y especificaciones técnicas europeas",
+      "statement": "El entrevistado atribuye un anuncio español sobre menores a una iniciativa europea. Se pueden comparar fechas, documentos previos, consulta y funciones del diseño antes de inferir quién originó la medida.",
+      "kind": "metodo",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:11:33–02:12:52",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué borrador o especificación se conocía antes del anuncio y qué alcance tenía en esa fecha?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "02:11:33–02:12:52",
+          "segmentRange": [
+            4178,
+            4220
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Comisión Europea · especificaciones para acreditar la edad",
+          "url": "https://digital-strategy.ec.europa.eu/en/factpages/blueprint-age-verification-solution-help-protect-minors-online"
+        }
+      ]
+    },
+    {
+      "id": "idea-1127",
+      "title": "Cooperación puntual y competencia sostenida entre actores influyentes",
+      "statement": "El entrevistado reconoce que varios agentes pueden compartir objetivos concretos mientras compiten por otros. Un contraste distingue el acuerdo delimitado, los mecanismos de decisión y los resultados en que divergen.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F28",
+        "title": "La Élite Oculta que Rodea a Donald Trump y lo que Tienen Planeado para el Mundo | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "02:15:40–02:17:37",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisiones conjuntas están documentadas y en qué materias siguieron compitiendo?",
+      "evidence": [
+        {
+          "sourceId": "F28",
+          "anchor": "02:15:40–02:17:37",
+          "segmentRange": [
+            4305,
+            4375
           ],
           "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
           "role": "atribucion_textual",
@@ -71010,6 +72062,231 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La atribución de responsabilidades requiere distinguir hallazgos, testimonios e hipótesis.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1921",
+      "from": "idea-1103",
+      "to": "idea-0917",
+      "kind": "relaciona",
+      "note": "Comparar medidas de opinión requiere denominadores y periodos compatibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1922",
+      "from": "idea-1104",
+      "to": "idea-1028",
+      "kind": "precisa",
+      "note": "Las comparaciones de precios de activos necesitan delimitar qué otra variable explica el movimiento.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1923",
+      "from": "idea-1105",
+      "to": "idea-1100",
+      "kind": "relaciona",
+      "note": "La independencia se evalúa examinando incentivos, facultades y controles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1924",
+      "from": "idea-1106",
+      "to": "idea-0982",
+      "kind": "ejemplifica",
+      "note": "El contrato permite observar condiciones concretas en un ámbito distinto de la deuda soberana.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1925",
+      "from": "idea-1107",
+      "to": "idea-1009",
+      "kind": "precisa",
+      "note": "El gasto documentado es una observación que puede contrastarse con decisiones posteriores.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1926",
+      "from": "idea-1108",
+      "to": "idea-1107",
+      "kind": "precisa",
+      "note": "La trazabilidad de una relación empieza por clasificar correctamente el desembolso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1927",
+      "from": "idea-1109",
+      "to": "idea-1103",
+      "kind": "precisa",
+      "note": "Una serie de aprobación permite examinar percepciones sin sustituir el registro institucional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1928",
+      "from": "idea-1110",
+      "to": "idea-1096",
+      "kind": "relaciona",
+      "note": "Una condición de refutación permite evaluar una explicación que de otro modo admitiría múltiples desenlaces.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1929",
+      "from": "idea-1111",
+      "to": "idea-0911",
+      "kind": "precisa",
+      "note": "El camino formal al cargo se contrasta por separado de las motivaciones alegadas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1930",
+      "from": "idea-1112",
+      "to": "idea-1103",
+      "kind": "relaciona",
+      "note": "Los cambios dentro de una base política requieren medir quién expresa apoyo y cómo actúa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1931",
+      "from": "idea-1113",
+      "to": "idea-1111",
+      "kind": "precisa",
+      "note": "Las funciones del cargo y la elección posterior dependen de reglas diferentes.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1932",
+      "from": "idea-1114",
+      "to": "idea-0906",
+      "kind": "precisa",
+      "note": "La composición de una mesa y los compromisos de cada parte se pueden verificar por documentos distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1933",
+      "from": "idea-1115",
+      "to": "idea-1029",
+      "kind": "precisa",
+      "note": "La ventaja temporal debe documentarse antes de atribuir una infracción.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1934",
+      "from": "idea-1116",
+      "to": "idea-1115",
+      "kind": "relaciona",
+      "note": "Identificar un derecho de cobro es distinto de demostrar cuándo se conoció una resolución o qué información se usó.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1935",
+      "from": "idea-1117",
+      "to": "idea-0932",
+      "kind": "precisa",
+      "note": "La demanda de deuda depende del respaldo efectivamente elegido entre las opciones admisibles.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1936",
+      "from": "idea-1118",
+      "to": "idea-0930",
+      "kind": "precisa",
+      "note": "Identificar el pasivo ayuda a estudiar qué rol puede desempeñar cada entidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1937",
+      "from": "idea-1119",
+      "to": "idea-1070",
+      "kind": "precisa",
+      "note": "El texto estratégico sirve como punto de partida para contrastar sus aplicaciones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1938",
+      "from": "idea-1120",
+      "to": "idea-1011",
+      "kind": "ejemplifica",
+      "note": "La atribución diferenciada evita extender una decisión institucional a una comunidad.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1939",
+      "from": "idea-1121",
+      "to": "idea-1000",
+      "kind": "precisa",
+      "note": "El papel del petróleo en la moneda internacional puede medirse por facturación y flujos de cartera distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1940",
+      "from": "idea-1122",
+      "to": "idea-1108",
+      "kind": "precisa",
+      "note": "El registro permite distinguir categorías de gasto antes de compararlas con decisiones.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1941",
+      "from": "idea-1123",
+      "to": "idea-1069",
+      "kind": "precisa",
+      "note": "La explicación del momento requiere un hecho que discrimine entre motivos generales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1942",
+      "from": "idea-1124",
+      "to": "idea-0995",
+      "kind": "matiza",
+      "note": "El tráfico por un paso es solo una de las restricciones de la oferta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1943",
+      "from": "idea-1125",
+      "to": "idea-1124",
+      "kind": "precisa",
+      "note": "Medir cada etapa permite estimar qué efectos persisten después de recuperar la oferta inicial.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1944",
+      "from": "idea-1126",
+      "to": "idea-1064",
+      "kind": "precisa",
+      "note": "La protección de datos y la procedencia institucional pueden examinarse sobre el mismo diseño.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1945",
+      "from": "idea-1127",
+      "to": "idea-1079",
+      "kind": "relaciona",
+      "note": "La coincidencia parcial de incentivos permite examinar acuerdos específicos sin inferir coordinación universal.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -72756,6 +74033,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 4073 de 4073 segmentos hasta 02:14:37. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F28": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "73837a31fabc4b12c53c2c8e5df6f428b9e9d0fa899434ab656ad333bc4d6403",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "caption_segments",
+      "totalUnits": 4491,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 640,
+          "sha256": "6aa0e79c60394d14201164be232288302f6c4a70e3f5bfc71b04e4cb85f10714",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Introducción, aprobación y opinión electoral, patrimonio, promoción inmobiliaria, nombramientos y financiación política."
+        },
+        {
+          "start": 640,
+          "end": 1260,
+          "sha256": "a2b1c04730ba4d142956e97d99272ea2ce3b1fb564792ae4b68ec8b18828b413",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Incentivos de donantes, trámites y legitimidad electoral, verificación, previsiones y nombramientos en el Tesoro."
+        },
+        {
+          "start": 1260,
+          "end": 1860,
+          "sha256": "a213fe9ed228cc959c59ed0837d021250142615eb97bed260f965b0221e9f2cc",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Perfiles políticos, equipos económicos, aranceles, sucesiones, representación y procesos de supervisión."
+        },
+        {
+          "start": 1860,
+          "end": 2470,
+          "sha256": "5b7cfe6be88bd5d4d41a543682fcc5cf854fc098db26f6ccf084d568058fe029",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Mercados, revisión judicial, devoluciones, fuentes de ingresos, regulación de monedas estables e intermediación bancaria."
+        },
+        {
+          "start": 2470,
+          "end": 3100,
+          "sha256": "78c9df8c5c60c8ca55881e6e31f5a9d61b84e9b8f004fa337867221a1224da4c",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Estrategia de seguridad, acuerdos, ámbito de responsabilidades, relaciones internacionales e historia monetaria."
+        },
+        {
+          "start": 3100,
+          "end": 3740,
+          "sha256": "096983986be96374b391376fa57b2fbf1bf6412a8750d88d18ee2447b1b07f1f",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Gasto político, información, prueba de influencia, cronología política, hipótesis sobre decisiones exteriores y controles institucionales."
+        },
+        {
+          "start": 3740,
+          "end": 4491,
+          "sha256": "cefb59d142128cff507893f5fce1b9fe6a576d228677f7dd036de595eedd2948",
+          "readAt": "2026-12-13",
+          "method": "Lectura conceptual consecutiva del TXT canónico devuelto por Drive. Paráfrasis con pasajes delimitados. El hash de lote se calcula sobre las líneas de segmentos unidas con LF sin LF final.",
+          "findings": "Recuperación de oferta, cadenas de suministro, negociación internacional, regulaciones de identidad y cierre del episodio."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura conceptual del TXT canónico completa: 4491 de 4491 segmentos hasta 02:21:26. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
     }
   }
 };
