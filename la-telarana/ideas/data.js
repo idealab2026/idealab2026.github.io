@@ -42684,6 +42684,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [6880, 7880)",
+          "characterRange": [
+            6880,
+            7880
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "En el episodio se distinguen avisos de plataforma y supuestos efectos sobre monetización."
         }
       ]
     },
@@ -44334,6 +44347,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [25330, 27245)",
+          "characterRange": [
+            25330,
+            27245
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El anuncio comercial del episodio sirve como ejemplo de promesas de desempeño y acceso que requieren revisar sus condiciones."
         }
       ]
     },
@@ -46160,6 +46186,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "En el turno de preguntas se discuten interpretaciones sobre actuaciones judiciales. La ficha aplica el criterio de identificar el auto y su alcance antes de atribuir responsabilidades."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [34850, 36580)",
+          "characterRange": [
+            34850,
+            36580
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista vuelve sobre la carrera previa de responsables de organismos económicos y su posible efecto en el ejercicio del cargo."
         }
       ],
       "documentaryReferences": [
@@ -46504,6 +46543,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del episodio en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78900, 81100)",
+          "characterRange": [
+            78900,
+            81100
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Ramírez vuelve a formular su hipótesis sobre cooperación exterior e influencia política."
         }
       ]
     },
@@ -47136,6 +47188,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [152980, 154420)",
+          "characterRange": [
+            152980,
+            154420
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista discute el posible acuerdo entre dirigentes y distingue los indicios de una prueba de conversaciones o compromisos."
         }
       ]
     },
@@ -48628,6 +48693,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33000, 34490)",
+          "characterRange": [
+            33000,
+            34490
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "El episodio remite a retiradas de depósitos y problemas de liquidez en entidades regionales estadounidenses."
         }
       ]
     },
@@ -49329,6 +49407,19 @@ window.IDEALAB_IDEAS_GRAPH = {
           "verifiedFromCanonical": true,
           "readAt": "2026-12-13",
           "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        },
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [69620, 70840)",
+          "characterRange": [
+            69620,
+            70840
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "La entrevista relaciona el precio y la facturación de hidrocarburos con el papel internacional del dólar."
         }
       ]
     },
@@ -49851,6 +49942,1232 @@ window.IDEALAB_IDEAS_GRAPH = {
         {
           "label": "Oficina de Rendición de Cuentas de Estados Unidos · proyectos de semiconductores financiados",
           "url": "https://files.gao.gov/reports/GAO-26-107882/index.html"
+        }
+      ]
+    },
+    {
+      "id": "idea-1016",
+      "title": "Influencia recíproca entre empresas concentradas y autoridades",
+      "statement": "Ramírez interpreta la concentración corporativa y el acceso al gobierno como relaciones que pueden reforzarse. Un caso concreto permite distinguir ventajas regulatorias, financiación pública y obligaciones de la empresa.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [4380, 6820)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto muestra una ventaja específica y quién la solicitó, autorizó y recibió?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [4380, 6820)",
+          "characterRange": [
+            4380,
+            6820
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1017",
+      "title": "Incertidumbre sobre moderación y decisiones previas a publicar",
+      "statement": "Ramírez propone que la percepción de reglas cambiantes puede afectar a la elección de palabras y temas. Probar ese efecto requiere comparar decisiones editoriales y notificaciones por periodo y tipo de contenido.",
+      "kind": "tesis",
+      "domain": "Información e instituciones",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [10010, 11320)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio de conducta se documenta después de una advertencia o modificación identificable de reglas?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [10010, 11320)",
+          "characterRange": [
+            10010,
+            11320
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1018",
+      "title": "Liquidez relativa y adopción de un medio de intercambio",
+      "statement": "El entrevistado invoca la explicación evolutiva del dinero de Carl Menger. A partir de ella puede formularse una pregunta sobre la facilidad con que distintos bienes pasan de una persona a otra.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [12800, 14170)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida de aceptación, coste de transacción o frecuencia de uso permite comparar los bienes considerados?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [12800, 14170)",
+          "characterRange": [
+            12800,
+            14170
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1019",
+      "title": "Financiación privada de infraestructura y concesiones públicas",
+      "statement": "La conversación usa el ferrocarril estadounidense para examinar cómo puede combinarse capital privado con apoyo público. La comparación debe identificar financiación, cesiones de derechos y asunción efectiva de pérdidas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [14220, 15570)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del coste o del riesgo soportó cada participante en una obra delimitada?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [14220, 15570)",
+          "characterRange": [
+            14220,
+            15570
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1020",
+      "title": "Custodia, depósito bancario y derecho del cliente",
+      "statement": "Ramírez distingue la entrega de un bien para guardarlo y su entrega bajo un contrato que permite utilizarlo. Bajo cada régimen interesa identificar la obligación de devolución y qué riesgos asume quien entrega los fondos.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [15580, 17200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué derecho conserva el titular si la entidad que recibe los fondos pierde liquidez o incumple?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [15580, 17200)",
+          "characterRange": [
+            15580,
+            17200
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1021",
+      "title": "Causas monetarias y explicaciones concurrentes en un caso histórico",
+      "statement": "Ramírez atribuye parte del declive romano a decisiones monetarias y controles de precios. Un análisis histórico requiere delimitar región, periodo y medida, y comparar la hipótesis con factores políticos, fiscales y productivos.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [17400, 18580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué observación permite vincular el resultado con una intervención monetaria concreta?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [17400, 18580)",
+          "characterRange": [
+            17400,
+            18580
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1022",
+      "title": "Comparación de bancos históricos bajo regímenes diferentes",
+      "statement": "La entrevista presenta el Banco de Ámsterdam y el Banco de Inglaterra como hitos contrastantes. Compararlos requiere situar su fecha de fundación, funciones iniciales y cambios posteriores en convertibilidad y financiación al gobierno.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [19300, 21300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué reglas rigieron a cada banco durante el mismo periodo y cuándo se modificaron?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [19300, 21300)",
+          "characterRange": [
+            19300,
+            21300
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · historia institucional",
+          "url": "https://www.bankofengland.co.uk/about/history"
+        }
+      ]
+    },
+    {
+      "id": "idea-1023",
+      "title": "Garantía de depósitos y riesgo moral según quién soporta pérdidas",
+      "statement": "Ramírez teme que el seguro reduzca la vigilancia por parte de depositantes. La política se puede evaluar por sus límites de cobertura y por la exposición de accionistas, gestores y acreedores a las consecuencias.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [21900, 23200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué grupo dejó de soportar qué pérdida y qué cambios de conducta siguieron a la garantía?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [21900, 23200)",
+          "characterRange": [
+            21900,
+            23200
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1024",
+      "title": "Creación de depósitos al conceder préstamos y sus límites",
+      "statement": "La entrevista usa un ejemplo de multiplicación de una cantidad depositada. El Banco de Inglaterra describe la creación de depósitos al conceder crédito y las restricciones que operan sobre los bancos, entre ellas capital, liquidez y condiciones monetarias.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [23100, 24100)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué partidas aparecen al conceder y amortizar el préstamo y qué restricción limita el volumen?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [23100, 24100)",
+          "characterRange": [
+            23100,
+            24100
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Inglaterra · Money creation in the modern economy",
+          "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+        }
+      ]
+    },
+    {
+      "id": "idea-1025",
+      "title": "Inflación de precios, crecimiento monetario y cesta de consumo",
+      "statement": "La entrevista contrapone dos usos de inflación. Para medir precios de consumo y estudiar su relación con el dinero conviene comparar series separadas, con periodos, definiciones y coberturas explícitos.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [28600, 30500)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del cambio medido depende de ponderaciones de la cesta y cómo se relaciona con los agregados estudiados?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [28600, 30500)",
+          "characterRange": [
+            28600,
+            30500
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Estadísticas Laborales de Estados Unidos · metodología del IPC",
+          "url": "https://www.bls.gov/cpi/questions-and-answers.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1026",
+      "title": "Producción agregada, valor añadido sectorial y pérdida industrial",
+      "statement": "Ramírez cuestiona que el PIB agregado capte cambios industriales. Las cuentas por industrias permiten descomponer el valor añadido. El análisis puede contrastar producción real, empleo y productividad por rama.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [30500, 31850)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué conclusión cambia al pasar de la serie agregada a las cuentas de la industria?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [30500, 31850)",
+          "characterRange": [
+            30500,
+            31850
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Oficina de Análisis Económico de Estados Unidos · valor añadido por industria",
+          "url": "https://www.bea.gov/help/faq/184"
+        }
+      ]
+    },
+    {
+      "id": "idea-1027",
+      "title": "Resolución bancaria y flujos posteriores de depósitos",
+      "statement": "El episodio interpreta la crisis bancaria de 2023 como un impulso a la concentración. El contraste requiere distinguir las medidas de resolución y garantía de los movimientos de depósitos entre entidades.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [33200, 35180)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del cambio se explica por transferencias de entidades intervenidas y qué parte por decisiones de depositantes?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [33200, 35180)",
+          "characterRange": [
+            33200,
+            35180
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1028",
+      "title": "Correlación entre liquidez y precios de activos",
+      "statement": "El entrevistado compara las series de liquidez y del S&P 500. Un análisis puede controlar tendencias, cambios de régimen, beneficios y tipos antes de atribuir un efecto a la liquidez.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [38020, 39190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué asociación persiste fuera del periodo utilizado para formular la hipótesis?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [38020, 39190)",
+          "characterRange": [
+            38020,
+            39190
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1029",
+      "title": "Ventaja informativa y capacidad de comunicación en mercados históricos",
+      "statement": "Ramírez señala el papel de redes de transporte y comunicación antes de la transmisión instantánea. Su relevancia puede medirse por el retraso con que distintos participantes conocieron la misma noticia y por la reacción de precios.",
+      "kind": "concepto",
+      "domain": "Historia y memoria",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [43080, 44490)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro muestra la diferencia de acceso y qué operación puede fecharse antes de la difusión pública?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [43080, 44490)",
+          "characterRange": [
+            43080,
+            44490
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1030",
+      "title": "La crisis de 1907, Jekyll Island y aprobación de la Reserva Federal",
+      "statement": "La entrevista vincula la crisis de 1907 y la reunión de Jekyll Island con la creación de la Reserva Federal. La historia de la Fed documenta la elaboración de propuestas y la aprobación legislativa del Federal Reserve Act de 1913.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [44730, 46190)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué propuestas llegaron al texto aprobado y qué cambios introdujo el Congreso?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [44730, 46190)",
+          "characterRange": [
+            44730,
+            46190
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Federal Reserve History · aprobación de la Ley de la Reserva Federal",
+          "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+        },
+        {
+          "label": "Federal Reserve History · reunión de Jekyll Island",
+          "url": "https://www.federalreservehistory.org/essays/jekyll-island-conference"
+        }
+      ]
+    },
+    {
+      "id": "idea-1031",
+      "title": "Integración transfronteriza y proyectos de gobierno internacional",
+      "statement": "Ramírez usa globalización para referirse al proceso de integración y globalismo para describir proyectos dirigidos de gobierno. El alcance de la distinción depende de qué acuerdos y efectos se observen en cada caso.",
+      "kind": "concepto",
+      "domain": "Política",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [48500, 50700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué acto institucional y qué cambio en intercambios permiten identificar y comparar ambos conceptos?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [48500, 50700)",
+          "characterRange": [
+            48500,
+            50700
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1032",
+      "title": "Continuidad de un patrimonio y coordinación efectiva entre grupos",
+      "statement": "En el episodio se discuten patrimonios históricos y conflictos entre grupos financieros. La comprobación exige distinguir participaciones vigentes, control en fechas definidas y decisiones conjuntas efectivamente documentadas.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [52100, 54630)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué registro acredita la posición y qué documento permite atribuir coordinación sobre un acto?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [52100, 54630)",
+          "characterRange": [
+            52100,
+            54630
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1033",
+      "title": "Estructura y mandato legal de la Reserva Federal",
+      "statement": "La entrevista presenta la Reserva Federal como un banco privado con un mandato de crecimiento. Su marco legal permite distinguir la Junta de Gobernadores, los bancos regionales, el comité de política monetaria y las metas asignadas por el Congreso.",
+      "kind": "objecion",
+      "domain": "Derecho e instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [56500, 59720)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué entidad adopta cada decisión y qué objetivo establece su mandato legislativo?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [56500, 59720)",
+          "characterRange": [
+            56500,
+            59720
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Reserva Federal · marco legal de política monetaria",
+          "url": "https://www.federalreserve.gov/faqs/basic-framework-determines-conduct-monetary-policy.htm"
+        }
+      ]
+    },
+    {
+      "id": "idea-1034",
+      "title": "Comparación de crisis financieras con causas y respuestas separadas",
+      "statement": "El episodio compara auges de crédito y recesiones de distintas épocas. El contraste requiere delimitar shock inicial, respuesta, empleo, precios y horizontes de ajuste, además de especificar la evidencia para cada atribución.",
+      "kind": "metodo",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [59800, 61700)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mecanismo común se observa tras comparar cronologías y políticas monetarias y fiscales?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [59800, 61700)",
+          "characterRange": [
+            59800,
+            61700
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1035",
+      "title": "Régimen dólar-oro y suspensión de su convertibilidad oficial",
+      "statement": "El episodio recorre Bretton Woods, el bancor propuesto y la suspensión de convertibilidad. La historia de la Fed permite comprobar la paridad oficial de 35 dólares por onza y la decisión estadounidense de 1971.",
+      "kind": "objecion",
+      "domain": "Historia y memoria",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [65100, 70650)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué actores podían presentar dólares a conversión y qué obligación terminó en 1971?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [65100, 70650)",
+          "characterRange": [
+            65100,
+            70650
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Federal Reserve History · fin de la convertibilidad del dólar en oro",
+          "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+        }
+      ]
+    },
+    {
+      "id": "idea-1036",
+      "title": "Funciones distintas del Fondo Monetario Internacional y el Banco Mundial",
+      "statement": "Ramírez les asigna papeles distintos en la financiación internacional. Sus documentos describen instrumentos, objetivos y contrapartes específicos, incluida la financiación de problemas de balanza de pagos y la de proyectos y políticas de desarrollo.",
+      "kind": "concepto",
+      "domain": "Instituciones",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [71550, 74090)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué organismo, instrumento y condición aparecen en el acuerdo concreto?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [71550, 74090)",
+          "characterRange": [
+            71550,
+            74090
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondo Monetario Internacional · el FMI y el Banco Mundial",
+          "url": "https://www.imf.org/en/about/factsheets/sheets/2022/imf-world-bank-new"
+        }
+      ]
+    },
+    {
+      "id": "idea-1037",
+      "title": "Condicionalidad financiera y aceptación voluntaria de bitcoin",
+      "statement": "La entrevista discute el programa de El Salvador. La comunicación del FMI de febrero de 2025 distingue el acuerdo financiero y el cambio sobre aceptación privada de bitcoin. El contraste debe precisar qué norma cambió y sus efectos.",
+      "kind": "objecion",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [74500, 76000)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué obligación se modificó, para qué titulares y desde qué fecha?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [74500, 76000)",
+          "characterRange": [
+            74500,
+            76000
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Fondo Monetario Internacional · aprobación del programa para El Salvador",
+          "url": "https://www.imf.org/es/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+        }
+      ]
+    },
+    {
+      "id": "idea-1038",
+      "title": "Decisión corporativa y política exterior con fines coincidentes",
+      "statement": "El episodio se pregunta quién promovió una operación de infraestructura. Se pueden distinguir el acuerdo comercial, las revisiones públicas y las manifestaciones de cada autoridad antes de atribuir la iniciativa.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [78050, 80150)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento permite identificar al promotor, al decisor y a las partes que podían detener la operación?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [78050, 80150)",
+          "characterRange": [
+            78050,
+            80150
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1039",
+      "title": "Foros de banqueros centrales y rastro de una decisión monetaria",
+      "statement": "Ramírez atribuye capacidad de coordinación a varios foros. Para evaluar su papel se pueden cotejar informes, miembros, actas de los órganos competentes y el mecanismo de adopción de cada medida.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [82200, 86900)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué recomendación identificable fue incorporada a una decisión y cuándo ocurrió?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [82200, 86900)",
+          "characterRange": [
+            82200,
+            86900
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Banco de Pagos Internacionales · mandato institucional",
+          "url": "https://www.bis.org/about"
+        }
+      ]
+    },
+    {
+      "id": "idea-1040",
+      "title": "Sanciones financieras e incentivos para diversificar reservas",
+      "statement": "Ramírez sostiene que el uso de sanciones puede inducir cambios en las reservas de terceros países. La hipótesis se puede estudiar controlando tipos de cambio, márgenes de liquidez, exposición a sanciones y preferencias anteriores.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [88150, 91300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio diferencia a los países expuestos de un grupo comparable tras un acto identificado?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [88150, 91300)",
+          "characterRange": [
+            88150,
+            91300
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1041",
+      "title": "Pertenencia a organizaciones, publicaciones y prueba de una jerarquía",
+      "statement": "La entrevista describe redes de política exterior como si compartiesen una estructura orgánica. La comprobación distingue coincidencia de miembros, propiedad editorial, financiación y documentos que prueben dependencia formal.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [93000, 97770)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué estatuto o acto público acredita el vínculo atribuido entre las organizaciones?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [93000, 97770)",
+          "characterRange": [
+            93000,
+            97770
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Council on Foreign Relations · información institucional",
+          "url": "https://www.cfr.org/about"
+        }
+      ]
+    },
+    {
+      "id": "idea-1042",
+      "title": "Agendas de reuniones reservadas y prueba de instrucciones vinculantes",
+      "statement": "Ramírez afirma que un foro privado transmite instrucciones. La agenda y las reglas públicas del encuentro permiten identificar temas y condiciones de participación. Una orden vinculante necesitaría evidencia adicional sobre quién la emitió y cómo se aplicó.",
+      "kind": "metodo",
+      "domain": "Instituciones",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [100580, 103120)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué documento permite seguir una propuesta del foro hasta una decisión formal con autoridad y fecha?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [100580, 103120)",
+          "characterRange": [
+            100580,
+            103120
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Bilderberg Meetings · condiciones de participación y funcionamiento",
+          "url": "https://www.bilderbergmeetings.org/frequently-asked-questions"
+        }
+      ]
+    },
+    {
+      "id": "idea-1043",
+      "title": "Modelos de límites del crecimiento y decisiones de política posteriores",
+      "statement": "El episodio relaciona los escenarios sobre recursos y población con intenciones políticas posteriores. Evaluar el vínculo exige leer los supuestos originales y documentar qué propuesta concreta se adoptó, quién la decidió y cómo se aplicó.",
+      "kind": "objecion",
+      "domain": "Sociedad",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [107000, 109200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué texto convierte un escenario del modelo en una medida y qué decisiones siguieron a ese texto?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [107000, 109200)",
+          "characterRange": [
+            107000,
+            109200
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1044",
+      "title": "Objetivos internacionales y medidas nacionales de implementación",
+      "statement": "La entrevista discute objetivos de desarrollo y cuestiona instrumentos atribuidos a ellos. El contraste debe relacionar cada objetivo con la norma nacional, el presupuesto, el ejecutor y el indicador concreto de resultado.",
+      "kind": "metodo",
+      "domain": "Política",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [113260, 115800)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué medida figura en el texto del objetivo y cuál proviene de una decisión posterior de implementación?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [113260, 115800)",
+          "characterRange": [
+            113260,
+            115800
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Naciones Unidas · texto de la Agenda 2030",
+          "url": "https://sdgs.un.org/2030agenda"
+        }
+      ]
+    },
+    {
+      "id": "idea-1045",
+      "title": "Atribución del calentamiento global y comparación de forzamientos",
+      "statement": "Ramírez cuestiona el origen humano del calentamiento y menciona variaciones solares. El IPCC sintetiza observaciones y estudios de atribución que identifican la influencia humana como causa inequívoca del calentamiento reciente y cuantifican factores naturales y humanos.",
+      "kind": "objecion",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [118120, 122200)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué magnitudes distinguen los efectos de gases de efecto invernadero, aerosoles y factores naturales durante un periodo definido?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [118120, 122200)",
+          "characterRange": [
+            118120,
+            122200
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "IPCC · causas observadas del cambio climático, AR6",
+          "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-3/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1046",
+      "title": "Atribución de un fenómeno extremo y cambio en su probabilidad",
+      "statement": "La entrevista cuestiona explicaciones inmediatas de episodios extremos. Un estudio de atribución puede estimar cómo cambian su probabilidad e intensidad bajo distintos escenarios climáticos, con límites asociados a la escala y calidad de datos.",
+      "kind": "metodo",
+      "domain": "Método",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [122300, 124450)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué fenómeno define el estudio, qué contrafactual utiliza y con qué incertidumbre obtiene el resultado?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [122300, 124450)",
+          "characterRange": [
+            122300,
+            124450
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "IPCC · causas observadas del cambio climático, AR6",
+          "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-3/"
+        }
+      ]
+    },
+    {
+      "id": "idea-1047",
+      "title": "Objetivos cambiarios y efectos de los aranceles",
+      "statement": "Ramírez interpreta algunos aranceles como parte de una estrategia cambiaria. Evaluar la tesis requiere separar el nivel de arancel, sus efectos en precios y comercio, el movimiento de la divisa y la prueba de coordinación oficial.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [132880, 135580)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué decisión documenta un objetivo de tipo de cambio y qué evolución se estima sin el arancel?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [132880, 135580)",
+          "characterRange": [
+            132880,
+            135580
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ]
+    },
+    {
+      "id": "idea-1048",
+      "title": "Calendario de vencimientos y coste de refinanciación del Tesoro",
+      "statement": "El episodio relaciona el perfil de vencimientos con presiones políticas sobre los tipos. Su efecto puede medirse por importe renovado, plazo, coste de emisión y diferencia frente a la deuda amortizada.",
+      "kind": "concepto",
+      "domain": "Política económica",
+      "status": "marco_analitico",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [137670, 140300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué parte del servicio de la deuda cambia ante una subida concreta de los tipos en cada tramo?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [137670, 140300)",
+          "characterRange": [
+            137670,
+            140300
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Tesoro estadounidense · calendario de financiación mayo–julio de 2025",
+          "url": "https://home.treasury.gov/system/files/221/TBACRecommendedFinancingTableByRefundingQuarter-04302025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1049",
+      "title": "Fórmula arancelaria publicada y justificación de sus parámetros",
+      "statement": "El entrevistado cuestiona cómo se tradujeron informes técnicos en tasas anunciadas. La fórmula publicada permite examinar variables, supuestos, fuentes de datos y el efecto de modificar cada parámetro.",
+      "kind": "metodo",
+      "domain": "Política económica",
+      "status": "criterio",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [150640, 152300)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué cambio en los supuestos altera más el arancel estimado y cómo se eligieron esos valores?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [150640, 152300)",
+          "characterRange": [
+            150640,
+            152300
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Representación Comercial de Estados Unidos · cálculo de los aranceles recíprocos de 2025",
+          "url": "https://ustr.gov/sites/default/files/files/Issue_Areas/Presidential%20Tariff%20Action/Reciprocal%20Tariff%20Calculations.pdf"
+        }
+      ]
+    },
+    {
+      "id": "idea-1050",
+      "title": "Desvío de comercio y efectos distintos en consumidores y productores",
+      "statement": "El episodio plantea que barreras entre Estados Unidos y China pueden redirigir exportaciones hacia Europa. Precio, cuota de mercado, producción local y empleo son resultados que pueden variar en direcciones distintas.",
+      "kind": "tesis",
+      "domain": "Política económica",
+      "status": "sin_contrastar",
+      "origin": "contraste_editorial",
+      "source": {
+        "sourceId": "F25",
+        "title": "LOS VERDADEROS AMOS del Mundo: Así Controlan las Finanzas Globales | Lorenzo Ramírez",
+        "author": "Lorenzo Ramírez y el presentador de Inversión Racional",
+        "location": "Subtítulos sin minutaje, caracteres UTF-16 [156360, 159780)",
+        "exactQuote": false
+      },
+      "inquiry": "¿Qué mercancías y periodos permiten identificar desvío de flujos y medir sus efectos por separado?",
+      "evidence": [
+        {
+          "sourceId": "F25",
+          "anchor": "Subtítulos sin minutaje, caracteres UTF-16 [156360, 159780)",
+          "characterRange": [
+            156360,
+            159780
+          ],
+          "speaker": "Lorenzo Ramírez y el presentador de Inversión Racional",
+          "role": "atribucion_textual",
+          "verifiedFromCanonical": true,
+          "readAt": "2026-12-13",
+          "description": "Pasaje del vídeo en que se aborda el asunto que motiva la formulación."
         }
       ]
     }
@@ -66784,6 +68101,321 @@ window.IDEALAB_IDEAS_GRAPH = {
       "note": "La fabricación avanzada es un tramo de una cadena con otros posibles cuellos de botella.",
       "strength": "conceptual",
       "evidence": []
+    },
+    {
+      "id": "r-1834",
+      "from": "idea-1016",
+      "to": "idea-0818",
+      "kind": "precisa",
+      "note": "La dependencia mutua puede examinarse por instrumentos y decisiones observables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1835",
+      "from": "idea-1017",
+      "to": "idea-0891",
+      "kind": "relaciona",
+      "note": "Las percepciones de moderación forman parte de los incentivos editoriales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1836",
+      "from": "idea-1018",
+      "to": "idea-0930",
+      "kind": "relaciona",
+      "note": "La aceptación como medio de intercambio y el derecho de reembolso describen propiedades distintas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1837",
+      "from": "idea-1019",
+      "to": "idea-0927",
+      "kind": "precisa",
+      "note": "El importe anunciado se puede descomponer por financiador, instrumento y desembolso.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1838",
+      "from": "idea-1020",
+      "to": "idea-1010",
+      "kind": "relaciona",
+      "note": "El control material de un activo y los derechos que surgen de un contrato pueden evaluarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1839",
+      "from": "idea-1021",
+      "to": "idea-0897",
+      "kind": "relaciona",
+      "note": "La coincidencia cronológica debe acompañarse de pruebas de mecanismo y alcance.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1840",
+      "from": "idea-1022",
+      "to": "idea-1020",
+      "kind": "precisa",
+      "note": "Las obligaciones de una institución concreta permiten evaluar cómo operaba su custodia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1841",
+      "from": "idea-1023",
+      "to": "idea-0980",
+      "kind": "precisa",
+      "note": "Los incentivos de los titulares cambian según el tratamiento de depósitos y capital.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1842",
+      "from": "idea-1024",
+      "to": "idea-1020",
+      "kind": "precisa",
+      "note": "La creación de un depósito por crédito se puede distinguir del contrato de custodia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1843",
+      "from": "idea-1025",
+      "to": "idea-0914",
+      "kind": "precisa",
+      "note": "La definición de cada variable permite estudiar causas de inflación sin mezclar fenómenos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1844",
+      "from": "idea-1026",
+      "to": "idea-0987",
+      "kind": "precisa",
+      "note": "La desagregación sectorial permite examinar un efecto del crédito sobre la estructura productiva.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1845",
+      "from": "idea-1027",
+      "to": "idea-1023",
+      "kind": "precisa",
+      "note": "El tratamiento de depositantes y accionistas puede rastrearse en una resolución concreta.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1846",
+      "from": "idea-1028",
+      "to": "idea-1025",
+      "kind": "relaciona",
+      "note": "Los resultados dependen de la definición del agregado, del horizonte y del mecanismo de transmisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1847",
+      "from": "idea-1029",
+      "to": "idea-0956",
+      "kind": "precisa",
+      "note": "Un mecanismo de ventaja informativa requiere secuencias comprobables.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1848",
+      "from": "idea-1030",
+      "to": "idea-1022",
+      "kind": "relaciona",
+      "note": "El origen de cada institución se puede estudiar reconstruyendo etapas y actos formales.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1849",
+      "from": "idea-1031",
+      "to": "idea-0959",
+      "kind": "relaciona",
+      "note": "Las competencias creadas por acuerdos pueden separarse de los flujos que integran los mercados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1850",
+      "from": "idea-1032",
+      "to": "idea-0952",
+      "kind": "precisa",
+      "note": "Gestionar activos, poseerlos y ejercer influencia son capacidades que deben observarse por separado.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1851",
+      "from": "idea-1033",
+      "to": "idea-1030",
+      "kind": "precisa",
+      "note": "La ley de creación y sus reformas permiten comprobar estructura, competencias y objetivos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1852",
+      "from": "idea-1034",
+      "to": "idea-1028",
+      "kind": "relaciona",
+      "note": "Los precios de activos son un indicador, entre otros, del curso de una crisis.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1853",
+      "from": "idea-1035",
+      "to": "idea-1005",
+      "kind": "precisa",
+      "note": "La restricción histórica de convertibilidad concreta el régimen que dio lugar al dilema de Triffin.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1854",
+      "from": "idea-1036",
+      "to": "idea-0982",
+      "kind": "precisa",
+      "note": "La refinanciación se puede estudiar tras identificar a la institución y el tipo de programa.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1855",
+      "from": "idea-1037",
+      "to": "idea-1036",
+      "kind": "ejemplifica",
+      "note": "Un acuerdo con texto público permite identificar una condición y compararla con el marco nacional.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1856",
+      "from": "idea-1038",
+      "to": "idea-0986",
+      "kind": "precisa",
+      "note": "El rastro de una decisión requiere identificar competencias y aportaciones concretas.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1857",
+      "from": "idea-1039",
+      "to": "idea-0985",
+      "kind": "precisa",
+      "note": "La distinción entre cooperación y autoridad puede comprobarse a partir de cada decisión.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1858",
+      "from": "idea-1040",
+      "to": "idea-1003",
+      "kind": "precisa",
+      "note": "Las medidas de reservas necesitan denominadores comparables antes de inferir cambios de preferencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1859",
+      "from": "idea-1041",
+      "to": "idea-1032",
+      "kind": "precisa",
+      "note": "Compartir miembros y tomar una decisión por mandato son hechos que dejan rastros distintos.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1860",
+      "from": "idea-1042",
+      "to": "idea-1041",
+      "kind": "relaciona",
+      "note": "La influencia de una red puede examinarse sin presumir un vínculo de subordinación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1861",
+      "from": "idea-1043",
+      "to": "idea-0956",
+      "kind": "precisa",
+      "note": "Los supuestos y resultados deben identificarse antes de atribuir capacidad predictiva o influencia.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1862",
+      "from": "idea-1044",
+      "to": "idea-1043",
+      "kind": "precisa",
+      "note": "Vincular una meta a una actuación precisa documentos que sigan toda la cadena.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1863",
+      "from": "idea-1045",
+      "to": "idea-1043",
+      "kind": "matiza",
+      "note": "Los estudios de atribución física y los escenarios socioeconómicos requieren métodos y evidencias propios.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1864",
+      "from": "idea-1046",
+      "to": "idea-1045",
+      "kind": "precisa",
+      "note": "La atribución de un episodio concreto tiene un objeto de estimación distinto del calentamiento medio global.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1865",
+      "from": "idea-1047",
+      "to": "idea-1040",
+      "kind": "relaciona",
+      "note": "El uso estratégico de instrumentos económicos debe probarse con actos y efectos diferenciados.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1866",
+      "from": "idea-1048",
+      "to": "idea-0982",
+      "kind": "precisa",
+      "note": "La estructura temporal permite estimar el efecto de una restricción de refinanciación.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1867",
+      "from": "idea-1049",
+      "to": "idea-1047",
+      "kind": "precisa",
+      "note": "El mecanismo de cálculo es comprobable por separado de la interpretación del objetivo político.",
+      "strength": "conceptual",
+      "evidence": []
+    },
+    {
+      "id": "r-1868",
+      "from": "idea-1050",
+      "to": "idea-1049",
+      "kind": "precisa",
+      "note": "Calcular el arancel permite identificar el shock que después se debe rastrear en los flujos.",
+      "strength": "conceptual",
+      "evidence": []
     }
   ],
   "sourceProgress": {
@@ -68344,6 +69976,76 @@ window.IDEALAB_IDEAS_GRAPH = {
       ],
       "editorialTextComplete": true,
       "reviewNote": "Lectura conceptual del TXT canónico completa: 2286 de 2286 segmentos hasta 01:08:06. Los enlaces de contraste documentan conclusiones o matices concretos. Sigue pendiente el cotejo audiovisual y el contraste de las hipótesis señaladas en las fichas."
+    },
+    "F25": {
+      "version": 1,
+      "source": "IDEA_LAB_DRIVE_CANONICAL",
+      "sha256": "00ab6df59b11c03c3f898f27e0d9edd52e8738dc95b9efc3bd815ba330e650e0",
+      "hashBasis": "texto_UTF8_devuelto_por_Drive",
+      "unit": "characters",
+      "totalUnits": 162780,
+      "readbackVerified": true,
+      "audioVerified": false,
+      "batches": [
+        {
+          "start": 0,
+          "end": 27000,
+          "sha256": "9892a680771378e8baee09ccb33293fa54195029103f9b33ee36be7dbfb73df8",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Cabecera, introducción, incentivos editoriales, custodia, historia bancaria y creación de crédito."
+        },
+        {
+          "start": 27000,
+          "end": 46500,
+          "sha256": "5d4f5de019b9e96317280a9efc846ff06acab7491afbf916b87861c6afb3eb85",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Convertibilidad, inflación, producto agregado, resolución bancaria, liquidez y génesis de la Reserva Federal."
+        },
+        {
+          "start": 46500,
+          "end": 69000,
+          "sha256": "ec9f0fd543ee9d4a914e26bbf0b6b22e6b0d8c06cfa4e720282b72ce0916d9de",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Patrimonios, entidades y mercados, mandato de la Reserva Federal, crisis históricas y arquitectura de Bretton Woods."
+        },
+        {
+          "start": 69000,
+          "end": 92000,
+          "sha256": "d2a17c39e0ff5a16dea74aa9cb320086b5fe01ca57dc73cbbcab852c1f164ec4",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Fin de convertibilidad, FMI y Banco Mundial, condicionalidad, cooperación entre bancos centrales y sanciones financieras."
+        },
+        {
+          "start": 92000,
+          "end": 115000,
+          "sha256": "5933d0d0b2a8c7a94642fc3b3eb33635a5d4c458c5b491cd2509352f13e84ece",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Organizaciones de política exterior, reuniones, publicación de informes, modelos de recursos y objetivos de desarrollo."
+        },
+        {
+          "start": 115000,
+          "end": 138500,
+          "sha256": "9a7b32b749385660e95ae7db45fbc9204ea8d956646688c4e21a487f9138490f",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Agenda, atribución climática y fenómenos extremos, política comercial y monetaria, aranceles y vencimientos."
+        },
+        {
+          "start": 138500,
+          "end": 162780,
+          "sha256": "9e55b315aa26320b2acb1eafe04dfdc39a3a62f0e204fbc006c50f4c744fb7c0",
+          "readAt": "2026-12-13",
+          "method": "Lectura consecutiva del TXT canónico de Drive con subtítulos recuperados y sin minutaje. Rangos semiabiertos en caracteres UTF-16 y hash SHA-256 de la subcadena UTF-8. Los caracteres se cuentan desde el inicio del archivo, incluida la cabecera.",
+          "findings": "Financiación soberana, información, coordinación de autoridades, negociación comercial, desvío de comercio y cierre."
+        }
+      ],
+      "editorialTextComplete": true,
+      "reviewNote": "Lectura completa de los 162.780 caracteres UTF-16 del archivo canónico. Los subtítulos recuperados carecen de minutaje y no se han cotejado con el audio. Los enlaces de contraste documentan conclusiones o matices concretos. Las hipótesis pendientes de contraste se indican en las fichas."
     }
   }
 };
